@@ -1,36 +1,17 @@
 import { useState, useRef, useEffect } from 'react'
 import { MessageSquare, X, Send } from 'lucide-react'
 
-const getResponse = (message) => {
-  const msg = message.toLowerCase();
-  if (msg.includes('register') || msg.includes('registration'))
-    return "To register to vote, visit your local election office or register online at your state's official election website. You typically need a valid ID and proof of address. Registration deadlines vary by state, usually 15-30 days before the election.";
-  if (msg.includes('election day') || msg.includes('voting day'))
-    return "On election day, go to your assigned polling place with a valid ID. You'll check in, receive a ballot, mark your choices privately, and submit it. Polls are usually open from 7 AM to 8 PM. If you're in line before closing time, you have the right to vote.";
-  if (msg.includes('count') || msg.includes('counting'))
-    return "Votes are counted by election officials using both machines and manual verification. Absentee and mail-in ballots may take longer to count. Results are certified after all votes including provisional ballots are verified.";
-  if (msg.includes('candidate') || msg.includes('nomination'))
-    return "Candidates must file nomination papers and meet eligibility requirements like age and citizenship. They collect signatures from registered voters and pay a filing fee to get on the ballot.";
-  if (msg.includes('campaign'))
-    return "The campaign period is when candidates actively promote themselves through rallies, ads, and debates. There are strict rules about campaign finance and spending limits.";
-  if (msg.includes('result') || msg.includes('winner'))
-    return "After counting, results are announced publicly. The candidate with the most votes (or majority, depending on the election type) wins. Official results are certified within days to weeks after election day.";
-  if (msg.includes('mail') || msg.includes('absentee'))
-    return "Mail-in or absentee ballots let you vote without going to a polling place. Request one in advance, fill it out carefully, and return it before the deadline — by mail or in-person drop-off.";
-  if (msg.includes('id') || msg.includes('identification'))
-    return "Most states require a valid photo ID to vote, such as a driver's license or passport. Some states accept non-photo IDs or allow signing an affidavit. Check your state's specific requirements before election day.";
-  if (msg.includes('hi') || msg.includes('hello') || msg.includes('hey'))
-    return "Hello! I'm ElectIQ Assistant. I can help you understand elections, voting processes, registration, and more. What would you like to know?";
-  return "That's a great question about elections! The democratic process involves voter registration, candidate nomination, campaigning, voting day, and result certification. Each step ensures fair and transparent elections. Could you be more specific about what you'd like to know?";
-};
+// Backend API URL from Vite env (safe localhost default for local dev).
+const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8080'
 
 export default function ChatBot() {
   const [isOpen, setIsOpen] = useState(false)
   const [messages, setMessages] = useState([
-    { role: 'bot', text: 'Hi! I am ElectIQ Assistant. How can I help you understand the election process today?', time: new Date().toLocaleTimeString() }
+    { role: 'bot', text: 'Hi! I am ElectIQ Assistant. How can I help you understand the U.S. election process today?', time: new Date().toLocaleTimeString() }
   ])
   const [input, setInput] = useState('')
   const [loading, setLoading] = useState(false)
+  const [error, setError] = useState(null)
   const messagesEndRef = useRef(null)
 
   const suggestedQuestions = [
@@ -47,27 +28,45 @@ export default function ChatBot() {
     if (isOpen) scrollToBottom()
   }, [messages, isOpen, loading])
 
-  const sendMessage = (text) => {
-    const userMsg = { role: 'user', text, time: new Date().toLocaleTimeString() };
-    setMessages(prev => [...prev, userMsg]);
-    setLoading(true);
+  const addBotMessage = (text) => {
+    setMessages(prev => [...prev, { role: 'bot', text, time: new Date().toLocaleTimeString() }])
+  }
 
-    setTimeout(() => {
-      const reply = getResponse(text);
-      setMessages(prev => [...prev, { role: 'bot', text: reply, time: new Date().toLocaleTimeString() }]);
-      setLoading(false);
-    }, 800);
-  };
+  // Sends the user message to the FastAPI /api/chat endpoint (which proxies to Gemini).
+  const sendMessage = async (text) => {
+    const userMsg = { role: 'user', text, time: new Date().toLocaleTimeString() }
+    setMessages(prev => [...prev, userMsg])
+    setInput('')
+    setLoading(true)
+    setError(null)
+
+    try {
+      const res = await fetch(`${API_URL}/api/chat`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ message: text }),
+      })
+      if (!res.ok) {
+        const errBody = await res.json().catch(() => ({}))
+        throw new Error(errBody.detail || `Server error (${res.status})`)
+      }
+      const data = await res.json()
+      addBotMessage(data.reply || 'I could not generate a response. Please try again.')
+    } catch (err) {
+      setError(err.message || 'Unable to reach the assistant. Please check that the backend is running and try again.')
+    } finally {
+      setLoading(false)
+    }
+  }
 
   const handleSend = () => {
-    if (!input.trim()) return;
-    sendMessage(input);
-    setInput('');
+    if (!input.trim()) return
+    sendMessage(input)
   }
 
   return (
     <>
-      <button 
+      <button
         id="chat-toggle-btn"
         aria-label="Toggle ChatBot"
         aria-expanded={isOpen}
@@ -84,8 +83,8 @@ export default function ChatBot() {
         <MessageSquare color="white" size={24} aria-hidden="true" />
       </button>
 
-      <div className="glass-card" 
-        role="dialog" 
+      <div className="glass-card"
+        role="dialog"
         aria-label="ElectIQ Assistant Chat"
         style={{
           position: 'fixed', bottom: isOpen ? '2rem' : '-100%', right: '2rem',
@@ -95,7 +94,7 @@ export default function ChatBot() {
           opacity: isOpen ? 1 : 0, pointerEvents: isOpen ? 'auto' : 'none',
           boxShadow: '0 20px 50px rgba(0,0,0,0.6)', background: 'rgba(10, 22, 40, 0.95)'
         }}>
-        <div style={{ 
+        <div style={{
           padding: '1.25rem', borderBottom: '1px solid var(--glass-border)',
           display: 'flex', justifyContent: 'space-between', alignItems: 'center',
           background: 'rgba(255,255,255,0.05)', borderRadius: '1rem 1rem 0 0'
@@ -121,14 +120,25 @@ export default function ChatBot() {
               </div>
             </div>
           ))}
-          
+
           {loading && (
             <div style={{ display: 'flex', gap: '0.75rem', alignItems: 'flex-start' }}>
               <div style={{ width: '2rem', height: '2rem', borderRadius: '50%', flexShrink: 0, background: 'linear-gradient(135deg, var(--accent-orange), var(--accent-green))', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                 <MessageSquare size={14} color="white" aria-hidden="true" />
               </div>
               <div style={{ padding: '0.75rem 1rem', borderRadius: '0.25rem 1rem 1rem 1rem', background: 'rgba(255,255,255,0.1)', fontSize: '0.9rem', color: 'var(--text-secondary)' }}>
-                Thinking...
+                Thinking…
+              </div>
+            </div>
+          )}
+
+          {error && (
+            <div style={{ display: 'flex', gap: '0.75rem', alignItems: 'flex-start' }}>
+              <div style={{ width: '2rem', height: '2rem', borderRadius: '50%', flexShrink: 0, background: 'rgba(255, 107, 0, 0.2)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                <X size={14} color="white" aria-hidden="true" />
+              </div>
+              <div style={{ padding: '0.75rem 1rem', borderRadius: '0.25rem 1rem 1rem 1rem', background: 'rgba(255, 107, 0, 0.15)', fontSize: '0.9rem', color: 'var(--text-secondary)' }}>
+                {error}
               </div>
             </div>
           )}

@@ -7,7 +7,7 @@ ElectIQ is a responsive, interactive web application that demystifies the electi
 - **Interactive Election Timeline:** Horizontal scrollable stages of the election process, from Registration to Oath Taking.
 - **"How Voting Works" Visualizer:** Step-by-step glassmorphism cards triggering detailed informational modals.
 - **Election Quiz:** A dynamic 5-question test with immediate visual feedback and scoring.
-- **Smart AI ChatBot:** Built-in intelligent assistant with simulated "Thinking..." states, hardcoded expert logic, and suggested questions.
+- **Smart AI ChatBot:** Intelligent assistant that sends questions to the FastAPI `/api/chat` endpoint (proxied to Google Gemini) with real loading and error states, plus suggested questions.
 - **Dynamic FAQ Accordion:** Beautiful expanding components to answer common voting inquiries.
 - **Google Analytics Integration:** Live traffic tracking.
 - **Full Accessibility:** Semantic HTML with `aria-labels` attached to all interactive elements.
@@ -55,16 +55,26 @@ ElectIQ is a responsive, interactive web application that demystifies the electi
    ```bash
    cd ../frontend
    ```
-   Create a `.env` file referencing your backend and Gemini API keys (if using the proxy):
+   Create a `.env` file from `frontend/.env.example`:
    ```
    VITE_API_URL=http://localhost:8080
-   VITE_GEMINI_API_KEY=your_gemini_api_key_here
    ```
    Install dependencies and start:
    ```bash
    npm install
    npm run dev
    ```
+
+## Environment Variables
+
+**Backend** (`backend/.env` from `backend/.env.example`):
+- `GOOGLE_API_KEY` — Google Gemini API key (required for `/api/chat`; the backend returns a clear 503 if missing).
+- `ALLOWED_ORIGINS` — comma-separated list of allowed frontend origins for CORS (defaults to `http://localhost:5173` and `http://localhost:3000`).
+
+**Frontend** (`frontend/.env` from `frontend/.env.example`):
+- `VITE_API_URL` — backend API URL used by the chatbot (default `http://localhost:8080`).
+
+The Gemini API key is backend-only; the frontend proxies chat through `/api/chat` and never handles the key directly.
 
 ## API Documentation
 
@@ -91,7 +101,7 @@ A `Dockerfile` is provided in the `backend/` directory, along with a `cloudbuild
 
 ## Security
 - Input validation on all endpoints
-- CORS configured for specific origins
+- CORS restricted to configured frontend origins (`ALLOWED_ORIGINS` env var; localhost defaults for dev)
 - Environment variables for sensitive keys
 - TrustedHost middleware enabled
 
@@ -99,3 +109,6 @@ A `Dockerfile` is provided in the `backend/` directory, along with a `cloudbuild
 - Google Gemini API (AI chatbot)
 - Google Fonts API (typography)
 - Google Cloud Run (deployment via cloudbuild.yaml)
+
+## Election Information Disclaimer
+ElectIQ provides general information about U.S. federal elections. Voting rules, deadlines, ID requirements, and procedures vary by state and local jurisdiction. This site is not a substitute for official election guidance — always verify details with your local election office or your state's official election website before voting.

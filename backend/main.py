@@ -11,9 +11,13 @@ load_dotenv()
 
 app = FastAPI(title="ElectIQ Backend", description="Backend for the ElectIQ Web Application")
 
+def _get_allowed_origins():
+    raw = os.getenv("ALLOWED_ORIGINS", "http://localhost:5173,http://localhost:3000")
+    return [origin.strip() for origin in raw.split(",") if origin.strip()]
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
+    allow_origins=_get_allowed_origins(),
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
@@ -22,6 +26,16 @@ app.add_middleware(TrustedHostMiddleware, allowed_hosts=["*"])
 
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
+
+# Gemini API key (required by /api/chat to proxy to the Generative AI API).
+# A missing key is validated cleanly: /api/chat returns 503 with a clear message.
+GOOGLE_API_KEY_ENV = "GOOGLE_API_KEY"
+if not os.getenv(GOOGLE_API_KEY_ENV):
+    logger.error(
+        "%s is not set. /api/chat will return 503 until a Gemini API key is provided. "
+        "See backend/.env.example.",
+        GOOGLE_API_KEY_ENV,
+    )
 
 # --- Models ---
 class ChatRequest(BaseModel):
@@ -173,24 +187,36 @@ async def get_metrics(response: Response):
     response.headers["X-Content-Type-Options"] = "nosniff"
     return {"status": "ok", "active_users": 42}
 
-@app.post("/api/chat")
+@app.post("/api/chat", response_model=ChatResponse)
 async def chat(request: ChatRequest, response: Response):
     """Proxies user question to Google Gemini API"""
     response.headers["X-Content-Type-Options"] = "nosniff"
     if len(request.message) > 500:
         raise HTTPException(status_code=400, detail="Message too long")
+    api_key = os.getenv(GOOGLE_API_KEY_ENV)
+    if not api_key:
+        raise HTTPException(
+            status_code=503,
+            detail="Gemini API key is not configured on the backend. Set GOOGLE_API_KEY (see backend/.env.example).",
+        )
     try:
-        api_key = os.getenv("GOOGLE_API_KEY", "")
         async with httpx.AsyncClient(timeout=30.0) as client:
             resp = await client.post(
                 f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key={api_key}",
                 json={
-                    "system_instruction": {"parts": [{"text": "You are ElectIQ, an expert on elections and voting. Answer briefly in 2-3 sentences."}]},
-                    "contents": [{"parts": [{"text": request.message}]}]
-                }
+                    "system_instruction": {
+                        "parts": [{"text": "You are ElectIQ, an expert on U.S. elections and voting. Answer briefly in 2-3 sentences."}]
+                    },
+                    "contents": [{"parts": [{"text": request.message}]}],
+                },
             )
+            resp.raise_for_status()
             data = resp.json()
             reply = data["candidates"][0]["content"]["parts"][0]["text"]
-            return {"response": reply}
-    except Exception:
-        return {"response": "Elections are the foundation of democracy. Please explore our timeline and FAQ for detailed information."}
+            return {"reply": reply}
+    except httpx.HTTPStatusError as exc:
+        logger.error("Gemini API returned HTTP %s", exc.response.status_code)
+        raise HTTPException(status_code=502, detail="The Gemini API returned an error. Please try again later.")
+    except Exception as exc:
+        logger.error("Failed to reach the Gemini API: %s", exc)
+        raise HTTPException(status_code=502, detail="Unable to reach the Gemini API. Please try again later.")

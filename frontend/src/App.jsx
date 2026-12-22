@@ -6,6 +6,7 @@ import HowItWorks from './components/HowItWorks'
 import FAQ from './components/FAQ'
 import Quiz from './components/Quiz'
 import ChatBot from './components/ChatBot'
+import Disclaimer from './components/Disclaimer'
 
 function App() {
   return (
@@ -22,6 +23,7 @@ function App() {
       <ChatBot />
       <footer className="text-center p-6 mt-4" style={{borderTop: '1px solid var(--glass-border)'}}>
         <p>© 2026 ElectIQ. Understand Elections. Make Your Vote Count.</p>
+        <Disclaimer />
       </footer>
     </div>
   )
