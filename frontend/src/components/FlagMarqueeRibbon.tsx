@@ -6,21 +6,20 @@ interface FlagMarqueeRibbonProps {
 }
 
 /**
- * Dual-Row Opposite-Direction Infinite Moving Flag & National-Animal Preview Ribbon.
- * Row 1 glides left with sovereign flags + codes; Row 2 glides right with real verified
- * Wikimedia Commons wildlife thumbnails and species names!
+ * Dual-Row Opposite-Direction Infinite Moving Flag & National Specialty Ribbon.
+ * Row 1 glides left with sovereign flags + codes; Row 2 glides right with curated
+ * national specialty photography (power fauna, world wonders & natural marvels).
  */
 export function FlagMarqueeRibbon({ compact = false }: FlagMarqueeRibbonProps) {
   const doubledFlags = [...ALL_COUNTRIES, ...ALL_COUNTRIES]
-  const faunaList = ALL_COUNTRIES.filter((c) => Boolean(c.images.wildlife?.url))
-  const doubledFauna = faunaList.length > 0 ? [...faunaList, ...faunaList] : []
+  const specList = ALL_COUNTRIES.filter((c) => Boolean(c.specialty?.photo_url || c.images.wildlife?.url))
+  const doubledSpecs = specList.length > 0 ? [...specList, ...specList] : []
 
   return (
     <div
       className={`dual-ribbon ${compact ? 'is-compact' : ''}`}
-      aria-label="Dual continuous strips of all 48 Asian flags and national wildlife"
+      aria-label="Dual continuous strips of all 48 Asian flags and national specialties"
     >
-      {/* Row 1: Flags moving left */}
       <div className="flag-ribbon">
         <div className="flag-ribbon-track">
           {doubledFlags.map((c, idx) => (
@@ -44,28 +43,32 @@ export function FlagMarqueeRibbon({ compact = false }: FlagMarqueeRibbonProps) {
         </div>
       </div>
 
-      {/* Row 2: National Animals moving opposite direction */}
-      {!compact && doubledFauna.length > 0 && (
+      {!compact && doubledSpecs.length > 0 && (
         <div className="flag-ribbon fauna-ribbon">
           <div className="flag-ribbon-track is-reverse">
-            {doubledFauna.map((c, idx) => (
-              <Link
-                key={`fa-${c.iso2}-${idx}`}
-                to={`/country/${c.iso2}`}
-                className="flag-ribbon-chip fauna-chip"
-                title={`${c.name} — ${c.images.wildlife!.animal_name}`}
-              >
-                <img
-                  src={c.images.wildlife!.url}
-                  alt=""
-                  className="fauna-ribbon-thumb"
-                  loading="lazy"
-                  decoding="async"
-                />
-                <span>{c.images.wildlife!.animal_name}</span>
-                <span style={{ color: 'var(--atlas-gold)', fontWeight: 700 }}>{c.iso2}</span>
-              </Link>
-            ))}
+            {doubledSpecs.map((c, idx) => {
+              const sp = c.specialty
+              const imgUrl = sp?.photo_url ?? c.images.wildlife!.url
+              const label = sp?.title ?? c.images.wildlife!.animal_name
+              return (
+                <Link
+                  key={`sp-${c.iso2}-${idx}`}
+                  to={`/country/${c.iso2}`}
+                  className="flag-ribbon-chip fauna-chip"
+                  title={`${c.name} — ${label}`}
+                >
+                  <img
+                    src={imgUrl}
+                    alt=""
+                    className="fauna-ribbon-thumb"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span>{label}</span>
+                  <span style={{ color: 'var(--atlas-gold)', fontWeight: 700 }}>{c.iso2}</span>
+                </Link>
+              )
+            })}
           </div>
         </div>
       )}

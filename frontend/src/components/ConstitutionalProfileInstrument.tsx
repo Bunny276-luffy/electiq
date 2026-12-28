@@ -118,10 +118,38 @@ export function ConstitutionalProfileInstrument({ country }: ConstitutionalProfi
     const oldestYear = Math.min(...foundedYears)
     const maxYearsActive = Math.max(1, 2026 - oldestYear)
 
-    return { asiaMaxSeats, subMedian, maxYearsActive }
+    const womenVals = ALL_COUNTRIES.map((c) => c.legislature.chambers[0]?.women_representation_pct).filter(
+      (v): v is number => typeof v === 'number'
+    )
+    const asiaAvgWomen = womenVals.length > 0 ? womenVals.reduce((a, b) => a + b, 0) / womenVals.length : 0
+
+    const ageVals = ALL_COUNTRIES.map((c) => c.legislature.voting_age).filter(
+      (v): v is number => typeof v === 'number'
+    )
+    const minAge = ageVals.length > 0 ? Math.min(...ageVals) : 17
+    const maxAge = ageVals.length > 0 ? Math.max(...ageVals) : 25
+
+    return { asiaMaxSeats, subMedian, maxYearsActive, asiaAvgWomen, minAge, maxAge }
   }, [country.subregion])
 
   const primarySeats = country.legislature.elected_seats ?? country.legislature.ipu_raw_seats ?? 0
+  const statutoryCap = country.legislature.ipu_raw_seats ?? primarySeats
+  const totalCombinedSeats = country.legislature.chambers.reduce((s, ch) => s + (ch.statutory_seats ?? 0), 0)
+  const seatSharePct =
+    totalCombinedSeats > 0 && primarySeats > 0
+      ? Math.min(100, Math.round((primarySeats / totalCombinedSeats) * 100))
+      : statutoryCap > 0
+        ? Math.min(100, Math.round((primarySeats / statutoryCap) * 100))
+        : 0
+  const electedRatioPct =
+    statutoryCap > 0 && primarySeats > 0 ? Math.min(100, (primarySeats / statutoryCap) * 100) : 0
+  const turnoutRaw = country.legislature.turnout_last_election_pct
+  const turnoutCaption =
+    typeof turnoutRaw === 'number'
+      ? `Turnout: ${turnoutRaw.toFixed(1)}%`
+      : turnoutRaw === 'not_applicable'
+        ? 'Turnout: Not applicable (non-elected)'
+        : 'Turnout: N/A from IPU API'
   const logSeatRatio =
     primarySeats > 0 ? Math.log10(primarySeats + 10) / Math.log10(stats.asiaMaxSeats + 10) : 0
   const linearSeatPct = Math.max(0, Math.min(100, (primarySeats / stats.asiaMaxSeats) * 100))
@@ -301,45 +329,91 @@ export function ConstitutionalProfileInstrument({ country }: ConstitutionalProfi
             </div>
           </div>
 
-          {/* 2. Voting Age & Compulsory / Voluntary Rule */}
+          {/* 2. Voting Age Comparison Meter (Asia min–max span + mode 18 tick) */}
           <div>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', fontSize: '0.8rem', marginBottom: 6, flexWrap: 'wrap', gap: 6 }}>
-              <span style={{ fontWeight: 600, color: 'var(--text)' }}>Franchise Age &amp; Voting Obligation</span>
+              <span style={{ fontWeight: 600, color: 'var(--text)' }}>Voting Age Meter ({stats.minAge}–{stats.maxAge} Asia Span)</span>
               <span className="tabular-nums" style={{ color: 'var(--text-muted)', fontSize: '0.76rem' }}>
                 {formatVotingAge(country)} · {formatCompulsory(country.legislature.compulsory_voting)}
               </span>
             </div>
-            <div style={{ height: 6, borderRadius: 0, background: 'var(--border)', overflow: 'hidden' }}>
+            <div className="liquid-meter-track">
               <motion.div
+                className={`liquid-meter-fill ${animate ? 'is-flowing' : ''}`}
                 initial={animate ? { width: 0 } : { width: `${votingAgePct}%` }}
-                whileInView={{ width: `${votingAgeNum !== null ? votingAgePct : 0}%` }}
+                whileInView={{ width: `${votingAgeNum !== null ? Math.max(8, votingAgePct) : 0}%` }}
                 viewport={{ once: true, amount: 0.25 }}
                 transition={{ type: 'spring', stiffness: 120, damping: 20, delay: 0.08 }}
-                style={{ height: '100%', borderRadius: 0, background: 'var(--atlas-gold)' }}
+                style={{ background: 'var(--country-vivid-gradient, linear-gradient(90deg, var(--country-primary), var(--country-glow)))' }}
+              />
+              <span
+                title="Asia modal voting age (18)"
+                style={{
+                  position: 'absolute',
+                  left: `${Math.round(((18 - 14) / (26 - 14)) * 100)}%`,
+                  top: -4,
+                  bottom: -4,
+                  width: 2,
+                  background: 'var(--text)',
+                  opacity: 0.72,
+                }}
               />
             </div>
           </div>
 
-          {/* 3. Women Representation (IPU) when available */}
+          {/* 3. Representation Ratio Meter (Women % vs Asia Avg when available) */}
           {womenPct !== null && (
             <div>
-              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', fontSize: '0.8rem', marginBottom: 6 }}>
-                <span style={{ fontWeight: 600, color: 'var(--text)' }}>Women in Primary Chamber (IPU)</span>
-                <span className="tabular-nums" style={{ fontWeight: 600, color: modelColor, fontSize: '0.78rem' }}>
-                  {womenPct.toFixed(1)}%
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', fontSize: '0.8rem', marginBottom: 6, flexWrap: 'wrap', gap: 6 }}>
+                <span style={{ fontWeight: 600, color: 'var(--text)' }}>Representation Ratio (Women in Chamber · IPU)</span>
+                <span className="tabular-nums" style={{ fontWeight: 600, color: modelColor, fontSize: '0.76rem' }}>
+                  {womenPct.toFixed(1)}% · Asia avg: {stats.asiaAvgWomen.toFixed(1)}%
                 </span>
               </div>
-              <div style={{ height: 6, borderRadius: 0, background: 'var(--border)', overflow: 'hidden' }}>
+              <div className="liquid-meter-track">
                 <motion.div
+                  className={`liquid-meter-fill ${animate ? 'is-flowing' : ''}`}
                   initial={animate ? { width: 0 } : { width: `${Math.min(100, womenPct)}%` }}
                   whileInView={{ width: `${Math.min(100, womenPct)}%` }}
                   viewport={{ once: true, amount: 0.25 }}
                   transition={{ type: 'spring', stiffness: 120, damping: 20, delay: 0.14 }}
-                  style={{ height: '100%', borderRadius: 0, background: 'var(--atlas-jade)' }}
+                  style={{ background: 'linear-gradient(90deg, var(--atlas-jade), var(--country-glow, #67e8f9), var(--atlas-jade))' }}
+                />
+                <span
+                  title={`Asia average women representation (${stats.asiaAvgWomen.toFixed(1)}%)`}
+                  style={{
+                    position: 'absolute',
+                    left: `${Math.min(98, stats.asiaAvgWomen)}%`,
+                    top: -4,
+                    bottom: -4,
+                    width: 2,
+                    background: 'var(--country-glow, var(--atlas-gold))',
+                  }}
                 />
               </div>
             </div>
           )}
+
+          {/* 4. Turnout / Seat Share Meter (zero fabricated turnout; honest elected/statutory seat ratio) */}
+          <div>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', fontSize: '0.8rem', marginBottom: 6, flexWrap: 'wrap', gap: 6 }}>
+              <span style={{ fontWeight: 600, color: 'var(--text)' }}>Seat Share &amp; Turnout Meter</span>
+              <span className="tabular-nums" style={{ color: 'var(--text-muted)', fontSize: '0.76rem' }}>
+                {primarySeats > 0 ? `${seatSharePct}% chamber share · ${electedRatioPct.toFixed(1)}% elected/cap · ` : ''}
+                {turnoutCaption}
+              </span>
+            </div>
+            <div className="liquid-meter-track">
+              <motion.div
+                className={`liquid-meter-fill ${animate ? 'is-flowing' : ''}`}
+                initial={animate ? { width: 0 } : { width: `${seatSharePct}%` }}
+                whileInView={{ width: `${seatSharePct}%` }}
+                viewport={{ once: true, amount: 0.25 }}
+                transition={{ type: 'spring', stiffness: 120, damping: 20, delay: 0.18 }}
+                style={{ background: 'var(--country-vivid-gradient, linear-gradient(90deg, var(--country-primary), var(--country-secondary)))' }}
+              />
+            </div>
+          </div>
 
           {/* 4. EMB Independence Architecture Spectrum */}
           <div>

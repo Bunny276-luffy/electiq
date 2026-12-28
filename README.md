@@ -37,10 +37,39 @@ Built with a **"dramatic at the entrance, calm & quiet where people read"** visu
 6. **Showpiece — Kazakhstan 2026 Bicameral-to-Kurultai Merger (`KazakhstanMergerShowpiece.tsx`):** Interactive scrubber & play button regrouping **98 Mäjilis + 50 Senate (148)** into the unified **145-seat unicameral Kurultai** (3 dissolved seats fade out as hollow rings), also linked from `/knowledge`.
 7. **Directional Script-First Kinetic Headlines (`CountryOvertureHero.tsx`):** Native scripts reveal authentically along their writing direction (`LTR` Devanagari/Hangul/Cyrillic, `Vertical` Japanese/Chinese *tategaki*, `RTL` Arabic/Persian/Urdu) before the monumental English title settles.
 
-## Showcase Screenshots
+## 4-State Physical Motion Engine & Uncovered Cinema Portals
+
+- **48/48 National Specialties (`scripts/curate_national_specialties.py`):** Iconic power fauna (*Royal Bengal Tiger*, *Golden Steppe Eagle*, *Giant Panda*) plus world heritage & natural wonders (*Mount Fuji & Sakura*, *Angkor Wat*, *Ha Long Bay*, *Registan of Samarkand*, *Sheikh Zayed Grand Mosque*, *Al-Ula Hegra*, *Petra*, *Socotra*), fully attributed in [`CREDITS.md`](CREDITS.md).
+- **Uncovered Center-80% Cinema Portal (`CountryTheaterCurtain.tsx`):** Lower-left letterbox bar keeps the specialty photo completely unobstructed before a radial iris camera push-through unveil (`Skip Opening` & `Replay Curtain` controls included).
+- **4 Physical States (`frontend/src/components/physics/`):**
+  - **GAS** (`AtmosphericVaporCanvas.tsx`) — drifting mist plumes & buoyant motes reacting to scroll/cursor
+  - **LIQUID** (`LiquidWaveGauge.tsx` + liquid-light conduit streams + SVG `<feDisplacementMap>` photo hover ripples)
+  - **SEMI-LIQUID** (`ViscousMetaballStage.tsx`) — SVG `feGaussianBlur + feColorMatrix` gooey metaball Governance Autonomy Core
+  - **SOLID** (`TectonicSlabCard.tsx`) — 3D tilted rigid architectural slabs with specular bevel sheen
+
+## Unified Refractive Glassmorphism & Fluid Morph Pass
+
+- **3D Spatial Glass Bento Country Hero (`CountryOvertureHero.tsx`):** Left column unites floating glass EMB/provenance pills, animated gradient-ink native script (`LTR` / `Vertical` / `RTL`), pill CTAs, and 4 translucent glass stat capsules; right column showcases a 3D-tilted layered glass media deck with Parliament photo, clickable **National Specialty Glass Lens** (swaps Parliament ↔ Specialty live), and a glowing **Holo-Glass Mini-Territory Hologram** (`CountryBorderDraw.tsx`) that morphs its SVG path shape-to-shape between countries (zero diagonal-striped `35.5°N / 68.2°E` PPT maps).
+- **Floating Centered Frosted-Glass Pill Dock (`CountryExhibitionPage.tsx`):** `border-radius: 999px` sticky glass dock with a spring-animated `layoutId="floating-dock-pill"` `color-mix` indicator behind the active chapter, plus morphing pill chamber switcher (`Lower Chamber` ↔ `Upper Chamber`).
+- **Glowing Fluid-Glass Node Capsules (`FormationFlowSVG.tsx` & `VoterJourneyGraph.tsx`):** Connected by animated Gradient-Light Bezier streams, frosted `layoutId` spotlight halos, and cross-dissolving detail lenses (both Dark Vivid Cinema & Light Mode).
 
 | View | Capture |
 | --- | --- |
+| Global 3D Earth (`/` — Refractive Glass HUD & Controls) | [`glass-01-home.png`](docs/screenshots/glass-01-home.png) |
+| India — 3D Spatial Glass Bento Hero, Holo-Glass Map & Pill Dock (Dark) | [`glass-02-india-hero.png`](docs/screenshots/glass-02-india-hero.png) |
+| Japan — Crimson *Hinomaru* Spatial Glass Hero & Mount Fuji Lens | [`glass-03-japan-hero.png`](docs/screenshots/glass-03-japan-hero.png) |
+| Kazakhstan — Steppe-Cyan Glass Hero & 145-Seat Kurultai | [`glass-04-kazakhstan-hero.png`](docs/screenshots/glass-04-kazakhstan-hero.png) |
+| UAE — Emerald-Crimson Glass Hero & Sheikh Zayed Grand Mosque Lens | [`glass-05-uae-hero.png`](docs/screenshots/glass-05-uae-hero.png) |
+| India Chapter III — Fluid-Glass Conduit & Morphing Evolution Rail | [`glass-06-india-chapters.png`](docs/screenshots/glass-06-india-chapters.png) |
+| Knowledge Hub (`/knowledge`) — Rounded Glass 48-Flag FLIP Cluster | [`glass-07-knowledge.png`](docs/screenshots/glass-07-knowledge.png) |
+| India — Frosted Light Mode (`data-theme="light"`, `0px` Overflow) | [`glass-08-india-light.png`](docs/screenshots/glass-08-india-light.png) |
+| Mobile (`390×844`) — India Spatial Glass Hero (`0px` Overflow) | [`glass-09-mobile-india.png`](docs/screenshots/glass-09-mobile-india.png) |
+| India — Uncovered Royal Bengal Tiger Cinema Portal | [`physics-01-india-tiger-uncovered-portal.png`](docs/screenshots/physics-01-india-tiger-uncovered-portal.png) |
+| Japan — Uncovered Mount Fuji & Sakura Portal (`1920×938`) | [`physics-02-japan-fuji-sakura-portal.png`](docs/screenshots/physics-02-japan-fuji-sakura-portal.png) |
+| Uzbekistan — Uncovered Registan of Samarkand Portal | [`physics-03-uzbekistan-registan-portal.png`](docs/screenshots/physics-03-uzbekistan-registan-portal.png) |
+| Chapter I — 4-State `ConstitutionalPulseBoard` & Comparison Meters | [`physics-04-pulse-board-4-states.png`](docs/screenshots/physics-04-pulse-board-4-states.png) |
+| Chapter III — Flowing Liquid-Light Conduit & 3D `Past → Present` Rail | [`physics-05-liquid-conduit-and-timeline.png`](docs/screenshots/physics-05-liquid-conduit-and-timeline.png) |
+| Global 3D Earth (`144` Verified Media) & Dual-Row Specialty Ribbon | [`physics-06-global-vapor-globe-and-specialty-ribbon.png`](docs/screenshots/physics-06-global-vapor-globe-and-specialty-ribbon.png) |
 | India — Royal Bengal Tiger Dual-Wing Theatrical Curtain | [`01-india-bengal-tiger-curtain-stage.png`](docs/screenshots/01-india-bengal-tiger-curtain-stage.png) |
 | India — Vivid Indigo/Saffron Country Arena Revealed (Uncovered Sansad Bhavan) | [`02-india-vivid-country-arena-revealed.png`](docs/screenshots/02-india-vivid-country-arena-revealed.png) |
 | Japan — Red-crowned Crane Curtain & Crimson Seam | [`03-japan-crane-curtain-and-crimson-arena.png`](docs/screenshots/03-japan-crane-curtain-and-crimson-arena.png) |
@@ -69,7 +98,7 @@ Built with a **"dramatic at the entrance, calm & quiet where people read"** visu
 # Verify 48-country dataset, integer seats, data_as_of persistence, clean captions & WCAG AA
 python -m pytest scripts/test_asia_dataset.py -v
 
-# Frontend typecheck, hardened Vitest suite (16/16), and code-split build (0 >500 KB warnings)
+# Frontend typecheck, hardened Vitest suite (18/18), and code-split build (0 >500 KB warnings)
 cd frontend
 npx tsc --noEmit
 npm test

@@ -347,3 +347,10 @@ def test_step_1_5_statutory_and_flag_corrections(countries: list[dict]) -> None:
         assert w.get("photographer_or_author"), f"{c['iso2']}: missing wildlife photographer_or_author"
         assert w.get("license"), f"{c['iso2']}: missing wildlife license"
         assert w.get("http_status") == 200, f"{c['iso2']}: wildlife http_status != 200"
+
+    # 48/48 countries include curated national specialty icon / wonder
+    for c in countries:
+        sp = c.get("specialty")
+        assert isinstance(sp, dict), f"{c['iso2']}: missing specialty"
+        assert (sp.get("photo_url") or "").startswith("https://") and "wikimedia.org" in sp["photo_url"]
+        assert sp.get("title") and sp.get("category") and sp.get("author") and sp.get("license")

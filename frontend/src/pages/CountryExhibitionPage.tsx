@@ -19,10 +19,11 @@ import { ProportionalSeatBars } from '../components/ProportionalSeatBars'
 import { FormationFlowSVG } from '../components/FormationFlowSVG'
 import { ConstitutionalDrawer } from '../components/ConstitutionalDrawer'
 import { ConstitutionalProfileInstrument } from '../components/ConstitutionalProfileInstrument'
+import { ConstitutionalPulseBoard } from '../components/ConstitutionalPulseBoard'
 import { KazakhstanMergerShowpiece } from '../components/KazakhstanMergerShowpiece'
 import { CountryTheaterCurtain } from '../components/CountryTheaterCurtain'
 import { PastToPresentTimeline } from '../components/PastToPresentTimeline'
-import { VividCountryBackdrop } from '../components/VividCountryBackdrop'
+import { AtmosphericVaporCanvas } from '../components/physics/AtmosphericVaporCanvas'
 import { SourcesList } from '../components/SourcesList'
 import { useMotion } from '../context/MotionContext'
 import { CountryRulesSection } from './CountryRulesSection'
@@ -200,8 +201,8 @@ export function CountryExhibitionPage() {
         exit={reduced ? undefined : { opacity: 0.7 }}
         transition={{ duration: reduced ? 0 : 0.24, ease: [0.22, 1, 0.36, 1] }}
       >
-        {/* FULL-PAGE 60 FPS VIVID COUNTRY AMBIENT MOTION CANVAS */}
-        <VividCountryBackdrop primaryColor={identity.glow} secondaryColor={identity.secondary} />
+        {/* FULL-PAGE 60 FPS GASEOUS ATMOSPHERIC VAPOR MOTION CANVAS */}
+        <AtmosphericVaporCanvas primaryColor={identity.glow} secondaryColor={identity.secondary} className="vivid-ambient-canvas" />
 
         {/* DUAL-WING NATIONAL ANIMAL THEATRICAL CURTAIN OPENING */}
         <CountryTheaterCurtain
@@ -223,8 +224,8 @@ export function CountryExhibitionPage() {
           }}
         />
 
-        {/* STICKY CHAPTER BAR + SCROLL-LINKED VIVID PROGRESS RIBBON */}
-        <div className="sticky-chapter-bar" role="navigation" aria-label={`${country.name} exhibition chapters`}>
+        {/* FLOATING CENTERED FROSTED-GLASS PILL DOCK */}
+        <div className="sticky-chapter-bar floating-glass-dock-wrap" role="navigation" aria-label={`${country.name} exhibition chapters`}>
           {!reduced && (
             <motion.div
               className="vivid-scroll-progress"
@@ -232,15 +233,8 @@ export function CountryExhibitionPage() {
               aria-hidden="true"
             />
           )}
-          {identity.tricolor && (
-            <div style={{ display: 'flex', height: 3, width: '100%' }} aria-hidden="true">
-              <span style={{ flex: 1, background: identity.tricolor[0] }} />
-              <span style={{ flex: 1, background: identity.tricolor[1] }} />
-              <span style={{ flex: 1, background: identity.tricolor[2] }} />
-            </div>
-          )}
-          <div className="sticky-chapter-inner">
-            <div className="subnav-tabs">
+          <div className="floating-glass-dock">
+            <div className="floating-dock-tabs">
               {CHAPTERS.map((ch) => {
                 const Icon = ch.icon
                 const isActive = activeChapter === ch.id
@@ -253,23 +247,28 @@ export function CountryExhibitionPage() {
                     }}
                     onClick={() => jumpToChapter(ch.id)}
                     aria-current={isActive ? 'location' : undefined}
-                    className={`subnav-tab chapter-btn ${isActive ? 'active' : ''}`}
+                    className={`dock-chapter-btn chapter-btn ${isActive ? 'active' : ''}`}
                   >
-                    <Icon size={14} aria-hidden="true" />
-                    <span>{ch.label}</span>
                     {isActive && (
                       <motion.span
-                        layoutId="sticky-chapter-underline"
-                        className="subnav-underline"
-                        style={{ background: 'var(--country-primary)' }}
-                        transition={{ type: 'spring', stiffness: 420, damping: 34 }}
+                        layoutId="floating-dock-pill"
+                        className="dock-active-pill"
+                        style={{
+                          background: `color-mix(in srgb, ${identity.glow} 24%, rgba(255,255,255,0.12))`,
+                          borderColor: `color-mix(in srgb, ${identity.glow} 52%, transparent)`,
+                        }}
+                        transition={{ type: 'spring', stiffness: 420, damping: 32 }}
+                        aria-hidden="true"
                       />
                     )}
+                    <Icon size={14} aria-hidden="true" style={{ position: 'relative', zIndex: 1 }} />
+                    <span className="dock-label-full" style={{ position: 'relative', zIndex: 1 }}>{ch.label}</span>
+                    <span className="dock-label-short" style={{ position: 'relative', zIndex: 1 }}>{ch.short}</span>
                   </button>
                 )
               })}
             </div>
-            <Link to="/knowledge" style={{ fontSize: '0.78rem', color: 'var(--country-primary)', fontWeight: 600 }}>
+            <Link to="/knowledge" className="dock-compare-link">
               Compare →
             </Link>
           </div>
@@ -321,7 +320,9 @@ export function CountryExhibitionPage() {
               </section>
             </div>
 
-            <ConstitutionalProfileInstrument country={country} />
+            <ConstitutionalPulseBoard country={country} />
+
+          <ConstitutionalProfileInstrument country={country} />
           </section>
 
           {/* CHAPTER 2: DIVISIONS & PARLIAMENT */}
@@ -348,11 +349,7 @@ export function CountryExhibitionPage() {
                 <div
                   role="tablist"
                   aria-label="Select legislative chamber"
-                  style={{
-                    display: 'inline-flex',
-                    border: '1px solid var(--border-strong)',
-                    background: 'transparent',
-                  }}
+                  className="glass-chamber-switcher"
                 >
                   {chambers.map((ch, idx) => {
                     const isAct = chamberIdx === idx
@@ -366,22 +363,20 @@ export function CountryExhibitionPage() {
                           if (e.button === 1) e.preventDefault()
                         }}
                         onClick={() => setChamberIdx(idx)}
-                        style={{
-                          position: 'relative',
-                          border: 'none',
-                          borderRight: idx === 0 ? '1px solid var(--border-strong)' : 'none',
-                          background: isAct ? 'var(--country-primary)' : 'transparent',
-                          color: isAct ? 'var(--country-on-primary)' : 'var(--text-muted)',
-                          padding: '8px 16px',
-                          borderRadius: 0,
-                          fontSize: '0.78rem',
-                          fontWeight: 600,
-                          letterSpacing: '0.04em',
-                          cursor: 'pointer',
-                          transition: 'background-color 0.2s, color 0.2s',
-                        }}
+                        className={`glass-chamber-tab ${isAct ? 'is-active' : ''}`}
                       >
-                        {idx === 0 ? 'Lower Chamber' : 'Upper Chamber'}
+                        {isAct && (
+                          <motion.span
+                            layoutId={`chamber-morph-pill-${country.iso2}`}
+                            className="glass-chamber-pill"
+                            style={{ background: identity.vividGradient }}
+                            transition={{ type: 'spring', stiffness: 400, damping: 32 }}
+                            aria-hidden="true"
+                          />
+                        )}
+                        <span style={{ position: 'relative', zIndex: 1 }}>
+                          {idx === 0 ? 'Lower Chamber' : 'Upper Chamber'}
+                        </span>
                       </button>
                     )
                   })}

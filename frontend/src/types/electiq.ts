@@ -74,6 +74,19 @@ export interface WildlifeAsset extends ImageAsset {
   scientific_name: string
 }
 
+export interface SpecialtyAsset {
+  title: string
+  category: string
+  subtitle: string
+  photo_url: string
+  commons_page_url: string
+  author: string
+  license: string
+  width: number
+  height: number
+  http_status: number
+}
+
 export interface CountryRecord {
   iso2: string
   iso3: string
@@ -122,6 +135,7 @@ export interface CountryRecord {
     landmark: ImageAsset
     wildlife?: WildlifeAsset
   }
+  specialty?: SpecialtyAsset
   theme: CountryTheme
   sources: SourceCitation[]
   data_notes: string[]

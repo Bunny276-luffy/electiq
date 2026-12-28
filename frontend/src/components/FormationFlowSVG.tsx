@@ -12,9 +12,9 @@ interface FormationFlowSVGProps {
 const ROMANS = ['I', 'II', 'III', 'IV'] as const
 
 /**
- * Architectural horizontal/stepped schematic for Chapter III (How It Formed).
- * Sharp numbered editorial tabs (I · II · III · IV), crisp orthogonal hairline connectors
- * with a subtle traveling ink-dot indicator, and clean serif/sans-serif typographic columns below.
+ * Glowing Fluid-Glass Node Capsules connected by animated Gradient-Light Bezier Streams
+ * (replaces boxy sharp orthogonal diagrams!). Clicking or hovering morphs a frosted-glass
+ * spotlight halo onto the active node and cross-dissolves the detail lens below.
  */
 export function FormationFlowSVG({ country }: FormationFlowSVGProps) {
   const { reduced } = useMotion()
@@ -76,7 +76,7 @@ export function FormationFlowSVG({ country }: FormationFlowSVGProps) {
       detail: `${country.legislature.electoral_system_type} · ${country.legislature.voting_method}`,
       foot: `${country.legislature.structure} · ${formatPrimarySeats(country)}`,
       metaLabel: 'Structure',
-      metaValue: `${country.legislature.structure} (${formatPrimarySeats(country)})`,
+      metaValue: `${country.legislature.structure} — ${formatPrimarySeats(country)}`,
     },
   ]
 
@@ -93,54 +93,43 @@ export function FormationFlowSVG({ country }: FormationFlowSVGProps) {
     setUserPaused(true)
   }
 
-  // Orthogonal stepped station coordinates matching the 4 equal editorial columns (12.5%, 37.5%, 62.5%, 87.5%)
-  const stations = [
-    { x: 115, y: 58 },
-    { x: 345, y: 40 },
-    { x: 575, y: 26 },
-    { x: 805, y: 40 },
-  ]
-  const mainRailPath =
-    `M ${stations[0].x} ${stations[0].y} ` +
-    `H 230 V ${stations[1].y} H ${stations[1].x} ` +
-    `H 460 V ${stations[2].y} H ${stations[2].x} ` +
-    `H 690 V ${stations[3].y} H ${stations[3].x}`
-  const returnRailPath = `M ${stations[3].x} ${stations[3].y + 12} V 84 H ${stations[0].x} V ${stations[0].y + 12}`
-
   const active = nodes[activeIdx]
+  const xs = [115, 345, 575, 805]
+  const curves = [
+    `M ${xs[0]} 30 C ${xs[0] + 85} 6, ${xs[1] - 85} 54, ${xs[1]} 30`,
+    `M ${xs[1]} 30 C ${xs[1] + 85} 54, ${xs[2] - 85} 6, ${xs[2]} 30`,
+    `M ${xs[2]} 30 C ${xs[2] + 85} 6, ${xs[3] - 85} 54, ${xs[3]} 30`,
+  ]
+  const fullCurve = `${curves[0]} C ${xs[1] + 85} 54, ${xs[2] - 85} 6, ${xs[2]} 30 C ${xs[2] + 85} 6, ${xs[3] - 85} 54, ${xs[3]} 30`
 
   return (
     <div
-      className="arch-schematic"
+      className="fluid-glass-stage"
       role="region"
-      aria-label={`Architectural appointment schematic for ${country.emb.name}`}
+      aria-label={`Fluid glass appointment conduit for ${country.emb.name}`}
     >
-      {/* Top schematic header */}
-      <div className="arch-schematic-head">
-        <span className="eyebrow-ink">Architectural Appointment Schematic · I – IV</span>
-        <div style={{ display: 'inline-flex', alignItems: 'center', gap: 12 }}>
-          <span style={{ fontSize: '0.75rem', color: 'var(--text-muted)' }}>
-            Select a numbered plate to inspect
-          </span>
-          {!reduced && (
-            <button
-              type="button"
-              className="arch-cycle-btn"
-              onClick={() => {
-                setAutoCycle((v) => !v)
-                setUserPaused(false)
-              }}
-              aria-label={autoCycle && !userPaused ? 'Pause stage cycle' : 'Auto-cycle stages'}
-            >
-              {autoCycle && !userPaused ? <Pause size={12} aria-hidden="true" /> : <Play size={12} aria-hidden="true" />}
-              <span>{autoCycle && !userPaused ? 'Cycling' : 'Cycle'}</span>
-            </button>
-          )}
-        </div>
+      <div className="fluid-stage-head">
+        <span className="eyebrow-ink" style={{ color: 'var(--country-glow)' }}>
+          Fluid-Glass Appointment Conduit · I – IV
+        </span>
+        {!reduced && (
+          <button
+            type="button"
+            className="glass-pill-btn"
+            onClick={() => {
+              setAutoCycle((v) => !v)
+              setUserPaused(false)
+            }}
+            aria-label={autoCycle && !userPaused ? 'Pause stage cycle' : 'Auto-cycle stages'}
+          >
+            {autoCycle && !userPaused ? <Pause size={12} aria-hidden="true" /> : <Play size={12} aria-hidden="true" />}
+            <span>{autoCycle && !userPaused ? 'Auto-Cycling' : 'Cycle Stages'}</span>
+          </button>
+        )}
       </div>
 
-      {/* Sharp numbered editorial tabs I · II · III · IV */}
-      <div className="arch-tabs" role="tablist" aria-label="Formation schematic stage tabs">
+      {/* Glowing Fluid-Glass Node Capsules */}
+      <div className="fluid-node-row" role="tablist" aria-label="Formation conduit stage tabs">
         {nodes.map((node, idx) => {
           const isActive = activeIdx === idx
           return (
@@ -150,145 +139,102 @@ export function FormationFlowSVG({ country }: FormationFlowSVGProps) {
               role="tab"
               aria-selected={isActive}
               aria-label={`${node.num} ${node.label}`}
-              onMouseDown={(e) => {
-                if (e.button === 1) e.preventDefault()
-              }}
               onClick={() => handleSelectNode(idx)}
-              className={`arch-tab ${isActive ? 'active' : ''}`}
+              onMouseEnter={() => {
+                if (!userPaused) setActiveIdx(idx)
+              }}
+              className={`fluid-node-capsule ${isActive ? 'is-active' : ''}`}
             >
-              <div className="arch-tab-num-row">
-                <span className="arch-tab-roman">{node.roman}</span>
-                <span className="arch-tab-code tabular-nums">{node.num}</span>
-              </div>
-              <div className="arch-tab-label">{node.label}</div>
-              <div className="arch-tab-sub">{node.sub}</div>
               {isActive && (
                 <motion.span
-                  layoutId={`formation-arch-rule-${country.iso2}`}
-                  className="arch-tab-active-rule"
-                  transition={{ type: 'spring', stiffness: 420, damping: 36 }}
+                  layoutId={`formation-fluid-halo-${country.iso2}`}
+                  className="fluid-node-halo"
+                  transition={{ type: 'spring', stiffness: 380, damping: 32 }}
+                  aria-hidden="true"
                 />
               )}
+              <span className="fluid-node-index">{node.roman}</span>
+              <div className="fluid-node-text">
+                <div className="fluid-node-title">{node.label}</div>
+                <div className="fluid-node-sub">{node.sub}</div>
+              </div>
             </button>
           )
         })}
       </div>
 
-      {/* Crisp orthogonal stepped hairline connectors + subtle traveling ink-dot indicator */}
-      <div className="arch-rail-wrap" aria-hidden="true">
-        <svg viewBox="0 0 920 108" className="arch-rail-svg">
-          {/* Vertical hairline drop ticks linking tabs to stepped stations */}
-          {stations.map((st, idx) => (
-            <line
-              key={`tick-${idx}`}
-              x1={st.x}
-              y1="0"
-              x2={st.x}
-              y2={st.y - 6}
-              stroke={idx === activeIdx ? 'var(--country-primary)' : 'var(--border-strong)'}
-              strokeWidth={idx === activeIdx ? 1.5 : 1}
-              strokeDasharray={idx === activeIdx ? undefined : '2 4'}
-            />
-          ))}
+      {/* Animated Gradient-Light Bezier Streams */}
+      <div className="fluid-bezier-wrap" aria-hidden="true">
+        <svg viewBox="0 0 920 60" className="arch-rail-svg">
+          <defs>
+            <linearGradient id={`liq-form-${country.iso2}`} x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stopColor="var(--country-primary)" />
+              <stop offset="50%" stopColor="var(--country-glow, #ffffff)" />
+              <stop offset="100%" stopColor="var(--country-secondary, var(--country-primary))" />
+            </linearGradient>
+          </defs>
 
-          {/* Base stepped orthogonal hairline */}
-          <path d={mainRailPath} fill="none" stroke="var(--border-strong)" strokeWidth="1.25" />
-
-          {/* Active progressed hairline up to selected station */}
-          <motion.path
-            d={mainRailPath}
-            fill="none"
-            stroke="var(--country-primary)"
-            strokeWidth="1.75"
-            initial={false}
-            animate={{ pathLength: (activeIdx + 0.04) / 3.04 }}
-            transition={{ duration: reduced ? 0 : 0.45, ease: [0.22, 1, 0.36, 1] }}
-          />
-
-          {/* Subtle orthogonal return feedback rail */}
-          <path d={returnRailPath} fill="none" stroke="var(--border)" strokeWidth="1" strokeDasharray="3 5" />
-          <text x="460" y="99" textAnchor="middle" fontSize="12" letterSpacing="0.9" fill="var(--text-muted)">
-            Constitutional Review &amp; Statutory Accountability Loop
-          </text>
-
-          {/* Subtle traveling ink-dot indicator (disabled when Motion: Reduced) */}
+          <path d={fullCurve} fill="none" stroke="rgba(148,163,184,0.28)" strokeWidth="2.2" strokeLinecap="round" />
           {!reduced && (
-            <g className="signal-pulse-packet">
-              <circle r="5.5" fill="none" stroke="var(--country-primary)" strokeWidth="1" strokeOpacity="0.45">
-                <animateMotion dur="5.6s" repeatCount="indefinite" path={mainRailPath} />
-              </circle>
-              <circle r="2.75" fill="var(--text)">
-                <animateMotion dur="5.6s" repeatCount="indefinite" path={mainRailPath} />
-              </circle>
-            </g>
+            <path
+              d={fullCurve}
+              fill="none"
+              stroke={`url(#liq-form-${country.iso2})`}
+              strokeWidth="3.2"
+              strokeLinecap="round"
+              strokeDasharray="68 112"
+              className="liquid-light-stream"
+            />
+          )}
+          {!reduced && (
+            <path
+              d={fullCurve}
+              fill="none"
+              stroke={`url(#liq-form-${country.iso2})`}
+              strokeWidth="1.6"
+              strokeLinecap="round"
+              strokeDasharray="40 140"
+              opacity="0.65"
+              className="liquid-light-stream is-reverse"
+            />
           )}
 
-          {/* Crisp square architectural station markers */}
-          {stations.map((st, idx) => {
-            const isActive = idx === activeIdx
-            const isPast = idx < activeIdx
-            return (
-              <g key={`st-${idx}`} transform={`translate(${st.x}, ${st.y})`}>
-                {isActive && (
-                  <rect
-                    x="-8"
-                    y="-8"
-                    width="16"
-                    height="16"
-                    fill="none"
-                    stroke="var(--country-primary)"
-                    strokeWidth="1"
-                    strokeOpacity="0.5"
-                  />
-                )}
-                <rect
-                  x="-4"
-                  y="-4"
-                  width="8"
-                  height="8"
-                  fill={isActive ? 'var(--country-primary)' : isPast ? 'var(--text)' : 'var(--bg)'}
-                  stroke={isActive ? 'var(--country-primary)' : 'var(--border-strong)'}
-                  strokeWidth="1.25"
-                />
-              </g>
-            )
-          })}
+          {xs.map((x, idx) => (
+            <circle
+              key={`fb-${idx}`}
+              cx={x}
+              cy={30}
+              r={idx === activeIdx ? 7 : 4.5}
+              fill={idx === activeIdx ? 'var(--country-glow, #ffffff)' : 'var(--bg-elevated)'}
+              stroke="var(--country-primary)"
+              strokeWidth="2"
+            />
+          ))}
         </svg>
       </div>
 
-      {/* Clean serif/sans-serif typographic columns below */}
+      {/* Frosted Detail Lens */}
       <AnimatePresence mode="wait">
         <motion.div
-          key={`${country.iso2}-arch-${activeIdx}`}
-          initial={reduced ? undefined : { opacity: 0, y: 6 }}
-          animate={{ opacity: 1, y: 0 }}
-          exit={reduced ? undefined : { opacity: 0, y: -4 }}
-          transition={{ duration: reduced ? 0 : 0.18, ease: [0.22, 1, 0.36, 1] }}
-          className="arch-columns"
+          key={`${country.iso2}-fluid-lens-${activeIdx}`}
+          initial={reduced ? undefined : { opacity: 0, y: 8, scale: 0.99 }}
+          animate={{ opacity: 1, y: 0, scale: 1 }}
+          exit={reduced ? undefined : { opacity: 0, y: -6 }}
+          transition={{ duration: reduced ? 0 : 0.22 }}
+          className="fluid-detail-lens"
         >
-          <div className="arch-col arch-col-index">
-            <div className="eyebrow-ink">Plate {active.roman} of IV</div>
-            <h3 className="arch-col-title">{active.label}</h3>
-            <div className="arch-col-tag">{active.sub}</div>
+          <div className="fluid-lens-col">
+            <span className="eyebrow-ink" style={{ color: 'var(--country-glow)' }}>
+              Stage {active.roman} · {active.sub}
+            </span>
+            <h3 className="fluid-lens-title">{active.label}</h3>
+            <p className="fluid-lens-body">{active.detail}</p>
           </div>
 
-          <div className="arch-col arch-col-prose">
-            <div className="eyebrow-ink">Institutional Record</div>
-            <p className="arch-prose-body">{active.detail}</p>
-          </div>
-
-          <div className="arch-col arch-col-meta">
+          <div className="fluid-lens-meta">
             <div className="eyebrow-ink">{active.metaLabel}</div>
-            <div className="arch-meta-value">{active.metaValue}</div>
-            <div className="arch-meta-foot">{active.foot}</div>
-            <div className="arch-step-ticks" aria-hidden="true">
-              {nodes.map((n, i) => (
-                <span
-                  key={n.num}
-                  className={i === activeIdx ? 'is-active' : i < activeIdx ? 'is-done' : undefined}
-                />
-              ))}
-            </div>
+            <div className="fluid-lens-stat">{active.metaValue}</div>
+            <div className="fluid-lens-foot">{active.foot}</div>
           </div>
         </motion.div>
       </AnimatePresence>

@@ -3,20 +3,21 @@ import { AnimatePresence, motion } from 'framer-motion'
 import { X } from 'lucide-react'
 import { getCountryIdentity } from '../data/countryIdentity'
 import { useMotion } from '../context/MotionContext'
+import { AtmosphericVaporCanvas } from './physics/AtmosphericVaporCanvas'
 import type { CountryRecord } from '../types/electiq'
 
 interface CountryTheaterCurtainProps {
   country: CountryRecord
   open: boolean
-  /** Optional stage override for testing/screenshot capture: 'hold' | 'parting' | 'done' */
   forcedPhase?: 'hold' | 'parting'
   onComplete: () => void
 }
 
 /**
- * Full-Screen Dual-Wing National Animal Theatrical Curtain Opening.
- * Splits cleanly into left and right 3D perspective wings with a glowing
- * country-colored light seam to unveil the vivid Country Arena underneath.
+ * Uncovered Full-Bleed National Specialty Cinema Portal.
+ * Keeps the center 80% of the photograph 100% open & unobstructed with a compact
+ * lower-left cinema letterbox title strip, drifting Gaseous mist plumes, and a
+ * smooth radial iris depth push-through unveil (zero stiff flat sliding doors!).
  */
 export function CountryTheaterCurtain({
   country,
@@ -27,10 +28,14 @@ export function CountryTheaterCurtain({
   const { reduced } = useMotion()
   const [phase, setPhase] = useState<'hold' | 'parting'>(forcedPhase ?? 'hold')
   const identity = getCountryIdentity(country)
+  const spec = country.specialty
   const wildlife = country.images.wildlife
-  const heroImg = wildlife?.url ?? country.images.landmark.url
-  const animalLabel = wildlife?.animal_name ?? `${country.name} Civic Heritage`
-  const sciLabel = wildlife?.scientific_name ?? country.official_name
+  const heroImg = spec?.photo_url ?? wildlife?.url ?? country.images.landmark.url
+  const titleLabel = spec?.title ?? wildlife?.animal_name ?? country.name
+  const subLabel = spec?.subtitle ?? (wildlife ? wildlife.scientific_name : country.official_name)
+  const categoryLabel = spec?.category ?? (wildlife ? 'National Fauna' : 'Civic Heritage')
+  const creditAuthor = spec?.author ?? wildlife?.photographer_or_author ?? country.images.landmark.photographer_or_author
+  const creditLicense = spec?.license ?? wildlife?.license ?? country.images.landmark.license
 
   useEffect(() => {
     if (!open) return
@@ -43,10 +48,10 @@ export function CountryTheaterCurtain({
       return
     }
     setPhase('hold')
-    const tPart = window.setTimeout(() => setPhase('parting'), 950)
-    const tDone = window.setTimeout(() => onComplete(), 1950)
+    const tPortal = window.setTimeout(() => setPhase('parting'), 1250)
+    const tDone = window.setTimeout(() => onComplete(), 2200)
     return () => {
-      window.clearTimeout(tPart)
+      window.clearTimeout(tPortal)
       window.clearTimeout(tDone)
     }
   }, [open, country.iso2, reduced, forcedPhase, onComplete])
@@ -56,112 +61,106 @@ export function CountryTheaterCurtain({
   return (
     <AnimatePresence>
       {open && !reduced && (
-        <div
-          className="theater-curtain-root"
+        <motion.div
+          className="cinema-portal-root"
           role="dialog"
           aria-modal="true"
-          aria-label={`${country.name} national animal theatrical curtain — ${animalLabel}`}
+          aria-label={`${country.name} national specialty cinema portal — ${titleLabel}`}
           data-curtain-phase={phase}
           data-country={country.iso2}
+          onClick={() => {
+            if (!forcedPhase) onComplete()
+          }}
+          initial={{ opacity: 0.92 }}
+          animate={{
+            opacity: isParting ? 0 : 1,
+            clipPath: isParting ? 'circle(0% at 50% 50%)' : 'circle(150% at 50% 50%)',
+          }}
+          exit={{ opacity: 0 }}
+          transition={{ duration: isParting ? 0.92 : 0.45, ease: [0.72, 0, 0.22, 1] }}
         >
-          {/* Left Theatrical Wing */}
-          <motion.div
-            className="theater-wing theater-wing-left"
-            initial={{ x: '0%' }}
-            animate={{ x: isParting ? '-102%' : '0%' }}
-            exit={{ x: '-105%', opacity: 0 }}
-            transition={{ duration: 0.92, ease: [0.76, 0, 0.24, 1] }}
-          >
-            <img
-              src={heroImg}
-              alt=""
-              className="theater-wing-img"
-              loading="eager"
-              decoding="sync"
-            />
-            <div
-              className="theater-wing-tint"
-              style={{
-                background: `linear-gradient(125deg, rgba(6,10,20,0.68) 0%, color-mix(in srgb, ${identity.glow} 22%, rgba(6,10,20,0.42)) 100%)`,
-              }}
-            />
-          </motion.div>
-
-          {/* Right Theatrical Wing */}
-          <motion.div
-            className="theater-wing theater-wing-right"
-            initial={{ x: '0%' }}
-            animate={{ x: isParting ? '102%' : '0%' }}
-            exit={{ x: '105%', opacity: 0 }}
-            transition={{ duration: 0.92, ease: [0.76, 0, 0.24, 1] }}
-          >
-            <img
-              src={heroImg}
-              alt=""
-              className="theater-wing-img"
-              loading="eager"
-              decoding="sync"
-            />
-            <div
-              className="theater-wing-tint"
-              style={{
-                background: `linear-gradient(235deg, rgba(6,10,20,0.68) 0%, color-mix(in srgb, ${identity.secondary} 22%, rgba(6,10,20,0.42)) 100%)`,
-              }}
-            />
-          </motion.div>
-
-          {/* Glowing Country-Colored Center Seam Beam */}
-          <motion.div
-            className="theater-center-seam"
-            style={{
-              background: identity.vividGradient,
-              boxShadow: `0 0 36px ${identity.glow}, 0 0 80px ${identity.secondary}`,
-            }}
-            initial={{ scaleY: 0, opacity: 1 }}
-            animate={{ scaleY: 1, opacity: isParting ? 0 : 1 }}
-            transition={{ duration: isParting ? 0.5 : 0.45 }}
-            aria-hidden="true"
+          {/* Full-bleed UNCOVERED specialty scene with gentle Z-depth push-in */}
+          <motion.img
+            src={heroImg}
+            alt={titleLabel}
+            className="cinema-portal-img"
+            loading="eager"
+            decoding="sync"
+            initial={{ scale: 1.0 }}
+            animate={{ scale: isParting ? 1.28 : 1.07 }}
+            transition={{ duration: isParting ? 0.9 : 1.3, ease: [0.22, 1, 0.36, 1] }}
           />
 
-          {/* Center Theatrical Placard (Flag + Native Script + Animal Name) */}
+          {/* Subtle bottom-left edge scrim ONLY so center 80% stays 100% crisp & open */}
+          <div
+            className="cinema-portal-scrim"
+            aria-hidden="true"
+            style={{
+              background: `linear-gradient(12deg, rgba(6,10,20,0.82) 0%, rgba(6,10,20,0.22) 34%, transparent 62%)`,
+            }}
+          />
+
+          {/* Gaseous drifting mist plumes across perimeter */}
+          <AtmosphericVaporCanvas
+            primaryColor={identity.glow}
+            secondaryColor={identity.secondary}
+            className="cinema-portal-vapor"
+          />
+
+          {/* Expanding country-colored iris ring on portal transition */}
           <motion.div
-            className="theater-placard"
-            initial={{ opacity: 0, scale: 0.94, y: 12 }}
-            animate={{ opacity: isParting ? 0 : 1, scale: isParting ? 1.06 : 1, y: 0 }}
-            exit={{ opacity: 0 }}
-            transition={{ duration: isParting ? 0.35 : 0.5, ease: [0.22, 1, 0.36, 1] }}
+            className="cinema-portal-ring"
+            aria-hidden="true"
+            style={{ borderColor: identity.glow }}
+            initial={{ scale: 0.88, opacity: 0 }}
+            animate={{ scale: isParting ? 1.35 : 1.02, opacity: isParting ? 0.9 : 0.28 }}
+            transition={{ duration: 0.85 }}
+          />
+
+          {/* Compact LOWER-LEFT Cinema Letterbox Title Strip (Center 80% completely clear!) */}
+          <motion.div
+            className="cinema-letterbox-bar"
+            initial={{ opacity: 0, y: 18 }}
+            animate={{ opacity: isParting ? 0 : 1, y: isParting ? 12 : 0 }}
+            transition={{ duration: 0.48, ease: [0.22, 1, 0.36, 1] }}
+            onClick={(e) => e.stopPropagation()}
           >
             <img
               src={country.images.flag.url}
               alt={`Flag of ${country.name}`}
-              className="theater-flag"
+              className="cinema-lb-flag"
               loading="eager"
             />
-            <div className="theater-kicker" style={{ color: identity.glow }}>
-              {animalLabel.toUpperCase()} · <em>{sciLabel}</em>
-            </div>
-            <h2 className="theater-title">{country.name}</h2>
-            <div className="theater-native" style={{ color: identity.glow }}>
-              {country.native_name}
-            </div>
-            {wildlife && (
-              <div className="theater-credit">
-                Photo: {wildlife.photographer_or_author} · {wildlife.license} · Wikimedia Commons
+            <div className="cinema-lb-text">
+              <div className="cinema-lb-kicker" style={{ color: identity.glow }}>
+                {categoryLabel.toUpperCase()} · {titleLabel.toUpperCase()}
               </div>
-            )}
+              <div className="cinema-lb-title-row">
+                <h2 className="cinema-lb-title">{country.name}</h2>
+                <span className="cinema-lb-native" style={{ color: identity.glow }}>
+                  {country.native_name}
+                </span>
+              </div>
+              <div className="cinema-lb-sub">
+                {subLabel} · Photo: {creditAuthor} ({creditLicense})
+              </div>
+            </div>
           </motion.div>
 
-          {/* Skip Curtain Control */}
+          {/* Compact Skip button top-right */}
           <button
             type="button"
             className="theater-skip-btn"
-            onClick={onComplete}
-            aria-label={`Skip ${country.name} opening curtain`}
+            onClick={(e) => {
+              e.stopPropagation()
+              onComplete()
+            }}
+            aria-label={`Skip ${country.name} opening portal`}
           >
             <X size={13} aria-hidden="true" />
             <span>Skip Opening</span>
           </button>
-        </div>
+        </motion.div>
       )}
     </AnimatePresence>
   )

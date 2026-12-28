@@ -4194,10 +4194,14 @@ img {
 }
 
 .country-exhibition-shell > .editorial-body,
-.country-exhibition-shell > .sticky-chapter-bar,
 .country-exhibition-shell > .overture-hero {
   position: relative;
   z-index: 1;
+}
+
+.country-exhibition-shell > .sticky-chapter-bar {
+  position: sticky;
+  z-index: 45;
 }
 
 /* 3. Deep Country-Drenched Dark Cinema Atmosphere */
@@ -4431,5 +4435,1587 @@ img {
   .ptp-card {
     border-right: none;
     border-bottom: 1px solid var(--border);
+  }
+}
+
+/* ============================================================================
+   LIQUID-GRADIENT COMPARISON METERS, PHOTO DISPLACEMENT RIPPLE & LIGHT STREAMS
+   ============================================================================ */
+
+/* 1. Animated Liquid-Gradient Comparison Meters */
+.liquid-meter-track {
+  position: relative;
+  height: 8px;
+  background: var(--border);
+  overflow: visible;
+}
+
+.liquid-meter-fill {
+  height: 100%;
+  background-size: 200% 100%;
+}
+
+@keyframes liquid-meter-shimmer {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 200% 50%; }
+}
+
+.liquid-meter-fill.is-flowing {
+  animation: liquid-meter-shimmer 4.5s linear infinite;
+}
+
+[data-motion='reduced'] .liquid-meter-fill.is-flowing {
+  animation: none;
+}
+
+/* 2. SVG Liquid-Displacement Hover Ripple on Photography Frames */
+.liquid-ripple-ring {
+  position: absolute;
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  transform: translate(-50%, -50%) scale(0.2);
+  border: 1.5px solid rgba(255, 255, 255, 0.72);
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.16) 0%, transparent 65%);
+  pointer-events: none;
+  animation: photo-ripple-expand 1.15s ease-out infinite;
+}
+
+@keyframes photo-ripple-expand {
+  0% {
+    transform: translate(-50%, -50%) scale(0.18);
+    opacity: 0.78;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(1.7);
+    opacity: 0;
+  }
+}
+
+/* 3. Continuous Flowing Liquid-Light Streams in Chapter III & IV Conduits */
+@keyframes liquid-stream-dash {
+  from { stroke-dashoffset: 348; }
+  to { stroke-dashoffset: 0; }
+}
+
+.liquid-light-stream {
+  animation: liquid-stream-dash 2.8s linear infinite;
+  pointer-events: none;
+}
+
+.liquid-light-stream.is-reverse {
+  animation: liquid-stream-dash 4.4s linear infinite reverse;
+}
+
+[data-motion='reduced'] .liquid-light-stream {
+  animation: none;
+  display: none;
+}
+
+/* ============================================================================
+   UNCOVERED DEPTH-PORTAL CURTAIN & 4-STATE PHYSICAL MOTION ENGINE
+   (Gas · Liquid · Semi-Liquid Metaball · Solid Tectonic Slabs)
+   ============================================================================ */
+
+/* 1. Uncovered Center-80% Cinema Portal & Lower-Left Letterbox Bar */
+.cinema-portal-root {
+  position: fixed;
+  inset: 0;
+  z-index: 230;
+  overflow: hidden;
+  background: #050912;
+  cursor: pointer;
+}
+
+.cinema-portal-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  will-change: transform;
+}
+
+.cinema-portal-scrim {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.cinema-portal-vapor {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.cinema-portal-ring {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: min(82vmin, 720px);
+  height: min(82vmin, 720px);
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  border: 1.5px solid;
+  z-index: 4;
+  pointer-events: none;
+}
+
+.cinema-letterbox-bar {
+  position: absolute;
+  left: 28px;
+  bottom: 28px;
+  z-index: 6;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  max-width: min(640px, calc(100vw - 56px));
+  padding: 14px 20px;
+  background: rgba(6, 10, 20, 0.72);
+  backdrop-filter: blur(14px);
+  border-left: 3px solid var(--country-glow, #c9a45c);
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+  border-right: 1px solid rgba(255, 255, 255, 0.16);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+  cursor: default;
+}
+
+.cinema-lb-flag {
+  width: 50px;
+  min-width: 50px;
+  height: 34px;
+  object-fit: cover;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.cinema-lb-kicker {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.cinema-lb-title-row {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 2px;
+}
+
+.cinema-lb-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.9rem, 3.6vw, 2.8rem);
+  font-weight: 500;
+  line-height: 1;
+  color: #ffffff;
+}
+
+.cinema-lb-native {
+  font-family: var(--font-serif);
+  font-size: clamp(1.15rem, 2vw, 1.5rem);
+  font-style: italic;
+}
+
+.cinema-lb-sub {
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.76);
+  margin-top: 4px;
+}
+
+@media (max-width: 640px) {
+  .cinema-letterbox-bar {
+    left: 14px;
+    right: 14px;
+    bottom: 16px;
+    max-width: none;
+    padding: 12px 14px;
+    gap: 12px;
+  }
+}
+
+/* 2. GAS — Atmospheric Vapor Canvas */
+.physics-vapor-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* 3. Constitutional Pulse Board (4-State Physical Infographic Grid) */
+.pulse-board {
+  margin-top: 30px;
+  padding: 26px 0 18px;
+  border-top: 2px solid var(--country-primary);
+  border-bottom: 1px solid var(--border);
+}
+
+.pulse-board-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.pulse-board-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+  border-top: 1px solid var(--border);
+}
+
+.pulse-module {
+  padding: 20px 20px 18px;
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.pulse-module:first-child {
+  padding-left: 0;
+}
+
+.pulse-module:last-child {
+  padding-right: 0;
+  border-right: none;
+}
+
+.pulse-module-tag {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+@media (max-width: 1080px) {
+  .pulse-board-grid {
+    grid-template-columns: 1fr;
+  }
+  .pulse-module {
+    padding: 18px 0 !important;
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+  .pulse-module:last-child {
+    border-bottom: none;
+  }
+}
+
+/* 4. LIQUID — Dual-Sine Wave Gauge Tanks */
+.pulse-tanks-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.liquid-wave-tank {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.liquid-wave-frame {
+  position: relative;
+  height: 118px;
+  border: 1px solid var(--border-strong);
+  background: color-mix(in srgb, var(--bg-elevated) 70%, transparent);
+  overflow: hidden;
+}
+
+.liquid-wave-canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.liquid-wave-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  text-align: center;
+}
+
+.liquid-wave-val {
+  font-family: var(--font-serif);
+  font-size: 1.95rem;
+  font-weight: 600;
+  color: var(--text);
+  line-height: 1;
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.35);
+}
+
+.liquid-wave-sub {
+  font-size: 0.75rem;
+  color: var(--text);
+  opacity: 0.88;
+  margin-top: 4px;
+}
+
+.liquid-wave-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+/* 5. SEMI-LIQUID — Viscous Metaball Stage */
+.viscous-stage {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.viscous-svg {
+  width: 100%;
+  max-width: 280px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+.viscous-meta-caption {
+  text-align: center;
+  line-height: 1.4;
+}
+
+/* 6. SOLID — Weighted 3D Tectonic Slab Cards */
+.pulse-pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.tectonic-slab {
+  position: relative;
+  border: 1px solid var(--border-strong);
+  background: color-mix(in srgb, var(--bg-elevated) 86%, transparent);
+  overflow: hidden;
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, box-shadow 0.22s ease;
+}
+
+.tectonic-slab.is-tilted {
+  border-color: var(--country-primary);
+  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.28);
+}
+
+.tectonic-specular {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(
+    180px circle at var(--spec-x, 50%) var(--spec-y, 50%),
+    rgba(255, 255, 255, 0.14),
+    transparent 68%
+  );
+  transition: opacity 0.2s ease;
+}
+
+.tectonic-slab.is-tilted .tectonic-specular {
+  opacity: 1;
+}
+
+.tectonic-content {
+  position: relative;
+  z-index: 1;
+  padding: 12px 13px;
+}
+
+.pulse-pillar-val {
+  font-family: var(--font-serif);
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--text);
+  margin-top: 4px;
+  line-height: 1.15;
+}
+
+/* Interactive Shared-Layout Morphing Milestone Cards */
+.ptp-interactive {
+  cursor: pointer;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.ptp-interactive:hover {
+  background: color-mix(in srgb, var(--country-primary) 9%, var(--bg-elevated));
+}
+
+.ptp-interactive:focus-visible {
+  outline: 2px solid var(--country-glow, var(--country-primary));
+  outline-offset: -2px;
+}
+
+.ptp-card.is-expanded {
+  grid-column: 1 / -1;
+  border: 1px solid var(--country-primary);
+  border-top: 2px solid var(--country-glow, var(--country-primary));
+  background: color-mix(in srgb, var(--country-primary) 7%, var(--bg-elevated));
+  padding: 24px 24px 22px;
+}
+
+.ptp-expand-icon {
+  color: var(--country-glow, var(--country-primary));
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border: 1px solid var(--border-strong);
+  flex-shrink: 0;
+}
+
+.ptp-expanded-details {
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.ptp-facts-row {
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.ptp-facts-row dt {
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.ptp-facts-row dd {
+  margin: 4px 0 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.ptp-source-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--country-primary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  align-self: flex-start;
+}
+
+@media (max-width: 640px) {
+  .ptp-facts-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ============================================================================
+   UNIFIED REFRACTIVE GLASSMORPHISM + MULTI-HUE COLOR-MIX MESH + FLUID MORPH
+   Overrides sharp 2px newspaper rules with organic 999px pills & 20–24px glass
+   ============================================================================ */
+
+:root {
+  --glass-bg: rgba(255, 255, 255, 0.72);
+  --glass-bg-strong: rgba(255, 255, 255, 0.86);
+  --glass-border: rgba(15, 23, 42, 0.12);
+  --glass-specular: inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  --glass-shadow: 0 18px 46px -22px rgba(15, 23, 42, 0.22), 0 4px 14px -4px rgba(15, 23, 42, 0.08);
+  --glass-blur: blur(22px) saturate(145%);
+  --chapterbar-h: 72px;
+}
+
+[data-theme='dark'] {
+  --glass-bg: rgba(13, 21, 38, 0.56);
+  --glass-bg-strong: rgba(13, 21, 38, 0.78);
+  --glass-border: rgba(248, 250, 252, 0.16);
+  --glass-specular: inset 0 1px 0 rgba(255, 255, 255, 0.2);
+  --glass-shadow: 0 22px 54px -22px rgba(0, 0, 0, 0.68), 0 4px 16px -4px rgba(0, 0, 0, 0.35);
+}
+
+/* 1. Override earlier sharp 2px newspaper geometry across the entire app */
+.btn,
+.tab-btn,
+.nav-pill,
+.legend-pill,
+.micro-chip,
+.flag-ribbon-chip,
+.spotlight-trigger,
+.switcher-trigger,
+.icon-btn,
+.search-input-wrap,
+.atlas-hero-search,
+.cluster-summary-bar,
+.seat-scale-track,
+.seat-scale-fill,
+.globe-orbit-hint {
+  border-radius: 999px !important;
+}
+
+.switcher-popover,
+.switcher-item,
+.asia-map-frame,
+.asia-map-inspector,
+.gallery-photo-frame,
+.deck-card,
+.spotlight-modal,
+.adjacent-link,
+.quiz-option,
+.flip-bucket,
+.flip-flag-chip,
+.mobile-tap-sheet,
+.brand-mark,
+.globe-glass-hud {
+  border-radius: 20px !important;
+}
+
+.legend-dot,
+.ed-square-dot {
+  border-radius: 999px !important;
+}
+
+.switcher-item,
+.flip-flag-chip {
+  border-radius: 12px !important;
+}
+
+.btn {
+  text-transform: none;
+  letter-spacing: 0.01em;
+}
+
+.tab-btn,
+.nav-pill,
+.spotlight-trigger,
+.switcher-trigger,
+.icon-btn,
+.legend-pill {
+  backdrop-filter: blur(16px) saturate(140%);
+  -webkit-backdrop-filter: blur(16px) saturate(140%);
+  box-shadow: var(--glass-specular);
+  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.tab-btn:hover,
+.legend-pill:hover,
+.spotlight-trigger:hover,
+.switcher-trigger:hover {
+  transform: translateY(-1px);
+}
+
+/* Glass surfaces on Landing (/), Knowledge Hub (/knowledge) & Presentation */
+.atlas-directory-section {
+  background:
+    radial-gradient(ellipse 65% 48% at 12% 10%, rgba(56, 189, 248, 0.09), transparent 65%),
+    radial-gradient(ellipse 58% 45% at 88% 22%, rgba(201, 164, 92, 0.1), transparent 65%),
+    #f6f8fc !important;
+}
+
+[data-theme='dark'] .atlas-directory-section {
+  background:
+    radial-gradient(ellipse 68% 50% at 10% 8%, rgba(56, 189, 248, 0.12), transparent 65%),
+    radial-gradient(ellipse 60% 45% at 90% 24%, rgba(201, 164, 92, 0.11), transparent 65%),
+    #060c18 !important;
+}
+
+.country-tile-vivid,
+.flip-bucket,
+.deck-card,
+.asia-map-frame,
+.asia-map-inspector,
+.adjacent-link,
+.quiz-option {
+  background: var(--glass-bg) !important;
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-border) !important;
+  box-shadow: var(--glass-specular), var(--glass-shadow);
+}
+
+.country-tile-vivid {
+  border-radius: 22px !important;
+}
+
+.directory-grid {
+  gap: 16px !important;
+  border: none !important;
+  background: transparent !important;
+}
+
+.flip-cluster-grid {
+  gap: 16px !important;
+  border-top: none !important;
+  border-bottom: none !important;
+  margin-top: 22px !important;
+}
+
+.flip-bucket,
+.flip-bucket:first-child,
+.flip-bucket:last-child,
+.deck-card {
+  padding: 20px !important;
+}
+
+.glass-cta-primary {
+  position: relative;
+  overflow: hidden;
+}
+
+.glass-cta-primary::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.14) 0%, rgba(0, 0, 0, 0.34) 100%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.glass-cta-primary > * {
+  position: relative;
+  z-index: 1;
+}
+
+.glass-cta-primary {
+  isolation: isolate;
+}
+
+.glass-floating-holo {
+  position: absolute;
+  right: 6px;
+  top: 6px;
+  z-index: 4;
+  width: 168px;
+}
+
+.ptp-year {
+  font-size: clamp(1.35rem, 1.9vw, 1.75rem) !important;
+}
+
+.editorial-body {
+  padding-top: 22px !important;
+}
+
+.floating-glass-dock-wrap {
+  padding: 14px 16px 10px !important;
+}
+
+.country-exhibition-shell > .floating-glass-dock-wrap {
+  position: sticky !important;
+  top: var(--nav-height, 64px) !important;
+  z-index: 45 !important;
+  overflow: visible !important;
+}
+
+/* Light-mode legible dock & hero polish */
+:root:not([data-theme='dark']) .glass-main-photo-card {
+  border-color: rgba(15, 23, 42, 0.14) !important;
+}
+
+:root:not([data-theme='dark']) .spatial-country-title {
+  color: #0f172a;
+}
+
+:root:not([data-theme='dark']) .spatial-glass-hero .ptp-year {
+  color: var(--country-primary);
+}
+
+.globe-glass-hud {
+  background: rgba(9, 15, 28, 0.62) !important;
+  backdrop-filter: blur(22px) saturate(150%) !important;
+  -webkit-backdrop-filter: blur(22px) saturate(150%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 24px 54px -20px rgba(0, 0, 0, 0.72) !important;
+}
+
+.top-nav:not(.cinema-nav) {
+  background: rgba(248, 250, 255, 0.78) !important;
+  backdrop-filter: blur(22px) saturate(150%) !important;
+  -webkit-backdrop-filter: blur(22px) saturate(150%) !important;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.1) !important;
+}
+
+[data-theme='dark'] .top-nav:not(.cinema-nav) {
+  background: rgba(6, 12, 24, 0.72) !important;
+  border-bottom: 1px solid rgba(248, 250, 252, 0.12) !important;
+}
+
+/* 2. Integrated 3D Spatial Glass Bento Country Hero */
+.spatial-glass-hero {
+  position: relative;
+  overflow: hidden !important;
+  padding: 28px 0 42px;
+  border-bottom: 1px solid var(--glass-border) !important;
+  background:
+    radial-gradient(ellipse 64% 58% at 14% 18%, color-mix(in srgb, var(--country-glow, #38bdf8) 26%, transparent), transparent 64%),
+    radial-gradient(ellipse 58% 54% at 86% 24%, color-mix(in srgb, var(--country-secondary, #f59e0b) 24%, transparent), transparent 66%),
+    radial-gradient(ellipse 52% 48% at 52% 96%, color-mix(in srgb, var(--country-primary) 18%, transparent), transparent 65%),
+    color-mix(in srgb, var(--country-light-paper, #f4f7fc) 90%, #eef2ff);
+}
+
+[data-theme='dark'] .spatial-glass-hero {
+  background:
+    radial-gradient(ellipse 64% 58% at 14% 18%, color-mix(in srgb, var(--country-glow, #38bdf8) 30%, transparent), transparent 64%),
+    radial-gradient(ellipse 58% 54% at 86% 24%, color-mix(in srgb, var(--country-secondary, #f59e0b) 26%, transparent), transparent 66%),
+    radial-gradient(ellipse 52% 48% at 52% 96%, color-mix(in srgb, var(--country-primary) 24%, transparent), transparent 65%),
+    var(--country-dark-paper, #060c18);
+}
+
+.spatial-mesh-aura {
+  position: absolute;
+  inset: -12% -8%;
+  pointer-events: none;
+  z-index: 0;
+  background:
+    radial-gradient(circle at 72% 42%, color-mix(in srgb, var(--country-glow, #67e8f9) 18%, transparent), transparent 36%),
+    radial-gradient(circle at 26% 68%, color-mix(in srgb, var(--country-secondary, #f59e0b) 14%, transparent), transparent 38%);
+  filter: blur(44px);
+}
+
+.spatial-hero-inner {
+  position: relative;
+  z-index: 2;
+  width: min(1320px, 100% - 40px);
+  margin: 0 auto;
+}
+
+.spatial-top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.spatial-pill-group {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.glass-pill-link,
+.glass-pill-muted,
+.glass-pill-model {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-specular);
+  backdrop-filter: blur(18px) saturate(145%);
+  -webkit-backdrop-filter: blur(18px) saturate(145%);
+  color: var(--text);
+}
+
+.glass-pill-muted {
+  color: var(--text-muted);
+}
+
+.glass-pill-link:hover {
+  border-color: var(--country-primary);
+  color: var(--country-primary);
+}
+
+.glass-model-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  flex-shrink: 0;
+}
+
+.spatial-bento-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr);
+  gap: 36px;
+  align-items: center;
+}
+
+.spatial-left-col {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.spatial-flag-cluster {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.spatial-flag-img {
+  width: 54px;
+  min-width: 54px;
+  height: 36px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid var(--glass-border);
+  box-shadow: 0 8px 22px -8px rgba(0, 0, 0, 0.35);
+}
+
+.spatial-native-script {
+  font-family: var(--font-serif);
+  font-size: clamp(1.9rem, 3.6vw, 3rem);
+  font-weight: 700;
+  line-height: 1.08;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  width: fit-content;
+  max-width: 100%;
+  background-size: 200% auto;
+  animation: glass-ink-shimmer 7s ease infinite;
+}
+
+/* Ensure crisp light-mode native script readability against pale frosted backdrop */
+:root:not([data-theme='dark']) .spatial-native-script {
+  filter: brightness(0.72) saturate(1.25);
+}
+
+@keyframes glass-ink-shimmer {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+[data-motion='reduced'] .spatial-native-script {
+  animation: none;
+}
+
+.spatial-country-title {
+  font-family: var(--font-serif);
+  font-size: clamp(3rem, 5.8vw, 4.9rem);
+  font-weight: 500;
+  line-height: 0.94;
+  letter-spacing: -0.025em;
+  color: var(--text);
+  margin: 0;
+}
+
+.spatial-emb-sub {
+  font-size: 0.96rem;
+  line-height: 1.58;
+  color: var(--text-muted);
+  max-width: 560px;
+  margin: 0;
+}
+
+.spatial-emb-sub strong {
+  color: var(--text);
+}
+
+.spatial-actions-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 6px;
+}
+
+.glass-cta-primary,
+.glass-cta-secondary,
+.glass-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 22px;
+  border-radius: 999px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s ease, border-color 0.2s ease;
+}
+
+.glass-cta-primary {
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #ffffff !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.36), 0 14px 32px -12px rgba(0, 0, 0, 0.45);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+
+.glass-cta-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45), 0 18px 36px -12px rgba(0, 0, 0, 0.52);
+}
+
+.glass-cta-secondary,
+.glass-pill-btn {
+  background: var(--glass-bg);
+  color: var(--text);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-specular);
+  backdrop-filter: blur(18px) saturate(145%);
+  -webkit-backdrop-filter: blur(18px) saturate(145%);
+}
+
+.glass-pill-btn {
+  padding: 7px 14px;
+  font-size: 0.75rem;
+}
+
+.glass-cta-secondary:hover,
+.glass-pill-btn:hover {
+  border-color: var(--country-primary);
+  transform: translateY(-1px);
+}
+
+/* 4 Translucent Glass Bento Stat Capsules */
+.spatial-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.glass-stat-capsule {
+  padding: 14px 14px 13px;
+  border-radius: 20px;
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-specular), 0 12px 28px -18px rgba(0, 0, 0, 0.38);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  transition: transform 0.22s ease, border-color 0.2s ease;
+}
+
+.glass-stat-capsule:hover {
+  transform: translateY(-2px);
+  border-color: color-mix(in srgb, var(--country-primary) 55%, var(--glass-border));
+}
+
+.glass-stat-kicker {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.glass-stat-num {
+  font-family: var(--font-serif);
+  font-size: clamp(1.9rem, 2.8vw, 2.4rem);
+  font-weight: 600;
+  line-height: 1.04;
+  color: var(--text);
+  margin-top: 4px;
+}
+
+.glass-stat-foot {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+  line-height: 1.28;
+}
+
+/* 3. Right Spatial 3D-Tilted Layered Glass Media Deck */
+.spatial-media-deck {
+  position: relative;
+  padding: 18px 18px 54px 28px;
+  transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1);
+  transform-style: preserve-3d;
+}
+
+.glass-main-photo-card {
+  position: relative;
+  margin: 0;
+  border-radius: 26px !important;
+  overflow: hidden;
+  aspect-ratio: 16 / 11;
+  border: 1px solid rgba(255, 255, 255, 0.28) !important;
+  box-shadow: 0 28px 64px -22px rgba(0, 0, 0, 0.56), inset 0 1px 0 rgba(255, 255, 255, 0.32);
+  background: #0b1220;
+}
+
+.glass-main-photo-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.glass-photo-caption {
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 12px;
+  padding: 10px 14px;
+  border-radius: 16px;
+  background: rgba(6, 12, 24, 0.68);
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: #f8fafc;
+}
+
+.glass-cap-title {
+  font-size: 0.78rem;
+  font-weight: 600;
+  line-height: 1.3;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.glass-cap-credit {
+  font-size: 0.75rem;
+  color: rgba(248, 250, 252, 0.78);
+  margin-top: 2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Clickable Floating National Specialty Glass Lens */
+.glass-specialty-lens {
+  position: absolute;
+  left: 0;
+  bottom: 4px;
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 7px 15px 7px 7px;
+  border-radius: 999px;
+  background: rgba(8, 14, 28, 0.78);
+  backdrop-filter: blur(22px) saturate(160%);
+  -webkit-backdrop-filter: blur(22px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.26);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.26), 0 18px 36px -12px rgba(0, 0, 0, 0.62);
+  color: #f8fafc;
+  cursor: pointer;
+  max-width: min(290px, 72%);
+  text-align: left;
+  transition: transform 0.22s ease, border-color 0.2s ease;
+}
+
+.glass-specialty-lens:hover,
+.glass-specialty-lens.is-active {
+  transform: translateY(-3px) scale(1.02);
+  border-color: var(--country-glow, #67e8f9);
+}
+
+.glass-specialty-lens img {
+  width: 46px;
+  min-width: 46px;
+  height: 46px;
+  border-radius: 999px;
+  object-fit: cover;
+  border: 1.5px solid rgba(255, 255, 255, 0.42);
+}
+
+.glass-lens-meta {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.glass-lens-kicker {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--country-glow, #67e8f9);
+}
+
+.glass-lens-name {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #ffffff;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Floating Translucent Holo-Glass Territory Hologram */
+.glass-floating-holo {
+  position: absolute;
+  right: 0;
+  top: 0;
+  z-index: 4;
+  width: 168px;
+}
+
+.holo-glass-chip {
+  padding: 10px 10px 9px;
+  border-radius: 22px;
+  background: rgba(8, 14, 28, 0.66);
+  backdrop-filter: blur(22px) saturate(160%);
+  -webkit-backdrop-filter: blur(22px) saturate(160%);
+  border: 1px solid color-mix(in srgb, var(--country-glow, #67e8f9) 42%, rgba(255, 255, 255, 0.18));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.24), 0 18px 40px -14px rgba(0, 0, 0, 0.62);
+}
+
+.holo-glass-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.holo-glass-meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 4px;
+  padding: 0 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #f8fafc;
+}
+
+.holo-glass-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  flex-shrink: 0;
+}
+
+.holo-glass-iso {
+  margin-left: auto;
+  color: rgba(248, 250, 252, 0.7);
+  font-variant-numeric: tabular-nums;
+}
+
+/* 4. Floating Centered Frosted-Glass Pill Dock */
+.floating-glass-dock-wrap {
+  position: sticky;
+  top: var(--nav-height, 64px);
+  z-index: 45;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  padding: 12px 16px 8px;
+  pointer-events: none;
+}
+
+.floating-glass-dock {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: fit-content;
+  max-width: min(100%, 920px);
+  margin: 0 auto;
+  padding: 6px 10px 6px 6px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(24px) saturate(160%);
+  -webkit-backdrop-filter: blur(24px) saturate(160%);
+  border: 1px solid rgba(15, 23, 42, 0.14);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.92), 0 18px 40px -18px rgba(15, 23, 42, 0.28);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.floating-glass-dock::-webkit-scrollbar {
+  display: none;
+}
+
+[data-theme='dark'] .floating-glass-dock {
+  background: rgba(10, 17, 32, 0.74);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 22px 48px -18px rgba(0, 0, 0, 0.78);
+}
+
+.floating-dock-tabs {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.dock-chapter-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 15px;
+  border-radius: 999px;
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 0.78rem;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color 0.18s ease;
+}
+
+.dock-chapter-btn:hover,
+.dock-chapter-btn.active {
+  color: var(--text);
+}
+
+.dock-active-pill {
+  position: absolute;
+  inset: 0;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28);
+}
+
+.dock-label-short {
+  display: none;
+}
+
+.dock-compare-link {
+  padding: 7px 14px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--country-primary);
+  border-left: 1px solid var(--glass-border);
+  white-space: nowrap;
+}
+
+/* Chamber Toggle Morphing Pill */
+.glass-chamber-switcher {
+  display: inline-flex;
+  padding: 4px;
+  border-radius: 999px;
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-specular);
+  backdrop-filter: blur(18px);
+}
+
+.glass-chamber-tab {
+  position: relative;
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.glass-chamber-tab.is-active {
+  color: #ffffff;
+}
+
+.glass-chamber-pill {
+  position: absolute;
+  inset: 0;
+  border-radius: 999px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.34);
+}
+
+/* 5. Chapters I–IV Luminous Glass Bento Surfaces */
+.country-exhibition-shell {
+  background:
+    radial-gradient(ellipse 68% 45% at 8% 35%, color-mix(in srgb, var(--country-glow, #38bdf8) 12%, transparent), transparent 64%),
+    radial-gradient(ellipse 60% 42% at 92% 68%, color-mix(in srgb, var(--country-secondary, #f59e0b) 10%, transparent), transparent 64%),
+    var(--country-light-paper, #f6f8fc) !important;
+}
+
+.exhibition-chapter {
+  scroll-margin-top: calc(var(--nav-height, 64px) + var(--chapterbar-h, 72px) + 28px) !important;
+}
+
+.editorial-bento {
+  gap: 16px !important;
+  border: none !important;
+  background: transparent !important;
+}
+
+.bento-cell,
+.pulse-board,
+.kz-merger-shell,
+.fluid-glass-stage,
+.tectonic-slab,
+.ptp-card {
+  border-radius: 24px !important;
+  background: var(--glass-bg) !important;
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-border) !important;
+  box-shadow: var(--glass-specular), var(--glass-shadow);
+}
+
+.bento-cell {
+  padding: 26px 26px !important;
+}
+
+.pulse-board,
+.kz-merger-shell {
+  padding: 26px !important;
+}
+
+.pulse-module:first-child {
+  padding-left: 16px !important;
+}
+
+.pulse-module:last-child {
+  padding-right: 16px !important;
+}
+
+.liquid-wave-frame {
+  border-radius: 18px !important;
+  border: 1px solid var(--glass-border) !important;
+}
+
+.tectonic-slab {
+  border-radius: 18px !important;
+}
+
+.ptp-card {
+  border-radius: 20px !important;
+  padding: 22px 18px 18px !important;
+}
+
+.ptp-node-dot {
+  border-radius: 999px !important;
+}
+
+.ptp-expand-icon {
+  border-radius: 999px !important;
+}
+
+/* 6. Glowing Fluid-Glass Node Capsules & Gradient-Light Bezier Streams */
+.fluid-glass-stage {
+  padding: 24px;
+}
+
+.fluid-stage-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.fluid-node-row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.fluid-node-capsule {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 15px;
+  border-radius: 20px;
+  border: 1px solid var(--glass-border);
+  background: color-mix(in srgb, var(--bg-elevated) 55%, transparent);
+  color: var(--text);
+  cursor: pointer;
+  text-align: left;
+  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease;
+}
+
+.fluid-node-capsule:hover {
+  transform: translateY(-2px);
+  border-color: color-mix(in srgb, var(--country-primary) 55%, var(--glass-border));
+}
+
+.fluid-node-capsule.is-active {
+  border-color: color-mix(in srgb, var(--country-glow, var(--country-primary)) 65%, transparent);
+}
+
+.fluid-node-halo {
+  position: absolute;
+  inset: -1px;
+  border-radius: 20px;
+  background: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--country-glow, var(--country-primary)) 22%, transparent),
+    color-mix(in srgb, var(--country-secondary, var(--country-primary)) 16%, transparent)
+  );
+  border: 1px solid color-mix(in srgb, var(--country-glow, var(--country-primary)) 58%, transparent);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.26), 0 12px 26px -14px var(--country-glow, var(--country-primary));
+  pointer-events: none;
+}
+
+.fluid-node-index {
+  position: relative;
+  z-index: 1;
+  width: 30px;
+  min-width: 30px;
+  height: 30px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-serif);
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--country-primary);
+  background: color-mix(in srgb, var(--country-primary) 16%, transparent);
+  border: 1px solid color-mix(in srgb, var(--country-primary) 38%, transparent);
+}
+
+.fluid-node-text {
+  position: relative;
+  z-index: 1;
+  min-width: 0;
+}
+
+.fluid-node-title {
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.25;
+}
+
+.fluid-node-sub {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-top: 2px;
+}
+
+.fluid-bezier-wrap {
+  margin: 10px 0 8px;
+}
+
+.fluid-detail-lens {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(220px, 0.75fr);
+  gap: 20px;
+  padding: 20px 22px;
+  border-radius: 20px;
+  background: color-mix(in srgb, var(--bg-elevated) 62%, transparent);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-specular);
+}
+
+.fluid-lens-title {
+  font-family: var(--font-serif);
+  font-size: 1.55rem;
+  font-weight: 500;
+  color: var(--text);
+  margin: 6px 0 8px;
+}
+
+.fluid-lens-body {
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.fluid-lens-meta {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 20px;
+  border-left: 1px solid var(--glass-border);
+}
+
+.fluid-lens-stat {
+  font-family: var(--font-serif);
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--text);
+  margin-top: 6px;
+}
+
+.fluid-lens-foot {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+/* Light-mode legible glow accent override inside glass stage & timeline */
+:root:not([data-theme='dark']) .fluid-stage-head .eyebrow-ink,
+:root:not([data-theme='dark']) .fluid-detail-lens .eyebrow-ink {
+  color: var(--country-primary) !important;
+}
+
+/* Responsive glass adjustments */
+@media (max-width: 1080px) {
+  .spatial-bento-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .fluid-node-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .fluid-detail-lens {
+    grid-template-columns: 1fr;
+  }
+  .fluid-lens-meta {
+    padding-left: 0;
+    padding-top: 14px;
+    border-left: none;
+    border-top: 1px solid var(--glass-border);
+  }
+}
+
+@media (max-width: 720px) {
+  .spatial-hero-inner {
+    width: calc(100% - 28px);
+  }
+  .spatial-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .spatial-media-deck {
+    padding: 0 0 68px 0;
+  }
+  .glass-floating-holo {
+    width: 112px;
+    top: 10px;
+    right: 10px;
+  }
+  .holo-glass-chip {
+    padding: 6px;
+    border-radius: 16px;
+  }
+  .holo-glass-meta {
+    display: none;
+  }
+  .glass-specialty-lens {
+    left: 6px;
+    bottom: 6px;
+    max-width: calc(100% - 12px);
+  }
+  .dock-label-full {
+    display: none;
+  }
+  .dock-label-short {
+    display: inline;
+  }
+  .dock-chapter-btn {
+    padding: 7px 11px;
+    font-size: 0.75rem;
+  }
+  .fluid-node-row {
+    grid-template-columns: 1fr;
+  }
+  .fluid-glass-stage {
+    padding: 16px;
   }
 }

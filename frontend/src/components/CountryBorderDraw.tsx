@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { motion } from 'framer-motion'
 import { ASIA_GEO, MICRO_STATE_ISOS } from '../data/asiaGeoData'
 import { interpolatePolygons, resamplePolygonPoints } from '../utils/pathMorph'
@@ -12,19 +12,24 @@ interface CountryBorderDrawProps {
   size?: 'badge' | 'plate'
 }
 
+// Module-level cache of previous country's resampled ring so switching countries morphs shape-to-shape!
+let previousRingCache: Array<[number, number]> | null = null
+
 /**
- * High-craft National Geographic / NYT-style cartographic map plate drawn from
- * Natural Earth 50m asia_geo.json: crisp 1px coastline stroke, delicate diagonal
- * hatch fill pattern, typographic degree ticks, minimal square capital marker,
- * and smooth stroke-draw animation. Zero radar bullseyes or neon blur!
+ * Translucent Glowing Holo-Glass Mini-Territory Hologram.
+ * Zero diagonal stripes, zero neatline frame, zero giant 35.5°N / 68.2°E PPT labels!
+ * Smoothly morphs its SVG silhouette from the previously viewed country via equidistant
+ * vertex interpolation when switching countries.
  */
 export function CountryBorderDraw({
   country,
   animate,
-  inkColor = 'var(--country-primary)',
-  size = 'plate',
+  inkColor = 'var(--country-glow, #67e8f9)',
+  secondaryColor = 'var(--country-secondary, #f59e0b)',
 }: CountryBorderDrawProps) {
-  const carto = useMemo(() => {
+  const prevSamplesRef = useRef<Array<[number, number]> | null>(previousRingCache)
+
+  const geo = useMemo(() => {
     const feat = ASIA_GEO.features.find((f) => f.id === country.iso2)
     if (!feat) return null
 
@@ -53,89 +58,80 @@ export function CountryBorderDraw({
     const spanLon = Math.max(0.25, maxLon - minLon)
     const spanLat = Math.max(0.25, maxLat - minLat)
 
-    const W = 360
-    const H = 290
-    const padX = 48
-    const padY = 40
-    const scale = Math.min((W - padX * 2) / spanLon, (H - padY * 2) / spanLat)
+    const W = 220
+    const H = 160
+    const pad = 22
+    const scale = Math.min((W - pad * 2) / spanLon, (H - pad * 2) / spanLat)
     const offX = (W - spanLon * scale) / 2
     const offY = (H - spanLat * scale) / 2
 
-    const proj = (lon: number, lat: number) => [
+    const proj = (lon: number, lat: number): [number, number] => [
       offX + (lon - minLon) * scale,
       offY + (maxLat - lat) * scale,
     ]
 
     const segs: string[] = []
-    let primaryRingProj: Array<[number, number]> = []
+    let mainRing: Array<[number, number]> = []
     for (const poly of polys) {
       for (const ring of poly) {
-        const projected = ring.map(([lon, lat]) => proj(lon, lat) as [number, number])
-        if (projected.length > primaryRingProj.length) {
-          primaryRingProj = projected
-        }
+        const mapped = ring.map(([lon, lat]) => proj(lon, lat))
+        if (mapped.length > mainRing.length) mainRing = mapped
         segs.push(
-          projected
-            .map(([x, y], idx) => `${idx === 0 ? 'M' : 'L'}${x.toFixed(1)},${y.toFixed(1)}`)
-            .join('') + 'Z'
+          mapped.map(([x, y], i) => `${i === 0 ? 'M' : 'L'}${x.toFixed(1)},${y.toFixed(1)}`).join('') + 'Z'
         )
       }
     }
 
-    // Resampled primary silhouette for pure-TS cartographic lift-off morph
-    const targetSamples = resamplePolygonPoints(primaryRingProj, 72)
-    const frameCorners: Array<[number, number]> = [
-      [W * 0.25, H * 0.22],
-      [W * 0.75, H * 0.22],
-      [W * 0.75, H * 0.78],
-      [W * 0.25, H * 0.78],
-    ]
-    const frameSamples = resamplePolygonPoints(frameCorners, 72)
+    const targetSamples = resamplePolygonPoints(mainRing, 72)
+    const startSamples =
+      prevSamplesRef.current && prevSamplesRef.current.length === 72
+        ? prevSamplesRef.current
+        : resamplePolygonPoints(
+            [
+              [W * 0.3, H * 0.25],
+              [W * 0.7, H * 0.25],
+              [W * 0.7, H * 0.75],
+              [W * 0.3, H * 0.75],
+            ],
+            72
+          )
 
     const cc = country.capital_coords
-    const pinPt = cc
+    const pin = cc
       ? (() => {
           const [px, py] = proj(cc.lon, cc.lat)
           return {
-            x: Math.max(padX, Math.min(W - padX, px)),
-            y: Math.max(padY, Math.min(H - padY, py)),
+            x: Math.max(pad, Math.min(W - pad, px)),
+            y: Math.max(pad, Math.min(H - pad, py)),
           }
         })()
       : null
 
-    const midLon = ((minLon + maxLon) / 2).toFixed(1)
-    const midLat = ((minLat + maxLat) / 2).toFixed(1)
-
     return {
       W,
       H,
-      padX,
-      padY,
       d: segs.join(' '),
       targetSamples,
-      frameSamples,
-      pin: pinPt,
+      startSamples,
+      pin,
       isMicro: MICRO_STATE_ISOS.has(country.iso2) || (spanLon < 1.2 && spanLat < 1.2),
-      ticks: {
-        north: `${maxLat.toFixed(1)}°N`,
-        south: `${Math.abs(minLat).toFixed(1)}°${minLat >= 0 ? 'N' : 'S'}`,
-        west: `${minLon.toFixed(1)}°E`,
-        east: `${maxLon.toFixed(1)}°E`,
-        midLat,
-        midLon,
-      },
     }
   }, [country.iso2, country.capital_coords])
 
   const [morphT, setMorphT] = useState(animate ? 0 : 1)
+
   useEffect(() => {
-    if (!animate || !carto) {
+    if (!geo) return
+    prevSamplesRef.current = geo.targetSamples
+    previousRingCache = geo.targetSamples
+    if (!animate) {
       setMorphT(1)
       return
     }
+    setMorphT(0)
     let raf = 0
     let start = 0
-    const dur = 680
+    const dur = 760
     const tick = (now: number) => {
       if (!start) start = now
       const p = Math.min(1, (now - start) / dur)
@@ -145,120 +141,87 @@ export function CountryBorderDraw({
     }
     raf = window.requestAnimationFrame(tick)
     return () => window.cancelAnimationFrame(raf)
-  }, [animate, country.iso2, carto])
+  }, [animate, country.iso2, geo])
 
-  if (!carto) return null
+  if (!geo) return null
 
-  const patternId = `carto-hatch-${country.iso2}`
-  const isPlate = size === 'plate'
-  const { W, H, d, targetSamples, frameSamples, pin, isMicro, ticks } = carto
+  const gradId = `holo-glass-grad-${country.iso2}`
+  const fillId = `holo-glass-fill-${country.iso2}`
+  const glowId = `holo-glass-glow-${country.iso2}`
   const morphedD =
-    morphT < 0.99 && targetSamples.length > 0
-      ? interpolatePolygons(frameSamples, targetSamples, morphT)
-      : d
+    morphT < 0.99 ? interpolatePolygons(geo.startSamples, geo.targetSamples, morphT) : geo.d
 
   return (
-    <figure className="carto-plate" aria-label={`Cartographic silhouette of ${country.name}`}>
-      <svg viewBox={`0 0 ${W} ${H}`} className="carto-plate-svg" role="img" aria-label={`${country.name} territory map`}>
+    <div
+      className="holo-glass-chip"
+      aria-label={`${country.name} translucent territory hologram`}
+      data-morph-ready="true"
+    >
+      <svg viewBox={`0 0 ${geo.W} ${geo.H}`} className="carto-plate-svg holo-glass-svg" role="img" aria-label={`${country.name} territory silhouette`}>
         <defs>
-          <pattern
-            id={patternId}
-            width="6"
-            height="6"
-            patternUnits="userSpaceOnUse"
-            patternTransform="rotate(45)"
-          >
-            <line x1="0" y1="0" x2="0" y2="6" stroke={inkColor} strokeWidth="0.9" strokeOpacity="0.26" />
-          </pattern>
+          <linearGradient id={gradId} x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stopColor={inkColor} />
+            <stop offset="100%" stopColor={secondaryColor} />
+          </linearGradient>
+          <radialGradient id={fillId} cx="45%" cy="40%" r="65%">
+            <stop offset="0%" stopColor={inkColor} stopOpacity="0.46" />
+            <stop offset="100%" stopColor={secondaryColor} stopOpacity="0.12" />
+          </radialGradient>
+          <filter id={glowId} filterUnits="userSpaceOnUse" x="0" y="0" width={geo.W} height={geo.H}>
+            <feGaussianBlur stdDeviation="3.5" result="blur" />
+            <feMerge>
+              <feMergeNode in="blur" />
+              <feMergeNode in="SourceGraphic" />
+            </feMerge>
+          </filter>
         </defs>
 
-        {/* Subtle editorial graticule grid + outer frame ticks */}
-        {isPlate && (
-          <g fill="none" stroke="var(--border)" strokeWidth="0.8">
-            <line x1={W / 2} y1="22" x2={W / 2} y2={H - 22} strokeDasharray="2 5" />
-            <line x1="34" y1={H / 2} x2={W - 34} y2={H / 2} strokeDasharray="2 5" />
-            {/* Neatline corners */}
-            <path d={`M 24 22 H 34 M 24 22 V 32`} stroke="var(--border-strong)" />
-            <path d={`M ${W - 24} 22 H ${W - 34} M ${W - 24} 22 V 32`} stroke="var(--border-strong)" />
-            <path d={`M 24 ${H - 22} H 34 M 24 ${H - 22} V ${H - 32}`} stroke="var(--border-strong)" />
-            <path d={`M ${W - 24} ${H - 22} H ${W - 34} M ${W - 24} ${H - 22} V ${H - 32}`} stroke="var(--border-strong)" />
-
-            {/* Crisp typographic degree ticks */}
-            <text x={W / 2} y="15" textAnchor="middle" className="carto-tick-text">
-              {ticks.north}
-            </text>
-            <text x={W / 2} y={H - 7} textAnchor="middle" className="carto-tick-text">
-              {ticks.south}
-            </text>
-            <text x="16" y={H / 2} textAnchor="middle" className="carto-tick-text" transform={`rotate(-90 16 ${H / 2})`}>
-              {ticks.west}
-            </text>
-            <text x={W - 14} y={H / 2} textAnchor="middle" className="carto-tick-text" transform={`rotate(90 ${W - 14} ${H / 2})`}>
-              {ticks.east}
-            </text>
-          </g>
-        )}
-
-        {/* Micro-state locator ring for tiny sovereign islands/states */}
-        {isMicro && (
+        {geo.isMicro && (
           <circle
-            cx={W / 2}
-            cy={H / 2}
-            r="68"
+            cx={geo.W / 2}
+            cy={geo.H / 2}
+            r="46"
             fill="none"
-            stroke="var(--border-strong)"
-            strokeWidth="0.9"
-            strokeDasharray="3 5"
+            stroke={`url(#${gradId})`}
+            strokeWidth="1.2"
+            strokeOpacity="0.45"
+            strokeDasharray="4 6"
           />
         )}
 
-        {/* Hatched territory fill + crisp 1.25px precision coastline morphing from neutral plate */}
         <motion.path
           d={morphedD}
-          fill={`url(#${patternId})`}
-          stroke={inkColor}
-          strokeWidth={isMicro ? 1.8 : 1.25}
+          fill={`url(#${fillId})`}
+          stroke={`url(#${gradId})`}
+          strokeWidth={geo.isMicro ? 2.6 : 1.9}
           strokeLinejoin="round"
           strokeLinecap="round"
-          initial={animate ? { opacity: 0.45 } : undefined}
-          animate={animate ? { opacity: 1 } : undefined}
-          transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
+          filter={`url(#${glowId})`}
         />
 
-        {/* Minimal square capital marker + hairline leader */}
-        {pin && (
-          <g transform={`translate(${pin.x}, ${pin.y})`}>
-            <rect x="-4" y="-4" width="8" height="8" fill={inkColor} stroke="var(--bg)" strokeWidth="1.2" />
-            <line
-              x1={pin.x > W * 0.62 ? -6 : 6}
-              y1="0"
-              x2={pin.x > W * 0.62 ? -22 : 22}
-              y2="0"
-              stroke="var(--text)"
-              strokeWidth="0.9"
-            />
-            <text
-              x={pin.x > W * 0.62 ? -26 : 26}
-              y="4"
-              textAnchor={pin.x > W * 0.62 ? 'end' : 'start'}
-              className="carto-capital-label"
-            >
-              {country.capital.toUpperCase()}
-            </text>
+        {geo.pin && (
+          <g transform={`translate(${geo.pin.x}, ${geo.pin.y})`}>
+            {animate && (
+              <motion.circle
+                r="4"
+                fill="none"
+                stroke={secondaryColor}
+                strokeWidth="1.6"
+                initial={{ r: 4, opacity: 0.9 }}
+                animate={{ r: 16, opacity: 0 }}
+                transition={{ duration: 2.0, repeat: Infinity, ease: 'easeOut' }}
+              />
+            )}
+            <circle r="3.8" fill="#FFFFFF" stroke={inkColor} strokeWidth="1.6" />
           </g>
         )}
       </svg>
 
-      {isPlate && (
-        <figcaption className="carto-plate-caption">
-          <span style={{ fontWeight: 600, color: 'var(--text)' }}>{country.capital}</span>
-          <span className="tabular-nums">
-            {country.capital_coords
-              ? `${Math.abs(country.capital_coords.lat).toFixed(1)}°${country.capital_coords.lat >= 0 ? 'N' : 'S'}, ${country.capital_coords.lon.toFixed(1)}°E`
-              : `${ticks.midLat}°N, ${ticks.midLon}°E`}
-          </span>
-        </figcaption>
-      )}
-    </figure>
+      <div className="holo-glass-meta">
+        <span className="holo-glass-dot" style={{ background: inkColor }} />
+        <span>{country.capital}</span>
+        <span className="holo-glass-iso">{country.iso2}</span>
+      </div>
+    </div>
   )
 }

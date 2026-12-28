@@ -282,19 +282,55 @@ describe('ElectIQ: The Living Atlas — Hardened Regression Suite', () => {
 
   it('opens and skips/replays CountryTheaterCurtain with verified 48/48 national wildlife photos', async () => {
     expect(ALL_COUNTRIES.every((c) => Boolean(c.images.wildlife?.url && c.images.wildlife?.animal_name))).toBe(true)
+    expect(ALL_COUNTRIES.every((c) => Boolean(c.specialty?.photo_url && c.specialty?.title))).toBe(true)
 
     renderAt('/country/IN')
-    const curtain = await screen.findByRole('dialog', { name: /India national animal theatrical curtain/i })
+    const curtain = await screen.findByRole('dialog', { name: /India national specialty cinema portal/i })
     expect(curtain).toHaveTextContent(/Royal Bengal Tiger/i)
 
-    fireEvent.click(screen.getByRole('button', { name: /Skip India opening curtain/i }))
+    fireEvent.click(screen.getByRole('button', { name: /Skip India opening portal/i }))
     await waitFor(() => {
-      expect(screen.queryByRole('dialog', { name: /India national animal theatrical curtain/i })).not.toBeInTheDocument()
+      expect(screen.queryByRole('dialog', { name: /India national specialty cinema portal/i })).not.toBeInTheDocument()
     })
 
     const replayBtn = await screen.findByRole('button', { name: /Replay India opening curtain/i })
     fireEvent.click(replayBtn)
-    expect(await screen.findByRole('dialog', { name: /India national animal theatrical curtain/i })).toBeInTheDocument()
+    expect(await screen.findByRole('dialog', { name: /India national specialty cinema portal/i })).toBeInTheDocument()
     expect(screen.getByText(/Past → Present · 3D Constitutional Evolution Rail/i)).toBeInTheDocument()
+  })
+
+  it('renders all 4 physical motion states (gas, liquid, semi-liquid, solid), comparison meters, and flowing streams', async () => {
+    const { container } = renderAt('/country/IN/formation')
+    expect(await screen.findByText(/Constitutional Pulse Board/i)).toBeInTheDocument()
+    expect(container.querySelector('[data-physics-state="gas"]')).not.toBeNull()
+    expect(container.querySelector('[data-physics-state="liquid"]')).not.toBeNull()
+    expect(container.querySelector('[data-physics-state="semi-liquid"]')).not.toBeNull()
+    expect(container.querySelector('[data-physics-state="solid"]')).not.toBeNull()
+    expect(screen.getByText(/Voting Age Meter/i)).toBeInTheDocument()
+    expect(screen.getByText(/Representation Ratio \(Women in Chamber/i)).toBeInTheDocument()
+    expect(screen.getByText(/Seat Share & Turnout Meter/i)).toBeInTheDocument()
+    expect(container.querySelector('#liquid-ripple-IN feDisplacementMap')).not.toBeNull()
+    expect(container.querySelectorAll('.liquid-light-stream').length).toBeGreaterThanOrEqual(2)
+
+    // Shared-layout morphing milestone card expansion in-place
+    const originCard = screen.getByRole('button', { name: /Constitutional & Statutory Origin milestone/i })
+    expect(originCard).toHaveAttribute('aria-expanded', 'false')
+    fireEvent.click(originCard)
+    expect(originCard).toHaveAttribute('aria-expanded', 'true')
+    expect(await screen.findByText(/Source:/i)).toBeInTheDocument()
+  })
+
+  it('renders unified glassmorphism hero, holo-glass territory morph chip, floating pill dock, and specialty lens toggle', async () => {
+    const { container } = renderAt('/country/IN')
+    expect(await screen.findByRole('heading', { level: 1, name: 'India' })).toBeInTheDocument()
+    expect(container.querySelector('.holo-glass-chip[data-morph-ready="true"]')).not.toBeNull()
+    expect(container.querySelector('.floating-glass-dock')).not.toBeNull()
+    expect(container.querySelectorAll('.fluid-node-capsule').length).toBeGreaterThanOrEqual(4)
+    expect(container.textContent).not.toMatch(/35\.5°N|68\.2°E/)
+
+    const lensBtn = screen.getByRole('button', { name: /Toggle between India parliament architecture and Royal Bengal Tiger/i })
+    fireEvent.click(lensBtn)
+    expect(lensBtn).toHaveClass('is-active')
+    expect(lensBtn).toHaveTextContent(/PARLIAMENT/i)
   })
 })
