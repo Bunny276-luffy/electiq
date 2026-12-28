@@ -1,0 +1,167 @@
+import { useEffect, useMemo, useRef, useState } from 'react'
+import { useNavigate } from 'react-router-dom'
+import { ArrowRight, BookOpen, Presentation, Search, X } from 'lucide-react'
+import { ALL_COUNTRIES } from '../data/electoralData'
+
+interface SpotlightSearchModalProps {
+  open: boolean
+  onClose: () => void
+}
+
+export function SpotlightSearchModal({ open, onClose }: SpotlightSearchModalProps) {
+  const navigate = useNavigate()
+  const inputRef = useRef<HTMLInputElement>(null)
+  const [query, setQuery] = useState('')
+  const [cursor, setCursor] = useState(0)
+
+  const matches = useMemo(() => {
+    const q = query.trim().toLowerCase()
+    if (!q) return ALL_COUNTRIES.slice(0, 12)
+    return ALL_COUNTRIES.filter(
+      (c) =>
+        c.name.toLowerCase().includes(q) ||
+        c.native_name.toLowerCase().includes(q) ||
+        c.iso2.toLowerCase().includes(q) ||
+        c.iso3.toLowerCase().includes(q) ||
+        c.capital.toLowerCase().includes(q) ||
+        c.subregion.toLowerCase().includes(q) ||
+        c.emb.name.toLowerCase().includes(q) ||
+        c.legislature.electoral_system_type.toLowerCase().includes(q)
+    ).slice(0, 14)
+  }, [query])
+
+  useEffect(() => {
+    if (open) {
+      setQuery('')
+      setCursor(0)
+      window.setTimeout(() => inputRef.current?.focus(), 20)
+    }
+  }, [open])
+
+  if (!open) return null
+
+  const go = (path: string) => {
+    onClose()
+    navigate(path)
+  }
+
+  return (
+    <div
+      className="spotlight-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Spotlight Country Search"
+      onClick={onClose}
+    >
+      <div className="spotlight-modal" onClick={(e) => e.stopPropagation()}>
+        <div
+          style={{
+            display: 'flex',
+            alignItems: 'center',
+            gap: 10,
+            padding: '14px 18px',
+            borderBottom: '1px solid var(--border)',
+          }}
+        >
+          <Search size={17} aria-hidden="true" style={{ opacity: 0.6 }} />
+          <input
+            ref={inputRef}
+            type="text"
+            placeholder="Jump to any of 48 countries, EMBs, capitals, or systems…"
+            aria-label="Spotlight search input"
+            value={query}
+            onChange={(e) => {
+              setQuery(e.target.value)
+              setCursor(0)
+            }}
+            onKeyDown={(e) => {
+              if (e.key === 'Escape') onClose()
+              if (e.key === 'ArrowDown') {
+                e.preventDefault()
+                setCursor((i) => Math.min(matches.length - 1, i + 1))
+              }
+              if (e.key === 'ArrowUp') {
+                e.preventDefault()
+                setCursor((i) => Math.max(0, i - 1))
+              }
+              if (e.key === 'Enter' && matches[cursor]) {
+                go(`/country/${matches[cursor].iso2}`)
+              }
+            }}
+            style={{
+              flex: 1,
+              border: 'none',
+              background: 'transparent',
+              outline: 'none',
+              fontSize: '0.94rem',
+              color: 'var(--text)',
+            }}
+          />
+          <kbd className="kbd-hint">Esc</kbd>
+          <button
+            type="button"
+            className="icon-btn"
+            style={{ width: 28, height: 28 }}
+            onClick={onClose}
+            aria-label="Close spotlight search"
+          >
+            <X size={14} aria-hidden="true" />
+          </button>
+        </div>
+
+        <div
+          style={{
+            display: 'flex',
+            gap: 8,
+            flexWrap: 'wrap',
+            padding: '10px 16px',
+            borderBottom: '1px solid var(--border)',
+          }}
+        >
+          <button type="button" className="tab-btn" onClick={() => go('/presentation')}>
+            <Presentation size={12} aria-hidden="true" style={{ marginRight: 5, verticalAlign: '-2px' }} />
+            Open /presentation Deck
+          </button>
+          <button type="button" className="tab-btn" onClick={() => go('/knowledge')}>
+            <BookOpen size={12} aria-hidden="true" style={{ marginRight: 5, verticalAlign: '-2px' }} />
+            48-Flag Cluster &amp; Quiz
+          </button>
+        </div>
+
+        <div style={{ maxHeight: 340, overflowY: 'auto', padding: 8 }} role="listbox">
+          {matches.length === 0 ? (
+            <div style={{ padding: '18px', textAlign: 'center', fontSize: '0.88rem', color: 'var(--text-muted)' }}>
+              No country matches “{query}”.
+            </div>
+          ) : (
+            matches.map((c, idx) => (
+              <button
+                key={c.iso2}
+                type="button"
+                role="option"
+                aria-selected={idx === cursor}
+                className={`switcher-item ${idx === cursor ? 'active' : ''}`}
+                onMouseEnter={() => setCursor(idx)}
+                onClick={() => go(`/country/${c.iso2}`)}
+              >
+                <img
+                  src={c.images.flag.url}
+                  alt=""
+                  style={{ width: 26, height: 17, objectFit: 'cover', borderRadius: 2, flexShrink: 0 }}
+                />
+                <span style={{ flex: 1, minWidth: 0, textAlign: 'left' }}>
+                  <strong style={{ fontSize: '0.88rem' }}>{c.name}</strong>{' '}
+                  <span style={{ color: 'var(--text-muted)', fontSize: '0.78rem' }}>{c.native_name}</span>
+                  <span style={{ display: 'block', fontSize: '0.75rem', color: 'var(--text-muted)' }}>
+                    {c.subregion} · {c.emb.name}
+                  </span>
+                </span>
+                <ArrowRight size={14} aria-hidden="true" style={{ color: 'var(--text-muted)' }} />
+              </button>
+            ))
+          )}
+        </div>
+      </div>
+    </div>
+  )
+}
