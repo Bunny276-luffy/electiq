@@ -1203,14 +1203,12 @@ def main() -> int:
         return 0
 
     dataset, audit = assemble_dataset(ipu_c, ipu_ch, wd, chosen, commons_info, http_checks, rc_probe)
-    # Preserve existing curated wildlife & specialty media blocks when regenerating core dataset
+    # Preserve existing curated heritage architecture specialty media blocks when regenerating core dataset
     if OUTPUT_JSON.exists():
         prev_ds = load_json(OUTPUT_JSON)
         prev_by_iso = {c["iso2"]: c for c in prev_ds.get("countries", [])}
         for c in dataset["countries"]:
             prev = prev_by_iso.get(c["iso2"], {})
-            if prev.get("images", {}).get("wildlife"):
-                c["images"]["wildlife"] = prev["images"]["wildlife"]
             if prev.get("specialty"):
                 c["specialty"] = prev["specialty"]
     save_json(OUTPUT_JSON, dataset)

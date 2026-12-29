@@ -22,8 +22,9 @@ function getNativeClipInitial(dir: 'ltr' | 'rtl' | 'vertical'): string {
 }
 
 /**
- * HuxleySaga.com × Pryzm.design Full-Bleed Act 01 World Entrance (100vw × 100vh).
- * ZERO dashboard boxes, ZERO 4 rounded stat cards, ZERO top pill cluster, ZERO boxed photo frame!
+ * Full-Bleed Act 01 World Entrance (100vw × 100vh).
+ * Toggles cleanly between Civic/Parliamentary Seat and Cultural Heritage Monument.
+ * ZERO animal/wildlife assets.
  */
 export function CountryOvertureHero({
   country,
@@ -36,10 +37,9 @@ export function CountryOvertureHero({
   const art = getCountryArt(country)
   const scriptDir = classifyScriptDirection(country.iso2, country.native_name)
   const spec = country.specialty
-  const wildlife = country.images.wildlife
   const heroRef = useRef<HTMLElement>(null)
 
-  const [mediaMode, setMediaMode] = useState<'architecture' | 'specialty'>('architecture')
+  const [mediaMode, setMediaMode] = useState<'architecture' | 'heritage'>('architecture')
 
   const { scrollYProgress } = useScroll({
     target: heroRef,
@@ -49,14 +49,14 @@ export function CountryOvertureHero({
   const titleY = useTransform(scrollYProgress, [0, 1], ['0%', '-12%'])
 
   const activeUrl =
-    mediaMode === 'specialty' && (spec?.photo_url || wildlife?.url)
-      ? spec?.photo_url ?? wildlife!.url
+    mediaMode === 'heritage' && spec?.photo_url
+      ? spec.photo_url
       : country.images.landmark.url
   const activeCaption =
-    mediaMode === 'specialty' && (spec?.title || wildlife?.animal_name)
-      ? `${spec?.title ?? wildlife!.animal_name} · ${spec?.author ?? wildlife?.photographer_or_author ?? country.images.landmark.photographer_or_author}`
+    mediaMode === 'heritage' && spec?.title
+      ? `${spec.title} · ${spec.author}`
       : `${country.images.landmark.label ?? country.capital} · ${country.images.landmark.photographer_or_author}`
-  const secondaryLabel = spec?.title ?? wildlife?.animal_name ?? 'Specialty'
+  const secondaryLabel = spec?.title ?? 'Heritage Place'
 
   return (
     <section
@@ -67,7 +67,6 @@ export function CountryOvertureHero({
       data-topology={art.topologyId}
       data-shader-engine={art.shaderEngine}
     >
-      {/* Real-time Pryzm WebGL GLSL Fluted-Glass Optical Stage (35mm grain + chromatic dispersion) */}
       <PryzmOpticalStage
         colorA={art.accentDark}
         colorB={art.secondaryHex}
@@ -75,7 +74,6 @@ export function CountryOvertureHero({
         fluteCount={36}
       />
 
-      {/* Full-Bleed Luminous Architecture / National Specialty Layer */}
       <motion.div
         className="huxley-hero-photo-layer"
         style={reduced ? undefined : { y: bgY }}
@@ -94,11 +92,9 @@ export function CountryOvertureHero({
               : { opacity: { duration: 0.7 }, scale: { duration: 24, repeat: Infinity, ease: 'easeInOut' } }
           }
         />
-        {/* Targeted gradient only behind text zone and top/bottom 90px bars — leaves architecture vivid! */}
         <div className="huxley-hero-vignette" aria-hidden="true" />
       </motion.div>
 
-      {/* Center Colossal Masked Title + Native Calligraphy (ZERO stat boxes, ZERO pill soup!) */}
       <motion.div
         className="huxley-hero-center"
         style={reduced ? undefined : { y: titleY }}
@@ -143,7 +139,6 @@ export function CountryOvertureHero({
         </motion.p>
       </motion.div>
 
-      {/* Clean 3-Column Bottom Edge Bar (zero caption collisions!) */}
       <div className="huxley-hero-footer">
         <div className="huxley-hero-credit-col">
           <span>{activeCaption}</span>
@@ -155,14 +150,14 @@ export function CountryOvertureHero({
         </button>
 
         <div className="huxley-hero-actions-col">
-          {(spec?.photo_url || wildlife?.url) && (
+          {spec?.photo_url && (
             <button
               type="button"
-              className={`huxley-ghost-link ${mediaMode === 'specialty' ? 'is-active' : ''}`}
-              onClick={() => setMediaMode((m) => (m === 'architecture' ? 'specialty' : 'architecture'))}
+              className={`huxley-ghost-link ${mediaMode === 'heritage' ? 'is-active' : ''}`}
+              onClick={() => setMediaMode((m) => (m === 'architecture' ? 'heritage' : 'architecture'))}
               aria-label={`Toggle between ${country.name} parliament architecture and ${secondaryLabel}`}
             >
-              {mediaMode === 'architecture' ? `View ${secondaryLabel} →` : 'View Architecture →'}
+              {mediaMode === 'architecture' ? `View ${secondaryLabel} →` : 'View Civic Seat →'}
             </button>
           )}
           {onReplayCurtain && (

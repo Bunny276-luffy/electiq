@@ -11,26 +11,21 @@ interface MeridianSplitComparatorProps {
   right: CountryRecord
 }
 
-function MiniHemicycle({ seats, color }: { seats: number; color: string }) {
-  const n = Math.max(12, Math.min(72, Math.round(seats / 8) || 24))
-  const dots = Array.from({ length: n }, (_, i) => {
-    const row = i % 3
-    const col = Math.floor(i / 3)
-    const cols = Math.ceil(n / 3)
-    const angle = cols <= 1 ? Math.PI / 2 : Math.PI - (col / (cols - 1)) * Math.PI
-    const r = 24 + row * 11
-    return {
-      x: 68 + r * Math.cos(angle),
-      y: 62 - r * Math.sin(angle),
-    }
-  })
-
+function SeatPowerCrest({ seats, color }: { seats: number; color: string }) {
+  const segs = Math.max(4, Math.min(12, Math.round(Math.log10(seats + 2) * 3.6)))
   return (
-    <svg viewBox="0 0 136 70" className="meridian-mini-hemi" aria-hidden="true">
-      {dots.map((d, i) => (
-        <circle key={i} cx={d.x} cy={d.y} r="2.6" fill={color} opacity="0.92" />
+    <div className="meridian-power-crest" aria-hidden="true">
+      {Array.from({ length: segs }, (_, i) => (
+        <span
+          key={i}
+          style={{
+            background: color,
+            opacity: 0.42 + (i / Math.max(1, segs - 1)) * 0.58,
+            height: `${10 + (i % 3) * 6}px`,
+          }}
+        />
       ))}
-    </svg>
+    </div>
   )
 }
 
@@ -87,7 +82,7 @@ export function MeridianSplitComparator({ left, right }: MeridianSplitComparator
           </Link>
           <div className="meridian-material">{right.emb.name}</div>
 
-          <MiniHemicycle
+          <SeatPowerCrest
             seats={right.legislature.elected_seats ?? right.legislature.ipu_raw_seats ?? 0}
             color={rightArt.accentDark}
           />
@@ -134,7 +129,7 @@ export function MeridianSplitComparator({ left, right }: MeridianSplitComparator
           </Link>
           <div className="meridian-material">{left.emb.name}</div>
 
-          <MiniHemicycle
+          <SeatPowerCrest
             seats={left.legislature.elected_seats ?? left.legislature.ipu_raw_seats ?? 0}
             color={leftArt.accentDark}
           />

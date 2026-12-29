@@ -12,37 +12,42 @@ A politically neutral, pure-frontend 50-route spatial digital museum and cited c
 - **5 Sub-Regional Procedural Cultural Backdrops (`SubregionBackdrop.tsx`):** GPU-lightweight SVG motifs with zero competing WebGL canvases (`Jaali` South Asia, `Sumi-e` + `Tategaki` East Asia, `Wayang/Kawung` Southeast Asia, `Ikat/Shyrdak` Central Asia, `Muqarnas/Girih` West Asia).
 - **Cultural Curtain Wipes, Magnetic Cursor & Procedural Web Audio (`useAtlasStore.ts`, `webAudio.ts`):** Zustand-coordinated `0.8s` GPU transitions (`origami_shoji`, `star_iris_12`, `jaali_diamond`, `silk_wave`), desktop velocity-stretching cursor ring (hidden on touch devices), and zero-MP3 Web Audio API synthesis (muted by default with a top-bar Sound HUD toggle + `Cinema / Quiet Editorial` motion switch).
 - **Country Exhibition Deep Chapters (`/country/:iso2`, `/divisions`, `/formation`, `/rules`):**
-  - `AtAGlanceVisualGrid.tsx` — Referee independence meter, voting participation status, and `√`-scaled Asia comparisons.
-  - `ParliamentVisualBuilder.tsx` — Hemicycle seat arc with per-chamber majority slider (suppressed on appointed/consultative/single-party/suspended chambers), **Kazakhstan Aug-2026 `148 → 145` Kurultai Merger**, and extruded interactive **Territory Division Plates**.
-  - `RefereeAndHistoryVisual.tsx` — **GSAP `ScrollTrigger`** + `Lenis` scrollytelling formation timeline with an interactive SVG circuit pipeline.
-  - `CitizenVoteStory.tsx` + `VotingHardwareSandbox.tsx` — Tactile voting micro-simulations matched to each country: **EVM + VVPAT Paper Slip Simulator** (`IN`, `BT`), **Stamp-and-Fold Paper Ballot Physics**, **Split Dual-Vote Constituency + PR Sandbox** (`JP`, `KR`, `TH`, `NP`, `PH`, etc.), and **Eligibility & Consultative Council Switchboard** (`SA`, `AE`, `BN`, `QA`, `CN`, `AF`, etc.).
+  - `CountryOvertureHero.tsx` — Brightened full-bleed architectural hero toggling between the Parliamentary/Civic Seat and the nation's verified Cultural Monument/Heritage Place.
+  - `CulturalMandateBackdrop.tsx` (`Act 02 · Architectural Soul & Constitutional Referee`) — Full-bleed `100vw` parallax Cultural Monument photography behind 3 masked `Cormorant Garamond` reveals (*Founding Epoch & Constitutional Anchor*, *Official Authority & Governance Model*, and a clean 3-node *Leadership Appointment Line*). 100% verified statutory fields only—zero invented scores or animal photos.
+  - `SovereignGeographyStage.tsx` (`Act 03 · Living Territory & Legislative Scale`) — Frameless illuminated **SVG GeoJSON border silhouette** (`asia_geo.json`) with capital beacon and administrative territory callout, paired with colossal chamber numerals, razor-sharp horizontal proportion rules (`50%+1` / `2/3` suppressed on consultative/appointed chambers), and **Kazakhstan Aug-2026 `148 → 145` Kurultai dual-horizon morph**.
+  - `CivicBallotFilmstrip.tsx` (`Act 04 · The Citizen Franchise`) — Magazine-grade 4-frame Roman-numeral storyboard (`I–IV`) with scroll-driven progress beam, honest framing for consultative/indirect/transitional states, and direct official commission portal links.
+  - `NationFilmstrip.tsx` (`Continue the Atlas`) — Curated 5-sub-region portrait gallery with auto-hiding right-edge `FilmProgressRail`.
+- **Home Page (`/`) & Responsive Navigation:**
+  - `ArchitecturalGalleryStrip.tsx` — Full **48-country** horizontal `scroll-snap` architectural gallery with live sub-region filter pills (`All 48`, `South (9)`, `East (5)`, `Southeast (11)`, `Central (5)`, `West (18)`) and `01 / 48` counter.
+  - `FlagMarqueeRibbon.tsx` — Dual infinite ribbon pairing all **48 Flags** with all **48 Verified Cultural Monuments & Sacred Places** (zero wildlife/animals anywhere in ElectIQ).
+  - `TopNav.tsx` — Borderless desktop links (`Atlas`, `Presentation`, `Compare & Quiz`) plus a responsive slide-down hamburger drawer below `960px`.
 - **Knowledge Hub (`/knowledge`) & Keynote Deck (`/presentation`):**
-  - **Dual-Viewport Meridian Split Comparator (`MeridianSplitComparator.tsx`)** — drag the vertical center handle to collide two nations' material worlds, SVG hemicycles, and log seat scales (plus 3-nation matrix view).
+  - **Dual-Viewport Meridian Split Comparator (`MeridianSplitComparator.tsx`)** — drag the vertical center handle to collide two nations' material worlds, `SeatPowerCrest` crystalline bar crests, and log seat scales (plus 3-nation matrix view with `Country C` hidden in 2-country mode).
   - **Matter.js Physics Quiz Arena (`PhysicsQuizArena.tsx`)** — 2D rigid-body physics token tray paired with the deterministic 15-question cited assessment (`0` `Math.random()`).
   - Offline cited handbook search with optional `/api/chat` (`gemini-2.5-flash`) synthesis fallback, 48-Flag FLIP cluster, and 5-slide briefing deck.
 
 ## Verification & Local Development
 
 ```powershell
-# Verify 48-country dataset, 192 media slots, integer seats, CREDITS.md & WCAG AA
+# Verify 48-country dataset, 0 animal/wildlife slots, 48/48 heritage architecture monuments (>=1200px), CREDITS.md & WCAG AA
 python -m pytest scripts/test_asia_dataset.py -v
 
-# Frontend typecheck, Vitest suite (18 tests incl. countryArtManifest WCAG, Multiverse morph, Meridian & Sandboxes), and build
+# Frontend typecheck, Vitest suite (9 tests), and build
 cd frontend
 npx tsc --noEmit
 npm test
 npm run build
-npm run dev -- --host 127.0.0.1 --port 5173
+npm run dev -- --host 0.0.0.0 --port 5173
 ```
 
 ## Showcase Screenshots
 
 5 definitive final captures verified on `http://localhost:5173/` live in [`docs/screenshots/`](docs/screenshots/):
-- [`01-home-unobstructed.png`](docs/screenshots/01-home-unobstructed.png) — Asymmetric unobstructed `"The Living Atlas"` hero, 3D Globe & borderless `TopNav` (`/`).
-- [`02-india-bright-hero.png`](docs/screenshots/02-india-bright-hero.png) — Brightened New Parliament House hero, clean 3-column bottom bar & compact numeric rail (`/country/IN`).
-- [`03-india-lore-and-emb.png`](docs/screenshots/03-india-lore-and-emb.png) — Act 02 `# 1950` Commission & `# 543` Lok Sabha legislature summary with active rail tick `02` (`/country/IN`).
-- [`04-india-filmstrip-diverse.png`](docs/screenshots/04-india-filmstrip-diverse.png) — Curated 5-sub-region `"Continue the Atlas"` filmstrip (`BT`, `JP`, `ID`, `KZ`, `SA`) + `"All 48 Sovereign States →"` (`/country/IN`).
-- [`05-knowledge-meridian-clean.png`](docs/screenshots/05-knowledge-meridian-clean.png) — 2-country Meridian Split Comparator (no `COUNTRY C` dropdown, unclipped height) (`/knowledge`).
+- [`01-home-48-gallery.png`](docs/screenshots/01-home-48-gallery.png) — Full 48-country `All 48 Chambers & Monuments` slider with sub-region filter pills & `01 / 48` counter (`/`).
+- [`02-india-mandate-backdrop.png`](docs/screenshots/02-india-mandate-backdrop.png) — Full-bleed parallax Taj Mahal `CulturalMandateBackdrop` with Article 324, ECI & 3-node appointment line (`/country/IN`).
+- [`03-india-geography-stage.png`](docs/screenshots/03-india-geography-stage.png) — Illuminated GeoJSON silhouette of India, `NEW DELHI` beacon, colossal `543` & `272 / 362 / 543` optical rule (`/country/IN`).
+- [`04-india-ballot-filmstrip.png`](docs/screenshots/04-india-ballot-filmstrip.png) — Magazine-grade 4-frame Roman-numeral `CivicBallotFilmstrip` (`I–IV`) & ECI portal (`/country/IN`).
+- [`05-kz-geography-kurultai.png`](docs/screenshots/05-kz-geography-kurultai.png) — Kazakhstan `SovereignGeographyStage` border silhouette & 2026 `145` Kurultai dual-horizon morph (`/country/KZ/divisions`).
 
 ## Provenance & Deployment
 

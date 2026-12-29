@@ -1,65 +1,158 @@
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { motion } from 'framer-motion'
-import { ArrowUpRight } from 'lucide-react'
-import { ALL_COUNTRIES } from '../data/electoralData'
+import { ArrowLeft, ArrowRight, ArrowUpRight } from 'lucide-react'
+import { ALL_COUNTRIES, SUBREGIONS, getSubregionCounts } from '../data/electoralData'
+import type { Subregion } from '../types/electiq'
 
-const CURATED_ISOS = ['IN', 'JP', 'CN', 'KZ', 'BT', 'ID', 'LK', 'UZ', 'TR', 'KR', 'MY', 'OM']
-
+/**
+ * Full 48-Country Horizontal Architectural Exhibition Slider.
+ * - Includes ALL 48 sovereign Asian nations (no truncation!).
+ * - Instant Sub-Region filter pills with live dataset counts.
+ * - Smooth CSS scroll-snap + arrow controls + live `01 / 48` counter.
+ */
 export function ArchitecturalGalleryStrip() {
-  const exhibits = CURATED_ISOS.map((iso) => ALL_COUNTRIES.find((c) => c.iso2 === iso)).filter(
-    (c): c is NonNullable<typeof c> => Boolean(c)
-  )
+  const [filter, setFilter] = useState<Subregion | 'ALL'>('ALL')
+  const [activeIndex, setActiveIndex] = useState(1)
+  const trackRef = useRef<HTMLDivElement>(null)
+  const subCounts = useMemo(() => getSubregionCounts(), [])
+
+  const exhibits = useMemo(() => {
+    const list =
+      filter === 'ALL'
+        ? ALL_COUNTRIES
+        : ALL_COUNTRIES.filter((c) => c.subregion === filter)
+    return [...list].sort((a, b) => a.name.localeCompare(b.name))
+  }, [filter])
+
+  useEffect(() => {
+    setActiveIndex(1)
+    if (trackRef.current && typeof trackRef.current.scrollTo === 'function') {
+      trackRef.current.scrollTo({ left: 0, behavior: 'auto' })
+    }
+  }, [filter])
+
+  const handleScroll = useCallback(() => {
+    const el = trackRef.current
+    if (!el) return
+    const card = el.querySelector<HTMLElement>('.gallery-placard')
+    if (!card) return
+    const step = card.offsetWidth + 24
+    const idx = Math.min(exhibits.length, Math.max(1, Math.round(el.scrollLeft / Math.max(1, step)) + 1))
+    setActiveIndex(idx)
+  }, [exhibits.length])
+
+  const scrollByCards = (dir: -1 | 1) => {
+    const el = trackRef.current
+    if (!el) return
+    const card = el.querySelector<HTMLElement>('.gallery-placard')
+    const step = card ? card.offsetWidth + 24 : 360
+    el.scrollBy({ left: dir * step * 2, behavior: 'smooth' })
+  }
 
   return (
     <section className="gallery-section" aria-labelledby="gallery-heading">
-      <div className="container" style={{ marginBottom: 32 }}>
-        <div className="atlas-section-header" style={{ marginBottom: 0 }}>
+      <div className="container" style={{ marginBottom: 24 }}>
+        <div className="atlas-section-header" style={{ marginBottom: 20 }}>
           <div>
-            <div className="eyebrow">Plate III · Civic Architecture</div>
+            <div className="eyebrow">Plate III · Civic Architecture &amp; Heritage</div>
             <h2 id="gallery-heading" className="atlas-section-title">
-              Chambers of Deliberation
+              All 48 Chambers &amp; Monuments
             </h2>
-            <p style={{ color: 'var(--atlas-ivory-muted)', maxWidth: 600, marginTop: 10, fontSize: '0.94rem' }}>
-              A horizontal architectural exhibition across South, East, Southeast, Central, and West Asia. Every
-              photograph is HTTP-verified from Wikimedia Commons with full author and license attribution.
+            <p style={{ color: 'var(--atlas-ivory-muted)', maxWidth: 640, marginTop: 10, fontSize: '0.94rem' }}>
+              Swipe or scrub across every sovereign Asian state&rsquo;s verified parliament or heritage landmark.
             </p>
           </div>
           <Link to="/knowledge" className="btn btn-ghost-ivory btn-sm">
             Explore 48-Flag Cluster <ArrowUpRight size={14} aria-hidden="true" />
           </Link>
         </div>
+
+        {/* Sub-Region Filter Pills + Live Counter + Arrow Controls */}
+        <div className="gallery-controls-bar">
+          <div className="gallery-filter-pills" role="tablist" aria-label="Filter architectural gallery by sub-region">
+            <button
+              type="button"
+              role="tab"
+              aria-selected={filter === 'ALL'}
+              className={`gallery-filter-pill ${filter === 'ALL' ? 'is-active' : ''}`}
+              onClick={() => setFilter('ALL')}
+            >
+              All 48
+            </button>
+            {SUBREGIONS.map((sr) => (
+              <button
+                key={sr}
+                type="button"
+                role="tab"
+                aria-selected={filter === sr}
+                className={`gallery-filter-pill ${filter === sr ? 'is-active' : ''}`}
+                onClick={() => setFilter(sr)}
+              >
+                {sr.replace(' Asia', '')} ({subCounts[sr]})
+              </button>
+            ))}
+          </div>
+
+          <div className="gallery-nav-cluster">
+            <span className="gallery-counter tabular-nums" aria-live="polite">
+              {String(activeIndex).padStart(2, '0')} / {String(exhibits.length).padStart(2, '0')}
+            </span>
+            <button
+              type="button"
+              className="gallery-arrow-btn"
+              onClick={() => scrollByCards(-1)}
+              aria-label="Scroll gallery left"
+            >
+              <ArrowLeft size={15} aria-hidden="true" />
+            </button>
+            <button
+              type="button"
+              className="gallery-arrow-btn"
+              onClick={() => scrollByCards(1)}
+              aria-label="Scroll gallery right"
+            >
+              <ArrowRight size={15} aria-hidden="true" />
+            </button>
+          </div>
+        </div>
       </div>
 
-      <div className="gallery-track" role="list" aria-label="Asian parliament architectural exhibition">
+      <div
+        ref={trackRef}
+        className="gallery-track gallery-snap-track"
+        role="list"
+        aria-label={`Asian architectural exhibition (${exhibits.length} countries)`}
+        onScroll={handleScroll}
+      >
         {exhibits.map((c, idx) => {
+          const isEager = Math.abs(idx - (activeIndex - 1)) <= 3
           const isTall = idx % 3 === 0
-          const isOffset = idx % 2 === 1
           return (
-            <motion.article
+            <article
               key={c.iso2}
               role="listitem"
-              className={`gallery-placard ${isTall ? 'tall' : ''} ${isOffset ? 'offset' : ''}`}
-              initial={{ opacity: 0, y: 24 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.15 }}
-              transition={{ duration: 0.55, delay: Math.min(idx * 0.04, 0.25) }}
+              className={`gallery-placard gallery-snap-card ${isTall ? 'tall' : ''}`}
             >
               <Link to={`/country/${c.iso2}`} style={{ display: 'block' }}>
                 <div className="gallery-photo-frame">
                   <img
                     src={c.images.landmark.url}
                     alt={c.images.landmark.label ?? `${c.name} civic landmark`}
-                    loading="lazy"
+                    loading={isEager ? 'eager' : 'lazy'}
+                    decoding="async"
                   />
+                  <span className="gallery-card-num tabular-nums">
+                    {String(idx + 1).padStart(2, '0')}
+                  </span>
                 </div>
               </Link>
               <div className="gallery-meta">
                 <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 10 }}>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: 8, minWidth: 0 }}>
                     <img
                       src={c.images.flag.url}
                       alt=""
-                      style={{ width: 22, height: 14, objectFit: 'cover', borderRadius: 2 }}
+                      style={{ width: 22, height: 14, objectFit: 'cover', borderRadius: 2, flexShrink: 0 }}
                     />
                     <Link
                       to={`/country/${c.iso2}`}
@@ -68,18 +161,18 @@ export function ArchitecturalGalleryStrip() {
                       {c.name}
                     </Link>
                   </div>
-                  <span style={{ fontSize: '0.75rem', letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--atlas-gold)' }}>
-                    {c.subregion}
+                  <span style={{ fontSize: '0.7rem', letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--atlas-gold)', whiteSpace: 'nowrap' }}>
+                    {c.subregion.replace(' Asia', '')}
                   </span>
                 </div>
                 <div style={{ fontSize: '0.8rem', color: 'var(--atlas-ivory-muted)', marginTop: 4 }}>
-                  {c.images.landmark.label ?? `${c.capital} civic landmark`}
+                  {c.specialty?.title ?? c.images.landmark.label ?? `${c.capital} civic seat`}
                 </div>
-                <div style={{ fontSize: '0.75rem', color: 'var(--atlas-ivory-subtle)', marginTop: 6 }}>
-                  Photo: {c.images.landmark.photographer_or_author} · {c.images.landmark.license}
+                <div style={{ fontSize: '0.74rem', color: 'var(--atlas-ivory-subtle)', marginTop: 6 }}>
+                  {c.images.landmark.label ?? c.capital} · {c.images.landmark.photographer_or_author}
                 </div>
               </div>
-            </motion.article>
+            </article>
           )
         })}
       </div>

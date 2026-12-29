@@ -13,10 +13,9 @@ interface CountryTheaterCurtainProps {
 }
 
 /**
- * Uncovered Full-Bleed National Specialty Cinema Portal.
- * Keeps the center 80% of the photograph 100% open & unobstructed with a compact
- * lower-left cinema letterbox title strip, drifting Gaseous mist plumes, and a
- * smooth radial iris depth push-through unveil (zero stiff flat sliding doors!).
+ * Uncovered Full-Bleed Cultural Monument Cinema Portal.
+ * ZERO animal/wildlife references — frames the nation's iconic architectural
+ * heritage monument with a smooth radial iris depth transition.
  */
 export function CountryTheaterCurtain({
   country,
@@ -36,13 +35,12 @@ export function CountryTheaterCurtain({
   }
   const identity = getCountryIdentity(country)
   const spec = country.specialty
-  const wildlife = country.images.wildlife
-  const heroImg = spec?.photo_url ?? wildlife?.url ?? country.images.landmark.url
-  const titleLabel = spec?.title ?? wildlife?.animal_name ?? country.name
-  const subLabel = spec?.subtitle ?? (wildlife ? wildlife.scientific_name : country.official_name)
-  const categoryLabel = spec?.category ?? (wildlife ? 'National Fauna' : 'Civic Heritage')
-  const creditAuthor = spec?.author ?? wildlife?.photographer_or_author ?? country.images.landmark.photographer_or_author
-  const creditLicense = spec?.license ?? wildlife?.license ?? country.images.landmark.license
+  const heroImg = spec?.photo_url ?? country.images.landmark.url
+  const titleLabel = spec?.title ?? country.name
+  const subLabel = spec?.subtitle ?? country.official_name
+  const categoryLabel = spec?.category ?? 'Civic Heritage'
+  const creditAuthor = spec?.author ?? country.images.landmark.photographer_or_author
+  const creditLicense = spec?.license ?? country.images.landmark.license
 
   useEffect(() => {
     if (!open) {
@@ -76,7 +74,7 @@ export function CountryTheaterCurtain({
           className="cinema-portal-root"
           role="dialog"
           aria-modal="true"
-          aria-label={`${country.name} national specialty cinema portal — ${titleLabel}`}
+          aria-label={`${country.name} cultural monument cinema portal — ${titleLabel}`}
           data-curtain-phase={phase}
           data-country={country.iso2}
           onClick={() => {
@@ -90,7 +88,6 @@ export function CountryTheaterCurtain({
           exit={{ opacity: 0 }}
           transition={{ duration: isParting ? 0.92 : 0.45, ease: [0.72, 0, 0.22, 1] }}
         >
-          {/* Full-bleed UNCOVERED specialty scene with gentle Z-depth push-in */}
           <motion.img
             src={heroImg}
             alt={titleLabel}
@@ -102,16 +99,14 @@ export function CountryTheaterCurtain({
             transition={{ duration: isParting ? 0.9 : 1.3, ease: [0.22, 1, 0.36, 1] }}
           />
 
-          {/* Subtle bottom-left edge scrim ONLY so center 80% stays 100% crisp & open */}
           <div
             className="cinema-portal-scrim"
             aria-hidden="true"
             style={{
-              background: `linear-gradient(12deg, rgba(6,10,20,0.82) 0%, rgba(6,10,20,0.22) 34%, transparent 62%)`,
+              background: 'linear-gradient(12deg, rgba(6,10,20,0.82) 0%, rgba(6,10,20,0.22) 34%, transparent 62%)',
             }}
           />
 
-          {/* Expanding country-colored iris ring on portal transition */}
           <motion.div
             className="cinema-portal-ring"
             aria-hidden="true"
@@ -121,7 +116,6 @@ export function CountryTheaterCurtain({
             transition={{ duration: 0.85 }}
           />
 
-          {/* Compact LOWER-LEFT Cinema Letterbox Title Strip (Center 80% completely clear!) */}
           <motion.div
             className="cinema-letterbox-bar"
             initial={{ opacity: 0, y: 18 }}
@@ -151,7 +145,6 @@ export function CountryTheaterCurtain({
             </div>
           </motion.div>
 
-          {/* Compact Skip button top-right */}
           <button
             type="button"
             className="theater-skip-btn"

@@ -11,18 +11,18 @@ interface CountryCardProps {
 }
 
 /**
- * 3D Perspective Country Showcase Tile with dual-layer Parliament + National Animal
- * hover crossfade backdrop.
+ * Sovereign Nation Directory Card — clean architectural civic framing with
+ * subtle dark-masked landmark silhouette glow on hover. ZERO animal backgrounds or labels.
  */
 export function CountryCard({ country }: CountryCardProps) {
   const { mode } = useTheme()
   const pal = MODEL_PALETTE[country.emb.emb_model]
   const color = getModelColor(country.emb.emb_model, mode)
-  const wildlife = country.images.wildlife
+  const heritage = country.specialty
 
   return (
     <Link to={`/country/${country.iso2}`} className="country-tile country-tile-vivid">
-      {/* Subtle Dual-Layer Wildlife + Parliament Hover Crossfade Backdrop */}
+      {/* Subtle dark-masked architectural silhouette backdrop on hover */}
       <div className="country-tile-media" aria-hidden="true">
         <img
           src={country.images.landmark.url}
@@ -30,14 +30,6 @@ export function CountryCard({ country }: CountryCardProps) {
           className="tile-bg-landmark"
           loading="lazy"
         />
-        {wildlife && (
-          <img
-            src={wildlife.url}
-            alt=""
-            className="tile-bg-wildlife"
-            loading="lazy"
-          />
-        )}
         <div className="tile-bg-scrim" />
       </div>
 
@@ -64,9 +56,9 @@ export function CountryCard({ country }: CountryCardProps) {
 
         <div className="country-tile-emb">
           {country.emb.name}
-          {wildlife && (
+          {heritage?.title && (
             <div style={{ fontSize: '0.75rem', marginTop: 4, color: mode === 'dark' ? 'var(--atlas-gold)' : '#7E5A1B', fontWeight: 500 }}>
-              Fauna: {wildlife.animal_name}
+              Heritage: {heritage.title}
             </div>
           )}
         </div>

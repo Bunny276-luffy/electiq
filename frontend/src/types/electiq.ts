@@ -69,11 +69,6 @@ export interface CountryTheme {
   dark: ThemePalette
 }
 
-export interface WildlifeAsset extends ImageAsset {
-  animal_name: string
-  scientific_name: string
-}
-
 export interface SpecialtyAsset {
   title: string
   category: string
@@ -133,7 +128,6 @@ export interface CountryRecord {
   images: {
     flag: ImageAsset
     landmark: ImageAsset
-    wildlife?: WildlifeAsset
   }
   specialty?: SpecialtyAsset
   theme: CountryTheme

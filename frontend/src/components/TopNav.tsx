@@ -4,12 +4,15 @@ import {
   Activity,
   ChevronDown,
   Globe2,
+  Menu,
   Moon,
   Search,
   Sun,
   Volume2,
   VolumeX,
+  X,
 } from 'lucide-react'
+import { AnimatePresence, motion } from 'framer-motion'
 import { ALL_COUNTRIES, getCountryByIso2 } from '../data/electoralData'
 import { getCountryArt } from '../data/countryArtManifest'
 import { useTheme } from '../context/ThemeContext'
@@ -20,7 +23,7 @@ import { SpotlightSearchModal } from './SpotlightSearchModal'
 
 export function TopNav() {
   const { mode, toggleMode } = useTheme()
-  const { motion, toggleMotion } = useMotion()
+  const { motion: motionPref, toggleMotion } = useMotion()
   const soundEnabled = useAtlasStore((s) => s.soundEnabled)
   const toggleSound = useAtlasStore((s) => s.toggleSound)
   const triggerWipe = useAtlasStore((s) => s.triggerWipe)
@@ -35,6 +38,7 @@ export function TopNav() {
     location.pathname.startsWith('/country/')
 
   const [open, setOpen] = useState(false)
+  const [drawerOpen, setDrawerOpen] = useState(false)
   const [spotlightOpen, setSpotlightOpen] = useState(false)
   const [query, setQuery] = useState('')
   const wrapRef = useRef<HTMLDivElement>(null)
@@ -55,6 +59,10 @@ export function TopNav() {
   }, [query])
 
   useEffect(() => {
+    setDrawerOpen(false)
+  }, [location.pathname])
+
+  useEffect(() => {
     const onDown = (e: MouseEvent) => {
       if (wrapRef.current && !wrapRef.current.contains(e.target as Node)) {
         setOpen(false)
@@ -65,8 +73,10 @@ export function TopNav() {
         e.preventDefault()
         setSpotlightOpen((prev) => !prev)
         setOpen(false)
+        setDrawerOpen(false)
       } else if (e.key === 'Escape') {
         setOpen(false)
+        setDrawerOpen(false)
       }
     }
     document.addEventListener('mousedown', onDown)
@@ -88,8 +98,9 @@ export function TopNav() {
 
   const handleSelectCountry = (iso2: string) => {
     setOpen(false)
+    setDrawerOpen(false)
     const target = getCountryByIso2(iso2)
-    if (target && motion === 'full') {
+    if (target && motionPref === 'full') {
       const art = getCountryArt(target)
       triggerWipe(art.wipeStyle, art.accentLight, art.secondaryHex, target.name)
       playCurtainWhoosh()
@@ -210,7 +221,6 @@ export function TopNav() {
               )}
             </div>
 
-            {/* Single sleek compact utility cluster (Sound · Motion · Theme) */}
             <div className="nav-utility-cluster" role="group" aria-label="Display preferences">
               <button
                 type="button"
@@ -233,11 +243,11 @@ export function TopNav() {
                   playNavClick()
                   toggleMotion()
                 }}
-                title={`Motion: ${motion === 'full' ? 'Cinema (Full)' : 'Quiet (Reduced)'}`}
-                aria-label={`Toggle motion preference (currently ${motion})`}
-                aria-pressed={motion === 'reduced'}
+                title={`Motion: ${motionPref === 'full' ? 'Cinema (Full)' : 'Quiet (Reduced)'}`}
+                aria-label={`Toggle motion preference (currently ${motionPref})`}
+                aria-pressed={motionPref === 'reduced'}
               >
-                <Activity size={14} style={{ opacity: motion === 'reduced' ? 0.45 : 1 }} aria-hidden="true" />
+                <Activity size={14} style={{ opacity: motionPref === 'reduced' ? 0.45 : 1 }} aria-hidden="true" />
               </button>
 
               <button
@@ -250,9 +260,64 @@ export function TopNav() {
                 {mode === 'dark' ? <Sun size={14} aria-hidden="true" /> : <Moon size={14} aria-hidden="true" />}
               </button>
             </div>
+
+            {/* Responsive Mobile / Tablet Hamburger Trigger (< 960px) */}
+            <button
+              type="button"
+              className="nav-hamburger-btn"
+              onClick={() => setDrawerOpen((v) => !v)}
+              aria-expanded={drawerOpen}
+              aria-controls="mobile-nav-drawer"
+              aria-label={drawerOpen ? 'Close navigation menu' : 'Open navigation menu'}
+            >
+              {drawerOpen ? <X size={18} aria-hidden="true" /> : <Menu size={18} aria-hidden="true" />}
+            </button>
           </div>
         </div>
       </header>
+
+      {/* Slide-down Responsive Navigation Drawer (< 960px) */}
+      <AnimatePresence>
+        {drawerOpen && (
+          <motion.div
+            id="mobile-nav-drawer"
+            className="mobile-nav-drawer"
+            initial={{ opacity: 0, y: -12 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -12 }}
+            transition={{ duration: 0.22, ease: [0.22, 1, 0.36, 1] }}
+            role="dialog"
+            aria-label="Mobile navigation menu"
+          >
+            <nav className="mobile-drawer-links" aria-label="Mobile primary navigation">
+              <Link to="/" className={`mobile-drawer-link ${location.pathname === '/' ? 'active' : ''}`} onClick={() => setDrawerOpen(false)}>
+                <span>01</span>
+                <strong>Atlas</strong>
+              </Link>
+              <Link to="/presentation" className={`mobile-drawer-link ${location.pathname === '/presentation' ? 'active' : ''}`} onClick={() => setDrawerOpen(false)}>
+                <span>02</span>
+                <strong>Presentation</strong>
+              </Link>
+              <Link to="/knowledge" className={`mobile-drawer-link ${location.pathname === '/knowledge' ? 'active' : ''}`} onClick={() => setDrawerOpen(false)}>
+                <span>03</span>
+                <strong>Compare &amp; Quiz</strong>
+              </Link>
+            </nav>
+            <div className="mobile-drawer-meta">
+              <button
+                type="button"
+                className="mobile-drawer-search-btn"
+                onClick={() => {
+                  setDrawerOpen(false)
+                  setSpotlightOpen(true)
+                }}
+              >
+                <Search size={14} aria-hidden="true" /> Search 48 Sovereign States
+              </button>
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
 
       <SpotlightSearchModal open={spotlightOpen} onClose={() => setSpotlightOpen(false)} />
     </>

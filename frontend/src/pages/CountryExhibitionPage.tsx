@@ -14,10 +14,9 @@ import { useMotion } from '../context/MotionContext'
 import { CountryOvertureHero } from '../components/CountryOvertureHero'
 import { CountryTheaterCurtain } from '../components/CountryTheaterCurtain'
 import { FilmProgressRail } from '../components/FilmProgressRail'
-import { HuxleyCommissionLore } from '../components/HuxleyCommissionLore'
-import { ParliamentVisualBuilder } from '../components/story/ParliamentVisualBuilder'
-import { RefereeAndHistoryVisual } from '../components/story/RefereeAndHistoryVisual'
-import { CitizenVoteStory } from '../components/story/CitizenVoteStory'
+import { CulturalMandateBackdrop } from '../components/editorial/CulturalMandateBackdrop'
+import { SovereignGeographyStage } from '../components/editorial/SovereignGeographyStage'
+import { CivicBallotFilmstrip } from '../components/editorial/CivicBallotFilmstrip'
 import { NationFilmstrip } from '../components/NationFilmstrip'
 import { SourcesList } from '../components/SourcesList'
 
@@ -25,9 +24,9 @@ export type ChapterId = 'overview' | 'formation' | 'divisions' | 'rules'
 
 const FILM_ACTS: Array<{ id: ChapterId; num: string; label: string }> = [
   { id: 'overview', num: '01', label: 'Entrance' },
-  { id: 'formation', num: '02', label: 'Mandate & Lore' },
-  { id: 'divisions', num: '03', label: 'The Chamber' },
-  { id: 'rules', num: '04', label: 'Voting Day' },
+  { id: 'formation', num: '02', label: 'Mandate & Soul' },
+  { id: 'divisions', num: '03', label: 'Territory & Scale' },
+  { id: 'rules', num: '04', label: 'Citizen Franchise' },
 ]
 
 function routeToChapter(pathname: string): ChapterId {
@@ -46,6 +45,7 @@ export function CountryExhibitionPage() {
   const country = getCountryByIso2(iso2)
   const initialChapter = routeToChapter(location.pathname)
   const [activeChapter, setActiveChapter] = useState<ChapterId>(initialChapter)
+  const [railHidden, setRailHidden] = useState(false)
   const curtainParam = new URLSearchParams(location.search).get('curtain')
   const forcedPhase = curtainParam === 'hold' || curtainParam === 'parting' ? curtainParam : undefined
   const [curtainOpen, setCurtainOpen] = useState<boolean>(
@@ -70,6 +70,7 @@ export function CountryExhibitionPage() {
     divisions: null,
     rules: null,
   })
+  const filmstripWrapRef = useRef<HTMLDivElement | null>(null)
 
   useEffect(() => {
     if (!country) return
@@ -91,7 +92,7 @@ export function CountryExhibitionPage() {
 
   const scrollToSectionCleanly = useCallback((el: HTMLElement | null) => {
     if (!el || typeof window === 'undefined') return
-    const top = Math.max(0, Math.round(el.getBoundingClientRect().top + window.scrollY - 112))
+    const top = Math.max(0, Math.round(el.getBoundingClientRect().top + window.scrollY - 108))
     if (top === 0 && window.scrollY === 0) return
     const lenis = (window as unknown as { __electiqLenis?: { scrollTo: (y: number, opts?: { immediate?: boolean; force?: boolean }) => void } | null }).__electiqLenis
     if (lenis && typeof lenis.scrollTo === 'function') {
@@ -126,12 +127,17 @@ export function CountryExhibitionPage() {
       for (const ch of FILM_ACTS) {
         const el = sectionRefs.current[ch.id] ?? document.getElementById(ch.id)
         if (!el) continue
-        const rect = el.getBoundingClientRect()
-        if (rect.top <= anchor) {
+        if (el.getBoundingClientRect().top <= anchor) {
           current = ch.id
         }
       }
       setActiveChapter(current)
+
+      // Hide right-edge chapter rail whenever the "Continue the Atlas" gallery / footer enters view
+      const stripEl = filmstripWrapRef.current
+      if (stripEl) {
+        setRailHidden(stripEl.getBoundingClientRect().top < window.innerHeight * 0.82)
+      }
     }
     onScroll()
     window.addEventListener('scroll', onScroll, { passive: true })
@@ -210,14 +216,16 @@ export function CountryExhibitionPage() {
           onComplete={handleCurtainComplete}
         />
 
-        {/* Razor-Thin Right-Edge Vertical Film Progress Rail (replaces bulky middle sub-navbar!) */}
-        <FilmProgressRail
-          chapters={FILM_ACTS}
-          activeId={activeChapter}
-          onJump={(id) => jumpToChapter(id as ChapterId)}
-        />
+        {/* Compact Right-Edge Rail — hides cleanly inside "Continue the Atlas" & Footer! */}
+        {!railHidden && (
+          <FilmProgressRail
+            chapters={FILM_ACTS}
+            activeId={activeChapter}
+            onJump={(id) => jumpToChapter(id as ChapterId)}
+          />
+        )}
 
-        {/* ACT 01 — Full-Bleed World Entrance (100vh) */}
+        {/* ACT 01 — Bright Full-Bleed Country Entrance Hero (UNTOUCHED) */}
         <div
           id="overview"
           data-chapter="overview"
@@ -236,24 +244,19 @@ export function CountryExhibitionPage() {
           />
         </div>
 
-        {/* ACT 02 — Monumental Election Commission Lore & Dates (Huxley # 1950 / # 543 / # 18+) */}
+        {/* ACT 02 — Full-Bleed Architectural Soul & Constitutional Referee */}
         <section
           id="formation"
           data-chapter="formation"
           ref={(el) => {
             sectionRefs.current.formation = el
           }}
-          className="huxley-film-act"
+          className="huxley-film-act-fullbleed"
         >
-          <div className="huxley-act-inner">
-            <HuxleyCommissionLore country={country} />
-            <div style={{ marginTop: 72 }}>
-              <RefereeAndHistoryVisual country={country} />
-            </div>
-          </div>
+          <CulturalMandateBackdrop country={country} />
         </section>
 
-        {/* ACT 03 — Open-Space Illuminated Chamber & Territory Sculpture */}
+        {/* ACT 03 — Living Territory (GeoJSON) & Legislative Scale */}
         <section
           id="divisions"
           data-chapter="divisions"
@@ -263,11 +266,11 @@ export function CountryExhibitionPage() {
           className="huxley-film-act huxley-act-obsidian"
         >
           <div className="huxley-act-inner">
-            <ParliamentVisualBuilder country={country} />
+            <SovereignGeographyStage country={country} />
           </div>
         </section>
 
-        {/* ACT 04 — Tactile Voting Spotlight & Sources */}
+        {/* ACT 04 — The Citizen Franchise (4-Frame Cinema Storyboard) */}
         <section
           id="rules"
           data-chapter="rules"
@@ -277,7 +280,7 @@ export function CountryExhibitionPage() {
           className="huxley-film-act"
         >
           <div className="huxley-act-inner">
-            <CitizenVoteStory country={country} />
+            <CivicBallotFilmstrip country={country} />
             <div style={{ marginTop: 56 }}>
               <SourcesList
                 sources={country.sources}
@@ -291,8 +294,10 @@ export function CountryExhibitionPage() {
           </div>
         </section>
 
-        {/* Pre-Footer Huxley Horizontal Atmospheric Nation Selector Filmstrip */}
-        <NationFilmstrip current={country} />
+        {/* Pre-Footer 5-Subregion Portrait Gallery (UNTOUCHED — rail hides before entering!) */}
+        <div ref={filmstripWrapRef}>
+          <NationFilmstrip current={country} />
+        </div>
       </motion.div>
     </AnimatePresence>
   )

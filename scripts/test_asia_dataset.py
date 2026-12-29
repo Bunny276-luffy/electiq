@@ -19,6 +19,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -180,14 +181,16 @@ def test_all_96_wikimedia_images_http_200_resolution_and_attributed(countries: l
 
 
 def test_zero_flag_of_or_logo_in_non_flag_photo_slots(countries: list[dict]) -> None:
-    """specialty / wildlife / landmark slots must never carry Flag_of_ or _Logo emblems."""
+    """specialty / landmark slots must never carry Flag_of_ or _Logo emblems."""
     for c in countries:
         iso = c["iso2"]
-        for slot in ("specialty", "wildlife", "landmark"):
-            img = (c.get("images") or {}).get(slot)
-            if not img:
+        urls = [
+            ("landmark", (c.get("images") or {}).get("landmark", {}).get("url") or ""),
+            ("specialty", (c.get("specialty") or {}).get("photo_url") or ""),
+        ]
+        for slot, url in urls:
+            if not url:
                 continue
-            url = img.get("url") or ""
             name = url.rsplit("/", 1)[-1]
             assert "Flag_of_" not in name, f"{iso} {slot}: Flag_of_ emblem leaked into non-flag slot: {url}"
             assert "_Logo" not in name, f"{iso} {slot}: _Logo emblem leaked into non-flag slot: {url}"
@@ -350,22 +353,15 @@ def test_step_1_5_statutory_and_flag_corrections(countries: list[dict]) -> None:
         das = c.get("data_as_of")
         assert isinstance(das, str) and len(das) >= 10, f"{c['iso2']}: missing data_as_of"
 
-    # 48/48 countries include verified Wikimedia Commons national animal / wildlife photo
+    # 48/48 countries have ZERO wildlife/animal slots and verified architectural/heritage specialties
+    banned_fauna = re.compile(r"\b(fauna|wildlife|animal|panda|bengal tiger|golden eagle|golden steppe eagle|snow leopard|mouflon|markhor|oryx|takin)\b", re.I)
     for c in countries:
-        w = c["images"].get("wildlife")
-        assert isinstance(w, dict), f"{c['iso2']}: missing images.wildlife"
-        assert (w.get("url") or "").startswith("https://") and "wikimedia.org" in w["url"], (
-            f"{c['iso2']}: invalid wildlife url {w.get('url')}"
-        )
-        assert w.get("animal_name"), f"{c['iso2']}: missing wildlife animal_name"
-        assert w.get("scientific_name"), f"{c['iso2']}: missing wildlife scientific_name"
-        assert w.get("photographer_or_author"), f"{c['iso2']}: missing wildlife photographer_or_author"
-        assert w.get("license"), f"{c['iso2']}: missing wildlife license"
-        assert w.get("http_status") == 200, f"{c['iso2']}: wildlife http_status != 200"
-
-    # 48/48 countries include curated national specialty icon / wonder
-    for c in countries:
+        assert "wildlife" not in c["images"], f"{c['iso2']}: legacy images.wildlife must be purged"
         sp = c.get("specialty")
         assert isinstance(sp, dict), f"{c['iso2']}: missing specialty"
         assert (sp.get("photo_url") or "").startswith("https://") and "wikimedia.org" in sp["photo_url"]
         assert sp.get("title") and sp.get("category") and sp.get("author") and sp.get("license")
+        assert sp.get("http_status") == 200, f"{c['iso2']}: specialty http_status != 200"
+        assert (sp.get("width") or 0) >= 1200, f"{c['iso2']}: specialty width < 1200px ({sp.get('width')})"
+        blob = f"{sp.get('category', '')} {sp.get('title', '')} {sp.get('subtitle', '')}"
+        assert not banned_fauna.search(blob), f"{c['iso2']}: animal/fauna term found in specialty: {blob}"
