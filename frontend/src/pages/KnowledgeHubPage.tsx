@@ -19,6 +19,10 @@ import { useTheme } from '../context/ThemeContext'
 import { generateDeterministicQuiz, type QuizScope } from '../data/quizEngine'
 import { SUGGESTED_QUERIES, searchHandbook } from '../data/handbookSearch'
 import { FlagFlipCluster } from '../components/FlagFlipCluster'
+import { MeridianSplitComparator } from '../components/knowledge/MeridianSplitComparator'
+import { PhysicsTokenArena } from '../components/knowledge/PhysicsQuizArena'
+import { PryzmOpticalStage } from '../components/PryzmOpticalStage'
+import { playNavClick, playQuizFeedback } from '../utils/webAudio'
 import type { Subregion } from '../types/electiq'
 
 type HubTab = 'cluster' | 'compare' | 'quiz' | 'handbook'
@@ -27,11 +31,11 @@ export function KnowledgeHubPage() {
   const { mode } = useTheme()
   const [tab, setTab] = useState<HubTab>('cluster')
 
-  // Comparator state (default showcases India, Kazakhstan 2026 Kurultai, and Saudi Arabia)
+  // Comparator state (default showcases India & Kazakhstan; optional 3-Country Matrix adds Saudi Arabia)
   const [cmpA, setCmpA] = useState('IN')
   const [cmpB, setCmpB] = useState('KZ')
   const [cmpC, setCmpC] = useState('SA')
-  const [showThird, setShowThird] = useState(true)
+  const [showThird, setShowThird] = useState(false)
 
   // Quiz state
   const [scopeKind, setScopeKind] = useState<'all' | 'subregion' | 'country'>('all')
@@ -40,6 +44,8 @@ export function KnowledgeHubPage() {
   const [qIdx, setQIdx] = useState(0)
   const [selectedOpt, setSelectedOpt] = useState<string | null>(null)
   const [answers, setAnswers] = useState<Record<string, string>>({})
+  const [lastCorrect, setLastCorrect] = useState<boolean | null>(null)
+  const [quizResetKey, setQuizResetKey] = useState(0)
 
   // Handbook search + optional AI synthesis state
   const [searchQuery, setSearchQuery] = useState('')
@@ -79,6 +85,9 @@ export function KnowledgeHubPage() {
     setQIdx(0)
     setSelectedOpt(null)
     setAnswers({})
+    setLastCorrect(null)
+    setQuizResetKey((k) => k + 1)
+    playNavClick()
   }
 
   const hits = useMemo(() => searchHandbook(searchQuery, 18), [searchQuery])
@@ -127,35 +136,40 @@ export function KnowledgeHubPage() {
   return (
     <div style={{ background: 'var(--bg)', color: 'var(--text)' }}>
       <section
+        className="huxley-knowledge-hero"
         style={{
-          padding: '52px 0 34px',
-          background: 'linear-gradient(125deg, #07132A 0%, #0F2952 55%, #115E59 100%)',
+          position: 'relative',
+          overflow: 'hidden',
+          padding: '88px 0 42px',
+          background: '#05070c',
           color: '#FFFFFF',
-          borderBottom: '3px solid #C9A45C',
+          borderBottom: '1px solid rgba(201,164,92,0.28)',
         }}
       >
-        <div className="container">
-          <div className="eyebrow" style={{ color: '#FDE68A' }}>Compare &amp; Learn · 48 Countries</div>
+        <PryzmOpticalStage colorA="#c9a45c" colorB="#1e3a8a" colorC="#0f766e" fluteCount={38} />
+        <div className="container" style={{ position: 'relative', zIndex: 2 }}>
+          <div className="huxley-rail-index" style={{ color: '#fde68a' }}>COMPARE &amp; LEARN · 48 SOVEREIGN STATES</div>
           <h1
             style={{
               fontFamily: 'var(--font-serif)',
-              fontSize: 'clamp(2.5rem, 4.8vw, 4rem)',
+              fontSize: 'clamp(2.8rem, 6vw, 5.2rem)',
               fontWeight: 500,
-              marginTop: 8,
+              letterSpacing: '-0.03em',
+              lineHeight: 0.96,
+              marginTop: 10,
               color: '#FFFFFF',
             }}
           >
-            Compare Countries &amp; Quick Quiz
+            Compare &amp; Quiz
           </h1>
-          <p style={{ color: 'rgba(255,255,255,0.84)', marginTop: 12, maxWidth: 680, lineHeight: 1.65 }}>
-            Group all 48 Asian flags by how they run elections, compare any two or three countries side by side,
-            take a quick cited quiz, or search every fact offline.
+          <p style={{ color: 'rgba(255,255,255,0.76)', marginTop: 14, maxWidth: 560, lineHeight: 1.6 }}>
+            Collide two nations’ systems across the meridian, group all 48 flags, or test yourself with cited constitutional facts.
           </p>
 
           <div
             role="tablist"
             aria-label="Knowledge hub views"
-            style={{ display: 'flex', flexWrap: 'wrap', gap: 8, marginTop: 26 }}
+            style={{ display: 'flex', flexWrap: 'wrap', gap: 18, marginTop: 28 }}
           >
             {tabs.map((t) => (
               <button
@@ -163,12 +177,7 @@ export function KnowledgeHubPage() {
                 type="button"
                 role="tab"
                 aria-selected={tab === t.id}
-                className={`tab-btn ${tab === t.id ? 'active' : ''}`}
-                style={
-                  tab === t.id
-                    ? { background: '#FFFFFF', color: '#0F172A', borderColor: '#FFFFFF' }
-                    : { color: '#FFFFFF', borderColor: 'rgba(255,255,255,0.34)', background: 'transparent' }
-                }
+                className={`huxley-underline-tab ${tab === t.id ? 'active' : ''}`}
                 onClick={() => setTab(t.id)}
               >
                 {t.label}
@@ -228,7 +237,7 @@ export function KnowledgeHubPage() {
                 className="btn btn-secondary btn-sm"
                 onClick={() => setShowThird((v) => !v)}
               >
-                {showThird ? 'Compare 2 Countries' : '+ Add 3rd Country'}
+                {showThird ? 'Switch to 2-Country Meridian Split' : '+ Switch to 3-Country Matrix'}
               </button>
             </div>
 
@@ -261,6 +270,13 @@ export function KnowledgeHubPage() {
                 </label>
               ))}
             </div>
+
+            {/* Dual-Viewport Meridian Split Comparator (2-Country mode only; full height!) */}
+            {!showThird && comparedCountries.length >= 2 && (
+              <div style={{ marginBottom: 28 }}>
+                <MeridianSplitComparator left={comparedCountries[0]} right={comparedCountries[1]} />
+              </div>
+            )}
 
             {/* Visual Seat-Scale & Badge Strip */}
             <div className="editorial-bento" style={{ marginBottom: 28 }}>
@@ -387,6 +403,15 @@ export function KnowledgeHubPage() {
               </div>
             </div>
 
+            <div style={{ marginBottom: 20 }}>
+              <PhysicsTokenArena
+                score={score}
+                answeredCount={answeredCount}
+                lastCorrect={lastCorrect}
+                resetKey={quizResetKey}
+              />
+            </div>
+
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10, marginBottom: 22 }}>
               <select
                 value={scopeKind}
@@ -479,8 +504,11 @@ export function KnowledgeHubPage() {
                         className={cls}
                         disabled={locked}
                         onClick={() => {
+                          const ok = opt === currentQ.answer
                           setSelectedOpt(opt)
+                          setLastCorrect(ok)
                           setAnswers((prev) => ({ ...prev, [currentQ.id]: opt }))
+                          playQuizFeedback(ok)
                         }}
                       >
                         {opt}

@@ -31,6 +31,7 @@ export function SmoothScrollProvider({ children }: { children: ReactNode }) {
       touchMultiplier: 1.3,
     })
     lenisRef.current = lenis
+    ;(window as unknown as { __electiqLenis?: Lenis | null }).__electiqLenis = lenis
 
     let rafId = 0
     const raf = (time: number) => {
@@ -43,6 +44,7 @@ export function SmoothScrollProvider({ children }: { children: ReactNode }) {
       window.cancelAnimationFrame(rafId)
       lenis.destroy()
       lenisRef.current = null
+      ;(window as unknown as { __electiqLenis?: Lenis | null }).__electiqLenis = null
     }
   }, [reduced])
 

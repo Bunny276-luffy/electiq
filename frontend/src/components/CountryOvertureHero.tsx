@@ -1,13 +1,10 @@
-import { useRef, useState, type MouseEvent } from 'react'
-import { motion } from 'framer-motion'
-import { ArrowDown, ArrowLeft, Play } from 'lucide-react'
-import { Link } from 'react-router-dom'
-import { formatVerifiedDate, getCleanHeroStats } from '../data/electoralData'
-import { MODEL_PALETTE } from '../data/asiaGeoData'
-import { getCountryIdentity } from '../data/countryIdentity'
+import { useRef, useState } from 'react'
+import { motion, useScroll, useTransform } from 'framer-motion'
+import { ArrowDown, Play } from 'lucide-react'
+import { formatFoundedYear } from '../data/electoralData'
+import { getCountryArt } from '../data/countryArtManifest'
 import { useMotion } from '../context/MotionContext'
-import { useAnimatedNumber } from '../hooks/useAnimatedNumber'
-import { CountryBorderDraw } from './CountryBorderDraw'
+import { PryzmOpticalStage } from './PryzmOpticalStage'
 import { classifyScriptDirection } from '../utils/pathMorph'
 import type { CountryRecord } from '../types/electiq'
 
@@ -24,17 +21,9 @@ function getNativeClipInitial(dir: 'ltr' | 'rtl' | 'vertical'): string {
   return 'inset(0 100% 0 0)'
 }
 
-function AnimatedStatNumeral({ value, animate }: { value: string; animate: boolean }) {
-  const numeric = /^\d+$/.test(value) ? parseInt(value, 10) : null
-  const counted = useAnimatedNumber(numeric ?? 0, animate ? 720 : 0)
-  return <>{numeric !== null && animate ? counted : value}</>
-}
-
 /**
- * Integrated 3D Spatial Glass Bento Country Hero — ZERO flat diagonal-striped PPT map,
- * ZERO sharp 0px boxes! Unites a Left Spatial Column (floating glass pills, animated
- * gradient-ink title, 4 translucent stat capsules) with a Right 3D-Tilted Layered Glass
- * Media Deck (cross-morphing Parliament & National Specialty + glowing Holo-Glass territory).
+ * HuxleySaga.com × Pryzm.design Full-Bleed Act 01 World Entrance (100vw × 100vh).
+ * ZERO dashboard boxes, ZERO 4 rounded stat cards, ZERO top pill cluster, ZERO boxed photo frame!
  */
 export function CountryOvertureHero({
   country,
@@ -44,217 +33,148 @@ export function CountryOvertureHero({
 }: CountryOvertureHeroProps) {
   const { reduced } = useMotion()
   const animate = !reduced && !skipEntrance
-  const identity = getCountryIdentity(country)
-  const verifiedLabel = formatVerifiedDate()
-  const stats = getCleanHeroStats(country)
-  const modelPal = MODEL_PALETTE[country.emb.emb_model]
+  const art = getCountryArt(country)
   const scriptDir = classifyScriptDirection(country.iso2, country.native_name)
   const spec = country.specialty
   const wildlife = country.images.wildlife
+  const heroRef = useRef<HTMLElement>(null)
 
   const [mediaMode, setMediaMode] = useState<'architecture' | 'specialty'>('architecture')
-  const tiltRef = useRef<HTMLDivElement | null>(null)
-  const rafRef = useRef<number>(0)
 
-  const activeImage =
+  const { scrollYProgress } = useScroll({
+    target: heroRef,
+    offset: ['start start', 'end start'],
+  })
+  const bgY = useTransform(scrollYProgress, [0, 1], ['0%', '16%'])
+  const titleY = useTransform(scrollYProgress, [0, 1], ['0%', '-12%'])
+
+  const activeUrl =
     mediaMode === 'specialty' && (spec?.photo_url || wildlife?.url)
-      ? {
-          url: spec?.photo_url ?? wildlife!.url,
-          label: `${spec?.title ?? wildlife!.animal_name} — ${spec?.subtitle ?? wildlife?.scientific_name}`,
-          credit: `${spec?.author ?? wildlife?.photographer_or_author ?? country.images.landmark.photographer_or_author} · ${spec?.license ?? wildlife?.license ?? country.images.landmark.license}`,
-        }
-      : {
-          url: country.images.landmark.url,
-          label: country.images.landmark.label ?? `${country.capital} civic landmark`,
-          credit: `${country.images.landmark.photographer_or_author} · ${country.images.landmark.license}`,
-        }
-
-  const activePhotoUrl = activeImage.url
-  const activePhotoLabel = activeImage.label
-  const activeCredit = activeImage.credit
-
-  const secondaryPhotoUrl = spec?.photo_url ?? wildlife?.url ?? country.images.landmark.url
-  const secondaryLabel = spec?.title ?? wildlife?.animal_name ?? 'Heritage'
-
-  const onDeckMove = (e: MouseEvent<HTMLDivElement>) => {
-    if (reduced) return
-    const rect = e.currentTarget.getBoundingClientRect()
-    const px = (e.clientX - rect.left) / Math.max(1, rect.width) - 0.5
-    const py = (e.clientY - rect.top) / Math.max(1, rect.height) - 0.5
-    window.cancelAnimationFrame(rafRef.current)
-    rafRef.current = window.requestAnimationFrame(() => {
-      const el = tiltRef.current
-      if (!el) return
-      el.style.setProperty('--hero-rx', `${-py * 8}deg`)
-      el.style.setProperty('--hero-ry', `${px * 10}deg`)
-    })
-  }
+      ? spec?.photo_url ?? wildlife!.url
+      : country.images.landmark.url
+  const activeCaption =
+    mediaMode === 'specialty' && (spec?.title || wildlife?.animal_name)
+      ? `${spec?.title ?? wildlife!.animal_name} · ${spec?.author ?? wildlife?.photographer_or_author ?? country.images.landmark.photographer_or_author}`
+      : `${country.images.landmark.label ?? country.capital} · ${country.images.landmark.photographer_or_author}`
+  const secondaryLabel = spec?.title ?? wildlife?.animal_name ?? 'Specialty'
 
   return (
     <section
-      className="spatial-glass-hero overture-hero"
-      aria-label={`${country.name} spatial glass hero`}
+      ref={heroRef}
+      className="huxley-hero-film"
+      aria-label={`${country.name} full-bleed world entrance`}
       data-country={country.iso2}
-      data-layout-variant={identity.variant}
+      data-topology={art.topologyId}
+      data-shader-engine={art.shaderEngine}
     >
-      {/* Multi-hue ambient gradient mesh (pure CSS — zero heavy blur filters) */}
-      <div className="spatial-mesh-aura" aria-hidden="true" />
+      {/* Real-time Pryzm WebGL GLSL Fluted-Glass Optical Stage (35mm grain + chromatic dispersion) */}
+      <PryzmOpticalStage
+        colorA={art.accentDark}
+        colorB={art.secondaryHex}
+        colorC={art.accentLight}
+        fluteCount={36}
+      />
 
-      <div className="spatial-hero-inner">
-        {/* Top sleek floating pill breadcrumb */}
-        <div className="spatial-top-row">
-          <Link to="/" className="glass-pill-link">
-            <ArrowLeft size={13} aria-hidden="true" />
-            <span>The Living Atlas</span>
-          </Link>
-          <div className="spatial-pill-group">
-            <span className="glass-pill-muted">{country.subregion}</span>
-            <span className="glass-pill-muted">{verifiedLabel}</span>
-            <span className="glass-pill-model">
-              <span className="glass-model-dot" style={{ background: modelPal.stroke }} />
-              {country.emb.emb_model}
-            </span>
-          </div>
+      {/* Full-Bleed Luminous Architecture / National Specialty Layer */}
+      <motion.div
+        className="huxley-hero-photo-layer"
+        style={reduced ? undefined : { y: bgY }}
+      >
+        <motion.img
+          key={`${country.iso2}-${mediaMode}`}
+          src={activeUrl}
+          alt={activeCaption}
+          className="huxley-hero-photo"
+          loading="eager"
+          initial={animate ? { opacity: 0.65, scale: 1.05 } : undefined}
+          animate={reduced ? { opacity: 0.94, scale: 1 } : { opacity: 0.94, scale: [1, 1.045, 1] }}
+          transition={
+            reduced
+              ? { duration: 0 }
+              : { opacity: { duration: 0.7 }, scale: { duration: 24, repeat: Infinity, ease: 'easeInOut' } }
+          }
+        />
+        {/* Targeted gradient only behind text zone and top/bottom 90px bars — leaves architecture vivid! */}
+        <div className="huxley-hero-vignette" aria-hidden="true" />
+      </motion.div>
+
+      {/* Center Colossal Masked Title + Native Calligraphy (ZERO stat boxes, ZERO pill soup!) */}
+      <motion.div
+        className="huxley-hero-center"
+        style={reduced ? undefined : { y: titleY }}
+      >
+        <div className="spatial-flag-cluster huxley-hero-flag">
+          <motion.img
+            layoutId={`country-hero-flag-${country.iso2}`}
+            src={country.images.flag.url}
+            alt={`Flag of ${country.name}`}
+            loading="eager"
+          />
         </div>
 
-        {/* Integrated Left + Right 3D Spatial Bento Grid */}
-        <div className="spatial-bento-grid">
-          {/* LEFT SPATIAL COLUMN */}
-          <div className="spatial-left-col">
-            <div className="spatial-flag-cluster">
-              <motion.img
-                layoutId={`country-hero-flag-${country.iso2}`}
-                src={country.images.flag.url}
-                alt={`Flag of ${country.name}`}
-                className="spatial-flag-img"
-                loading="eager"
-              />
-            </div>
+        <motion.div
+          className="huxley-native-calligraphy"
+          dir={scriptDir === 'rtl' ? 'rtl' : 'ltr'}
+          style={{ color: art.accentDark }}
+          initial={animate ? { clipPath: getNativeClipInitial(scriptDir), opacity: 0.5 } : undefined}
+          animate={animate ? { clipPath: 'inset(0 0% 0 0%)', opacity: 1 } : undefined}
+          transition={{ duration: 0.72, ease: [0.22, 1, 0.36, 1] }}
+        >
+          {country.native_name}
+        </motion.div>
 
-            <motion.div
-              className="spatial-native-script"
-              dir={scriptDir === 'rtl' ? 'rtl' : 'ltr'}
-              data-script-dir={scriptDir}
-              style={{
-                backgroundImage: identity.vividGradient,
-              }}
-              initial={animate ? { clipPath: getNativeClipInitial(scriptDir), opacity: 0.6 } : undefined}
-              animate={animate ? { clipPath: 'inset(0 0% 0 0%)', opacity: 1 } : undefined}
-              transition={{ duration: 0.56, ease: [0.22, 1, 0.36, 1] }}
-            >
-              {country.native_name}
-            </motion.div>
+        <motion.h1
+          className="huxley-colossal-title"
+          style={{ fontFamily: art.displayFont }}
+          initial={animate ? { opacity: 0, y: 36 } : undefined}
+          animate={animate ? { opacity: 1, y: 0 } : undefined}
+          transition={{ duration: 0.78, delay: animate ? 0.1 : 0, ease: [0.22, 1, 0.36, 1] }}
+        >
+          {country.name}
+        </motion.h1>
 
-            <motion.h1
-              className="spatial-country-title"
-              initial={animate ? { opacity: 0, y: 14 } : undefined}
-              animate={animate ? { opacity: 1, y: 0 } : undefined}
-              transition={{ duration: 0.5, delay: animate ? 0.14 : 0 }}
-            >
-              {country.name}
-            </motion.h1>
+        <motion.p
+          className="huxley-commission-line"
+          initial={animate ? { opacity: 0, y: 14 } : undefined}
+          animate={animate ? { opacity: 1, y: 0 } : undefined}
+          transition={{ duration: 0.65, delay: animate ? 0.25 : 0 }}
+        >
+          {country.emb.name} · Est. {formatFoundedYear(country.emb.founded_year)}
+        </motion.p>
+      </motion.div>
 
-            <p className="spatial-emb-sub">
-              <strong>{country.emb.name}</strong> — {country.official_name}
-            </p>
+      {/* Clean 3-Column Bottom Edge Bar (zero caption collisions!) */}
+      <div className="huxley-hero-footer">
+        <div className="huxley-hero-credit-col">
+          <span>{activeCaption}</span>
+        </div>
 
-            <div className="spatial-actions-row">
-              <button
-                type="button"
-                className="glass-cta-primary"
-                style={{ background: identity.ctaGradient }}
-                onClick={onExploreDossier}
-              >
-                <span>Read the Story</span> <ArrowDown size={15} aria-hidden="true" />
-              </button>
-              {onReplayCurtain && (
-                <button
-                  type="button"
-                  className="glass-cta-secondary"
-                  onClick={onReplayCurtain}
-                  aria-label={`Replay ${country.name} opening curtain`}
-                >
-                  <Play size={13} aria-hidden="true" /> Replay Intro
-                </button>
-              )}
-            </div>
+        <button type="button" className="ll-scroll-cue huxley-hero-scroll-col" onClick={onExploreDossier}>
+          <span>Scroll to Explore</span>
+          <ArrowDown size={13} aria-hidden="true" />
+        </button>
 
-            {/* 4 Translucent Glass Bento Stat Capsules */}
-            <div className="spatial-stats-grid" role="list" aria-label={`${country.name} key figures`}>
-              {stats.map((s, idx) => (
-                <motion.div
-                  key={s.label}
-                  className="glass-stat-capsule"
-                  role="listitem"
-                  initial={animate ? { opacity: 0, y: 14, scale: 0.96 } : undefined}
-                  animate={animate ? { opacity: 1, y: 0, scale: 1 } : undefined}
-                  transition={{ duration: 0.44, delay: animate ? 0.24 + idx * 0.06 : 0 }}
-                >
-                  <div className="glass-stat-kicker">{s.label}</div>
-                  <div className="glass-stat-num tabular-nums">
-                    <AnimatedStatNumeral value={s.figure} animate={animate} />
-                  </div>
-                  <div className="glass-stat-foot">{s.note}</div>
-                </motion.div>
-              ))}
-            </div>
-          </div>
-
-          {/* RIGHT SPATIAL 3D-TILTED LAYERED GLASS MEDIA DECK */}
-          <div
-            ref={tiltRef}
-            className="spatial-media-deck"
-            onMouseMove={onDeckMove}
-            onMouseLeave={() => window.cancelAnimationFrame(rafRef.current)}
-            style={{
-              transform: reduced
-                ? undefined
-                : `perspective(1100px) rotateX(var(--hero-rx, 0deg)) rotateY(var(--hero-ry, 0deg))`,
-            }}
-          >
-            {/* Primary Glass Photo Stage */}
-            <figure className="glass-main-photo-card ed-photo-frame">
-              <motion.img
-                key={`${country.iso2}-${mediaMode}`}
-                src={activePhotoUrl}
-                alt={activePhotoLabel}
-                loading="eager"
-                initial={animate ? { opacity: 0.72, scale: 1.05 } : undefined}
-                animate={{ opacity: 1, scale: 1 }}
-                transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
-              />
-              <figcaption className="glass-photo-caption">
-                <div>
-                  <div className="glass-cap-title">{activePhotoLabel}</div>
-                  <div className="glass-cap-credit">Photo: {activeCredit}</div>
-                </div>
-              </figcaption>
-            </figure>
-
-            {/* Floating Interactive Specialty Lens (click to swap Parliament <-> Specialty!) */}
+        <div className="huxley-hero-actions-col">
+          {(spec?.photo_url || wildlife?.url) && (
             <button
               type="button"
-              className={`glass-specialty-lens ${mediaMode === 'specialty' ? 'is-active' : ''}`}
+              className={`huxley-ghost-link ${mediaMode === 'specialty' ? 'is-active' : ''}`}
               onClick={() => setMediaMode((m) => (m === 'architecture' ? 'specialty' : 'architecture'))}
               aria-label={`Toggle between ${country.name} parliament architecture and ${secondaryLabel}`}
             >
-              <img src={mediaMode === 'architecture' ? secondaryPhotoUrl : country.images.landmark.url} alt="" />
-              <div className="glass-lens-meta">
-                <span className="glass-lens-kicker">{mediaMode === 'architecture' ? 'SPECIALTY' : 'PARLIAMENT'}</span>
-                <span className="glass-lens-name">{mediaMode === 'architecture' ? secondaryLabel : country.capital}</span>
-              </div>
+              {mediaMode === 'architecture' ? `View ${secondaryLabel} →` : 'View Architecture →'}
             </button>
-
-            {/* Floating Translucent Holo-Glass Territory Hologram (morphs shape between countries!) */}
-            <div className="glass-floating-holo">
-              <CountryBorderDraw
-                country={country}
-                animate={animate}
-                inkColor={identity.glow}
-                secondaryColor={identity.secondary}
-              />
-            </div>
-          </div>
+          )}
+          {onReplayCurtain && (
+            <button
+              type="button"
+              className="huxley-ghost-link"
+              onClick={onReplayCurtain}
+              aria-label={`Replay ${country.name} opening curtain`}
+            >
+              <Play size={11} aria-hidden="true" /> Replay Intro
+            </button>
+          )}
         </div>
       </div>
     </section>

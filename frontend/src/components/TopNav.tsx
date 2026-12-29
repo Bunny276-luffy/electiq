@@ -2,29 +2,37 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useLocation, useNavigate, useParams } from 'react-router-dom'
 import {
   Activity,
-  BookOpen,
   ChevronDown,
   Globe2,
   Moon,
-  Presentation,
   Search,
   Sun,
+  Volume2,
+  VolumeX,
 } from 'lucide-react'
 import { ALL_COUNTRIES, getCountryByIso2 } from '../data/electoralData'
+import { getCountryArt } from '../data/countryArtManifest'
 import { useTheme } from '../context/ThemeContext'
 import { useMotion } from '../context/MotionContext'
+import { useAtlasStore } from '../store/useAtlasStore'
+import { playCurtainWhoosh, playNavClick } from '../utils/webAudio'
 import { SpotlightSearchModal } from './SpotlightSearchModal'
 
 export function TopNav() {
   const { mode, toggleMode } = useTheme()
   const { motion, toggleMotion } = useMotion()
+  const soundEnabled = useAtlasStore((s) => s.soundEnabled)
+  const toggleSound = useAtlasStore((s) => s.toggleSound)
+  const triggerWipe = useAtlasStore((s) => s.triggerWipe)
   const location = useLocation()
   const navigate = useNavigate()
   const params = useParams<{ iso2?: string }>()
   const currentCountry = getCountryByIso2(params.iso2)
 
-  const isHomeOrDeck = location.pathname === '/' || location.pathname === '/presentation'
-  const isCinema = isHomeOrDeck
+  const isCinema =
+    location.pathname === '/' ||
+    location.pathname === '/presentation' ||
+    location.pathname.startsWith('/country/')
 
   const [open, setOpen] = useState(false)
   const [spotlightOpen, setSpotlightOpen] = useState(false)
@@ -80,6 +88,14 @@ export function TopNav() {
 
   const handleSelectCountry = (iso2: string) => {
     setOpen(false)
+    const target = getCountryByIso2(iso2)
+    if (target && motion === 'full') {
+      const art = getCountryArt(target)
+      triggerWipe(art.wipeStyle, art.accentLight, art.secondaryHex, target.name)
+      playCurtainWhoosh()
+    } else {
+      playNavClick()
+    }
     const subMatch = location.pathname.match(/^\/country\/[A-Za-z]{2}\/(divisions|formation|rules)$/)
     if (subMatch) {
       navigate(`/country/${iso2}/${subMatch[1]}`)
@@ -92,47 +108,43 @@ export function TopNav() {
     <>
       <header className={`top-nav ${isCinema ? 'cinema-nav' : ''}`}>
         <div className="top-nav-inner">
-          <Link to="/" className="brand-link" aria-label="ElectIQ The Living Atlas home">
+          <Link to="/" className="brand-link" aria-label="ElectIQ Sovereign 48 home">
             <span className="brand-mark" aria-hidden="true">
-              <Globe2 size={17} />
+              <Globe2 size={16} />
             </span>
             <div>
               <div className="brand-title">ElectIQ</div>
-              <div className="brand-sub">The Living Atlas</div>
+              <div className="brand-sub">SOVEREIGN 48</div>
             </div>
           </Link>
 
-          <nav className="nav-links" aria-label="Primary navigation">
-            <Link to="/" className={`nav-pill ${location.pathname === '/' ? 'active' : ''}`}>
-              <Globe2 size={14} aria-hidden="true" />
+          <nav className="nav-links editorial-nav-links" aria-label="Primary navigation">
+            <Link to="/" className={`editorial-nav-link ${location.pathname === '/' ? 'active' : ''}`}>
               Atlas
             </Link>
-            <Link to="/presentation" className={`nav-pill ${location.pathname === '/presentation' ? 'active' : ''}`}>
-              <Presentation size={14} aria-hidden="true" />
+            <Link to="/presentation" className={`editorial-nav-link ${location.pathname === '/presentation' ? 'active' : ''}`}>
               Presentation
             </Link>
-            <Link to="/knowledge" className={`nav-pill ${location.pathname === '/knowledge' ? 'active' : ''}`}>
-              <BookOpen size={14} aria-hidden="true" />
-              Knowledge &amp; Cluster
+            <Link to="/knowledge" className={`editorial-nav-link ${location.pathname === '/knowledge' ? 'active' : ''}`}>
+              Compare &amp; Quiz
             </Link>
           </nav>
 
           <div className="nav-actions">
             <button
               type="button"
-              className="spotlight-trigger"
+              className="nav-ghost-btn"
               onClick={() => setSpotlightOpen(true)}
               aria-label="Open Spotlight Search (Ctrl+K)"
             >
               <Search size={14} aria-hidden="true" />
               <span className="spotlight-label">Search</span>
-              <kbd className="kbd-hint">Ctrl K</kbd>
             </button>
 
             <div className="switcher-wrap" ref={wrapRef}>
               <button
                 type="button"
-                className="switcher-trigger"
+                className="nav-ghost-btn switcher-compact"
                 onClick={() => setOpen((v) => !v)}
                 aria-expanded={open}
                 aria-haspopup="listbox"
@@ -142,13 +154,13 @@ export function TopNav() {
                   <img
                     src={currentCountry.images.flag.url}
                     alt=""
-                    style={{ width: 20, height: 13, objectFit: 'cover', borderRadius: 2 }}
+                    style={{ width: 18, height: 12, objectFit: 'cover', borderRadius: 2 }}
                   />
                 )}
                 <span className="switcher-label">
-                  {currentCountry ? currentCountry.name : 'Switch Country'}
+                  {currentCountry ? currentCountry.name : 'Countries'}
                 </span>
-                <ChevronDown size={14} aria-hidden="true" />
+                <ChevronDown size={13} aria-hidden="true" />
               </button>
 
               {open && (
@@ -198,26 +210,46 @@ export function TopNav() {
               )}
             </div>
 
-            <button
-              type="button"
-              className="icon-btn"
-              onClick={toggleMotion}
-              title={`Motion: ${motion === 'full' ? 'Full' : 'Reduced'}`}
-              aria-label={`Toggle motion preference (currently ${motion})`}
-              aria-pressed={motion === 'reduced'}
-            >
-              <Activity size={15} style={{ opacity: motion === 'reduced' ? 0.4 : 1 }} aria-hidden="true" />
-            </button>
+            {/* Single sleek compact utility cluster (Sound · Motion · Theme) */}
+            <div className="nav-utility-cluster" role="group" aria-label="Display preferences">
+              <button
+                type="button"
+                className="nav-cluster-btn"
+                onClick={() => {
+                  toggleSound()
+                  if (!soundEnabled) window.setTimeout(() => playNavClick(), 25)
+                }}
+                title={soundEnabled ? 'Sound Effects: On' : 'Sound Effects: Muted'}
+                aria-label={soundEnabled ? 'Mute sound effects' : 'Enable sound effects'}
+                aria-pressed={soundEnabled}
+              >
+                {soundEnabled ? <Volume2 size={14} style={{ color: 'var(--atlas-gold)' }} aria-hidden="true" /> : <VolumeX size={14} style={{ opacity: 0.6 }} aria-hidden="true" />}
+              </button>
 
-            <button
-              type="button"
-              className="icon-btn"
-              onClick={toggleMode}
-              title={mode === 'dark' ? 'Switch to Warm Ivory Reading Mode' : 'Switch to Midnight Dark Mode'}
-              aria-label={mode === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
-            >
-              {mode === 'dark' ? <Sun size={15} aria-hidden="true" /> : <Moon size={15} aria-hidden="true" />}
-            </button>
+              <button
+                type="button"
+                className="nav-cluster-btn"
+                onClick={() => {
+                  playNavClick()
+                  toggleMotion()
+                }}
+                title={`Motion: ${motion === 'full' ? 'Cinema (Full)' : 'Quiet (Reduced)'}`}
+                aria-label={`Toggle motion preference (currently ${motion})`}
+                aria-pressed={motion === 'reduced'}
+              >
+                <Activity size={14} style={{ opacity: motion === 'reduced' ? 0.45 : 1 }} aria-hidden="true" />
+              </button>
+
+              <button
+                type="button"
+                className="nav-cluster-btn"
+                onClick={toggleMode}
+                title={mode === 'dark' ? 'Switch to Light Mode' : 'Switch to Dark Mode'}
+                aria-label={mode === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
+              >
+                {mode === 'dark' ? <Sun size={14} aria-hidden="true" /> : <Moon size={14} aria-hidden="true" />}
+              </button>
+            </div>
           </div>
         </div>
       </header>

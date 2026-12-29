@@ -207,12 +207,47 @@ export function getCleanAdminPair(country: CountryRecord): { headline: string; d
   const headline = (parenMatch ? parenMatch[1] : raw).trim()
   const inner = parenMatch ? parenMatch[2].trim() : ''
 
-  if (inner && inner.toLowerCase() !== headline.toLowerCase() && !headline.toLowerCase().includes(inner.toLowerCase())) {
-    return { headline, detail: inner }
+  const headlineWords = new Set(
+    headline
+      .toLowerCase()
+      .replace(/[()&,.:/-]/g, ' ')
+      .split(/\s+/)
+      .filter((w) => w.length >= 4)
+  )
+
+  const stripDuplicateWords = (candidate: string): string => {
+    const clean = candidate.trim()
+    if (!clean) return ''
+    if (clean.toLowerCase() === headline.toLowerCase()) return ''
+    if (headline.toLowerCase().includes(clean.toLowerCase())) return ''
+    // If candidate is like "Regions (Emirates)" and headline already has "Regions", keep just "Emirates"
+    const nested = clean.match(/^([^(]+)\(([^)]+)\)$/)
+    if (nested) {
+      const outer = nested[1].trim()
+      const nestedInner = nested[2].trim()
+      if (headlineWords.has(outer.toLowerCase())) {
+        return headlineWords.has(nestedInner.toLowerCase()) ? '' : nestedInner
+      }
+    }
+    const candWords = clean
+      .toLowerCase()
+      .replace(/[()&,.:/-]/g, ' ')
+      .split(/\s+/)
+      .filter((w) => w.length >= 4)
+    if (candWords.length > 0 && candWords.every((w) => headlineWords.has(w))) return ''
+    if (candWords.length > 1 && candWords.some((w) => headlineWords.has(w))) {
+      // Suppress noisy overlapping phrases like "Provinces & Districts" when headline already says "Provinces (25 Districts)"
+      return ''
+    }
+    return clean
   }
-  if (type && !headline.toLowerCase().includes(type.toLowerCase()) && type.toLowerCase() !== inner.toLowerCase()) {
-    return { headline, detail: type }
-  }
+
+  const cleanInner = stripDuplicateWords(inner)
+  if (cleanInner) return { headline, detail: cleanInner }
+
+  const cleanType = stripDuplicateWords(type)
+  if (cleanType) return { headline, detail: cleanType }
+
   return { headline, detail: 'First-level administrative units' }
 }
 

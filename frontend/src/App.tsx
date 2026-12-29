@@ -2,6 +2,7 @@ import { Component, lazy, Suspense, type ReactNode } from 'react'
 import { Navigate, Route, Routes } from 'react-router-dom'
 import { TopNav } from './components/TopNav'
 import { Footer } from './components/Footer'
+import { CulturalCurtainWipe } from './components/CulturalCurtainWipe'
 import { AsiaHubPage } from './pages/AsiaHubPage'
 
 const PresentationPage = lazy(() =>
@@ -46,6 +47,7 @@ class ErrorBoundary extends Component<{ children: ReactNode }, { hasError: boole
 export function App() {
   return (
     <div className="app-shell">
+      <CulturalCurtainWipe />
       <ErrorBoundary>
         <Routes>
         <Route

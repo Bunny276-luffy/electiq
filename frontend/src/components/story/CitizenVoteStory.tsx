@@ -7,6 +7,7 @@ import {
   formatVotingAge,
   getSystemArchetype,
 } from '../../data/electoralData'
+import { VotingHardwareSandbox } from './VotingHardwareSandbox'
 import type { CountryRecord } from '../../types/electiq'
 
 interface VoteStep {
@@ -206,7 +207,7 @@ export function CitizenVoteStory({ country }: { country: CountryRecord }) {
         )}
       </div>
 
-      <div className="story-four-grid" role="tablist" aria-label="Voting steps">
+      <div className="open-vote-steps" role="tablist" aria-label="Voting steps">
         {steps.map((st, idx) => {
           const Icon = ICONS[idx] ?? CheckCircle2
           const isAct = selected === idx
@@ -217,24 +218,26 @@ export function CitizenVoteStory({ country }: { country: CountryRecord }) {
               role="tab"
               aria-selected={isAct}
               onClick={() => setSelected(idx)}
-              className={`story-step-card ${isAct ? 'is-open' : ''}`}
+              className={`open-hairline-col open-vote-step ${isAct ? 'is-active' : ''}`}
             >
-              <div className="story-step-head" style={{ marginBottom: 10 }}>
-                <span className="story-step-badge">{st.num}</span>
-                <Icon size={16} style={{ marginLeft: 'auto', color: 'var(--country-primary)' }} aria-hidden="true" />
+              <div className="open-col-top">
+                <span className="open-col-num tabular-nums">0{st.num}</span>
+                <Icon size={14} style={{ marginLeft: 'auto', color: 'var(--country-primary)' }} aria-hidden="true" />
               </div>
-              <div className="story-card-headline" style={{ fontSize: '1.08rem' }}>{st.title}</div>
-              <div className="story-kicker" style={{ marginTop: 4 }}>{st.summary}</div>
+              <div className="open-col-title" style={{ fontSize: '1.18rem' }}>{st.title}</div>
+              <div className="open-col-meta">{st.summary}</div>
             </button>
           )
         })}
       </div>
 
-      <div className="story-panel">
-        <div className="story-kicker">Step {current.num} · {current.summary}</div>
-        <h3 className="story-panel-title">{current.title}</h3>
-        <p className="story-muted" style={{ marginTop: 6 }}>{current.detail}</p>
+      <div className="open-vote-detail-band">
+        <div className="huxley-rail-index">STEP 0{current.num} · {current.summary}</div>
+        <h3 className="open-vote-detail-title">{current.title}</h3>
+        <p className="open-col-body" style={{ maxWidth: 720 }}>{current.detail}</p>
       </div>
+
+      <VotingHardwareSandbox country={country} />
     </div>
   )
 }

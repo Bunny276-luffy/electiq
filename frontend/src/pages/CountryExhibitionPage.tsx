@@ -1,33 +1,33 @@
 import { useCallback, useEffect, useRef, useState, type CSSProperties } from 'react'
 import { Link, useLocation, useNavigate, useParams } from 'react-router-dom'
-import { AnimatePresence, motion, useScroll, useSpring } from 'framer-motion'
-import { ArrowLeft, BookOpenCheck, Building2, Landmark, Scale } from 'lucide-react'
+import { AnimatePresence, motion } from 'framer-motion'
+import { ArrowLeft } from 'lucide-react'
 import {
   formatVerifiedDate,
-  getAdjacentCountries,
   getCountryByIso2,
   getLatestIpuSnapshotDate,
   getPalette,
 } from '../data/electoralData'
-import { getCountryIdentity } from '../data/countryIdentity'
+import { getCountryArt } from '../data/countryArtManifest'
 import { useTheme } from '../context/ThemeContext'
 import { useMotion } from '../context/MotionContext'
 import { CountryOvertureHero } from '../components/CountryOvertureHero'
 import { CountryTheaterCurtain } from '../components/CountryTheaterCurtain'
-import { AtAGlanceVisualGrid } from '../components/story/AtAGlanceVisualGrid'
+import { FilmProgressRail } from '../components/FilmProgressRail'
+import { HuxleyCommissionLore } from '../components/HuxleyCommissionLore'
 import { ParliamentVisualBuilder } from '../components/story/ParliamentVisualBuilder'
 import { RefereeAndHistoryVisual } from '../components/story/RefereeAndHistoryVisual'
 import { CitizenVoteStory } from '../components/story/CitizenVoteStory'
+import { NationFilmstrip } from '../components/NationFilmstrip'
 import { SourcesList } from '../components/SourcesList'
 
+export type ChapterId = 'overview' | 'formation' | 'divisions' | 'rules'
 
-export type ChapterId = 'overview' | 'divisions' | 'formation' | 'rules'
-
-const SECTIONS: Array<{ id: ChapterId; label: string; short: string; icon: typeof Landmark }> = [
-  { id: 'overview', label: 'At a Glance', short: 'Glance', icon: Landmark },
-  { id: 'divisions', label: 'Lawmaking Chambers', short: 'Chambers', icon: Building2 },
-  { id: 'formation', label: 'How It Started', short: 'Started', icon: BookOpenCheck },
-  { id: 'rules', label: 'How Votes Count', short: 'Voting', icon: Scale },
+const FILM_ACTS: Array<{ id: ChapterId; num: string; label: string }> = [
+  { id: 'overview', num: '01', label: 'Entrance' },
+  { id: 'formation', num: '02', label: 'Mandate & Lore' },
+  { id: 'divisions', num: '03', label: 'The Chamber' },
+  { id: 'rules', num: '04', label: 'Voting Day' },
 ]
 
 function routeToChapter(pathname: string): ChapterId {
@@ -43,8 +43,6 @@ export function CountryExhibitionPage() {
   const navigate = useNavigate()
   const { mode } = useTheme()
   const { reduced } = useMotion()
-  const { scrollYProgress } = useScroll()
-  const scaleX = useSpring(scrollYProgress, { stiffness: 220, damping: 32, restDelta: 0.001 })
   const country = getCountryByIso2(iso2)
   const initialChapter = routeToChapter(location.pathname)
   const [activeChapter, setActiveChapter] = useState<ChapterId>(initialChapter)
@@ -68,28 +66,41 @@ export function CountryExhibitionPage() {
 
   const sectionRefs = useRef<Record<ChapterId, HTMLElement | null>>({
     overview: null,
-    divisions: null,
     formation: null,
+    divisions: null,
     rules: null,
   })
 
   useEffect(() => {
     if (!country) return
     const p = getPalette(country, mode)
-    const id = getCountryIdentity(country)
-    document.documentElement.style.setProperty('--country-primary', mode === 'dark' ? id.accentDark : id.accentLight)
-    document.documentElement.style.setProperty('--country-accent', p.accent_hex)
-    document.documentElement.style.setProperty('--country-glow', id.glow)
-    document.documentElement.style.setProperty('--country-secondary', id.secondary)
+    const art = getCountryArt(country)
+    document.documentElement.style.setProperty('--country-primary', mode === 'dark' ? art.accentDark : art.accentLight)
+    document.documentElement.style.setProperty('--country-accent', art.secondaryHex)
+    document.documentElement.style.setProperty('--country-glow', art.accentDark)
+    document.documentElement.style.setProperty('--country-secondary', art.secondaryHex)
     document.documentElement.style.setProperty('--country-on-primary', p.text_on_primary_hex)
-    document.title = `${country.name} (${country.native_name}) — ElectIQ`
+    document.title = `${country.name} (${country.native_name}) — ElectIQ // SOVEREIGN 48`
     return () => {
-      document.title = 'ElectIQ — The Living Atlas of Asian Governance'
+      document.title = 'ElectIQ // SOVEREIGN 48 — Spatial Civic Atlas of Asia'
     }
   }, [country, mode])
 
   const skipScrollEffectRef = useRef(false)
   const handleCurtainComplete = useCallback(() => setCurtainOpen(false), [])
+
+  const scrollToSectionCleanly = useCallback((el: HTMLElement | null) => {
+    if (!el || typeof window === 'undefined') return
+    const top = Math.max(0, Math.round(el.getBoundingClientRect().top + window.scrollY - 112))
+    if (top === 0 && window.scrollY === 0) return
+    const lenis = (window as unknown as { __electiqLenis?: { scrollTo: (y: number, opts?: { immediate?: boolean; force?: boolean }) => void } | null }).__electiqLenis
+    if (lenis && typeof lenis.scrollTo === 'function') {
+      lenis.scrollTo(top, { immediate: true, force: true })
+    }
+    if (typeof window.scrollTo === 'function') {
+      window.scrollTo(0, top)
+    }
+  }, [])
 
   useEffect(() => {
     if (skipScrollEffectRef.current) {
@@ -99,35 +110,36 @@ export function CountryExhibitionPage() {
     const targetChapter = routeToChapter(location.pathname)
     setActiveChapter(targetChapter)
     if (targetChapter !== 'overview') {
-      const el = sectionRefs.current[targetChapter]
-      if (el && typeof el.scrollIntoView === 'function') {
-        const id = window.setTimeout(() => {
-          el.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' })
-        }, 60)
+      const el = sectionRefs.current[targetChapter] ?? document.getElementById(targetChapter)
+      if (el) {
+        const id = window.setTimeout(() => scrollToSectionCleanly(el), 90)
         return () => window.clearTimeout(id)
       }
     }
-  }, [location.pathname, iso2, reduced])
+  }, [location.pathname, iso2, scrollToSectionCleanly])
 
   useEffect(() => {
-    if (typeof window === 'undefined' || typeof IntersectionObserver === 'undefined') return
-    const elements = SECTIONS.map((ch) => sectionRefs.current[ch.id]).filter(Boolean) as HTMLElement[]
-    if (elements.length === 0) return
-
-    const obs = new IntersectionObserver(
-      (entries) => {
-        const visible = entries
-          .filter((e) => e.isIntersecting)
-          .sort((a, b) => b.intersectionRatio - a.intersectionRatio)
-        if (visible[0]) {
-          const cid = visible[0].target.getAttribute('data-chapter') as ChapterId | null
-          if (cid) setActiveChapter(cid)
+    if (typeof window === 'undefined') return
+    const onScroll = () => {
+      const anchor = window.innerHeight * 0.34
+      let current: ChapterId = 'overview'
+      for (const ch of FILM_ACTS) {
+        const el = sectionRefs.current[ch.id] ?? document.getElementById(ch.id)
+        if (!el) continue
+        const rect = el.getBoundingClientRect()
+        if (rect.top <= anchor) {
+          current = ch.id
         }
-      },
-      { rootMargin: '-140px 0px -45% 0px', threshold: [0.15, 0.35, 0.6] }
-    )
-    elements.forEach((el) => obs.observe(el))
-    return () => obs.disconnect()
+      }
+      setActiveChapter(current)
+    }
+    onScroll()
+    window.addEventListener('scroll', onScroll, { passive: true })
+    window.addEventListener('resize', onScroll, { passive: true })
+    return () => {
+      window.removeEventListener('scroll', onScroll)
+      window.removeEventListener('resize', onScroll)
+    }
   }, [iso2])
 
   if (!country) {
@@ -146,27 +158,22 @@ export function CountryExhibitionPage() {
     )
   }
 
-  const palette = getPalette(country, mode)
-  const identity = getCountryIdentity(country)
-  const { prev, next } = getAdjacentCountries(country.iso2)
+  const art = getCountryArt(country)
   const verifiedLabel = formatVerifiedDate()
   const ipuSnapshotDate = getLatestIpuSnapshotDate(country)
-  const readablePrimary = mode === 'dark' ? identity.accentDark : identity.accentLight
+  const readablePrimary = mode === 'dark' ? art.accentDark : art.accentLight
 
   const cssVars = {
     '--country-primary': readablePrimary,
-    '--country-accent': palette.accent_hex,
-    '--country-glow': identity.glow,
-    '--country-secondary': identity.secondary,
-    '--country-cta-bg': identity.ctaBg,
-    '--country-cta-text': identity.ctaText,
-    '--country-surface': palette.surface_tint,
-    '--country-surface-tint': identity.surfaceTintHex,
-    '--country-surface-dark-tint': identity.surfaceDarkTintHex,
-    '--country-light-paper': identity.lightPaper,
-    '--country-dark-paper': identity.darkPaper,
-    '--country-hero-bg': identity.heroBg,
-    '--country-vivid-gradient': identity.vividGradient,
+    '--country-accent': art.secondaryHex,
+    '--country-glow': art.accentDark,
+    '--country-secondary': art.secondaryHex,
+    '--country-cta-bg': art.accentLight,
+    '--country-cta-text': '#ffffff',
+    '--country-surface': art.surfaceLightHex,
+    '--country-surface-tint': art.accentLight,
+    '--country-surface-dark-tint': art.surfaceDarkHex,
+    '--country-display-font': art.displayFont,
     '--country-on-primary': mode === 'dark' ? '#070b14' : '#ffffff',
   } as CSSProperties
 
@@ -177,22 +184,23 @@ export function CountryExhibitionPage() {
       skipScrollEffectRef.current = true
       navigate(targetPath, { replace: true })
     }
-    const el = sectionRefs.current[id]
-    if (el && typeof el.scrollIntoView === 'function') {
-      el.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' })
-    }
+    const el = sectionRefs.current[id] ?? document.getElementById(id)
+    scrollToSectionCleanly(el)
+    window.setTimeout(() => scrollToSectionCleanly(document.getElementById(id)), 40)
   }
 
   return (
     <AnimatePresence mode="wait">
       <motion.div
         key={country.iso2}
-        className="country-exhibition-shell"
+        className="huxley-film-shell"
+        data-topology={art.topologyId}
+        data-shader-engine={art.shaderEngine}
         style={cssVars}
-        initial={reduced ? undefined : { opacity: 0.88 }}
+        initial={reduced ? undefined : { opacity: 0.9 }}
         animate={{ opacity: 1 }}
-        exit={reduced ? undefined : { opacity: 0.82 }}
-        transition={{ duration: reduced ? 0 : 0.18, ease: [0.22, 1, 0.36, 1] }}
+        exit={reduced ? undefined : { opacity: 0.85 }}
+        transition={{ duration: reduced ? 0 : 0.25, ease: [0.22, 1, 0.36, 1] }}
       >
         <CountryTheaterCurtain
           key={`${country.iso2}-${curtainKey}`}
@@ -202,144 +210,89 @@ export function CountryExhibitionPage() {
           onComplete={handleCurtainComplete}
         />
 
-        <CountryOvertureHero
-          country={country}
-          skipEntrance={initialChapter !== 'overview'}
-          onExploreDossier={() => jumpToChapter('overview')}
-          onReplayCurtain={() => {
-            setCurtainKey((k) => k + 1)
-            setCurtainOpen(true)
-          }}
+        {/* Razor-Thin Right-Edge Vertical Film Progress Rail (replaces bulky middle sub-navbar!) */}
+        <FilmProgressRail
+          chapters={FILM_ACTS}
+          activeId={activeChapter}
+          onJump={(id) => jumpToChapter(id as ChapterId)}
         />
 
-        {/* Floating Frosted-Glass Pill Dock (strictly one of only two blurred surfaces!) */}
-        <div className="sticky-chapter-bar floating-glass-dock-wrap" role="navigation" aria-label={`${country.name} sections`}>
-          {!reduced && (
-            <motion.div
-              className="vivid-scroll-progress"
-              style={{ scaleX, background: identity.vividGradient }}
-              aria-hidden="true"
-            />
-          )}
-          <div className="floating-glass-dock">
-            <div className="floating-dock-tabs">
-              {SECTIONS.map((sec) => {
-                const Icon = sec.icon
-                const isActive = activeChapter === sec.id
-                return (
-                  <button
-                    key={sec.id}
-                    type="button"
-                    onMouseDown={(e) => {
-                      if (e.button === 1) e.preventDefault()
-                    }}
-                    onClick={() => jumpToChapter(sec.id)}
-                    aria-current={isActive ? 'location' : undefined}
-                    className={`dock-chapter-btn chapter-btn ${isActive ? 'active' : ''}`}
-                  >
-                    {isActive && (
-                      <motion.span
-                        layoutId="floating-dock-pill"
-                        className="dock-active-pill"
-                        style={{
-                          background: `color-mix(in srgb, ${identity.glow} 24%, rgba(255,255,255,0.12))`,
-                          borderColor: `color-mix(in srgb, ${identity.glow} 52%, transparent)`,
-                        }}
-                        transition={reduced ? { duration: 0 } : { type: 'spring', stiffness: 420, damping: 32 }}
-                        aria-hidden="true"
-                      />
-                    )}
-                    <Icon size={14} aria-hidden="true" style={{ position: 'relative', zIndex: 1 }} />
-                    <span className="dock-label-full" style={{ position: 'relative', zIndex: 1 }}>{sec.label}</span>
-                    <span className="dock-label-short" style={{ position: 'relative', zIndex: 1 }}>{sec.short}</span>
-                  </button>
-                )
-              })}
-            </div>
-            <Link to="/knowledge" className="dock-compare-link">
-              Compare →
-            </Link>
-          </div>
-        </div>
-
-        {/* 4 Brand-New Simple Visual Story Modules */}
-        <div className="editorial-body">
-          <section
-            id="overview"
-            data-chapter="overview"
-            ref={(el) => {
-              sectionRefs.current.overview = el
+        {/* ACT 01 — Full-Bleed World Entrance (100vh) */}
+        <div
+          id="overview"
+          data-chapter="overview"
+          ref={(el) => {
+            sectionRefs.current.overview = el
+          }}
+        >
+          <CountryOvertureHero
+            country={country}
+            skipEntrance={initialChapter !== 'overview'}
+            onExploreDossier={() => jumpToChapter('formation')}
+            onReplayCurtain={() => {
+              setCurtainKey((k) => k + 1)
+              setCurtainOpen(true)
             }}
-            className="exhibition-chapter"
-          >
-            <AtAGlanceVisualGrid country={country} />
-          </section>
-
-          <section
-            id="divisions"
-            data-chapter="divisions"
-            ref={(el) => {
-              sectionRefs.current.divisions = el
-            }}
-            className="exhibition-chapter"
-          >
-            <ParliamentVisualBuilder country={country} />
-          </section>
-
-          <section
-            id="formation"
-            data-chapter="formation"
-            ref={(el) => {
-              sectionRefs.current.formation = el
-            }}
-            className="exhibition-chapter"
-          >
-            <RefereeAndHistoryVisual country={country} />
-          </section>
-
-          <section
-            id="rules"
-            data-chapter="rules"
-            ref={(el) => {
-              sectionRefs.current.rules = el
-            }}
-            className="exhibition-chapter"
-          >
-            <CitizenVoteStory country={country} />
-          </section>
-
-          <SourcesList
-            sources={country.sources}
-            dataNotes={country.data_notes}
-            ipuSnapshotDate={ipuSnapshotDate}
           />
-
-          <p style={{ marginTop: 22, fontSize: '0.75rem', color: 'var(--text-muted)', fontStyle: 'italic' }}>
-            {country.theme.motif_caption} · {verifiedLabel}
-          </p>
-
-          <nav className="adjacent-nav" aria-label="Adjacent Asian states">
-            <Link to={`/country/${prev.iso2}`} className="adjacent-link">
-              <img src={prev.images.flag.url} alt="" style={{ width: 28, height: 18, objectFit: 'cover', borderRadius: 4 }} />
-              <div>
-                <div style={{ fontSize: '0.75rem', textTransform: 'uppercase', letterSpacing: '0.1em', color: 'var(--text-muted)' }}>
-                  ← Previous
-                </div>
-                <div style={{ fontFamily: 'var(--font-serif)', fontSize: '1.15rem', fontWeight: 600 }}>{prev.name}</div>
-              </div>
-            </Link>
-
-            <Link to={`/country/${next.iso2}`} className="adjacent-link" style={{ marginLeft: 'auto', textAlign: 'right' }}>
-              <div>
-                <div style={{ fontSize: '0.75rem', textTransform: 'uppercase', letterSpacing: '0.1em', color: 'var(--text-muted)' }}>
-                  Next →
-                </div>
-                <div style={{ fontFamily: 'var(--font-serif)', fontSize: '1.15rem', fontWeight: 600 }}>{next.name}</div>
-              </div>
-              <img src={next.images.flag.url} alt="" style={{ width: 28, height: 18, objectFit: 'cover', borderRadius: 4 }} />
-            </Link>
-          </nav>
         </div>
+
+        {/* ACT 02 — Monumental Election Commission Lore & Dates (Huxley # 1950 / # 543 / # 18+) */}
+        <section
+          id="formation"
+          data-chapter="formation"
+          ref={(el) => {
+            sectionRefs.current.formation = el
+          }}
+          className="huxley-film-act"
+        >
+          <div className="huxley-act-inner">
+            <HuxleyCommissionLore country={country} />
+            <div style={{ marginTop: 72 }}>
+              <RefereeAndHistoryVisual country={country} />
+            </div>
+          </div>
+        </section>
+
+        {/* ACT 03 — Open-Space Illuminated Chamber & Territory Sculpture */}
+        <section
+          id="divisions"
+          data-chapter="divisions"
+          ref={(el) => {
+            sectionRefs.current.divisions = el
+          }}
+          className="huxley-film-act huxley-act-obsidian"
+        >
+          <div className="huxley-act-inner">
+            <ParliamentVisualBuilder country={country} />
+          </div>
+        </section>
+
+        {/* ACT 04 — Tactile Voting Spotlight & Sources */}
+        <section
+          id="rules"
+          data-chapter="rules"
+          ref={(el) => {
+            sectionRefs.current.rules = el
+          }}
+          className="huxley-film-act"
+        >
+          <div className="huxley-act-inner">
+            <CitizenVoteStory country={country} />
+            <div style={{ marginTop: 56 }}>
+              <SourcesList
+                sources={country.sources}
+                dataNotes={country.data_notes}
+                ipuSnapshotDate={ipuSnapshotDate}
+              />
+              <p style={{ marginTop: 18, fontSize: '0.75rem', color: 'var(--text-muted)', fontStyle: 'italic' }}>
+                {country.theme.motif_caption} · {verifiedLabel}
+              </p>
+            </div>
+          </div>
+        </section>
+
+        {/* Pre-Footer Huxley Horizontal Atmospheric Nation Selector Filmstrip */}
+        <NationFilmstrip current={country} />
       </motion.div>
     </AnimatePresence>
   )

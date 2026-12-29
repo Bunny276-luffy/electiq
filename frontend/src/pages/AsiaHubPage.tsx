@@ -1,7 +1,7 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { motion } from 'framer-motion'
-import { ArrowDown, ArrowRight, Presentation, Search } from 'lucide-react'
+import { AnimatePresence, motion, useScroll, useTransform } from 'framer-motion'
+import { ArrowDown, ArrowRight, Search } from 'lucide-react'
 import {
   ALL_COUNTRIES,
   EMB_MODELS,
@@ -12,25 +12,61 @@ import {
 import { MODEL_PALETTE } from '../data/asiaGeoData'
 import {
   AsiaFlatMapSection,
-  HeroGlobeTop,
   MobileTapPreviewSheet,
   useSharedAsiaAtlas,
 } from '../components/UnifiedGlobeAtlas'
+import { AsiaGlobe3D } from '../components/AsiaGlobe3D'
+import { PryzmOpticalStage } from '../components/PryzmOpticalStage'
 import { ArchitecturalGalleryStrip } from '../components/ArchitecturalGalleryStrip'
 import { FlagMarqueeRibbon } from '../components/FlagMarqueeRibbon'
 import { CountryCard } from '../components/CountryCard'
-import { SpotlightSearchModal } from '../components/SpotlightSearchModal'
+import { useMotion } from '../context/MotionContext'
 import type { EmbModel, Subregion } from '../types/electiq'
 
+let hasShownPreloader = false
+
 export function AsiaHubPage() {
+  const { reduced } = useMotion()
   const atlas = useSharedAsiaAtlas()
+  const heroRef = useRef<HTMLElement>(null)
+
+  const [preloaderCount, setPreloaderCount] = useState(0)
+  const [preloaderDone, setPreloaderDone] = useState(() => hasShownPreloader || reduced)
+
   const [subregion, setSubregion] = useState<Subregion | 'ALL'>('ALL')
   const [modelFilter, setModelFilter] = useState<EmbModel | 'ALL'>('ALL')
   const [query, setQuery] = useState('')
-  const [spotlightOpen, setSpotlightOpen] = useState(false)
 
   const govCounts = useMemo(() => getGovernanceCounts(), [])
   const subCounts = useMemo(() => getSubregionCounts(), [])
+
+  // Choreographed 0.8s Architectural Counter Preloader (00 -> 48)
+  useEffect(() => {
+    if (preloaderDone) return
+    hasShownPreloader = true
+    const start = performance.now()
+    const dur = 720
+    let rafId = 0
+    const tick = (now: number) => {
+      const p = Math.min(1, (now - start) / dur)
+      setPreloaderCount(Math.round(p * 48))
+      if (p < 1) {
+        rafId = window.requestAnimationFrame(tick)
+      } else {
+        window.setTimeout(() => setPreloaderDone(true), 100)
+      }
+    }
+    rafId = window.requestAnimationFrame(tick)
+    return () => window.cancelAnimationFrame(rafId)
+  }, [preloaderDone])
+
+  // Subtle parallax depth on scroll (NEVER hides headline behind globe!)
+  const { scrollYProgress } = useScroll({
+    target: heroRef,
+    offset: ['start start', 'end start'],
+  })
+  const titleY = useTransform(scrollYProgress, [0, 1], ['0%', '-12%'])
+  const globeScale = useTransform(scrollYProgress, [0, 1], [1, 1.07])
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase()
@@ -50,81 +86,89 @@ export function AsiaHubPage() {
   }, [subregion, modelFilter, query])
 
   return (
-    <div>
-      {/* UNIFIED CINEMATIC MIDNIGHT NAVY HERO: 3D GLOBE UNROLLING INTO 2D ATLAS */}
-      <section className="atlas-cinema-hero" aria-labelledby="atlas-hero-title">
-        <div className="atlas-cinema-grid">
+    <div className="ll-home-root">
+      {/* Crisp 0.8s Architectural Counter Preloader */}
+      <AnimatePresence>
+        {!preloaderDone && (
           <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
+            className="ll-preloader"
+            initial={{ opacity: 1 }}
+            exit={{ opacity: 0, transition: { duration: 0.4, ease: [0.65, 0, 0.35, 1] } }}
+            onClick={() => setPreloaderDone(true)}
+            aria-hidden="true"
           >
-            <div className="eyebrow">Plate I · ElectIQ Digital Museum · 48 Sovereign States</div>
-            <h1 id="atlas-hero-title" className="atlas-hero-title">
-              The <em>Living Atlas</em> of Asian Governance
-            </h1>
-            <p className="atlas-hero-lede">
-              An editorial museum and cited constitutional reference exploring how forty-eight Asian nations—from
-              independent election commissions to dual-ballot diets and consultative councils—choose or appoint those
-              who govern.
-            </p>
-
-            <button
-              type="button"
-              className="atlas-hero-search"
-              onClick={() => setSpotlightOpen(true)}
-              aria-label="Open Spotlight country search"
-            >
-              <Search size={15} style={{ color: 'var(--atlas-gold)' }} aria-hidden="true" />
-              <span style={{ flex: 1, textAlign: 'left' }}>Search any country, commission, or system…</span>
-              <kbd className="kbd-hint">Ctrl K</kbd>
-            </button>
-
-            <div className="atlas-hero-actions">
-              <Link to="/country/IN" className="btn btn-gold">
-                Enter Exhibition <ArrowRight size={15} aria-hidden="true" />
-              </Link>
-              <Link to="/presentation" className="btn btn-ghost-ivory">
-                <Presentation size={15} aria-hidden="true" /> Briefing Deck
-              </Link>
+            <div className="ll-preloader-num tabular-nums">
+              {String(preloaderCount).padStart(2, '0')}
             </div>
+            <div className="ll-preloader-cap">SOVEREIGN STATES · ASIA</div>
+          </motion.div>
+        )}
+      </AnimatePresence>
 
-            <div className="atlas-hero-metrics">
-              <div>
-                <div className="atlas-hero-metric-num tabular-nums">48</div>
-                <div className="atlas-hero-metric-label">Sovereign States</div>
-              </div>
-              <div>
-                <div className="atlas-hero-metric-num tabular-nums">{govCounts['Independent Commission']}</div>
-                <div className="atlas-hero-metric-label">Independent EMBs</div>
-              </div>
-              <div>
-                <div className="atlas-hero-metric-num tabular-nums">144</div>
-                <div className="atlas-hero-metric-label">Verified Media</div>
-              </div>
-              <div>
-                <div className="atlas-hero-metric-num tabular-nums">5</div>
-                <div className="atlas-hero-metric-label">UN Sub-Regions</div>
-              </div>
+      {/* FULL-BLEED ASYMMETRIC EDITORIAL HERO — 100% UNOBSTRUCTED TITLE + UNOBSTRUCTED 3D GLOBE */}
+      <section ref={heroRef} className="ll-hero-viewport" aria-labelledby="atlas-hero-title">
+        <PryzmOpticalStage
+          colorA="#c9a45c"
+          colorB="#312e81"
+          colorC="#0f766e"
+          preferCss
+        />
+
+        <div className="ll-split-stage">
+          {/* LEFT: 100% Unobstructed Foreground Display Masthead */}
+          <motion.div
+            className="ll-editorial-masthead"
+            style={reduced ? undefined : { y: titleY }}
+          >
+            <div className="ll-masthead-kicker">ELECTIQ // SOVEREIGN 48</div>
+            <h1 id="atlas-hero-title" className="ll-masthead-title">
+              The <em>Living</em>
+              <br />
+              Atlas
+            </h1>
+            <p className="ll-masthead-sub">
+              48 Asian nations. One spatial civic atlas.
+            </p>
+            <div className="ll-masthead-cta">
+              <Link to="/country/IN" className="ll-primary-link">
+                <span>Enter Exhibition</span>
+                <ArrowRight size={15} aria-hidden="true" />
+              </Link>
+              <a href="#asia-map" className="ll-secondary-link">
+                2D Vector Atlas
+              </a>
             </div>
           </motion.div>
 
+          {/* RIGHT: Unobstructed Full-Scale 3D Globe & Morphing Constellation */}
           <motion.div
-            initial={{ opacity: 0, scale: 0.97 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1], delay: 0.05 }}
+            className="ll-globe-stage"
+            style={reduced ? undefined : { scale: globeScale }}
           >
-            <HeroGlobeTop {...atlas} />
+            <AsiaGlobe3D
+              minimalChrome
+              activeModel={atlas.activeModel}
+              selectedIso2={atlas.selectedIso}
+              onSelectCountry={atlas.setSelectedIso}
+              onTapPreview={(c) => atlas.onTapPreview(c)}
+            />
           </motion.div>
         </div>
 
-        <a href="#asia-map" className="atlas-scroll-cue" aria-label="Scroll to interactive 2D map of Asia">
-          <span>Scroll to 2D Map of Asia</span>
-          <ArrowDown size={13} aria-hidden="true" />
-        </a>
+        {/* Minimal Footer Cue */}
+        <div className="ll-hero-bottom-cue">
+          <span className="ll-cue-meta">48 SOVEREIGN STATES · VERIFIED DEC 2026</span>
+          <a href="#asia-map" className="ll-scroll-cue" aria-label="Scroll to interactive 2D map of Asia">
+            <span>Scroll to Explore</span>
+            <ArrowDown size={13} aria-hidden="true" />
+          </a>
+          <Link to="/knowledge" className="ll-cue-enter">
+            Compare &amp; Quiz →
+          </Link>
+        </div>
       </section>
 
-      {/* INTERACTIVE 2D ASIA VECTOR MAP (Always visible right below the 3D Globe!) */}
+      {/* INTERACTIVE 2D ASIA VECTOR MAP */}
       <AsiaFlatMapSection {...atlas} />
 
       <MobileTapPreviewSheet
@@ -133,18 +177,18 @@ export function AsiaHubPage() {
         onEnter={atlas.onEnterCountry}
       />
 
-      {/* SLEEK 48-FLAG INFINITE RIBBON */}
+      {/* SLEEK 48-FLAG & SPECIALTY INFINITE RIBBON */}
       <FlagMarqueeRibbon />
 
-      {/* PLATE II: ASYMMETRIC ARCHITECTURAL GALLERY STRIP */}
+      {/* ASYMMETRIC ARCHITECTURAL GALLERY STRIP */}
       <ArchitecturalGalleryStrip />
 
-      {/* PLATE III: CALM WARM MUSEUM IVORY 48-COUNTRY DIRECTORY */}
+      {/* COMPLETE 48-COUNTRY DIRECTORY */}
       <section className="atlas-directory-section" id="directory" aria-labelledby="directory-heading">
         <div className="container">
           <div style={{ marginBottom: 32, display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', flexWrap: 'wrap', gap: 18 }}>
             <div>
-              <div className="eyebrow-ink">Plate III · Complete Collection</div>
+              <div className="eyebrow-ink">Complete Collection</div>
               <h2
                 id="directory-heading"
                 style={{ fontFamily: 'var(--font-serif)', fontSize: 'clamp(2.1rem, 3.6vw, 3.1rem)', fontWeight: 500, marginTop: 8 }}
@@ -236,8 +280,6 @@ export function AsiaHubPage() {
           )}
         </div>
       </section>
-
-      <SpotlightSearchModal open={spotlightOpen} onClose={() => setSpotlightOpen(false)} />
     </div>
   )
 }

@@ -21,6 +21,7 @@ import {
 import { MODEL_PALETTE } from '../data/asiaGeoData'
 import { AsiaGlobe3D } from '../components/AsiaGlobe3D'
 import { FlagMarqueeRibbon } from '../components/FlagMarqueeRibbon'
+import { PryzmOpticalStage } from '../components/PryzmOpticalStage'
 
 const TOTAL_SLIDES = 5
 const SPOTLIGHT_ISOS = ['IN', 'JP', 'CN', 'ID', 'KZ', 'AE']
@@ -90,8 +91,9 @@ export function PresentationPage() {
   ]
 
   return (
-    <div className="deck-shell">
-      <div className="deck-stage">
+    <div className="deck-shell" style={{ position: 'relative', overflow: 'hidden', background: '#05070c' }}>
+      <PryzmOpticalStage colorA="#c9a45c" colorB="#312e81" colorC="#0f766e" preferCss />
+      <div className="deck-stage" style={{ position: 'relative', zIndex: 2 }}>
         {/* Top Briefing Bar */}
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 14, flexWrap: 'wrap' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 14 }}>
