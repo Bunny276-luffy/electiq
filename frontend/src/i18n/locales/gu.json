@@ -1,0 +1,2860 @@
+{
+  "locale": "gu",
+  "ui": {
+    "nav_atlas": "એટલાસ",
+    "nav_knowledge": "શીખો અને ક્વિઝ",
+    "nav_search": "શોધો",
+    "nav_countries": "દેશો",
+    "hero_kicker": "ELECTIQ // SOVEREIGN 48",
+    "hero_sub": "એશિયાના 48 રાષ્ટ્રો. એક નાગરિક એટલાસ.",
+    "hero_enter": "પ્રદર્શન જુઓ",
+    "hero_vector": "2D વેક્ટર નકશો",
+    "globe_label": "3D ફરતો ગ્લોબ",
+    "globe_pause": "થોભો",
+    "globe_rotate": "ફેરવો",
+    "legend_all": "બધા",
+    "scroll_explore": "નીચે સ્ક્રોલ કરો",
+    "replay_intro": "ફરી જુઓ",
+    "view_civic": "સંસદ ભવન →",
+    "native_toggle_label": "સત્તાવાર મૂળ લિપિ",
+    "locale_toggle_label": "ભાષા",
+    "act02_eyebrow": "અધ્યાય 02 · વૈધાનિક દસ્તાવેજ અને ચૂંટણી પંચ",
+    "act03_eyebrow": "અધ્યાય 03 · વિસ્તાર અને સંસદીય કદ",
+    "act04_eyebrow": "અધ્યાય 04 · નાગરિક મતાધિકાર",
+    "act04_title": "મતદાર યાદીથી પ્રમાણિત બેઠક સુધી",
+    "act04_title_consult": "મતદાર યાદીથી પ્રમાણિત બેઠક સુધી",
+    "tab_charter": "01 · બંધારણીય આધાર",
+    "tab_powers": "02 · પંચની સત્તા અને યાદી",
+    "tab_timeline": "03 · ઐતિહાસિક સીમાચિહ્નો",
+    "field_legal_citation": "મુખ્ય કાનૂની દસ્તાવેજ",
+    "field_elections_conducted": "યોજાતી ચૂંટણીઓ",
+    "field_voter_registry": "મતદાર નોંધણી પદ્ધતિ",
+    "field_leadership": "નેતૃત્વ અને નિમણૂક",
+    "field_dispute": "વિવાદ નિવારણ",
+    "field_admin_territory": "વહીવટી વિભાગો",
+    "field_simple_majority": "સાદી બહુમતી (50%+1)",
+    "field_two_thirds": "બે-તૃતીયાંશ મર્યાદા",
+    "field_full_chamber": "સંપૂર્ણ ગૃહ",
+    "source_reference": "સ્રોત સંદર્ભ",
+    "official_portal_btn": "સત્તાવાર પોર્ટલ ખોલો",
+    "world_heritage": "વારસા સ્થળ",
+    "official_authority": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+    "archival_plates_title": "સંગ્રહિત નાગરિક અને વારસા ચિત્રો",
+    "archival_plates_sub": "સંગ્રહિત નાગરિક અને વારસા ચિત્રો",
+    "close_lightbox": "બંધ કરો",
+    "role_civic_seat": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+    "role_judicial_or_chamber": "નીચલું ગૃહ",
+    "role_cultural_monument": "વારસા સ્થળ",
+    "lower_chamber": "નીચલું ગૃહ",
+    "upper_chamber": "ઉપલું ગૃહ",
+    "est": "સ્થાપના",
+    "age_label": "Age",
+    "open_btn": "Open",
+    "enter_btn": "Enter",
+    "non_electoral_badge": "સલાહકાર / નગરપાલિકા માળખું",
+    "non_electoral_note": "સલાહકાર / નગરપાલિકા માળખું",
+    "models": {
+      "Independent Commission": "સ્વતંત્ર પંચ",
+      "Governmental / Ministry": "સરકારી / મંત્રાલય",
+      "Mixed Supervisory": "મિશ્ર દેખરેખ",
+      "Consultative / Municipal Framework": "સલાહકાર / નગરપાલિકા માળખું"
+    },
+    "models_short": {
+      "Independent Commission": "સ્વતંત્ર પંચ",
+      "Governmental / Ministry": "સરકારી",
+      "Mixed Supervisory": "મિશ્ર દેખરેખ",
+      "Consultative / Municipal Framework": "સલાહકાર"
+    },
+    "across_5_subregions": "દેશો (48)",
+    "continue_atlas": "એટલાસ →",
+    "all_48_states": "બધા 48 દેશો",
+    "footer_tagline": "એટલાસ",
+    "footer_about": "એશિયાના 48 રાષ્ટ્રો. એક નાગરિક એટલાસ.",
+    "footer_verify": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+    "footer_nav_atlas": "Atlas Entrance (48 Nations)",
+    "footer_nav_knowledge": "શીખો અને ક્વિઝ (48)",
+    "gallery_eyebrow": "Plate III · Civic Architecture & Heritage",
+    "gallery_title": "દેશો (48)",
+    "gallery_sub": "Swipe or scrub across every sovereign Asian state's verified parliament or heritage landmark.",
+    "gallery_cluster_cta": "Explore 48-Flag Cluster",
+    "map_eyebrow": "Explore the Map",
+    "map_title": "2D વેક્ટર નકશો (48)",
+    "map_sub": "Hover or tap any country (or small-state pin below) to see who runs elections and open its visual story.",
+    "map_small_states": "Small States:",
+    "dir_eyebrow": "Complete Collection",
+    "dir_title": "બધા 48 દેશો",
+    "dir_all_models": "All Models",
+    "dir_search_ph": "Search country, EMB, capital...",
+    "dir_empty": "No sovereign Asian state matches your current filters.",
+    "dir_reset": "Reset filters",
+    "heritage_prefix": "વારસા સ્થળ",
+    "ribbon_aria": "Dual continuous strips of all 48 Asian flags and cultural heritage monuments",
+    "search_ph": "શોધો (48)…",
+    "search_empty": "No country matches",
+    "search_quiz_cta": "48-Flag Cluster & Quiz",
+    "knowledge_kicker": "શીખો અને ક્વિઝ · 48",
+    "knowledge_title": "શીખો અને ક્વિઝ",
+    "knowledge_sub": "એશિયાના 48 રાષ્ટ્રો. એક નાગરિક એટલાસ.",
+    "tab_cluster": "48 Countries",
+    "tab_quiz": "Quick Quiz",
+    "tab_handbook": "Ask & Search",
+    "sr_South Asia": "દેશો I",
+    "sr_East Asia": "દેશો II",
+    "sr_Southeast Asia": "દેશો III",
+    "sr_Central Asia": "દેશો IV",
+    "sr_West Asia": "દેશો V",
+    "verified_label": "2026-12",
+    "sources_heading": "સ્રોત સંદર્ભ"
+  },
+  "countries": {
+    "AE": {
+      "name": "સંયુક્ત આરબ અમીરાત",
+      "capital": "અબુ ધાબી",
+      "emb_name": "સંયુક્ત આરબ અમીરાત — સલાહકાર / નગરપાલિકા માળખું",
+      "emb_native": "اللجنة الوطنية للانتخابات",
+      "chamber_name": "Majlis Watani Itihadi (Federal National Council)",
+      "legal_citation": "બંધારણ (સંયુક્ત આરબ અમીરાત), અનુચ્છેદો 68–92",
+      "legal_summary": "સંયુક્ત આરબ અમીરાત — સલાહકાર / નગરપાલિકા માળખું એ અબુ ધાબી ખાતે મુખ્ય મથક ધરાવતું સલાહકાર / નગરપાલિકા માળખું છે. કાનૂની આધાર: બંધારણ (સંયુક્ત આરબ અમીરાત), અનુચ્છેદો 68–92.",
+      "elections_conducted": "Majlis Watani Itihadi (Federal National Council) (Unicameral, Single Non-Transferable Vote (SNTV)) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 25 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "બંધારણ (સંયુક્ત આરબ અમીરાત), અનુચ્છેદો 68–92 · અબુ ધાબી",
+      "dispute_adjudication": "ચૂંટણી વિવાદો સંયુક્ત આરબ અમીરાત ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "સલાહકાર / નગરપાલિકા માળખું",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · બંધારણીય આધાર",
+          "detail": "સંયુક્ત આરબ અમીરાત — સલાહકાર / નગરપાલિકા માળખું (અબુ ધાબી)"
+        },
+        {
+          "year": "Charter",
+          "title": "મુખ્ય કાનૂની દસ્તાવેજ",
+          "detail": "બંધારણ (સંયુક્ત આરબ અમીરાત), અનુચ્છેદો 68–92"
+        },
+        {
+          "year": "2023",
+          "title": "યોજાતી ચૂંટણીઓ",
+          "detail": "2023-10-07"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2019-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "સલાહકાર / નગરપાલિકા માળખું",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 25 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "નેતૃત્વ અને નિમણૂક",
+          "title": "બંધારણ (સંયુક્ત આરબ અમીરાત), અનુચ્છેદો 68–92",
+          "body": "અબુ ધાબી"
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Unicameral",
+          "body": "7 Emirates"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "સંયુક્ત આરબ અમીરાત — સલાહકાર / નગરપાલિકા માળખું",
+          "body": "અબુ ધાબી (2019-11-01)"
+        }
+      ]
+    },
+    "AF": {
+      "name": "અફઘાનિસ્તાન",
+      "capital": "કાબુલ",
+      "emb_name": "અફઘાનિસ્તાન — સલાહકાર / નગરપાલિકા માળખું",
+      "emb_native": "د افغانستان د ټاکنو خپلواک کمیسیون",
+      "chamber_name": "Wolesi Jirga (House of the People)",
+      "legal_citation": "2004 બંધારણ (સ્થગિત (2021))",
+      "legal_summary": "અફઘાનિસ્તાન — સલાહકાર / નગરપાલિકા માળખું એ કાબુલ ખાતે મુખ્ય મથક ધરાવતું સલાહકાર / નગરપાલિકા માળખું છે. કાનૂની આધાર: 2004 બંધારણ (સ્થગિત (2021)).",
+      "elections_conducted": "Wolesi Jirga (House of the People) (Bicameral, Not applicable) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ N/A વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "2004 બંધારણ (સ્થગિત (2021)) · કાબુલ",
+      "dispute_adjudication": "ચૂંટણી વિવાદો અફઘાનિસ્તાન ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "સલાહકાર / નગરપાલિકા માળખું",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · બંધારણીય આધાર",
+          "detail": "અફઘાનિસ્તાન — સલાહકાર / નગરપાલિકા માળખું (કાબુલ)"
+        },
+        {
+          "year": "Charter",
+          "title": "મુખ્ય કાનૂની દસ્તાવેજ",
+          "detail": "2004 બંધારણ (સ્થગિત (2021))"
+        },
+        {
+          "year": "2018",
+          "title": "યોજાતી ચૂંટણીઓ",
+          "detail": "2018-10-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "સલાહકાર / નગરપાલિકા માળખું",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ N/A વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "નેતૃત્વ અને નિમણૂક",
+          "title": "2004 બંધારણ (સ્થગિત (2021))",
+          "body": "કાબુલ"
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Bicameral",
+          "body": "34 Provinces"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "અફઘાનિસ્તાન — સલાહકાર / નગરપાલિકા માળખું",
+          "body": "કાબુલ (2018-10-01)"
+        }
+      ]
+    },
+    "AM": {
+      "name": "આર્મેનિયા",
+      "capital": "યેરેવન",
+      "emb_name": "આર્મેનિયા — સ્વતંત્ર પંચ",
+      "emb_native": "Հայաստանի Հանրապետության կենտրոնական ընտրական հանձնաժողով",
+      "chamber_name": "Azgayin Zhoghov (National Assembly)",
+      "legal_citation": "બંધારણ (આર્મેનિયા) (2015), અનુચ્છેદ 194",
+      "legal_summary": "આર્મેનિયા — સ્વતંત્ર પંચ એ યેરેવન ખાતે મુખ્ય મથક ધરાવતું સ્વતંત્ર પંચ છે. કાનૂની આધાર: બંધારણ (આર્મેનિયા) (2015), અનુચ્છેદ 194.",
+      "elections_conducted": "Azgayin Zhoghov (National Assembly) (Unicameral, List Proportional Representation) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "બંધારણ (આર્મેનિયા) (2015), અનુચ્છેદ 194 · યેરેવન",
+      "dispute_adjudication": "ચૂંટણી વિવાદો આર્મેનિયા ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "105 · West Asia",
+      "timeline": [
+        {
+          "year": "1995",
+          "title": "01 · બંધારણીય આધાર",
+          "detail": "આર્મેનિયા — સ્વતંત્ર પંચ (યેરેવન)"
+        },
+        {
+          "year": "Charter",
+          "title": "મુખ્ય કાનૂની દસ્તાવેજ",
+          "detail": "બંધારણ (આર્મેનિયા) (2015), અનુચ્છેદ 194"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "18",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "યોજાતી ચૂંટણીઓ",
+          "title": "List Proportional Representation",
+          "body": "Azgayin Zhoghov (National Assembly) (Unicameral, List Proportional Representation) ની ચૂંટણીઓનું સંચાલન કરે છે."
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Unicameral",
+          "body": "11 (10 Marzer & Yerevan Capital)"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "આર્મેનિયા — સ્વતંત્ર પંચ",
+          "body": "યેરેવન (2026-06-07)"
+        }
+      ]
+    },
+    "AZ": {
+      "name": "અઝેરબીજાન",
+      "capital": "બાકૂ",
+      "emb_name": "અઝેરબીજાન — સ્વતંત્ર પંચ",
+      "emb_native": "Azərbaycan Respublikasının Mərkəzi Seçki Komissiyası",
+      "chamber_name": "Milli Majlis (National Assembly)",
+      "legal_citation": "બંધારણ (અઝેરબીજાન)",
+      "legal_summary": "અઝેરબીજાન — સ્વતંત્ર પંચ એ બાકૂ ખાતે મુખ્ય મથક ધરાવતું સ્વતંત્ર પંચ છે. કાનૂની આધાર: બંધારણ (અઝેરબીજાન).",
+      "elections_conducted": "Milli Majlis (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "બંધારણ (અઝેરબીજાન) · બાકૂ",
+      "dispute_adjudication": "ચૂંટણી વિવાદો અઝેરબીજાન ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "125 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · બંધારણીય આધાર",
+          "detail": "અઝેરબીજાન — સ્વતંત્ર પંચ (બાકૂ)"
+        },
+        {
+          "year": "Charter",
+          "title": "મુખ્ય કાનૂની દસ્તાવેજ",
+          "detail": "બંધારણ (અઝેરબીજાન)"
+        },
+        {
+          "year": "2024",
+          "title": "યોજાતી ચૂંટણીઓ",
+          "detail": "2024-09-01"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "18",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "યોજાતી ચૂંટણીઓ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Milli Majlis (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) ની ચૂંટણીઓનું સંચાલન કરે છે."
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Unicameral",
+          "body": "66 Districts, 12 Cities & 1 Autonomous Republic (Nakhchivan)"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "અઝેરબીજાન — સ્વતંત્ર પંચ",
+          "body": "બાકૂ (2005-01-01)"
+        }
+      ]
+    },
+    "BD": {
+      "name": "બાંગ્લાદેશ",
+      "capital": "ઢાકા",
+      "emb_name": "બાંગ્લાદેશ — સ્વતંત્ર પંચ",
+      "emb_native": "বাংলাদেশ নির্বাচন কমিশন",
+      "chamber_name": "Jatiya Sangsad (Parliament)",
+      "legal_citation": "બંધારણ (બાંગ્લાદેશ), અનુચ્છેદો 118–126",
+      "legal_summary": "બાંગ્લાદેશ — સ્વતંત્ર પંચ એ ઢાકા ખાતે મુખ્ય મથક ધરાવતું સ્વતંત્ર પંચ છે. કાનૂની આધાર: બંધારણ (બાંગ્લાદેશ), અનુચ્છેદો 118–126.",
+      "elections_conducted": "Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP)) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "બંધારણ (બાંગ્લાદેશ), અનુચ્છેદો 118–126 · ઢાકા",
+      "dispute_adjudication": "ચૂંટણી વિવાદો બાંગ્લાદેશ ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "350 · South Asia",
+      "timeline": [
+        {
+          "year": "1972",
+          "title": "01 · બંધારણીય આધાર",
+          "detail": "બાંગ્લાદેશ — સ્વતંત્ર પંચ (ઢાકા)"
+        },
+        {
+          "year": "Charter",
+          "title": "મુખ્ય કાનૂની દસ્તાવેજ",
+          "detail": "બંધારણ (બાંગ્લાદેશ), અનુચ્છેદો 118–126"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "18",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "યોજાતી ચૂંટણીઓ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP)) ની ચૂંટણીઓનું સંચાલન કરે છે."
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Unicameral",
+          "body": "8 Divisions (64 Districts)"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "બાંગ્લાદેશ — સ્વતંત્ર પંચ",
+          "body": "ઢાકા (2026-02-12)"
+        }
+      ]
+    },
+    "BH": {
+      "name": "બહેરીન",
+      "capital": "મનામા",
+      "emb_name": "બહેરીન — સરકારી / મંત્રાલય",
+      "emb_native": "اللجنة العليا للإشراف على سلامة الانتخاب",
+      "chamber_name": "Majlis Al-Nuwab (Council of Representatives)",
+      "legal_citation": "2002 બંધારણ (બહેરીન)",
+      "legal_summary": "બહેરીન — સરકારી / મંત્રાલય એ મનામા ખાતે મુખ્ય મથક ધરાવતું સરકારી / મંત્રાલય છે. કાનૂની આધાર: 2002 બંધારણ (બહેરીન).",
+      "elections_conducted": "Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 20 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "2002 બંધારણ (બહેરીન) · મનામા",
+      "dispute_adjudication": "ચૂંટણી વિવાદો બહેરીન ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "40 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · બંધારણીય આધાર",
+          "detail": "બહેરીન — સરકારી / મંત્રાલય (મનામા)"
+        },
+        {
+          "year": "Charter",
+          "title": "મુખ્ય કાનૂની દસ્તાવેજ",
+          "detail": "2002 બંધારણ (બહેરીન)"
+        },
+        {
+          "year": "2022",
+          "title": "યોજાતી ચૂંટણીઓ",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2022-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "20",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 20 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "યોજાતી ચૂંટણીઓ",
+          "title": "Two-Round Majority",
+          "body": "Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority) ની ચૂંટણીઓનું સંચાલન કરે છે."
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Bicameral",
+          "body": "4 Governorates"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "બહેરીન — સરકારી / મંત્રાલય",
+          "body": "મનામા (2022-11-01)"
+        }
+      ]
+    },
+    "BN": {
+      "name": "બ્રુનેઈ",
+      "capital": "બંદર સેરી બેગવન",
+      "emb_name": "બ્રુનેઈ — સલાહકાર / નગરપાલિકા માળખું",
+      "emb_native": "Majlis Mesyuarat Negeri",
+      "chamber_name": "Majlis Mesyuarat Negara (Legislative Council)",
+      "legal_citation": "1959 બંધારણ (સ્થગિત (1962))",
+      "legal_summary": "બ્રુનેઈ — સલાહકાર / નગરપાલિકા માળખું એ બંદર સેરી બેગવન ખાતે મુખ્ય મથક ધરાવતું સલાહકાર / નગરપાલિકા માળખું છે. કાનૂની આધાર: 1959 બંધારણ (સ્થગિત (1962)).",
+      "elections_conducted": "Majlis Mesyuarat Negara (Legislative Council) (Unicameral, Consultative (Appointed Council)) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ N/A વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "1959 બંધારણ (સ્થગિત (1962)) · બંદર સેરી બેગવન",
+      "dispute_adjudication": "ચૂંટણી વિવાદો બ્રુનેઈ ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "સલાહકાર / નગરપાલિકા માળખું",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "મુખ્ય કાનૂની દસ્તાવેજ",
+          "detail": "1959 બંધારણ (સ્થગિત (1962))"
+        },
+        {
+          "year": "2023",
+          "title": "યોજાતી ચૂંટણીઓ",
+          "detail": "2023-01-20"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2023-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "સલાહકાર / નગરપાલિકા માળખું",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ N/A વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "નેતૃત્વ અને નિમણૂક",
+          "title": "1959 બંધારણ (સ્થગિત (1962))",
+          "body": "બંદર સેરી બેગવન"
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Unicameral",
+          "body": "4 Districts (Daerah)"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "બ્રુનેઈ — સલાહકાર / નગરપાલિકા માળખું",
+          "body": "બંદર સેરી બેગવન (2023-05-01)"
+        }
+      ]
+    },
+    "BT": {
+      "name": "ભૂતાન",
+      "capital": "થિમ્ફુ",
+      "emb_name": "ભૂતાન — સ્વતંત્ર પંચ",
+      "emb_native": "རྒྱལ་ཡོངས་འོས་བསྡུའི་ལྷན་ཚོགས།",
+      "chamber_name": "Tshogdu (National Assembly)",
+      "legal_citation": "બંધારણ (રાજ્ય ભૂતાન), અનુચ્છેદ 24",
+      "legal_summary": "ભૂતાન — સ્વતંત્ર પંચ એ થિમ્ફુ ખાતે મુખ્ય મથક ધરાવતું સ્વતંત્ર પંચ છે. કાનૂની આધાર: બંધારણ (રાજ્ય ભૂતાન), અનુચ્છેદ 24.",
+      "elections_conducted": "Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP)) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "બંધારણ (રાજ્ય ભૂતાન), અનુચ્છેદ 24 · થિમ્ફુ",
+      "dispute_adjudication": "ચૂંટણી વિવાદો ભૂતાન ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "47 · South Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · બંધારણીય આધાર",
+          "detail": "ભૂતાન — સ્વતંત્ર પંચ (થિમ્ફુ)"
+        },
+        {
+          "year": "Charter",
+          "title": "મુખ્ય કાનૂની દસ્તાવેજ",
+          "detail": "બંધારણ (રાજ્ય ભૂતાન), અનુચ્છેદ 24"
+        },
+        {
+          "year": "2024",
+          "title": "યોજાતી ચૂંટણીઓ",
+          "detail": "2024-01-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "18",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "યોજાતી ચૂંટણીઓ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP)) ની ચૂંટણીઓનું સંચાલન કરે છે."
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Bicameral",
+          "body": "20 Dzongkhags (Districts)"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "ભૂતાન — સ્વતંત્ર પંચ",
+          "body": "થિમ્ફુ (2018-10-01)"
+        }
+      ]
+    },
+    "CN": {
+      "name": "ચીન",
+      "capital": "બેઇજિંગ",
+      "emb_name": "ચીન — સરકારી / મંત્રાલય",
+      "emb_native": "全国人民代表大会常务委员会",
+      "chamber_name": "Quanguo Renmin Daibiao Dahui (National People's Congress)",
+      "legal_citation": "બંધારણ (જનવાદી પ્રજાસત્તાક ચીન) (1982)",
+      "legal_summary": "ચીન — સરકારી / મંત્રાલય એ બેઇજિંગ ખાતે મુખ્ય મથક ધરાવતું સરકારી / મંત્રાલય છે. કાનૂની આધાર: બંધારણ (જનવાદી પ્રજાસત્તાક ચીન) (1982).",
+      "elections_conducted": "Quanguo Renmin Daibiao Dahui (National People's Congress) (Unicameral, Indirect Tiered Congress) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "બંધારણ (જનવાદી પ્રજાસત્તાક ચીન) (1982) · બેઇજિંગ",
+      "dispute_adjudication": "ચૂંટણી વિવાદો ચીન ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "2,977 · East Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · બંધારણીય આધાર",
+          "detail": "ચીન — સરકારી / મંત્રાલય (બેઇજિંગ)"
+        },
+        {
+          "year": "Charter",
+          "title": "મુખ્ય કાનૂની દસ્તાવેજ",
+          "detail": "બંધારણ (જનવાદી પ્રજાસત્તાક ચીન) (1982)"
+        },
+        {
+          "year": "2023",
+          "title": "યોજાતી ચૂંટણીઓ",
+          "detail": "2023-03-05"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "18",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "યોજાતી ચૂંટણીઓ",
+          "title": "Indirect Tiered Congress",
+          "body": "Quanguo Renmin Daibiao Dahui (National People's Congress) (Unicameral, Indirect Tiered Congress) ની ચૂંટણીઓનું સંચાલન કરે છે."
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Unicameral",
+          "body": "34 (23 Provinces, 5 Autonomous Regions, 4 Municipalities & 2 SARs)"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "ચીન — સરકારી / મંત્રાલય",
+          "body": "બેઇજિંગ (2020-01-01)"
+        }
+      ]
+    },
+    "CY": {
+      "name": "સાયપ્રસ",
+      "capital": "નિકોસિયા",
+      "emb_name": "સાયપ્રસ — સરકારી / મંત્રાલય",
+      "emb_native": "Κεντρική Υπηρεσία Εκλογών",
+      "chamber_name": "Vouli Antiprosopon (House of Representatives)",
+      "legal_citation": "બંધારણ (પ્રજાસત્તાક સાયપ્રસ) (1960), અનુચ્છેદ 62",
+      "legal_summary": "સાયપ્રસ — સરકારી / મંત્રાલય એ નિકોસિયા ખાતે મુખ્ય મથક ધરાવતું સરકારી / મંત્રાલય છે. કાનૂની આધાર: બંધારણ (પ્રજાસત્તાક સાયપ્રસ) (1960), અનુચ્છેદ 62.",
+      "elections_conducted": "Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "બંધારણ (પ્રજાસત્તાક સાયપ્રસ) (1960), અનુચ્છેદ 62 · નિકોસિયા",
+      "dispute_adjudication": "ચૂંટણી વિવાદો સાયપ્રસ ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "56 · West Asia",
+      "timeline": [
+        {
+          "year": "1960",
+          "title": "01 · બંધારણીય આધાર",
+          "detail": "સાયપ્રસ — સરકારી / મંત્રાલય (નિકોસિયા)"
+        },
+        {
+          "year": "Charter",
+          "title": "મુખ્ય કાનૂની દસ્તાવેજ",
+          "detail": "બંધારણ (પ્રજાસત્તાક સાયપ્રસ) (1960), અનુચ્છેદ 62"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "18",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "યોજાતી ચૂંટણીઓ",
+          "title": "List Proportional Representation",
+          "body": "Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation) ની ચૂંટણીઓનું સંચાલન કરે છે."
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "સાયપ્રસ — સરકારી / મંત્રાલય",
+          "body": "નિકોસિયા (2021-06-01)"
+        }
+      ]
+    },
+    "GE": {
+      "name": "જ્યોર્જીયા",
+      "capital": "ટિબિલિસિ",
+      "emb_name": "જ્યોર્જીયા — સ્વતંત્ર પંચ",
+      "emb_native": "საქართველოს ცენტრალური საარჩევნო კომისია",
+      "chamber_name": "Sakartvelos Parlamenti (Parliament)",
+      "legal_citation": "બંધારણ (જ્યોર્જીયા)",
+      "legal_summary": "જ્યોર્જીયા — સ્વતંત્ર પંચ એ ટિબિલિસિ ખાતે મુખ્ય મથક ધરાવતું સ્વતંત્ર પંચ છે. કાનૂની આધાર: બંધારણ (જ્યોર્જીયા).",
+      "elections_conducted": "Sakartvelos Parlamenti (Parliament) (Unicameral, List Proportional Representation) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "બંધારણ (જ્યોર્જીયા) · ટિબિલિસિ",
+      "dispute_adjudication": "ચૂંટણી વિવાદો જ્યોર્જીયા ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "150 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · બંધારણીય આધાર",
+          "detail": "જ્યોર્જીયા — સ્વતંત્ર પંચ (ટિબિલિસિ)"
+        },
+        {
+          "year": "Charter",
+          "title": "મુખ્ય કાનૂની દસ્તાવેજ",
+          "detail": "બંધારણ (જ્યોર્જીયા)"
+        },
+        {
+          "year": "2024",
+          "title": "યોજાતી ચૂંટણીઓ",
+          "detail": "2024-10-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "18",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "યોજાતી ચૂંટણીઓ",
+          "title": "List Proportional Representation",
+          "body": "Sakartvelos Parlamenti (Parliament) (Unicameral, List Proportional Representation) ની ચૂંટણીઓનું સંચાલન કરે છે."
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Unicameral",
+          "body": "12 (9 Regions, 2 Autonomous Republics & Tbilisi Capital)"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "જ્યોર્જીયા — સ્વતંત્ર પંચ",
+          "body": "ટિબિલિસિ (2005-01-01)"
+        }
+      ]
+    },
+    "ID": {
+      "name": "ઈંડોનેશિયા",
+      "capital": "જાકાર્તા",
+      "emb_name": "ઈંડોનેશિયા — સ્વતંત્ર પંચ",
+      "emb_native": "Komisi Pemilihan Umum Republik Indonesia",
+      "chamber_name": "Dewan Perwakilan Rakyat (House of Representatives)",
+      "legal_citation": "1945 બંધારણ (અનુચ્છેદ 22E)",
+      "legal_summary": "ઈંડોનેશિયા — સ્વતંત્ર પંચ એ જાકાર્તા ખાતે મુખ્ય મથક ધરાવતું સ્વતંત્ર પંચ છે. કાનૂની આધાર: 1945 બંધારણ (અનુચ્છેદ 22E).",
+      "elections_conducted": "Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 17 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "1945 બંધારણ (અનુચ્છેદ 22E) · જાકાર્તા",
+      "dispute_adjudication": "ચૂંટણી વિવાદો ઈંડોનેશિયા ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "580 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · બંધારણીય આધાર",
+          "detail": "ઈંડોનેશિયા — સ્વતંત્ર પંચ (જાકાર્તા)"
+        },
+        {
+          "year": "Charter",
+          "title": "મુખ્ય કાનૂની દસ્તાવેજ",
+          "detail": "1945 બંધારણ (અનુચ્છેદ 22E)"
+        },
+        {
+          "year": "2024",
+          "title": "યોજાતી ચૂંટણીઓ",
+          "detail": "2024-02-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "17",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 17 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "યોજાતી ચૂંટણીઓ",
+          "title": "List Proportional Representation",
+          "body": "Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation) ની ચૂંટણીઓનું સંચાલન કરે છે."
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Unicameral",
+          "body": "38 Provinces (including Special Regions)"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "ઈંડોનેશિયા — સ્વતંત્ર પંચ",
+          "body": "જાકાર્તા (2024-02-01)"
+        }
+      ]
+    },
+    "IL": {
+      "name": "ઈઝરાયલ",
+      "capital": "જેરુસલેમ",
+      "emb_name": "ઈઝરાયલ — મિશ્ર દેખરેખ",
+      "emb_native": "ועדת הבחירות המרכזית",
+      "chamber_name": "Knesset (Parliament)",
+      "legal_citation": "મૂળભૂત કાયદો: નેસેટ (1958)",
+      "legal_summary": "ઈઝરાયલ — મિશ્ર દેખરેખ એ જેરુસલેમ ખાતે મુખ્ય મથક ધરાવતું મિશ્ર દેખરેખ છે. કાનૂની આધાર: મૂળભૂત કાયદો: નેસેટ (1958).",
+      "elections_conducted": "Knesset (Parliament) (Unicameral, List Proportional Representation) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "મૂળભૂત કાયદો: નેસેટ (1958) · જેરુસલેમ",
+      "dispute_adjudication": "ચૂંટણી વિવાદો ઈઝરાયલ ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "120 · West Asia",
+      "timeline": [
+        {
+          "year": "1949",
+          "title": "01 · બંધારણીય આધાર",
+          "detail": "ઈઝરાયલ — મિશ્ર દેખરેખ (જેરુસલેમ)"
+        },
+        {
+          "year": "Charter",
+          "title": "મુખ્ય કાનૂની દસ્તાવેજ",
+          "detail": "મૂળભૂત કાયદો: નેસેટ (1958)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "18",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "યોજાતી ચૂંટણીઓ",
+          "title": "List Proportional Representation",
+          "body": "Knesset (Parliament) (Unicameral, List Proportional Representation) ની ચૂંટણીઓનું સંચાલન કરે છે."
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "ઈઝરાયલ — મિશ્ર દેખરેખ",
+          "body": "જેરુસલેમ (2005-01-01)"
+        }
+      ]
+    },
+    "IN": {
+      "name": "ભારત",
+      "capital": "નવી દિલ્હી",
+      "emb_name": "ભારતનું ચૂંટણી પંચ",
+      "emb_native": "भारत निर्वाचन आयोग",
+      "chamber_name": "ભારતીય સંસદ",
+      "legal_citation": "બંધારણ (ભારત), અનુચ્છેદ 324",
+      "legal_summary": "ભારતનું ચૂંટણી પંચ એ નવી દિલ્હી ખાતે મુખ્ય મથક ધરાવતું સ્વતંત્ર પંચ છે. કાનૂની આધાર: બંધારણ (ભારત), અનુચ્છેદ 324.",
+      "elections_conducted": "ભારતીય સંસદ (Bicameral, First-Past-the-Post (FPTP)) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "બંધારણ (ભારત), અનુચ્છેદ 324 · નવી દિલ્હી",
+      "dispute_adjudication": "ચૂંટણી વિવાદો ભારત ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "543 · South Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · બંધારણીય આધાર",
+          "detail": "બંધારણ (ભારત), અનુચ્છેદ 324 · 1950"
+        },
+        {
+          "year": "1951",
+          "title": "મુખ્ય કાનૂની દસ્તાવેજ",
+          "detail": "ભારતનું ચૂંટણી પંચ · 1951"
+        },
+        {
+          "year": "2013",
+          "title": "EVM + VVPAT",
+          "detail": "EVM + VVPAT · 2013"
+        },
+        {
+          "year": "2023",
+          "title": "નેતૃત્વ અને નિમણૂક",
+          "detail": "ભારતનું ચૂંટણી પંચ · 2023"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "18",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "યોજાતી ચૂંટણીઓ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "ભારતીય સંસદ (Bicameral, First-Past-the-Post (FPTP)) ની ચૂંટણીઓનું સંચાલન કરે છે."
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Bicameral",
+          "body": "36 (28 States & 8 Union Territories)"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "ભારતનું ચૂંટણી પંચ",
+          "body": "નવી દિલ્હી (2022-08-01)"
+        }
+      ]
+    },
+    "IQ": {
+      "name": "ઈરાક",
+      "capital": "બગદાદ",
+      "emb_name": "ઈરાક — સ્વતંત્ર પંચ",
+      "emb_native": "المفوضية العليا المستقلة للانتخابات",
+      "chamber_name": "Council of Representatives of Iraq",
+      "legal_citation": "2005 બંધારણ (ઈરાક), અનુચ્છેદ 102",
+      "legal_summary": "ઈરાક — સ્વતંત્ર પંચ એ બગદાદ ખાતે મુખ્ય મથક ધરાવતું સ્વતંત્ર પંચ છે. કાનૂની આધાર: 2005 બંધારણ (ઈરાક), અનુચ્છેદ 102.",
+      "elections_conducted": "Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "2005 બંધારણ (ઈરાક), અનુચ્છેદ 102 · બગદાદ",
+      "dispute_adjudication": "ચૂંટણી વિવાદો ઈરાક ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "329 · West Asia",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · બંધારણીય આધાર",
+          "detail": "ઈરાક — સ્વતંત્ર પંચ (બગદાદ)"
+        },
+        {
+          "year": "Charter",
+          "title": "મુખ્ય કાનૂની દસ્તાવેજ",
+          "detail": "2005 બંધારણ (ઈરાક), અનુચ્છેદ 102"
+        },
+        {
+          "year": "2025",
+          "title": "યોજાતી ચૂંટણીઓ",
+          "detail": "2025-11-11"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2022-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "18",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "યોજાતી ચૂંટણીઓ",
+          "title": "Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)",
+          "body": "Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) ની ચૂંટણીઓનું સંચાલન કરે છે."
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Unicameral",
+          "body": "19 Governorates (including 4 in Kurdistan Region)"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "ઈરાક — સ્વતંત્ર પંચ",
+          "body": "બગદાદ (2022-01-01)"
+        }
+      ]
+    },
+    "IR": {
+      "name": "ઈરાન",
+      "capital": "તેહરાન",
+      "emb_name": "ઈરાન — મિશ્ર દેખરેખ",
+      "emb_native": "شورای نگهبان و ستاد انتخابات کشور",
+      "chamber_name": "Majles Shoraye Eslami (Islamic Parliament of Iran)",
+      "legal_citation": "બંધારણ (ઇસ્લામિક પ્રજાસત્તાક ઈરાન), અનુચ્છેદ 99",
+      "legal_summary": "ઈરાન — મિશ્ર દેખરેખ એ તેહરાન ખાતે મુખ્ય મથક ધરાવતું મિશ્ર દેખરેખ છે. કાનૂની આધાર: બંધારણ (ઇસ્લામિક પ્રજાસત્તાક ઈરાન), અનુચ્છેદ 99.",
+      "elections_conducted": "Majles Shoraye Eslami (Islamic Parliament of Iran) (Unicameral, Two-Round Majority) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "બંધારણ (ઇસ્લામિક પ્રજાસત્તાક ઈરાન), અનુચ્છેદ 99 · તેહરાન",
+      "dispute_adjudication": "ચૂંટણી વિવાદો ઈરાન ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "290 · South Asia",
+      "timeline": [
+        {
+          "year": "1979",
+          "title": "01 · બંધારણીય આધાર",
+          "detail": "ઈરાન — મિશ્ર દેખરેખ (તેહરાન)"
+        },
+        {
+          "year": "Charter",
+          "title": "મુખ્ય કાનૂની દસ્તાવેજ",
+          "detail": "બંધારણ (ઇસ્લામિક પ્રજાસત્તાક ઈરાન), અનુચ્છેદ 99"
+        },
+        {
+          "year": "2024",
+          "title": "યોજાતી ચૂંટણીઓ",
+          "detail": "2024-05-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2022-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "18",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "યોજાતી ચૂંટણીઓ",
+          "title": "Two-Round Majority",
+          "body": "Majles Shoraye Eslami (Islamic Parliament of Iran) (Unicameral, Two-Round Majority) ની ચૂંટણીઓનું સંચાલન કરે છે."
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Unicameral",
+          "body": "31 Provinces"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "ઈરાન — મિશ્ર દેખરેખ",
+          "body": "તેહરાન (2022-05-01)"
+        }
+      ]
+    },
+    "JO": {
+      "name": "જૉર્ડન",
+      "capital": "અમ્માન",
+      "emb_name": "જૉર્ડન — સ્વતંત્ર પંચ",
+      "emb_native": "الهيئة المستقلة للانتخاب",
+      "chamber_name": "Majlis Al-Nuwaab (House of Representatives)",
+      "legal_citation": "બંધારણ (જૉર્ડન) (2011 સુધારા), અનુચ્છેદ 67",
+      "legal_summary": "જૉર્ડન — સ્વતંત્ર પંચ એ અમ્માન ખાતે મુખ્ય મથક ધરાવતું સ્વતંત્ર પંચ છે. કાનૂની આધાર: બંધારણ (જૉર્ડન) (2011 સુધારા), અનુચ્છેદ 67.",
+      "elections_conducted": "Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "બંધારણ (જૉર્ડન) (2011 સુધારા), અનુચ્છેદ 67 · અમ્માન",
+      "dispute_adjudication": "ચૂંટણી વિવાદો જૉર્ડન ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "138 · West Asia",
+      "timeline": [
+        {
+          "year": "2012",
+          "title": "01 · બંધારણીય આધાર",
+          "detail": "જૉર્ડન — સ્વતંત્ર પંચ (અમ્માન)"
+        },
+        {
+          "year": "Charter",
+          "title": "મુખ્ય કાનૂની દસ્તાવેજ",
+          "detail": "બંધારણ (જૉર્ડન) (2011 સુધારા), અનુચ્છેદ 67"
+        },
+        {
+          "year": "2024",
+          "title": "યોજાતી ચૂંટણીઓ",
+          "detail": "2024-09-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2024-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "18",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "યોજાતી ચૂંટણીઓ",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) ની ચૂંટણીઓનું સંચાલન કરે છે."
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Bicameral",
+          "body": "12 Governorates"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "જૉર્ડન — સ્વતંત્ર પંચ",
+          "body": "અમ્માન (2024-10-01)"
+        }
+      ]
+    },
+    "JP": {
+      "name": "જાપાન",
+      "capital": "ટોક્યો",
+      "emb_name": "જાપાન — સરકારી / મંત્રાલય",
+      "emb_native": "中央選挙管理会",
+      "chamber_name": "Shugiin (House of Representatives)",
+      "legal_citation": "બંધારણ (જાપાન) (1947), અનુચ્છેદો 43–47",
+      "legal_summary": "જાપાન — સરકારી / મંત્રાલય એ ટોક્યો ખાતે મુખ્ય મથક ધરાવતું સરકારી / મંત્રાલય છે. કાનૂની આધાર: બંધારણ (જાપાન) (1947), અનુચ્છેદો 43–47.",
+      "elections_conducted": "Shugiin (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "બંધારણ (જાપાન) (1947), અનુચ્છેદો 43–47 · ટોક્યો",
+      "dispute_adjudication": "ચૂંટણી વિવાદો જાપાન ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "465 · East Asia",
+      "timeline": [
+        {
+          "year": "1952",
+          "title": "01 · બંધારણીય આધાર",
+          "detail": "જાપાન — સરકારી / મંત્રાલય (ટોક્યો)"
+        },
+        {
+          "year": "Charter",
+          "title": "મુખ્ય કાનૂની દસ્તાવેજ",
+          "detail": "બંધારણ (જાપાન) (1947), અનુચ્છેદો 43–47"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "18",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "યોજાતી ચૂંટણીઓ",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Shugiin (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) ની ચૂંટણીઓનું સંચાલન કરે છે."
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Bicameral",
+          "body": "47 Prefectures"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "જાપાન — સરકારી / મંત્રાલય",
+          "body": "ટોક્યો (2022-07-01)"
+        }
+      ]
+    },
+    "KG": {
+      "name": "કીરગીઝસ્તાન",
+      "capital": "બિશ્કેક",
+      "emb_name": "કીરગીઝસ્તાન — સ્વતંત્ર પંચ",
+      "emb_native": "Кыргыз Республикасынын Борбордук шайлоо комиссиясы",
+      "chamber_name": "Jogorku Kenesh (Supreme Council)",
+      "legal_citation": "બંધારણ (કીરગીઝસ્તાન) (2021), અનુચ્છેદો 2 & 107",
+      "legal_summary": "કીરગીઝસ્તાન — સ્વતંત્ર પંચ એ બિશ્કેક ખાતે મુખ્ય મથક ધરાવતું સ્વતંત્ર પંચ છે. કાનૂની આધાર: બંધારણ (કીરગીઝસ્તાન) (2021), અનુચ્છેદો 2 & 107.",
+      "elections_conducted": "Jogorku Kenesh (Supreme Council) (Unicameral, Single Non-Transferable Vote (SNTV)) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "બંધારણ (કીરગીઝસ્તાન) (2021), અનુચ્છેદો 2 & 107 · બિશ્કેક",
+      "dispute_adjudication": "ચૂંટણી વિવાદો કીરગીઝસ્તાન ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "90 · Central Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · બંધારણીય આધાર",
+          "detail": "કીરગીઝસ્તાન — સ્વતંત્ર પંચ (બિશ્કેક)"
+        },
+        {
+          "year": "Charter",
+          "title": "મુખ્ય કાનૂની દસ્તાવેજ",
+          "detail": "બંધારણ (કીરગીઝસ્તાન) (2021), અનુચ્છેદો 2 & 107"
+        },
+        {
+          "year": "2025",
+          "title": "યોજાતી ચૂંટણીઓ",
+          "detail": "2025-11-30"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2021-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "18",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "યોજાતી ચૂંટણીઓ",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Jogorku Kenesh (Supreme Council) (Unicameral, Single Non-Transferable Vote (SNTV)) ની ચૂંટણીઓનું સંચાલન કરે છે."
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Unicameral",
+          "body": "9 (7 Regions & 2 Cities: Bishkek, Osh)"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "કીરગીઝસ્તાન — સ્વતંત્ર પંચ",
+          "body": "બિશ્કેક (2021-11-01)"
+        }
+      ]
+    },
+    "KH": {
+      "name": "કમ્બોડિયા",
+      "capital": "પનામ પેન્હ",
+      "emb_name": "કમ્બોડિયા — સ્વતંત્ર પંચ",
+      "emb_native": "គណៈកម្មាធិការជាតិរៀបចំការបោះឆ្នោត",
+      "chamber_name": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly)",
+      "legal_citation": "બંધારણ (કમ્બોડિયા) (અનુચ્છેદ 150 નવું)",
+      "legal_summary": "કમ્બોડિયા — સ્વતંત્ર પંચ એ પનામ પેન્હ ખાતે મુખ્ય મથક ધરાવતું સ્વતંત્ર પંચ છે. કાનૂની આધાર: બંધારણ (કમ્બોડિયા) (અનુચ્છેદ 150 નવું).",
+      "elections_conducted": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "બંધારણ (કમ્બોડિયા) (અનુચ્છેદ 150 નવું) · પનામ પેન્હ",
+      "dispute_adjudication": "ચૂંટણી વિવાદો કમ્બોડિયા ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "125 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1997",
+          "title": "01 · બંધારણીય આધાર",
+          "detail": "કમ્બોડિયા — સ્વતંત્ર પંચ (પનામ પેન્હ)"
+        },
+        {
+          "year": "Charter",
+          "title": "મુખ્ય કાનૂની દસ્તાવેજ",
+          "detail": "બંધારણ (કમ્બોડિયા) (અનુચ્છેદ 150 નવું)"
+        },
+        {
+          "year": "2023",
+          "title": "યોજાતી ચૂંટણીઓ",
+          "detail": "2023-07-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2019-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "18",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "યોજાતી ચૂંટણીઓ",
+          "title": "List Proportional Representation",
+          "body": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation) ની ચૂંટણીઓનું સંચાલન કરે છે."
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Bicameral",
+          "body": "25 (24 Provinces & Phnom Penh Municipality)"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "કમ્બોડિયા — સ્વતંત્ર પંચ",
+          "body": "પનામ પેન્હ (2019-12-01)"
+        }
+      ]
+    },
+    "KP": {
+      "name": "ઉત્તર કોરિયા",
+      "capital": "ફિયોંગયાંગ",
+      "emb_name": "ઉત્તર કોરિયા — સરકારી / મંત્રાલય",
+      "emb_native": "조선민주주의인민공화국 중앙선거지도위원회",
+      "chamber_name": "Choe Go In Min Hoe Ui (Supreme People's Assembly)",
+      "legal_citation": "સમાજવાદી બંધારણ (ઉત્તર કોરિયા)",
+      "legal_summary": "ઉત્તર કોરિયા — સરકારી / મંત્રાલય એ ફિયોંગયાંગ ખાતે મુખ્ય મથક ધરાવતું સરકારી / મંત્રાલય છે. કાનૂની આધાર: સમાજવાદી બંધારણ (ઉત્તર કોરિયા).",
+      "elections_conducted": "Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided)) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 17 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "સમાજવાદી બંધારણ (ઉત્તર કોરિયા) · ફિયોંગયાંગ",
+      "dispute_adjudication": "ચૂંટણી વિવાદો ઉત્તર કોરિયા ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "687 · East Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "મુખ્ય કાનૂની દસ્તાવેજ",
+          "detail": "સમાજવાદી બંધારણ (ઉત્તર કોરિયા)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "17",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 17 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "યોજાતી ચૂંટણીઓ",
+          "title": "Single-Candidate Constituency (State-Guided)",
+          "body": "Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided)) ની ચૂંટણીઓનું સંચાલન કરે છે."
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Unicameral",
+          "body": "9 Provinces & 4 Special Cities"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "ઉત્તર કોરિયા — સરકારી / મંત્રાલય",
+          "body": "ફિયોંગયાંગ (2005-01-01)"
+        }
+      ]
+    },
+    "KR": {
+      "name": "દક્ષિણ કોરિયા",
+      "capital": "સિઓલ",
+      "emb_name": "દક્ષિણ કોરિયા — સ્વતંત્ર પંચ",
+      "emb_native": "중앙선거관리위원회",
+      "chamber_name": "Kuk Hoe (National Assembly)",
+      "legal_citation": "બંધારણ પ્રજાસત્તાક Korea, અનુચ્છેદો 114–116",
+      "legal_summary": "દક્ષિણ કોરિયા — સ્વતંત્ર પંચ એ સિઓલ ખાતે મુખ્ય મથક ધરાવતું સ્વતંત્ર પંચ છે. કાનૂની આધાર: બંધારણ પ્રજાસત્તાક Korea, અનુચ્છેદો 114–116.",
+      "elections_conducted": "Kuk Hoe (National Assembly) (Unicameral, Semi-Mixed-Member Proportional) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "બંધારણ પ્રજાસત્તાક Korea, અનુચ્છેદો 114–116 · સિઓલ",
+      "dispute_adjudication": "ચૂંટણી વિવાદો દક્ષિણ કોરિયા ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "300 · East Asia",
+      "timeline": [
+        {
+          "year": "1963",
+          "title": "01 · બંધારણીય આધાર",
+          "detail": "દક્ષિણ કોરિયા — સ્વતંત્ર પંચ (સિઓલ)"
+        },
+        {
+          "year": "Charter",
+          "title": "મુખ્ય કાનૂની દસ્તાવેજ",
+          "detail": "બંધારણ પ્રજાસત્તાક Korea, અનુચ્છેદો 114–116"
+        },
+        {
+          "year": "2024",
+          "title": "યોજાતી ચૂંટણીઓ",
+          "detail": "2024-04-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "18",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "યોજાતી ચૂંટણીઓ",
+          "title": "Semi-Mixed-Member Proportional",
+          "body": "Kuk Hoe (National Assembly) (Unicameral, Semi-Mixed-Member Proportional) ની ચૂંટણીઓનું સંચાલન કરે છે."
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Unicameral",
+          "body": "17 (9 Provinces, 6 Metropolitan Cities, 1 Special City & 1 Self-Governing City)"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "દક્ષિણ કોરિયા — સ્વતંત્ર પંચ",
+          "body": "સિઓલ (2005-01-01)"
+        }
+      ]
+    },
+    "KW": {
+      "name": "કુવૈત",
+      "capital": "કુવૈત",
+      "emb_name": "કુવૈત — સરકારી / મંત્રાલય",
+      "emb_native": "إدارة شؤون الانتخابات",
+      "chamber_name": "Majles Al-Ommah (National Assembly)",
+      "legal_citation": "1962 બંધારણ (કુવૈત) (સ્થગિત (2024))",
+      "legal_summary": "કુવૈત — સરકારી / મંત્રાલય એ કુવૈત ખાતે મુખ્ય મથક ધરાવતું સરકારી / મંત્રાલય છે. કાનૂની આધાર: 1962 બંધારણ (કુવૈત) (સ્થગિત (2024)).",
+      "elections_conducted": "Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV)) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 21 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "1962 બંધારણ (કુવૈત) (સ્થગિત (2024)) · કુવૈત",
+      "dispute_adjudication": "ચૂંટણી વિવાદો કુવૈત ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "65 · West Asia",
+      "timeline": [
+        {
+          "year": "1962",
+          "title": "01 · બંધારણીય આધાર",
+          "detail": "કુવૈત — સરકારી / મંત્રાલય (કુવૈત)"
+        },
+        {
+          "year": "Charter",
+          "title": "મુખ્ય કાનૂની દસ્તાવેજ",
+          "detail": "1962 બંધારણ (કુવૈત) (સ્થગિત (2024))"
+        },
+        {
+          "year": "2024",
+          "title": "યોજાતી ચૂંટણીઓ",
+          "detail": "2024-04-04"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "21",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 21 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "યોજાતી ચૂંટણીઓ",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV)) ની ચૂંટણીઓનું સંચાલન કરે છે."
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Unicameral",
+          "body": "6 Governorates"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "કુવૈત — સરકારી / મંત્રાલય",
+          "body": "કુવૈત (2024-02-01)"
+        }
+      ]
+    },
+    "KZ": {
+      "name": "કઝાખસ્તાન",
+      "capital": "નર્સલ્ટન",
+      "emb_name": "કઝાખસ્તાન — સ્વતંત્ર પંચ",
+      "emb_native": "Қазақстан Республикасы Орталық сайлау комиссиясы",
+      "chamber_name": "Kurultai",
+      "legal_citation": "2026 સુધારેલ બંધારણ (કઝાખસ્તાન)",
+      "legal_summary": "કઝાખસ્તાન — સ્વતંત્ર પંચ એ નર્સલ્ટન ખાતે મુખ્ય મથક ધરાવતું સ્વતંત્ર પંચ છે. કાનૂની આધાર: 2026 સુધારેલ બંધારણ (કઝાખસ્તાન).",
+      "elections_conducted": "Kurultai (Unicameral, List Proportional Representation) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "2026 સુધારેલ બંધારણ (કઝાખસ્તાન) · નર્સલ્ટન",
+      "dispute_adjudication": "ચૂંટણી વિવાદો કઝાખસ્તાન ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "145 · Central Asia",
+      "timeline": [
+        {
+          "year": "1993",
+          "title": "યોજાતી ચૂંટણીઓ",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "1995",
+          "title": "01 · બંધારણીય આધાર",
+          "detail": "કઝાખસ્તાન — સ્વતંત્ર પંચ (નર્સલ્ટન)"
+        },
+        {
+          "year": "2023",
+          "title": "યોજાતી ચૂંટણીઓ",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2026-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "18",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "યોજાતી ચૂંટણીઓ",
+          "title": "List Proportional Representation",
+          "body": "Kurultai (Unicameral, List Proportional Representation) ની ચૂંટણીઓનું સંચાલન કરે છે."
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Unicameral",
+          "body": "20 (17 Regions & 3 Cities: Astana, Almaty, Shymkent)"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "કઝાખસ્તાન — સ્વતંત્ર પંચ",
+          "body": "નર્સલ્ટન (2026-07-01)"
+        }
+      ]
+    },
+    "LA": {
+      "name": "લાઓસ",
+      "capital": "વિયેંટિએન",
+      "emb_name": "લાઓસ — સરકારી / મંત્રાલય",
+      "emb_native": "ຄະນະກຳມະການເລືອກຕັ້ງລະດັບຊາດ",
+      "chamber_name": "Sapha Heng Xat (National Assembly)",
+      "legal_citation": "બંધારણ (લાઓસ)",
+      "legal_summary": "લાઓસ — સરકારી / મંત્રાલય એ વિયેંટિએન ખાતે મુખ્ય મથક ધરાવતું સરકારી / મંત્રાલય છે. કાનૂની આધાર: બંધારણ (લાઓસ).",
+      "elections_conducted": "Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "બંધારણ (લાઓસ) · વિયેંટિએન",
+      "dispute_adjudication": "ચૂંટણી વિવાદો લાઓસ ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "175 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "મુખ્ય કાનૂની દસ્તાવેજ",
+          "detail": "બંધારણ (લાઓસ)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "18",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "યોજાતી ચૂંટણીઓ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) ની ચૂંટણીઓનું સંચાલન કરે છે."
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Unicameral",
+          "body": "18 (17 Provinces & Vientiane Prefecture)"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "લાઓસ — સરકારી / મંત્રાલય",
+          "body": "વિયેંટિએન (2026-02-22)"
+        }
+      ]
+    },
+    "LB": {
+      "name": "લેબેનાન",
+      "capital": "બેરૂત",
+      "emb_name": "લેબેનાન — મિશ્ર દેખરેખ",
+      "emb_native": "هيئة الإشراف على الانتخابات",
+      "chamber_name": "Majlis Al-Nuwwab (National Assembly)",
+      "legal_citation": "બંધારણ (લેબેનાન)",
+      "legal_summary": "લેબેનાન — મિશ્ર દેખરેખ એ બેરૂત ખાતે મુખ્ય મથક ધરાવતું મિશ્ર દેખરેખ છે. કાનૂની આધાર: બંધારણ (લેબેનાન).",
+      "elections_conducted": "Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 21 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "બંધારણ (લેબેનાન) · બેરૂત",
+      "dispute_adjudication": "ચૂંટણી વિવાદો લેબેનાન ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "128 · West Asia",
+      "timeline": [
+        {
+          "year": "2017",
+          "title": "01 · બંધારણીય આધાર",
+          "detail": "લેબેનાન — મિશ્ર દેખરેખ (બેરૂત)"
+        },
+        {
+          "year": "Charter",
+          "title": "મુખ્ય કાનૂની દસ્તાવેજ",
+          "detail": "બંધારણ (લેબેનાન)"
+        },
+        {
+          "year": "2022",
+          "title": "યોજાતી ચૂંટણીઓ",
+          "detail": "2022-05-15"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "21",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 21 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "યોજાતી ચૂંટણીઓ",
+          "title": "List Proportional Representation",
+          "body": "Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation) ની ચૂંટણીઓનું સંચાલન કરે છે."
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Unicameral",
+          "body": "9 Governorates"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "લેબેનાન — મિશ્ર દેખરેખ",
+          "body": "બેરૂત (2020-01-01)"
+        }
+      ]
+    },
+    "LK": {
+      "name": "શ્રીલંકા",
+      "capital": "કોલંબો",
+      "emb_name": "શ્રીલંકા — સ્વતંત્ર પંચ",
+      "emb_native": "මැතිවරණ කොමිෂන් සභාව",
+      "chamber_name": "Parliament",
+      "legal_citation": "બંધારણ (શ્રીલંકા), પ્રકરણ XIV A (19th & 21st સુધારા)",
+      "legal_summary": "શ્રીલંકા — સ્વતંત્ર પંચ એ કોલંબો ખાતે મુખ્ય મથક ધરાવતું સ્વતંત્ર પંચ છે. કાનૂની આધાર: બંધારણ (શ્રીલંકા), પ્રકરણ XIV A (19th & 21st સુધારા).",
+      "elections_conducted": "Parliament (Unicameral, List Proportional Representation) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "બંધારણ (શ્રીલંકા), પ્રકરણ XIV A (19th & 21st સુધારા) · કોલંબો",
+      "dispute_adjudication": "ચૂંટણી વિવાદો શ્રીલંકા ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "225 · South Asia",
+      "timeline": [
+        {
+          "year": "2015",
+          "title": "01 · બંધારણીય આધાર",
+          "detail": "શ્રીલંકા — સ્વતંત્ર પંચ (કોલંબો)"
+        },
+        {
+          "year": "Charter",
+          "title": "મુખ્ય કાનૂની દસ્તાવેજ",
+          "detail": "બંધારણ (શ્રીલંકા), પ્રકરણ XIV A (19th & 21st સુધારા)"
+        },
+        {
+          "year": "2024",
+          "title": "યોજાતી ચૂંટણીઓ",
+          "detail": "2024-11-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "18",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "યોજાતી ચૂંટણીઓ",
+          "title": "List Proportional Representation",
+          "body": "Parliament (Unicameral, List Proportional Representation) ની ચૂંટણીઓનું સંચાલન કરે છે."
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Unicameral",
+          "body": "9 Provinces (25 Districts)"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "શ્રીલંકા — સ્વતંત્ર પંચ",
+          "body": "કોલંબો (2005-01-01)"
+        }
+      ]
+    },
+    "MM": {
+      "name": "મ્યાનમાર",
+      "capital": "નેપિડો",
+      "emb_name": "મ્યાનમાર — સરકારી / મંત્રાલય",
+      "emb_native": "ပြည်ထောင်စု ရွေးကောက်ပွဲ ကော်မရှင်",
+      "chamber_name": "Pyithu Hluttaw (House of Representatives)",
+      "legal_citation": "2008 બંધારણ (અનુચ્છેદો 398–403)",
+      "legal_summary": "મ્યાનમાર — સરકારી / મંત્રાલય એ નેપિડો ખાતે મુખ્ય મથક ધરાવતું સરકારી / મંત્રાલય છે. કાનૂની આધાર: 2008 બંધારણ (અનુચ્છેદો 398–403).",
+      "elections_conducted": "Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "2008 બંધારણ (અનુચ્છેદો 398–403) · નેપિડો",
+      "dispute_adjudication": "ચૂંટણી વિવાદો મ્યાનમાર ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "440 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2010",
+          "title": "01 · બંધારણીય આધાર",
+          "detail": "મ્યાનમાર — સરકારી / મંત્રાલય (નેપિડો)"
+        },
+        {
+          "year": "Charter",
+          "title": "મુખ્ય કાનૂની દસ્તાવેજ",
+          "detail": "2008 બંધારણ (અનુચ્છેદો 398–403)"
+        },
+        {
+          "year": "2020",
+          "title": "યોજાતી ચૂંટણીઓ",
+          "detail": "2020-11-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2022-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "18",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "યોજાતી ચૂંટણીઓ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) ની ચૂંટણીઓનું સંચાલન કરે છે."
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Bicameral",
+          "body": "15 (7 Regions, 7 States & Naypyidaw Union Territory)"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "મ્યાનમાર — સરકારી / મંત્રાલય",
+          "body": "નેપિડો (2022-03-01)"
+        }
+      ]
+    },
+    "MN": {
+      "name": "મંગોલિયા",
+      "capital": "ઉલાનબાતર",
+      "emb_name": "મંગોલિયા — સ્વતંત્ર પંચ",
+      "emb_native": "Монгол Улсын Сонгуулийн Ерөнхий Хороо",
+      "chamber_name": "Ulsiin Ih Hural (State Great Hural)",
+      "legal_citation": "બંધારણ (મંગોલિયા) (1992)",
+      "legal_summary": "મંગોલિયા — સ્વતંત્ર પંચ એ ઉલાનબાતર ખાતે મુખ્ય મથક ધરાવતું સ્વતંત્ર પંચ છે. કાનૂની આધાર: બંધારણ (મંગોલિયા) (1992).",
+      "elections_conducted": "Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "બંધારણ (મંગોલિયા) (1992) · ઉલાનબાતર",
+      "dispute_adjudication": "ચૂંટણી વિવાદો મંગોલિયા ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "126 · East Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · બંધારણીય આધાર",
+          "detail": "મંગોલિયા — સ્વતંત્ર પંચ (ઉલાનબાતર)"
+        },
+        {
+          "year": "Charter",
+          "title": "મુખ્ય કાનૂની દસ્તાવેજ",
+          "detail": "બંધારણ (મંગોલિયા) (1992)"
+        },
+        {
+          "year": "2024",
+          "title": "યોજાતી ચૂંટણીઓ",
+          "detail": "2024-06-28"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2024-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "18",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "યોજાતી ચૂંટણીઓ",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot) ની ચૂંટણીઓનું સંચાલન કરે છે."
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Unicameral",
+          "body": "22 (21 Aimags & Ulaanbaatar Capital City)"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "મંગોલિયા — સ્વતંત્ર પંચ",
+          "body": "ઉલાનબાતર (2024-06-01)"
+        }
+      ]
+    },
+    "MV": {
+      "name": "માલદીવ્સ",
+      "capital": "માલે",
+      "emb_name": "માલદીવ્સ — સ્વતંત્ર પંચ",
+      "emb_native": "އިލެކްޝަންސް ކޮމިޝަން",
+      "chamber_name": "Majlis (People's Majlis)",
+      "legal_citation": "બંધારણ (પ્રજાસત્તાક માલદીવ્સ) (2008), અનુચ્છેદો 167–178",
+      "legal_summary": "માલદીવ્સ — સ્વતંત્ર પંચ એ માલે ખાતે મુખ્ય મથક ધરાવતું સ્વતંત્ર પંચ છે. કાનૂની આધાર: બંધારણ (પ્રજાસત્તાક માલદીવ્સ) (2008), અનુચ્છેદો 167–178.",
+      "elections_conducted": "Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "બંધારણ (પ્રજાસત્તાક માલદીવ્સ) (2008), અનુચ્છેદો 167–178 · માલે",
+      "dispute_adjudication": "ચૂંટણી વિવાદો માલદીવ્સ ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "93 · South Asia",
+      "timeline": [
+        {
+          "year": "2008",
+          "title": "01 · બંધારણીય આધાર",
+          "detail": "માલદીવ્સ — સ્વતંત્ર પંચ (માલે)"
+        },
+        {
+          "year": "Charter",
+          "title": "મુખ્ય કાનૂની દસ્તાવેજ",
+          "detail": "બંધારણ (પ્રજાસત્તાક માલદીવ્સ) (2008), અનુચ્છેદો 167–178"
+        },
+        {
+          "year": "2024",
+          "title": "યોજાતી ચૂંટણીઓ",
+          "detail": "2024-04-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "18",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "યોજાતી ચૂંટણીઓ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)) ની ચૂંટણીઓનું સંચાલન કરે છે."
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Unicameral",
+          "body": "20 Atolls & 5 Cities"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "માલદીવ્સ — સ્વતંત્ર પંચ",
+          "body": "માલે (2024-04-01)"
+        }
+      ]
+    },
+    "MY": {
+      "name": "મલેશિયા",
+      "capital": "કુઆલા લંપુર",
+      "emb_name": "મલેશિયા — સ્વતંત્ર પંચ",
+      "emb_native": "Suruhanjaya Pilihan Raya Malaysia",
+      "chamber_name": "Dewan Rakyat (House of Representatives)",
+      "legal_citation": "સંઘીય બંધારણ (મલેશિયા), અનુચ્છેદો 113–120",
+      "legal_summary": "મલેશિયા — સ્વતંત્ર પંચ એ કુઆલા લંપુર ખાતે મુખ્ય મથક ધરાવતું સ્વતંત્ર પંચ છે. કાનૂની આધાર: સંઘીય બંધારણ (મલેશિયા), અનુચ્છેદો 113–120.",
+      "elections_conducted": "Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "સંઘીય બંધારણ (મલેશિયા), અનુચ્છેદો 113–120 · કુઆલા લંપુર",
+      "dispute_adjudication": "ચૂંટણી વિવાદો મલેશિયા ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "223 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1957",
+          "title": "01 · બંધારણીય આધાર",
+          "detail": "મલેશિયા — સ્વતંત્ર પંચ (કુઆલા લંપુર)"
+        },
+        {
+          "year": "Charter",
+          "title": "મુખ્ય કાનૂની દસ્તાવેજ",
+          "detail": "સંઘીય બંધારણ (મલેશિયા), અનુચ્છેદો 113–120"
+        },
+        {
+          "year": "2022",
+          "title": "યોજાતી ચૂંટણીઓ",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2022-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "18",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "યોજાતી ચૂંટણીઓ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) ની ચૂંટણીઓનું સંચાલન કરે છે."
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Bicameral",
+          "body": "16 (13 States & 3 Federal Territories)"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "મલેશિયા — સ્વતંત્ર પંચ",
+          "body": "કુઆલા લંપુર (2022-12-01)"
+        }
+      ]
+    },
+    "NP": {
+      "name": "નેપાળ",
+      "capital": "કાઠમંડુ",
+      "emb_name": "નેપાળ — સ્વતંત્ર પંચ",
+      "emb_native": "निर्वाचन आयोग, नेपाल",
+      "chamber_name": "Pratinidhi Sabha (House of Representatives)",
+      "legal_citation": "બંધારણ (નેપાળ) (2015), ભાગ 24 (અનુચ્છેદો 245–247)",
+      "legal_summary": "નેપાળ — સ્વતંત્ર પંચ એ કાઠમંડુ ખાતે મુખ્ય મથક ધરાવતું સ્વતંત્ર પંચ છે. કાનૂની આધાર: બંધારણ (નેપાળ) (2015), ભાગ 24 (અનુચ્છેદો 245–247).",
+      "elections_conducted": "Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "બંધારણ (નેપાળ) (2015), ભાગ 24 (અનુચ્છેદો 245–247) · કાઠમંડુ",
+      "dispute_adjudication": "ચૂંટણી વિવાદો નેપાળ ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "275 · South Asia",
+      "timeline": [
+        {
+          "year": "1951",
+          "title": "01 · બંધારણીય આધાર",
+          "detail": "નેપાળ — સ્વતંત્ર પંચ (કાઠમંડુ)"
+        },
+        {
+          "year": "Charter",
+          "title": "મુખ્ય કાનૂની દસ્તાવેજ",
+          "detail": "બંધારણ (નેપાળ) (2015), ભાગ 24 (અનુચ્છેદો 245–247)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "18",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "યોજાતી ચૂંટણીઓ",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) ની ચૂંટણીઓનું સંચાલન કરે છે."
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Bicameral",
+          "body": "7 Provinces (77 Districts)"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "નેપાળ — સ્વતંત્ર પંચ",
+          "body": "કાઠમંડુ (2026-01-25)"
+        }
+      ]
+    },
+    "OM": {
+      "name": "ઓમાન",
+      "capital": "મસ્કટ",
+      "emb_name": "ઓમાન — સરકારી / મંત્રાલય",
+      "emb_native": "اللجنة الرئيسية للانتخابات",
+      "chamber_name": "Majles A'Shura (Shura Council)",
+      "legal_citation": "મૂળભૂત વિધાન (રાજ્ય) (2021 શાહી હુકમ)",
+      "legal_summary": "ઓમાન — સરકારી / મંત્રાલય એ મસ્કટ ખાતે મુખ્ય મથક ધરાવતું સરકારી / મંત્રાલય છે. કાનૂની આધાર: મૂળભૂત વિધાન (રાજ્ય) (2021 શાહી હુકમ).",
+      "elections_conducted": "Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 21 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "મૂળભૂત વિધાન (રાજ્ય) (2021 શાહી હુકમ) · મસ્કટ",
+      "dispute_adjudication": "ચૂંટણી વિવાદો ઓમાન ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "90 · West Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · બંધારણીય આધાર",
+          "detail": "ઓમાન — સરકારી / મંત્રાલય (મસ્કટ)"
+        },
+        {
+          "year": "Charter",
+          "title": "મુખ્ય કાનૂની દસ્તાવેજ",
+          "detail": "મૂળભૂત વિધાન (રાજ્ય) (2021 શાહી હુકમ)"
+        },
+        {
+          "year": "2023",
+          "title": "યોજાતી ચૂંટણીઓ",
+          "detail": "2023-10-29"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2023-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "21",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 21 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "યોજાતી ચૂંટણીઓ",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)) ની ચૂંટણીઓનું સંચાલન કરે છે."
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Bicameral",
+          "body": "11 Governorates"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "ઓમાન — સરકારી / મંત્રાલય",
+          "body": "મસ્કટ (2023-11-01)"
+        }
+      ]
+    },
+    "PH": {
+      "name": "ફીલીપાઈન્સ",
+      "capital": "મનિલા",
+      "emb_name": "ફીલીપાઈન્સ — સ્વતંત્ર પંચ",
+      "emb_native": "Komisyon sa Halalan",
+      "chamber_name": "Kapulungan Ng Mga Kinatawan (House of Representatives)",
+      "legal_citation": "1987 બંધારણ ફીલીપાઈન્સ, અનુચ્છેદ IX-C",
+      "legal_summary": "ફીલીપાઈન્સ — સ્વતંત્ર પંચ એ મનિલા ખાતે મુખ્ય મથક ધરાવતું સ્વતંત્ર પંચ છે. કાનૂની આધાર: 1987 બંધારણ ફીલીપાઈન્સ, અનુચ્છેદ IX-C.",
+      "elections_conducted": "Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "1987 બંધારણ ફીલીપાઈન્સ, અનુચ્છેદ IX-C · મનિલા",
+      "dispute_adjudication": "ચૂંટણી વિવાદો ફીલીપાઈન્સ ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "317 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1940",
+          "title": "01 · બંધારણીય આધાર",
+          "detail": "ફીલીપાઈન્સ — સ્વતંત્ર પંચ (મનિલા)"
+        },
+        {
+          "year": "Charter",
+          "title": "મુખ્ય કાનૂની દસ્તાવેજ",
+          "detail": "1987 બંધારણ ફીલીપાઈન્સ, અનુચ્છેદ IX-C"
+        },
+        {
+          "year": "2025",
+          "title": "યોજાતી ચૂંટણીઓ",
+          "detail": "2025-05-12"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2025-05-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "18",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "યોજાતી ચૂંટણીઓ",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) ની ચૂંટણીઓનું સંચાલન કરે છે."
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Bicameral",
+          "body": "18 Regions (82 Provinces)"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "ફીલીપાઈન્સ — સ્વતંત્ર પંચ",
+          "body": "મનિલા (2025-05-12)"
+        }
+      ]
+    },
+    "PK": {
+      "name": "પાકિસ્તાન",
+      "capital": "ઇસ્લામાબાદ",
+      "emb_name": "પાકિસ્તાન — સ્વતંત્ર પંચ",
+      "emb_native": "الیکشن کمیشن آف پاکستان",
+      "chamber_name": "National Assembly",
+      "legal_citation": "બંધારણ (પાકિસ્તાન), ભાગ VIII (અનુચ્છેદો 213–226)",
+      "legal_summary": "પાકિસ્તાન — સ્વતંત્ર પંચ એ ઇસ્લામાબાદ ખાતે મુખ્ય મથક ધરાવતું સ્વતંત્ર પંચ છે. કાનૂની આધાર: બંધારણ (પાકિસ્તાન), ભાગ VIII (અનુચ્છેદો 213–226).",
+      "elections_conducted": "National Assembly (Bicameral, First-Past-the-Post (FPTP)) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "બંધારણ (પાકિસ્તાન), ભાગ VIII (અનુચ્છેદો 213–226) · ઇસ્લામાબાદ",
+      "dispute_adjudication": "ચૂંટણી વિવાદો પાકિસ્તાન ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "266 · South Asia",
+      "timeline": [
+        {
+          "year": "1956",
+          "title": "01 · બંધારણીય આધાર",
+          "detail": "પાકિસ્તાન — સ્વતંત્ર પંચ (ઇસ્લામાબાદ)"
+        },
+        {
+          "year": "Charter",
+          "title": "મુખ્ય કાનૂની દસ્તાવેજ",
+          "detail": "બંધારણ (પાકિસ્તાન), ભાગ VIII (અનુચ્છેદો 213–226)"
+        },
+        {
+          "year": "2024",
+          "title": "યોજાતી ચૂંટણીઓ",
+          "detail": "2024-02-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "18",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "યોજાતી ચૂંટણીઓ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "National Assembly (Bicameral, First-Past-the-Post (FPTP)) ની ચૂંટણીઓનું સંચાલન કરે છે."
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Bicameral",
+          "body": "4 Provinces & 1 Federal Territory (ICT)"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "પાકિસ્તાન — સ્વતંત્ર પંચ",
+          "body": "ઇસ્લામાબાદ (2024-04-01)"
+        }
+      ]
+    },
+    "PS": {
+      "name": "ફિલસ્ટીન",
+      "capital": "રામાલાહ",
+      "emb_name": "ફિલસ્ટીન — સ્વતંત્ર પંચ",
+      "emb_native": "لجنة الانتخابات المركزية الفلسطينية",
+      "chamber_name": "ફિલસ્ટીન",
+      "legal_citation": "પેલેસ્ટિનિયન મૂળભૂત કાયદો",
+      "legal_summary": "ફિલસ્ટીન — સ્વતંત્ર પંચ એ રામાલાહ ખાતે મુખ્ય મથક ધરાવતું સ્વતંત્ર પંચ છે. કાનૂની આધાર: પેલેસ્ટિનિયન મૂળભૂત કાયદો.",
+      "elections_conducted": "ફિલસ્ટીન (not_applicable, Not applicable) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ — વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "પેલેસ્ટિનિયન મૂળભૂત કાયદો · રામાલાહ",
+      "dispute_adjudication": "ચૂંટણી વિવાદો ફિલસ્ટીન ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "0 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · બંધારણીય આધાર",
+          "detail": "ફિલસ્ટીન — સ્વતંત્ર પંચ (રામાલાહ)"
+        },
+        {
+          "year": "Charter",
+          "title": "મુખ્ય કાનૂની દસ્તાવેજ",
+          "detail": "પેલેસ્ટિનિયન મૂળભૂત કાયદો"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2026-12-27)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "—",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ — વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "યોજાતી ચૂંટણીઓ",
+          "title": "Not applicable",
+          "body": "ફિલસ્ટીન (not_applicable, Not applicable) ની ચૂંટણીઓનું સંચાલન કરે છે."
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "not_applicable",
+          "body": "16 Governorates (11 West Bank, 5 Gaza Strip)"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "ફિલસ્ટીન — સ્વતંત્ર પંચ",
+          "body": "રામાલાહ (2026-12-27)"
+        }
+      ]
+    },
+    "QA": {
+      "name": "કતાર",
+      "capital": "દોહા",
+      "emb_name": "કતાર — સલાહકાર / નગરપાલિકા માળખું",
+      "emb_native": "اللجنة الإشرافية على انتخابات مجلس الشورى",
+      "chamber_name": "Majlis Al-Shura (Shura Council)",
+      "legal_citation": "બંધારણ (કતાર) (સુધારેલ · 2024 જનમત)",
+      "legal_summary": "કતાર — સલાહકાર / નગરપાલિકા માળખું એ દોહા ખાતે મુખ્ય મથક ધરાવતું સલાહકાર / નગરપાલિકા માળખું છે. કાનૂની આધાર: બંધારણ (કતાર) (સુધારેલ · 2024 જનમત).",
+      "elections_conducted": "Majlis Al-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "બંધારણ (કતાર) (સુધારેલ · 2024 જનમત) · દોહા",
+      "dispute_adjudication": "ચૂંટણી વિવાદો કતાર ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "સલાહકાર / નગરપાલિકા માળખું",
+      "timeline": [
+        {
+          "year": "2021",
+          "title": "01 · બંધારણીય આધાર",
+          "detail": "કતાર — સલાહકાર / નગરપાલિકા માળખું (દોહા)"
+        },
+        {
+          "year": "Charter",
+          "title": "મુખ્ય કાનૂની દસ્તાવેજ",
+          "detail": "બંધારણ (કતાર) (સુધારેલ · 2024 જનમત)"
+        },
+        {
+          "year": "2025",
+          "title": "યોજાતી ચૂંટણીઓ",
+          "detail": "2025-10-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2025-11-13)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "સલાહકાર / નગરપાલિકા માળખું",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "નેતૃત્વ અને નિમણૂક",
+          "title": "બંધારણ (કતાર) (સુધારેલ · 2024 જનમત)",
+          "body": "દોહા"
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Unicameral",
+          "body": "8 Municipalities"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "કતાર — સલાહકાર / નગરપાલિકા માળખું",
+          "body": "દોહા (2025-11-13)"
+        }
+      ]
+    },
+    "SA": {
+      "name": "સાઉદી અરેબિયા",
+      "capital": "રિયાદ",
+      "emb_name": "સાઉદી અરેબિયા — સલાહકાર / નગરપાલિકા માળખું",
+      "emb_native": "اللجنة العامة للانتخابات البلدية",
+      "chamber_name": "Majlis Ash-Shura (Shura Council)",
+      "legal_citation": "મૂળભૂત કાયદો (શાસન) (1992)",
+      "legal_summary": "સાઉદી અરેબિયા — સલાહકાર / નગરપાલિકા માળખું એ રિયાદ ખાતે મુખ્ય મથક ધરાવતું સલાહકાર / નગરપાલિકા માળખું છે. કાનૂની આધાર: મૂળભૂત કાયદો (શાસન) (1992).",
+      "elections_conducted": "Majlis Ash-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ N/A વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "મૂળભૂત કાયદો (શાસન) (1992) · રિયાદ",
+      "dispute_adjudication": "ચૂંટણી વિવાદો સાઉદી અરેબિયા ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "સલાહકાર / નગરપાલિકા માળખું",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "યોજાતી ચૂંટણીઓ",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2005",
+          "title": "યોજાતી ચૂંટણીઓ",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2015",
+          "title": "યોજાતી ચૂંટણીઓ",
+          "detail": "2024-09-02"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "સલાહકાર / નગરપાલિકા માળખું",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ N/A વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "નેતૃત્વ અને નિમણૂક",
+          "title": "મૂળભૂત કાયદો (શાસન) (1992)",
+          "body": "રિયાદ"
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Unicameral",
+          "body": "13 Administrative Regions"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "સાઉદી અરેબિયા — સલાહકાર / નગરપાલિકા માળખું",
+          "body": "રિયાદ (2020-10-01)"
+        }
+      ]
+    },
+    "SG": {
+      "name": "સિંગાપુર",
+      "capital": "સિંગાપુર",
+      "emb_name": "સિંગાપુર — સરકારી / મંત્રાલય",
+      "emb_native": "Jabatan Pilihan Raya Singapura",
+      "chamber_name": "Parliament",
+      "legal_citation": "બંધારણ (સિંગાપુર), ભાગ VI",
+      "legal_summary": "સિંગાપુર — સરકારી / મંત્રાલય એ સિંગાપુર ખાતે મુખ્ય મથક ધરાવતું સરકારી / મંત્રાલય છે. કાનૂની આધાર: બંધારણ (સિંગાપુર), ભાગ VI.",
+      "elections_conducted": "Parliament (Unicameral, Multi-Member GRC & SMC (FPTP)) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 21 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "બંધારણ (સિંગાપુર), ભાગ VI · સિંગાપુર",
+      "dispute_adjudication": "ચૂંટણી વિવાદો સિંગાપુર ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "108 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · બંધારણીય આધાર",
+          "detail": "સિંગાપુર — સરકારી / મંત્રાલય (સિંગાપુર)"
+        },
+        {
+          "year": "Charter",
+          "title": "મુખ્ય કાનૂની દસ્તાવેજ",
+          "detail": "બંધારણ (સિંગાપુર), ભાગ VI"
+        },
+        {
+          "year": "2025",
+          "title": "યોજાતી ચૂંટણીઓ",
+          "detail": "2025-05-03"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2025-05-03)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "21",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 21 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "યોજાતી ચૂંટણીઓ",
+          "title": "Multi-Member GRC & SMC (FPTP)",
+          "body": "Parliament (Unicameral, Multi-Member GRC & SMC (FPTP)) ની ચૂંટણીઓનું સંચાલન કરે છે."
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Unicameral",
+          "body": "City-State (5 CDC Districts; dynamic SMCs & GRCs)"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "સિંગાપુર — સરકારી / મંત્રાલય",
+          "body": "સિંગાપુર (2025-05-03)"
+        }
+      ]
+    },
+    "SY": {
+      "name": "સિરિયા",
+      "capital": "દમાસ્કસ",
+      "emb_name": "સિરિયા — સલાહકાર / નગરપાલિકા માળખું",
+      "emb_native": "اللجنة القضائية العليا للانتخابات",
+      "chamber_name": "Majlis ash-Sha'ab (People's Assembly)",
+      "legal_citation": "2025 વચગાળાની બંધારણીય ઘોષણા (2024)",
+      "legal_summary": "સિરિયા — સલાહકાર / નગરપાલિકા માળખું એ દમાસ્કસ ખાતે મુખ્ય મથક ધરાવતું સલાહકાર / નગરપાલિકા માળખું છે. કાનૂની આધાર: 2025 વચગાળાની બંધારણીય ઘોષણા (2024).",
+      "elections_conducted": "Majlis ash-Sha'ab (People's Assembly) (Unicameral, Transitional (2025 Constitutional Declaration)) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "2025 વચગાળાની બંધારણીય ઘોષણા (2024) · દમાસ્કસ",
+      "dispute_adjudication": "ચૂંટણી વિવાદો સિરિયા ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "સલાહકાર / નગરપાલિકા માળખું",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "યોજાતી ચૂંટણીઓ",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2024",
+          "title": "યોજાતી ચૂંટણીઓ",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2025",
+          "title": "યોજાતી ચૂંટણીઓ",
+          "detail": "2025-10-05"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "સલાહકાર / નગરપાલિકા માળખું",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "નેતૃત્વ અને નિમણૂક",
+          "title": "2025 વચગાળાની બંધારણીય ઘોષણા (2024)",
+          "body": "દમાસ્કસ"
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Unicameral",
+          "body": "14 Governorates"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "સિરિયા — સલાહકાર / નગરપાલિકા માળખું",
+          "body": "દમાસ્કસ (2025-12-18)"
+        }
+      ]
+    },
+    "TH": {
+      "name": "થાઇલેન્ડ",
+      "capital": "બેંગકોક",
+      "emb_name": "થાઇલેન્ડ — સ્વતંત્ર પંચ",
+      "emb_native": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "chamber_name": "Saphaphuthan Ratsadon (House of Representatives)",
+      "legal_citation": "2017 બંધારણ (થાઇલેન્ડ), પ્રકરણ XII (કલમો 222–227)",
+      "legal_summary": "થાઇલેન્ડ — સ્વતંત્ર પંચ એ બેંગકોક ખાતે મુખ્ય મથક ધરાવતું સ્વતંત્ર પંચ છે. કાનૂની આધાર: 2017 બંધારણ (થાઇલેન્ડ), પ્રકરણ XII (કલમો 222–227).",
+      "elections_conducted": "Saphaphuthan Ratsadon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "2017 બંધારણ (થાઇલેન્ડ), પ્રકરણ XII (કલમો 222–227) · બેંગકોક",
+      "dispute_adjudication": "ચૂંટણી વિવાદો થાઇલેન્ડ ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · બંધારણીય આધાર",
+          "detail": "થાઇલેન્ડ — સ્વતંત્ર પંચ (બેંગકોક)"
+        },
+        {
+          "year": "Charter",
+          "title": "મુખ્ય કાનૂની દસ્તાવેજ",
+          "detail": "2017 બંધારણ (થાઇલેન્ડ), પ્રકરણ XII (કલમો 222–227)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "18",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "યોજાતી ચૂંટણીઓ",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Saphaphuthan Ratsadon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) ની ચૂંટણીઓનું સંચાલન કરે છે."
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Bicameral",
+          "body": "77 (76 Provinces & Bangkok Special Administrative Area)"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "થાઇલેન્ડ — સ્વતંત્ર પંચ",
+          "body": "બેંગકોક (2024-07-26)"
+        }
+      ]
+    },
+    "TJ": {
+      "name": "તાજિકિસ્તાન",
+      "capital": "દુશંબે",
+      "emb_name": "તાજિકિસ્તાન — સરકારી / મંત્રાલય",
+      "emb_native": "Комиссияи марказии интихобот ва раъйпурсӣ",
+      "chamber_name": "Majlisi namoyandogon (House of Representatives)",
+      "legal_citation": "બંધારણ (તાજિકિસ્તાન)",
+      "legal_summary": "તાજિકિસ્તાન — સરકારી / મંત્રાલય એ દુશંબે ખાતે મુખ્ય મથક ધરાવતું સરકારી / મંત્રાલય છે. કાનૂની આધાર: બંધારણ (તાજિકિસ્તાન).",
+      "elections_conducted": "Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "બંધારણ (તાજિકિસ્તાન) · દુશંબે",
+      "dispute_adjudication": "ચૂંટણી વિવાદો તાજિકિસ્તાન ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "63 · Central Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · બંધારણીય આધાર",
+          "detail": "તાજિકિસ્તાન — સરકારી / મંત્રાલય (દુશંબે)"
+        },
+        {
+          "year": "Charter",
+          "title": "મુખ્ય કાનૂની દસ્તાવેજ",
+          "detail": "બંધારણ (તાજિકિસ્તાન)"
+        },
+        {
+          "year": "2025",
+          "title": "યોજાતી ચૂંટણીઓ",
+          "detail": "2025-03-02"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2021-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "18",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "યોજાતી ચૂંટણીઓ",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) ની ચૂંટણીઓનું સંચાલન કરે છે."
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Bicameral",
+          "body": "5 (2 Regions, GBAO Autonomous Region, Districts of Republican Subordination & Dushanbe)"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "તાજિકિસ્તાન — સરકારી / મંત્રાલય",
+          "body": "દુશંબે (2021-12-01)"
+        }
+      ]
+    },
+    "TL": {
+      "name": "પૂર્વ તિમોર",
+      "capital": "દિલી",
+      "emb_name": "પૂર્વ તિમોર — સ્વતંત્ર પંચ",
+      "emb_native": "Comissão Nacional de Eleições",
+      "chamber_name": "National Parliament",
+      "legal_citation": "બંધારણ (પૂર્વ તિમોર), કલમ 65",
+      "legal_summary": "પૂર્વ તિમોર — સ્વતંત્ર પંચ એ દિલી ખાતે મુખ્ય મથક ધરાવતું સ્વતંત્ર પંચ છે. કાનૂની આધાર: બંધારણ (પૂર્વ તિમોર), કલમ 65.",
+      "elections_conducted": "National Parliament (Unicameral, List Proportional Representation) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 17 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "બંધારણ (પૂર્વ તિમોર), કલમ 65 · દિલી",
+      "dispute_adjudication": "ચૂંટણી વિવાદો પૂર્વ તિમોર ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "65 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · બંધારણીય આધાર",
+          "detail": "પૂર્વ તિમોર — સ્વતંત્ર પંચ (દિલી)"
+        },
+        {
+          "year": "Charter",
+          "title": "મુખ્ય કાનૂની દસ્તાવેજ",
+          "detail": "બંધારણ (પૂર્વ તિમોર), કલમ 65"
+        },
+        {
+          "year": "2023",
+          "title": "યોજાતી ચૂંટણીઓ",
+          "detail": "2023-05-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2007-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "17",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 17 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "યોજાતી ચૂંટણીઓ",
+          "title": "List Proportional Representation",
+          "body": "National Parliament (Unicameral, List Proportional Representation) ની ચૂંટણીઓનું સંચાલન કરે છે."
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Unicameral",
+          "body": "14 (13 Municipalities & Oecusse Special Region)"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "પૂર્વ તિમોર — સ્વતંત્ર પંચ",
+          "body": "દિલી (2007-06-01)"
+        }
+      ]
+    },
+    "TM": {
+      "name": "તુર્કમેનિસ્તાન",
+      "capital": "અશગબાત",
+      "emb_name": "તુર્કમેનિસ્તાન — સરકારી / મંત્રાલય",
+      "emb_native": "Türkmenistanda saýlawlary we sala salşyklary geçirmek boýunça merkezi topar",
+      "chamber_name": "Mejlis (Assembly)",
+      "legal_citation": "બંધારણ (તુર્કમેનિસ્તાન)",
+      "legal_summary": "તુર્કમેનિસ્તાન — સરકારી / મંત્રાલય એ અશગબાત ખાતે મુખ્ય મથક ધરાવતું સરકારી / મંત્રાલય છે. કાનૂની આધાર: બંધારણ (તુર્કમેનિસ્તાન).",
+      "elections_conducted": "Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP)) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "બંધારણ (તુર્કમેનિસ્તાન) · અશગબાત",
+      "dispute_adjudication": "ચૂંટણી વિવાદો તુર્કમેનિસ્તાન ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "125 · Central Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · બંધારણીય આધાર",
+          "detail": "તુર્કમેનિસ્તાન — સરકારી / મંત્રાલય (અશગબાત)"
+        },
+        {
+          "year": "Charter",
+          "title": "મુખ્ય કાનૂની દસ્તાવેજ",
+          "detail": "બંધારણ (તુર્કમેનિસ્તાન)"
+        },
+        {
+          "year": "2023",
+          "title": "યોજાતી ચૂંટણીઓ",
+          "detail": "2023-03-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "18",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "યોજાતી ચૂંટણીઓ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP)) ની ચૂંટણીઓનું સંચાલન કરે છે."
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Unicameral",
+          "body": "6 (5 Welayats & Ashgabat Capital City)"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "તુર્કમેનિસ્તાન — સરકારી / મંત્રાલય",
+          "body": "અશગબાત (2005-01-01)"
+        }
+      ]
+    },
+    "TR": {
+      "name": "તુર્કસ્તાન",
+      "capital": "અંકારા",
+      "emb_name": "તુર્કસ્તાન — સ્વતંત્ર પંચ",
+      "emb_native": "Yüksek Seçim Kurulu",
+      "chamber_name": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye)",
+      "legal_citation": "બંધારણ (પ્રજાસત્તાક તુર્કસ્તાન) (1982), અનુચ્છેદ 79",
+      "legal_summary": "તુર્કસ્તાન — સ્વતંત્ર પંચ એ અંકારા ખાતે મુખ્ય મથક ધરાવતું સ્વતંત્ર પંચ છે. કાનૂની આધાર: બંધારણ (પ્રજાસત્તાક તુર્કસ્તાન) (1982), અનુચ્છેદ 79.",
+      "elections_conducted": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral, List Proportional Representation) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "બંધારણ (પ્રજાસત્તાક તુર્કસ્તાન) (1982), અનુચ્છેદ 79 · અંકારા",
+      "dispute_adjudication": "ચૂંટણી વિવાદો તુર્કસ્તાન ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "600 · West Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · બંધારણીય આધાર",
+          "detail": "તુર્કસ્તાન — સ્વતંત્ર પંચ (અંકારા)"
+        },
+        {
+          "year": "Charter",
+          "title": "મુખ્ય કાનૂની દસ્તાવેજ",
+          "detail": "બંધારણ (પ્રજાસત્તાક તુર્કસ્તાન) (1982), અનુચ્છેદ 79"
+        },
+        {
+          "year": "2023",
+          "title": "યોજાતી ચૂંટણીઓ",
+          "detail": "2023-05-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2018-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "18",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "યોજાતી ચૂંટણીઓ",
+          "title": "List Proportional Representation",
+          "body": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral, List Proportional Representation) ની ચૂંટણીઓનું સંચાલન કરે છે."
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Unicameral",
+          "body": "81 Provinces"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "તુર્કસ્તાન — સ્વતંત્ર પંચ",
+          "body": "અંકારા (2018-06-01)"
+        }
+      ]
+    },
+    "UZ": {
+      "name": "ઉઝબેકિસ્તાન",
+      "capital": "તાશ્કન્દ",
+      "emb_name": "ઉઝબેકિસ્તાન — સ્વતંત્ર પંચ",
+      "emb_native": "Oʻzbekiston Respublikasi Markaziy saylov komissiyasi",
+      "chamber_name": "Qonunchilik palatasi (Legislative Chamber)",
+      "legal_citation": "બંધારણ (ઉઝબેકિસ્તાન) (2023 સુધારેલ)",
+      "legal_summary": "ઉઝબેકિસ્તાન — સ્વતંત્ર પંચ એ તાશ્કન્દ ખાતે મુખ્ય મથક ધરાવતું સ્વતંત્ર પંચ છે. કાનૂની આધાર: બંધારણ (ઉઝબેકિસ્તાન) (2023 સુધારેલ).",
+      "elections_conducted": "Qonunchilik palatasi (Legislative Chamber) (Bicameral, Parallel / Mixed Dual-Ballot) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "બંધારણ (ઉઝબેકિસ્તાન) (2023 સુધારેલ) · તાશ્કન્દ",
+      "dispute_adjudication": "ચૂંટણી વિવાદો ઉઝબેકિસ્તાન ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "150 · Central Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · બંધારણીય આધાર",
+          "detail": "ઉઝબેકિસ્તાન — સ્વતંત્ર પંચ (તાશ્કન્દ)"
+        },
+        {
+          "year": "Charter",
+          "title": "મુખ્ય કાનૂની દસ્તાવેજ",
+          "detail": "બંધારણ (ઉઝબેકિસ્તાન) (2023 સુધારેલ)"
+        },
+        {
+          "year": "2024",
+          "title": "યોજાતી ચૂંટણીઓ",
+          "detail": "2024-10-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2024-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "18",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "યોજાતી ચૂંટણીઓ",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Qonunchilik palatasi (Legislative Chamber) (Bicameral, Parallel / Mixed Dual-Ballot) ની ચૂંટણીઓનું સંચાલન કરે છે."
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Bicameral",
+          "body": "14 (12 Regions, Karakalpakstan Autonomous Republic & Tashkent City)"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "ઉઝબેકિસ્તાન — સ્વતંત્ર પંચ",
+          "body": "તાશ્કન્દ (2024-11-01)"
+        }
+      ]
+    },
+    "VN": {
+      "name": "વિએટનામ",
+      "capital": "હનોઈ",
+      "emb_name": "વિએટનામ — સરકારી / મંત્રાલય",
+      "emb_native": "Hội đồng Bầu cử Quốc gia",
+      "chamber_name": "Quoc-Hoi (National Assembly)",
+      "legal_citation": "2013 બંધારણ (વિએટનામ), અનુચ્છેદ 117",
+      "legal_summary": "વિએટનામ — સરકારી / મંત્રાલય એ હનોઈ ખાતે મુખ્ય મથક ધરાવતું સરકારી / મંત્રાલય છે. કાનૂની આધાર: 2013 બંધારણ (વિએટનામ), અનુચ્છેદ 117.",
+      "elections_conducted": "Quoc-Hoi (National Assembly) (Unicameral, Two-Round Majority) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "2013 બંધારણ (વિએટનામ), અનુચ્છેદ 117 · હનોઈ",
+      "dispute_adjudication": "ચૂંટણી વિવાદો વિએટનામ ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1946",
+          "title": "યોજાતી ચૂંટણીઓ",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2013",
+          "title": "યોજાતી ચૂંટણીઓ",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2025",
+          "title": "યોજાતી ચૂંટણીઓ",
+          "detail": "2026-03-15"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "18",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "યોજાતી ચૂંટણીઓ",
+          "title": "Two-Round Majority",
+          "body": "Quoc-Hoi (National Assembly) (Unicameral, Two-Round Majority) ની ચૂંટણીઓનું સંચાલન કરે છે."
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Unicameral",
+          "body": "34 (28 Provinces & 6 Centrally Governed Cities)"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "વિએટનામ — સરકારી / મંત્રાલય",
+          "body": "હનોઈ (2021-03-01)"
+        }
+      ]
+    },
+    "YE": {
+      "name": "યેમેન",
+      "capital": "સાના",
+      "emb_name": "યેમેન — સ્વતંત્ર પંચ",
+      "emb_native": "اللجنة العليا للانتخابات والاستفتاء",
+      "chamber_name": "Majlis Annowab (House of Representatives)",
+      "legal_citation": "બંધારણ (યેમેન) (1991, સુધારેલ 2001)",
+      "legal_summary": "યેમેન — સ્વતંત્ર પંચ એ સાના ખાતે મુખ્ય મથક ધરાવતું સ્વતંત્ર પંચ છે. કાનૂની આધાર: બંધારણ (યેમેન) (1991, સુધારેલ 2001).",
+      "elections_conducted": "Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) ની ચૂંટણીઓનું સંચાલન કરે છે.",
+      "voter_registry_model": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી.",
+      "leadership_and_tenure": "બંધારણ (યેમેન) (1991, સુધારેલ 2001) · સાના",
+      "dispute_adjudication": "ચૂંટણી વિવાદો યેમેન ના બંધારણીય માળખા હેઠળની અદાલતો દ્વારા ઉકેલાય છે.",
+      "chamber_sub": "301 · West Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · બંધારણીય આધાર",
+          "detail": "યેમેન — સ્વતંત્ર પંચ (સાના)"
+        },
+        {
+          "year": "Charter",
+          "title": "મુખ્ય કાનૂની દસ્તાવેજ",
+          "detail": "બંધારણ (યેમેન) (1991, સુધારેલ 2001)"
+        },
+        {
+          "year": "2003",
+          "title": "યોજાતી ચૂંટણીઓ",
+          "detail": "2003-04-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ઐતિહાસિક સીમાચિહ્નો",
+          "detail": "IPU Parline / Wikidata (2019-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "મતદાર નોંધણી પદ્ધતિ",
+          "title": "18",
+          "body": "રાષ્ટ્રીય ચૂંટણી કાયદા હેઠળ 18 વર્ષના પાત્ર નાગરિકોની સત્તાવાર મતદાર યાદી."
+        },
+        {
+          "kicker": "યોજાતી ચૂંટણીઓ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) ની ચૂંટણીઓનું સંચાલન કરે છે."
+        },
+        {
+          "kicker": "વહીવટી વિભાગો",
+          "title": "Bicameral",
+          "body": "22 (21 Governorates & Amanat Al Asimah / Sana'a Municipality)"
+        },
+        {
+          "kicker": "સત્તાવાર રાષ્ટ્રીય સંસ્થા",
+          "title": "યેમેન — સ્વતંત્ર પંચ",
+          "body": "સાના (2019-03-01)"
+        }
+      ]
+    }
+  }
+}

@@ -4,6 +4,7 @@ import { ASIA_GEO } from '../../data/asiaGeoData'
 import { formatCleanAdminSentence, formatTermYears } from '../../data/electoralData'
 import { getCountryArt } from '../../data/countryArtManifest'
 import { useMotion } from '../../context/MotionContext'
+import { useI18n } from '../../i18n/I18nContext'
 import type { CountryRecord } from '../../types/electiq'
 
 interface SovereignGeographyStageProps {
@@ -43,7 +44,6 @@ function buildCountryProjection(iso2: string, capitalCoords?: { lat: number; lon
     }
   }
 
-  // Keep antimeridian or microstates framed gracefully
   const spanLon = Math.max(0.4, maxLon - minLon)
   const spanLat = Math.max(0.4, maxLat - minLat)
   const cosLat = Math.cos((((minLat + maxLat) / 2) * Math.PI) / 180)
@@ -97,12 +97,12 @@ function buildCountryProjection(iso2: string, capitalCoords?: { lat: number; lon
 
 /**
  * Option-A Act 03: "Living Territory & Legislative Scale"
- * Frameless illuminated SVG GeoJSON border silhouette paired with colossal
- * `tabular-nums` chamber numerals & razor-sharp horizontal optical proportion rules.
- * ZERO card borders, ZERO battery bars, ZERO numbered 01–24 grid boxes!
+ * Cartographic SVG explicitly isolated with dir="ltr" so RTL locales never mirror geography!
  */
 export function SovereignGeographyStage({ country }: SovereignGeographyStageProps) {
   const { reduced } = useMotion()
+  const { t, tCountry } = useI18n()
+  const loc = tCountry(country)
   const art = getCountryArt(country)
   const [chamberIdx, setChamberIdx] = useState(0)
   const [kzAfter, setKzAfter] = useState(false)
@@ -152,27 +152,27 @@ export function SovereignGeographyStage({ country }: SovereignGeographyStageProp
 
   const adminSentence = formatCleanAdminSentence(country)
   const termText = formatTermYears(activeChamber?.term_years ?? country.legislature.term_years)
+  const capLabel = loc.capital
 
   return (
     <section
       className="sgs-stage"
       aria-label={`Living Territory and Legislative Scale of ${country.name}`}
     >
-      <div className="sgs-eyebrow">
-        ACT 03 · LIVING TERRITORY &amp; LEGISLATIVE SCALE
-      </div>
+      <div className="sgs-eyebrow">{t('act03_eyebrow')}</div>
 
       <div className="sgs-grid">
-        {/* LEFT: Frameless Illuminated GeoJSON Border Silhouette + Capital Beacon */}
+        {/* LEFT: Frameless Illuminated GeoJSON Border Silhouette (strictly LTR bidi isolated!) */}
         <div className="sgs-map-canvas">
           {proj && (
-            <svg
-              viewBox={`0 0 ${proj.W} ${proj.H}`}
-              className="sgs-geo-svg"
-              role="img"
-              aria-label={`Vector border silhouette of ${country.name} marking capital ${country.capital}`}
-            >
-              {/* Subtle coastal horizon ring for micro-states & island nations */}
+            <div dir="ltr" className="sgs-geo-ltr-wrap" style={{ unicodeBidi: 'isolate', width: '100%', display: 'grid', justifyItems: 'center' }}>
+              <svg
+                viewBox={`0 0 ${proj.W} ${proj.H}`}
+                className="sgs-geo-svg"
+                style={{ direction: 'ltr', unicodeBidi: 'isolate' }}
+                role="img"
+                aria-label={`Vector border silhouette of ${country.name} marking capital ${country.capital}`}
+              >
               {proj.isMicro && (
                 <circle
                   cx={proj.capX}
@@ -193,20 +193,11 @@ export function SovereignGeographyStage({ country }: SovereignGeographyStageProp
                 strokeLinejoin="round"
                 initial={reduced ? undefined : { pathLength: 0, opacity: 0.35 }}
                 whileInView={{ pathLength: 1, opacity: 1 }}
-                viewport={{ once: true, amount: 0.25 }}
-                transition={{ duration: reduced ? 0 : 1.4, ease: [0.22, 1, 0.36, 1] }}
+                viewport={{ once: true, amount: 'some' }}
+                transition={{ duration: reduced ? 0 : 1.35, ease: [0.22, 1, 0.36, 1] }}
               />
-              {/* Capital Beacon + Hairline Leader Callout */}
               <g>
-                <circle
-                  cx={proj.capX}
-                  cy={proj.capY}
-                  r="14"
-                  fill="none"
-                  stroke={art.secondaryHex}
-                  strokeOpacity="0.55"
-                  strokeWidth="1"
-                />
+                <circle cx={proj.capX} cy={proj.capY} r="14" fill="none" stroke={art.secondaryHex} strokeOpacity="0.55" strokeWidth="1" />
                 <circle cx={proj.capX} cy={proj.capY} r="4.5" fill={art.accentDark} />
                 <line
                   x1={proj.capX}
@@ -224,23 +215,28 @@ export function SovereignGeographyStage({ country }: SovereignGeographyStageProp
                   fontFamily="JetBrains Mono, monospace"
                   letterSpacing="1.2"
                 >
-                  {country.capital.toUpperCase()}
+                  {capLabel.toUpperCase()}
                 </text>
               </g>
-            </svg>
+              </svg>
+            </div>
           )}
 
-          {/* Hairline Administrative Structure Callout */}
           <div className="sgs-territory-caption">
             <span className="sgs-cap-rule" style={{ background: art.accentDark }} aria-hidden="true" />
             <div>
-              <div className="sgs-cap-kicker">ADMINISTRATIVE TERRITORY</div>
+              <div className="sgs-cap-kicker">{t('field_admin_territory')}</div>
               <div className="sgs-cap-val">{adminSentence}</div>
+              {country.capital_coords && (
+                <div className="sgs-coord-iso" dir="ltr">
+                  {country.capital_coords.lat.toFixed(2)}°, {country.capital_coords.lon.toFixed(2)}° · {country.iso2}
+                </div>
+              )}
             </div>
           </div>
         </div>
 
-        {/* RIGHT: Colossal Chamber Numerals & Horizontal Optical Proportion Rule */}
+        {/* RIGHT: Balanced Chamber Numerals & Horizontal Optical Proportion Rule */}
         <div className="sgs-scale-col">
           <div className="sgs-structure-kicker">
             {country.legislature.structure} · {country.legislature.electoral_system_type} · {termText}
@@ -257,7 +253,7 @@ export function SovereignGeographyStage({ country }: SovereignGeographyStageProp
                   className={`sgs-chamber-tab ${safeIdx === idx ? 'is-active' : ''}`}
                   onClick={() => setChamberIdx(idx)}
                 >
-                  {idx === 0 ? 'Lower Chamber' : 'Upper Chamber'}
+                  {idx === 0 ? t('lower_chamber') : t('upper_chamber')}
                 </button>
               ))}
             </div>
@@ -267,6 +263,7 @@ export function SovereignGeographyStage({ country }: SovereignGeographyStageProp
             <motion.div
               key={`${country.iso2}-${safeIdx}-${seats}`}
               className="sgs-colossal-num tabular-nums"
+              dir="ltr"
               style={{ color: art.accentDark }}
               initial={reduced ? undefined : { opacity: 0.3, y: 18 }}
               animate={{ opacity: 1, y: 0 }}
@@ -274,47 +271,40 @@ export function SovereignGeographyStage({ country }: SovereignGeographyStageProp
             >
               {seats > 0 ? seats : '—'}
             </motion.div>
-            <div>
+            <div style={{ minWidth: 0 }}>
               <h2 className="sgs-chamber-name">
-                {activeChamber?.name ?? 'National Assembly'}
+                {safeIdx === 0 ? loc.chamber_name : (activeChamber?.name ?? loc.chamber_name)}
               </h2>
               <p className="sgs-chamber-sub">
-                {isConsultative
-                  ? 'Appointed / Consultative Council — direct national partisan elections not held.'
-                  : `${seats} ${safeIdx === 0 && country.legislature.elected_seats ? 'elected' : 'statutory'} seats · ${country.subregion}`}
+                {loc.chamber_sub || (isConsultative
+                  ? t('non_electoral_note')
+                  : `${seats} · ${country.subregion}`)}
               </p>
             </div>
           </div>
 
-          {/* Razor-Sharp Horizontal Optical Proportion Rule (ZERO battery bars!) */}
           {seats > 0 && showThresholds && (
-            <div className="sgs-optical-rule-wrap" aria-label="Constitutional majority proportion rule">
+            <div className="sgs-optical-rule-wrap" aria-label="Constitutional majority proportion rule" dir="ltr">
               <div className="sgs-optical-rule">
                 <div
                   className="sgs-optical-fill"
                   style={{ width: `${Math.round((simpleMaj / seats) * 100)}%`, background: art.accentDark }}
                 />
-                <span
-                  className="sgs-optical-tick is-maj"
-                  style={{ left: `${Math.round((simpleMaj / seats) * 100)}%` }}
-                />
-                <span
-                  className="sgs-optical-tick is-super"
-                  style={{ left: `${Math.round((superMaj / seats) * 100)}%` }}
-                />
+                <span className="sgs-optical-tick is-maj" style={{ left: `${Math.round((simpleMaj / seats) * 100)}%` }} />
+                <span className="sgs-optical-tick is-super" style={{ left: `${Math.round((superMaj / seats) * 100)}%` }} />
               </div>
               <div className="sgs-optical-labels">
                 <div>
                   <strong className="tabular-nums">{simpleMaj}</strong>
-                  <span>Simple Majority (50%+1)</span>
+                  <span>{t('field_simple_majority')}</span>
                 </div>
                 <div>
                   <strong className="tabular-nums">{superMaj}</strong>
-                  <span>Two-Thirds Threshold</span>
+                  <span>{t('field_two_thirds')}</span>
                 </div>
                 <div>
                   <strong className="tabular-nums">{seats}</strong>
-                  <span>Full Chamber</span>
+                  <span>{t('field_full_chamber')}</span>
                 </div>
               </div>
             </div>
@@ -322,24 +312,36 @@ export function SovereignGeographyStage({ country }: SovereignGeographyStageProp
 
           {seats > 0 && !showThresholds && (
             <div className="sgs-non-electoral-line">
-              <span>{isAppointedUpper ? 'APPOINTED / INDIRECT UPPER CHAMBER' : 'CONSULTATIVE / NON-ELECTORAL COUNCIL'}</span>
-              <p>Constitutional majority quorum thresholds for elected chambers do not apply.</p>
+              <span>{t('non_electoral_badge')}</span>
+              <p>{t('non_electoral_note')}</p>
             </div>
           )}
 
-          {/* Secondary Chamber Reference for Bicameral States */}
+          {/* Grounded voter registry / dispute note */}
+          {country.emb_dossier && (
+            <div className="sgs-dossier-mini">
+              <div>
+                <small>{t('field_voter_registry')}</small>
+                <p>{loc.voter_registry_model}</p>
+              </div>
+              <div>
+                <small>{t('field_dispute')}</small>
+                <p>{loc.dispute_adjudication}</p>
+              </div>
+            </div>
+          )}
+
           {chambers.length > 1 && (
             <div className="sgs-bicameral-note">
               {chambers.map((ch, idx) => (
                 <div key={ch.chamber_code || ch.name} className={idx === safeIdx ? 'is-current' : ''}>
-                  <span className="tabular-nums">{ch.statutory_seats ?? '—'}</span>
+                  <span className="tabular-nums" dir="ltr">{ch.statutory_seats ?? '—'}</span>
                   <small>{ch.name}</small>
                 </div>
               ))}
             </div>
           )}
 
-          {/* Kazakhstan 2026 Clean Typographic & Dual-Horizon Morph */}
           {country.iso2 === 'KZ' && (
             <div className="sgs-kz-morph" aria-label="Kazakhstan 2026 Kurultai constitutional reform">
               <div className="sgs-kz-toggle" role="group" aria-label="Kazakhstan before and after August 2026">
@@ -361,7 +363,7 @@ export function SovereignGeographyStage({ country }: SovereignGeographyStageProp
                 </button>
               </div>
 
-              <div className="sgs-kz-horizons">
+              <div className="sgs-kz-horizons" dir="ltr">
                 <motion.div
                   className="sgs-kz-line"
                   animate={reduced ? undefined : { width: kzAfter ? '100%' : '66%' }}

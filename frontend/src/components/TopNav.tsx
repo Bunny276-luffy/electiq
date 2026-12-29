@@ -18,12 +18,15 @@ import { getCountryArt } from '../data/countryArtManifest'
 import { useTheme } from '../context/ThemeContext'
 import { useMotion } from '../context/MotionContext'
 import { useAtlasStore } from '../store/useAtlasStore'
+import { useI18n } from '../i18n/I18nContext'
+import { LanguageMenuPopover } from './LanguageMenuPopover'
 import { playCurtainWhoosh, playNavClick } from '../utils/webAudio'
 import { SpotlightSearchModal } from './SpotlightSearchModal'
 
 export function TopNav() {
   const { mode, toggleMode } = useTheme()
   const { motion: motionPref, toggleMotion } = useMotion()
+  const { t, tCountry } = useI18n()
   const soundEnabled = useAtlasStore((s) => s.soundEnabled)
   const toggleSound = useAtlasStore((s) => s.toggleSound)
   const triggerWipe = useAtlasStore((s) => s.triggerWipe)
@@ -34,7 +37,6 @@ export function TopNav() {
 
   const isCinema =
     location.pathname === '/' ||
-    location.pathname === '/presentation' ||
     location.pathname.startsWith('/country/')
 
   const [open, setOpen] = useState(false)
@@ -131,13 +133,10 @@ export function TopNav() {
 
           <nav className="nav-links editorial-nav-links" aria-label="Primary navigation">
             <Link to="/" className={`editorial-nav-link ${location.pathname === '/' ? 'active' : ''}`}>
-              Atlas
-            </Link>
-            <Link to="/presentation" className={`editorial-nav-link ${location.pathname === '/presentation' ? 'active' : ''}`}>
-              Presentation
+              {t('nav_atlas')}
             </Link>
             <Link to="/knowledge" className={`editorial-nav-link ${location.pathname === '/knowledge' ? 'active' : ''}`}>
-              Compare &amp; Quiz
+              {t('nav_knowledge')}
             </Link>
           </nav>
 
@@ -149,8 +148,11 @@ export function TopNav() {
               aria-label="Open Spotlight Search (Ctrl+K)"
             >
               <Search size={14} aria-hidden="true" />
-              <span className="spotlight-label">Search</span>
+              <span className="spotlight-label">{t('nav_search')}</span>
             </button>
+
+            {/* Custom Frosted-Glass 32-Language Popover */}
+            <LanguageMenuPopover />
 
             <div className="switcher-wrap" ref={wrapRef}>
               <button
@@ -169,7 +171,7 @@ export function TopNav() {
                   />
                 )}
                 <span className="switcher-label">
-                  {currentCountry ? currentCountry.name : 'Countries'}
+                  {currentCountry ? tCountry(currentCountry).name : t('nav_countries')}
                 </span>
                 <ChevronDown size={13} aria-hidden="true" />
               </button>
@@ -292,15 +294,11 @@ export function TopNav() {
             <nav className="mobile-drawer-links" aria-label="Mobile primary navigation">
               <Link to="/" className={`mobile-drawer-link ${location.pathname === '/' ? 'active' : ''}`} onClick={() => setDrawerOpen(false)}>
                 <span>01</span>
-                <strong>Atlas</strong>
-              </Link>
-              <Link to="/presentation" className={`mobile-drawer-link ${location.pathname === '/presentation' ? 'active' : ''}`} onClick={() => setDrawerOpen(false)}>
-                <span>02</span>
-                <strong>Presentation</strong>
+                <strong>{t('nav_atlas')}</strong>
               </Link>
               <Link to="/knowledge" className={`mobile-drawer-link ${location.pathname === '/knowledge' ? 'active' : ''}`} onClick={() => setDrawerOpen(false)}>
-                <span>03</span>
-                <strong>Compare &amp; Quiz</strong>
+                <span>02</span>
+                <strong>{t('nav_knowledge')}</strong>
               </Link>
             </nav>
             <div className="mobile-drawer-meta">

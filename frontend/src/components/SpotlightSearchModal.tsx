@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
-import { ArrowRight, BookOpen, Presentation, Search, X } from 'lucide-react'
+import { ArrowRight, BookOpen, Search, X } from 'lucide-react'
 import { ALL_COUNTRIES } from '../data/electoralData'
+import { useI18n } from '../i18n/I18nContext'
 
 interface SpotlightSearchModalProps {
   open: boolean
@@ -10,6 +11,7 @@ interface SpotlightSearchModalProps {
 
 export function SpotlightSearchModal({ open, onClose }: SpotlightSearchModalProps) {
   const navigate = useNavigate()
+  const { t, tCountry, formatSubregion } = useI18n()
   const inputRef = useRef<HTMLInputElement>(null)
   const [query, setQuery] = useState('')
   const [cursor, setCursor] = useState(0)
@@ -20,17 +22,19 @@ export function SpotlightSearchModal({ open, onClose }: SpotlightSearchModalProp
     return ALL_COUNTRIES.filter(
       (c) =>
         c.name.toLowerCase().includes(q) ||
+        tCountry(c).name.toLowerCase().includes(q) ||
         c.native_name.toLowerCase().includes(q) ||
         c.iso2.toLowerCase().includes(q) ||
         c.iso3.toLowerCase().includes(q) ||
         c.capital.toLowerCase().includes(q) ||
         c.subregion.toLowerCase().includes(q) ||
         c.emb.name.toLowerCase().includes(q) ||
+        tCountry(c).emb_name.toLowerCase().includes(q) ||
         c.emb.emb_model.toLowerCase().includes(q) ||
         (c.specialty?.title?.toLowerCase().includes(q) ?? false) ||
         c.legislature.electoral_system_type.toLowerCase().includes(q)
     ).slice(0, 14)
-  }, [query])
+  }, [query, tCountry])
 
   useEffect(() => {
     if (!open) return
@@ -52,7 +56,7 @@ export function SpotlightSearchModal({ open, onClose }: SpotlightSearchModalProp
       className="spotlight-backdrop"
       role="dialog"
       aria-modal="true"
-      aria-label="Spotlight Country Search"
+      aria-label={t('nav_search')}
       onClick={onClose}
     >
       <div className="spotlight-modal" onClick={(e) => e.stopPropagation()}>
@@ -69,8 +73,8 @@ export function SpotlightSearchModal({ open, onClose }: SpotlightSearchModalProp
           <input
             ref={inputRef}
             type="text"
-            placeholder="Jump to any of 48 countries, EMBs, capitals, or systems…"
-            aria-label="Spotlight search input"
+            placeholder={t('search_ph')}
+            aria-label={t('nav_search')}
             value={query}
             onChange={(e) => {
               setQuery(e.target.value)
@@ -105,7 +109,7 @@ export function SpotlightSearchModal({ open, onClose }: SpotlightSearchModalProp
             className="icon-btn"
             style={{ width: 28, height: 28 }}
             onClick={onClose}
-            aria-label="Close spotlight search"
+            aria-label={t('close_lightbox')}
           >
             <X size={14} aria-hidden="true" />
           </button>
@@ -120,47 +124,46 @@ export function SpotlightSearchModal({ open, onClose }: SpotlightSearchModalProp
             borderBottom: '1px solid var(--border)',
           }}
         >
-          <button type="button" className="tab-btn" onClick={() => go('/presentation')}>
-            <Presentation size={12} aria-hidden="true" style={{ marginRight: 5, verticalAlign: '-2px' }} />
-            Open /presentation Deck
-          </button>
           <button type="button" className="tab-btn" onClick={() => go('/knowledge')}>
-            <BookOpen size={12} aria-hidden="true" style={{ marginRight: 5, verticalAlign: '-2px' }} />
-            48-Flag Cluster &amp; Quiz
+            <BookOpen size={12} aria-hidden="true" style={{ marginInlineEnd: 5, verticalAlign: '-2px' }} />
+            {t('search_quiz_cta')}
           </button>
         </div>
 
         <div data-lenis-prevent style={{ maxHeight: 'min(360px, 55dvh)', overflowY: 'auto', padding: 8 }} role="listbox">
           {matches.length === 0 ? (
             <div style={{ padding: '18px', textAlign: 'center', fontSize: '0.88rem', color: 'var(--text-muted)' }}>
-              No country matches “{query}”.
+              {t('search_empty')} “{query}”.
             </div>
           ) : (
-            matches.map((c, idx) => (
-              <button
-                key={c.iso2}
-                type="button"
-                role="option"
-                aria-selected={idx === cursor}
-                className={`switcher-item ${idx === cursor ? 'active' : ''}`}
-                onMouseEnter={() => setCursor(idx)}
-                onClick={() => go(`/country/${c.iso2}`)}
-              >
-                <img
-                  src={c.images.flag.url}
-                  alt=""
-                  style={{ width: 26, height: 17, objectFit: 'cover', borderRadius: 2, flexShrink: 0 }}
-                />
-                <span style={{ flex: 1, minWidth: 0, textAlign: 'left' }}>
-                  <strong style={{ fontSize: '0.88rem' }}>{c.name}</strong>{' '}
-                  <span style={{ color: 'var(--text-muted)', fontSize: '0.78rem' }}>{c.native_name}</span>
-                  <span style={{ display: 'block', fontSize: '0.75rem', color: 'var(--text-muted)' }}>
-                    {c.subregion} · {c.emb.name}
+            matches.map((c, idx) => {
+              const loc = tCountry(c)
+              return (
+                <button
+                  key={c.iso2}
+                  type="button"
+                  role="option"
+                  aria-selected={idx === cursor}
+                  className={`switcher-item ${idx === cursor ? 'active' : ''}`}
+                  onMouseEnter={() => setCursor(idx)}
+                  onClick={() => go(`/country/${c.iso2}`)}
+                >
+                  <img
+                    src={c.images.flag.url}
+                    alt=""
+                    style={{ width: 26, height: 17, objectFit: 'cover', borderRadius: 2, flexShrink: 0 }}
+                  />
+                  <span style={{ flex: 1, minWidth: 0, textAlign: 'start' }}>
+                    <strong style={{ fontSize: '0.88rem' }}>{loc.name}</strong>{' '}
+                    <span style={{ color: 'var(--text-muted)', fontSize: '0.78rem' }}>{c.native_name}</span>
+                    <span style={{ display: 'block', fontSize: '0.75rem', color: 'var(--text-muted)' }}>
+                      {formatSubregion(c.subregion)} · {loc.emb_name}
+                    </span>
                   </span>
-                </span>
-                <ArrowRight size={14} aria-hidden="true" style={{ color: 'var(--text-muted)' }} />
-              </button>
-            ))
+                  <ArrowRight size={14} aria-hidden="true" style={{ color: 'var(--text-muted)' }} />
+                </button>
+              )
+            })
           )}
         </div>
       </div>

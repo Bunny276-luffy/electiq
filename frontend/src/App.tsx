@@ -3,11 +3,9 @@ import { Navigate, Route, Routes } from 'react-router-dom'
 import { TopNav } from './components/TopNav'
 import { Footer } from './components/Footer'
 import { CulturalCurtainWipe } from './components/CulturalCurtainWipe'
+import { I18nProvider } from './i18n/I18nContext'
 import { AsiaHubPage } from './pages/AsiaHubPage'
 
-const PresentationPage = lazy(() =>
-  import('./pages/PresentationPage').then((m) => ({ default: m.PresentationPage }))
-)
 const CountryExhibitionPage = lazy(() =>
   import('./pages/CountryExhibitionPage').then((m) => ({ default: m.CountryExhibitionPage }))
 )
@@ -46,6 +44,7 @@ class ErrorBoundary extends Component<{ children: ReactNode }, { hasError: boole
 
 export function App() {
   return (
+    <I18nProvider>
     <div className="app-shell">
       <CulturalCurtainWipe />
       <ErrorBoundary>
@@ -62,20 +61,7 @@ export function App() {
             </>
           }
         />
-        <Route
-          path="/presentation"
-          element={
-            <>
-              <TopNav />
-              <main className="main-content">
-                <Suspense fallback={<RouteFallback />}>
-                  <PresentationPage />
-                </Suspense>
-              </main>
-              <Footer />
-            </>
-          }
-        />
+        <Route path="/presentation" element={<Navigate to="/" replace />} />
         <Route
           path="/country/:iso2/*"
           element={
@@ -108,6 +94,7 @@ export function App() {
       </Routes>
       </ErrorBoundary>
     </div>
+    </I18nProvider>
   )
 }
 

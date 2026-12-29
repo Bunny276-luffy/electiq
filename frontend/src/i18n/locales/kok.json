@@ -1,0 +1,2860 @@
+{
+  "locale": "kok",
+  "ui": {
+    "nav_atlas": "नकासो",
+    "nav_knowledge": "शिकात आनी क्विझ",
+    "nav_search": "सोदात",
+    "nav_countries": "देश",
+    "hero_kicker": "ELECTIQ // SOVEREIGN 48",
+    "hero_sub": "आशियांतले 48 देश. एक नागरी नकासो.",
+    "hero_enter": "प्रदर्शन पळयात",
+    "hero_vector": "2D नकासो",
+    "globe_label": "3D ग्लोब",
+    "globe_pause": "थांबयात",
+    "globe_rotate": "घुमयात",
+    "legend_all": "सगळे",
+    "scroll_explore": "सकयल वचात",
+    "replay_intro": "परत पळयात",
+    "view_civic": "संसद →",
+    "native_toggle_label": "अधिकृत मूळ लिपी",
+    "locale_toggle_label": "भास",
+    "act02_eyebrow": "अध्याय 02 · कायदेशीर दस्तऐवज आनी निवडणूक आयोग",
+    "act03_eyebrow": "अध्याय 03 · प्रदेश आनी विधानसभा",
+    "act04_eyebrow": "अध्याय 04 · मतदानाचो अधिकार",
+    "act04_title": "मतदार यादी सावन प्रमाणित जाग्या मेरेन",
+    "act04_title_consult": "मतदार यादी सावन प्रमाणित जाग्या मेरेन",
+    "tab_charter": "01 · संवैधानिक आदार",
+    "tab_powers": "02 · अधिकार आनी यादी",
+    "tab_timeline": "03 · ऐतिहासिक टप्पे",
+    "field_legal_citation": "मुख्य कायदेशीर दस्तऐवज",
+    "field_elections_conducted": "निवडणुको",
+    "field_voter_registry": "मतदार नोंदणी",
+    "field_leadership": "नेतृत्व आनी नियुक्ती",
+    "field_dispute": "वाद निवारण",
+    "field_admin_territory": "प्रशासकीय विभाग",
+    "field_simple_majority": "सादी बहुमत (50%+1)",
+    "field_two_thirds": "दोन-तृतीयांश",
+    "field_full_chamber": "पुराय सभागृह",
+    "source_reference": "स्रोत संदर्भ",
+    "official_portal_btn": "अधिकृत पोर्टल",
+    "world_heritage": "दायज थळ",
+    "official_authority": "अधिकृत राष्ट्रीय संस्था",
+    "archival_plates_title": "संग्रहित चित्रां",
+    "archival_plates_sub": "संग्रहित चित्रां",
+    "close_lightbox": "बंद करात",
+    "role_civic_seat": "अधिकृत राष्ट्रीय संस्था",
+    "role_judicial_or_chamber": "कनिष्ठ सभागृह",
+    "role_cultural_monument": "दायज थळ",
+    "lower_chamber": "कनिष्ठ सभागृह",
+    "upper_chamber": "वरिष्ठ सभागृह",
+    "est": "स्थापना",
+    "age_label": "Age",
+    "open_btn": "Open",
+    "enter_btn": "Enter",
+    "non_electoral_badge": "सल्लागार / नगर चौकट",
+    "non_electoral_note": "सल्लागार / नगर चौकट",
+    "models": {
+      "Independent Commission": "स्वतंत्र आयोग",
+      "Governmental / Ministry": "सरकारी / मंत्रालय",
+      "Mixed Supervisory": "मिश्र देखरेख",
+      "Consultative / Municipal Framework": "सल्लागार / नगर चौकट"
+    },
+    "models_short": {
+      "Independent Commission": "स्वतंत्र आयोग",
+      "Governmental / Ministry": "सरकारी",
+      "Mixed Supervisory": "मिश्र देखरेख",
+      "Consultative / Municipal Framework": "सल्लागार"
+    },
+    "across_5_subregions": "देश (48)",
+    "continue_atlas": "नकासो →",
+    "all_48_states": "सगळे 48 देश",
+    "footer_tagline": "नकासो",
+    "footer_about": "आशियांतले 48 देश. एक नागरी नकासो.",
+    "footer_verify": "अधिकृत राष्ट्रीय संस्था",
+    "footer_nav_atlas": "Atlas Entrance (48 Nations)",
+    "footer_nav_knowledge": "शिकात आनी क्विझ (48)",
+    "gallery_eyebrow": "Plate III · Civic Architecture & Heritage",
+    "gallery_title": "देश (48)",
+    "gallery_sub": "Swipe or scrub across every sovereign Asian state's verified parliament or heritage landmark.",
+    "gallery_cluster_cta": "Explore 48-Flag Cluster",
+    "map_eyebrow": "Explore the Map",
+    "map_title": "2D नकासो (48)",
+    "map_sub": "Hover or tap any country (or small-state pin below) to see who runs elections and open its visual story.",
+    "map_small_states": "Small States:",
+    "dir_eyebrow": "Complete Collection",
+    "dir_title": "सगळे 48 देश",
+    "dir_all_models": "All Models",
+    "dir_search_ph": "Search country, EMB, capital...",
+    "dir_empty": "No sovereign Asian state matches your current filters.",
+    "dir_reset": "Reset filters",
+    "heritage_prefix": "दायज थळ",
+    "ribbon_aria": "Dual continuous strips of all 48 Asian flags and cultural heritage monuments",
+    "search_ph": "सोदात (48)…",
+    "search_empty": "No country matches",
+    "search_quiz_cta": "48-Flag Cluster & Quiz",
+    "knowledge_kicker": "शिकात आनी क्विझ · 48",
+    "knowledge_title": "शिकात आनी क्विझ",
+    "knowledge_sub": "आशियांतले 48 देश. एक नागरी नकासो.",
+    "tab_cluster": "48 Countries",
+    "tab_quiz": "Quick Quiz",
+    "tab_handbook": "Ask & Search",
+    "sr_South Asia": "देश I",
+    "sr_East Asia": "देश II",
+    "sr_Southeast Asia": "देश III",
+    "sr_Central Asia": "देश IV",
+    "sr_West Asia": "देश V",
+    "verified_label": "2026-12",
+    "sources_heading": "स्रोत संदर्भ"
+  },
+  "countries": {
+    "AE": {
+      "name": "United Arab Emirates",
+      "capital": "Abu Dhabi",
+      "emb_name": "United Arab Emirates — सल्लागार / नगर चौकट",
+      "emb_native": "اللجنة الوطنية للانتخابات",
+      "chamber_name": "Majlis Watani Itihadi (Federal National Council)",
+      "legal_citation": "संविधान (United Arab Emirates), कलमां 68–92",
+      "legal_summary": "United Arab Emirates — सल्लागार / नगर चौकट हें Abu Dhabi हांगासर आशिल्लें सल्लागार / नगर चौकट आसा. कायदेशीर आदार: संविधान (United Arab Emirates), कलमां 68–92.",
+      "elections_conducted": "Majlis Watani Itihadi (Federal National Council) (Unicameral, Single Non-Transferable Vote (SNTV)) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण 25 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "संविधान (United Arab Emirates), कलमां 68–92 · Abu Dhabi",
+      "dispute_adjudication": "निवडणूक वाद United Arab Emirates न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "सल्लागार / नगर चौकट",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · संवैधानिक आदार",
+          "detail": "United Arab Emirates — सल्लागार / नगर चौकट (Abu Dhabi)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "संविधान (United Arab Emirates), कलमां 68–92"
+        },
+        {
+          "year": "2023",
+          "title": "निवडणुको",
+          "detail": "2023-10-07"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2019-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "सल्लागार / नगर चौकट",
+          "body": "राष्ट्रीय कायद्याप्रमाण 25 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "नेतृत्व आनी नियुक्ती",
+          "title": "संविधान (United Arab Emirates), कलमां 68–92",
+          "body": "Abu Dhabi"
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "7 Emirates"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "United Arab Emirates — सल्लागार / नगर चौकट",
+          "body": "Abu Dhabi (2019-11-01)"
+        }
+      ]
+    },
+    "AF": {
+      "name": "Afghanistan",
+      "capital": "Kabul",
+      "emb_name": "Afghanistan — सल्लागार / नगर चौकट",
+      "emb_native": "د افغانستان د ټاکنو خپلواک کمیسیون",
+      "chamber_name": "Wolesi Jirga (House of the People)",
+      "legal_citation": "2004 संविधान (निलंबित (2021))",
+      "legal_summary": "Afghanistan — सल्लागार / नगर चौकट हें Kabul हांगासर आशिल्लें सल्लागार / नगर चौकट आसा. कायदेशीर आदार: 2004 संविधान (निलंबित (2021)).",
+      "elections_conducted": "Wolesi Jirga (House of the People) (Bicameral, Not applicable) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण N/A वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "2004 संविधान (निलंबित (2021)) · Kabul",
+      "dispute_adjudication": "निवडणूक वाद Afghanistan न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "सल्लागार / नगर चौकट",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · संवैधानिक आदार",
+          "detail": "Afghanistan — सल्लागार / नगर चौकट (Kabul)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "2004 संविधान (निलंबित (2021))"
+        },
+        {
+          "year": "2018",
+          "title": "निवडणुको",
+          "detail": "2018-10-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "सल्लागार / नगर चौकट",
+          "body": "राष्ट्रीय कायद्याप्रमाण N/A वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "नेतृत्व आनी नियुक्ती",
+          "title": "2004 संविधान (निलंबित (2021))",
+          "body": "Kabul"
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Bicameral",
+          "body": "34 Provinces"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "Afghanistan — सल्लागार / नगर चौकट",
+          "body": "Kabul (2018-10-01)"
+        }
+      ]
+    },
+    "AM": {
+      "name": "Armenia",
+      "capital": "Yerevan",
+      "emb_name": "Armenia — स्वतंत्र आयोग",
+      "emb_native": "Հայաստանի Հանրապետության կենտրոնական ընտրական հանձնաժողով",
+      "chamber_name": "Azgayin Zhoghov (National Assembly)",
+      "legal_citation": "संविधान (Armenia) (2015), कलम 194",
+      "legal_summary": "Armenia — स्वतंत्र आयोग हें Yerevan हांगासर आशिल्लें स्वतंत्र आयोग आसा. कायदेशीर आदार: संविधान (Armenia) (2015), कलम 194.",
+      "elections_conducted": "Azgayin Zhoghov (National Assembly) (Unicameral, List Proportional Representation) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "संविधान (Armenia) (2015), कलम 194 · Yerevan",
+      "dispute_adjudication": "निवडणूक वाद Armenia न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "105 · West Asia",
+      "timeline": [
+        {
+          "year": "1995",
+          "title": "01 · संवैधानिक आदार",
+          "detail": "Armenia — स्वतंत्र आयोग (Yerevan)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "संविधान (Armenia) (2015), कलम 194"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "18",
+          "body": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "निवडणुको",
+          "title": "List Proportional Representation",
+          "body": "Azgayin Zhoghov (National Assembly) (Unicameral, List Proportional Representation) निवडणुको चलयता."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "11 (10 Marzer & Yerevan Capital)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "Armenia — स्वतंत्र आयोग",
+          "body": "Yerevan (2026-06-07)"
+        }
+      ]
+    },
+    "AZ": {
+      "name": "Azerbaijan",
+      "capital": "Baku",
+      "emb_name": "Azerbaijan — स्वतंत्र आयोग",
+      "emb_native": "Azərbaycan Respublikasının Mərkəzi Seçki Komissiyası",
+      "chamber_name": "Milli Majlis (National Assembly)",
+      "legal_citation": "संविधान (Azerbaijan)",
+      "legal_summary": "Azerbaijan — स्वतंत्र आयोग हें Baku हांगासर आशिल्लें स्वतंत्र आयोग आसा. कायदेशीर आदार: संविधान (Azerbaijan).",
+      "elections_conducted": "Milli Majlis (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "संविधान (Azerbaijan) · Baku",
+      "dispute_adjudication": "निवडणूक वाद Azerbaijan न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "125 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · संवैधानिक आदार",
+          "detail": "Azerbaijan — स्वतंत्र आयोग (Baku)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "संविधान (Azerbaijan)"
+        },
+        {
+          "year": "2024",
+          "title": "निवडणुको",
+          "detail": "2024-09-01"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "18",
+          "body": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "निवडणुको",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Milli Majlis (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) निवडणुको चलयता."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "66 Districts, 12 Cities & 1 Autonomous Republic (Nakhchivan)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "Azerbaijan — स्वतंत्र आयोग",
+          "body": "Baku (2005-01-01)"
+        }
+      ]
+    },
+    "BD": {
+      "name": "Bangladesh",
+      "capital": "Dhaka",
+      "emb_name": "Bangladesh — स्वतंत्र आयोग",
+      "emb_native": "বাংলাদেশ নির্বাচন কমিশন",
+      "chamber_name": "Jatiya Sangsad (Parliament)",
+      "legal_citation": "संविधान (Bangladesh), कलमां 118–126",
+      "legal_summary": "Bangladesh — स्वतंत्र आयोग हें Dhaka हांगासर आशिल्लें स्वतंत्र आयोग आसा. कायदेशीर आदार: संविधान (Bangladesh), कलमां 118–126.",
+      "elections_conducted": "Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP)) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "संविधान (Bangladesh), कलमां 118–126 · Dhaka",
+      "dispute_adjudication": "निवडणूक वाद Bangladesh न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "350 · South Asia",
+      "timeline": [
+        {
+          "year": "1972",
+          "title": "01 · संवैधानिक आदार",
+          "detail": "Bangladesh — स्वतंत्र आयोग (Dhaka)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "संविधान (Bangladesh), कलमां 118–126"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "18",
+          "body": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "निवडणुको",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP)) निवडणुको चलयता."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "8 Divisions (64 Districts)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "Bangladesh — स्वतंत्र आयोग",
+          "body": "Dhaka (2026-02-12)"
+        }
+      ]
+    },
+    "BH": {
+      "name": "Bahrain",
+      "capital": "Manama",
+      "emb_name": "Bahrain — सरकारी / मंत्रालय",
+      "emb_native": "اللجنة العليا للإشراف على سلامة الانتخاب",
+      "chamber_name": "Majlis Al-Nuwab (Council of Representatives)",
+      "legal_citation": "2002 संविधान (Bahrain)",
+      "legal_summary": "Bahrain — सरकारी / मंत्रालय हें Manama हांगासर आशिल्लें सरकारी / मंत्रालय आसा. कायदेशीर आदार: 2002 संविधान (Bahrain).",
+      "elections_conducted": "Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण 20 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "2002 संविधान (Bahrain) · Manama",
+      "dispute_adjudication": "निवडणूक वाद Bahrain न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "40 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · संवैधानिक आदार",
+          "detail": "Bahrain — सरकारी / मंत्रालय (Manama)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "2002 संविधान (Bahrain)"
+        },
+        {
+          "year": "2022",
+          "title": "निवडणुको",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2022-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "20",
+          "body": "राष्ट्रीय कायद्याप्रमाण 20 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "निवडणुको",
+          "title": "Two-Round Majority",
+          "body": "Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority) निवडणुको चलयता."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Bicameral",
+          "body": "4 Governorates"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "Bahrain — सरकारी / मंत्रालय",
+          "body": "Manama (2022-11-01)"
+        }
+      ]
+    },
+    "BN": {
+      "name": "Brunei",
+      "capital": "Bandar Seri Begawan",
+      "emb_name": "Brunei — सल्लागार / नगर चौकट",
+      "emb_native": "Majlis Mesyuarat Negeri",
+      "chamber_name": "Majlis Mesyuarat Negara (Legislative Council)",
+      "legal_citation": "1959 संविधान (निलंबित (1962))",
+      "legal_summary": "Brunei — सल्लागार / नगर चौकट हें Bandar Seri Begawan हांगासर आशिल्लें सल्लागार / नगर चौकट आसा. कायदेशीर आदार: 1959 संविधान (निलंबित (1962)).",
+      "elections_conducted": "Majlis Mesyuarat Negara (Legislative Council) (Unicameral, Consultative (Appointed Council)) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण N/A वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "1959 संविधान (निलंबित (1962)) · Bandar Seri Begawan",
+      "dispute_adjudication": "निवडणूक वाद Brunei न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "सल्लागार / नगर चौकट",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "1959 संविधान (निलंबित (1962))"
+        },
+        {
+          "year": "2023",
+          "title": "निवडणुको",
+          "detail": "2023-01-20"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2023-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "सल्लागार / नगर चौकट",
+          "body": "राष्ट्रीय कायद्याप्रमाण N/A वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "नेतृत्व आनी नियुक्ती",
+          "title": "1959 संविधान (निलंबित (1962))",
+          "body": "Bandar Seri Begawan"
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "4 Districts (Daerah)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "Brunei — सल्लागार / नगर चौकट",
+          "body": "Bandar Seri Begawan (2023-05-01)"
+        }
+      ]
+    },
+    "BT": {
+      "name": "Bhutan",
+      "capital": "Thimphu",
+      "emb_name": "Bhutan — स्वतंत्र आयोग",
+      "emb_native": "རྒྱལ་ཡོངས་འོས་བསྡུའི་ལྷན་ཚོགས།",
+      "chamber_name": "Tshogdu (National Assembly)",
+      "legal_citation": "संविधान (राज्य Bhutan), कलम 24",
+      "legal_summary": "Bhutan — स्वतंत्र आयोग हें Thimphu हांगासर आशिल्लें स्वतंत्र आयोग आसा. कायदेशीर आदार: संविधान (राज्य Bhutan), कलम 24.",
+      "elections_conducted": "Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP)) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "संविधान (राज्य Bhutan), कलम 24 · Thimphu",
+      "dispute_adjudication": "निवडणूक वाद Bhutan न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "47 · South Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · संवैधानिक आदार",
+          "detail": "Bhutan — स्वतंत्र आयोग (Thimphu)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "संविधान (राज्य Bhutan), कलम 24"
+        },
+        {
+          "year": "2024",
+          "title": "निवडणुको",
+          "detail": "2024-01-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "18",
+          "body": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "निवडणुको",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP)) निवडणुको चलयता."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Bicameral",
+          "body": "20 Dzongkhags (Districts)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "Bhutan — स्वतंत्र आयोग",
+          "body": "Thimphu (2018-10-01)"
+        }
+      ]
+    },
+    "CN": {
+      "name": "China",
+      "capital": "Beijing",
+      "emb_name": "China — सरकारी / मंत्रालय",
+      "emb_native": "全国人民代表大会常务委员会",
+      "chamber_name": "Quanguo Renmin Daibiao Dahui (National People's Congress)",
+      "legal_citation": "संविधान (जनवादी प्रजासत्ताक China) (1982)",
+      "legal_summary": "China — सरकारी / मंत्रालय हें Beijing हांगासर आशिल्लें सरकारी / मंत्रालय आसा. कायदेशीर आदार: संविधान (जनवादी प्रजासत्ताक China) (1982).",
+      "elections_conducted": "Quanguo Renmin Daibiao Dahui (National People's Congress) (Unicameral, Indirect Tiered Congress) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "संविधान (जनवादी प्रजासत्ताक China) (1982) · Beijing",
+      "dispute_adjudication": "निवडणूक वाद China न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "2,977 · East Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · संवैधानिक आदार",
+          "detail": "China — सरकारी / मंत्रालय (Beijing)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "संविधान (जनवादी प्रजासत्ताक China) (1982)"
+        },
+        {
+          "year": "2023",
+          "title": "निवडणुको",
+          "detail": "2023-03-05"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "18",
+          "body": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "निवडणुको",
+          "title": "Indirect Tiered Congress",
+          "body": "Quanguo Renmin Daibiao Dahui (National People's Congress) (Unicameral, Indirect Tiered Congress) निवडणुको चलयता."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "34 (23 Provinces, 5 Autonomous Regions, 4 Municipalities & 2 SARs)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "China — सरकारी / मंत्रालय",
+          "body": "Beijing (2020-01-01)"
+        }
+      ]
+    },
+    "CY": {
+      "name": "Cyprus",
+      "capital": "Nicosia",
+      "emb_name": "Cyprus — सरकारी / मंत्रालय",
+      "emb_native": "Κεντρική Υπηρεσία Εκλογών",
+      "chamber_name": "Vouli Antiprosopon (House of Representatives)",
+      "legal_citation": "संविधान (प्रजासत्ताक Cyprus) (1960), कलम 62",
+      "legal_summary": "Cyprus — सरकारी / मंत्रालय हें Nicosia हांगासर आशिल्लें सरकारी / मंत्रालय आसा. कायदेशीर आदार: संविधान (प्रजासत्ताक Cyprus) (1960), कलम 62.",
+      "elections_conducted": "Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "संविधान (प्रजासत्ताक Cyprus) (1960), कलम 62 · Nicosia",
+      "dispute_adjudication": "निवडणूक वाद Cyprus न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "56 · West Asia",
+      "timeline": [
+        {
+          "year": "1960",
+          "title": "01 · संवैधानिक आदार",
+          "detail": "Cyprus — सरकारी / मंत्रालय (Nicosia)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "संविधान (प्रजासत्ताक Cyprus) (1960), कलम 62"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "18",
+          "body": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "निवडणुको",
+          "title": "List Proportional Representation",
+          "body": "Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation) निवडणुको चलयता."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "Cyprus — सरकारी / मंत्रालय",
+          "body": "Nicosia (2021-06-01)"
+        }
+      ]
+    },
+    "GE": {
+      "name": "Georgia",
+      "capital": "Tbilisi",
+      "emb_name": "Georgia — स्वतंत्र आयोग",
+      "emb_native": "საქართველოს ცენტრალური საარჩევნო კომისია",
+      "chamber_name": "Sakartvelos Parlamenti (Parliament)",
+      "legal_citation": "संविधान (Georgia)",
+      "legal_summary": "Georgia — स्वतंत्र आयोग हें Tbilisi हांगासर आशिल्लें स्वतंत्र आयोग आसा. कायदेशीर आदार: संविधान (Georgia).",
+      "elections_conducted": "Sakartvelos Parlamenti (Parliament) (Unicameral, List Proportional Representation) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "संविधान (Georgia) · Tbilisi",
+      "dispute_adjudication": "निवडणूक वाद Georgia न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "150 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · संवैधानिक आदार",
+          "detail": "Georgia — स्वतंत्र आयोग (Tbilisi)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "संविधान (Georgia)"
+        },
+        {
+          "year": "2024",
+          "title": "निवडणुको",
+          "detail": "2024-10-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "18",
+          "body": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "निवडणुको",
+          "title": "List Proportional Representation",
+          "body": "Sakartvelos Parlamenti (Parliament) (Unicameral, List Proportional Representation) निवडणुको चलयता."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "12 (9 Regions, 2 Autonomous Republics & Tbilisi Capital)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "Georgia — स्वतंत्र आयोग",
+          "body": "Tbilisi (2005-01-01)"
+        }
+      ]
+    },
+    "ID": {
+      "name": "Indonesia",
+      "capital": "Jakarta",
+      "emb_name": "Indonesia — स्वतंत्र आयोग",
+      "emb_native": "Komisi Pemilihan Umum Republik Indonesia",
+      "chamber_name": "Dewan Perwakilan Rakyat (House of Representatives)",
+      "legal_citation": "1945 संविधान (कलम 22E)",
+      "legal_summary": "Indonesia — स्वतंत्र आयोग हें Jakarta हांगासर आशिल्लें स्वतंत्र आयोग आसा. कायदेशीर आदार: 1945 संविधान (कलम 22E).",
+      "elections_conducted": "Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण 17 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "1945 संविधान (कलम 22E) · Jakarta",
+      "dispute_adjudication": "निवडणूक वाद Indonesia न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "580 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · संवैधानिक आदार",
+          "detail": "Indonesia — स्वतंत्र आयोग (Jakarta)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "1945 संविधान (कलम 22E)"
+        },
+        {
+          "year": "2024",
+          "title": "निवडणुको",
+          "detail": "2024-02-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "17",
+          "body": "राष्ट्रीय कायद्याप्रमाण 17 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "निवडणुको",
+          "title": "List Proportional Representation",
+          "body": "Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation) निवडणुको चलयता."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "38 Provinces (including Special Regions)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "Indonesia — स्वतंत्र आयोग",
+          "body": "Jakarta (2024-02-01)"
+        }
+      ]
+    },
+    "IL": {
+      "name": "Israel",
+      "capital": "Jerusalem",
+      "emb_name": "Israel — मिश्र देखरेख",
+      "emb_native": "ועדת הבחירות המרכזית",
+      "chamber_name": "Knesset (Parliament)",
+      "legal_citation": "मूळ कायदो: नेसेट (1958)",
+      "legal_summary": "Israel — मिश्र देखरेख हें Jerusalem हांगासर आशिल्लें मिश्र देखरेख आसा. कायदेशीर आदार: मूळ कायदो: नेसेट (1958).",
+      "elections_conducted": "Knesset (Parliament) (Unicameral, List Proportional Representation) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "मूळ कायदो: नेसेट (1958) · Jerusalem",
+      "dispute_adjudication": "निवडणूक वाद Israel न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "120 · West Asia",
+      "timeline": [
+        {
+          "year": "1949",
+          "title": "01 · संवैधानिक आदार",
+          "detail": "Israel — मिश्र देखरेख (Jerusalem)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "मूळ कायदो: नेसेट (1958)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "18",
+          "body": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "निवडणुको",
+          "title": "List Proportional Representation",
+          "body": "Knesset (Parliament) (Unicameral, List Proportional Representation) निवडणुको चलयता."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "Israel — मिश्र देखरेख",
+          "body": "Jerusalem (2005-01-01)"
+        }
+      ]
+    },
+    "IN": {
+      "name": "India",
+      "capital": "New Delhi",
+      "emb_name": "भारतीय निवडणूक आयोग",
+      "emb_native": "भारत निर्वाचन आयोग",
+      "chamber_name": "Lok Sabha (House of the People)",
+      "legal_citation": "संविधान (India), कलम 324",
+      "legal_summary": "भारतीय निवडणूक आयोग हें New Delhi हांगासर आशिल्लें स्वतंत्र आयोग आसा. कायदेशीर आदार: संविधान (India), कलम 324.",
+      "elections_conducted": "Lok Sabha (House of the People) (Bicameral, First-Past-the-Post (FPTP)) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "संविधान (India), कलम 324 · New Delhi",
+      "dispute_adjudication": "निवडणूक वाद India न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "543 · South Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · संवैधानिक आदार",
+          "detail": "संविधान (India), कलम 324 · 1950"
+        },
+        {
+          "year": "1951",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "भारतीय निवडणूक आयोग · 1951"
+        },
+        {
+          "year": "2013",
+          "title": "EVM + VVPAT",
+          "detail": "EVM + VVPAT · 2013"
+        },
+        {
+          "year": "2023",
+          "title": "नेतृत्व आनी नियुक्ती",
+          "detail": "भारतीय निवडणूक आयोग · 2023"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "18",
+          "body": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "निवडणुको",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Lok Sabha (House of the People) (Bicameral, First-Past-the-Post (FPTP)) निवडणुको चलयता."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Bicameral",
+          "body": "36 (28 States & 8 Union Territories)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "भारतीय निवडणूक आयोग",
+          "body": "New Delhi (2022-08-01)"
+        }
+      ]
+    },
+    "IQ": {
+      "name": "Iraq",
+      "capital": "Baghdad",
+      "emb_name": "Iraq — स्वतंत्र आयोग",
+      "emb_native": "المفوضية العليا المستقلة للانتخابات",
+      "chamber_name": "Council of Representatives of Iraq",
+      "legal_citation": "2005 संविधान (Iraq), कलम 102",
+      "legal_summary": "Iraq — स्वतंत्र आयोग हें Baghdad हांगासर आशिल्लें स्वतंत्र आयोग आसा. कायदेशीर आदार: 2005 संविधान (Iraq), कलम 102.",
+      "elections_conducted": "Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "2005 संविधान (Iraq), कलम 102 · Baghdad",
+      "dispute_adjudication": "निवडणूक वाद Iraq न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "329 · West Asia",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · संवैधानिक आदार",
+          "detail": "Iraq — स्वतंत्र आयोग (Baghdad)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "2005 संविधान (Iraq), कलम 102"
+        },
+        {
+          "year": "2025",
+          "title": "निवडणुको",
+          "detail": "2025-11-11"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2022-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "18",
+          "body": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "निवडणुको",
+          "title": "Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)",
+          "body": "Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) निवडणुको चलयता."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "19 Governorates (including 4 in Kurdistan Region)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "Iraq — स्वतंत्र आयोग",
+          "body": "Baghdad (2022-01-01)"
+        }
+      ]
+    },
+    "IR": {
+      "name": "Iran",
+      "capital": "Tehran",
+      "emb_name": "Iran — मिश्र देखरेख",
+      "emb_native": "شورای نگهبان و ستاد انتخابات کشور",
+      "chamber_name": "Majles Shoraye Eslami (Islamic Parliament of Iran)",
+      "legal_citation": "संविधान (इस्लामिक प्रजासत्ताक Iran), कलम 99",
+      "legal_summary": "Iran — मिश्र देखरेख हें Tehran हांगासर आशिल्लें मिश्र देखरेख आसा. कायदेशीर आदार: संविधान (इस्लामिक प्रजासत्ताक Iran), कलम 99.",
+      "elections_conducted": "Majles Shoraye Eslami (Islamic Parliament of Iran) (Unicameral, Two-Round Majority) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "संविधान (इस्लामिक प्रजासत्ताक Iran), कलम 99 · Tehran",
+      "dispute_adjudication": "निवडणूक वाद Iran न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "290 · South Asia",
+      "timeline": [
+        {
+          "year": "1979",
+          "title": "01 · संवैधानिक आदार",
+          "detail": "Iran — मिश्र देखरेख (Tehran)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "संविधान (इस्लामिक प्रजासत्ताक Iran), कलम 99"
+        },
+        {
+          "year": "2024",
+          "title": "निवडणुको",
+          "detail": "2024-05-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2022-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "18",
+          "body": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "निवडणुको",
+          "title": "Two-Round Majority",
+          "body": "Majles Shoraye Eslami (Islamic Parliament of Iran) (Unicameral, Two-Round Majority) निवडणुको चलयता."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "31 Provinces"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "Iran — मिश्र देखरेख",
+          "body": "Tehran (2022-05-01)"
+        }
+      ]
+    },
+    "JO": {
+      "name": "Jordan",
+      "capital": "Amman",
+      "emb_name": "Jordan — स्वतंत्र आयोग",
+      "emb_native": "الهيئة المستقلة للانتخاب",
+      "chamber_name": "Majlis Al-Nuwaab (House of Representatives)",
+      "legal_citation": "संविधान (Jordan) (2011 दुरुस्त्यो), कलम 67",
+      "legal_summary": "Jordan — स्वतंत्र आयोग हें Amman हांगासर आशिल्लें स्वतंत्र आयोग आसा. कायदेशीर आदार: संविधान (Jordan) (2011 दुरुस्त्यो), कलम 67.",
+      "elections_conducted": "Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "संविधान (Jordan) (2011 दुरुस्त्यो), कलम 67 · Amman",
+      "dispute_adjudication": "निवडणूक वाद Jordan न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "138 · West Asia",
+      "timeline": [
+        {
+          "year": "2012",
+          "title": "01 · संवैधानिक आदार",
+          "detail": "Jordan — स्वतंत्र आयोग (Amman)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "संविधान (Jordan) (2011 दुरुस्त्यो), कलम 67"
+        },
+        {
+          "year": "2024",
+          "title": "निवडणुको",
+          "detail": "2024-09-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2024-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "18",
+          "body": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "निवडणुको",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) निवडणुको चलयता."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Bicameral",
+          "body": "12 Governorates"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "Jordan — स्वतंत्र आयोग",
+          "body": "Amman (2024-10-01)"
+        }
+      ]
+    },
+    "JP": {
+      "name": "Japan",
+      "capital": "Tokyo",
+      "emb_name": "Japan — सरकारी / मंत्रालय",
+      "emb_native": "中央選挙管理会",
+      "chamber_name": "Shugiin (House of Representatives)",
+      "legal_citation": "संविधान (Japan) (1947), कलमां 43–47",
+      "legal_summary": "Japan — सरकारी / मंत्रालय हें Tokyo हांगासर आशिल्लें सरकारी / मंत्रालय आसा. कायदेशीर आदार: संविधान (Japan) (1947), कलमां 43–47.",
+      "elections_conducted": "Shugiin (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "संविधान (Japan) (1947), कलमां 43–47 · Tokyo",
+      "dispute_adjudication": "निवडणूक वाद Japan न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "465 · East Asia",
+      "timeline": [
+        {
+          "year": "1952",
+          "title": "01 · संवैधानिक आदार",
+          "detail": "Japan — सरकारी / मंत्रालय (Tokyo)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "संविधान (Japan) (1947), कलमां 43–47"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "18",
+          "body": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "निवडणुको",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Shugiin (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) निवडणुको चलयता."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Bicameral",
+          "body": "47 Prefectures"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "Japan — सरकारी / मंत्रालय",
+          "body": "Tokyo (2022-07-01)"
+        }
+      ]
+    },
+    "KG": {
+      "name": "Kyrgyzstan",
+      "capital": "Bishkek",
+      "emb_name": "Kyrgyzstan — स्वतंत्र आयोग",
+      "emb_native": "Кыргыз Республикасынын Борбордук шайлоо комиссиясы",
+      "chamber_name": "Jogorku Kenesh (Supreme Council)",
+      "legal_citation": "संविधान (Kyrgyzstan) (2021), कलमां 2 & 107",
+      "legal_summary": "Kyrgyzstan — स्वतंत्र आयोग हें Bishkek हांगासर आशिल्लें स्वतंत्र आयोग आसा. कायदेशीर आदार: संविधान (Kyrgyzstan) (2021), कलमां 2 & 107.",
+      "elections_conducted": "Jogorku Kenesh (Supreme Council) (Unicameral, Single Non-Transferable Vote (SNTV)) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "संविधान (Kyrgyzstan) (2021), कलमां 2 & 107 · Bishkek",
+      "dispute_adjudication": "निवडणूक वाद Kyrgyzstan न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "90 · Central Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · संवैधानिक आदार",
+          "detail": "Kyrgyzstan — स्वतंत्र आयोग (Bishkek)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "संविधान (Kyrgyzstan) (2021), कलमां 2 & 107"
+        },
+        {
+          "year": "2025",
+          "title": "निवडणुको",
+          "detail": "2025-11-30"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2021-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "18",
+          "body": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "निवडणुको",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Jogorku Kenesh (Supreme Council) (Unicameral, Single Non-Transferable Vote (SNTV)) निवडणुको चलयता."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "9 (7 Regions & 2 Cities: Bishkek, Osh)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "Kyrgyzstan — स्वतंत्र आयोग",
+          "body": "Bishkek (2021-11-01)"
+        }
+      ]
+    },
+    "KH": {
+      "name": "Cambodia",
+      "capital": "Phnom Penh",
+      "emb_name": "Cambodia — स्वतंत्र आयोग",
+      "emb_native": "គណៈកម្មាធិការជាតិរៀបចំការបោះឆ្នោត",
+      "chamber_name": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly)",
+      "legal_citation": "संविधान (Cambodia) (कलम 150 नवें)",
+      "legal_summary": "Cambodia — स्वतंत्र आयोग हें Phnom Penh हांगासर आशिल्लें स्वतंत्र आयोग आसा. कायदेशीर आदार: संविधान (Cambodia) (कलम 150 नवें).",
+      "elections_conducted": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "संविधान (Cambodia) (कलम 150 नवें) · Phnom Penh",
+      "dispute_adjudication": "निवडणूक वाद Cambodia न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "125 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1997",
+          "title": "01 · संवैधानिक आदार",
+          "detail": "Cambodia — स्वतंत्र आयोग (Phnom Penh)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "संविधान (Cambodia) (कलम 150 नवें)"
+        },
+        {
+          "year": "2023",
+          "title": "निवडणुको",
+          "detail": "2023-07-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2019-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "18",
+          "body": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "निवडणुको",
+          "title": "List Proportional Representation",
+          "body": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation) निवडणुको चलयता."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Bicameral",
+          "body": "25 (24 Provinces & Phnom Penh Municipality)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "Cambodia — स्वतंत्र आयोग",
+          "body": "Phnom Penh (2019-12-01)"
+        }
+      ]
+    },
+    "KP": {
+      "name": "North Korea",
+      "capital": "Pyongyang",
+      "emb_name": "North Korea — सरकारी / मंत्रालय",
+      "emb_native": "조선민주주의인민공화국 중앙선거지도위원회",
+      "chamber_name": "Choe Go In Min Hoe Ui (Supreme People's Assembly)",
+      "legal_citation": "समाजवादी संविधान (North Korea)",
+      "legal_summary": "North Korea — सरकारी / मंत्रालय हें Pyongyang हांगासर आशिल्लें सरकारी / मंत्रालय आसा. कायदेशीर आदार: समाजवादी संविधान (North Korea).",
+      "elections_conducted": "Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided)) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण 17 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "समाजवादी संविधान (North Korea) · Pyongyang",
+      "dispute_adjudication": "निवडणूक वाद North Korea न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "687 · East Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "समाजवादी संविधान (North Korea)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "17",
+          "body": "राष्ट्रीय कायद्याप्रमाण 17 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "निवडणुको",
+          "title": "Single-Candidate Constituency (State-Guided)",
+          "body": "Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided)) निवडणुको चलयता."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "9 Provinces & 4 Special Cities"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "North Korea — सरकारी / मंत्रालय",
+          "body": "Pyongyang (2005-01-01)"
+        }
+      ]
+    },
+    "KR": {
+      "name": "South Korea",
+      "capital": "Seoul",
+      "emb_name": "South Korea — स्वतंत्र आयोग",
+      "emb_native": "중앙선거관리위원회",
+      "chamber_name": "Kuk Hoe (National Assembly)",
+      "legal_citation": "संविधान प्रजासत्ताक Korea, कलमां 114–116",
+      "legal_summary": "South Korea — स्वतंत्र आयोग हें Seoul हांगासर आशिल्लें स्वतंत्र आयोग आसा. कायदेशीर आदार: संविधान प्रजासत्ताक Korea, कलमां 114–116.",
+      "elections_conducted": "Kuk Hoe (National Assembly) (Unicameral, Semi-Mixed-Member Proportional) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "संविधान प्रजासत्ताक Korea, कलमां 114–116 · Seoul",
+      "dispute_adjudication": "निवडणूक वाद South Korea न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "300 · East Asia",
+      "timeline": [
+        {
+          "year": "1963",
+          "title": "01 · संवैधानिक आदार",
+          "detail": "South Korea — स्वतंत्र आयोग (Seoul)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "संविधान प्रजासत्ताक Korea, कलमां 114–116"
+        },
+        {
+          "year": "2024",
+          "title": "निवडणुको",
+          "detail": "2024-04-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "18",
+          "body": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "निवडणुको",
+          "title": "Semi-Mixed-Member Proportional",
+          "body": "Kuk Hoe (National Assembly) (Unicameral, Semi-Mixed-Member Proportional) निवडणुको चलयता."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "17 (9 Provinces, 6 Metropolitan Cities, 1 Special City & 1 Self-Governing City)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "South Korea — स्वतंत्र आयोग",
+          "body": "Seoul (2005-01-01)"
+        }
+      ]
+    },
+    "KW": {
+      "name": "Kuwait",
+      "capital": "Kuwait City",
+      "emb_name": "Kuwait — सरकारी / मंत्रालय",
+      "emb_native": "إدارة شؤون الانتخابات",
+      "chamber_name": "Majles Al-Ommah (National Assembly)",
+      "legal_citation": "1962 संविधान (Kuwait) (निलंबित (2024))",
+      "legal_summary": "Kuwait — सरकारी / मंत्रालय हें Kuwait City हांगासर आशिल्लें सरकारी / मंत्रालय आसा. कायदेशीर आदार: 1962 संविधान (Kuwait) (निलंबित (2024)).",
+      "elections_conducted": "Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV)) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण 21 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "1962 संविधान (Kuwait) (निलंबित (2024)) · Kuwait City",
+      "dispute_adjudication": "निवडणूक वाद Kuwait न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "65 · West Asia",
+      "timeline": [
+        {
+          "year": "1962",
+          "title": "01 · संवैधानिक आदार",
+          "detail": "Kuwait — सरकारी / मंत्रालय (Kuwait City)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "1962 संविधान (Kuwait) (निलंबित (2024))"
+        },
+        {
+          "year": "2024",
+          "title": "निवडणुको",
+          "detail": "2024-04-04"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "21",
+          "body": "राष्ट्रीय कायद्याप्रमाण 21 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "निवडणुको",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV)) निवडणुको चलयता."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "6 Governorates"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "Kuwait — सरकारी / मंत्रालय",
+          "body": "Kuwait City (2024-02-01)"
+        }
+      ]
+    },
+    "KZ": {
+      "name": "Kazakhstan",
+      "capital": "Astana",
+      "emb_name": "Kazakhstan — स्वतंत्र आयोग",
+      "emb_native": "Қазақстан Республикасы Орталық сайлау комиссиясы",
+      "chamber_name": "Kurultai",
+      "legal_citation": "2026 सुधारित संविधान (Kazakhstan)",
+      "legal_summary": "Kazakhstan — स्वतंत्र आयोग हें Astana हांगासर आशिल्लें स्वतंत्र आयोग आसा. कायदेशीर आदार: 2026 सुधारित संविधान (Kazakhstan).",
+      "elections_conducted": "Kurultai (Unicameral, List Proportional Representation) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "2026 सुधारित संविधान (Kazakhstan) · Astana",
+      "dispute_adjudication": "निवडणूक वाद Kazakhstan न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "145 · Central Asia",
+      "timeline": [
+        {
+          "year": "1993",
+          "title": "निवडणुको",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "1995",
+          "title": "01 · संवैधानिक आदार",
+          "detail": "Kazakhstan — स्वतंत्र आयोग (Astana)"
+        },
+        {
+          "year": "2023",
+          "title": "निवडणुको",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2026-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "18",
+          "body": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "निवडणुको",
+          "title": "List Proportional Representation",
+          "body": "Kurultai (Unicameral, List Proportional Representation) निवडणुको चलयता."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "20 (17 Regions & 3 Cities: Astana, Almaty, Shymkent)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "Kazakhstan — स्वतंत्र आयोग",
+          "body": "Astana (2026-07-01)"
+        }
+      ]
+    },
+    "LA": {
+      "name": "Laos",
+      "capital": "Vientiane",
+      "emb_name": "Laos — सरकारी / मंत्रालय",
+      "emb_native": "ຄະນະກຳມະການເລືອກຕັ້ງລະດັບຊາດ",
+      "chamber_name": "Sapha Heng Xat (National Assembly)",
+      "legal_citation": "संविधान (Laos)",
+      "legal_summary": "Laos — सरकारी / मंत्रालय हें Vientiane हांगासर आशिल्लें सरकारी / मंत्रालय आसा. कायदेशीर आदार: संविधान (Laos).",
+      "elections_conducted": "Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "संविधान (Laos) · Vientiane",
+      "dispute_adjudication": "निवडणूक वाद Laos न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "175 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "संविधान (Laos)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "18",
+          "body": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "निवडणुको",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) निवडणुको चलयता."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "18 (17 Provinces & Vientiane Prefecture)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "Laos — सरकारी / मंत्रालय",
+          "body": "Vientiane (2026-02-22)"
+        }
+      ]
+    },
+    "LB": {
+      "name": "Lebanon",
+      "capital": "Beirut",
+      "emb_name": "Lebanon — मिश्र देखरेख",
+      "emb_native": "هيئة الإشراف على الانتخابات",
+      "chamber_name": "Majlis Al-Nuwwab (National Assembly)",
+      "legal_citation": "संविधान (Lebanon)",
+      "legal_summary": "Lebanon — मिश्र देखरेख हें Beirut हांगासर आशिल्लें मिश्र देखरेख आसा. कायदेशीर आदार: संविधान (Lebanon).",
+      "elections_conducted": "Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण 21 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "संविधान (Lebanon) · Beirut",
+      "dispute_adjudication": "निवडणूक वाद Lebanon न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "128 · West Asia",
+      "timeline": [
+        {
+          "year": "2017",
+          "title": "01 · संवैधानिक आदार",
+          "detail": "Lebanon — मिश्र देखरेख (Beirut)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "संविधान (Lebanon)"
+        },
+        {
+          "year": "2022",
+          "title": "निवडणुको",
+          "detail": "2022-05-15"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "21",
+          "body": "राष्ट्रीय कायद्याप्रमाण 21 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "निवडणुको",
+          "title": "List Proportional Representation",
+          "body": "Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation) निवडणुको चलयता."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "9 Governorates"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "Lebanon — मिश्र देखरेख",
+          "body": "Beirut (2020-01-01)"
+        }
+      ]
+    },
+    "LK": {
+      "name": "Sri Lanka",
+      "capital": "Sri Jayawardenepura Kotte",
+      "emb_name": "Sri Lanka — स्वतंत्र आयोग",
+      "emb_native": "මැතිවරණ කොමිෂන් සභාව",
+      "chamber_name": "Parliament",
+      "legal_citation": "संविधान (Sri Lanka), प्रकरण XIV A (19th & 21st दुरुस्त्यो)",
+      "legal_summary": "Sri Lanka — स्वतंत्र आयोग हें Sri Jayawardenepura Kotte हांगासर आशिल्लें स्वतंत्र आयोग आसा. कायदेशीर आदार: संविधान (Sri Lanka), प्रकरण XIV A (19th & 21st दुरुस्त्यो).",
+      "elections_conducted": "Parliament (Unicameral, List Proportional Representation) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "संविधान (Sri Lanka), प्रकरण XIV A (19th & 21st दुरुस्त्यो) · Sri Jayawardenepura Kotte",
+      "dispute_adjudication": "निवडणूक वाद Sri Lanka न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "225 · South Asia",
+      "timeline": [
+        {
+          "year": "2015",
+          "title": "01 · संवैधानिक आदार",
+          "detail": "Sri Lanka — स्वतंत्र आयोग (Sri Jayawardenepura Kotte)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "संविधान (Sri Lanka), प्रकरण XIV A (19th & 21st दुरुस्त्यो)"
+        },
+        {
+          "year": "2024",
+          "title": "निवडणुको",
+          "detail": "2024-11-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "18",
+          "body": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "निवडणुको",
+          "title": "List Proportional Representation",
+          "body": "Parliament (Unicameral, List Proportional Representation) निवडणुको चलयता."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "9 Provinces (25 Districts)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "Sri Lanka — स्वतंत्र आयोग",
+          "body": "Sri Jayawardenepura Kotte (2005-01-01)"
+        }
+      ]
+    },
+    "MM": {
+      "name": "Myanmar",
+      "capital": "Naypyidaw",
+      "emb_name": "Myanmar — सरकारी / मंत्रालय",
+      "emb_native": "ပြည်ထောင်စု ရွေးကောက်ပွဲ ကော်မရှင်",
+      "chamber_name": "Pyithu Hluttaw (House of Representatives)",
+      "legal_citation": "2008 संविधान (कलमां 398–403)",
+      "legal_summary": "Myanmar — सरकारी / मंत्रालय हें Naypyidaw हांगासर आशिल्लें सरकारी / मंत्रालय आसा. कायदेशीर आदार: 2008 संविधान (कलमां 398–403).",
+      "elections_conducted": "Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "2008 संविधान (कलमां 398–403) · Naypyidaw",
+      "dispute_adjudication": "निवडणूक वाद Myanmar न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "440 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2010",
+          "title": "01 · संवैधानिक आदार",
+          "detail": "Myanmar — सरकारी / मंत्रालय (Naypyidaw)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "2008 संविधान (कलमां 398–403)"
+        },
+        {
+          "year": "2020",
+          "title": "निवडणुको",
+          "detail": "2020-11-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2022-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "18",
+          "body": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "निवडणुको",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) निवडणुको चलयता."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Bicameral",
+          "body": "15 (7 Regions, 7 States & Naypyidaw Union Territory)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "Myanmar — सरकारी / मंत्रालय",
+          "body": "Naypyidaw (2022-03-01)"
+        }
+      ]
+    },
+    "MN": {
+      "name": "Mongolia",
+      "capital": "Ulaanbaatar",
+      "emb_name": "Mongolia — स्वतंत्र आयोग",
+      "emb_native": "Монгол Улсын Сонгуулийн Ерөнхий Хороо",
+      "chamber_name": "Ulsiin Ih Hural (State Great Hural)",
+      "legal_citation": "संविधान (Mongolia) (1992)",
+      "legal_summary": "Mongolia — स्वतंत्र आयोग हें Ulaanbaatar हांगासर आशिल्लें स्वतंत्र आयोग आसा. कायदेशीर आदार: संविधान (Mongolia) (1992).",
+      "elections_conducted": "Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "संविधान (Mongolia) (1992) · Ulaanbaatar",
+      "dispute_adjudication": "निवडणूक वाद Mongolia न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "126 · East Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · संवैधानिक आदार",
+          "detail": "Mongolia — स्वतंत्र आयोग (Ulaanbaatar)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "संविधान (Mongolia) (1992)"
+        },
+        {
+          "year": "2024",
+          "title": "निवडणुको",
+          "detail": "2024-06-28"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2024-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "18",
+          "body": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "निवडणुको",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot) निवडणुको चलयता."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "22 (21 Aimags & Ulaanbaatar Capital City)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "Mongolia — स्वतंत्र आयोग",
+          "body": "Ulaanbaatar (2024-06-01)"
+        }
+      ]
+    },
+    "MV": {
+      "name": "Maldives",
+      "capital": "Malé",
+      "emb_name": "Maldives — स्वतंत्र आयोग",
+      "emb_native": "އިލެކްޝަންސް ކޮމިޝަން",
+      "chamber_name": "Majlis (People's Majlis)",
+      "legal_citation": "संविधान (प्रजासत्ताक Maldives) (2008), कलमां 167–178",
+      "legal_summary": "Maldives — स्वतंत्र आयोग हें Malé हांगासर आशिल्लें स्वतंत्र आयोग आसा. कायदेशीर आदार: संविधान (प्रजासत्ताक Maldives) (2008), कलमां 167–178.",
+      "elections_conducted": "Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "संविधान (प्रजासत्ताक Maldives) (2008), कलमां 167–178 · Malé",
+      "dispute_adjudication": "निवडणूक वाद Maldives न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "93 · South Asia",
+      "timeline": [
+        {
+          "year": "2008",
+          "title": "01 · संवैधानिक आदार",
+          "detail": "Maldives — स्वतंत्र आयोग (Malé)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "संविधान (प्रजासत्ताक Maldives) (2008), कलमां 167–178"
+        },
+        {
+          "year": "2024",
+          "title": "निवडणुको",
+          "detail": "2024-04-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "18",
+          "body": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "निवडणुको",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)) निवडणुको चलयता."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "20 Atolls & 5 Cities"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "Maldives — स्वतंत्र आयोग",
+          "body": "Malé (2024-04-01)"
+        }
+      ]
+    },
+    "MY": {
+      "name": "Malaysia",
+      "capital": "Kuala Lumpur",
+      "emb_name": "Malaysia — स्वतंत्र आयोग",
+      "emb_native": "Suruhanjaya Pilihan Raya Malaysia",
+      "chamber_name": "Dewan Rakyat (House of Representatives)",
+      "legal_citation": "संघीय संविधान (Malaysia), कलमां 113–120",
+      "legal_summary": "Malaysia — स्वतंत्र आयोग हें Kuala Lumpur हांगासर आशिल्लें स्वतंत्र आयोग आसा. कायदेशीर आदार: संघीय संविधान (Malaysia), कलमां 113–120.",
+      "elections_conducted": "Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "संघीय संविधान (Malaysia), कलमां 113–120 · Kuala Lumpur",
+      "dispute_adjudication": "निवडणूक वाद Malaysia न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "223 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1957",
+          "title": "01 · संवैधानिक आदार",
+          "detail": "Malaysia — स्वतंत्र आयोग (Kuala Lumpur)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "संघीय संविधान (Malaysia), कलमां 113–120"
+        },
+        {
+          "year": "2022",
+          "title": "निवडणुको",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2022-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "18",
+          "body": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "निवडणुको",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) निवडणुको चलयता."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Bicameral",
+          "body": "16 (13 States & 3 Federal Territories)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "Malaysia — स्वतंत्र आयोग",
+          "body": "Kuala Lumpur (2022-12-01)"
+        }
+      ]
+    },
+    "NP": {
+      "name": "Nepal",
+      "capital": "Kathmandu",
+      "emb_name": "Nepal — स्वतंत्र आयोग",
+      "emb_native": "निर्वाचन आयोग, नेपाल",
+      "chamber_name": "Pratinidhi Sabha (House of Representatives)",
+      "legal_citation": "संविधान (Nepal) (2015), भाग 24 (कलमां 245–247)",
+      "legal_summary": "Nepal — स्वतंत्र आयोग हें Kathmandu हांगासर आशिल्लें स्वतंत्र आयोग आसा. कायदेशीर आदार: संविधान (Nepal) (2015), भाग 24 (कलमां 245–247).",
+      "elections_conducted": "Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "संविधान (Nepal) (2015), भाग 24 (कलमां 245–247) · Kathmandu",
+      "dispute_adjudication": "निवडणूक वाद Nepal न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "275 · South Asia",
+      "timeline": [
+        {
+          "year": "1951",
+          "title": "01 · संवैधानिक आदार",
+          "detail": "Nepal — स्वतंत्र आयोग (Kathmandu)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "संविधान (Nepal) (2015), भाग 24 (कलमां 245–247)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "18",
+          "body": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "निवडणुको",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) निवडणुको चलयता."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Bicameral",
+          "body": "7 Provinces (77 Districts)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "Nepal — स्वतंत्र आयोग",
+          "body": "Kathmandu (2026-01-25)"
+        }
+      ]
+    },
+    "OM": {
+      "name": "Oman",
+      "capital": "Muscat",
+      "emb_name": "Oman — सरकारी / मंत्रालय",
+      "emb_native": "اللجنة الرئيسية للانتخابات",
+      "chamber_name": "Majles A'Shura (Shura Council)",
+      "legal_citation": "मूळ संहिता (राज्य) (2021 शाही आदेश)",
+      "legal_summary": "Oman — सरकारी / मंत्रालय हें Muscat हांगासर आशिल्लें सरकारी / मंत्रालय आसा. कायदेशीर आदार: मूळ संहिता (राज्य) (2021 शाही आदेश).",
+      "elections_conducted": "Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण 21 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "मूळ संहिता (राज्य) (2021 शाही आदेश) · Muscat",
+      "dispute_adjudication": "निवडणूक वाद Oman न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "90 · West Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · संवैधानिक आदार",
+          "detail": "Oman — सरकारी / मंत्रालय (Muscat)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "मूळ संहिता (राज्य) (2021 शाही आदेश)"
+        },
+        {
+          "year": "2023",
+          "title": "निवडणुको",
+          "detail": "2023-10-29"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2023-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "21",
+          "body": "राष्ट्रीय कायद्याप्रमाण 21 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "निवडणुको",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)) निवडणुको चलयता."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Bicameral",
+          "body": "11 Governorates"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "Oman — सरकारी / मंत्रालय",
+          "body": "Muscat (2023-11-01)"
+        }
+      ]
+    },
+    "PH": {
+      "name": "Philippines",
+      "capital": "Manila",
+      "emb_name": "Philippines — स्वतंत्र आयोग",
+      "emb_native": "Komisyon sa Halalan",
+      "chamber_name": "Kapulungan Ng Mga Kinatawan (House of Representatives)",
+      "legal_citation": "1987 संविधान Philippines, कलम IX-C",
+      "legal_summary": "Philippines — स्वतंत्र आयोग हें Manila हांगासर आशिल्लें स्वतंत्र आयोग आसा. कायदेशीर आदार: 1987 संविधान Philippines, कलम IX-C.",
+      "elections_conducted": "Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "1987 संविधान Philippines, कलम IX-C · Manila",
+      "dispute_adjudication": "निवडणूक वाद Philippines न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "317 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1940",
+          "title": "01 · संवैधानिक आदार",
+          "detail": "Philippines — स्वतंत्र आयोग (Manila)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "1987 संविधान Philippines, कलम IX-C"
+        },
+        {
+          "year": "2025",
+          "title": "निवडणुको",
+          "detail": "2025-05-12"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2025-05-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "18",
+          "body": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "निवडणुको",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) निवडणुको चलयता."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Bicameral",
+          "body": "18 Regions (82 Provinces)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "Philippines — स्वतंत्र आयोग",
+          "body": "Manila (2025-05-12)"
+        }
+      ]
+    },
+    "PK": {
+      "name": "Pakistan",
+      "capital": "Islamabad",
+      "emb_name": "Pakistan — स्वतंत्र आयोग",
+      "emb_native": "الیکشن کمیشن آف پاکستان",
+      "chamber_name": "National Assembly",
+      "legal_citation": "संविधान (Pakistan), भाग VIII (कलमां 213–226)",
+      "legal_summary": "Pakistan — स्वतंत्र आयोग हें Islamabad हांगासर आशिल्लें स्वतंत्र आयोग आसा. कायदेशीर आदार: संविधान (Pakistan), भाग VIII (कलमां 213–226).",
+      "elections_conducted": "National Assembly (Bicameral, First-Past-the-Post (FPTP)) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "संविधान (Pakistan), भाग VIII (कलमां 213–226) · Islamabad",
+      "dispute_adjudication": "निवडणूक वाद Pakistan न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "266 · South Asia",
+      "timeline": [
+        {
+          "year": "1956",
+          "title": "01 · संवैधानिक आदार",
+          "detail": "Pakistan — स्वतंत्र आयोग (Islamabad)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "संविधान (Pakistan), भाग VIII (कलमां 213–226)"
+        },
+        {
+          "year": "2024",
+          "title": "निवडणुको",
+          "detail": "2024-02-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "18",
+          "body": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "निवडणुको",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "National Assembly (Bicameral, First-Past-the-Post (FPTP)) निवडणुको चलयता."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Bicameral",
+          "body": "4 Provinces & 1 Federal Territory (ICT)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "Pakistan — स्वतंत्र आयोग",
+          "body": "Islamabad (2024-04-01)"
+        }
+      ]
+    },
+    "PS": {
+      "name": "Palestine",
+      "capital": "East Jerusalem",
+      "emb_name": "Palestine — स्वतंत्र आयोग",
+      "emb_native": "لجنة الانتخابات المركزية الفلسطينية",
+      "chamber_name": "Palestine",
+      "legal_citation": "पॅलेस्टिनी मूळ कायदो",
+      "legal_summary": "Palestine — स्वतंत्र आयोग हें East Jerusalem हांगासर आशिल्लें स्वतंत्र आयोग आसा. कायदेशीर आदार: पॅलेस्टिनी मूळ कायदो.",
+      "elections_conducted": "Palestine (not_applicable, Not applicable) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण — वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "पॅलेस्टिनी मूळ कायदो · East Jerusalem",
+      "dispute_adjudication": "निवडणूक वाद Palestine न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "0 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · संवैधानिक आदार",
+          "detail": "Palestine — स्वतंत्र आयोग (East Jerusalem)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "पॅलेस्टिनी मूळ कायदो"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2026-12-27)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "—",
+          "body": "राष्ट्रीय कायद्याप्रमाण — वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "निवडणुको",
+          "title": "Not applicable",
+          "body": "Palestine (not_applicable, Not applicable) निवडणुको चलयता."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "not_applicable",
+          "body": "16 Governorates (11 West Bank, 5 Gaza Strip)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "Palestine — स्वतंत्र आयोग",
+          "body": "East Jerusalem (2026-12-27)"
+        }
+      ]
+    },
+    "QA": {
+      "name": "Qatar",
+      "capital": "Doha",
+      "emb_name": "Qatar — सल्लागार / नगर चौकट",
+      "emb_native": "اللجنة الإشرافية على انتخابات مجلس الشورى",
+      "chamber_name": "Majlis Al-Shura (Shura Council)",
+      "legal_citation": "संविधान (Qatar) (सुधारित · 2024 सार्वमत)",
+      "legal_summary": "Qatar — सल्लागार / नगर चौकट हें Doha हांगासर आशिल्लें सल्लागार / नगर चौकट आसा. कायदेशीर आदार: संविधान (Qatar) (सुधारित · 2024 सार्वमत).",
+      "elections_conducted": "Majlis Al-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "संविधान (Qatar) (सुधारित · 2024 सार्वमत) · Doha",
+      "dispute_adjudication": "निवडणूक वाद Qatar न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "सल्लागार / नगर चौकट",
+      "timeline": [
+        {
+          "year": "2021",
+          "title": "01 · संवैधानिक आदार",
+          "detail": "Qatar — सल्लागार / नगर चौकट (Doha)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "संविधान (Qatar) (सुधारित · 2024 सार्वमत)"
+        },
+        {
+          "year": "2025",
+          "title": "निवडणुको",
+          "detail": "2025-10-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2025-11-13)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "सल्लागार / नगर चौकट",
+          "body": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "नेतृत्व आनी नियुक्ती",
+          "title": "संविधान (Qatar) (सुधारित · 2024 सार्वमत)",
+          "body": "Doha"
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "8 Municipalities"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "Qatar — सल्लागार / नगर चौकट",
+          "body": "Doha (2025-11-13)"
+        }
+      ]
+    },
+    "SA": {
+      "name": "Saudi Arabia",
+      "capital": "Riyadh",
+      "emb_name": "Saudi Arabia — सल्लागार / नगर चौकट",
+      "emb_native": "اللجنة العامة للانتخابات البلدية",
+      "chamber_name": "Majlis Ash-Shura (Shura Council)",
+      "legal_citation": "मूळ कायदो (शासन) (1992)",
+      "legal_summary": "Saudi Arabia — सल्लागार / नगर चौकट हें Riyadh हांगासर आशिल्लें सल्लागार / नगर चौकट आसा. कायदेशीर आदार: मूळ कायदो (शासन) (1992).",
+      "elections_conducted": "Majlis Ash-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण N/A वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "मूळ कायदो (शासन) (1992) · Riyadh",
+      "dispute_adjudication": "निवडणूक वाद Saudi Arabia न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "सल्लागार / नगर चौकट",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "निवडणुको",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2005",
+          "title": "निवडणुको",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2015",
+          "title": "निवडणुको",
+          "detail": "2024-09-02"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "सल्लागार / नगर चौकट",
+          "body": "राष्ट्रीय कायद्याप्रमाण N/A वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "नेतृत्व आनी नियुक्ती",
+          "title": "मूळ कायदो (शासन) (1992)",
+          "body": "Riyadh"
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "13 Administrative Regions"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "Saudi Arabia — सल्लागार / नगर चौकट",
+          "body": "Riyadh (2020-10-01)"
+        }
+      ]
+    },
+    "SG": {
+      "name": "Singapore",
+      "capital": "Singapore",
+      "emb_name": "Singapore — सरकारी / मंत्रालय",
+      "emb_native": "Jabatan Pilihan Raya Singapura",
+      "chamber_name": "Parliament",
+      "legal_citation": "संविधान (Singapore), भाग VI",
+      "legal_summary": "Singapore — सरकारी / मंत्रालय हें Singapore हांगासर आशिल्लें सरकारी / मंत्रालय आसा. कायदेशीर आदार: संविधान (Singapore), भाग VI.",
+      "elections_conducted": "Parliament (Unicameral, Multi-Member GRC & SMC (FPTP)) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण 21 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "संविधान (Singapore), भाग VI · Singapore",
+      "dispute_adjudication": "निवडणूक वाद Singapore न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "108 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · संवैधानिक आदार",
+          "detail": "Singapore — सरकारी / मंत्रालय (Singapore)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "संविधान (Singapore), भाग VI"
+        },
+        {
+          "year": "2025",
+          "title": "निवडणुको",
+          "detail": "2025-05-03"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2025-05-03)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "21",
+          "body": "राष्ट्रीय कायद्याप्रमाण 21 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "निवडणुको",
+          "title": "Multi-Member GRC & SMC (FPTP)",
+          "body": "Parliament (Unicameral, Multi-Member GRC & SMC (FPTP)) निवडणुको चलयता."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "City-State (5 CDC Districts; dynamic SMCs & GRCs)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "Singapore — सरकारी / मंत्रालय",
+          "body": "Singapore (2025-05-03)"
+        }
+      ]
+    },
+    "SY": {
+      "name": "Syria",
+      "capital": "Damascus",
+      "emb_name": "Syria — सल्लागार / नगर चौकट",
+      "emb_native": "اللجنة القضائية العليا للانتخابات",
+      "chamber_name": "Majlis ash-Sha'ab (People's Assembly)",
+      "legal_citation": "2025 संक्रमणकालीन घोषणा (2024)",
+      "legal_summary": "Syria — सल्लागार / नगर चौकट हें Damascus हांगासर आशिल्लें सल्लागार / नगर चौकट आसा. कायदेशीर आदार: 2025 संक्रमणकालीन घोषणा (2024).",
+      "elections_conducted": "Majlis ash-Sha'ab (People's Assembly) (Unicameral, Transitional (2025 Constitutional Declaration)) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "2025 संक्रमणकालीन घोषणा (2024) · Damascus",
+      "dispute_adjudication": "निवडणूक वाद Syria न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "सल्लागार / नगर चौकट",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "निवडणुको",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2024",
+          "title": "निवडणुको",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2025",
+          "title": "निवडणुको",
+          "detail": "2025-10-05"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "सल्लागार / नगर चौकट",
+          "body": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "नेतृत्व आनी नियुक्ती",
+          "title": "2025 संक्रमणकालीन घोषणा (2024)",
+          "body": "Damascus"
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "14 Governorates"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "Syria — सल्लागार / नगर चौकट",
+          "body": "Damascus (2025-12-18)"
+        }
+      ]
+    },
+    "TH": {
+      "name": "Thailand",
+      "capital": "Bangkok",
+      "emb_name": "Thailand — स्वतंत्र आयोग",
+      "emb_native": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "chamber_name": "Saphaphuthan Ratsadon (House of Representatives)",
+      "legal_citation": "2017 संविधान (Thailand), प्रकरण XII (विभाग 222–227)",
+      "legal_summary": "Thailand — स्वतंत्र आयोग हें Bangkok हांगासर आशिल्लें स्वतंत्र आयोग आसा. कायदेशीर आदार: 2017 संविधान (Thailand), प्रकरण XII (विभाग 222–227).",
+      "elections_conducted": "Saphaphuthan Ratsadon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "2017 संविधान (Thailand), प्रकरण XII (विभाग 222–227) · Bangkok",
+      "dispute_adjudication": "निवडणूक वाद Thailand न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · संवैधानिक आदार",
+          "detail": "Thailand — स्वतंत्र आयोग (Bangkok)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "2017 संविधान (Thailand), प्रकरण XII (विभाग 222–227)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "18",
+          "body": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "निवडणुको",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Saphaphuthan Ratsadon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) निवडणुको चलयता."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Bicameral",
+          "body": "77 (76 Provinces & Bangkok Special Administrative Area)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "Thailand — स्वतंत्र आयोग",
+          "body": "Bangkok (2024-07-26)"
+        }
+      ]
+    },
+    "TJ": {
+      "name": "Tajikistan",
+      "capital": "Dushanbe",
+      "emb_name": "Tajikistan — सरकारी / मंत्रालय",
+      "emb_native": "Комиссияи марказии интихобот ва раъйпурсӣ",
+      "chamber_name": "Majlisi namoyandogon (House of Representatives)",
+      "legal_citation": "संविधान (Tajikistan)",
+      "legal_summary": "Tajikistan — सरकारी / मंत्रालय हें Dushanbe हांगासर आशिल्लें सरकारी / मंत्रालय आसा. कायदेशीर आदार: संविधान (Tajikistan).",
+      "elections_conducted": "Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "संविधान (Tajikistan) · Dushanbe",
+      "dispute_adjudication": "निवडणूक वाद Tajikistan न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "63 · Central Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · संवैधानिक आदार",
+          "detail": "Tajikistan — सरकारी / मंत्रालय (Dushanbe)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "संविधान (Tajikistan)"
+        },
+        {
+          "year": "2025",
+          "title": "निवडणुको",
+          "detail": "2025-03-02"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2021-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "18",
+          "body": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "निवडणुको",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) निवडणुको चलयता."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Bicameral",
+          "body": "5 (2 Regions, GBAO Autonomous Region, Districts of Republican Subordination & Dushanbe)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "Tajikistan — सरकारी / मंत्रालय",
+          "body": "Dushanbe (2021-12-01)"
+        }
+      ]
+    },
+    "TL": {
+      "name": "Timor-Leste",
+      "capital": "Dili",
+      "emb_name": "Timor-Leste — स्वतंत्र आयोग",
+      "emb_native": "Comissão Nacional de Eleições",
+      "chamber_name": "National Parliament",
+      "legal_citation": "संविधान (Timor-Leste), विभाग 65",
+      "legal_summary": "Timor-Leste — स्वतंत्र आयोग हें Dili हांगासर आशिल्लें स्वतंत्र आयोग आसा. कायदेशीर आदार: संविधान (Timor-Leste), विभाग 65.",
+      "elections_conducted": "National Parliament (Unicameral, List Proportional Representation) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण 17 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "संविधान (Timor-Leste), विभाग 65 · Dili",
+      "dispute_adjudication": "निवडणूक वाद Timor-Leste न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "65 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · संवैधानिक आदार",
+          "detail": "Timor-Leste — स्वतंत्र आयोग (Dili)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "संविधान (Timor-Leste), विभाग 65"
+        },
+        {
+          "year": "2023",
+          "title": "निवडणुको",
+          "detail": "2023-05-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2007-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "17",
+          "body": "राष्ट्रीय कायद्याप्रमाण 17 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "निवडणुको",
+          "title": "List Proportional Representation",
+          "body": "National Parliament (Unicameral, List Proportional Representation) निवडणुको चलयता."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "14 (13 Municipalities & Oecusse Special Region)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "Timor-Leste — स्वतंत्र आयोग",
+          "body": "Dili (2007-06-01)"
+        }
+      ]
+    },
+    "TM": {
+      "name": "Turkmenistan",
+      "capital": "Ashgabat",
+      "emb_name": "Turkmenistan — सरकारी / मंत्रालय",
+      "emb_native": "Türkmenistanda saýlawlary we sala salşyklary geçirmek boýunça merkezi topar",
+      "chamber_name": "Mejlis (Assembly)",
+      "legal_citation": "संविधान (Turkmenistan)",
+      "legal_summary": "Turkmenistan — सरकारी / मंत्रालय हें Ashgabat हांगासर आशिल्लें सरकारी / मंत्रालय आसा. कायदेशीर आदार: संविधान (Turkmenistan).",
+      "elections_conducted": "Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP)) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "संविधान (Turkmenistan) · Ashgabat",
+      "dispute_adjudication": "निवडणूक वाद Turkmenistan न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "125 · Central Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · संवैधानिक आदार",
+          "detail": "Turkmenistan — सरकारी / मंत्रालय (Ashgabat)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "संविधान (Turkmenistan)"
+        },
+        {
+          "year": "2023",
+          "title": "निवडणुको",
+          "detail": "2023-03-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "18",
+          "body": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "निवडणुको",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP)) निवडणुको चलयता."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "6 (5 Welayats & Ashgabat Capital City)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "Turkmenistan — सरकारी / मंत्रालय",
+          "body": "Ashgabat (2005-01-01)"
+        }
+      ]
+    },
+    "TR": {
+      "name": "Turkey",
+      "capital": "Ankara",
+      "emb_name": "Turkey — स्वतंत्र आयोग",
+      "emb_native": "Yüksek Seçim Kurulu",
+      "chamber_name": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye)",
+      "legal_citation": "संविधान (प्रजासत्ताक Turkey) (1982), कलम 79",
+      "legal_summary": "Turkey — स्वतंत्र आयोग हें Ankara हांगासर आशिल्लें स्वतंत्र आयोग आसा. कायदेशीर आदार: संविधान (प्रजासत्ताक Turkey) (1982), कलम 79.",
+      "elections_conducted": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral, List Proportional Representation) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "संविधान (प्रजासत्ताक Turkey) (1982), कलम 79 · Ankara",
+      "dispute_adjudication": "निवडणूक वाद Turkey न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "600 · West Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · संवैधानिक आदार",
+          "detail": "Turkey — स्वतंत्र आयोग (Ankara)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "संविधान (प्रजासत्ताक Turkey) (1982), कलम 79"
+        },
+        {
+          "year": "2023",
+          "title": "निवडणुको",
+          "detail": "2023-05-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2018-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "18",
+          "body": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "निवडणुको",
+          "title": "List Proportional Representation",
+          "body": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral, List Proportional Representation) निवडणुको चलयता."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "81 Provinces"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "Turkey — स्वतंत्र आयोग",
+          "body": "Ankara (2018-06-01)"
+        }
+      ]
+    },
+    "UZ": {
+      "name": "Uzbekistan",
+      "capital": "Tashkent",
+      "emb_name": "Uzbekistan — स्वतंत्र आयोग",
+      "emb_native": "Oʻzbekiston Respublikasi Markaziy saylov komissiyasi",
+      "chamber_name": "Qonunchilik palatasi (Legislative Chamber)",
+      "legal_citation": "संविधान (Uzbekistan) (2023 सुधारित)",
+      "legal_summary": "Uzbekistan — स्वतंत्र आयोग हें Tashkent हांगासर आशिल्लें स्वतंत्र आयोग आसा. कायदेशीर आदार: संविधान (Uzbekistan) (2023 सुधारित).",
+      "elections_conducted": "Qonunchilik palatasi (Legislative Chamber) (Bicameral, Parallel / Mixed Dual-Ballot) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "संविधान (Uzbekistan) (2023 सुधारित) · Tashkent",
+      "dispute_adjudication": "निवडणूक वाद Uzbekistan न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "150 · Central Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · संवैधानिक आदार",
+          "detail": "Uzbekistan — स्वतंत्र आयोग (Tashkent)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "संविधान (Uzbekistan) (2023 सुधारित)"
+        },
+        {
+          "year": "2024",
+          "title": "निवडणुको",
+          "detail": "2024-10-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2024-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "18",
+          "body": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "निवडणुको",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Qonunchilik palatasi (Legislative Chamber) (Bicameral, Parallel / Mixed Dual-Ballot) निवडणुको चलयता."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Bicameral",
+          "body": "14 (12 Regions, Karakalpakstan Autonomous Republic & Tashkent City)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "Uzbekistan — स्वतंत्र आयोग",
+          "body": "Tashkent (2024-11-01)"
+        }
+      ]
+    },
+    "VN": {
+      "name": "Vietnam",
+      "capital": "Hanoi",
+      "emb_name": "Vietnam — सरकारी / मंत्रालय",
+      "emb_native": "Hội đồng Bầu cử Quốc gia",
+      "chamber_name": "Quoc-Hoi (National Assembly)",
+      "legal_citation": "2013 संविधान (Vietnam), कलम 117",
+      "legal_summary": "Vietnam — सरकारी / मंत्रालय हें Hanoi हांगासर आशिल्लें सरकारी / मंत्रालय आसा. कायदेशीर आदार: 2013 संविधान (Vietnam), कलम 117.",
+      "elections_conducted": "Quoc-Hoi (National Assembly) (Unicameral, Two-Round Majority) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "2013 संविधान (Vietnam), कलम 117 · Hanoi",
+      "dispute_adjudication": "निवडणूक वाद Vietnam न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1946",
+          "title": "निवडणुको",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2013",
+          "title": "निवडणुको",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2025",
+          "title": "निवडणुको",
+          "detail": "2026-03-15"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "18",
+          "body": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "निवडणुको",
+          "title": "Two-Round Majority",
+          "body": "Quoc-Hoi (National Assembly) (Unicameral, Two-Round Majority) निवडणुको चलयता."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "34 (28 Provinces & 6 Centrally Governed Cities)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "Vietnam — सरकारी / मंत्रालय",
+          "body": "Hanoi (2021-03-01)"
+        }
+      ]
+    },
+    "YE": {
+      "name": "Yemen",
+      "capital": "Aden",
+      "emb_name": "Yemen — स्वतंत्र आयोग",
+      "emb_native": "اللجنة العليا للانتخابات والاستفتاء",
+      "chamber_name": "Majlis Annowab (House of Representatives)",
+      "legal_citation": "संविधान (Yemen) (1991, सुधारित 2001)",
+      "legal_summary": "Yemen — स्वतंत्र आयोग हें Aden हांगासर आशिल्लें स्वतंत्र आयोग आसा. कायदेशीर आदार: संविधान (Yemen) (1991, सुधारित 2001).",
+      "elections_conducted": "Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) निवडणुको चलयता.",
+      "voter_registry_model": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "संविधान (Yemen) (1991, सुधारित 2001) · Aden",
+      "dispute_adjudication": "निवडणूक वाद Yemen न्यायालयांमार्फत सुटावे जातात.",
+      "chamber_sub": "301 · West Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · संवैधानिक आदार",
+          "detail": "Yemen — स्वतंत्र आयोग (Aden)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "संविधान (Yemen) (1991, सुधारित 2001)"
+        },
+        {
+          "year": "2003",
+          "title": "निवडणुको",
+          "detail": "2003-04-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2019-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी",
+          "title": "18",
+          "body": "राष्ट्रीय कायद्याप्रमाण 18 वर्सां पूर्ण नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "निवडणुको",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) निवडणुको चलयता."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Bicameral",
+          "body": "22 (21 Governorates & Amanat Al Asimah / Sana'a Municipality)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय संस्था",
+          "title": "Yemen — स्वतंत्र आयोग",
+          "body": "Aden (2019-03-01)"
+        }
+      ]
+    }
+  }
+}

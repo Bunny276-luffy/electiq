@@ -2,8 +2,9 @@ import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import { ArrowUpRight } from 'lucide-react'
 import { formatPrimarySeats } from '../data/electoralData'
-import { getModelColor, MODEL_PALETTE } from '../data/asiaGeoData'
+import { getModelColor } from '../data/asiaGeoData'
 import { useTheme } from '../context/ThemeContext'
+import { useI18n } from '../i18n/I18nContext'
 import type { CountryRecord } from '../types/electiq'
 
 interface CountryCardProps {
@@ -16,7 +17,8 @@ interface CountryCardProps {
  */
 export function CountryCard({ country }: CountryCardProps) {
   const { mode } = useTheme()
-  const pal = MODEL_PALETTE[country.emb.emb_model]
+  const { t, tCountry, formatModel, formatSubregion } = useI18n()
+  const loc = tCountry(country)
   const color = getModelColor(country.emb.emb_model, mode)
   const heritage = country.specialty
 
@@ -38,34 +40,34 @@ export function CountryCard({ country }: CountryCardProps) {
           <motion.img
             layoutId={`country-hero-flag-${country.iso2}`}
             src={country.images.flag.url}
-            alt={`${country.name} flag`}
+            alt={`${loc.name} flag`}
             className="country-flag-img"
             loading="lazy"
             transition={{ type: 'spring', stiffness: 300, damping: 28 }}
           />
           <span className="model-dot-pill" style={{ color }}>
             <span className="legend-dot" style={{ width: 6, height: 6, background: color }} />
-            {pal.short}
+            {formatModel(country.emb.emb_model, true)}
           </span>
         </div>
 
         <div>
-          <div className="country-tile-name">{country.name}</div>
+          <div className="country-tile-name">{loc.name}</div>
           <div className="country-tile-native">{country.native_name}</div>
         </div>
 
         <div className="country-tile-emb">
-          {country.emb.name}
+          {loc.emb_name}
           {heritage?.title && (
             <div style={{ fontSize: '0.75rem', marginTop: 4, color: mode === 'dark' ? 'var(--atlas-gold)' : '#7E5A1B', fontWeight: 500 }}>
-              Heritage: {heritage.title}
+              {t('heritage_prefix')}: {heritage.title}
             </div>
           )}
         </div>
 
         <div className="country-tile-footer">
           <span className="tabular-nums">
-            {country.subregion} · {formatPrimarySeats(country)}
+            {formatSubregion(country.subregion)} · {formatPrimarySeats(country)}
           </span>
           <ArrowUpRight size={14} aria-hidden="true" style={{ opacity: 0.78 }} />
         </div>

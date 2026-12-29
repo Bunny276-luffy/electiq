@@ -362,6 +362,220 @@ def test_step_1_5_statutory_and_flag_corrections(countries: list[dict]) -> None:
         assert (sp.get("photo_url") or "").startswith("https://") and "wikimedia.org" in sp["photo_url"]
         assert sp.get("title") and sp.get("category") and sp.get("author") and sp.get("license")
         assert sp.get("http_status") == 200, f"{c['iso2']}: specialty http_status != 200"
-        assert (sp.get("width") or 0) >= 1200, f"{c['iso2']}: specialty width < 1200px ({sp.get('width')})"
+        assert (sp.get("width") or 0) >= 1920, f"{c['iso2']}: specialty width < 1920px ({sp.get('width')})"
         blob = f"{sp.get('category', '')} {sp.get('title', '')} {sp.get('subtitle', '')}"
         assert not banned_fauna.search(blob), f"{c['iso2']}: animal/fauna term found in specialty: {blob}"
+
+
+def test_foundation_pass_a_dossiers_media_vault_and_i18n(countries: list[dict]) -> None:
+    """Foundation Pass A strict contract:
+      - 48/48 countries have verified `emb_dossier` (0 empty strings, 0 Autonomy Index, valid https source_url)
+      - 48/48 countries have `len(media_vault) == 3` (144 unique non-animal, non-flag JPEG/PNG assets >=1000x600)
+      - 100% of media_vault URLs/commons_pages appear in CREDITS.md
+      - 48/48 multilingual_labels.json entity bundles exist
+    """
+    credits_txt = (REPO_ROOT / "CREDITS.md").read_text(encoding="utf-8")
+    banned_re = re.compile(
+        r"(?i)(flag_of|coat_of_arms|emblem|seal|logo|stamp|map_of|locator|diagram|chart|portrait_of|animal|tiger|leopard|panda|eagle|oryx|mouflon|markhor|takin|fauna|wildlife)"
+    )
+
+    total_vault = 0
+    for c in countries:
+        iso = c["iso2"]
+        # 1. Verified statutory EMB dossier
+        dos = c.get("emb_dossier")
+        assert isinstance(dos, dict), f"{iso}: missing emb_dossier"
+        assert dos.get("official_native_name"), f"{iso}: missing official_native_name"
+        li = dos.get("legal_instrument") or {}
+        assert li.get("citation") and li.get("summary"), f"{iso}: incomplete legal_instrument"
+        assert str(li.get("source_url") or "").startswith("https://"), f"{iso}: invalid source_url"
+        om = dos.get("operational_mandate") or {}
+        for k in ("elections_conducted", "voter_registry_model", "leadership_and_tenure", "dispute_adjudication"):
+            val = om.get(k)
+            assert isinstance(val, str) and len(val.strip()) > 5, f"{iso}: empty operational_mandate.{k}"
+        tl = dos.get("constitutional_timeline") or []
+        assert 3 <= len(tl) <= 4, f"{iso}: expected 3-4 timeline milestones, got {len(tl)}"
+        blob = json.dumps(dos, ensure_ascii=False)
+        assert "autonomy index" not in blob.lower(), f"{iso}: hallucinated Autonomy Index found!"
+
+        # 2. Extended Archival Media Vault (3 distinct photos per country = 144 total)
+        vault = c.get("media_vault")
+        assert isinstance(vault, list) and len(vault) == 3, f"{iso}: expected 3 media_vault items, got {len(vault or [])}"
+        existing_urls = {
+            (c.get("images") or {}).get("landmark", {}).get("url") or "",
+            (c.get("specialty") or {}).get("photo_url") or "",
+        }
+        seen_roles = set()
+        seen_urls = set()
+        for it in vault:
+            role = it.get("role")
+            url = it.get("url") or ""
+            cp = it.get("commons_page") or ""
+            assert role in {"civic_seat", "judicial_or_chamber", "cultural_monument"}, f"{iso}: bad role {role}"
+            assert role not in seen_roles, f"{iso}: duplicate role {role}"
+            seen_roles.add(role)
+            assert url.startswith("https://") and "wikimedia.org" in url, f"{iso}: bad vault url {url}"
+            assert url not in existing_urls, f"{iso}: vault duplicates landmark/specialty {url}"
+            assert url not in seen_urls, f"{iso}: duplicate vault url {url}"
+            seen_urls.add(url)
+            assert not banned_re.search(f"{it.get('title','')} {url}"), f"{iso}: banned token in vault {it.get('title')}"
+            assert (it.get("width") or 0) >= 1000 and (it.get("height") or 0) >= 600, f"{iso}: low-res vault image"
+            assert it.get("author") and it.get("license"), f"{iso}: missing vault author/license"
+            assert cp in credits_txt, f"{iso}: media_vault commons_page missing from CREDITS.md: {cp}"
+            total_vault += 1
+
+    assert total_vault == 144, f"Expected 144 media_vault assets, got {total_vault}"
+
+    # 3. 48/48 Wikidata multilingual label bundles
+    ml_path = REPO_ROOT / "frontend" / "src" / "data" / "multilingual_labels.json"
+    assert ml_path.exists(), "missing multilingual_labels.json"
+    ml = json.loads(ml_path.read_text(encoding="utf-8"))
+    assert len(ml) == 48, f"Expected 48 multilingual bundles, got {len(ml)}"
+    for c in countries:
+        entry = ml.get(c["iso2"])
+        assert isinstance(entry, dict), f"{c['iso2']}: missing multilingual bundle"
+        assert entry.get("primary_lang") and entry.get("emb_native"), f"{c['iso2']}: incomplete multilingual bundle"
+        assert entry.get("country", {}).get("en"), f"{c['iso2']}: missing country.en"
+
+
+def test_segment_1_1080p_zero_person_unique_scenes(countries: list[dict]) -> None:
+    """Segment 1 strict contract across all 240 non-flag images (48 × 5):
+      1. All 5 URLs per country (landmark, specialty, media_vault[0..2]) are 100% unique.
+      2. Every resolved image meets width >= 1920 (Full-HD 1080p+ clarity) and HTTP 200.
+      3. Zero person/politician/speech terms and zero raw img3/DSC_/date-code titles.
+    """
+    person_re = re.compile(
+        r"(?i)\b(politician|president|prime_minister|prime minister|monarch|queen|princess|prince|speaker|addressing|speech|ceremony|summit|meeting|conference|delegation|visit|inauguration|crowd|portrait|officials|ministers|soldier|guard|police|patil|manmohan|zaidi)\b"
+    )
+    party_re = re.compile(
+        r"(?i)(communist[ _]party|democratic[ _]party|republican[ _]party|labour[ _]party|labor[ _]party|socialist[ _]party|party[ _]office|headquarters[ _]of[ _].*party|campaign|rally|banner|poster|billboard)"
+    )
+    crop_re = re.compile(
+        r"(?i)\b(detail|close[-_ ]?up|roof[-_ ]detail|doorway|window|signboard|plaque|corner|(?<!great )(?<!great_)wall[-_ ]of|statue[-_ ]detail|inscription|ceiling|carving|furniture|bench|banknote|manat)\b"
+    )
+    raw_re = re.compile(r"(?i)(\bimg\d+\b|\bdsc_?\d+\b|\bpxl_\d+\b|\b\d{2}-\d{4}\b|\b\d{4}-\d{2}-\d{2}\b|\basv\d{4}-\d{2}\b|\s\d{2,4}\s+\d{1,2}$|\(\d+\)$)")
+
+    for c in countries:
+        iso = c["iso2"]
+        lm = c["images"]["landmark"]
+        sp = c["specialty"]
+        mv = c["media_vault"]
+        all_five = [
+            ("landmark", lm.get("label") or "", lm["url"], lm.get("width") or 0, lm.get("height") or 0, lm.get("http_status")),
+            ("specialty", sp["title"], sp["photo_url"], sp.get("width") or 0, sp.get("height") or 0, sp.get("http_status")),
+            *[(m["role"], m["title"], m["url"], m.get("width") or 0, m.get("height") or 0, 200) for m in mv],
+        ]
+        urls = [u for _, _, u, _, _, _ in all_five]
+        assert len(set(urls)) == 5, f"{iso}: duplicate URL among 5 scenes: {urls}"
+        for role, title, url, w, h, status in all_five:
+            assert w >= 1920 and h >= 1080, f"{iso} {role}: {w}x{h} below 1920x1080 ({url})"
+            ar = w / max(1, h)
+            assert 1.30 <= ar <= 2.35, f"{iso} {role}: aspect ratio {ar:.2f} outside [1.30, 2.35] ({w}x{h} {url})"
+            assert status == 200, f"{iso} {role}: http_status != 200"
+            assert not person_re.search(title), f"{iso} {role}: person/event term in title: {title!r}"
+            assert not party_re.search(f"{title} {url}"), f"{iso} {role}: partisan party office leaked: {title!r} {url}"
+            assert not crop_re.search(f"{title} {url}"), f"{iso} {role}: close-up/crop leaked: {title!r} {url}"
+            assert not raw_re.search(title), f"{iso} {role}: raw filename/date/trailing digits in title: {title!r}"
+
+
+def test_segment_2_70_locales_and_zero_english_leaks(countries: list[dict]) -> None:
+    """70-Language Per-Country Manifest + Zero-Leak strict contract:
+      - All 70 unique official Asian national, co-official & constitutional regional locale JSON bundles exist.
+      - Every locale covers all 48 sovereign nations with zero 'operates as a Independent' grammar leak.
+      - Scans ALL 69 non-English bundles asserting 0 occurrences of raw English
+        'Constitution of ', ', Article ', 'Basic Law', 'Royal Decree', 'EST.', 'Continue the Atlas', or 'All 48 Sovereign States'.
+      - Verifies Indonesia's Borobudur specialty uses the person-free 1920x1371 Stupas photo.
+    """
+    expected_70 = [
+        "en", "hi", "te", "ta", "bn", "ur", "ne", "si", "dv", "dz", "ps",
+        "mr", "gu", "kn", "ml", "or", "pa", "as", "mai", "sat", "ks", "sd",
+        "kok", "doi", "mni", "brx", "sa", "bho", "bal",
+        "ar", "fa", "he", "tr", "hy", "az", "ka", "el", "ckb", "ku", "fr", "ab",
+        "zh", "ja", "ko", "mn", "yue", "bo", "ug",
+        "id", "ms", "vi", "th", "my", "km", "lo", "tl", "pt", "tet", "ceb", "ilo", "jv", "su", "shn",
+        "ru", "kk", "uz", "ky", "tg", "tk", "kaa",
+    ]
+    assert len(set(expected_70)) == 70
+    loc_dir = REPO_ROOT / "frontend" / "src" / "i18n" / "locales"
+    assert loc_dir.exists(), "missing frontend/src/i18n/locales directory"
+    by_iso = {c["iso2"]: c for c in countries}
+
+    # Verify person-free Borobudur replacement on ID
+    id_sp = by_iso["ID"]["specialty"]
+    assert "Pradaksina" not in id_sp["photo_url"], "Old Borobudur photo with tourists still present!"
+    assert "Stupas-of-Borobudur-04" in id_sp["photo_url"], "Missing new person-free Borobudur stupas photo!"
+    assert id_sp["width"] == 1920 and id_sp["height"] == 1371
+
+    # Base dataset grammar typo fixed across all 26 Independent Commission entries
+    for c in countries:
+        blob = json.dumps(c.get("emb_dossier") or {}, ensure_ascii=False)
+        assert "operates as a Independent" not in blob, f"{c['iso2']}: grammar typo 'operates as a Independent'"
+
+    leak_re = re.compile(r"Constitution of |, Article |Basic Law|Royal Decree|EST\.|Continue the Atlas|All 48 Sovereign States")
+
+    for code in expected_70:
+        p = loc_dir / f"{code}.json"
+        assert p.exists(), f"missing locale bundle {code}.json"
+        data = json.loads(p.read_text(encoding="utf-8"))
+        assert data.get("locale") == code
+        ui = data.get("ui") or {}
+        assert ui.get("source_reference") and ui.get("official_portal_btn") and ui.get("models_short")
+        assert ui.get("continue_atlas") and ui.get("footer_tagline") and ui.get("est")
+        c_map = data.get("countries") or {}
+        assert len(c_map) == 48, f"{code}: expected 48 countries, got {len(c_map)}"
+
+        # Zero English legal or section leaks in ALL 69 non-English locales
+        # (In French 'fr', "Article" is the exact native French legal word.)
+        if code != "en":
+            fr_safe_re = re.compile(r"Constitution of |Basic Law|Royal Decree|EST\.|Continue the Atlas|All 48 Sovereign States")
+            active_re = fr_safe_re if code == "fr" else leak_re
+            for ukey in ("est", "continue_atlas", "all_48_states", "footer_tagline", "dir_title", "gallery_title"):
+                val = str(ui.get(ukey, ""))
+                assert not active_re.search(val), f"{code}.ui.{ukey}: English leak in {val!r}"
+            for iso, entry in c_map.items():
+                for ckey in ("legal_citation", "legal_summary", "leadership_and_tenure"):
+                    val = str(entry.get(ckey, ""))
+                    assert not active_re.search(val), f"{code}.{iso}.{ckey}: English leak in {val!r}"
+                    assert "operates as a Independent" not in val, f"{code}.{iso}: grammar typo leaked"
+
+        # Verify exact statutory numbers & years remain 100% intact across spot-check nations
+        in_d = c_map["IN"]
+        assert "324" in in_d["legal_citation"], f"{code}: IN missing Article 324"
+        assert "1950" in json.dumps(in_d["timeline"], ensure_ascii=False), f"{code}: IN missing 1950"
+        assert "2023" in json.dumps(in_d["timeline"], ensure_ascii=False), f"{code}: IN missing 2023"
+        assert "18" in json.dumps(in_d["frames"], ensure_ascii=False), f"{code}: IN missing voting age 18"
+
+        bt_d = c_map["BT"]
+        assert "24" in bt_d["legal_citation"], f"{code}: BT missing Article 24"
+
+        jp_d = c_map["JP"]
+        assert "1952" in json.dumps(jp_d["timeline"], ensure_ascii=False) or "465" in jp_d["chamber_sub"], f"{code}: JP missing verified figure"
+
+        sa_d = c_map["SA"]
+        assert "151" in sa_d["chamber_sub"] or "1992" in json.dumps(sa_d["timeline"], ensure_ascii=False), f"{code}: SA missing verified figure"
+
+        kz_d = c_map["KZ"]
+        assert "145" in kz_d["chamber_sub"], f"{code}: KZ missing 145-seat Kurultai figure"
+        assert "2026" in json.dumps(kz_d["timeline"], ensure_ascii=False), f"{code}: KZ missing 2026 milestone"
+
+        cn_d = c_map["CN"]
+        assert "2,977" in cn_d["chamber_sub"], f"{code}: CN missing 2,977 elected/active figure"
+
+    # Spot-check authentic scripts for newly added regional/official languages
+    hi_in = json.loads((loc_dir / "hi.json").read_text(encoding="utf-8"))["countries"]["IN"]
+    sat_in = json.loads((loc_dir / "sat.json").read_text(encoding="utf-8"))["countries"]["IN"]
+    mni_in = json.loads((loc_dir / "mni.json").read_text(encoding="utf-8"))["countries"]["IN"]
+    ckb_iq = json.loads((loc_dir / "ckb.json").read_text(encoding="utf-8"))["countries"]["IQ"]
+    mn_bt = json.loads((loc_dir / "mn.json").read_text(encoding="utf-8"))["countries"]["BT"]
+    dz_bt = json.loads((loc_dir / "dz.json").read_text(encoding="utf-8"))["countries"]["BT"]
+    ps_af = json.loads((loc_dir / "ps.json").read_text(encoding="utf-8"))["countries"]["AF"]
+    assert "भारत निर्वाचन आयोग" in hi_in["emb_name"]
+    assert "ᱥᱚᱢᱵᱤᱫᱷᱟᱱ" in sat_in["legal_citation"]
+    assert "ꯁꯪꯕꯤꯙꯥꯟ" in mni_in["legal_citation"]
+    assert "دەستوور" in ckb_iq["legal_citation"]
+    assert "Үндсэн хууль" in mn_bt["legal_citation"]
+    assert "རྩ་ཁྲིམས" in dz_bt["legal_citation"]
+    assert "اساسي قانون" in ps_af["legal_citation"]
+    assert by_iso["CN"]["legislature"]["active_current_seats"] == 2977
+    assert by_iso["CN"]["legislature"]["elected_seats"] == 3000
+

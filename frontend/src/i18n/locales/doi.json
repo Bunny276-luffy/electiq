@@ -1,0 +1,2860 @@
+{
+  "locale": "doi",
+  "ui": {
+    "nav_atlas": "एटलस",
+    "nav_knowledge": "सिक्खो ते क्विज",
+    "nav_search": "तुप्पो",
+    "nav_countries": "देश",
+    "hero_kicker": "ELECTIQ // SOVEREIGN 48",
+    "hero_sub": "एशिया दे 48 देश। इक नागरिक एटलस।",
+    "hero_enter": "प्रदर्शनी दिक्खो",
+    "hero_vector": "2D नक्शा",
+    "globe_label": "3D ग्लोब",
+    "globe_pause": "रोको",
+    "globe_rotate": "घुमाओ",
+    "legend_all": "सारे",
+    "scroll_explore": "थल्ले जाओ",
+    "replay_intro": "फेर दिक्खो",
+    "view_civic": "संसद भवन →",
+    "native_toggle_label": "अधिकारिक मूल लिपि",
+    "locale_toggle_label": "भाशा",
+    "act02_eyebrow": "अध्याय 02 · कनूनी दस्तावेज ते चुनाव आयोग",
+    "act03_eyebrow": "अध्याय 03 · क्षेत्र ते विधान सभा",
+    "act04_eyebrow": "अध्याय 04 · नागरिक मतदान अधिकार",
+    "act04_title": "वोटर सूची शा प्रमाणित सीट तगर",
+    "act04_title_consult": "वोटर सूची शा प्रमाणित सीट तगर",
+    "tab_charter": "01 · संवैधानिक आधार",
+    "tab_powers": "02 · आयोग शक्तियां ते सूची",
+    "tab_timeline": "03 · ऐतिहासिक पड़ाव",
+    "field_legal_citation": "मुख्य कनूनी दस्तावेज",
+    "field_elections_conducted": "होने आले चुनाव",
+    "field_voter_registry": "वोटर पंजीकरण",
+    "field_leadership": "नेतृत्व ते नियुक्ति",
+    "field_dispute": "विवाद निपटारा",
+    "field_admin_territory": "प्रशासनिक बंड",
+    "field_simple_majority": "साधारण बहुमत (50%+1)",
+    "field_two_thirds": "दो-तिहाई",
+    "field_full_chamber": "पूरा सदन",
+    "source_reference": "स्रोत संदर्भ",
+    "official_portal_btn": "अधिकारिक पोर्टल",
+    "world_heritage": "विरासती थाहर",
+    "official_authority": "अधिकारिक संस्था",
+    "archival_plates_title": "संग्रहित चित्र",
+    "archival_plates_sub": "संग्रहित चित्र",
+    "close_lightbox": "बंद करो",
+    "role_civic_seat": "अधिकारिक संस्था",
+    "role_judicial_or_chamber": "निचला सदन",
+    "role_cultural_monument": "विरासती थाहर",
+    "lower_chamber": "निचला सदन",
+    "upper_chamber": "उच्च सदन",
+    "est": "स्थापना",
+    "age_label": "Age",
+    "open_btn": "Open",
+    "enter_btn": "Enter",
+    "non_electoral_badge": "सलाहकार / नगर ढांचा",
+    "non_electoral_note": "सलाहकार / नगर ढांचा",
+    "models": {
+      "Independent Commission": "स्वतंत्र आयोग",
+      "Governmental / Ministry": "सरकारी / मंत्रालय",
+      "Mixed Supervisory": "मिश्रित देखरेख",
+      "Consultative / Municipal Framework": "सलाहकार / नगर ढांचा"
+    },
+    "models_short": {
+      "Independent Commission": "स्वतंत्र आयोग",
+      "Governmental / Ministry": "सरकारी",
+      "Mixed Supervisory": "मिश्रित देखरेख",
+      "Consultative / Municipal Framework": "सलाहकार"
+    },
+    "across_5_subregions": "देश (48)",
+    "continue_atlas": "एटलस →",
+    "all_48_states": "सारे 48 देश",
+    "footer_tagline": "एटलस",
+    "footer_about": "एशिया दे 48 देश। इक नागरिक एटलस।",
+    "footer_verify": "अधिकारिक संस्था",
+    "footer_nav_atlas": "Atlas Entrance (48 Nations)",
+    "footer_nav_knowledge": "सिक्खो ते क्विज (48)",
+    "gallery_eyebrow": "Plate III · Civic Architecture & Heritage",
+    "gallery_title": "देश (48)",
+    "gallery_sub": "Swipe or scrub across every sovereign Asian state's verified parliament or heritage landmark.",
+    "gallery_cluster_cta": "Explore 48-Flag Cluster",
+    "map_eyebrow": "Explore the Map",
+    "map_title": "2D नक्शा (48)",
+    "map_sub": "Hover or tap any country (or small-state pin below) to see who runs elections and open its visual story.",
+    "map_small_states": "Small States:",
+    "dir_eyebrow": "Complete Collection",
+    "dir_title": "सारे 48 देश",
+    "dir_all_models": "All Models",
+    "dir_search_ph": "Search country, EMB, capital...",
+    "dir_empty": "No sovereign Asian state matches your current filters.",
+    "dir_reset": "Reset filters",
+    "heritage_prefix": "विरासती थाहर",
+    "ribbon_aria": "Dual continuous strips of all 48 Asian flags and cultural heritage monuments",
+    "search_ph": "तुप्पो (48)…",
+    "search_empty": "No country matches",
+    "search_quiz_cta": "48-Flag Cluster & Quiz",
+    "knowledge_kicker": "सिक्खो ते क्विज · 48",
+    "knowledge_title": "सिक्खो ते क्विज",
+    "knowledge_sub": "एशिया दे 48 देश। इक नागरिक एटलस।",
+    "tab_cluster": "48 Countries",
+    "tab_quiz": "Quick Quiz",
+    "tab_handbook": "Ask & Search",
+    "sr_South Asia": "देश I",
+    "sr_East Asia": "देश II",
+    "sr_Southeast Asia": "देश III",
+    "sr_Central Asia": "देश IV",
+    "sr_West Asia": "देश V",
+    "verified_label": "2026-12",
+    "sources_heading": "स्रोत संदर्भ"
+  },
+  "countries": {
+    "AE": {
+      "name": "United Arab Emirates",
+      "capital": "Abu Dhabi",
+      "emb_name": "United Arab Emirates — सलाहकार / नगर ढांचा",
+      "emb_native": "اللجنة الوطنية للانتخابات",
+      "chamber_name": "Majlis Watani Itihadi (Federal National Council)",
+      "legal_citation": "संविधान (United Arab Emirates), अनुच्छेद 68–92",
+      "legal_summary": "United Arab Emirates — सलाहकार / नगर ढांचा, Abu Dhabi च स्थित सलाहकार / नगर ढांचा ऐ। कनूनी आधार: संविधान (United Arab Emirates), अनुच्छेद 68–92।",
+      "elections_conducted": "Majlis Watani Itihadi (Federal National Council) (Unicameral, Single Non-Transferable Vote (SNTV)) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब 25 उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "संविधान (United Arab Emirates), अनुच्छेद 68–92 · Abu Dhabi",
+      "dispute_adjudication": "चुनाव विवाद United Arab Emirates दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "सलाहकार / नगर ढांचा",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "United Arab Emirates — सलाहकार / नगर ढांचा (Abu Dhabi)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कनूनी दस्तावेज",
+          "detail": "संविधान (United Arab Emirates), अनुच्छेद 68–92"
+        },
+        {
+          "year": "2023",
+          "title": "होने आले चुनाव",
+          "detail": "2023-10-07"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2019-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "सलाहकार / नगर ढांचा",
+          "body": "राष्ट्रीय कनून मुजब 25 उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "नेतृत्व ते नियुक्ति",
+          "title": "संविधान (United Arab Emirates), अनुच्छेद 68–92",
+          "body": "Abu Dhabi"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Unicameral",
+          "body": "7 Emirates"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "United Arab Emirates — सलाहकार / नगर ढांचा",
+          "body": "Abu Dhabi (2019-11-01)"
+        }
+      ]
+    },
+    "AF": {
+      "name": "Afghanistan",
+      "capital": "Kabul",
+      "emb_name": "Afghanistan — सलाहकार / नगर ढांचा",
+      "emb_native": "د افغانستان د ټاکنو خپلواک کمیسیون",
+      "chamber_name": "Wolesi Jirga (House of the People)",
+      "legal_citation": "2004 संविधान (निलंबित (2021))",
+      "legal_summary": "Afghanistan — सलाहकार / नगर ढांचा, Kabul च स्थित सलाहकार / नगर ढांचा ऐ। कनूनी आधार: 2004 संविधान (निलंबित (2021))।",
+      "elections_conducted": "Wolesi Jirga (House of the People) (Bicameral, Not applicable) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब N/A उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "2004 संविधान (निलंबित (2021)) · Kabul",
+      "dispute_adjudication": "चुनाव विवाद Afghanistan दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "सलाहकार / नगर ढांचा",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "Afghanistan — सलाहकार / नगर ढांचा (Kabul)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कनूनी दस्तावेज",
+          "detail": "2004 संविधान (निलंबित (2021))"
+        },
+        {
+          "year": "2018",
+          "title": "होने आले चुनाव",
+          "detail": "2018-10-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "सलाहकार / नगर ढांचा",
+          "body": "राष्ट्रीय कनून मुजब N/A उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "नेतृत्व ते नियुक्ति",
+          "title": "2004 संविधान (निलंबित (2021))",
+          "body": "Kabul"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Bicameral",
+          "body": "34 Provinces"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "Afghanistan — सलाहकार / नगर ढांचा",
+          "body": "Kabul (2018-10-01)"
+        }
+      ]
+    },
+    "AM": {
+      "name": "Armenia",
+      "capital": "Yerevan",
+      "emb_name": "Armenia — स्वतंत्र आयोग",
+      "emb_native": "Հայաստանի Հանրապետության կենտրոնական ընտրական հանձնաժողով",
+      "chamber_name": "Azgayin Zhoghov (National Assembly)",
+      "legal_citation": "संविधान (Armenia) (2015), अनुच्छेद 194",
+      "legal_summary": "Armenia — स्वतंत्र आयोग, Yerevan च स्थित स्वतंत्र आयोग ऐ। कनूनी आधार: संविधान (Armenia) (2015), अनुच्छेद 194।",
+      "elections_conducted": "Azgayin Zhoghov (National Assembly) (Unicameral, List Proportional Representation) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "संविधान (Armenia) (2015), अनुच्छेद 194 · Yerevan",
+      "dispute_adjudication": "चुनाव विवाद Armenia दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "105 · West Asia",
+      "timeline": [
+        {
+          "year": "1995",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "Armenia — स्वतंत्र आयोग (Yerevan)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कनूनी दस्तावेज",
+          "detail": "संविधान (Armenia) (2015), अनुच्छेद 194"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "18",
+          "body": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "होने आले चुनाव",
+          "title": "List Proportional Representation",
+          "body": "Azgayin Zhoghov (National Assembly) (Unicameral, List Proportional Representation) चुनाव करवांदा ऐ।"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Unicameral",
+          "body": "11 (10 Marzer & Yerevan Capital)"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "Armenia — स्वतंत्र आयोग",
+          "body": "Yerevan (2026-06-07)"
+        }
+      ]
+    },
+    "AZ": {
+      "name": "Azerbaijan",
+      "capital": "Baku",
+      "emb_name": "Azerbaijan — स्वतंत्र आयोग",
+      "emb_native": "Azərbaycan Respublikasının Mərkəzi Seçki Komissiyası",
+      "chamber_name": "Milli Majlis (National Assembly)",
+      "legal_citation": "संविधान (Azerbaijan)",
+      "legal_summary": "Azerbaijan — स्वतंत्र आयोग, Baku च स्थित स्वतंत्र आयोग ऐ। कनूनी आधार: संविधान (Azerbaijan)।",
+      "elections_conducted": "Milli Majlis (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "संविधान (Azerbaijan) · Baku",
+      "dispute_adjudication": "चुनाव विवाद Azerbaijan दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "125 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "Azerbaijan — स्वतंत्र आयोग (Baku)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कनूनी दस्तावेज",
+          "detail": "संविधान (Azerbaijan)"
+        },
+        {
+          "year": "2024",
+          "title": "होने आले चुनाव",
+          "detail": "2024-09-01"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "18",
+          "body": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "होने आले चुनाव",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Milli Majlis (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) चुनाव करवांदा ऐ।"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Unicameral",
+          "body": "66 Districts, 12 Cities & 1 Autonomous Republic (Nakhchivan)"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "Azerbaijan — स्वतंत्र आयोग",
+          "body": "Baku (2005-01-01)"
+        }
+      ]
+    },
+    "BD": {
+      "name": "Bangladesh",
+      "capital": "Dhaka",
+      "emb_name": "Bangladesh — स्वतंत्र आयोग",
+      "emb_native": "বাংলাদেশ নির্বাচন কমিশন",
+      "chamber_name": "Jatiya Sangsad (Parliament)",
+      "legal_citation": "संविधान (Bangladesh), अनुच्छेद 118–126",
+      "legal_summary": "Bangladesh — स्वतंत्र आयोग, Dhaka च स्थित स्वतंत्र आयोग ऐ। कनूनी आधार: संविधान (Bangladesh), अनुच्छेद 118–126।",
+      "elections_conducted": "Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP)) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "संविधान (Bangladesh), अनुच्छेद 118–126 · Dhaka",
+      "dispute_adjudication": "चुनाव विवाद Bangladesh दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "350 · South Asia",
+      "timeline": [
+        {
+          "year": "1972",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "Bangladesh — स्वतंत्र आयोग (Dhaka)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कनूनी दस्तावेज",
+          "detail": "संविधान (Bangladesh), अनुच्छेद 118–126"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "18",
+          "body": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "होने आले चुनाव",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP)) चुनाव करवांदा ऐ।"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Unicameral",
+          "body": "8 Divisions (64 Districts)"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "Bangladesh — स्वतंत्र आयोग",
+          "body": "Dhaka (2026-02-12)"
+        }
+      ]
+    },
+    "BH": {
+      "name": "Bahrain",
+      "capital": "Manama",
+      "emb_name": "Bahrain — सरकारी / मंत्रालय",
+      "emb_native": "اللجنة العليا للإشراف على سلامة الانتخاب",
+      "chamber_name": "Majlis Al-Nuwab (Council of Representatives)",
+      "legal_citation": "2002 संविधान (Bahrain)",
+      "legal_summary": "Bahrain — सरकारी / मंत्रालय, Manama च स्थित सरकारी / मंत्रालय ऐ। कनूनी आधार: 2002 संविधान (Bahrain)।",
+      "elections_conducted": "Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब 20 उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "2002 संविधान (Bahrain) · Manama",
+      "dispute_adjudication": "चुनाव विवाद Bahrain दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "40 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "Bahrain — सरकारी / मंत्रालय (Manama)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कनूनी दस्तावेज",
+          "detail": "2002 संविधान (Bahrain)"
+        },
+        {
+          "year": "2022",
+          "title": "होने आले चुनाव",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2022-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "20",
+          "body": "राष्ट्रीय कनून मुजब 20 उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "होने आले चुनाव",
+          "title": "Two-Round Majority",
+          "body": "Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority) चुनाव करवांदा ऐ।"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Bicameral",
+          "body": "4 Governorates"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "Bahrain — सरकारी / मंत्रालय",
+          "body": "Manama (2022-11-01)"
+        }
+      ]
+    },
+    "BN": {
+      "name": "Brunei",
+      "capital": "Bandar Seri Begawan",
+      "emb_name": "Brunei — सलाहकार / नगर ढांचा",
+      "emb_native": "Majlis Mesyuarat Negeri",
+      "chamber_name": "Majlis Mesyuarat Negara (Legislative Council)",
+      "legal_citation": "1959 संविधान (निलंबित (1962))",
+      "legal_summary": "Brunei — सलाहकार / नगर ढांचा, Bandar Seri Begawan च स्थित सलाहकार / नगर ढांचा ऐ। कनूनी आधार: 1959 संविधान (निलंबित (1962))।",
+      "elections_conducted": "Majlis Mesyuarat Negara (Legislative Council) (Unicameral, Consultative (Appointed Council)) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब N/A उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "1959 संविधान (निलंबित (1962)) · Bandar Seri Begawan",
+      "dispute_adjudication": "चुनाव विवाद Brunei दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "सलाहकार / नगर ढांचा",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "मुख्य कनूनी दस्तावेज",
+          "detail": "1959 संविधान (निलंबित (1962))"
+        },
+        {
+          "year": "2023",
+          "title": "होने आले चुनाव",
+          "detail": "2023-01-20"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2023-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "सलाहकार / नगर ढांचा",
+          "body": "राष्ट्रीय कनून मुजब N/A उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "नेतृत्व ते नियुक्ति",
+          "title": "1959 संविधान (निलंबित (1962))",
+          "body": "Bandar Seri Begawan"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Unicameral",
+          "body": "4 Districts (Daerah)"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "Brunei — सलाहकार / नगर ढांचा",
+          "body": "Bandar Seri Begawan (2023-05-01)"
+        }
+      ]
+    },
+    "BT": {
+      "name": "Bhutan",
+      "capital": "Thimphu",
+      "emb_name": "Bhutan — स्वतंत्र आयोग",
+      "emb_native": "རྒྱལ་ཡོངས་འོས་བསྡུའི་ལྷན་ཚོགས།",
+      "chamber_name": "Tshogdu (National Assembly)",
+      "legal_citation": "संविधान (राज्य Bhutan), अनुच्छेद 24",
+      "legal_summary": "Bhutan — स्वतंत्र आयोग, Thimphu च स्थित स्वतंत्र आयोग ऐ। कनूनी आधार: संविधान (राज्य Bhutan), अनुच्छेद 24।",
+      "elections_conducted": "Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP)) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "संविधान (राज्य Bhutan), अनुच्छेद 24 · Thimphu",
+      "dispute_adjudication": "चुनाव विवाद Bhutan दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "47 · South Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "Bhutan — स्वतंत्र आयोग (Thimphu)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कनूनी दस्तावेज",
+          "detail": "संविधान (राज्य Bhutan), अनुच्छेद 24"
+        },
+        {
+          "year": "2024",
+          "title": "होने आले चुनाव",
+          "detail": "2024-01-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "18",
+          "body": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "होने आले चुनाव",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP)) चुनाव करवांदा ऐ।"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Bicameral",
+          "body": "20 Dzongkhags (Districts)"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "Bhutan — स्वतंत्र आयोग",
+          "body": "Thimphu (2018-10-01)"
+        }
+      ]
+    },
+    "CN": {
+      "name": "China",
+      "capital": "Beijing",
+      "emb_name": "China — सरकारी / मंत्रालय",
+      "emb_native": "全国人民代表大会常务委员会",
+      "chamber_name": "Quanguo Renmin Daibiao Dahui (National People's Congress)",
+      "legal_citation": "संविधान (जनवादी गणराज्य China) (1982)",
+      "legal_summary": "China — सरकारी / मंत्रालय, Beijing च स्थित सरकारी / मंत्रालय ऐ। कनूनी आधार: संविधान (जनवादी गणराज्य China) (1982)।",
+      "elections_conducted": "Quanguo Renmin Daibiao Dahui (National People's Congress) (Unicameral, Indirect Tiered Congress) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "संविधान (जनवादी गणराज्य China) (1982) · Beijing",
+      "dispute_adjudication": "चुनाव विवाद China दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "2,977 · East Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "China — सरकारी / मंत्रालय (Beijing)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कनूनी दस्तावेज",
+          "detail": "संविधान (जनवादी गणराज्य China) (1982)"
+        },
+        {
+          "year": "2023",
+          "title": "होने आले चुनाव",
+          "detail": "2023-03-05"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "18",
+          "body": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "होने आले चुनाव",
+          "title": "Indirect Tiered Congress",
+          "body": "Quanguo Renmin Daibiao Dahui (National People's Congress) (Unicameral, Indirect Tiered Congress) चुनाव करवांदा ऐ।"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Unicameral",
+          "body": "34 (23 Provinces, 5 Autonomous Regions, 4 Municipalities & 2 SARs)"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "China — सरकारी / मंत्रालय",
+          "body": "Beijing (2020-01-01)"
+        }
+      ]
+    },
+    "CY": {
+      "name": "Cyprus",
+      "capital": "Nicosia",
+      "emb_name": "Cyprus — सरकारी / मंत्रालय",
+      "emb_native": "Κεντρική Υπηρεσία Εκλογών",
+      "chamber_name": "Vouli Antiprosopon (House of Representatives)",
+      "legal_citation": "संविधान (गणराज्य Cyprus) (1960), अनुच्छेद 62",
+      "legal_summary": "Cyprus — सरकारी / मंत्रालय, Nicosia च स्थित सरकारी / मंत्रालय ऐ। कनूनी आधार: संविधान (गणराज्य Cyprus) (1960), अनुच्छेद 62।",
+      "elections_conducted": "Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "संविधान (गणराज्य Cyprus) (1960), अनुच्छेद 62 · Nicosia",
+      "dispute_adjudication": "चुनाव विवाद Cyprus दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "56 · West Asia",
+      "timeline": [
+        {
+          "year": "1960",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "Cyprus — सरकारी / मंत्रालय (Nicosia)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कनूनी दस्तावेज",
+          "detail": "संविधान (गणराज्य Cyprus) (1960), अनुच्छेद 62"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "18",
+          "body": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "होने आले चुनाव",
+          "title": "List Proportional Representation",
+          "body": "Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation) चुनाव करवांदा ऐ।"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "Cyprus — सरकारी / मंत्रालय",
+          "body": "Nicosia (2021-06-01)"
+        }
+      ]
+    },
+    "GE": {
+      "name": "Georgia",
+      "capital": "Tbilisi",
+      "emb_name": "Georgia — स्वतंत्र आयोग",
+      "emb_native": "საქართველოს ცენტრალური საარჩევნო კომისია",
+      "chamber_name": "Sakartvelos Parlamenti (Parliament)",
+      "legal_citation": "संविधान (Georgia)",
+      "legal_summary": "Georgia — स्वतंत्र आयोग, Tbilisi च स्थित स्वतंत्र आयोग ऐ। कनूनी आधार: संविधान (Georgia)।",
+      "elections_conducted": "Sakartvelos Parlamenti (Parliament) (Unicameral, List Proportional Representation) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "संविधान (Georgia) · Tbilisi",
+      "dispute_adjudication": "चुनाव विवाद Georgia दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "150 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "Georgia — स्वतंत्र आयोग (Tbilisi)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कनूनी दस्तावेज",
+          "detail": "संविधान (Georgia)"
+        },
+        {
+          "year": "2024",
+          "title": "होने आले चुनाव",
+          "detail": "2024-10-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "18",
+          "body": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "होने आले चुनाव",
+          "title": "List Proportional Representation",
+          "body": "Sakartvelos Parlamenti (Parliament) (Unicameral, List Proportional Representation) चुनाव करवांदा ऐ।"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Unicameral",
+          "body": "12 (9 Regions, 2 Autonomous Republics & Tbilisi Capital)"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "Georgia — स्वतंत्र आयोग",
+          "body": "Tbilisi (2005-01-01)"
+        }
+      ]
+    },
+    "ID": {
+      "name": "Indonesia",
+      "capital": "Jakarta",
+      "emb_name": "Indonesia — स्वतंत्र आयोग",
+      "emb_native": "Komisi Pemilihan Umum Republik Indonesia",
+      "chamber_name": "Dewan Perwakilan Rakyat (House of Representatives)",
+      "legal_citation": "1945 संविधान (अनुच्छेद 22E)",
+      "legal_summary": "Indonesia — स्वतंत्र आयोग, Jakarta च स्थित स्वतंत्र आयोग ऐ। कनूनी आधार: 1945 संविधान (अनुच्छेद 22E)।",
+      "elections_conducted": "Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब 17 उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "1945 संविधान (अनुच्छेद 22E) · Jakarta",
+      "dispute_adjudication": "चुनाव विवाद Indonesia दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "580 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "Indonesia — स्वतंत्र आयोग (Jakarta)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कनूनी दस्तावेज",
+          "detail": "1945 संविधान (अनुच्छेद 22E)"
+        },
+        {
+          "year": "2024",
+          "title": "होने आले चुनाव",
+          "detail": "2024-02-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "17",
+          "body": "राष्ट्रीय कनून मुजब 17 उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "होने आले चुनाव",
+          "title": "List Proportional Representation",
+          "body": "Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation) चुनाव करवांदा ऐ।"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Unicameral",
+          "body": "38 Provinces (including Special Regions)"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "Indonesia — स्वतंत्र आयोग",
+          "body": "Jakarta (2024-02-01)"
+        }
+      ]
+    },
+    "IL": {
+      "name": "Israel",
+      "capital": "Jerusalem",
+      "emb_name": "Israel — मिश्रित देखरेख",
+      "emb_native": "ועדת הבחירות המרכזית",
+      "chamber_name": "Knesset (Parliament)",
+      "legal_citation": "मूल कनून: नेसेट (1958)",
+      "legal_summary": "Israel — मिश्रित देखरेख, Jerusalem च स्थित मिश्रित देखरेख ऐ। कनूनी आधार: मूल कनून: नेसेट (1958)।",
+      "elections_conducted": "Knesset (Parliament) (Unicameral, List Proportional Representation) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "मूल कनून: नेसेट (1958) · Jerusalem",
+      "dispute_adjudication": "चुनाव विवाद Israel दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "120 · West Asia",
+      "timeline": [
+        {
+          "year": "1949",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "Israel — मिश्रित देखरेख (Jerusalem)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कनूनी दस्तावेज",
+          "detail": "मूल कनून: नेसेट (1958)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "18",
+          "body": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "होने आले चुनाव",
+          "title": "List Proportional Representation",
+          "body": "Knesset (Parliament) (Unicameral, List Proportional Representation) चुनाव करवांदा ऐ।"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "Israel — मिश्रित देखरेख",
+          "body": "Jerusalem (2005-01-01)"
+        }
+      ]
+    },
+    "IN": {
+      "name": "India",
+      "capital": "New Delhi",
+      "emb_name": "भारत चुनाव आयोग",
+      "emb_native": "भारत निर्वाचन आयोग",
+      "chamber_name": "Lok Sabha (House of the People)",
+      "legal_citation": "संविधान (India), अनुच्छेद 324",
+      "legal_summary": "भारत चुनाव आयोग, New Delhi च स्थित स्वतंत्र आयोग ऐ। कनूनी आधार: संविधान (India), अनुच्छेद 324।",
+      "elections_conducted": "Lok Sabha (House of the People) (Bicameral, First-Past-the-Post (FPTP)) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "संविधान (India), अनुच्छेद 324 · New Delhi",
+      "dispute_adjudication": "चुनाव विवाद India दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "543 · South Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "संविधान (India), अनुच्छेद 324 · 1950"
+        },
+        {
+          "year": "1951",
+          "title": "मुख्य कनूनी दस्तावेज",
+          "detail": "भारत चुनाव आयोग · 1951"
+        },
+        {
+          "year": "2013",
+          "title": "EVM + VVPAT",
+          "detail": "EVM + VVPAT · 2013"
+        },
+        {
+          "year": "2023",
+          "title": "नेतृत्व ते नियुक्ति",
+          "detail": "भारत चुनाव आयोग · 2023"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "18",
+          "body": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "होने आले चुनाव",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Lok Sabha (House of the People) (Bicameral, First-Past-the-Post (FPTP)) चुनाव करवांदा ऐ।"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Bicameral",
+          "body": "36 (28 States & 8 Union Territories)"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "भारत चुनाव आयोग",
+          "body": "New Delhi (2022-08-01)"
+        }
+      ]
+    },
+    "IQ": {
+      "name": "Iraq",
+      "capital": "Baghdad",
+      "emb_name": "Iraq — स्वतंत्र आयोग",
+      "emb_native": "المفوضية العليا المستقلة للانتخابات",
+      "chamber_name": "Council of Representatives of Iraq",
+      "legal_citation": "2005 संविधान (Iraq), अनुच्छेद 102",
+      "legal_summary": "Iraq — स्वतंत्र आयोग, Baghdad च स्थित स्वतंत्र आयोग ऐ। कनूनी आधार: 2005 संविधान (Iraq), अनुच्छेद 102।",
+      "elections_conducted": "Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "2005 संविधान (Iraq), अनुच्छेद 102 · Baghdad",
+      "dispute_adjudication": "चुनाव विवाद Iraq दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "329 · West Asia",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "Iraq — स्वतंत्र आयोग (Baghdad)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कनूनी दस्तावेज",
+          "detail": "2005 संविधान (Iraq), अनुच्छेद 102"
+        },
+        {
+          "year": "2025",
+          "title": "होने आले चुनाव",
+          "detail": "2025-11-11"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2022-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "18",
+          "body": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "होने आले चुनाव",
+          "title": "Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)",
+          "body": "Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) चुनाव करवांदा ऐ।"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Unicameral",
+          "body": "19 Governorates (including 4 in Kurdistan Region)"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "Iraq — स्वतंत्र आयोग",
+          "body": "Baghdad (2022-01-01)"
+        }
+      ]
+    },
+    "IR": {
+      "name": "Iran",
+      "capital": "Tehran",
+      "emb_name": "Iran — मिश्रित देखरेख",
+      "emb_native": "شورای نگهبان و ستاد انتخابات کشور",
+      "chamber_name": "Majles Shoraye Eslami (Islamic Parliament of Iran)",
+      "legal_citation": "संविधान (इस्लामी गणराज्य Iran), अनुच्छेद 99",
+      "legal_summary": "Iran — मिश्रित देखरेख, Tehran च स्थित मिश्रित देखरेख ऐ। कनूनी आधार: संविधान (इस्लामी गणराज्य Iran), अनुच्छेद 99।",
+      "elections_conducted": "Majles Shoraye Eslami (Islamic Parliament of Iran) (Unicameral, Two-Round Majority) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "संविधान (इस्लामी गणराज्य Iran), अनुच्छेद 99 · Tehran",
+      "dispute_adjudication": "चुनाव विवाद Iran दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "290 · South Asia",
+      "timeline": [
+        {
+          "year": "1979",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "Iran — मिश्रित देखरेख (Tehran)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कनूनी दस्तावेज",
+          "detail": "संविधान (इस्लामी गणराज्य Iran), अनुच्छेद 99"
+        },
+        {
+          "year": "2024",
+          "title": "होने आले चुनाव",
+          "detail": "2024-05-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2022-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "18",
+          "body": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "होने आले चुनाव",
+          "title": "Two-Round Majority",
+          "body": "Majles Shoraye Eslami (Islamic Parliament of Iran) (Unicameral, Two-Round Majority) चुनाव करवांदा ऐ।"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Unicameral",
+          "body": "31 Provinces"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "Iran — मिश्रित देखरेख",
+          "body": "Tehran (2022-05-01)"
+        }
+      ]
+    },
+    "JO": {
+      "name": "Jordan",
+      "capital": "Amman",
+      "emb_name": "Jordan — स्वतंत्र आयोग",
+      "emb_native": "الهيئة المستقلة للانتخاب",
+      "chamber_name": "Majlis Al-Nuwaab (House of Representatives)",
+      "legal_citation": "संविधान (Jordan) (2011 संशोधन), अनुच्छेद 67",
+      "legal_summary": "Jordan — स्वतंत्र आयोग, Amman च स्थित स्वतंत्र आयोग ऐ। कनूनी आधार: संविधान (Jordan) (2011 संशोधन), अनुच्छेद 67।",
+      "elections_conducted": "Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "संविधान (Jordan) (2011 संशोधन), अनुच्छेद 67 · Amman",
+      "dispute_adjudication": "चुनाव विवाद Jordan दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "138 · West Asia",
+      "timeline": [
+        {
+          "year": "2012",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "Jordan — स्वतंत्र आयोग (Amman)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कनूनी दस्तावेज",
+          "detail": "संविधान (Jordan) (2011 संशोधन), अनुच्छेद 67"
+        },
+        {
+          "year": "2024",
+          "title": "होने आले चुनाव",
+          "detail": "2024-09-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2024-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "18",
+          "body": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "होने आले चुनाव",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) चुनाव करवांदा ऐ।"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Bicameral",
+          "body": "12 Governorates"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "Jordan — स्वतंत्र आयोग",
+          "body": "Amman (2024-10-01)"
+        }
+      ]
+    },
+    "JP": {
+      "name": "Japan",
+      "capital": "Tokyo",
+      "emb_name": "Japan — सरकारी / मंत्रालय",
+      "emb_native": "中央選挙管理会",
+      "chamber_name": "Shugiin (House of Representatives)",
+      "legal_citation": "संविधान (Japan) (1947), अनुच्छेद 43–47",
+      "legal_summary": "Japan — सरकारी / मंत्रालय, Tokyo च स्थित सरकारी / मंत्रालय ऐ। कनूनी आधार: संविधान (Japan) (1947), अनुच्छेद 43–47।",
+      "elections_conducted": "Shugiin (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "संविधान (Japan) (1947), अनुच्छेद 43–47 · Tokyo",
+      "dispute_adjudication": "चुनाव विवाद Japan दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "465 · East Asia",
+      "timeline": [
+        {
+          "year": "1952",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "Japan — सरकारी / मंत्रालय (Tokyo)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कनूनी दस्तावेज",
+          "detail": "संविधान (Japan) (1947), अनुच्छेद 43–47"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "18",
+          "body": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "होने आले चुनाव",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Shugiin (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) चुनाव करवांदा ऐ।"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Bicameral",
+          "body": "47 Prefectures"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "Japan — सरकारी / मंत्रालय",
+          "body": "Tokyo (2022-07-01)"
+        }
+      ]
+    },
+    "KG": {
+      "name": "Kyrgyzstan",
+      "capital": "Bishkek",
+      "emb_name": "Kyrgyzstan — स्वतंत्र आयोग",
+      "emb_native": "Кыргыз Республикасынын Борбордук шайлоо комиссиясы",
+      "chamber_name": "Jogorku Kenesh (Supreme Council)",
+      "legal_citation": "संविधान (Kyrgyzstan) (2021), अनुच्छेद 2 & 107",
+      "legal_summary": "Kyrgyzstan — स्वतंत्र आयोग, Bishkek च स्थित स्वतंत्र आयोग ऐ। कनूनी आधार: संविधान (Kyrgyzstan) (2021), अनुच्छेद 2 & 107।",
+      "elections_conducted": "Jogorku Kenesh (Supreme Council) (Unicameral, Single Non-Transferable Vote (SNTV)) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "संविधान (Kyrgyzstan) (2021), अनुच्छेद 2 & 107 · Bishkek",
+      "dispute_adjudication": "चुनाव विवाद Kyrgyzstan दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "90 · Central Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "Kyrgyzstan — स्वतंत्र आयोग (Bishkek)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कनूनी दस्तावेज",
+          "detail": "संविधान (Kyrgyzstan) (2021), अनुच्छेद 2 & 107"
+        },
+        {
+          "year": "2025",
+          "title": "होने आले चुनाव",
+          "detail": "2025-11-30"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2021-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "18",
+          "body": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "होने आले चुनाव",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Jogorku Kenesh (Supreme Council) (Unicameral, Single Non-Transferable Vote (SNTV)) चुनाव करवांदा ऐ।"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Unicameral",
+          "body": "9 (7 Regions & 2 Cities: Bishkek, Osh)"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "Kyrgyzstan — स्वतंत्र आयोग",
+          "body": "Bishkek (2021-11-01)"
+        }
+      ]
+    },
+    "KH": {
+      "name": "Cambodia",
+      "capital": "Phnom Penh",
+      "emb_name": "Cambodia — स्वतंत्र आयोग",
+      "emb_native": "គណៈកម្មាធិការជាតិរៀបចំការបោះឆ្នោត",
+      "chamber_name": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly)",
+      "legal_citation": "संविधान (Cambodia) (अनुच्छेद 150 नवां)",
+      "legal_summary": "Cambodia — स्वतंत्र आयोग, Phnom Penh च स्थित स्वतंत्र आयोग ऐ। कनूनी आधार: संविधान (Cambodia) (अनुच्छेद 150 नवां)।",
+      "elections_conducted": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "संविधान (Cambodia) (अनुच्छेद 150 नवां) · Phnom Penh",
+      "dispute_adjudication": "चुनाव विवाद Cambodia दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "125 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1997",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "Cambodia — स्वतंत्र आयोग (Phnom Penh)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कनूनी दस्तावेज",
+          "detail": "संविधान (Cambodia) (अनुच्छेद 150 नवां)"
+        },
+        {
+          "year": "2023",
+          "title": "होने आले चुनाव",
+          "detail": "2023-07-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2019-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "18",
+          "body": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "होने आले चुनाव",
+          "title": "List Proportional Representation",
+          "body": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation) चुनाव करवांदा ऐ।"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Bicameral",
+          "body": "25 (24 Provinces & Phnom Penh Municipality)"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "Cambodia — स्वतंत्र आयोग",
+          "body": "Phnom Penh (2019-12-01)"
+        }
+      ]
+    },
+    "KP": {
+      "name": "North Korea",
+      "capital": "Pyongyang",
+      "emb_name": "North Korea — सरकारी / मंत्रालय",
+      "emb_native": "조선민주주의인민공화국 중앙선거지도위원회",
+      "chamber_name": "Choe Go In Min Hoe Ui (Supreme People's Assembly)",
+      "legal_citation": "समाजवादी संविधान (North Korea)",
+      "legal_summary": "North Korea — सरकारी / मंत्रालय, Pyongyang च स्थित सरकारी / मंत्रालय ऐ। कनूनी आधार: समाजवादी संविधान (North Korea)।",
+      "elections_conducted": "Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided)) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब 17 उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "समाजवादी संविधान (North Korea) · Pyongyang",
+      "dispute_adjudication": "चुनाव विवाद North Korea दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "687 · East Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "मुख्य कनूनी दस्तावेज",
+          "detail": "समाजवादी संविधान (North Korea)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "17",
+          "body": "राष्ट्रीय कनून मुजब 17 उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "होने आले चुनाव",
+          "title": "Single-Candidate Constituency (State-Guided)",
+          "body": "Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided)) चुनाव करवांदा ऐ।"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Unicameral",
+          "body": "9 Provinces & 4 Special Cities"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "North Korea — सरकारी / मंत्रालय",
+          "body": "Pyongyang (2005-01-01)"
+        }
+      ]
+    },
+    "KR": {
+      "name": "South Korea",
+      "capital": "Seoul",
+      "emb_name": "South Korea — स्वतंत्र आयोग",
+      "emb_native": "중앙선거관리위원회",
+      "chamber_name": "Kuk Hoe (National Assembly)",
+      "legal_citation": "संविधान गणराज्य Korea, अनुच्छेद 114–116",
+      "legal_summary": "South Korea — स्वतंत्र आयोग, Seoul च स्थित स्वतंत्र आयोग ऐ। कनूनी आधार: संविधान गणराज्य Korea, अनुच्छेद 114–116।",
+      "elections_conducted": "Kuk Hoe (National Assembly) (Unicameral, Semi-Mixed-Member Proportional) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "संविधान गणराज्य Korea, अनुच्छेद 114–116 · Seoul",
+      "dispute_adjudication": "चुनाव विवाद South Korea दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "300 · East Asia",
+      "timeline": [
+        {
+          "year": "1963",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "South Korea — स्वतंत्र आयोग (Seoul)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कनूनी दस्तावेज",
+          "detail": "संविधान गणराज्य Korea, अनुच्छेद 114–116"
+        },
+        {
+          "year": "2024",
+          "title": "होने आले चुनाव",
+          "detail": "2024-04-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "18",
+          "body": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "होने आले चुनाव",
+          "title": "Semi-Mixed-Member Proportional",
+          "body": "Kuk Hoe (National Assembly) (Unicameral, Semi-Mixed-Member Proportional) चुनाव करवांदा ऐ।"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Unicameral",
+          "body": "17 (9 Provinces, 6 Metropolitan Cities, 1 Special City & 1 Self-Governing City)"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "South Korea — स्वतंत्र आयोग",
+          "body": "Seoul (2005-01-01)"
+        }
+      ]
+    },
+    "KW": {
+      "name": "Kuwait",
+      "capital": "Kuwait City",
+      "emb_name": "Kuwait — सरकारी / मंत्रालय",
+      "emb_native": "إدارة شؤون الانتخابات",
+      "chamber_name": "Majles Al-Ommah (National Assembly)",
+      "legal_citation": "1962 संविधान (Kuwait) (निलंबित (2024))",
+      "legal_summary": "Kuwait — सरकारी / मंत्रालय, Kuwait City च स्थित सरकारी / मंत्रालय ऐ। कनूनी आधार: 1962 संविधान (Kuwait) (निलंबित (2024))।",
+      "elections_conducted": "Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV)) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब 21 उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "1962 संविधान (Kuwait) (निलंबित (2024)) · Kuwait City",
+      "dispute_adjudication": "चुनाव विवाद Kuwait दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "65 · West Asia",
+      "timeline": [
+        {
+          "year": "1962",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "Kuwait — सरकारी / मंत्रालय (Kuwait City)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कनूनी दस्तावेज",
+          "detail": "1962 संविधान (Kuwait) (निलंबित (2024))"
+        },
+        {
+          "year": "2024",
+          "title": "होने आले चुनाव",
+          "detail": "2024-04-04"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "21",
+          "body": "राष्ट्रीय कनून मुजब 21 उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "होने आले चुनाव",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV)) चुनाव करवांदा ऐ।"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Unicameral",
+          "body": "6 Governorates"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "Kuwait — सरकारी / मंत्रालय",
+          "body": "Kuwait City (2024-02-01)"
+        }
+      ]
+    },
+    "KZ": {
+      "name": "Kazakhstan",
+      "capital": "Astana",
+      "emb_name": "Kazakhstan — स्वतंत्र आयोग",
+      "emb_native": "Қазақстан Республикасы Орталық сайлау комиссиясы",
+      "chamber_name": "Kurultai",
+      "legal_citation": "2026 संशोधित संविधान (Kazakhstan)",
+      "legal_summary": "Kazakhstan — स्वतंत्र आयोग, Astana च स्थित स्वतंत्र आयोग ऐ। कनूनी आधार: 2026 संशोधित संविधान (Kazakhstan)।",
+      "elections_conducted": "Kurultai (Unicameral, List Proportional Representation) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "2026 संशोधित संविधान (Kazakhstan) · Astana",
+      "dispute_adjudication": "चुनाव विवाद Kazakhstan दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "145 · Central Asia",
+      "timeline": [
+        {
+          "year": "1993",
+          "title": "होने आले चुनाव",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "1995",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "Kazakhstan — स्वतंत्र आयोग (Astana)"
+        },
+        {
+          "year": "2023",
+          "title": "होने आले चुनाव",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2026-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "18",
+          "body": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "होने आले चुनाव",
+          "title": "List Proportional Representation",
+          "body": "Kurultai (Unicameral, List Proportional Representation) चुनाव करवांदा ऐ।"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Unicameral",
+          "body": "20 (17 Regions & 3 Cities: Astana, Almaty, Shymkent)"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "Kazakhstan — स्वतंत्र आयोग",
+          "body": "Astana (2026-07-01)"
+        }
+      ]
+    },
+    "LA": {
+      "name": "Laos",
+      "capital": "Vientiane",
+      "emb_name": "Laos — सरकारी / मंत्रालय",
+      "emb_native": "ຄະນະກຳມະການເລືອກຕັ້ງລະດັບຊາດ",
+      "chamber_name": "Sapha Heng Xat (National Assembly)",
+      "legal_citation": "संविधान (Laos)",
+      "legal_summary": "Laos — सरकारी / मंत्रालय, Vientiane च स्थित सरकारी / मंत्रालय ऐ। कनूनी आधार: संविधान (Laos)।",
+      "elections_conducted": "Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "संविधान (Laos) · Vientiane",
+      "dispute_adjudication": "चुनाव विवाद Laos दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "175 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "मुख्य कनूनी दस्तावेज",
+          "detail": "संविधान (Laos)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "18",
+          "body": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "होने आले चुनाव",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) चुनाव करवांदा ऐ।"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Unicameral",
+          "body": "18 (17 Provinces & Vientiane Prefecture)"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "Laos — सरकारी / मंत्रालय",
+          "body": "Vientiane (2026-02-22)"
+        }
+      ]
+    },
+    "LB": {
+      "name": "Lebanon",
+      "capital": "Beirut",
+      "emb_name": "Lebanon — मिश्रित देखरेख",
+      "emb_native": "هيئة الإشراف على الانتخابات",
+      "chamber_name": "Majlis Al-Nuwwab (National Assembly)",
+      "legal_citation": "संविधान (Lebanon)",
+      "legal_summary": "Lebanon — मिश्रित देखरेख, Beirut च स्थित मिश्रित देखरेख ऐ। कनूनी आधार: संविधान (Lebanon)।",
+      "elections_conducted": "Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब 21 उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "संविधान (Lebanon) · Beirut",
+      "dispute_adjudication": "चुनाव विवाद Lebanon दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "128 · West Asia",
+      "timeline": [
+        {
+          "year": "2017",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "Lebanon — मिश्रित देखरेख (Beirut)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कनूनी दस्तावेज",
+          "detail": "संविधान (Lebanon)"
+        },
+        {
+          "year": "2022",
+          "title": "होने आले चुनाव",
+          "detail": "2022-05-15"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "21",
+          "body": "राष्ट्रीय कनून मुजब 21 उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "होने आले चुनाव",
+          "title": "List Proportional Representation",
+          "body": "Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation) चुनाव करवांदा ऐ।"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Unicameral",
+          "body": "9 Governorates"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "Lebanon — मिश्रित देखरेख",
+          "body": "Beirut (2020-01-01)"
+        }
+      ]
+    },
+    "LK": {
+      "name": "Sri Lanka",
+      "capital": "Sri Jayawardenepura Kotte",
+      "emb_name": "Sri Lanka — स्वतंत्र आयोग",
+      "emb_native": "මැතිවරණ කොමිෂන් සභාව",
+      "chamber_name": "Parliament",
+      "legal_citation": "संविधान (Sri Lanka), अध्याय XIV A (19th & 21st संशोधन)",
+      "legal_summary": "Sri Lanka — स्वतंत्र आयोग, Sri Jayawardenepura Kotte च स्थित स्वतंत्र आयोग ऐ। कनूनी आधार: संविधान (Sri Lanka), अध्याय XIV A (19th & 21st संशोधन)।",
+      "elections_conducted": "Parliament (Unicameral, List Proportional Representation) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "संविधान (Sri Lanka), अध्याय XIV A (19th & 21st संशोधन) · Sri Jayawardenepura Kotte",
+      "dispute_adjudication": "चुनाव विवाद Sri Lanka दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "225 · South Asia",
+      "timeline": [
+        {
+          "year": "2015",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "Sri Lanka — स्वतंत्र आयोग (Sri Jayawardenepura Kotte)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कनूनी दस्तावेज",
+          "detail": "संविधान (Sri Lanka), अध्याय XIV A (19th & 21st संशोधन)"
+        },
+        {
+          "year": "2024",
+          "title": "होने आले चुनाव",
+          "detail": "2024-11-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "18",
+          "body": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "होने आले चुनाव",
+          "title": "List Proportional Representation",
+          "body": "Parliament (Unicameral, List Proportional Representation) चुनाव करवांदा ऐ।"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Unicameral",
+          "body": "9 Provinces (25 Districts)"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "Sri Lanka — स्वतंत्र आयोग",
+          "body": "Sri Jayawardenepura Kotte (2005-01-01)"
+        }
+      ]
+    },
+    "MM": {
+      "name": "Myanmar",
+      "capital": "Naypyidaw",
+      "emb_name": "Myanmar — सरकारी / मंत्रालय",
+      "emb_native": "ပြည်ထောင်စု ရွေးကောက်ပွဲ ကော်မရှင်",
+      "chamber_name": "Pyithu Hluttaw (House of Representatives)",
+      "legal_citation": "2008 संविधान (अनुच्छेद 398–403)",
+      "legal_summary": "Myanmar — सरकारी / मंत्रालय, Naypyidaw च स्थित सरकारी / मंत्रालय ऐ। कनूनी आधार: 2008 संविधान (अनुच्छेद 398–403)।",
+      "elections_conducted": "Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "2008 संविधान (अनुच्छेद 398–403) · Naypyidaw",
+      "dispute_adjudication": "चुनाव विवाद Myanmar दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "440 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2010",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "Myanmar — सरकारी / मंत्रालय (Naypyidaw)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कनूनी दस्तावेज",
+          "detail": "2008 संविधान (अनुच्छेद 398–403)"
+        },
+        {
+          "year": "2020",
+          "title": "होने आले चुनाव",
+          "detail": "2020-11-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2022-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "18",
+          "body": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "होने आले चुनाव",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) चुनाव करवांदा ऐ।"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Bicameral",
+          "body": "15 (7 Regions, 7 States & Naypyidaw Union Territory)"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "Myanmar — सरकारी / मंत्रालय",
+          "body": "Naypyidaw (2022-03-01)"
+        }
+      ]
+    },
+    "MN": {
+      "name": "Mongolia",
+      "capital": "Ulaanbaatar",
+      "emb_name": "Mongolia — स्वतंत्र आयोग",
+      "emb_native": "Монгол Улсын Сонгуулийн Ерөнхий Хороо",
+      "chamber_name": "Ulsiin Ih Hural (State Great Hural)",
+      "legal_citation": "संविधान (Mongolia) (1992)",
+      "legal_summary": "Mongolia — स्वतंत्र आयोग, Ulaanbaatar च स्थित स्वतंत्र आयोग ऐ। कनूनी आधार: संविधान (Mongolia) (1992)।",
+      "elections_conducted": "Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "संविधान (Mongolia) (1992) · Ulaanbaatar",
+      "dispute_adjudication": "चुनाव विवाद Mongolia दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "126 · East Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "Mongolia — स्वतंत्र आयोग (Ulaanbaatar)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कनूनी दस्तावेज",
+          "detail": "संविधान (Mongolia) (1992)"
+        },
+        {
+          "year": "2024",
+          "title": "होने आले चुनाव",
+          "detail": "2024-06-28"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2024-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "18",
+          "body": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "होने आले चुनाव",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot) चुनाव करवांदा ऐ।"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Unicameral",
+          "body": "22 (21 Aimags & Ulaanbaatar Capital City)"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "Mongolia — स्वतंत्र आयोग",
+          "body": "Ulaanbaatar (2024-06-01)"
+        }
+      ]
+    },
+    "MV": {
+      "name": "Maldives",
+      "capital": "Malé",
+      "emb_name": "Maldives — स्वतंत्र आयोग",
+      "emb_native": "އިލެކްޝަންސް ކޮމިޝަން",
+      "chamber_name": "Majlis (People's Majlis)",
+      "legal_citation": "संविधान (गणराज्य Maldives) (2008), अनुच्छेद 167–178",
+      "legal_summary": "Maldives — स्वतंत्र आयोग, Malé च स्थित स्वतंत्र आयोग ऐ। कनूनी आधार: संविधान (गणराज्य Maldives) (2008), अनुच्छेद 167–178।",
+      "elections_conducted": "Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "संविधान (गणराज्य Maldives) (2008), अनुच्छेद 167–178 · Malé",
+      "dispute_adjudication": "चुनाव विवाद Maldives दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "93 · South Asia",
+      "timeline": [
+        {
+          "year": "2008",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "Maldives — स्वतंत्र आयोग (Malé)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कनूनी दस्तावेज",
+          "detail": "संविधान (गणराज्य Maldives) (2008), अनुच्छेद 167–178"
+        },
+        {
+          "year": "2024",
+          "title": "होने आले चुनाव",
+          "detail": "2024-04-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "18",
+          "body": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "होने आले चुनाव",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)) चुनाव करवांदा ऐ।"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Unicameral",
+          "body": "20 Atolls & 5 Cities"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "Maldives — स्वतंत्र आयोग",
+          "body": "Malé (2024-04-01)"
+        }
+      ]
+    },
+    "MY": {
+      "name": "Malaysia",
+      "capital": "Kuala Lumpur",
+      "emb_name": "Malaysia — स्वतंत्र आयोग",
+      "emb_native": "Suruhanjaya Pilihan Raya Malaysia",
+      "chamber_name": "Dewan Rakyat (House of Representatives)",
+      "legal_citation": "संघीय संविधान (Malaysia), अनुच्छेद 113–120",
+      "legal_summary": "Malaysia — स्वतंत्र आयोग, Kuala Lumpur च स्थित स्वतंत्र आयोग ऐ। कनूनी आधार: संघीय संविधान (Malaysia), अनुच्छेद 113–120।",
+      "elections_conducted": "Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "संघीय संविधान (Malaysia), अनुच्छेद 113–120 · Kuala Lumpur",
+      "dispute_adjudication": "चुनाव विवाद Malaysia दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "223 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1957",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "Malaysia — स्वतंत्र आयोग (Kuala Lumpur)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कनूनी दस्तावेज",
+          "detail": "संघीय संविधान (Malaysia), अनुच्छेद 113–120"
+        },
+        {
+          "year": "2022",
+          "title": "होने आले चुनाव",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2022-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "18",
+          "body": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "होने आले चुनाव",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) चुनाव करवांदा ऐ।"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Bicameral",
+          "body": "16 (13 States & 3 Federal Territories)"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "Malaysia — स्वतंत्र आयोग",
+          "body": "Kuala Lumpur (2022-12-01)"
+        }
+      ]
+    },
+    "NP": {
+      "name": "Nepal",
+      "capital": "Kathmandu",
+      "emb_name": "Nepal — स्वतंत्र आयोग",
+      "emb_native": "निर्वाचन आयोग, नेपाल",
+      "chamber_name": "Pratinidhi Sabha (House of Representatives)",
+      "legal_citation": "संविधान (Nepal) (2015), भाग 24 (अनुच्छेद 245–247)",
+      "legal_summary": "Nepal — स्वतंत्र आयोग, Kathmandu च स्थित स्वतंत्र आयोग ऐ। कनूनी आधार: संविधान (Nepal) (2015), भाग 24 (अनुच्छेद 245–247)।",
+      "elections_conducted": "Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "संविधान (Nepal) (2015), भाग 24 (अनुच्छेद 245–247) · Kathmandu",
+      "dispute_adjudication": "चुनाव विवाद Nepal दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "275 · South Asia",
+      "timeline": [
+        {
+          "year": "1951",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "Nepal — स्वतंत्र आयोग (Kathmandu)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कनूनी दस्तावेज",
+          "detail": "संविधान (Nepal) (2015), भाग 24 (अनुच्छेद 245–247)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "18",
+          "body": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "होने आले चुनाव",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) चुनाव करवांदा ऐ।"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Bicameral",
+          "body": "7 Provinces (77 Districts)"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "Nepal — स्वतंत्र आयोग",
+          "body": "Kathmandu (2026-01-25)"
+        }
+      ]
+    },
+    "OM": {
+      "name": "Oman",
+      "capital": "Muscat",
+      "emb_name": "Oman — सरकारी / मंत्रालय",
+      "emb_native": "اللجنة الرئيسية للانتخابات",
+      "chamber_name": "Majles A'Shura (Shura Council)",
+      "legal_citation": "मूल संहिता (राज्य) (2021 शाही आदेश)",
+      "legal_summary": "Oman — सरकारी / मंत्रालय, Muscat च स्थित सरकारी / मंत्रालय ऐ। कनूनी आधार: मूल संहिता (राज्य) (2021 शाही आदेश)।",
+      "elections_conducted": "Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब 21 उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "मूल संहिता (राज्य) (2021 शाही आदेश) · Muscat",
+      "dispute_adjudication": "चुनाव विवाद Oman दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "90 · West Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "Oman — सरकारी / मंत्रालय (Muscat)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कनूनी दस्तावेज",
+          "detail": "मूल संहिता (राज्य) (2021 शाही आदेश)"
+        },
+        {
+          "year": "2023",
+          "title": "होने आले चुनाव",
+          "detail": "2023-10-29"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2023-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "21",
+          "body": "राष्ट्रीय कनून मुजब 21 उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "होने आले चुनाव",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)) चुनाव करवांदा ऐ।"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Bicameral",
+          "body": "11 Governorates"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "Oman — सरकारी / मंत्रालय",
+          "body": "Muscat (2023-11-01)"
+        }
+      ]
+    },
+    "PH": {
+      "name": "Philippines",
+      "capital": "Manila",
+      "emb_name": "Philippines — स्वतंत्र आयोग",
+      "emb_native": "Komisyon sa Halalan",
+      "chamber_name": "Kapulungan Ng Mga Kinatawan (House of Representatives)",
+      "legal_citation": "1987 संविधान Philippines, अनुच्छेद IX-C",
+      "legal_summary": "Philippines — स्वतंत्र आयोग, Manila च स्थित स्वतंत्र आयोग ऐ। कनूनी आधार: 1987 संविधान Philippines, अनुच्छेद IX-C।",
+      "elections_conducted": "Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "1987 संविधान Philippines, अनुच्छेद IX-C · Manila",
+      "dispute_adjudication": "चुनाव विवाद Philippines दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "317 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1940",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "Philippines — स्वतंत्र आयोग (Manila)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कनूनी दस्तावेज",
+          "detail": "1987 संविधान Philippines, अनुच्छेद IX-C"
+        },
+        {
+          "year": "2025",
+          "title": "होने आले चुनाव",
+          "detail": "2025-05-12"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2025-05-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "18",
+          "body": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "होने आले चुनाव",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) चुनाव करवांदा ऐ।"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Bicameral",
+          "body": "18 Regions (82 Provinces)"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "Philippines — स्वतंत्र आयोग",
+          "body": "Manila (2025-05-12)"
+        }
+      ]
+    },
+    "PK": {
+      "name": "Pakistan",
+      "capital": "Islamabad",
+      "emb_name": "Pakistan — स्वतंत्र आयोग",
+      "emb_native": "الیکشن کمیشن آف پاکستان",
+      "chamber_name": "National Assembly",
+      "legal_citation": "संविधान (Pakistan), भाग VIII (अनुच्छेद 213–226)",
+      "legal_summary": "Pakistan — स्वतंत्र आयोग, Islamabad च स्थित स्वतंत्र आयोग ऐ। कनूनी आधार: संविधान (Pakistan), भाग VIII (अनुच्छेद 213–226)।",
+      "elections_conducted": "National Assembly (Bicameral, First-Past-the-Post (FPTP)) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "संविधान (Pakistan), भाग VIII (अनुच्छेद 213–226) · Islamabad",
+      "dispute_adjudication": "चुनाव विवाद Pakistan दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "266 · South Asia",
+      "timeline": [
+        {
+          "year": "1956",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "Pakistan — स्वतंत्र आयोग (Islamabad)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कनूनी दस्तावेज",
+          "detail": "संविधान (Pakistan), भाग VIII (अनुच्छेद 213–226)"
+        },
+        {
+          "year": "2024",
+          "title": "होने आले चुनाव",
+          "detail": "2024-02-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "18",
+          "body": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "होने आले चुनाव",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "National Assembly (Bicameral, First-Past-the-Post (FPTP)) चुनाव करवांदा ऐ।"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Bicameral",
+          "body": "4 Provinces & 1 Federal Territory (ICT)"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "Pakistan — स्वतंत्र आयोग",
+          "body": "Islamabad (2024-04-01)"
+        }
+      ]
+    },
+    "PS": {
+      "name": "Palestine",
+      "capital": "East Jerusalem",
+      "emb_name": "Palestine — स्वतंत्र आयोग",
+      "emb_native": "لجنة الانتخابات المركزية الفلسطينية",
+      "chamber_name": "Palestine",
+      "legal_citation": "फिलिस्तीनी मूल कनून",
+      "legal_summary": "Palestine — स्वतंत्र आयोग, East Jerusalem च स्थित स्वतंत्र आयोग ऐ। कनूनी आधार: फिलिस्तीनी मूल कनून।",
+      "elections_conducted": "Palestine (not_applicable, Not applicable) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब — उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "फिलिस्तीनी मूल कनून · East Jerusalem",
+      "dispute_adjudication": "चुनाव विवाद Palestine दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "0 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "Palestine — स्वतंत्र आयोग (East Jerusalem)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कनूनी दस्तावेज",
+          "detail": "फिलिस्तीनी मूल कनून"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2026-12-27)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "—",
+          "body": "राष्ट्रीय कनून मुजब — उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "होने आले चुनाव",
+          "title": "Not applicable",
+          "body": "Palestine (not_applicable, Not applicable) चुनाव करवांदा ऐ।"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "not_applicable",
+          "body": "16 Governorates (11 West Bank, 5 Gaza Strip)"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "Palestine — स्वतंत्र आयोग",
+          "body": "East Jerusalem (2026-12-27)"
+        }
+      ]
+    },
+    "QA": {
+      "name": "Qatar",
+      "capital": "Doha",
+      "emb_name": "Qatar — सलाहकार / नगर ढांचा",
+      "emb_native": "اللجنة الإشرافية على انتخابات مجلس الشورى",
+      "chamber_name": "Majlis Al-Shura (Shura Council)",
+      "legal_citation": "संविधान (Qatar) (संशोधित · 2024 जनमत)",
+      "legal_summary": "Qatar — सलाहकार / नगर ढांचा, Doha च स्थित सलाहकार / नगर ढांचा ऐ। कनूनी आधार: संविधान (Qatar) (संशोधित · 2024 जनमत)।",
+      "elections_conducted": "Majlis Al-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "संविधान (Qatar) (संशोधित · 2024 जनमत) · Doha",
+      "dispute_adjudication": "चुनाव विवाद Qatar दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "सलाहकार / नगर ढांचा",
+      "timeline": [
+        {
+          "year": "2021",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "Qatar — सलाहकार / नगर ढांचा (Doha)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कनूनी दस्तावेज",
+          "detail": "संविधान (Qatar) (संशोधित · 2024 जनमत)"
+        },
+        {
+          "year": "2025",
+          "title": "होने आले चुनाव",
+          "detail": "2025-10-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2025-11-13)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "सलाहकार / नगर ढांचा",
+          "body": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "नेतृत्व ते नियुक्ति",
+          "title": "संविधान (Qatar) (संशोधित · 2024 जनमत)",
+          "body": "Doha"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Unicameral",
+          "body": "8 Municipalities"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "Qatar — सलाहकार / नगर ढांचा",
+          "body": "Doha (2025-11-13)"
+        }
+      ]
+    },
+    "SA": {
+      "name": "Saudi Arabia",
+      "capital": "Riyadh",
+      "emb_name": "Saudi Arabia — सलाहकार / नगर ढांचा",
+      "emb_native": "اللجنة العامة للانتخابات البلدية",
+      "chamber_name": "Majlis Ash-Shura (Shura Council)",
+      "legal_citation": "मूल कनून (शासन) (1992)",
+      "legal_summary": "Saudi Arabia — सलाहकार / नगर ढांचा, Riyadh च स्थित सलाहकार / नगर ढांचा ऐ। कनूनी आधार: मूल कनून (शासन) (1992)।",
+      "elections_conducted": "Majlis Ash-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब N/A उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "मूल कनून (शासन) (1992) · Riyadh",
+      "dispute_adjudication": "चुनाव विवाद Saudi Arabia दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "सलाहकार / नगर ढांचा",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "होने आले चुनाव",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2005",
+          "title": "होने आले चुनाव",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2015",
+          "title": "होने आले चुनाव",
+          "detail": "2024-09-02"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "सलाहकार / नगर ढांचा",
+          "body": "राष्ट्रीय कनून मुजब N/A उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "नेतृत्व ते नियुक्ति",
+          "title": "मूल कनून (शासन) (1992)",
+          "body": "Riyadh"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Unicameral",
+          "body": "13 Administrative Regions"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "Saudi Arabia — सलाहकार / नगर ढांचा",
+          "body": "Riyadh (2020-10-01)"
+        }
+      ]
+    },
+    "SG": {
+      "name": "Singapore",
+      "capital": "Singapore",
+      "emb_name": "Singapore — सरकारी / मंत्रालय",
+      "emb_native": "Jabatan Pilihan Raya Singapura",
+      "chamber_name": "Parliament",
+      "legal_citation": "संविधान (Singapore), भाग VI",
+      "legal_summary": "Singapore — सरकारी / मंत्रालय, Singapore च स्थित सरकारी / मंत्रालय ऐ। कनूनी आधार: संविधान (Singapore), भाग VI।",
+      "elections_conducted": "Parliament (Unicameral, Multi-Member GRC & SMC (FPTP)) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब 21 उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "संविधान (Singapore), भाग VI · Singapore",
+      "dispute_adjudication": "चुनाव विवाद Singapore दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "108 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "Singapore — सरकारी / मंत्रालय (Singapore)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कनूनी दस्तावेज",
+          "detail": "संविधान (Singapore), भाग VI"
+        },
+        {
+          "year": "2025",
+          "title": "होने आले चुनाव",
+          "detail": "2025-05-03"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2025-05-03)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "21",
+          "body": "राष्ट्रीय कनून मुजब 21 उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "होने आले चुनाव",
+          "title": "Multi-Member GRC & SMC (FPTP)",
+          "body": "Parliament (Unicameral, Multi-Member GRC & SMC (FPTP)) चुनाव करवांदा ऐ।"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Unicameral",
+          "body": "City-State (5 CDC Districts; dynamic SMCs & GRCs)"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "Singapore — सरकारी / मंत्रालय",
+          "body": "Singapore (2025-05-03)"
+        }
+      ]
+    },
+    "SY": {
+      "name": "Syria",
+      "capital": "Damascus",
+      "emb_name": "Syria — सलाहकार / नगर ढांचा",
+      "emb_native": "اللجنة القضائية العليا للانتخابات",
+      "chamber_name": "Majlis ash-Sha'ab (People's Assembly)",
+      "legal_citation": "2025 संक्रमणकालीन घोषणा (2024)",
+      "legal_summary": "Syria — सलाहकार / नगर ढांचा, Damascus च स्थित सलाहकार / नगर ढांचा ऐ। कनूनी आधार: 2025 संक्रमणकालीन घोषणा (2024)।",
+      "elections_conducted": "Majlis ash-Sha'ab (People's Assembly) (Unicameral, Transitional (2025 Constitutional Declaration)) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "2025 संक्रमणकालीन घोषणा (2024) · Damascus",
+      "dispute_adjudication": "चुनाव विवाद Syria दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "सलाहकार / नगर ढांचा",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "होने आले चुनाव",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2024",
+          "title": "होने आले चुनाव",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2025",
+          "title": "होने आले चुनाव",
+          "detail": "2025-10-05"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "सलाहकार / नगर ढांचा",
+          "body": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "नेतृत्व ते नियुक्ति",
+          "title": "2025 संक्रमणकालीन घोषणा (2024)",
+          "body": "Damascus"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Unicameral",
+          "body": "14 Governorates"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "Syria — सलाहकार / नगर ढांचा",
+          "body": "Damascus (2025-12-18)"
+        }
+      ]
+    },
+    "TH": {
+      "name": "Thailand",
+      "capital": "Bangkok",
+      "emb_name": "Thailand — स्वतंत्र आयोग",
+      "emb_native": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "chamber_name": "Saphaphuthan Ratsadon (House of Representatives)",
+      "legal_citation": "2017 संविधान (Thailand), अध्याय XII (धारां 222–227)",
+      "legal_summary": "Thailand — स्वतंत्र आयोग, Bangkok च स्थित स्वतंत्र आयोग ऐ। कनूनी आधार: 2017 संविधान (Thailand), अध्याय XII (धारां 222–227)।",
+      "elections_conducted": "Saphaphuthan Ratsadon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "2017 संविधान (Thailand), अध्याय XII (धारां 222–227) · Bangkok",
+      "dispute_adjudication": "चुनाव विवाद Thailand दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "Thailand — स्वतंत्र आयोग (Bangkok)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कनूनी दस्तावेज",
+          "detail": "2017 संविधान (Thailand), अध्याय XII (धारां 222–227)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "18",
+          "body": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "होने आले चुनाव",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Saphaphuthan Ratsadon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) चुनाव करवांदा ऐ।"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Bicameral",
+          "body": "77 (76 Provinces & Bangkok Special Administrative Area)"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "Thailand — स्वतंत्र आयोग",
+          "body": "Bangkok (2024-07-26)"
+        }
+      ]
+    },
+    "TJ": {
+      "name": "Tajikistan",
+      "capital": "Dushanbe",
+      "emb_name": "Tajikistan — सरकारी / मंत्रालय",
+      "emb_native": "Комиссияи марказии интихобот ва раъйпурсӣ",
+      "chamber_name": "Majlisi namoyandogon (House of Representatives)",
+      "legal_citation": "संविधान (Tajikistan)",
+      "legal_summary": "Tajikistan — सरकारी / मंत्रालय, Dushanbe च स्थित सरकारी / मंत्रालय ऐ। कनूनी आधार: संविधान (Tajikistan)।",
+      "elections_conducted": "Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "संविधान (Tajikistan) · Dushanbe",
+      "dispute_adjudication": "चुनाव विवाद Tajikistan दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "63 · Central Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "Tajikistan — सरकारी / मंत्रालय (Dushanbe)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कनूनी दस्तावेज",
+          "detail": "संविधान (Tajikistan)"
+        },
+        {
+          "year": "2025",
+          "title": "होने आले चुनाव",
+          "detail": "2025-03-02"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2021-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "18",
+          "body": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "होने आले चुनाव",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) चुनाव करवांदा ऐ।"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Bicameral",
+          "body": "5 (2 Regions, GBAO Autonomous Region, Districts of Republican Subordination & Dushanbe)"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "Tajikistan — सरकारी / मंत्रालय",
+          "body": "Dushanbe (2021-12-01)"
+        }
+      ]
+    },
+    "TL": {
+      "name": "Timor-Leste",
+      "capital": "Dili",
+      "emb_name": "Timor-Leste — स्वतंत्र आयोग",
+      "emb_native": "Comissão Nacional de Eleições",
+      "chamber_name": "National Parliament",
+      "legal_citation": "संविधान (Timor-Leste), धारा 65",
+      "legal_summary": "Timor-Leste — स्वतंत्र आयोग, Dili च स्थित स्वतंत्र आयोग ऐ। कनूनी आधार: संविधान (Timor-Leste), धारा 65।",
+      "elections_conducted": "National Parliament (Unicameral, List Proportional Representation) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब 17 उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "संविधान (Timor-Leste), धारा 65 · Dili",
+      "dispute_adjudication": "चुनाव विवाद Timor-Leste दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "65 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "Timor-Leste — स्वतंत्र आयोग (Dili)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कनूनी दस्तावेज",
+          "detail": "संविधान (Timor-Leste), धारा 65"
+        },
+        {
+          "year": "2023",
+          "title": "होने आले चुनाव",
+          "detail": "2023-05-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2007-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "17",
+          "body": "राष्ट्रीय कनून मुजब 17 उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "होने आले चुनाव",
+          "title": "List Proportional Representation",
+          "body": "National Parliament (Unicameral, List Proportional Representation) चुनाव करवांदा ऐ।"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Unicameral",
+          "body": "14 (13 Municipalities & Oecusse Special Region)"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "Timor-Leste — स्वतंत्र आयोग",
+          "body": "Dili (2007-06-01)"
+        }
+      ]
+    },
+    "TM": {
+      "name": "Turkmenistan",
+      "capital": "Ashgabat",
+      "emb_name": "Turkmenistan — सरकारी / मंत्रालय",
+      "emb_native": "Türkmenistanda saýlawlary we sala salşyklary geçirmek boýunça merkezi topar",
+      "chamber_name": "Mejlis (Assembly)",
+      "legal_citation": "संविधान (Turkmenistan)",
+      "legal_summary": "Turkmenistan — सरकारी / मंत्रालय, Ashgabat च स्थित सरकारी / मंत्रालय ऐ। कनूनी आधार: संविधान (Turkmenistan)।",
+      "elections_conducted": "Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP)) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "संविधान (Turkmenistan) · Ashgabat",
+      "dispute_adjudication": "चुनाव विवाद Turkmenistan दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "125 · Central Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "Turkmenistan — सरकारी / मंत्रालय (Ashgabat)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कनूनी दस्तावेज",
+          "detail": "संविधान (Turkmenistan)"
+        },
+        {
+          "year": "2023",
+          "title": "होने आले चुनाव",
+          "detail": "2023-03-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "18",
+          "body": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "होने आले चुनाव",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP)) चुनाव करवांदा ऐ।"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Unicameral",
+          "body": "6 (5 Welayats & Ashgabat Capital City)"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "Turkmenistan — सरकारी / मंत्रालय",
+          "body": "Ashgabat (2005-01-01)"
+        }
+      ]
+    },
+    "TR": {
+      "name": "Turkey",
+      "capital": "Ankara",
+      "emb_name": "Turkey — स्वतंत्र आयोग",
+      "emb_native": "Yüksek Seçim Kurulu",
+      "chamber_name": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye)",
+      "legal_citation": "संविधान (गणराज्य Turkey) (1982), अनुच्छेद 79",
+      "legal_summary": "Turkey — स्वतंत्र आयोग, Ankara च स्थित स्वतंत्र आयोग ऐ। कनूनी आधार: संविधान (गणराज्य Turkey) (1982), अनुच्छेद 79।",
+      "elections_conducted": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral, List Proportional Representation) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "संविधान (गणराज्य Turkey) (1982), अनुच्छेद 79 · Ankara",
+      "dispute_adjudication": "चुनाव विवाद Turkey दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "600 · West Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "Turkey — स्वतंत्र आयोग (Ankara)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कनूनी दस्तावेज",
+          "detail": "संविधान (गणराज्य Turkey) (1982), अनुच्छेद 79"
+        },
+        {
+          "year": "2023",
+          "title": "होने आले चुनाव",
+          "detail": "2023-05-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2018-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "18",
+          "body": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "होने आले चुनाव",
+          "title": "List Proportional Representation",
+          "body": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral, List Proportional Representation) चुनाव करवांदा ऐ।"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Unicameral",
+          "body": "81 Provinces"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "Turkey — स्वतंत्र आयोग",
+          "body": "Ankara (2018-06-01)"
+        }
+      ]
+    },
+    "UZ": {
+      "name": "Uzbekistan",
+      "capital": "Tashkent",
+      "emb_name": "Uzbekistan — स्वतंत्र आयोग",
+      "emb_native": "Oʻzbekiston Respublikasi Markaziy saylov komissiyasi",
+      "chamber_name": "Qonunchilik palatasi (Legislative Chamber)",
+      "legal_citation": "संविधान (Uzbekistan) (2023 संशोधित)",
+      "legal_summary": "Uzbekistan — स्वतंत्र आयोग, Tashkent च स्थित स्वतंत्र आयोग ऐ। कनूनी आधार: संविधान (Uzbekistan) (2023 संशोधित)।",
+      "elections_conducted": "Qonunchilik palatasi (Legislative Chamber) (Bicameral, Parallel / Mixed Dual-Ballot) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "संविधान (Uzbekistan) (2023 संशोधित) · Tashkent",
+      "dispute_adjudication": "चुनाव विवाद Uzbekistan दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "150 · Central Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "Uzbekistan — स्वतंत्र आयोग (Tashkent)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कनूनी दस्तावेज",
+          "detail": "संविधान (Uzbekistan) (2023 संशोधित)"
+        },
+        {
+          "year": "2024",
+          "title": "होने आले चुनाव",
+          "detail": "2024-10-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2024-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "18",
+          "body": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "होने आले चुनाव",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Qonunchilik palatasi (Legislative Chamber) (Bicameral, Parallel / Mixed Dual-Ballot) चुनाव करवांदा ऐ।"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Bicameral",
+          "body": "14 (12 Regions, Karakalpakstan Autonomous Republic & Tashkent City)"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "Uzbekistan — स्वतंत्र आयोग",
+          "body": "Tashkent (2024-11-01)"
+        }
+      ]
+    },
+    "VN": {
+      "name": "Vietnam",
+      "capital": "Hanoi",
+      "emb_name": "Vietnam — सरकारी / मंत्रालय",
+      "emb_native": "Hội đồng Bầu cử Quốc gia",
+      "chamber_name": "Quoc-Hoi (National Assembly)",
+      "legal_citation": "2013 संविधान (Vietnam), अनुच्छेद 117",
+      "legal_summary": "Vietnam — सरकारी / मंत्रालय, Hanoi च स्थित सरकारी / मंत्रालय ऐ। कनूनी आधार: 2013 संविधान (Vietnam), अनुच्छेद 117।",
+      "elections_conducted": "Quoc-Hoi (National Assembly) (Unicameral, Two-Round Majority) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "2013 संविधान (Vietnam), अनुच्छेद 117 · Hanoi",
+      "dispute_adjudication": "चुनाव विवाद Vietnam दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1946",
+          "title": "होने आले चुनाव",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2013",
+          "title": "होने आले चुनाव",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2025",
+          "title": "होने आले चुनाव",
+          "detail": "2026-03-15"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "18",
+          "body": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "होने आले चुनाव",
+          "title": "Two-Round Majority",
+          "body": "Quoc-Hoi (National Assembly) (Unicameral, Two-Round Majority) चुनाव करवांदा ऐ।"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Unicameral",
+          "body": "34 (28 Provinces & 6 Centrally Governed Cities)"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "Vietnam — सरकारी / मंत्रालय",
+          "body": "Hanoi (2021-03-01)"
+        }
+      ]
+    },
+    "YE": {
+      "name": "Yemen",
+      "capital": "Aden",
+      "emb_name": "Yemen — स्वतंत्र आयोग",
+      "emb_native": "اللجنة العليا للانتخابات والاستفتاء",
+      "chamber_name": "Majlis Annowab (House of Representatives)",
+      "legal_citation": "संविधान (Yemen) (1991, संशोधित 2001)",
+      "legal_summary": "Yemen — स्वतंत्र आयोग, Aden च स्थित स्वतंत्र आयोग ऐ। कनूनी आधार: संविधान (Yemen) (1991, संशोधित 2001)।",
+      "elections_conducted": "Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) चुनाव करवांदा ऐ।",
+      "voter_registry_model": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।",
+      "leadership_and_tenure": "संविधान (Yemen) (1991, संशोधित 2001) · Aden",
+      "dispute_adjudication": "चुनाव विवाद Yemen दियां अदालतें च सुलझदे न।",
+      "chamber_sub": "301 · West Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "Yemen — स्वतंत्र आयोग (Aden)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कनूनी दस्तावेज",
+          "detail": "संविधान (Yemen) (1991, संशोधित 2001)"
+        },
+        {
+          "year": "2003",
+          "title": "होने आले चुनाव",
+          "detail": "2003-04-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक पड़ाव",
+          "detail": "IPU Parline / Wikidata (2019-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "वोटर पंजीकरण",
+          "title": "18",
+          "body": "राष्ट्रीय कनून मुजब 18 उमरें दे नागरिकें दी वोटर सूची।"
+        },
+        {
+          "kicker": "होने आले चुनाव",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) चुनाव करवांदा ऐ।"
+        },
+        {
+          "kicker": "प्रशासनिक बंड",
+          "title": "Bicameral",
+          "body": "22 (21 Governorates & Amanat Al Asimah / Sana'a Municipality)"
+        },
+        {
+          "kicker": "अधिकारिक संस्था",
+          "title": "Yemen — स्वतंत्र आयोग",
+          "body": "Aden (2019-03-01)"
+        }
+      ]
+    }
+  }
+}

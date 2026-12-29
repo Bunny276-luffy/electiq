@@ -1,50 +1,32 @@
-import { useRef } from 'react'
-import { motion, useScroll, useTransform } from 'framer-motion'
+import { useRef, useState } from 'react'
+import { AnimatePresence, motion, useScroll, useTransform } from 'framer-motion'
 import { ExternalLink } from 'lucide-react'
 import { formatFoundedYear } from '../../data/electoralData'
 import { getCountryArt } from '../../data/countryArtManifest'
 import { useMotion } from '../../context/MotionContext'
+import { useI18n } from '../../i18n/I18nContext'
+import { CountryLanguageBar } from '../CountryLanguageBar'
 import type { CountryRecord } from '../../types/electiq'
 
 interface CulturalMandateBackdropProps {
   country: CountryRecord
 }
 
-function getGovernanceExplanation(country: CountryRecord): { label: string; summary: string } {
-  switch (country.emb.emb_model) {
-    case 'Independent Commission':
-      return {
-        label: 'Independent Constitutional Referee',
-        summary: `Headquartered in ${country.capital}, the authority administers voter rolls, polling stations, and certified results outside executive ministries.`,
-      }
-    case 'Mixed Supervisory':
-      return {
-        label: 'Mixed Judicial–Ministry Board',
-        summary: `Operating from ${country.capital}, ministry election logistics are paired with judicial or independent supervisory oversight.`,
-      }
-    case 'Governmental / Ministry':
-      return {
-        label: 'Executive Ministry Directorate',
-        summary: `Electoral administration runs through national ministries or legislative bodies headquartered in ${country.capital} under codified statutory law.`,
-      }
-    case 'Consultative / Municipal Framework':
-      return {
-        label: 'Consultative / Municipal Framework',
-        summary: `Coordinated through ${country.capital} institutions with advisory or municipal representation rather than a direct national party ballot.`,
-      }
-  }
-}
+type DossierTab = 'charter' | 'powers' | 'timeline'
 
 /**
- * Option-A Act 02: "Architectural Soul & Constitutional Referee"
- * Full-bleed 100vw parallax Cultural Monument backdrop emerging behind
- * 3 oversized masked Cormorant Garamond editorial reveals.
- * ZERO invented percentages, ZERO battery bars, ZERO animal photos.
+ * Option-A Act 02: "Statutory Dossier & Constitutional Referee"
+ * Full-bleed 100vw parallax Cultural Monument backdrop paired with a
+ * non-overflowing 3-Tab Statutory Dossier Switcher (dynamic `height: auto`)
+ * and per-country Official Native Script <-> UI Locale toggle.
+ * ZERO invented numeric scores, ZERO battery bars, ZERO animal photos.
  */
 export function CulturalMandateBackdrop({ country }: CulturalMandateBackdropProps) {
   const { reduced } = useMotion()
+  const { t, formatModel, tCountry, getEntityLabels } = useI18n()
   const art = getCountryArt(country)
   const stageRef = useRef<HTMLElement>(null)
+  const [tab, setTab] = useState<DossierTab>('charter')
 
   const { scrollYProgress } = useScroll({
     target: stageRef,
@@ -55,114 +37,197 @@ export function CulturalMandateBackdrop({ country }: CulturalMandateBackdropProp
   const imgScale = useTransform(scrollYProgress, [0, 0.5, 1], [1.08, 1.03, 1.0])
 
   const spec = country.specialty
-  const bgUrl = spec?.photo_url ?? country.images.landmark.url
-  const bgTitle = spec?.title ?? country.images.landmark.label ?? country.name
-  const bgCredit = spec?.author ?? country.images.landmark.photographer_or_author
-  const bgLicense = spec?.license ?? country.images.landmark.license
+  const vaultHero = country.media_vault?.[0]
+  const bgUrl = vaultHero?.url ?? spec?.photo_url ?? country.images.landmark.url
+  const bgTitle = vaultHero?.title ?? spec?.title ?? country.images.landmark.label ?? country.name
+  const bgCredit = vaultHero?.author ?? spec?.author ?? country.images.landmark.photographer_or_author
+  const bgLicense = vaultHero?.license ?? spec?.license ?? country.images.landmark.license
 
+  const dossier = country.emb_dossier
   const founded = formatFoundedYear(country.emb.founded_year)
-  const constAnchor = country.emb.constitutional_basis.split(';')[0].trim()
-  const govInfo = getGovernanceExplanation(country)
+  const entity = getEntityLabels(country.iso2)
+  const loc = tCountry(country)
+
+  const displayEmbTitle = loc.emb_name
+  const displayCountryTitle = loc.name
+  const displayCapital = loc.capital
+
+  const legalSourceUrl = dossier?.legal_instrument.source_url ?? country.emb.official_website_url ?? 'https://data.ipu.org/'
+  const milestones = loc.timeline.length > 0 ? loc.timeline : (dossier?.constitutional_timeline ?? [])
 
   return (
     <section
       ref={stageRef}
       className="cmb-stage"
-      aria-label={`Architectural Soul and Constitutional Referee of ${country.name}`}
+      aria-label={`${loc.emb_name} — ${loc.name}`}
     >
-      {/* Full-bleed uncovered parallax Heritage Monument photography */}
       <div className="cmb-bg-wrap" aria-hidden="true">
         <motion.img
           src={bgUrl}
           alt=""
           className="cmb-bg-photo"
           loading="lazy"
+          decoding="async"
           style={reduced ? undefined : { y: imgY, scale: imgScale }}
         />
         <div className="cmb-bg-flutes" />
         <div className="cmb-bg-vignette" />
       </div>
 
-      {/* Foreground open-canvas editorial typography (3 masked reveals) */}
       <div className="cmb-content">
-        <div className="cmb-eyebrow">
-          ACT 02 · ARCHITECTURAL SOUL &amp; CONSTITUTIONAL REFEREE
+        <div className="cmb-top-row">
+          <div className="cmb-eyebrow">{t('act02_eyebrow')}</div>
+
+          {/* Prominent Per-Country English <-> National & Regional Language Bar */}
+          <CountryLanguageBar iso2={country.iso2} countryName={loc.name} variant="dossier" />
         </div>
 
-        {/* Reveal 1: Founding Epoch & Constitutional Anchor (100% verified fields) */}
-        <motion.div
-          className="cmb-reveal-block"
-          initial={reduced ? undefined : { opacity: 0, y: 18 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 'some' }}
-          transition={{ duration: reduced ? 0 : 0.68, ease: [0.22, 1, 0.36, 1] }}
-        >
+        {/* Balanced Statutory Authority Header */}
+        <div className="cmb-header-block">
           <span className="cmb-num-kicker" style={{ color: art.accentDark }}>
             {founded === 'Not applicable' || founded === 'Not documented'
-              ? 'CONSTITUTIONAL MANDATE'
-              : `EST. ${founded}`}
+              ? formatModel(country.emb.emb_model)
+              : `${t('est')} ${founded} · ${formatModel(country.emb.emb_model)}`}
           </span>
-          <h2 className="cmb-display-line">{constAnchor}</h2>
+          <h2 className="cmb-display-line">
+            {displayEmbTitle}
+          </h2>
           <p className="cmb-editorial-note">
-            Founding legal foundation cited in {country.name}&rsquo;s constitutional record ({country.official_name}).
+            {displayCountryTitle} · {displayCapital} — {loc.legal_citation}
           </p>
-        </motion.div>
+        </div>
 
-        <div className="cmb-hairline" aria-hidden="true" />
+        {/* 3-Tab Statutory Dossier Switcher (Dynamic height, zero clipping!) */}
+        <div className="cmb-dossier-tabs" role="tablist" aria-label={t('act02_eyebrow')}>
+          <button
+            type="button"
+            role="tab"
+            aria-selected={tab === 'charter'}
+            className={`cmb-tab-btn ${tab === 'charter' ? 'is-active' : ''}`}
+            onClick={() => setTab('charter')}
+          >
+            {t('tab_charter')}
+          </button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected={tab === 'powers'}
+            className={`cmb-tab-btn ${tab === 'powers' ? 'is-active' : ''}`}
+            onClick={() => setTab('powers')}
+          >
+            {t('tab_powers')}
+          </button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected={tab === 'timeline'}
+            className={`cmb-tab-btn ${tab === 'timeline' ? 'is-active' : ''}`}
+            onClick={() => setTab('timeline')}
+          >
+            {t('tab_timeline')}
+          </button>
+        </div>
 
-        {/* Reveal 2: Official Election Authority & Governance Model */}
-        <motion.div
-          className="cmb-reveal-block"
-          initial={reduced ? undefined : { opacity: 0, y: 18 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 'some' }}
-          transition={{ duration: reduced ? 0 : 0.68, delay: reduced ? 0 : 0.06, ease: [0.22, 1, 0.36, 1] }}
-        >
-          <span className="cmb-num-kicker" style={{ color: art.accentDark }}>
-            {govInfo.label.toUpperCase()}
-          </span>
-          <h3 className="cmb-display-line">{country.emb.name}</h3>
-          <p className="cmb-editorial-note">{govInfo.summary}</p>
-        </motion.div>
+        <div className="cmb-tab-panel-wrap">
+          <AnimatePresence mode="wait">
+            {tab === 'charter' && (
+              <motion.div
+                key="charter"
+                className="cmb-panel"
+                initial={reduced ? undefined : { opacity: 0, y: 10 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={reduced ? undefined : { opacity: 0, y: -8 }}
+                transition={{ duration: reduced ? 0 : 0.28 }}
+              >
+                <div className="cmb-spec-grid">
+                  <div className="cmb-spec-item">
+                    <div className="cmb-node-kicker">{t('field_legal_citation')}</div>
+                    <div className="cmb-spec-lead">{loc.legal_citation}</div>
+                    <p className="cmb-spec-body">{loc.legal_summary}</p>
+                    <a
+                      href={legalSourceUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="cmb-source-chip"
+                    >
+                      {t('source_reference')} <ExternalLink size={11} aria-hidden="true" />
+                    </a>
+                  </div>
+                  <div className="cmb-spec-item">
+                    <div className="cmb-node-kicker">{t('field_leadership')}</div>
+                    <p className="cmb-spec-body">{loc.leadership_and_tenure}</p>
+                    {loc.emb_native && (
+                      <div className="cmb-native-meta">
+                        <span dir={entity?.is_rtl ? 'rtl' : 'ltr'} style={{ unicodeBidi: 'isolate' }}>
+                          {loc.emb_native}
+                        </span>
+                      </div>
+                    )}
+                  </div>
+                </div>
+              </motion.div>
+            )}
 
-        <div className="cmb-hairline" aria-hidden="true" />
+            {tab === 'powers' && (
+              <motion.div
+                key="powers"
+                className="cmb-panel"
+                initial={reduced ? undefined : { opacity: 0, y: 10 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={reduced ? undefined : { opacity: 0, y: -8 }}
+                transition={{ duration: reduced ? 0 : 0.28 }}
+              >
+                <div className="cmb-spec-grid is-2x2">
+                  <div className="cmb-spec-item">
+                    <div className="cmb-node-kicker">{t('field_elections_conducted')}</div>
+                    <p className="cmb-spec-body">{loc.elections_conducted}</p>
+                  </div>
+                  <div className="cmb-spec-item">
+                    <div className="cmb-node-kicker">{t('field_voter_registry')}</div>
+                    <p className="cmb-spec-body">{loc.voter_registry_model}</p>
+                  </div>
+                  <div className="cmb-spec-item">
+                    <div className="cmb-node-kicker">{t('field_leadership')}</div>
+                    <p className="cmb-spec-body">{loc.leadership_and_tenure}</p>
+                  </div>
+                  <div className="cmb-spec-item">
+                    <div className="cmb-node-kicker">{t('field_dispute')}</div>
+                    <p className="cmb-spec-body">{loc.dispute_adjudication}</p>
+                  </div>
+                </div>
+              </motion.div>
+            )}
 
-        {/* Reveal 3: Clean 3-Node Open-Canvas Leadership Appointment Line */}
-        <motion.div
-          className="cmb-reveal-block"
-          initial={reduced ? undefined : { opacity: 0, y: 16 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 'some' }}
-          transition={{ duration: reduced ? 0 : 0.65, delay: reduced ? 0 : 0.12, ease: [0.22, 1, 0.36, 1] }}
-        >
-          <span className="cmb-num-kicker" style={{ color: art.accentDark }}>
-            LEADERSHIP APPOINTMENT ARCHITECTURE
-          </span>
-          <div className="cmb-appointment-line">
-            <div className="cmb-node">
-              <span className="cmb-node-dot" style={{ background: art.accentDark }} />
-              <div className="cmb-node-kicker">Constitutional Source</div>
-              <div className="cmb-node-text">{constAnchor}</div>
-            </div>
-            <div className="cmb-node-connector" aria-hidden="true" />
-            <div className="cmb-node">
-              <span className="cmb-node-dot" style={{ background: art.secondaryHex }} />
-              <div className="cmb-node-kicker">Appointing Authority</div>
-              <div className="cmb-node-text">{country.emb.commissioner_appointment}</div>
-            </div>
-            <div className="cmb-node-connector" aria-hidden="true" />
-            <div className="cmb-node">
-              <span className="cmb-node-dot" style={{ background: art.accentDark }} />
-              <div className="cmb-node-kicker">Official Mandate</div>
-              <div className="cmb-node-text">{country.emb.emb_model} · {country.capital}</div>
-            </div>
-          </div>
-        </motion.div>
+            {tab === 'timeline' && (
+              <motion.div
+                key="timeline"
+                className="cmb-panel"
+                initial={reduced ? undefined : { opacity: 0, y: 10 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={reduced ? undefined : { opacity: 0, y: -8 }}
+                transition={{ duration: reduced ? 0 : 0.28 }}
+              >
+                <div className="cmb-timeline-list" role="list">
+                  {milestones.map((m, i) => (
+                    <div key={`${m.year}-${i}`} role="listitem" className="cmb-timeline-row">
+                      <span className="cmb-tl-year tabular-nums" dir="ltr" style={{ color: art.accentDark }}>
+                        {m.year}
+                      </span>
+                      <div>
+                        <div className="cmb-tl-title">{m.title}</div>
+                        <p className="cmb-spec-body">{m.detail}</p>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </motion.div>
+            )}
+          </AnimatePresence>
+        </div>
 
-        {/* Bottom quiet architectural photo attribution & portal link */}
         <div className="cmb-footer-meta">
           <span>
-            {spec?.category ?? 'Heritage Architecture'}: <strong>{bgTitle}</strong> · Photo: {bgCredit} ({bgLicense})
+            {t('world_heritage')}: <strong>{bgTitle}</strong> · {bgCredit} ({bgLicense})
           </span>
           {country.emb.official_website_url && (
             <a
@@ -171,7 +236,7 @@ export function CulturalMandateBackdrop({ country }: CulturalMandateBackdropProp
               rel="noopener noreferrer"
               className="cmb-portal-link"
             >
-              Official Commission Portal <ExternalLink size={12} aria-hidden="true" />
+              {t('official_portal_btn')} <ExternalLink size={12} aria-hidden="true" />
             </a>
           )}
         </div>

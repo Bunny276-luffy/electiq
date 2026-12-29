@@ -8,7 +8,8 @@ import {
   formatPrimarySeats,
   getGovernanceCounts,
 } from '../data/electoralData'
-import { ASIA_GEO, MODEL_PALETTE, type AsiaGeoProperties } from '../data/asiaGeoData'
+import { ASIA_GEO, EMB_MODEL_COLORS, MODEL_PALETTE, type AsiaGeoProperties } from '../data/asiaGeoData'
+import { useI18n } from '../i18n/I18nContext'
 import { AsiaGlobe3D } from './AsiaGlobe3D'
 import type { CountryRecord, EmbModel } from '../types/electiq'
 
@@ -79,6 +80,7 @@ export function GovernanceLegendBar({
   setActiveModel: (m: EmbModel | 'ALL') => void
 }) {
   const counts = useMemo(() => getGovernanceCounts(), [])
+  const { t, formatModel } = useI18n()
   return (
     <div className="asia-map-legend" role="group" aria-label="4-Governance-Model Color Key">
       <button
@@ -86,17 +88,23 @@ export function GovernanceLegendBar({
         className={`legend-pill ${activeModel === 'ALL' ? 'active' : ''}`}
         onClick={() => setActiveModel('ALL')}
       >
-        All <strong className="tabular-nums">48</strong>
+        {t('legend_all')}
       </button>
       {EMB_MODELS.map((m) => (
         <button
           key={m}
           type="button"
           className={`legend-pill ${activeModel === m ? 'active' : ''}`}
+          data-model-color={EMB_MODEL_COLORS[m]}
+          style={
+            activeModel === m
+              ? { borderColor: EMB_MODEL_COLORS[m], color: EMB_MODEL_COLORS[m] }
+              : undefined
+          }
           onClick={() => setActiveModel(activeModel === m ? 'ALL' : m)}
         >
-          <span className="legend-dot" style={{ background: MODEL_PALETTE[m].stroke }} />
-          {MODEL_PALETTE[m].short} <strong className="tabular-nums">{counts[m]}</strong>
+          <span className="legend-dot" style={{ background: EMB_MODEL_COLORS[m] }} />
+          {formatModel(m, true)} <strong className="tabular-nums">{counts[m]}</strong>
         </button>
       ))}
     </div>
@@ -140,6 +148,7 @@ export function AsiaFlatMapSection({
   onEnterCountry,
 }: SharedAtlasState) {
   const [liftingIso, setLiftingIso] = useState<string | null>(null)
+  const { t, tCountry, formatSubregion } = useI18n()
   const enterTimerRef = useRef<number | null>(null)
   useEffect(() => {
     return () => {
@@ -201,12 +210,12 @@ export function AsiaFlatMapSection({
       <div className="container">
         <div className="dual-flat-map-head">
           <div>
-            <div className="eyebrow">Explore the Map</div>
+            <div className="eyebrow">{t('map_eyebrow')}</div>
             <h2 id="flat-map-heading" className="dual-flat-map-title">
-              Interactive 2D Map of All 48 Asian Countries
+              {t('map_title')}
             </h2>
             <p className="story-muted" style={{ marginTop: 6, color: 'rgba(246,243,235,0.74)' }}>
-              Hover or tap any country (or small-state pin below) to see who runs elections and open its simple visual story.
+              {t('map_sub')}
             </p>
           </div>
           <GovernanceLegendBar activeModel={activeModel} setActiveModel={setActiveModel} />
@@ -298,15 +307,15 @@ export function AsiaFlatMapSection({
                 />
                 <div style={{ minWidth: 0, flex: 1 }}>
                   <div style={{ fontFamily: 'var(--font-serif)', fontSize: '1.35rem', fontWeight: 600, lineHeight: 1.05 }}>
-                    {activeCountry.name}
+                    {tCountry(activeCountry).name}
                   </div>
                   <div style={{ fontSize: '0.75rem', color: 'var(--atlas-gold)', fontStyle: 'italic' }}>
-                    {activeCountry.native_name} · {activeCountry.subregion}
+                    {activeCountry.native_name} · {formatSubregion(activeCountry.subregion)}
                   </div>
                 </div>
               </div>
               <div style={{ fontSize: '0.78rem', color: 'var(--atlas-ivory-muted)', marginTop: 10, lineHeight: 1.45 }}>
-                {activeCountry.emb.name}
+                {tCountry(activeCountry).emb_name}
               </div>
               <div
                 style={{
@@ -320,22 +329,22 @@ export function AsiaFlatMapSection({
                 }}
               >
                 <span style={{ fontSize: '0.75rem', color: 'var(--atlas-ivory-subtle)' }}>
-                  {activeCountry.capital} · {formatPrimarySeats(activeCountry)}
+                  {tCountry(activeCountry).capital} · {formatPrimarySeats(activeCountry)}
                 </span>
                 <button
                   type="button"
                   className="btn btn-gold btn-sm"
                   onClick={() => enterCountry(activeCountry.iso2)}
                 >
-                  Open <ArrowRight size={12} aria-hidden="true" />
+                  {t('open_btn')} <ArrowRight size={12} aria-hidden="true" />
                 </button>
               </div>
             </div>
           </div>
 
           <div className="asia-map-micro-bar" aria-label="Direct links to smaller Asian states and territories">
-            <span style={{ fontSize: '0.75rem', letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--atlas-ivory-subtle)', marginRight: 6 }}>
-              Small States:
+            <span style={{ fontSize: '0.75rem', letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--atlas-ivory-subtle)', marginInlineEnd: 6 }}>
+              {t('map_small_states')}
             </span>
             {microStates.map((s) => (
               <button
@@ -346,7 +355,7 @@ export function AsiaFlatMapSection({
                 onClick={() => handleMapSelect(s.country)}
               >
                 <span className="legend-dot" style={{ width: 6, height: 6, background: MODEL_PALETTE[s.model].stroke }} />
-                {s.name}
+                {tCountry(s.country).name}
               </button>
             ))}
           </div>

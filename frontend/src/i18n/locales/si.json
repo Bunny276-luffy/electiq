@@ -1,0 +1,2860 @@
+{
+  "locale": "si",
+  "ui": {
+    "nav_atlas": "සිතියම",
+    "nav_knowledge": "ඉගෙනීම හා ප්‍රශ්නාවලිය",
+    "nav_search": "සොයන්න",
+    "nav_countries": "රටවල්",
+    "hero_kicker": "ELECTIQ // SOVEREIGN 48",
+    "hero_sub": "ආසියානු රටවල් 48ක්. එක් පුරවැසි අවකාශ අත්පොතක්.",
+    "hero_enter": "ප්‍රදර්ශනයට පිවිසෙන්න",
+    "hero_vector": "2D සිතියම",
+    "globe_label": "3D ගෝලය",
+    "globe_pause": "නවත්වන්න",
+    "globe_rotate": "කරකවන්න",
+    "legend_all": "සියල්ල",
+    "scroll_explore": "පහළට යන්න",
+    "replay_intro": "නැවත බලන්න",
+    "view_civic": "පාර්ලිමේන්තුව →",
+    "native_toggle_label": "නිල මුල් අකුරු",
+    "locale_toggle_label": "භාෂාව",
+    "act02_eyebrow": "02 පරිච්ඡේදය · නීතිමය වාර්තාව සහ මැතිවරණ අධිකාරිය",
+    "act03_eyebrow": "03 පරිච්ඡේදය · භූමිය සහ ව්‍යවස්ථාදායක ප්‍රමාණය",
+    "act04_eyebrow": "04 පරිච්ඡේදය · පුරවැසි ඡන්ද බලය",
+    "act04_title": "ඡන්ද නාමලේඛනයේ සිට සහතික කළ ආසනය දක්වා",
+    "act04_title_consult": "ඡන්ද නාමලේඛනයේ සිට සහතික කළ ආසනය දක්වා",
+    "tab_charter": "01 · ආණ්ඩුක්‍රම ව්‍යවස්ථා පදනම",
+    "tab_powers": "02 · බලතල හා නාමලේඛනය",
+    "tab_timeline": "03 · ඓතිහාසික සන්ධිස්ථාන",
+    "field_legal_citation": "ප්‍රධාන නීතිමය මූලාශ්‍රය",
+    "field_elections_conducted": "පවත්වන මැතිවරණ",
+    "field_voter_registry": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+    "field_leadership": "නායකත්වය සහ පත්කිරීම්",
+    "field_dispute": "ආරවුල් විසඳීම",
+    "field_admin_territory": "පරිපාලන බෙදීම්",
+    "field_simple_majority": "සරල බහුතරය (50%+1)",
+    "field_two_thirds": "තුනෙන් දෙකේ සීමාව",
+    "field_full_chamber": "සම්පූර්ණ සභාව",
+    "source_reference": "මූලාශ්‍ර යොමුව",
+    "official_portal_btn": "නිල වෙබ් අඩවිය",
+    "world_heritage": "උරුම ස්ථානය",
+    "official_authority": "නිල ජාතික අධිකාරිය",
+    "archival_plates_title": "සංරක්ෂිත ඡායාරූප",
+    "archival_plates_sub": "සංරක්ෂිත ඡායාරූප",
+    "close_lightbox": "වසන්න",
+    "role_civic_seat": "නිල ජාතික අධිකාරිය",
+    "role_judicial_or_chamber": "පහළ සභාව",
+    "role_cultural_monument": "උරුම ස්ථානය",
+    "lower_chamber": "පහළ සභාව",
+    "upper_chamber": "ඉහළ සභාව",
+    "est": "පිහිටුවන ලදි",
+    "age_label": "Age",
+    "open_btn": "Open",
+    "enter_btn": "Enter",
+    "non_electoral_badge": "උපදේශක / නාගරික රාමුව",
+    "non_electoral_note": "උපදේශක / නාගරික රාමුව",
+    "models": {
+      "Independent Commission": "ස්වාධීන කොමිසම",
+      "Governmental / Ministry": "රාජ්‍ය / අමාත්‍යාංශ",
+      "Mixed Supervisory": "මිශ්‍ර අධීක්ෂණ",
+      "Consultative / Municipal Framework": "උපදේශක / නාගරික රාමුව"
+    },
+    "models_short": {
+      "Independent Commission": "ස්වාධීන කොමිසම",
+      "Governmental / Ministry": "රාජ්‍ය",
+      "Mixed Supervisory": "මිශ්‍ර අධීක්ෂණ",
+      "Consultative / Municipal Framework": "උපදේශක"
+    },
+    "across_5_subregions": "සියලුම උප කලාප 5 පුරා",
+    "continue_atlas": "සිතියම ඉදිරියට බලන්න",
+    "all_48_states": "සියලුම ස්වෛරී රාජ්‍ය 48",
+    "footer_tagline": "ජීවමාන සිතියම",
+    "footer_about": "ආසියාවේ ස්වෛරී රාජ්‍ය 48ම ආවරණය කරන ඩිජිටල් කෞතුකාගාරය සහ ව්‍යවස්ථාපිත සිතියම.",
+    "footer_verify": "ඡන්ද ක්‍රමවේදයන් සැමවිටම නිල මැතිවරණ බලධාරීන් සමඟ තහවුරු කරන්න.",
+    "footer_nav_atlas": "Atlas Entrance (48 Nations)",
+    "footer_nav_knowledge": "ඉගෙනීම හා ප්‍රශ්නාවලිය (48)",
+    "gallery_eyebrow": "Plate III · Civic Architecture & Heritage",
+    "gallery_title": "සභා සහ ස්මාරක 48",
+    "gallery_sub": "Swipe or scrub across every sovereign Asian state's verified parliament or heritage landmark.",
+    "gallery_cluster_cta": "Explore 48-Flag Cluster",
+    "map_eyebrow": "Explore the Map",
+    "map_title": "ආසියානු රටවල් 48හි 2D සිතියම",
+    "map_sub": "Hover or tap any country (or small-state pin below) to see who runs elections and open its visual story.",
+    "map_small_states": "Small States:",
+    "dir_eyebrow": "Complete Collection",
+    "dir_title": "සියලුම ස්වෛරී ආසියානු රාජ්‍ය 48",
+    "dir_all_models": "All Models",
+    "dir_search_ph": "Search country, EMB, capital...",
+    "dir_empty": "No sovereign Asian state matches your current filters.",
+    "dir_reset": "Reset filters",
+    "heritage_prefix": "උරුමය",
+    "ribbon_aria": "Dual continuous strips of all 48 Asian flags and cultural heritage monuments",
+    "search_ph": "රටවල් 48 හෝ කොමිෂන් සොයන්න…",
+    "search_empty": "No country matches",
+    "search_quiz_cta": "48-Flag Cluster & Quiz",
+    "knowledge_kicker": "ඉගෙනීම හා ප්‍රශ්නාවලිය · 48",
+    "knowledge_title": "ඉගෙනීම හා ප්‍රශ්නාවලිය",
+    "knowledge_sub": "ආසියාවේ ස්වෛරී රාජ්‍ය 48ම ආවරණය කරන ඩිජිටල් කෞතුකාගාරය සහ ව්‍යවස්ථාපිත සිතියම.",
+    "tab_cluster": "48 Countries",
+    "tab_quiz": "Quick Quiz",
+    "tab_handbook": "Ask & Search",
+    "sr_South Asia": "දකුණු ආසියාව",
+    "sr_East Asia": "නැගෙනහිර ආසියාව",
+    "sr_Southeast Asia": "අග්නිදිග ආසියාව",
+    "sr_Central Asia": "මධ්‍යම ආසියාව",
+    "sr_West Asia": "බටහිර ආසියාව",
+    "verified_label": "2026 දෙසැම්බර් තහවුරු කරන ලදි",
+    "sources_heading": "ප්‍රධාන මූලාශ්‍ර"
+  },
+  "countries": {
+    "AE": {
+      "name": "එක්සත් අරාබි එමීර් රාජ්‍යය",
+      "capital": "අබුඩාබි",
+      "emb_name": "එක්සත් අරාබි එමීර් රාජ්‍යය — උපදේශක / නාගරික රාමුව",
+      "emb_native": "اللجنة الوطنية للانتخابات",
+      "chamber_name": "Majlis Watani Itihadi (Federal National Council)",
+      "legal_citation": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (එක්සත් අරාබි එමීර් රාජ්‍යය), වගන්ති 68–92",
+      "legal_summary": "එක්සත් අරාබි එමීර් රාජ්‍යය — උපදේශක / නාගරික රාමුව යනු අබුඩාබි හි පිහිටි උපදේශක / නාගරික රාමුව ආයතනයකි. නීතිමය පදනම: ආණ්ඩුක්‍රම ව්‍යවස්ථාව (එක්සත් අරාබි එමීර් රාජ්‍යය), වගන්ති 68–92.",
+      "elections_conducted": "Majlis Watani Itihadi (Federal National Council) (Unicameral, Single Non-Transferable Vote (SNTV)) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ 25 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (එක්සත් අරාබි එමීර් රාජ්‍යය), වගන්ති 68–92 · අබුඩාබි",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් එක්සත් අරාබි එමීර් රාජ්‍යය හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "උපදේශක / නාගරික රාමුව",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · ආණ්ඩුක්‍රම ව්‍යවස්ථා පදනම",
+          "detail": "එක්සත් අරාබි එමීර් රාජ්‍යය — උපදේශක / නාගරික රාමුව (අබුඩාබි)"
+        },
+        {
+          "year": "Charter",
+          "title": "ප්‍රධාන නීතිමය මූලාශ්‍රය",
+          "detail": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (එක්සත් අරාබි එමීර් රාජ්‍යය), වගන්ති 68–92"
+        },
+        {
+          "year": "2023",
+          "title": "පවත්වන මැතිවරණ",
+          "detail": "2023-10-07"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2019-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "උපදේශක / නාගරික රාමුව",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ 25 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "නායකත්වය සහ පත්කිරීම්",
+          "title": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (එක්සත් අරාබි එමීර් රාජ්‍යය), වගන්ති 68–92",
+          "body": "අබුඩාබි"
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Unicameral",
+          "body": "7 Emirates"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "එක්සත් අරාබි එමීර් රාජ්‍යය — උපදේශක / නාගරික රාමුව",
+          "body": "අබුඩාබි (2019-11-01)"
+        }
+      ]
+    },
+    "AF": {
+      "name": "ඇෆ්ගනිස්ථානය",
+      "capital": "කාබුල්",
+      "emb_name": "ඇෆ්ගනිස්ථානය — උපදේශක / නාගරික රාමුව",
+      "emb_native": "د افغانستان د ټاکنو خپلواک کمیسیون",
+      "chamber_name": "Wolesi Jirga (House of the People)",
+      "legal_citation": "2004 ආණ්ඩුක්‍රම ව්‍යවස්ථාව (අත්හිටුවා ඇත (2021))",
+      "legal_summary": "ඇෆ්ගනිස්ථානය — උපදේශක / නාගරික රාමුව යනු කාබුල් හි පිහිටි උපදේශක / නාගරික රාමුව ආයතනයකි. නීතිමය පදනම: 2004 ආණ්ඩුක්‍රම ව්‍යවස්ථාව (අත්හිටුවා ඇත (2021)).",
+      "elections_conducted": "Wolesi Jirga (House of the People) (Bicameral, Not applicable) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ N/A සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "2004 ආණ්ඩුක්‍රම ව්‍යවස්ථාව (අත්හිටුවා ඇත (2021)) · කාබුල්",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් ඇෆ්ගනිස්ථානය හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "උපදේශක / නාගරික රාමුව",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · ආණ්ඩුක්‍රම ව්‍යවස්ථා පදනම",
+          "detail": "ඇෆ්ගනිස්ථානය — උපදේශක / නාගරික රාමුව (කාබුල්)"
+        },
+        {
+          "year": "Charter",
+          "title": "ප්‍රධාන නීතිමය මූලාශ්‍රය",
+          "detail": "2004 ආණ්ඩුක්‍රම ව්‍යවස්ථාව (අත්හිටුවා ඇත (2021))"
+        },
+        {
+          "year": "2018",
+          "title": "පවත්වන මැතිවරණ",
+          "detail": "2018-10-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "උපදේශක / නාගරික රාමුව",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ N/A සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "නායකත්වය සහ පත්කිරීම්",
+          "title": "2004 ආණ්ඩුක්‍රම ව්‍යවස්ථාව (අත්හිටුවා ඇත (2021))",
+          "body": "කාබුල්"
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Bicameral",
+          "body": "34 Provinces"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "ඇෆ්ගනිස්ථානය — උපදේශක / නාගරික රාමුව",
+          "body": "කාබුල් (2018-10-01)"
+        }
+      ]
+    },
+    "AM": {
+      "name": "ආර්මේනියාව",
+      "capital": "යේරවාන්",
+      "emb_name": "ආර්මේනියාව — ස්වාධීන කොමිසම",
+      "emb_native": "Հայաստանի Հանրապետության կենտրոնական ընտրական հանձնաժողով",
+      "chamber_name": "Azgayin Zhoghov (National Assembly)",
+      "legal_citation": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ආර්මේනියාව) (2015), වගන්තිය 194",
+      "legal_summary": "ආර්මේනියාව — ස්වාධීන කොමිසම යනු යේරවාන් හි පිහිටි ස්වාධීන කොමිසම ආයතනයකි. නීතිමය පදනම: ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ආර්මේනියාව) (2015), වගන්තිය 194.",
+      "elections_conducted": "Azgayin Zhoghov (National Assembly) (Unicameral, List Proportional Representation) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ආර්මේනියාව) (2015), වගන්තිය 194 · යේරවාන්",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් ආර්මේනියාව හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "105 · West Asia",
+      "timeline": [
+        {
+          "year": "1995",
+          "title": "01 · ආණ්ඩුක්‍රම ව්‍යවස්ථා පදනම",
+          "detail": "ආර්මේනියාව — ස්වාධීන කොමිසම (යේරවාන්)"
+        },
+        {
+          "year": "Charter",
+          "title": "ප්‍රධාන නීතිමය මූලාශ්‍රය",
+          "detail": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ආර්මේනියාව) (2015), වගන්තිය 194"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "18",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "පවත්වන මැතිවරණ",
+          "title": "List Proportional Representation",
+          "body": "Azgayin Zhoghov (National Assembly) (Unicameral, List Proportional Representation) මැතිවරණ පවත්වයි."
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Unicameral",
+          "body": "11 (10 Marzer & Yerevan Capital)"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "ආර්මේනියාව — ස්වාධීන කොමිසම",
+          "body": "යේරවාන් (2026-06-07)"
+        }
+      ]
+    },
+    "AZ": {
+      "name": "අසර්බයිජාන්",
+      "capital": "බාකු",
+      "emb_name": "අසර්බයිජාන් — ස්වාධීන කොමිසම",
+      "emb_native": "Azərbaycan Respublikasının Mərkəzi Seçki Komissiyası",
+      "chamber_name": "Milli Majlis (National Assembly)",
+      "legal_citation": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (අසර්බයිජාන්)",
+      "legal_summary": "අසර්බයිජාන් — ස්වාධීන කොමිසම යනු බාකු හි පිහිටි ස්වාධීන කොමිසම ආයතනයකි. නීතිමය පදනම: ආණ්ඩුක්‍රම ව්‍යවස්ථාව (අසර්බයිජාන්).",
+      "elections_conducted": "Milli Majlis (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (අසර්බයිජාන්) · බාකු",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් අසර්බයිජාන් හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "125 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · ආණ්ඩුක්‍රම ව්‍යවස්ථා පදනම",
+          "detail": "අසර්බයිජාන් — ස්වාධීන කොමිසම (බාකු)"
+        },
+        {
+          "year": "Charter",
+          "title": "ප්‍රධාන නීතිමය මූලාශ්‍රය",
+          "detail": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (අසර්බයිජාන්)"
+        },
+        {
+          "year": "2024",
+          "title": "පවත්වන මැතිවරණ",
+          "detail": "2024-09-01"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "18",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "පවත්වන මැතිවරණ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Milli Majlis (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) මැතිවරණ පවත්වයි."
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Unicameral",
+          "body": "66 Districts, 12 Cities & 1 Autonomous Republic (Nakhchivan)"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "අසර්බයිජාන් — ස්වාධීන කොමිසම",
+          "body": "බාකු (2005-01-01)"
+        }
+      ]
+    },
+    "BD": {
+      "name": "බංගලාදේශය",
+      "capital": "ඩකා",
+      "emb_name": "බංගලාදේශය — ස්වාධීන කොමිසම",
+      "emb_native": "বাংলাদেশ নির্বাচন কমিশন",
+      "chamber_name": "Jatiya Sangsad (Parliament)",
+      "legal_citation": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (බංගලාදේශය), වගන්ති 118–126",
+      "legal_summary": "බංගලාදේශය — ස්වාධීන කොමිසම යනු ඩකා හි පිහිටි ස්වාධීන කොමිසම ආයතනයකි. නීතිමය පදනම: ආණ්ඩුක්‍රම ව්‍යවස්ථාව (බංගලාදේශය), වගන්ති 118–126.",
+      "elections_conducted": "Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP)) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (බංගලාදේශය), වගන්ති 118–126 · ඩකා",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් බංගලාදේශය හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "350 · South Asia",
+      "timeline": [
+        {
+          "year": "1972",
+          "title": "01 · ආණ්ඩුක්‍රම ව්‍යවස්ථා පදනම",
+          "detail": "බංගලාදේශය — ස්වාධීන කොමිසම (ඩකා)"
+        },
+        {
+          "year": "Charter",
+          "title": "ප්‍රධාන නීතිමය මූලාශ්‍රය",
+          "detail": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (බංගලාදේශය), වගන්ති 118–126"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "18",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "පවත්වන මැතිවරණ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP)) මැතිවරණ පවත්වයි."
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Unicameral",
+          "body": "8 Divisions (64 Districts)"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "බංගලාදේශය — ස්වාධීන කොමිසම",
+          "body": "ඩකා (2026-02-12)"
+        }
+      ]
+    },
+    "BH": {
+      "name": "බහරේන්",
+      "capital": "මැනමා",
+      "emb_name": "බහරේන් — රාජ්‍ය / අමාත්‍යාංශ",
+      "emb_native": "اللجنة العليا للإشراف على سلامة الانتخاب",
+      "chamber_name": "Majlis Al-Nuwab (Council of Representatives)",
+      "legal_citation": "2002 ආණ්ඩුක්‍රම ව්‍යවස්ථාව (බහරේන්)",
+      "legal_summary": "බහරේන් — රාජ්‍ය / අමාත්‍යාංශ යනු මැනමා හි පිහිටි රාජ්‍ය / අමාත්‍යාංශ ආයතනයකි. නීතිමය පදනම: 2002 ආණ්ඩුක්‍රම ව්‍යවස්ථාව (බහරේන්).",
+      "elections_conducted": "Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ 20 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "2002 ආණ්ඩුක්‍රම ව්‍යවස්ථාව (බහරේන්) · මැනමා",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් බහරේන් හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "40 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · ආණ්ඩුක්‍රම ව්‍යවස්ථා පදනම",
+          "detail": "බහරේන් — රාජ්‍ය / අමාත්‍යාංශ (මැනමා)"
+        },
+        {
+          "year": "Charter",
+          "title": "ප්‍රධාන නීතිමය මූලාශ්‍රය",
+          "detail": "2002 ආණ්ඩුක්‍රම ව්‍යවස්ථාව (බහරේන්)"
+        },
+        {
+          "year": "2022",
+          "title": "පවත්වන මැතිවරණ",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2022-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "20",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ 20 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "පවත්වන මැතිවරණ",
+          "title": "Two-Round Majority",
+          "body": "Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority) මැතිවරණ පවත්වයි."
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Bicameral",
+          "body": "4 Governorates"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "බහරේන් — රාජ්‍ය / අමාත්‍යාංශ",
+          "body": "මැනමා (2022-11-01)"
+        }
+      ]
+    },
+    "BN": {
+      "name": "බෲනායි",
+      "capital": "බන්ඩර් සෙරී බෙගවන්",
+      "emb_name": "බෲනායි — උපදේශක / නාගරික රාමුව",
+      "emb_native": "Majlis Mesyuarat Negeri",
+      "chamber_name": "Majlis Mesyuarat Negara (Legislative Council)",
+      "legal_citation": "1959 ආණ්ඩුක්‍රම ව්‍යවස්ථාව (අත්හිටුවා ඇත (1962))",
+      "legal_summary": "බෲනායි — උපදේශක / නාගරික රාමුව යනු බන්ඩර් සෙරී බෙගවන් හි පිහිටි උපදේශක / නාගරික රාමුව ආයතනයකි. නීතිමය පදනම: 1959 ආණ්ඩුක්‍රම ව්‍යවස්ථාව (අත්හිටුවා ඇත (1962)).",
+      "elections_conducted": "Majlis Mesyuarat Negara (Legislative Council) (Unicameral, Consultative (Appointed Council)) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ N/A සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "1959 ආණ්ඩුක්‍රම ව්‍යවස්ථාව (අත්හිටුවා ඇත (1962)) · බන්ඩර් සෙරී බෙගවන්",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් බෲනායි හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "උපදේශක / නාගරික රාමුව",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "ප්‍රධාන නීතිමය මූලාශ්‍රය",
+          "detail": "1959 ආණ්ඩුක්‍රම ව්‍යවස්ථාව (අත්හිටුවා ඇත (1962))"
+        },
+        {
+          "year": "2023",
+          "title": "පවත්වන මැතිවරණ",
+          "detail": "2023-01-20"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2023-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "උපදේශක / නාගරික රාමුව",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ N/A සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "නායකත්වය සහ පත්කිරීම්",
+          "title": "1959 ආණ්ඩුක්‍රම ව්‍යවස්ථාව (අත්හිටුවා ඇත (1962))",
+          "body": "බන්ඩර් සෙරී බෙගවන්"
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Unicameral",
+          "body": "4 Districts (Daerah)"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "බෲනායි — උපදේශක / නාගරික රාමුව",
+          "body": "බන්ඩර් සෙරී බෙගවන් (2023-05-01)"
+        }
+      ]
+    },
+    "BT": {
+      "name": "භූතානය",
+      "capital": "තිම්පු",
+      "emb_name": "භූතානය — ස්වාධීන කොමිසම",
+      "emb_native": "རྒྱལ་ཡོངས་འོས་བསྡུའི་ལྷན་ཚོགས།",
+      "chamber_name": "Tshogdu (National Assembly)",
+      "legal_citation": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (රාජධානිය භූතානය), වගන්තිය 24",
+      "legal_summary": "භූතානය — ස්වාධීන කොමිසම යනු තිම්පු හි පිහිටි ස්වාධීන කොමිසම ආයතනයකි. නීතිමය පදනම: ආණ්ඩුක්‍රම ව්‍යවස්ථාව (රාජධානිය භූතානය), වගන්තිය 24.",
+      "elections_conducted": "Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP)) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (රාජධානිය භූතානය), වගන්තිය 24 · තිම්පු",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් භූතානය හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "47 · South Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · ආණ්ඩුක්‍රම ව්‍යවස්ථා පදනම",
+          "detail": "භූතානය — ස්වාධීන කොමිසම (තිම්පු)"
+        },
+        {
+          "year": "Charter",
+          "title": "ප්‍රධාන නීතිමය මූලාශ්‍රය",
+          "detail": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (රාජධානිය භූතානය), වගන්තිය 24"
+        },
+        {
+          "year": "2024",
+          "title": "පවත්වන මැතිවරණ",
+          "detail": "2024-01-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "18",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "පවත්වන මැතිවරණ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP)) මැතිවරණ පවත්වයි."
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Bicameral",
+          "body": "20 Dzongkhags (Districts)"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "භූතානය — ස්වාධීන කොමිසම",
+          "body": "තිම්පු (2018-10-01)"
+        }
+      ]
+    },
+    "CN": {
+      "name": "චීනය",
+      "capital": "බෙයිජිං",
+      "emb_name": "චීනය — රාජ්‍ය / අමාත්‍යාංශ",
+      "emb_native": "全国人民代表大会常务委员会",
+      "chamber_name": "Quanguo Renmin Daibiao Dahui (National People's Congress)",
+      "legal_citation": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (මහජන ජනරජය චීනය) (1982)",
+      "legal_summary": "චීනය — රාජ්‍ය / අමාත්‍යාංශ යනු බෙයිජිං හි පිහිටි රාජ්‍ය / අමාත්‍යාංශ ආයතනයකි. නීතිමය පදනම: ආණ්ඩුක්‍රම ව්‍යවස්ථාව (මහජන ජනරජය චීනය) (1982).",
+      "elections_conducted": "Quanguo Renmin Daibiao Dahui (National People's Congress) (Unicameral, Indirect Tiered Congress) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (මහජන ජනරජය චීනය) (1982) · බෙයිජිං",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් චීනය හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "2,977 · East Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · ආණ්ඩුක්‍රම ව්‍යවස්ථා පදනම",
+          "detail": "චීනය — රාජ්‍ය / අමාත්‍යාංශ (බෙයිජිං)"
+        },
+        {
+          "year": "Charter",
+          "title": "ප්‍රධාන නීතිමය මූලාශ්‍රය",
+          "detail": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (මහජන ජනරජය චීනය) (1982)"
+        },
+        {
+          "year": "2023",
+          "title": "පවත්වන මැතිවරණ",
+          "detail": "2023-03-05"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "18",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "පවත්වන මැතිවරණ",
+          "title": "Indirect Tiered Congress",
+          "body": "Quanguo Renmin Daibiao Dahui (National People's Congress) (Unicameral, Indirect Tiered Congress) මැතිවරණ පවත්වයි."
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Unicameral",
+          "body": "34 (23 Provinces, 5 Autonomous Regions, 4 Municipalities & 2 SARs)"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "චීනය — රාජ්‍ය / අමාත්‍යාංශ",
+          "body": "බෙයිජිං (2020-01-01)"
+        }
+      ]
+    },
+    "CY": {
+      "name": "සයිප්‍රස්",
+      "capital": "නිකොසියා",
+      "emb_name": "සයිප්‍රස් — රාජ්‍ය / අමාත්‍යාංශ",
+      "emb_native": "Κεντρική Υπηρεσία Εκλογών",
+      "chamber_name": "Vouli Antiprosopon (House of Representatives)",
+      "legal_citation": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ජනරජය සයිප්‍රස්) (1960), වගන්තිය 62",
+      "legal_summary": "සයිප්‍රස් — රාජ්‍ය / අමාත්‍යාංශ යනු නිකොසියා හි පිහිටි රාජ්‍ය / අමාත්‍යාංශ ආයතනයකි. නීතිමය පදනම: ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ජනරජය සයිප්‍රස්) (1960), වගන්තිය 62.",
+      "elections_conducted": "Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ජනරජය සයිප්‍රස්) (1960), වගන්තිය 62 · නිකොසියා",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් සයිප්‍රස් හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "56 · West Asia",
+      "timeline": [
+        {
+          "year": "1960",
+          "title": "01 · ආණ්ඩුක්‍රම ව්‍යවස්ථා පදනම",
+          "detail": "සයිප්‍රස් — රාජ්‍ය / අමාත්‍යාංශ (නිකොසියා)"
+        },
+        {
+          "year": "Charter",
+          "title": "ප්‍රධාන නීතිමය මූලාශ්‍රය",
+          "detail": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ජනරජය සයිප්‍රස්) (1960), වගන්තිය 62"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "18",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "පවත්වන මැතිවරණ",
+          "title": "List Proportional Representation",
+          "body": "Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation) මැතිවරණ පවත්වයි."
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "සයිප්‍රස් — රාජ්‍ය / අමාත්‍යාංශ",
+          "body": "නිකොසියා (2021-06-01)"
+        }
+      ]
+    },
+    "GE": {
+      "name": "ජෝර්ජියා",
+      "capital": "ටිබිලිසි",
+      "emb_name": "ජෝර්ජියා — ස්වාධීන කොමිසම",
+      "emb_native": "საქართველოს ცენტრალური საარჩევნო კომისია",
+      "chamber_name": "Sakartvelos Parlamenti (Parliament)",
+      "legal_citation": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ජෝර්ජියා)",
+      "legal_summary": "ජෝර්ජියා — ස්වාධීන කොමිසම යනු ටිබිලිසි හි පිහිටි ස්වාධීන කොමිසම ආයතනයකි. නීතිමය පදනම: ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ජෝර්ජියා).",
+      "elections_conducted": "Sakartvelos Parlamenti (Parliament) (Unicameral, List Proportional Representation) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ජෝර්ජියා) · ටිබිලිසි",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් ජෝර්ජියා හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "150 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · ආණ්ඩුක්‍රම ව්‍යවස්ථා පදනම",
+          "detail": "ජෝර්ජියා — ස්වාධීන කොමිසම (ටිබිලිසි)"
+        },
+        {
+          "year": "Charter",
+          "title": "ප්‍රධාන නීතිමය මූලාශ්‍රය",
+          "detail": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ජෝර්ජියා)"
+        },
+        {
+          "year": "2024",
+          "title": "පවත්වන මැතිවරණ",
+          "detail": "2024-10-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "18",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "පවත්වන මැතිවරණ",
+          "title": "List Proportional Representation",
+          "body": "Sakartvelos Parlamenti (Parliament) (Unicameral, List Proportional Representation) මැතිවරණ පවත්වයි."
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Unicameral",
+          "body": "12 (9 Regions, 2 Autonomous Republics & Tbilisi Capital)"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "ජෝර්ජියා — ස්වාධීන කොමිසම",
+          "body": "ටිබිලිසි (2005-01-01)"
+        }
+      ]
+    },
+    "ID": {
+      "name": "ඉන්දුනීසියාව",
+      "capital": "ජකාර්තා",
+      "emb_name": "ඉන්දුනීසියාව — ස්වාධීන කොමිසම",
+      "emb_native": "Komisi Pemilihan Umum Republik Indonesia",
+      "chamber_name": "Dewan Perwakilan Rakyat (House of Representatives)",
+      "legal_citation": "1945 ආණ්ඩුක්‍රම ව්‍යවස්ථාව (වගන්තිය 22E)",
+      "legal_summary": "ඉන්දුනීසියාව — ස්වාධීන කොමිසම යනු ජකාර්තා හි පිහිටි ස්වාධීන කොමිසම ආයතනයකි. නීතිමය පදනම: 1945 ආණ්ඩුක්‍රම ව්‍යවස්ථාව (වගන්තිය 22E).",
+      "elections_conducted": "Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ 17 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "1945 ආණ්ඩුක්‍රම ව්‍යවස්ථාව (වගන්තිය 22E) · ජකාර්තා",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් ඉන්දුනීසියාව හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "580 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · ආණ්ඩුක්‍රම ව්‍යවස්ථා පදනම",
+          "detail": "ඉන්දුනීසියාව — ස්වාධීන කොමිසම (ජකාර්තා)"
+        },
+        {
+          "year": "Charter",
+          "title": "ප්‍රධාන නීතිමය මූලාශ්‍රය",
+          "detail": "1945 ආණ්ඩුක්‍රම ව්‍යවස්ථාව (වගන්තිය 22E)"
+        },
+        {
+          "year": "2024",
+          "title": "පවත්වන මැතිවරණ",
+          "detail": "2024-02-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "17",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ 17 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "පවත්වන මැතිවරණ",
+          "title": "List Proportional Representation",
+          "body": "Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation) මැතිවරණ පවත්වයි."
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Unicameral",
+          "body": "38 Provinces (including Special Regions)"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "ඉන්දුනීසියාව — ස්වාධීන කොමිසම",
+          "body": "ජකාර්තා (2024-02-01)"
+        }
+      ]
+    },
+    "IL": {
+      "name": "ඊශ්‍රායලය",
+      "capital": "ජෙරුසලම",
+      "emb_name": "ඊශ්‍රායලය — මිශ්‍ර අධීක්ෂණ",
+      "emb_native": "ועדת הבחירות המרכזית",
+      "chamber_name": "Knesset (Parliament)",
+      "legal_citation": "මූලික නීතිය: නෙසෙට් (1958)",
+      "legal_summary": "ඊශ්‍රායලය — මිශ්‍ර අධීක්ෂණ යනු ජෙරුසලම හි පිහිටි මිශ්‍ර අධීක්ෂණ ආයතනයකි. නීතිමය පදනම: මූලික නීතිය: නෙසෙට් (1958).",
+      "elections_conducted": "Knesset (Parliament) (Unicameral, List Proportional Representation) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "මූලික නීතිය: නෙසෙට් (1958) · ජෙරුසලම",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් ඊශ්‍රායලය හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "120 · West Asia",
+      "timeline": [
+        {
+          "year": "1949",
+          "title": "01 · ආණ්ඩුක්‍රම ව්‍යවස්ථා පදනම",
+          "detail": "ඊශ්‍රායලය — මිශ්‍ර අධීක්ෂණ (ජෙරුසලම)"
+        },
+        {
+          "year": "Charter",
+          "title": "ප්‍රධාන නීතිමය මූලාශ්‍රය",
+          "detail": "මූලික නීතිය: නෙසෙට් (1958)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "18",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "පවත්වන මැතිවරණ",
+          "title": "List Proportional Representation",
+          "body": "Knesset (Parliament) (Unicameral, List Proportional Representation) මැතිවරණ පවත්වයි."
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "ඊශ්‍රායලය — මිශ්‍ර අධීක්ෂණ",
+          "body": "ජෙරුසලම (2005-01-01)"
+        }
+      ]
+    },
+    "IN": {
+      "name": "භාරත ජනරජය",
+      "capital": "නව දිල්ලිය",
+      "emb_name": "ඉන්දීය මැතිවරණ කොමිසම",
+      "emb_native": "भारत निर्वाचन आयोग",
+      "chamber_name": "ඉන්දියානු පාර්ලිමේන්තුව",
+      "legal_citation": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (භාරත ජනරජය), වගන්තිය 324",
+      "legal_summary": "ඉන්දීය මැතිවරණ කොමිසම යනු නව දිල්ලිය හි පිහිටි ස්වාධීන කොමිසම ආයතනයකි. නීතිමය පදනම: ආණ්ඩුක්‍රම ව්‍යවස්ථාව (භාරත ජනරජය), වගන්තිය 324.",
+      "elections_conducted": "ඉන්දියානු පාර්ලිමේන්තුව (Bicameral, First-Past-the-Post (FPTP)) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (භාරත ජනරජය), වගන්තිය 324 · නව දිල්ලිය",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් භාරත ජනරජය හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "543 · South Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · ආණ්ඩුක්‍රම ව්‍යවස්ථා පදනම",
+          "detail": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (භාරත ජනරජය), වගන්තිය 324 · 1950"
+        },
+        {
+          "year": "1951",
+          "title": "ප්‍රධාන නීතිමය මූලාශ්‍රය",
+          "detail": "ඉන්දීය මැතිවරණ කොමිසම · 1951"
+        },
+        {
+          "year": "2013",
+          "title": "EVM + VVPAT",
+          "detail": "EVM + VVPAT · 2013"
+        },
+        {
+          "year": "2023",
+          "title": "නායකත්වය සහ පත්කිරීම්",
+          "detail": "ඉන්දීය මැතිවරණ කොමිසම · 2023"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "18",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "පවත්වන මැතිවරණ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "ඉන්දියානු පාර්ලිමේන්තුව (Bicameral, First-Past-the-Post (FPTP)) මැතිවරණ පවත්වයි."
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Bicameral",
+          "body": "36 (28 States & 8 Union Territories)"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "ඉන්දීය මැතිවරණ කොමිසම",
+          "body": "නව දිල්ලිය (2022-08-01)"
+        }
+      ]
+    },
+    "IQ": {
+      "name": "ඉරාකය",
+      "capital": "බැග්ඩැඩ්",
+      "emb_name": "ඉරාකය — ස්වාධීන කොමිසම",
+      "emb_native": "المفوضية العليا المستقلة للانتخابات",
+      "chamber_name": "Council of Representatives of Iraq",
+      "legal_citation": "2005 ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ඉරාකය), වගන්තිය 102",
+      "legal_summary": "ඉරාකය — ස්වාධීන කොමිසම යනු බැග්ඩැඩ් හි පිහිටි ස්වාධීන කොමිසම ආයතනයකි. නීතිමය පදනම: 2005 ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ඉරාකය), වගන්තිය 102.",
+      "elections_conducted": "Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "2005 ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ඉරාකය), වගන්තිය 102 · බැග්ඩැඩ්",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් ඉරාකය හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "329 · West Asia",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · ආණ්ඩුක්‍රම ව්‍යවස්ථා පදනම",
+          "detail": "ඉරාකය — ස්වාධීන කොමිසම (බැග්ඩැඩ්)"
+        },
+        {
+          "year": "Charter",
+          "title": "ප්‍රධාන නීතිමය මූලාශ්‍රය",
+          "detail": "2005 ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ඉරාකය), වගන්තිය 102"
+        },
+        {
+          "year": "2025",
+          "title": "පවත්වන මැතිවරණ",
+          "detail": "2025-11-11"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2022-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "18",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "පවත්වන මැතිවරණ",
+          "title": "Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)",
+          "body": "Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) මැතිවරණ පවත්වයි."
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Unicameral",
+          "body": "19 Governorates (including 4 in Kurdistan Region)"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "ඉරාකය — ස්වාධීන කොමිසම",
+          "body": "බැග්ඩැඩ් (2022-01-01)"
+        }
+      ]
+    },
+    "IR": {
+      "name": "ඉරානය",
+      "capital": "ටෙහ්රාන්",
+      "emb_name": "ඉරානය — මිශ්‍ර අධීක්ෂණ",
+      "emb_native": "شورای نگهبان و ستاد انتخابات کشور",
+      "chamber_name": "Majles Shoraye Eslami (Islamic Parliament of Iran)",
+      "legal_citation": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ඉස්ලාමීය ජනරජය ඉරානය), වගන්තිය 99",
+      "legal_summary": "ඉරානය — මිශ්‍ර අධීක්ෂණ යනු ටෙහ්රාන් හි පිහිටි මිශ්‍ර අධීක්ෂණ ආයතනයකි. නීතිමය පදනම: ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ඉස්ලාමීය ජනරජය ඉරානය), වගන්තිය 99.",
+      "elections_conducted": "Majles Shoraye Eslami (Islamic Parliament of Iran) (Unicameral, Two-Round Majority) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ඉස්ලාමීය ජනරජය ඉරානය), වගන්තිය 99 · ටෙහ්රාන්",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් ඉරානය හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "290 · South Asia",
+      "timeline": [
+        {
+          "year": "1979",
+          "title": "01 · ආණ්ඩුක්‍රම ව්‍යවස්ථා පදනම",
+          "detail": "ඉරානය — මිශ්‍ර අධීක්ෂණ (ටෙහ්රාන්)"
+        },
+        {
+          "year": "Charter",
+          "title": "ප්‍රධාන නීතිමය මූලාශ්‍රය",
+          "detail": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ඉස්ලාමීය ජනරජය ඉරානය), වගන්තිය 99"
+        },
+        {
+          "year": "2024",
+          "title": "පවත්වන මැතිවරණ",
+          "detail": "2024-05-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2022-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "18",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "පවත්වන මැතිවරණ",
+          "title": "Two-Round Majority",
+          "body": "Majles Shoraye Eslami (Islamic Parliament of Iran) (Unicameral, Two-Round Majority) මැතිවරණ පවත්වයි."
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Unicameral",
+          "body": "31 Provinces"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "ඉරානය — මිශ්‍ර අධීක්ෂණ",
+          "body": "ටෙහ්රාන් (2022-05-01)"
+        }
+      ]
+    },
+    "JO": {
+      "name": "ජෝර්දානය",
+      "capital": "අම්මාන්",
+      "emb_name": "ජෝර්දානය — ස්වාධීන කොමිසම",
+      "emb_native": "الهيئة المستقلة للانتخاب",
+      "chamber_name": "Majlis Al-Nuwaab (House of Representatives)",
+      "legal_citation": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ජෝර්දානය) (2011 සංශෝධන), වගන්තිය 67",
+      "legal_summary": "ජෝර්දානය — ස්වාධීන කොමිසම යනු අම්මාන් හි පිහිටි ස්වාධීන කොමිසම ආයතනයකි. නීතිමය පදනම: ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ජෝර්දානය) (2011 සංශෝධන), වගන්තිය 67.",
+      "elections_conducted": "Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ජෝර්දානය) (2011 සංශෝධන), වගන්තිය 67 · අම්මාන්",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් ජෝර්දානය හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "138 · West Asia",
+      "timeline": [
+        {
+          "year": "2012",
+          "title": "01 · ආණ්ඩුක්‍රම ව්‍යවස්ථා පදනම",
+          "detail": "ජෝර්දානය — ස්වාධීන කොමිසම (අම්මාන්)"
+        },
+        {
+          "year": "Charter",
+          "title": "ප්‍රධාන නීතිමය මූලාශ්‍රය",
+          "detail": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ජෝර්දානය) (2011 සංශෝධන), වගන්තිය 67"
+        },
+        {
+          "year": "2024",
+          "title": "පවත්වන මැතිවරණ",
+          "detail": "2024-09-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2024-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "18",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "පවත්වන මැතිවරණ",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) මැතිවරණ පවත්වයි."
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Bicameral",
+          "body": "12 Governorates"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "ජෝර්දානය — ස්වාධීන කොමිසම",
+          "body": "අම්මාන් (2024-10-01)"
+        }
+      ]
+    },
+    "JP": {
+      "name": "ජපානය",
+      "capital": "ටෝකියෝ",
+      "emb_name": "ජපානය — රාජ්‍ය / අමාත්‍යාංශ",
+      "emb_native": "中央選挙管理会",
+      "chamber_name": "Shugiin (House of Representatives)",
+      "legal_citation": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ජපානය) (1947), වගන්ති 43–47",
+      "legal_summary": "ජපානය — රාජ්‍ය / අමාත්‍යාංශ යනු ටෝකියෝ හි පිහිටි රාජ්‍ය / අමාත්‍යාංශ ආයතනයකි. නීතිමය පදනම: ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ජපානය) (1947), වගන්ති 43–47.",
+      "elections_conducted": "Shugiin (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ජපානය) (1947), වගන්ති 43–47 · ටෝකියෝ",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් ජපානය හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "465 · East Asia",
+      "timeline": [
+        {
+          "year": "1952",
+          "title": "01 · ආණ්ඩුක්‍රම ව්‍යවස්ථා පදනම",
+          "detail": "ජපානය — රාජ්‍ය / අමාත්‍යාංශ (ටෝකියෝ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ප්‍රධාන නීතිමය මූලාශ්‍රය",
+          "detail": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ජපානය) (1947), වගන්ති 43–47"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "18",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "පවත්වන මැතිවරණ",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Shugiin (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) මැතිවරණ පවත්වයි."
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Bicameral",
+          "body": "47 Prefectures"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "ජපානය — රාජ්‍ය / අමාත්‍යාංශ",
+          "body": "ටෝකියෝ (2022-07-01)"
+        }
+      ]
+    },
+    "KG": {
+      "name": "කීර්ගිස්තානය",
+      "capital": "බිෂ්කෙක්",
+      "emb_name": "කීර්ගිස්තානය — ස්වාධීන කොමිසම",
+      "emb_native": "Кыргыз Республикасынын Борбордук шайлоо комиссиясы",
+      "chamber_name": "Jogorku Kenesh (Supreme Council)",
+      "legal_citation": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (කීර්ගිස්තානය) (2021), වගන්ති 2 & 107",
+      "legal_summary": "කීර්ගිස්තානය — ස්වාධීන කොමිසම යනු බිෂ්කෙක් හි පිහිටි ස්වාධීන කොමිසම ආයතනයකි. නීතිමය පදනම: ආණ්ඩුක්‍රම ව්‍යවස්ථාව (කීර්ගිස්තානය) (2021), වගන්ති 2 & 107.",
+      "elections_conducted": "Jogorku Kenesh (Supreme Council) (Unicameral, Single Non-Transferable Vote (SNTV)) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (කීර්ගිස්තානය) (2021), වගන්ති 2 & 107 · බිෂ්කෙක්",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් කීර්ගිස්තානය හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "90 · Central Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · ආණ්ඩුක්‍රම ව්‍යවස්ථා පදනම",
+          "detail": "කීර්ගිස්තානය — ස්වාධීන කොමිසම (බිෂ්කෙක්)"
+        },
+        {
+          "year": "Charter",
+          "title": "ප්‍රධාන නීතිමය මූලාශ්‍රය",
+          "detail": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (කීර්ගිස්තානය) (2021), වගන්ති 2 & 107"
+        },
+        {
+          "year": "2025",
+          "title": "පවත්වන මැතිවරණ",
+          "detail": "2025-11-30"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2021-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "18",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "පවත්වන මැතිවරණ",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Jogorku Kenesh (Supreme Council) (Unicameral, Single Non-Transferable Vote (SNTV)) මැතිවරණ පවත්වයි."
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Unicameral",
+          "body": "9 (7 Regions & 2 Cities: Bishkek, Osh)"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "කීර්ගිස්තානය — ස්වාධීන කොමිසම",
+          "body": "බිෂ්කෙක් (2021-11-01)"
+        }
+      ]
+    },
+    "KH": {
+      "name": "කාම්බෝජය",
+      "capital": "නොම් පෙන්",
+      "emb_name": "කාම්බෝජය — ස්වාධීන කොමිසම",
+      "emb_native": "គណៈកម្មាធិការជាតិរៀបចំការបោះឆ្នោត",
+      "chamber_name": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly)",
+      "legal_citation": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (කාම්බෝජය) (වගන්තිය 150 නව)",
+      "legal_summary": "කාම්බෝජය — ස්වාධීන කොමිසම යනු නොම් පෙන් හි පිහිටි ස්වාධීන කොමිසම ආයතනයකි. නීතිමය පදනම: ආණ්ඩුක්‍රම ව්‍යවස්ථාව (කාම්බෝජය) (වගන්තිය 150 නව).",
+      "elections_conducted": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (කාම්බෝජය) (වගන්තිය 150 නව) · නොම් පෙන්",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් කාම්බෝජය හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "125 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1997",
+          "title": "01 · ආණ්ඩුක්‍රම ව්‍යවස්ථා පදනම",
+          "detail": "කාම්බෝජය — ස්වාධීන කොමිසම (නොම් පෙන්)"
+        },
+        {
+          "year": "Charter",
+          "title": "ප්‍රධාන නීතිමය මූලාශ්‍රය",
+          "detail": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (කාම්බෝජය) (වගන්තිය 150 නව)"
+        },
+        {
+          "year": "2023",
+          "title": "පවත්වන මැතිවරණ",
+          "detail": "2023-07-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2019-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "18",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "පවත්වන මැතිවරණ",
+          "title": "List Proportional Representation",
+          "body": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation) මැතිවරණ පවත්වයි."
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Bicameral",
+          "body": "25 (24 Provinces & Phnom Penh Municipality)"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "කාම්බෝජය — ස්වාධීන කොමිසම",
+          "body": "නොම් පෙන් (2019-12-01)"
+        }
+      ]
+    },
+    "KP": {
+      "name": "උතුරු කොරියාව",
+      "capital": "පියොන්යෑං",
+      "emb_name": "උතුරු කොරියාව — රාජ්‍ය / අමාත්‍යාංශ",
+      "emb_native": "조선민주주의인민공화국 중앙선거지도위원회",
+      "chamber_name": "Choe Go In Min Hoe Ui (Supreme People's Assembly)",
+      "legal_citation": "සමාජවාදී ව්‍යවස්ථාව (උතුරු කොරියාව)",
+      "legal_summary": "උතුරු කොරියාව — රාජ්‍ය / අමාත්‍යාංශ යනු පියොන්යෑං හි පිහිටි රාජ්‍ය / අමාත්‍යාංශ ආයතනයකි. නීතිමය පදනම: සමාජවාදී ව්‍යවස්ථාව (උතුරු කොරියාව).",
+      "elections_conducted": "Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided)) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ 17 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "සමාජවාදී ව්‍යවස්ථාව (උතුරු කොරියාව) · පියොන්යෑං",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් උතුරු කොරියාව හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "687 · East Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "ප්‍රධාන නීතිමය මූලාශ්‍රය",
+          "detail": "සමාජවාදී ව්‍යවස්ථාව (උතුරු කොරියාව)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "17",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ 17 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "පවත්වන මැතිවරණ",
+          "title": "Single-Candidate Constituency (State-Guided)",
+          "body": "Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided)) මැතිවරණ පවත්වයි."
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Unicameral",
+          "body": "9 Provinces & 4 Special Cities"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "උතුරු කොරියාව — රාජ්‍ය / අමාත්‍යාංශ",
+          "body": "පියොන්යෑං (2005-01-01)"
+        }
+      ]
+    },
+    "KR": {
+      "name": "දකුණු කොරියාව",
+      "capital": "සෝල්",
+      "emb_name": "දකුණු කොරියාව — ස්වාධීන කොමිසම",
+      "emb_native": "중앙선거관리위원회",
+      "chamber_name": "Kuk Hoe (National Assembly)",
+      "legal_citation": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව ජනරජය Korea, වගන්ති 114–116",
+      "legal_summary": "දකුණු කොරියාව — ස්වාධීන කොමිසම යනු සෝල් හි පිහිටි ස්වාධීන කොමිසම ආයතනයකි. නීතිමය පදනම: ආණ්ඩුක්‍රම ව්‍යවස්ථාව ජනරජය Korea, වගන්ති 114–116.",
+      "elections_conducted": "Kuk Hoe (National Assembly) (Unicameral, Semi-Mixed-Member Proportional) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව ජනරජය Korea, වගන්ති 114–116 · සෝල්",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් දකුණු කොරියාව හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "300 · East Asia",
+      "timeline": [
+        {
+          "year": "1963",
+          "title": "01 · ආණ්ඩුක්‍රම ව්‍යවස්ථා පදනම",
+          "detail": "දකුණු කොරියාව — ස්වාධීන කොමිසම (සෝල්)"
+        },
+        {
+          "year": "Charter",
+          "title": "ප්‍රධාන නීතිමය මූලාශ්‍රය",
+          "detail": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව ජනරජය Korea, වගන්ති 114–116"
+        },
+        {
+          "year": "2024",
+          "title": "පවත්වන මැතිවරණ",
+          "detail": "2024-04-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "18",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "පවත්වන මැතිවරණ",
+          "title": "Semi-Mixed-Member Proportional",
+          "body": "Kuk Hoe (National Assembly) (Unicameral, Semi-Mixed-Member Proportional) මැතිවරණ පවත්වයි."
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Unicameral",
+          "body": "17 (9 Provinces, 6 Metropolitan Cities, 1 Special City & 1 Self-Governing City)"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "දකුණු කොරියාව — ස්වාධීන කොමිසම",
+          "body": "සෝල් (2005-01-01)"
+        }
+      ]
+    },
+    "KW": {
+      "name": "කුවේට් රාජ්‍යය",
+      "capital": "කුවේට් නගරය",
+      "emb_name": "කුවේට් රාජ්‍යය — රාජ්‍ය / අමාත්‍යාංශ",
+      "emb_native": "إدارة شؤون الانتخابات",
+      "chamber_name": "Majles Al-Ommah (National Assembly)",
+      "legal_citation": "1962 ආණ්ඩුක්‍රම ව්‍යවස්ථාව (කුවේට් රාජ්‍යය) (අත්හිටුවා ඇත (2024))",
+      "legal_summary": "කුවේට් රාජ්‍යය — රාජ්‍ය / අමාත්‍යාංශ යනු කුවේට් නගරය හි පිහිටි රාජ්‍ය / අමාත්‍යාංශ ආයතනයකි. නීතිමය පදනම: 1962 ආණ්ඩුක්‍රම ව්‍යවස්ථාව (කුවේට් රාජ්‍යය) (අත්හිටුවා ඇත (2024)).",
+      "elections_conducted": "Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV)) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ 21 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "1962 ආණ්ඩුක්‍රම ව්‍යවස්ථාව (කුවේට් රාජ්‍යය) (අත්හිටුවා ඇත (2024)) · කුවේට් නගරය",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් කුවේට් රාජ්‍යය හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "65 · West Asia",
+      "timeline": [
+        {
+          "year": "1962",
+          "title": "01 · ආණ්ඩුක්‍රම ව්‍යවස්ථා පදනම",
+          "detail": "කුවේට් රාජ්‍යය — රාජ්‍ය / අමාත්‍යාංශ (කුවේට් නගරය)"
+        },
+        {
+          "year": "Charter",
+          "title": "ප්‍රධාන නීතිමය මූලාශ්‍රය",
+          "detail": "1962 ආණ්ඩුක්‍රම ව්‍යවස්ථාව (කුවේට් රාජ්‍යය) (අත්හිටුවා ඇත (2024))"
+        },
+        {
+          "year": "2024",
+          "title": "පවත්වන මැතිවරණ",
+          "detail": "2024-04-04"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "21",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ 21 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "පවත්වන මැතිවරණ",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV)) මැතිවරණ පවත්වයි."
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Unicameral",
+          "body": "6 Governorates"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "කුවේට් රාජ්‍යය — රාජ්‍ය / අමාත්‍යාංශ",
+          "body": "කුවේට් නගරය (2024-02-01)"
+        }
+      ]
+    },
+    "KZ": {
+      "name": "කසක්ස්තානය",
+      "capital": "ඇස්ටනා",
+      "emb_name": "කසක්ස්තානය — ස්වාධීන කොමිසම",
+      "emb_native": "Қазақстан Республикасы Орталық сайлау комиссиясы",
+      "chamber_name": "Kurultai",
+      "legal_citation": "2026 සංශෝධිත ආණ්ඩුක්‍රම ව්‍යවස්ථාව (කසක්ස්තානය)",
+      "legal_summary": "කසක්ස්තානය — ස්වාධීන කොමිසම යනු ඇස්ටනා හි පිහිටි ස්වාධීන කොමිසම ආයතනයකි. නීතිමය පදනම: 2026 සංශෝධිත ආණ්ඩුක්‍රම ව්‍යවස්ථාව (කසක්ස්තානය).",
+      "elections_conducted": "Kurultai (Unicameral, List Proportional Representation) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "2026 සංශෝධිත ආණ්ඩුක්‍රම ව්‍යවස්ථාව (කසක්ස්තානය) · ඇස්ටනා",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් කසක්ස්තානය හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "145 · Central Asia",
+      "timeline": [
+        {
+          "year": "1993",
+          "title": "පවත්වන මැතිවරණ",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "1995",
+          "title": "01 · ආණ්ඩුක්‍රම ව්‍යවස්ථා පදනම",
+          "detail": "කසක්ස්තානය — ස්වාධීන කොමිසම (ඇස්ටනා)"
+        },
+        {
+          "year": "2023",
+          "title": "පවත්වන මැතිවරණ",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2026-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "18",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "පවත්වන මැතිවරණ",
+          "title": "List Proportional Representation",
+          "body": "Kurultai (Unicameral, List Proportional Representation) මැතිවරණ පවත්වයි."
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Unicameral",
+          "body": "20 (17 Regions & 3 Cities: Astana, Almaty, Shymkent)"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "කසක්ස්තානය — ස්වාධීන කොමිසම",
+          "body": "ඇස්ටනා (2026-07-01)"
+        }
+      ]
+    },
+    "LA": {
+      "name": "ලාඕසය",
+      "capital": "වියන්ශියෙන්",
+      "emb_name": "ලාඕසය — රාජ්‍ය / අමාත්‍යාංශ",
+      "emb_native": "ຄະນະກຳມະການເລືອກຕັ້ງລະດັບຊາດ",
+      "chamber_name": "Sapha Heng Xat (National Assembly)",
+      "legal_citation": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ලාඕසය)",
+      "legal_summary": "ලාඕසය — රාජ්‍ය / අමාත්‍යාංශ යනු වියන්ශියෙන් හි පිහිටි රාජ්‍ය / අමාත්‍යාංශ ආයතනයකි. නීතිමය පදනම: ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ලාඕසය).",
+      "elections_conducted": "Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ලාඕසය) · වියන්ශියෙන්",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් ලාඕසය හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "175 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "ප්‍රධාන නීතිමය මූලාශ්‍රය",
+          "detail": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ලාඕසය)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "18",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "පවත්වන මැතිවරණ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) මැතිවරණ පවත්වයි."
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Unicameral",
+          "body": "18 (17 Provinces & Vientiane Prefecture)"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "ලාඕසය — රාජ්‍ය / අමාත්‍යාංශ",
+          "body": "වියන්ශියෙන් (2026-02-22)"
+        }
+      ]
+    },
+    "LB": {
+      "name": "ලෙබනන් සමුහාණ්ඩුව",
+      "capital": "බේරුට්",
+      "emb_name": "ලෙබනන් සමුහාණ්ඩුව — මිශ්‍ර අධීක්ෂණ",
+      "emb_native": "هيئة الإشراف على الانتخابات",
+      "chamber_name": "Majlis Al-Nuwwab (National Assembly)",
+      "legal_citation": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ලෙබනන් සමුහාණ්ඩුව)",
+      "legal_summary": "ලෙබනන් සමුහාණ්ඩුව — මිශ්‍ර අධීක්ෂණ යනු බේරුට් හි පිහිටි මිශ්‍ර අධීක්ෂණ ආයතනයකි. නීතිමය පදනම: ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ලෙබනන් සමුහාණ්ඩුව).",
+      "elections_conducted": "Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ 21 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ලෙබනන් සමුහාණ්ඩුව) · බේරුට්",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් ලෙබනන් සමුහාණ්ඩුව හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "128 · West Asia",
+      "timeline": [
+        {
+          "year": "2017",
+          "title": "01 · ආණ්ඩුක්‍රම ව්‍යවස්ථා පදනම",
+          "detail": "ලෙබනන් සමුහාණ්ඩුව — මිශ්‍ර අධීක්ෂණ (බේරුට්)"
+        },
+        {
+          "year": "Charter",
+          "title": "ප්‍රධාන නීතිමය මූලාශ්‍රය",
+          "detail": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ලෙබනන් සමුහාණ්ඩුව)"
+        },
+        {
+          "year": "2022",
+          "title": "පවත්වන මැතිවරණ",
+          "detail": "2022-05-15"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "21",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ 21 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "පවත්වන මැතිවරණ",
+          "title": "List Proportional Representation",
+          "body": "Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation) මැතිවරණ පවත්වයි."
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Unicameral",
+          "body": "9 Governorates"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "ලෙබනන් සමුහාණ්ඩුව — මිශ්‍ර අධීක්ෂණ",
+          "body": "බේරුට් (2020-01-01)"
+        }
+      ]
+    },
+    "LK": {
+      "name": "ශ්‍රී ලංකාව",
+      "capital": "කොළඹ",
+      "emb_name": "ශ්‍රී ලංකාව — ස්වාධීන කොමිසම",
+      "emb_native": "මැතිවරණ කොමිෂන් සභාව",
+      "chamber_name": "පාර්ලිමේන්තුව - ශ්‍රී ලංකා",
+      "legal_citation": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ශ්‍රී ලංකාව), පරිච්ඡේදය XIV A (19th & 21st සංශෝධන)",
+      "legal_summary": "ශ්‍රී ලංකාව — ස්වාධීන කොමිසම යනු කොළඹ හි පිහිටි ස්වාධීන කොමිසම ආයතනයකි. නීතිමය පදනම: ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ශ්‍රී ලංකාව), පරිච්ඡේදය XIV A (19th & 21st සංශෝධන).",
+      "elections_conducted": "පාර්ලිමේන්තුව - ශ්‍රී ලංකා (Unicameral, List Proportional Representation) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ශ්‍රී ලංකාව), පරිච්ඡේදය XIV A (19th & 21st සංශෝධන) · කොළඹ",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් ශ්‍රී ලංකාව හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "225 · South Asia",
+      "timeline": [
+        {
+          "year": "2015",
+          "title": "01 · ආණ්ඩුක්‍රම ව්‍යවස්ථා පදනම",
+          "detail": "ශ්‍රී ලංකාව — ස්වාධීන කොමිසම (කොළඹ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ප්‍රධාන නීතිමය මූලාශ්‍රය",
+          "detail": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ශ්‍රී ලංකාව), පරිච්ඡේදය XIV A (19th & 21st සංශෝධන)"
+        },
+        {
+          "year": "2024",
+          "title": "පවත්වන මැතිවරණ",
+          "detail": "2024-11-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "18",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "පවත්වන මැතිවරණ",
+          "title": "List Proportional Representation",
+          "body": "පාර්ලිමේන්තුව - ශ්‍රී ලංකා (Unicameral, List Proportional Representation) මැතිවරණ පවත්වයි."
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Unicameral",
+          "body": "9 Provinces (25 Districts)"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "ශ්‍රී ලංකාව — ස්වාධීන කොමිසම",
+          "body": "කොළඹ (2005-01-01)"
+        }
+      ]
+    },
+    "MM": {
+      "name": "බුරුමය",
+      "capital": "නේපිදෝ",
+      "emb_name": "බුරුමය — රාජ්‍ය / අමාත්‍යාංශ",
+      "emb_native": "ပြည်ထောင်စု ရွေးကောက်ပွဲ ကော်မရှင်",
+      "chamber_name": "Pyithu Hluttaw (House of Representatives)",
+      "legal_citation": "2008 ආණ්ඩුක්‍රම ව්‍යවස්ථාව (වගන්ති 398–403)",
+      "legal_summary": "බුරුමය — රාජ්‍ය / අමාත්‍යාංශ යනු නේපිදෝ හි පිහිටි රාජ්‍ය / අමාත්‍යාංශ ආයතනයකි. නීතිමය පදනම: 2008 ආණ්ඩුක්‍රම ව්‍යවස්ථාව (වගන්ති 398–403).",
+      "elections_conducted": "Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "2008 ආණ්ඩුක්‍රම ව්‍යවස්ථාව (වගන්ති 398–403) · නේපිදෝ",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් බුරුමය හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "440 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2010",
+          "title": "01 · ආණ්ඩුක්‍රම ව්‍යවස්ථා පදනම",
+          "detail": "බුරුමය — රාජ්‍ය / අමාත්‍යාංශ (නේපිදෝ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ප්‍රධාන නීතිමය මූලාශ්‍රය",
+          "detail": "2008 ආණ්ඩුක්‍රම ව්‍යවස්ථාව (වගන්ති 398–403)"
+        },
+        {
+          "year": "2020",
+          "title": "පවත්වන මැතිවරණ",
+          "detail": "2020-11-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2022-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "18",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "පවත්වන මැතිවරණ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) මැතිවරණ පවත්වයි."
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Bicameral",
+          "body": "15 (7 Regions, 7 States & Naypyidaw Union Territory)"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "බුරුමය — රාජ්‍ය / අමාත්‍යාංශ",
+          "body": "නේපිදෝ (2022-03-01)"
+        }
+      ]
+    },
+    "MN": {
+      "name": "මොංගෝලියාව",
+      "capital": "ඌෆා",
+      "emb_name": "මොංගෝලියාව — ස්වාධීන කොමිසම",
+      "emb_native": "Монгол Улсын Сонгуулийн Ерөнхий Хороо",
+      "chamber_name": "Ulsiin Ih Hural (State Great Hural)",
+      "legal_citation": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (මොංගෝලියාව) (1992)",
+      "legal_summary": "මොංගෝලියාව — ස්වාධීන කොමිසම යනු ඌෆා හි පිහිටි ස්වාධීන කොමිසම ආයතනයකි. නීතිමය පදනම: ආණ්ඩුක්‍රම ව්‍යවස්ථාව (මොංගෝලියාව) (1992).",
+      "elections_conducted": "Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (මොංගෝලියාව) (1992) · ඌෆා",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් මොංගෝලියාව හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "126 · East Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · ආණ්ඩුක්‍රම ව්‍යවස්ථා පදනම",
+          "detail": "මොංගෝලියාව — ස්වාධීන කොමිසම (ඌෆා)"
+        },
+        {
+          "year": "Charter",
+          "title": "ප්‍රධාන නීතිමය මූලාශ්‍රය",
+          "detail": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (මොංගෝලියාව) (1992)"
+        },
+        {
+          "year": "2024",
+          "title": "පවත්වන මැතිවරණ",
+          "detail": "2024-06-28"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2024-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "18",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "පවත්වන මැතිවරණ",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot) මැතිවරණ පවත්වයි."
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Unicameral",
+          "body": "22 (21 Aimags & Ulaanbaatar Capital City)"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "මොංගෝලියාව — ස්වාධීන කොමිසම",
+          "body": "ඌෆා (2024-06-01)"
+        }
+      ]
+    },
+    "MV": {
+      "name": "දිවෙහි රාජ්ජේ",
+      "capital": "මාලේ",
+      "emb_name": "දිවෙහි රාජ්ජේ — ස්වාධීන කොමිසම",
+      "emb_native": "އިލެކްޝަންސް ކޮމިޝަން",
+      "chamber_name": "Majlis (People's Majlis)",
+      "legal_citation": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ජනරජය දිවෙහි රාජ්ජේ) (2008), වගන්ති 167–178",
+      "legal_summary": "දිවෙහි රාජ්ජේ — ස්වාධීන කොමිසම යනු මාලේ හි පිහිටි ස්වාධීන කොමිසම ආයතනයකි. නීතිමය පදනම: ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ජනරජය දිවෙහි රාජ්ජේ) (2008), වගන්ති 167–178.",
+      "elections_conducted": "Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ජනරජය දිවෙහි රාජ්ජේ) (2008), වගන්ති 167–178 · මාලේ",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් දිවෙහි රාජ්ජේ හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "93 · South Asia",
+      "timeline": [
+        {
+          "year": "2008",
+          "title": "01 · ආණ්ඩුක්‍රම ව්‍යවස්ථා පදනම",
+          "detail": "දිවෙහි රාජ්ජේ — ස්වාධීන කොමිසම (මාලේ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ප්‍රධාන නීතිමය මූලාශ්‍රය",
+          "detail": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ජනරජය දිවෙහි රාජ්ජේ) (2008), වගන්ති 167–178"
+        },
+        {
+          "year": "2024",
+          "title": "පවත්වන මැතිවරණ",
+          "detail": "2024-04-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "18",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "පවත්වන මැතිවරණ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)) මැතිවරණ පවත්වයි."
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Unicameral",
+          "body": "20 Atolls & 5 Cities"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "දිවෙහි රාජ්ජේ — ස්වාධීන කොමිසම",
+          "body": "මාලේ (2024-04-01)"
+        }
+      ]
+    },
+    "MY": {
+      "name": "මලයාසියාව",
+      "capital": "ක්වාලාලම්පූර්",
+      "emb_name": "මලයාසියාව — ස්වාධීන කොමිසම",
+      "emb_native": "Suruhanjaya Pilihan Raya Malaysia",
+      "chamber_name": "Dewan Rakyat (House of Representatives)",
+      "legal_citation": "ෆෙඩරල් ව්‍යවස්ථාව (මලයාසියාව), වගන්ති 113–120",
+      "legal_summary": "මලයාසියාව — ස්වාධීන කොමිසම යනු ක්වාලාලම්පූර් හි පිහිටි ස්වාධීන කොමිසම ආයතනයකි. නීතිමය පදනම: ෆෙඩරල් ව්‍යවස්ථාව (මලයාසියාව), වගන්ති 113–120.",
+      "elections_conducted": "Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "ෆෙඩරල් ව්‍යවස්ථාව (මලයාසියාව), වගන්ති 113–120 · ක්වාලාලම්පූර්",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් මලයාසියාව හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "223 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1957",
+          "title": "01 · ආණ්ඩුක්‍රම ව්‍යවස්ථා පදනම",
+          "detail": "මලයාසියාව — ස්වාධීන කොමිසම (ක්වාලාලම්පූර්)"
+        },
+        {
+          "year": "Charter",
+          "title": "ප්‍රධාන නීතිමය මූලාශ්‍රය",
+          "detail": "ෆෙඩරල් ව්‍යවස්ථාව (මලයාසියාව), වගන්ති 113–120"
+        },
+        {
+          "year": "2022",
+          "title": "පවත්වන මැතිවරණ",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2022-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "18",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "පවත්වන මැතිවරණ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) මැතිවරණ පවත්වයි."
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Bicameral",
+          "body": "16 (13 States & 3 Federal Territories)"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "මලයාසියාව — ස්වාධීන කොමිසම",
+          "body": "ක්වාලාලම්පූර් (2022-12-01)"
+        }
+      ]
+    },
+    "NP": {
+      "name": "නේපාලය",
+      "capital": "කත්මන්ඩු",
+      "emb_name": "නේපාලය — ස්වාධීන කොමිසම",
+      "emb_native": "निर्वाचन आयोग, नेपाल",
+      "chamber_name": "Pratinidhi Sabha (House of Representatives)",
+      "legal_citation": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (නේපාලය) (2015), කොටස 24 (වගන්ති 245–247)",
+      "legal_summary": "නේපාලය — ස්වාධීන කොමිසම යනු කත්මන්ඩු හි පිහිටි ස්වාධීන කොමිසම ආයතනයකි. නීතිමය පදනම: ආණ්ඩුක්‍රම ව්‍යවස්ථාව (නේපාලය) (2015), කොටස 24 (වගන්ති 245–247).",
+      "elections_conducted": "Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (නේපාලය) (2015), කොටස 24 (වගන්ති 245–247) · කත්මන්ඩු",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් නේපාලය හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "275 · South Asia",
+      "timeline": [
+        {
+          "year": "1951",
+          "title": "01 · ආණ්ඩුක්‍රම ව්‍යවස්ථා පදනම",
+          "detail": "නේපාලය — ස්වාධීන කොමිසම (කත්මන්ඩු)"
+        },
+        {
+          "year": "Charter",
+          "title": "ප්‍රධාන නීතිමය මූලාශ්‍රය",
+          "detail": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (නේපාලය) (2015), කොටස 24 (වගන්ති 245–247)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "18",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "පවත්වන මැතිවරණ",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) මැතිවරණ පවත්වයි."
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Bicameral",
+          "body": "7 Provinces (77 Districts)"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "නේපාලය — ස්වාධීන කොමිසම",
+          "body": "කත්මන්ඩු (2026-01-25)"
+        }
+      ]
+    },
+    "OM": {
+      "name": "ඕමානය",
+      "capital": "මස්කට්",
+      "emb_name": "ඕමානය — රාජ්‍ය / අමාත්‍යාංශ",
+      "emb_native": "اللجنة الرئيسية للانتخابات",
+      "chamber_name": "Majles A'Shura (Shura Council)",
+      "legal_citation": "මූලික ව්‍යවස්ථාව (රාජ්‍යය) (2021 රාජකීය ආඥාව)",
+      "legal_summary": "ඕමානය — රාජ්‍ය / අමාත්‍යාංශ යනු මස්කට් හි පිහිටි රාජ්‍ය / අමාත්‍යාංශ ආයතනයකි. නීතිමය පදනම: මූලික ව්‍යවස්ථාව (රාජ්‍යය) (2021 රාජකීය ආඥාව).",
+      "elections_conducted": "Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ 21 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "මූලික ව්‍යවස්ථාව (රාජ්‍යය) (2021 රාජකීය ආඥාව) · මස්කට්",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් ඕමානය හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "90 · West Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · ආණ්ඩුක්‍රම ව්‍යවස්ථා පදනම",
+          "detail": "ඕමානය — රාජ්‍ය / අමාත්‍යාංශ (මස්කට්)"
+        },
+        {
+          "year": "Charter",
+          "title": "ප්‍රධාන නීතිමය මූලාශ්‍රය",
+          "detail": "මූලික ව්‍යවස්ථාව (රාජ්‍යය) (2021 රාජකීය ආඥාව)"
+        },
+        {
+          "year": "2023",
+          "title": "පවත්වන මැතිවරණ",
+          "detail": "2023-10-29"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2023-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "21",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ 21 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "පවත්වන මැතිවරණ",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)) මැතිවරණ පවත්වයි."
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Bicameral",
+          "body": "11 Governorates"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "ඕමානය — රාජ්‍ය / අමාත්‍යාංශ",
+          "body": "මස්කට් (2023-11-01)"
+        }
+      ]
+    },
+    "PH": {
+      "name": "පිලිපීනය",
+      "capital": "මැනිලා",
+      "emb_name": "පිලිපීනය — ස්වාධීන කොමිසම",
+      "emb_native": "Komisyon sa Halalan",
+      "chamber_name": "Kapulungan Ng Mga Kinatawan (House of Representatives)",
+      "legal_citation": "1987 ආණ්ඩුක්‍රම ව්‍යවස්ථාව පිලිපීනය, වගන්තිය IX-C",
+      "legal_summary": "පිලිපීනය — ස්වාධීන කොමිසම යනු මැනිලා හි පිහිටි ස්වාධීන කොමිසම ආයතනයකි. නීතිමය පදනම: 1987 ආණ්ඩුක්‍රම ව්‍යවස්ථාව පිලිපීනය, වගන්තිය IX-C.",
+      "elections_conducted": "Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "1987 ආණ්ඩුක්‍රම ව්‍යවස්ථාව පිලිපීනය, වගන්තිය IX-C · මැනිලා",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් පිලිපීනය හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "317 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1940",
+          "title": "01 · ආණ්ඩුක්‍රම ව්‍යවස්ථා පදනම",
+          "detail": "පිලිපීනය — ස්වාධීන කොමිසම (මැනිලා)"
+        },
+        {
+          "year": "Charter",
+          "title": "ප්‍රධාන නීතිමය මූලාශ්‍රය",
+          "detail": "1987 ආණ්ඩුක්‍රම ව්‍යවස්ථාව පිලිපීනය, වගන්තිය IX-C"
+        },
+        {
+          "year": "2025",
+          "title": "පවත්වන මැතිවරණ",
+          "detail": "2025-05-12"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2025-05-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "18",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "පවත්වන මැතිවරණ",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) මැතිවරණ පවත්වයි."
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Bicameral",
+          "body": "18 Regions (82 Provinces)"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "පිලිපීනය — ස්වාධීන කොමිසම",
+          "body": "මැනිලා (2025-05-12)"
+        }
+      ]
+    },
+    "PK": {
+      "name": "පාකිස්ථානය",
+      "capital": "ඉස්ලාමාබාද්",
+      "emb_name": "පාකිස්ථානය — ස්වාධීන කොමිසම",
+      "emb_native": "الیکشن کمیشن آف پاکستان",
+      "chamber_name": "National Assembly",
+      "legal_citation": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (පාකිස්ථානය), කොටස VIII (වගන්ති 213–226)",
+      "legal_summary": "පාකිස්ථානය — ස්වාධීන කොමිසම යනු ඉස්ලාමාබාද් හි පිහිටි ස්වාධීන කොමිසම ආයතනයකි. නීතිමය පදනම: ආණ්ඩුක්‍රම ව්‍යවස්ථාව (පාකිස්ථානය), කොටස VIII (වගන්ති 213–226).",
+      "elections_conducted": "National Assembly (Bicameral, First-Past-the-Post (FPTP)) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (පාකිස්ථානය), කොටස VIII (වගන්ති 213–226) · ඉස්ලාමාබාද්",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් පාකිස්ථානය හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "266 · South Asia",
+      "timeline": [
+        {
+          "year": "1956",
+          "title": "01 · ආණ්ඩුක්‍රම ව්‍යවස්ථා පදනම",
+          "detail": "පාකිස්ථානය — ස්වාධීන කොමිසම (ඉස්ලාමාබාද්)"
+        },
+        {
+          "year": "Charter",
+          "title": "ප්‍රධාන නීතිමය මූලාශ්‍රය",
+          "detail": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (පාකිස්ථානය), කොටස VIII (වගන්ති 213–226)"
+        },
+        {
+          "year": "2024",
+          "title": "පවත්වන මැතිවරණ",
+          "detail": "2024-02-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "18",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "පවත්වන මැතිවරණ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "National Assembly (Bicameral, First-Past-the-Post (FPTP)) මැතිවරණ පවත්වයි."
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Bicameral",
+          "body": "4 Provinces & 1 Federal Territory (ICT)"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "පාකිස්ථානය — ස්වාධීන කොමිසම",
+          "body": "ඉස්ලාමාබාද් (2024-04-01)"
+        }
+      ]
+    },
+    "PS": {
+      "name": "පලස්තීන රාජ්‍යය",
+      "capital": "රමල්ලා",
+      "emb_name": "පලස්තීන රාජ්‍යය — ස්වාධීන කොමිසම",
+      "emb_native": "لجنة الانتخابات المركزية الفلسطينية",
+      "chamber_name": "පලස්තීන රාජ්‍යය",
+      "legal_citation": "පලස්තීන මූලික නීතිය",
+      "legal_summary": "පලස්තීන රාජ්‍යය — ස්වාධීන කොමිසම යනු රමල්ලා හි පිහිටි ස්වාධීන කොමිසම ආයතනයකි. නීතිමය පදනම: පලස්තීන මූලික නීතිය.",
+      "elections_conducted": "පලස්තීන රාජ්‍යය (not_applicable, Not applicable) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ — සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "පලස්තීන මූලික නීතිය · රමල්ලා",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් පලස්තීන රාජ්‍යය හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "0 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · ආණ්ඩුක්‍රම ව්‍යවස්ථා පදනම",
+          "detail": "පලස්තීන රාජ්‍යය — ස්වාධීන කොමිසම (රමල්ලා)"
+        },
+        {
+          "year": "Charter",
+          "title": "ප්‍රධාන නීතිමය මූලාශ්‍රය",
+          "detail": "පලස්තීන මූලික නීතිය"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2026-12-27)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "—",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ — සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "පවත්වන මැතිවරණ",
+          "title": "Not applicable",
+          "body": "පලස්තීන රාජ්‍යය (not_applicable, Not applicable) මැතිවරණ පවත්වයි."
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "not_applicable",
+          "body": "16 Governorates (11 West Bank, 5 Gaza Strip)"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "පලස්තීන රාජ්‍යය — ස්වාධීන කොමිසම",
+          "body": "රමල්ලා (2026-12-27)"
+        }
+      ]
+    },
+    "QA": {
+      "name": "කටාර්",
+      "capital": "දෝහා",
+      "emb_name": "කටාර් — උපදේශක / නාගරික රාමුව",
+      "emb_native": "اللجنة الإشرافية على انتخابات مجلس الشورى",
+      "chamber_name": "Majlis Al-Shura (Shura Council)",
+      "legal_citation": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (කටාර්) (සංශෝධිත · 2024 ජනමත විචාරණය)",
+      "legal_summary": "කටාර් — උපදේශක / නාගරික රාමුව යනු දෝහා හි පිහිටි උපදේශක / නාගරික රාමුව ආයතනයකි. නීතිමය පදනම: ආණ්ඩුක්‍රම ව්‍යවස්ථාව (කටාර්) (සංශෝධිත · 2024 ජනමත විචාරණය).",
+      "elections_conducted": "Majlis Al-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (කටාර්) (සංශෝධිත · 2024 ජනමත විචාරණය) · දෝහා",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් කටාර් හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "උපදේශක / නාගරික රාමුව",
+      "timeline": [
+        {
+          "year": "2021",
+          "title": "01 · ආණ්ඩුක්‍රම ව්‍යවස්ථා පදනම",
+          "detail": "කටාර් — උපදේශක / නාගරික රාමුව (දෝහා)"
+        },
+        {
+          "year": "Charter",
+          "title": "ප්‍රධාන නීතිමය මූලාශ්‍රය",
+          "detail": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (කටාර්) (සංශෝධිත · 2024 ජනමත විචාරණය)"
+        },
+        {
+          "year": "2025",
+          "title": "පවත්වන මැතිවරණ",
+          "detail": "2025-10-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2025-11-13)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "උපදේශක / නාගරික රාමුව",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "නායකත්වය සහ පත්කිරීම්",
+          "title": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (කටාර්) (සංශෝධිත · 2024 ජනමත විචාරණය)",
+          "body": "දෝහා"
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Unicameral",
+          "body": "8 Municipalities"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "කටාර් — උපදේශක / නාගරික රාමුව",
+          "body": "දෝහා (2025-11-13)"
+        }
+      ]
+    },
+    "SA": {
+      "name": "සවුදි අරාබියාව",
+      "capital": "රියාද්",
+      "emb_name": "සවුදි අරාබියාව — උපදේශක / නාගරික රාමුව",
+      "emb_native": "اللجنة العامة للانتخابات البلدية",
+      "chamber_name": "Majlis Ash-Shura (Shura Council)",
+      "legal_citation": "මූලික නීතිය (පාලනය) (1992)",
+      "legal_summary": "සවුදි අරාබියාව — උපදේශක / නාගරික රාමුව යනු රියාද් හි පිහිටි උපදේශක / නාගරික රාමුව ආයතනයකි. නීතිමය පදනම: මූලික නීතිය (පාලනය) (1992).",
+      "elections_conducted": "Majlis Ash-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ N/A සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "මූලික නීතිය (පාලනය) (1992) · රියාද්",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් සවුදි අරාබියාව හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "උපදේශක / නාගරික රාමුව",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "පවත්වන මැතිවරණ",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2005",
+          "title": "පවත්වන මැතිවරණ",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2015",
+          "title": "පවත්වන මැතිවරණ",
+          "detail": "2024-09-02"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "උපදේශක / නාගරික රාමුව",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ N/A සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "නායකත්වය සහ පත්කිරීම්",
+          "title": "මූලික නීතිය (පාලනය) (1992)",
+          "body": "රියාද්"
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Unicameral",
+          "body": "13 Administrative Regions"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "සවුදි අරාබියාව — උපදේශක / නාගරික රාමුව",
+          "body": "රියාද් (2020-10-01)"
+        }
+      ]
+    },
+    "SG": {
+      "name": "සිංගප්පූරුව",
+      "capital": "සිංගප්පූරුව",
+      "emb_name": "සිංගප්පූරුව — රාජ්‍ය / අමාත්‍යාංශ",
+      "emb_native": "Jabatan Pilihan Raya Singapura",
+      "chamber_name": "Parliament",
+      "legal_citation": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (සිංගප්පූරුව), කොටස VI",
+      "legal_summary": "සිංගප්පූරුව — රාජ්‍ය / අමාත්‍යාංශ යනු සිංගප්පූරුව හි පිහිටි රාජ්‍ය / අමාත්‍යාංශ ආයතනයකි. නීතිමය පදනම: ආණ්ඩුක්‍රම ව්‍යවස්ථාව (සිංගප්පූරුව), කොටස VI.",
+      "elections_conducted": "Parliament (Unicameral, Multi-Member GRC & SMC (FPTP)) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ 21 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (සිංගප්පූරුව), කොටස VI · සිංගප්පූරුව",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් සිංගප්පූරුව හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "108 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · ආණ්ඩුක්‍රම ව්‍යවස්ථා පදනම",
+          "detail": "සිංගප්පූරුව — රාජ්‍ය / අමාත්‍යාංශ (සිංගප්පූරුව)"
+        },
+        {
+          "year": "Charter",
+          "title": "ප්‍රධාන නීතිමය මූලාශ්‍රය",
+          "detail": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (සිංගප්පූරුව), කොටස VI"
+        },
+        {
+          "year": "2025",
+          "title": "පවත්වන මැතිවරණ",
+          "detail": "2025-05-03"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2025-05-03)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "21",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ 21 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "පවත්වන මැතිවරණ",
+          "title": "Multi-Member GRC & SMC (FPTP)",
+          "body": "Parliament (Unicameral, Multi-Member GRC & SMC (FPTP)) මැතිවරණ පවත්වයි."
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Unicameral",
+          "body": "City-State (5 CDC Districts; dynamic SMCs & GRCs)"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "සිංගප්පූරුව — රාජ්‍ය / අමාත්‍යාංශ",
+          "body": "සිංගප්පූරුව (2025-05-03)"
+        }
+      ]
+    },
+    "SY": {
+      "name": "සිරියාව",
+      "capital": "දමස්කස්",
+      "emb_name": "සිරියාව — උපදේශක / නාගරික රාමුව",
+      "emb_native": "اللجنة القضائية العليا للانتخابات",
+      "chamber_name": "Majlis ash-Sha'ab (People's Assembly)",
+      "legal_citation": "2025 අන්තර්කාලීන ව්‍යවස්ථා ප්‍රකාශය (2024)",
+      "legal_summary": "සිරියාව — උපදේශක / නාගරික රාමුව යනු දමස්කස් හි පිහිටි උපදේශක / නාගරික රාමුව ආයතනයකි. නීතිමය පදනම: 2025 අන්තර්කාලීන ව්‍යවස්ථා ප්‍රකාශය (2024).",
+      "elections_conducted": "Majlis ash-Sha'ab (People's Assembly) (Unicameral, Transitional (2025 Constitutional Declaration)) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "2025 අන්තර්කාලීන ව්‍යවස්ථා ප්‍රකාශය (2024) · දමස්කස්",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් සිරියාව හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "උපදේශක / නාගරික රාමුව",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "පවත්වන මැතිවරණ",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2024",
+          "title": "පවත්වන මැතිවරණ",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2025",
+          "title": "පවත්වන මැතිවරණ",
+          "detail": "2025-10-05"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "උපදේශක / නාගරික රාමුව",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "නායකත්වය සහ පත්කිරීම්",
+          "title": "2025 අන්තර්කාලීන ව්‍යවස්ථා ප්‍රකාශය (2024)",
+          "body": "දමස්කස්"
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Unicameral",
+          "body": "14 Governorates"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "සිරියාව — උපදේශක / නාගරික රාමුව",
+          "body": "දමස්කස් (2025-12-18)"
+        }
+      ]
+    },
+    "TH": {
+      "name": "තායිලන්තය",
+      "capital": "බැංකොක්",
+      "emb_name": "තායිලන්තය — ස්වාධීන කොමිසම",
+      "emb_native": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "chamber_name": "Saphaphuthan Ratsadon (House of Representatives)",
+      "legal_citation": "2017 ආණ්ඩුක්‍රම ව්‍යවස්ථාව (තායිලන්තය), පරිච්ඡේදය XII (වගන්ති 222–227)",
+      "legal_summary": "තායිලන්තය — ස්වාධීන කොමිසම යනු බැංකොක් හි පිහිටි ස්වාධීන කොමිසම ආයතනයකි. නීතිමය පදනම: 2017 ආණ්ඩුක්‍රම ව්‍යවස්ථාව (තායිලන්තය), පරිච්ඡේදය XII (වගන්ති 222–227).",
+      "elections_conducted": "Saphaphuthan Ratsadon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "2017 ආණ්ඩුක්‍රම ව්‍යවස්ථාව (තායිලන්තය), පරිච්ඡේදය XII (වගන්ති 222–227) · බැංකොක්",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් තායිලන්තය හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · ආණ්ඩුක්‍රම ව්‍යවස්ථා පදනම",
+          "detail": "තායිලන්තය — ස්වාධීන කොමිසම (බැංකොක්)"
+        },
+        {
+          "year": "Charter",
+          "title": "ප්‍රධාන නීතිමය මූලාශ්‍රය",
+          "detail": "2017 ආණ්ඩුක්‍රම ව්‍යවස්ථාව (තායිලන්තය), පරිච්ඡේදය XII (වගන්ති 222–227)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "18",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "පවත්වන මැතිවරණ",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Saphaphuthan Ratsadon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) මැතිවරණ පවත්වයි."
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Bicameral",
+          "body": "77 (76 Provinces & Bangkok Special Administrative Area)"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "තායිලන්තය — ස්වාධීන කොමිසම",
+          "body": "බැංකොක් (2024-07-26)"
+        }
+      ]
+    },
+    "TJ": {
+      "name": "ටජිකිස්ථාන්",
+      "capital": "ඩුෂන්බේ",
+      "emb_name": "ටජිකිස්ථාන් — රාජ්‍ය / අමාත්‍යාංශ",
+      "emb_native": "Комиссияи марказии интихобот ва раъйпурсӣ",
+      "chamber_name": "Majlisi namoyandogon (House of Representatives)",
+      "legal_citation": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ටජිකිස්ථාන්)",
+      "legal_summary": "ටජිකිස්ථාන් — රාජ්‍ය / අමාත්‍යාංශ යනු ඩුෂන්බේ හි පිහිටි රාජ්‍ය / අමාත්‍යාංශ ආයතනයකි. නීතිමය පදනම: ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ටජිකිස්ථාන්).",
+      "elections_conducted": "Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ටජිකිස්ථාන්) · ඩුෂන්බේ",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් ටජිකිස්ථාන් හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "63 · Central Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · ආණ්ඩුක්‍රම ව්‍යවස්ථා පදනම",
+          "detail": "ටජිකිස්ථාන් — රාජ්‍ය / අමාත්‍යාංශ (ඩුෂන්බේ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ප්‍රධාන නීතිමය මූලාශ්‍රය",
+          "detail": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ටජිකිස්ථාන්)"
+        },
+        {
+          "year": "2025",
+          "title": "පවත්වන මැතිවරණ",
+          "detail": "2025-03-02"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2021-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "18",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "පවත්වන මැතිවරණ",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) මැතිවරණ පවත්වයි."
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Bicameral",
+          "body": "5 (2 Regions, GBAO Autonomous Region, Districts of Republican Subordination & Dushanbe)"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "ටජිකිස්ථාන් — රාජ්‍ය / අමාත්‍යාංශ",
+          "body": "ඩුෂන්බේ (2021-12-01)"
+        }
+      ]
+    },
+    "TL": {
+      "name": "නැගෙනහිර ටිමෝරය",
+      "capital": "දිලි",
+      "emb_name": "නැගෙනහිර ටිමෝරය — ස්වාධීන කොමිසම",
+      "emb_native": "Comissão Nacional de Eleições",
+      "chamber_name": "National Parliament",
+      "legal_citation": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (නැගෙනහිර ටිමෝරය), වගන්තිය 65",
+      "legal_summary": "නැගෙනහිර ටිමෝරය — ස්වාධීන කොමිසම යනු දිලි හි පිහිටි ස්වාධීන කොමිසම ආයතනයකි. නීතිමය පදනම: ආණ්ඩුක්‍රම ව්‍යවස්ථාව (නැගෙනහිර ටිමෝරය), වගන්තිය 65.",
+      "elections_conducted": "National Parliament (Unicameral, List Proportional Representation) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ 17 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (නැගෙනහිර ටිමෝරය), වගන්තිය 65 · දිලි",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් නැගෙනහිර ටිමෝරය හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "65 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · ආණ්ඩුක්‍රම ව්‍යවස්ථා පදනම",
+          "detail": "නැගෙනහිර ටිමෝරය — ස්වාධීන කොමිසම (දිලි)"
+        },
+        {
+          "year": "Charter",
+          "title": "ප්‍රධාන නීතිමය මූලාශ්‍රය",
+          "detail": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (නැගෙනහිර ටිමෝරය), වගන්තිය 65"
+        },
+        {
+          "year": "2023",
+          "title": "පවත්වන මැතිවරණ",
+          "detail": "2023-05-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2007-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "17",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ 17 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "පවත්වන මැතිවරණ",
+          "title": "List Proportional Representation",
+          "body": "National Parliament (Unicameral, List Proportional Representation) මැතිවරණ පවත්වයි."
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Unicameral",
+          "body": "14 (13 Municipalities & Oecusse Special Region)"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "නැගෙනහිර ටිමෝරය — ස්වාධීන කොමිසම",
+          "body": "දිලි (2007-06-01)"
+        }
+      ]
+    },
+    "TM": {
+      "name": "තුර්ක්මෙනිස්තානය",
+      "capital": "ආශ්ගාබාත්",
+      "emb_name": "තුර්ක්මෙනිස්තානය — රාජ්‍ය / අමාත්‍යාංශ",
+      "emb_native": "Türkmenistanda saýlawlary we sala salşyklary geçirmek boýunça merkezi topar",
+      "chamber_name": "Mejlis (Assembly)",
+      "legal_citation": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (තුර්ක්මෙනිස්තානය)",
+      "legal_summary": "තුර්ක්මෙනිස්තානය — රාජ්‍ය / අමාත්‍යාංශ යනු ආශ්ගාබාත් හි පිහිටි රාජ්‍ය / අමාත්‍යාංශ ආයතනයකි. නීතිමය පදනම: ආණ්ඩුක්‍රම ව්‍යවස්ථාව (තුර්ක්මෙනිස්තානය).",
+      "elections_conducted": "Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP)) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (තුර්ක්මෙනිස්තානය) · ආශ්ගාබාත්",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් තුර්ක්මෙනිස්තානය හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "125 · Central Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · ආණ්ඩුක්‍රම ව්‍යවස්ථා පදනම",
+          "detail": "තුර්ක්මෙනිස්තානය — රාජ්‍ය / අමාත්‍යාංශ (ආශ්ගාබාත්)"
+        },
+        {
+          "year": "Charter",
+          "title": "ප්‍රධාන නීතිමය මූලාශ්‍රය",
+          "detail": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (තුර්ක්මෙනිස්තානය)"
+        },
+        {
+          "year": "2023",
+          "title": "පවත්වන මැතිවරණ",
+          "detail": "2023-03-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "18",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "පවත්වන මැතිවරණ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP)) මැතිවරණ පවත්වයි."
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Unicameral",
+          "body": "6 (5 Welayats & Ashgabat Capital City)"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "තුර්ක්මෙනිස්තානය — රාජ්‍ය / අමාත්‍යාංශ",
+          "body": "ආශ්ගාබාත් (2005-01-01)"
+        }
+      ]
+    },
+    "TR": {
+      "name": "තුර්කිය",
+      "capital": "ඇන්කාරා",
+      "emb_name": "තුර්කිය — ස්වාධීන කොමිසම",
+      "emb_native": "Yüksek Seçim Kurulu",
+      "chamber_name": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye)",
+      "legal_citation": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ජනරජය තුර්කිය) (1982), වගන්තිය 79",
+      "legal_summary": "තුර්කිය — ස්වාධීන කොමිසම යනු ඇන්කාරා හි පිහිටි ස්වාධීන කොමිසම ආයතනයකි. නීතිමය පදනම: ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ජනරජය තුර්කිය) (1982), වගන්තිය 79.",
+      "elections_conducted": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral, List Proportional Representation) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ජනරජය තුර්කිය) (1982), වගන්තිය 79 · ඇන්කාරා",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් තුර්කිය හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "600 · West Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · ආණ්ඩුක්‍රම ව්‍යවස්ථා පදනම",
+          "detail": "තුර්කිය — ස්වාධීන කොමිසම (ඇන්කාරා)"
+        },
+        {
+          "year": "Charter",
+          "title": "ප්‍රධාන නීතිමය මූලාශ්‍රය",
+          "detail": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (ජනරජය තුර්කිය) (1982), වගන්තිය 79"
+        },
+        {
+          "year": "2023",
+          "title": "පවත්වන මැතිවරණ",
+          "detail": "2023-05-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2018-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "18",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "පවත්වන මැතිවරණ",
+          "title": "List Proportional Representation",
+          "body": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral, List Proportional Representation) මැතිවරණ පවත්වයි."
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Unicameral",
+          "body": "81 Provinces"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "තුර්කිය — ස්වාධීන කොමිසම",
+          "body": "ඇන්කාරා (2018-06-01)"
+        }
+      ]
+    },
+    "UZ": {
+      "name": "උස්බෙකිස්ථානය",
+      "capital": "ටෂ්කෙන්ට්",
+      "emb_name": "උස්බෙකිස්ථානය — ස්වාධීන කොමිසම",
+      "emb_native": "Oʻzbekiston Respublikasi Markaziy saylov komissiyasi",
+      "chamber_name": "Qonunchilik palatasi (Legislative Chamber)",
+      "legal_citation": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (උස්බෙකිස්ථානය) (2023 සංශෝධිත)",
+      "legal_summary": "උස්බෙකිස්ථානය — ස්වාධීන කොමිසම යනු ටෂ්කෙන්ට් හි පිහිටි ස්වාධීන කොමිසම ආයතනයකි. නීතිමය පදනම: ආණ්ඩුක්‍රම ව්‍යවස්ථාව (උස්බෙකිස්ථානය) (2023 සංශෝධිත).",
+      "elections_conducted": "Qonunchilik palatasi (Legislative Chamber) (Bicameral, Parallel / Mixed Dual-Ballot) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (උස්බෙකිස්ථානය) (2023 සංශෝධිත) · ටෂ්කෙන්ට්",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් උස්බෙකිස්ථානය හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "150 · Central Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · ආණ්ඩුක්‍රම ව්‍යවස්ථා පදනම",
+          "detail": "උස්බෙකිස්ථානය — ස්වාධීන කොමිසම (ටෂ්කෙන්ට්)"
+        },
+        {
+          "year": "Charter",
+          "title": "ප්‍රධාන නීතිමය මූලාශ්‍රය",
+          "detail": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (උස්බෙකිස්ථානය) (2023 සංශෝධිත)"
+        },
+        {
+          "year": "2024",
+          "title": "පවත්වන මැතිවරණ",
+          "detail": "2024-10-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2024-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "18",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "පවත්වන මැතිවරණ",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Qonunchilik palatasi (Legislative Chamber) (Bicameral, Parallel / Mixed Dual-Ballot) මැතිවරණ පවත්වයි."
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Bicameral",
+          "body": "14 (12 Regions, Karakalpakstan Autonomous Republic & Tashkent City)"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "උස්බෙකිස්ථානය — ස්වාධීන කොමිසම",
+          "body": "ටෂ්කෙන්ට් (2024-11-01)"
+        }
+      ]
+    },
+    "VN": {
+      "name": "වියට්නාමය",
+      "capital": "හැනෝයි",
+      "emb_name": "වියට්නාමය — රාජ්‍ය / අමාත්‍යාංශ",
+      "emb_native": "Hội đồng Bầu cử Quốc gia",
+      "chamber_name": "Quoc-Hoi (National Assembly)",
+      "legal_citation": "2013 ආණ්ඩුක්‍රම ව්‍යවස්ථාව (වියට්නාමය), වගන්තිය 117",
+      "legal_summary": "වියට්නාමය — රාජ්‍ය / අමාත්‍යාංශ යනු හැනෝයි හි පිහිටි රාජ්‍ය / අමාත්‍යාංශ ආයතනයකි. නීතිමය පදනම: 2013 ආණ්ඩුක්‍රම ව්‍යවස්ථාව (වියට්නාමය), වගන්තිය 117.",
+      "elections_conducted": "Quoc-Hoi (National Assembly) (Unicameral, Two-Round Majority) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "2013 ආණ්ඩුක්‍රම ව්‍යවස්ථාව (වියට්නාමය), වගන්තිය 117 · හැනෝයි",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් වියට්නාමය හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1946",
+          "title": "පවත්වන මැතිවරණ",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2013",
+          "title": "පවත්වන මැතිවරණ",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2025",
+          "title": "පවත්වන මැතිවරණ",
+          "detail": "2026-03-15"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "18",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "පවත්වන මැතිවරණ",
+          "title": "Two-Round Majority",
+          "body": "Quoc-Hoi (National Assembly) (Unicameral, Two-Round Majority) මැතිවරණ පවත්වයි."
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Unicameral",
+          "body": "34 (28 Provinces & 6 Centrally Governed Cities)"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "වියට්නාමය — රාජ්‍ය / අමාත්‍යාංශ",
+          "body": "හැනෝයි (2021-03-01)"
+        }
+      ]
+    },
+    "YE": {
+      "name": "යේමනය",
+      "capital": "සැනා",
+      "emb_name": "යේමනය — ස්වාධීන කොමිසම",
+      "emb_native": "اللجنة العليا للانتخابات والاستفتاء",
+      "chamber_name": "Majlis Annowab (House of Representatives)",
+      "legal_citation": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (යේමනය) (1991, සංශෝධිත 2001)",
+      "legal_summary": "යේමනය — ස්වාධීන කොමිසම යනු සැනා හි පිහිටි ස්වාධීන කොමිසම ආයතනයකි. නීතිමය පදනම: ආණ්ඩුක්‍රම ව්‍යවස්ථාව (යේමනය) (1991, සංශෝධිත 2001).",
+      "elections_conducted": "Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) මැතිවරණ පවත්වයි.",
+      "voter_registry_model": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය.",
+      "leadership_and_tenure": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (යේමනය) (1991, සංශෝධිත 2001) · සැනා",
+      "dispute_adjudication": "මැතිවරණ පෙත්සම් යේමනය හි අධිකරණ ක්‍රමය හරහා විභාග කෙරේ.",
+      "chamber_sub": "301 · West Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · ආණ්ඩුක්‍රම ව්‍යවස්ථා පදනම",
+          "detail": "යේමනය — ස්වාධීන කොමිසම (සැනා)"
+        },
+        {
+          "year": "Charter",
+          "title": "ප්‍රධාන නීතිමය මූලාශ්‍රය",
+          "detail": "ආණ්ඩුක්‍රම ව්‍යවස්ථාව (යේමනය) (1991, සංශෝධිත 2001)"
+        },
+        {
+          "year": "2003",
+          "title": "පවත්වන මැතිවරණ",
+          "detail": "2003-04-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ඓතිහාසික සන්ධිස්ථාන",
+          "detail": "IPU Parline / Wikidata (2019-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ඡන්ද ලියාපදිංචි ක්‍රමය",
+          "title": "18",
+          "body": "ජාතික මැතිවරණ නීතිය යටතේ 18 සම්පූර්ණ පුරවැසියන්ගේ නිල ඡන්ද නාමලේඛනය."
+        },
+        {
+          "kicker": "පවත්වන මැතිවරණ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) මැතිවරණ පවත්වයි."
+        },
+        {
+          "kicker": "පරිපාලන බෙදීම්",
+          "title": "Bicameral",
+          "body": "22 (21 Governorates & Amanat Al Asimah / Sana'a Municipality)"
+        },
+        {
+          "kicker": "නිල ජාතික අධිකාරිය",
+          "title": "යේමනය — ස්වාධීන කොමිසම",
+          "body": "සැනා (2019-03-01)"
+        }
+      ]
+    }
+  }
+}

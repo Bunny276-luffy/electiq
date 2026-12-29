@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { ArrowLeft, ArrowRight, ArrowUpRight } from 'lucide-react'
 import { ALL_COUNTRIES, SUBREGIONS, getSubregionCounts } from '../data/electoralData'
+import { useI18n } from '../i18n/I18nContext'
 import type { Subregion } from '../types/electiq'
 
 /**
@@ -12,6 +13,7 @@ import type { Subregion } from '../types/electiq'
  */
 export function ArchitecturalGalleryStrip() {
   const [filter, setFilter] = useState<Subregion | 'ALL'>('ALL')
+  const { t, tCountry, formatSubregion } = useI18n()
   const [activeIndex, setActiveIndex] = useState(1)
   const trackRef = useRef<HTMLDivElement>(null)
   const subCounts = useMemo(() => getSubregionCounts(), [])
@@ -54,16 +56,16 @@ export function ArchitecturalGalleryStrip() {
       <div className="container" style={{ marginBottom: 24 }}>
         <div className="atlas-section-header" style={{ marginBottom: 20 }}>
           <div>
-            <div className="eyebrow">Plate III · Civic Architecture &amp; Heritage</div>
+            <div className="eyebrow">{t('gallery_eyebrow')}</div>
             <h2 id="gallery-heading" className="atlas-section-title">
-              All 48 Chambers &amp; Monuments
+              {t('gallery_title')}
             </h2>
             <p style={{ color: 'var(--atlas-ivory-muted)', maxWidth: 640, marginTop: 10, fontSize: '0.94rem' }}>
-              Swipe or scrub across every sovereign Asian state&rsquo;s verified parliament or heritage landmark.
+              {t('gallery_sub')}
             </p>
           </div>
           <Link to="/knowledge" className="btn btn-ghost-ivory btn-sm">
-            Explore 48-Flag Cluster <ArrowUpRight size={14} aria-hidden="true" />
+            {t('gallery_cluster_cta')} <ArrowUpRight size={14} aria-hidden="true" />
           </Link>
         </div>
 
@@ -77,7 +79,7 @@ export function ArchitecturalGalleryStrip() {
               className={`gallery-filter-pill ${filter === 'ALL' ? 'is-active' : ''}`}
               onClick={() => setFilter('ALL')}
             >
-              All 48
+              {t('legend_all')} 48
             </button>
             {SUBREGIONS.map((sr) => (
               <button
@@ -88,7 +90,7 @@ export function ArchitecturalGalleryStrip() {
                 className={`gallery-filter-pill ${filter === sr ? 'is-active' : ''}`}
                 onClick={() => setFilter(sr)}
               >
-                {sr.replace(' Asia', '')} ({subCounts[sr]})
+                {formatSubregion(sr)} ({subCounts[sr]})
               </button>
             ))}
           </div>
@@ -127,6 +129,7 @@ export function ArchitecturalGalleryStrip() {
         {exhibits.map((c, idx) => {
           const isEager = Math.abs(idx - (activeIndex - 1)) <= 3
           const isTall = idx % 3 === 0
+          const loc = tCountry(c)
           return (
             <article
               key={c.iso2}
@@ -137,7 +140,7 @@ export function ArchitecturalGalleryStrip() {
                 <div className="gallery-photo-frame">
                   <img
                     src={c.images.landmark.url}
-                    alt={c.images.landmark.label ?? `${c.name} civic landmark`}
+                    alt={c.images.landmark.label ?? `${loc.name}`}
                     loading={isEager ? 'eager' : 'lazy'}
                     decoding="async"
                   />
@@ -158,18 +161,18 @@ export function ArchitecturalGalleryStrip() {
                       to={`/country/${c.iso2}`}
                       style={{ fontFamily: 'var(--font-serif)', fontSize: '1.35rem', fontWeight: 600 }}
                     >
-                      {c.name}
+                      {loc.name}
                     </Link>
                   </div>
                   <span style={{ fontSize: '0.7rem', letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--atlas-gold)', whiteSpace: 'nowrap' }}>
-                    {c.subregion.replace(' Asia', '')}
+                    {formatSubregion(c.subregion)}
                   </span>
                 </div>
                 <div style={{ fontSize: '0.8rem', color: 'var(--atlas-ivory-muted)', marginTop: 4 }}>
-                  {c.specialty?.title ?? c.images.landmark.label ?? `${c.capital} civic seat`}
+                  {c.specialty?.title ?? c.images.landmark.label ?? loc.capital}
                 </div>
                 <div style={{ fontSize: '0.74rem', color: 'var(--atlas-ivory-subtle)', marginTop: 6 }}>
-                  {c.images.landmark.label ?? c.capital} · {c.images.landmark.photographer_or_author}
+                  {c.images.landmark.label ?? loc.capital} · {c.images.landmark.photographer_or_author}
                 </div>
               </div>
             </article>

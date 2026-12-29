@@ -1,0 +1,2860 @@
+{
+  "locale": "kn",
+  "ui": {
+    "nav_atlas": "ಅಟ್ಲಾಸ್",
+    "nav_knowledge": "ಕಲಿಕೆ ಮತ್ತು ರಸಪ್ರಶ್ನೆ",
+    "nav_search": "ಹುಡುಕಿ",
+    "nav_countries": "ದೇಶಗಳು",
+    "hero_kicker": "ELECTIQ // SOVEREIGN 48",
+    "hero_sub": "ಏಷ್ಯಾದ 48 ರಾಷ್ಟ್ರಗಳು. ಒಂದು ನಾಗರಿಕ ಅಟ್ಲಾಸ್.",
+    "hero_enter": "ಪ್ರದರ್ಶನ ನೋಡಿ",
+    "hero_vector": "2D ವೆಕ್ಟರ್ ನಕ್ಷೆ",
+    "globe_label": "3D ತಿರುಗುವ ಗ್ಲೋಬ್",
+    "globe_pause": "ನಿಲ್ಲಿಸಿ",
+    "globe_rotate": "ತಿರುಗಿಸಿ",
+    "legend_all": "ಎಲ್ಲಾ",
+    "scroll_explore": "ಕೆಳಗೆ ಸ್ಕ್ರೋಲ್ ಮಾಡಿ",
+    "replay_intro": "ಮತ್ತೆ ನೋಡಿ",
+    "view_civic": "ಸಂಸತ್ ಭವನ →",
+    "native_toggle_label": "ಅಧಿಕೃತ ಮೂಲ ಲಿಪಿ",
+    "locale_toggle_label": "ಭಾಷೆ",
+    "act02_eyebrow": "ಅಧ್ಯಾಯ 02 · ಶಾಸನಬದ್ಧ ದಾಖಲೆ ಮತ್ತು ಚುನಾವಣಾ ಆಯೋಗ",
+    "act03_eyebrow": "ಅಧ್ಯಾಯ 03 · ಪ್ರದೇಶ ಮತ್ತು ಶಾಸನಸಭೆ ಗಾತ್ರ",
+    "act04_eyebrow": "ಅಧ್ಯಾಯ 04 · ನಾಗರಿಕ ಮತದಾನ ಹಕ್ಕು",
+    "act04_title": "ಮತದಾರರ ಪಟ್ಟಿಯಿಂದ ದೃಢೀಕೃತ ಸ್ಥಾನದವರೆಗೆ",
+    "act04_title_consult": "ಮತದಾರರ ಪಟ್ಟಿಯಿಂದ ದೃಢೀಕೃತ ಸ್ಥಾನದವರೆಗೆ",
+    "tab_charter": "01 · ಸಂವಿಧಾನಾತ್ಮಕ ಆಧಾರ",
+    "tab_powers": "02 · ಆಯೋಗದ ಅಧಿಕಾರ ಮತ್ತು ಪಟ್ಟಿ",
+    "tab_timeline": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+    "field_legal_citation": "ಮುಖ್ಯ ಕಾನೂನು ದಾಖಲೆ",
+    "field_elections_conducted": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+    "field_voter_registry": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+    "field_leadership": "ನಾಯಕತ್ವ ಮತ್ತು ನೇಮಕಾತಿ",
+    "field_dispute": "ವಿವಾದ ಇತ್ಯರ್ಥ",
+    "field_admin_territory": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+    "field_simple_majority": "ಸರಳ ಬಹುಮತ (50%+1)",
+    "field_two_thirds": "ಮೂರನೇ ಎರಡು ಮಿತಿ",
+    "field_full_chamber": "ಪೂರ್ಣ ಸದನ",
+    "source_reference": "ಮೂಲ ಉಲ್ಲೇಖ",
+    "official_portal_btn": "ಅಧಿಕೃತ ಪೋರ್ಟಲ್ ತೆರೆಯಿರಿ",
+    "world_heritage": "ಪಾರಂಪರಿಕ ತಾಣ",
+    "official_authority": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+    "archival_plates_title": "ಸಂಗ್ರಹಿತ ನಾಗರಿಕ ಮತ್ತು ಪಾರಂಪರಿಕ ಚಿತ್ರಗಳು",
+    "archival_plates_sub": "ಸಂಗ್ರಹಿತ ನಾಗರಿಕ ಮತ್ತು ಪಾರಂಪರಿಕ ಚಿತ್ರಗಳು",
+    "close_lightbox": "ಮುಚ್ಚಿ",
+    "role_civic_seat": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+    "role_judicial_or_chamber": "ಕೆಳಮನೆ",
+    "role_cultural_monument": "ಪಾರಂಪರಿಕ ತಾಣ",
+    "lower_chamber": "ಕೆಳಮನೆ",
+    "upper_chamber": "ಮೇಲ್ಮನೆ",
+    "est": "ಸ್ಥಾಪನೆ",
+    "age_label": "Age",
+    "open_btn": "Open",
+    "enter_btn": "Enter",
+    "non_electoral_badge": "ಸಲಹಾ / ನಗರಸಭೆ ಚೌಕಟ್ಟು",
+    "non_electoral_note": "ಸಲಹಾ / ನಗರಸಭೆ ಚೌಕಟ್ಟು",
+    "models": {
+      "Independent Commission": "ಸ್ವತಂತ್ರ ಆಯೋಗ",
+      "Governmental / Ministry": "ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ",
+      "Mixed Supervisory": "ಮಿಶ್ರ ಮೇಲ್ವಿಚಾರಣೆ",
+      "Consultative / Municipal Framework": "ಸಲಹಾ / ನಗರಸಭೆ ಚೌಕಟ್ಟು"
+    },
+    "models_short": {
+      "Independent Commission": "ಸ್ವತಂತ್ರ ಆಯೋಗ",
+      "Governmental / Ministry": "ಸರ್ಕಾರಿ",
+      "Mixed Supervisory": "ಮಿಶ್ರ ಮೇಲ್ವಿಚಾರಣೆ",
+      "Consultative / Municipal Framework": "ಸಲಹಾ"
+    },
+    "across_5_subregions": "ದೇಶಗಳು (48)",
+    "continue_atlas": "ಅಟ್ಲಾಸ್ →",
+    "all_48_states": "ಎಲ್ಲಾ 48 ದೇಶಗಳು",
+    "footer_tagline": "ಅಟ್ಲಾಸ್",
+    "footer_about": "ಏಷ್ಯಾದ 48 ರಾಷ್ಟ್ರಗಳು. ಒಂದು ನಾಗರಿಕ ಅಟ್ಲಾಸ್.",
+    "footer_verify": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+    "footer_nav_atlas": "Atlas Entrance (48 Nations)",
+    "footer_nav_knowledge": "ಕಲಿಕೆ ಮತ್ತು ರಸಪ್ರಶ್ನೆ (48)",
+    "gallery_eyebrow": "Plate III · Civic Architecture & Heritage",
+    "gallery_title": "ದೇಶಗಳು (48)",
+    "gallery_sub": "Swipe or scrub across every sovereign Asian state's verified parliament or heritage landmark.",
+    "gallery_cluster_cta": "Explore 48-Flag Cluster",
+    "map_eyebrow": "Explore the Map",
+    "map_title": "2D ವೆಕ್ಟರ್ ನಕ್ಷೆ (48)",
+    "map_sub": "Hover or tap any country (or small-state pin below) to see who runs elections and open its visual story.",
+    "map_small_states": "Small States:",
+    "dir_eyebrow": "Complete Collection",
+    "dir_title": "ಎಲ್ಲಾ 48 ದೇಶಗಳು",
+    "dir_all_models": "All Models",
+    "dir_search_ph": "Search country, EMB, capital...",
+    "dir_empty": "No sovereign Asian state matches your current filters.",
+    "dir_reset": "Reset filters",
+    "heritage_prefix": "ಪಾರಂಪರಿಕ ತಾಣ",
+    "ribbon_aria": "Dual continuous strips of all 48 Asian flags and cultural heritage monuments",
+    "search_ph": "ಹುಡುಕಿ (48)…",
+    "search_empty": "No country matches",
+    "search_quiz_cta": "48-Flag Cluster & Quiz",
+    "knowledge_kicker": "ಕಲಿಕೆ ಮತ್ತು ರಸಪ್ರಶ್ನೆ · 48",
+    "knowledge_title": "ಕಲಿಕೆ ಮತ್ತು ರಸಪ್ರಶ್ನೆ",
+    "knowledge_sub": "ಏಷ್ಯಾದ 48 ರಾಷ್ಟ್ರಗಳು. ಒಂದು ನಾಗರಿಕ ಅಟ್ಲಾಸ್.",
+    "tab_cluster": "48 Countries",
+    "tab_quiz": "Quick Quiz",
+    "tab_handbook": "Ask & Search",
+    "sr_South Asia": "ದೇಶಗಳು I",
+    "sr_East Asia": "ದೇಶಗಳು II",
+    "sr_Southeast Asia": "ದೇಶಗಳು III",
+    "sr_Central Asia": "ದೇಶಗಳು IV",
+    "sr_West Asia": "ದೇಶಗಳು V",
+    "verified_label": "2026-12",
+    "sources_heading": "ಮೂಲ ಉಲ್ಲೇಖ"
+  },
+  "countries": {
+    "AE": {
+      "name": "ಯುನೈಟೆಡ್ ಅರಬ್ ಎಮಿರೇಟ್ಸ್",
+      "capital": "ಅಬು ಧಾಬಿ",
+      "emb_name": "ಯುನೈಟೆಡ್ ಅರಬ್ ಎಮಿರೇಟ್ಸ್ — ಸಲಹಾ / ನಗರಸಭೆ ಚೌಕಟ್ಟು",
+      "emb_native": "اللجنة الوطنية للانتخابات",
+      "chamber_name": "Majlis Watani Itihadi (Federal National Council)",
+      "legal_citation": "ಸಂವಿಧಾನ (ಯುನೈಟೆಡ್ ಅರಬ್ ಎಮಿರೇಟ್ಸ್), ವಿಧಿಗಳು 68–92",
+      "legal_summary": "ಯುನೈಟೆಡ್ ಅರಬ್ ಎಮಿರೇಟ್ಸ್ — ಸಲಹಾ / ನಗರಸಭೆ ಚೌಕಟ್ಟು, ಅಬು ಧಾಬಿ ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಸಲಹಾ / ನಗರಸಭೆ ಚೌಕಟ್ಟು ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: ಸಂವಿಧಾನ (ಯುನೈಟೆಡ್ ಅರಬ್ ಎಮಿರೇಟ್ಸ್), ವಿಧಿಗಳು 68–92.",
+      "elections_conducted": "Majlis Watani Itihadi (Federal National Council) (Unicameral, Single Non-Transferable Vote (SNTV)) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 25 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "ಸಂವಿಧಾನ (ಯುನೈಟೆಡ್ ಅರಬ್ ಎಮಿರೇಟ್ಸ್), ವಿಧಿಗಳು 68–92 · ಅಬು ಧಾಬಿ",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ಯುನೈಟೆಡ್ ಅರಬ್ ಎಮಿರೇಟ್ಸ್ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "ಸಲಹಾ / ನಗರಸಭೆ ಚೌಕಟ್ಟು",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · ಸಂವಿಧಾನಾತ್ಮಕ ಆಧಾರ",
+          "detail": "ಯುನೈಟೆಡ್ ಅರಬ್ ಎಮಿರೇಟ್ಸ್ — ಸಲಹಾ / ನಗರಸಭೆ ಚೌಕಟ್ಟು (ಅಬು ಧಾಬಿ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ಮುಖ್ಯ ಕಾನೂನು ದಾಖಲೆ",
+          "detail": "ಸಂವಿಧಾನ (ಯುನೈಟೆಡ್ ಅರಬ್ ಎಮಿರೇಟ್ಸ್), ವಿಧಿಗಳು 68–92"
+        },
+        {
+          "year": "2023",
+          "title": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "detail": "2023-10-07"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2019-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "ಸಲಹಾ / ನಗರಸಭೆ ಚೌಕಟ್ಟು",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 25 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಾಯಕತ್ವ ಮತ್ತು ನೇಮಕಾತಿ",
+          "title": "ಸಂವಿಧಾನ (ಯುನೈಟೆಡ್ ಅರಬ್ ಎಮಿರೇಟ್ಸ್), ವಿಧಿಗಳು 68–92",
+          "body": "ಅಬು ಧಾಬಿ"
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Unicameral",
+          "body": "7 Emirates"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ಯುನೈಟೆಡ್ ಅರಬ್ ಎಮಿರೇಟ್ಸ್ — ಸಲಹಾ / ನಗರಸಭೆ ಚೌಕಟ್ಟು",
+          "body": "ಅಬು ಧಾಬಿ (2019-11-01)"
+        }
+      ]
+    },
+    "AF": {
+      "name": "ಅಫ್ಘಾನಿಸ್ತಾನ",
+      "capital": "ಕಾಬುಲ್",
+      "emb_name": "ಅಫ್ಘಾನಿಸ್ತಾನ — ಸಲಹಾ / ನಗರಸಭೆ ಚೌಕಟ್ಟು",
+      "emb_native": "د افغانستان د ټاکنو خپلواک کمیسیون",
+      "chamber_name": "Wolesi Jirga (House of the People)",
+      "legal_citation": "2004 ಸಂವಿಧಾನ (ಅಮಾನತು (2021))",
+      "legal_summary": "ಅಫ್ಘಾನಿಸ್ತಾನ — ಸಲಹಾ / ನಗರಸಭೆ ಚೌಕಟ್ಟು, ಕಾಬುಲ್ ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಸಲಹಾ / ನಗರಸಭೆ ಚೌಕಟ್ಟು ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: 2004 ಸಂವಿಧಾನ (ಅಮಾನತು (2021)).",
+      "elections_conducted": "Wolesi Jirga (House of the People) (Bicameral, Not applicable) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ N/A ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "2004 ಸಂವಿಧಾನ (ಅಮಾನತು (2021)) · ಕಾಬುಲ್",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ಅಫ್ಘಾನಿಸ್ತಾನ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "ಸಲಹಾ / ನಗರಸಭೆ ಚೌಕಟ್ಟು",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · ಸಂವಿಧಾನಾತ್ಮಕ ಆಧಾರ",
+          "detail": "ಅಫ್ಘಾನಿಸ್ತಾನ — ಸಲಹಾ / ನಗರಸಭೆ ಚೌಕಟ್ಟು (ಕಾಬುಲ್)"
+        },
+        {
+          "year": "Charter",
+          "title": "ಮುಖ್ಯ ಕಾನೂನು ದಾಖಲೆ",
+          "detail": "2004 ಸಂವಿಧಾನ (ಅಮಾನತು (2021))"
+        },
+        {
+          "year": "2018",
+          "title": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "detail": "2018-10-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "ಸಲಹಾ / ನಗರಸಭೆ ಚೌಕಟ್ಟು",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ N/A ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಾಯಕತ್ವ ಮತ್ತು ನೇಮಕಾತಿ",
+          "title": "2004 ಸಂವಿಧಾನ (ಅಮಾನತು (2021))",
+          "body": "ಕಾಬುಲ್"
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Bicameral",
+          "body": "34 Provinces"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ಅಫ್ಘಾನಿಸ್ತಾನ — ಸಲಹಾ / ನಗರಸಭೆ ಚೌಕಟ್ಟು",
+          "body": "ಕಾಬುಲ್ (2018-10-01)"
+        }
+      ]
+    },
+    "AM": {
+      "name": "ಆರ್ಮೇನಿಯ",
+      "capital": "ಯೆರೆವಾನ್",
+      "emb_name": "ಆರ್ಮೇನಿಯ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+      "emb_native": "Հայաստանի Հանրապետության կենտրոնական ընտրական հանձնաժողով",
+      "chamber_name": "Azgayin Zhoghov (National Assembly)",
+      "legal_citation": "ಸಂವಿಧಾನ (ಆರ್ಮೇನಿಯ) (2015), ವಿಧಿ 194",
+      "legal_summary": "ಆರ್ಮೇನಿಯ — ಸ್ವತಂತ್ರ ಆಯೋಗ, ಯೆರೆವಾನ್ ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಸ್ವತಂತ್ರ ಆಯೋಗ ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: ಸಂವಿಧಾನ (ಆರ್ಮೇನಿಯ) (2015), ವಿಧಿ 194.",
+      "elections_conducted": "Azgayin Zhoghov (National Assembly) (Unicameral, List Proportional Representation) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "ಸಂವಿಧಾನ (ಆರ್ಮೇನಿಯ) (2015), ವಿಧಿ 194 · ಯೆರೆವಾನ್",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ಆರ್ಮೇನಿಯ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "105 · West Asia",
+      "timeline": [
+        {
+          "year": "1995",
+          "title": "01 · ಸಂವಿಧಾನಾತ್ಮಕ ಆಧಾರ",
+          "detail": "ಆರ್ಮೇನಿಯ — ಸ್ವತಂತ್ರ ಆಯೋಗ (ಯೆರೆವಾನ್)"
+        },
+        {
+          "year": "Charter",
+          "title": "ಮುಖ್ಯ ಕಾನೂನು ದಾಖಲೆ",
+          "detail": "ಸಂವಿಧಾನ (ಆರ್ಮೇನಿಯ) (2015), ವಿಧಿ 194"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "18",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "title": "List Proportional Representation",
+          "body": "Azgayin Zhoghov (National Assembly) (Unicameral, List Proportional Representation) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ."
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Unicameral",
+          "body": "11 (10 Marzer & Yerevan Capital)"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ಆರ್ಮೇನಿಯ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+          "body": "ಯೆರೆವಾನ್ (2026-06-07)"
+        }
+      ]
+    },
+    "AZ": {
+      "name": "ಅಜೆರ್ಬೈಜಾನ್",
+      "capital": "ಬಾಕು",
+      "emb_name": "ಅಜೆರ್ಬೈಜಾನ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+      "emb_native": "Azərbaycan Respublikasının Mərkəzi Seçki Komissiyası",
+      "chamber_name": "Milli Majlis (National Assembly)",
+      "legal_citation": "ಸಂವಿಧಾನ (ಅಜೆರ್ಬೈಜಾನ್)",
+      "legal_summary": "ಅಜೆರ್ಬೈಜಾನ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ, ಬಾಕು ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಸ್ವತಂತ್ರ ಆಯೋಗ ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: ಸಂವಿಧಾನ (ಅಜೆರ್ಬೈಜಾನ್).",
+      "elections_conducted": "Milli Majlis (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "ಸಂವಿಧಾನ (ಅಜೆರ್ಬೈಜಾನ್) · ಬಾಕು",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ಅಜೆರ್ಬೈಜಾನ್ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "125 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · ಸಂವಿಧಾನಾತ್ಮಕ ಆಧಾರ",
+          "detail": "ಅಜೆರ್ಬೈಜಾನ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ (ಬಾಕು)"
+        },
+        {
+          "year": "Charter",
+          "title": "ಮುಖ್ಯ ಕಾನೂನು ದಾಖಲೆ",
+          "detail": "ಸಂವಿಧಾನ (ಅಜೆರ್ಬೈಜಾನ್)"
+        },
+        {
+          "year": "2024",
+          "title": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "detail": "2024-09-01"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "18",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Milli Majlis (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ."
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Unicameral",
+          "body": "66 Districts, 12 Cities & 1 Autonomous Republic (Nakhchivan)"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ಅಜೆರ್ಬೈಜಾನ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+          "body": "ಬಾಕು (2005-01-01)"
+        }
+      ]
+    },
+    "BD": {
+      "name": "ಬಾಂಗ್ಲಾದೇಶ",
+      "capital": "ಢಾಕಾ",
+      "emb_name": "ಬಾಂಗ್ಲಾದೇಶ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+      "emb_native": "বাংলাদেশ নির্বাচন কমিশন",
+      "chamber_name": "Jatiya Sangsad (Parliament)",
+      "legal_citation": "ಸಂವಿಧಾನ (ಬಾಂಗ್ಲಾದೇಶ), ವಿಧಿಗಳು 118–126",
+      "legal_summary": "ಬಾಂಗ್ಲಾದೇಶ — ಸ್ವತಂತ್ರ ಆಯೋಗ, ಢಾಕಾ ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಸ್ವತಂತ್ರ ಆಯೋಗ ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: ಸಂವಿಧಾನ (ಬಾಂಗ್ಲಾದೇಶ), ವಿಧಿಗಳು 118–126.",
+      "elections_conducted": "Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP)) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "ಸಂವಿಧಾನ (ಬಾಂಗ್ಲಾದೇಶ), ವಿಧಿಗಳು 118–126 · ಢಾಕಾ",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ಬಾಂಗ್ಲಾದೇಶ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "350 · South Asia",
+      "timeline": [
+        {
+          "year": "1972",
+          "title": "01 · ಸಂವಿಧಾನಾತ್ಮಕ ಆಧಾರ",
+          "detail": "ಬಾಂಗ್ಲಾದೇಶ — ಸ್ವತಂತ್ರ ಆಯೋಗ (ಢಾಕಾ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ಮುಖ್ಯ ಕಾನೂನು ದಾಖಲೆ",
+          "detail": "ಸಂವಿಧಾನ (ಬಾಂಗ್ಲಾದೇಶ), ವಿಧಿಗಳು 118–126"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "18",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP)) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ."
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Unicameral",
+          "body": "8 Divisions (64 Districts)"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ಬಾಂಗ್ಲಾದೇಶ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+          "body": "ಢಾಕಾ (2026-02-12)"
+        }
+      ]
+    },
+    "BH": {
+      "name": "ಬಹರೇನ್",
+      "capital": "ಮನಾಮ",
+      "emb_name": "ಬಹರೇನ್ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ",
+      "emb_native": "اللجنة العليا للإشراف على سلامة الانتخاب",
+      "chamber_name": "Majlis Al-Nuwab (Council of Representatives)",
+      "legal_citation": "2002 ಸಂವಿಧಾನ (ಬಹರೇನ್)",
+      "legal_summary": "ಬಹರೇನ್ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ, ಮನಾಮ ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: 2002 ಸಂವಿಧಾನ (ಬಹರೇನ್).",
+      "elections_conducted": "Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 20 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "2002 ಸಂವಿಧಾನ (ಬಹರೇನ್) · ಮನಾಮ",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ಬಹರೇನ್ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "40 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · ಸಂವಿಧಾನಾತ್ಮಕ ಆಧಾರ",
+          "detail": "ಬಹರೇನ್ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ (ಮನಾಮ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ಮುಖ್ಯ ಕಾನೂನು ದಾಖಲೆ",
+          "detail": "2002 ಸಂವಿಧಾನ (ಬಹರೇನ್)"
+        },
+        {
+          "year": "2022",
+          "title": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2022-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "20",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 20 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "title": "Two-Round Majority",
+          "body": "Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ."
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Bicameral",
+          "body": "4 Governorates"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ಬಹರೇನ್ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ",
+          "body": "ಮನಾಮ (2022-11-01)"
+        }
+      ]
+    },
+    "BN": {
+      "name": "ಬ್ರುನೈ",
+      "capital": "ಬಂದರ್ ಸೆರಿ ಬಗೆವನ್",
+      "emb_name": "ಬ್ರುನೈ — ಸಲಹಾ / ನಗರಸಭೆ ಚೌಕಟ್ಟು",
+      "emb_native": "Majlis Mesyuarat Negeri",
+      "chamber_name": "Majlis Mesyuarat Negara (Legislative Council)",
+      "legal_citation": "1959 ಸಂವಿಧಾನ (ಅಮಾನತು (1962))",
+      "legal_summary": "ಬ್ರುನೈ — ಸಲಹಾ / ನಗರಸಭೆ ಚೌಕಟ್ಟು, ಬಂದರ್ ಸೆರಿ ಬಗೆವನ್ ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಸಲಹಾ / ನಗರಸಭೆ ಚೌಕಟ್ಟು ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: 1959 ಸಂವಿಧಾನ (ಅಮಾನತು (1962)).",
+      "elections_conducted": "Majlis Mesyuarat Negara (Legislative Council) (Unicameral, Consultative (Appointed Council)) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ N/A ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "1959 ಸಂವಿಧಾನ (ಅಮಾನತು (1962)) · ಬಂದರ್ ಸೆರಿ ಬಗೆವನ್",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ಬ್ರುನೈ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "ಸಲಹಾ / ನಗರಸಭೆ ಚೌಕಟ್ಟು",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "ಮುಖ್ಯ ಕಾನೂನು ದಾಖಲೆ",
+          "detail": "1959 ಸಂವಿಧಾನ (ಅಮಾನತು (1962))"
+        },
+        {
+          "year": "2023",
+          "title": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "detail": "2023-01-20"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2023-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "ಸಲಹಾ / ನಗರಸಭೆ ಚೌಕಟ್ಟು",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ N/A ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಾಯಕತ್ವ ಮತ್ತು ನೇಮಕಾತಿ",
+          "title": "1959 ಸಂವಿಧಾನ (ಅಮಾನತು (1962))",
+          "body": "ಬಂದರ್ ಸೆರಿ ಬಗೆವನ್"
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Unicameral",
+          "body": "4 Districts (Daerah)"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ಬ್ರುನೈ — ಸಲಹಾ / ನಗರಸಭೆ ಚೌಕಟ್ಟು",
+          "body": "ಬಂದರ್ ಸೆರಿ ಬಗೆವನ್ (2023-05-01)"
+        }
+      ]
+    },
+    "BT": {
+      "name": "ಭೂತಾನ್",
+      "capital": "ಥಿಂಪು",
+      "emb_name": "ಭೂತಾನ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+      "emb_native": "རྒྱལ་ཡོངས་འོས་བསྡུའི་ལྷན་ཚོགས།",
+      "chamber_name": "Tshogdu (National Assembly)",
+      "legal_citation": "ಸಂವಿಧಾನ (ರಾಜ್ಯ ಭೂತಾನ್), ವಿಧಿ 24",
+      "legal_summary": "ಭೂತಾನ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ, ಥಿಂಪು ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಸ್ವತಂತ್ರ ಆಯೋಗ ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: ಸಂವಿಧಾನ (ರಾಜ್ಯ ಭೂತಾನ್), ವಿಧಿ 24.",
+      "elections_conducted": "Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP)) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "ಸಂವಿಧಾನ (ರಾಜ್ಯ ಭೂತಾನ್), ವಿಧಿ 24 · ಥಿಂಪು",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ಭೂತಾನ್ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "47 · South Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · ಸಂವಿಧಾನಾತ್ಮಕ ಆಧಾರ",
+          "detail": "ಭೂತಾನ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ (ಥಿಂಪು)"
+        },
+        {
+          "year": "Charter",
+          "title": "ಮುಖ್ಯ ಕಾನೂನು ದಾಖಲೆ",
+          "detail": "ಸಂವಿಧಾನ (ರಾಜ್ಯ ಭೂತಾನ್), ವಿಧಿ 24"
+        },
+        {
+          "year": "2024",
+          "title": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "detail": "2024-01-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "18",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP)) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ."
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Bicameral",
+          "body": "20 Dzongkhags (Districts)"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ಭೂತಾನ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+          "body": "ಥಿಂಪು (2018-10-01)"
+        }
+      ]
+    },
+    "CN": {
+      "name": "ಚೀನಿ ಗಣರಾಜ್ಯ",
+      "capital": "ಬೀಜಿಂಗ್",
+      "emb_name": "ಚೀನಿ ಗಣರಾಜ್ಯ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ",
+      "emb_native": "全国人民代表大会常务委员会",
+      "chamber_name": "Quanguo Renmin Daibiao Dahui (National People's Congress)",
+      "legal_citation": "ಸಂವಿಧಾನ (ಜನತಾ ಗಣರಾಜ್ಯ ಚೀನಿ ಗಣರಾಜ್ಯ) (1982)",
+      "legal_summary": "ಚೀನಿ ಗಣರಾಜ್ಯ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ, ಬೀಜಿಂಗ್ ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: ಸಂವಿಧಾನ (ಜನತಾ ಗಣರಾಜ್ಯ ಚೀನಿ ಗಣರಾಜ್ಯ) (1982).",
+      "elections_conducted": "Quanguo Renmin Daibiao Dahui (National People's Congress) (Unicameral, Indirect Tiered Congress) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "ಸಂವಿಧಾನ (ಜನತಾ ಗಣರಾಜ್ಯ ಚೀನಿ ಗಣರಾಜ್ಯ) (1982) · ಬೀಜಿಂಗ್",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ಚೀನಿ ಗಣರಾಜ್ಯ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "2,977 · East Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · ಸಂವಿಧಾನಾತ್ಮಕ ಆಧಾರ",
+          "detail": "ಚೀನಿ ಗಣರಾಜ್ಯ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ (ಬೀಜಿಂಗ್)"
+        },
+        {
+          "year": "Charter",
+          "title": "ಮುಖ್ಯ ಕಾನೂನು ದಾಖಲೆ",
+          "detail": "ಸಂವಿಧಾನ (ಜನತಾ ಗಣರಾಜ್ಯ ಚೀನಿ ಗಣರಾಜ್ಯ) (1982)"
+        },
+        {
+          "year": "2023",
+          "title": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "detail": "2023-03-05"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "18",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "title": "Indirect Tiered Congress",
+          "body": "Quanguo Renmin Daibiao Dahui (National People's Congress) (Unicameral, Indirect Tiered Congress) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ."
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Unicameral",
+          "body": "34 (23 Provinces, 5 Autonomous Regions, 4 Municipalities & 2 SARs)"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ಚೀನಿ ಗಣರಾಜ್ಯ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ",
+          "body": "ಬೀಜಿಂಗ್ (2020-01-01)"
+        }
+      ]
+    },
+    "CY": {
+      "name": "ಸೈಪ್ರಸ್",
+      "capital": "ನಿಕೋಸಿಯ",
+      "emb_name": "ಸೈಪ್ರಸ್ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ",
+      "emb_native": "Κεντρική Υπηρεσία Εκλογών",
+      "chamber_name": "Vouli Antiprosopon (House of Representatives)",
+      "legal_citation": "ಸಂವಿಧಾನ (ಗಣರಾಜ್ಯ ಸೈಪ್ರಸ್) (1960), ವಿಧಿ 62",
+      "legal_summary": "ಸೈಪ್ರಸ್ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ, ನಿಕೋಸಿಯ ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: ಸಂವಿಧಾನ (ಗಣರಾಜ್ಯ ಸೈಪ್ರಸ್) (1960), ವಿಧಿ 62.",
+      "elections_conducted": "Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "ಸಂವಿಧಾನ (ಗಣರಾಜ್ಯ ಸೈಪ್ರಸ್) (1960), ವಿಧಿ 62 · ನಿಕೋಸಿಯ",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ಸೈಪ್ರಸ್ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "56 · West Asia",
+      "timeline": [
+        {
+          "year": "1960",
+          "title": "01 · ಸಂವಿಧಾನಾತ್ಮಕ ಆಧಾರ",
+          "detail": "ಸೈಪ್ರಸ್ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ (ನಿಕೋಸಿಯ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ಮುಖ್ಯ ಕಾನೂನು ದಾಖಲೆ",
+          "detail": "ಸಂವಿಧಾನ (ಗಣರಾಜ್ಯ ಸೈಪ್ರಸ್) (1960), ವಿಧಿ 62"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "18",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "title": "List Proportional Representation",
+          "body": "Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ."
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ಸೈಪ್ರಸ್ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ",
+          "body": "ನಿಕೋಸಿಯ (2021-06-01)"
+        }
+      ]
+    },
+    "GE": {
+      "name": "ಜಾರ್ಜಿಯ",
+      "capital": "ಟಿಬಿಲಿಸಿ",
+      "emb_name": "ಜಾರ್ಜಿಯ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+      "emb_native": "საქართველოს ცენტრალური საარჩევნო კომისია",
+      "chamber_name": "Sakartvelos Parlamenti (Parliament)",
+      "legal_citation": "ಸಂವಿಧಾನ (ಜಾರ್ಜಿಯ)",
+      "legal_summary": "ಜಾರ್ಜಿಯ — ಸ್ವತಂತ್ರ ಆಯೋಗ, ಟಿಬಿಲಿಸಿ ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಸ್ವತಂತ್ರ ಆಯೋಗ ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: ಸಂವಿಧಾನ (ಜಾರ್ಜಿಯ).",
+      "elections_conducted": "Sakartvelos Parlamenti (Parliament) (Unicameral, List Proportional Representation) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "ಸಂವಿಧಾನ (ಜಾರ್ಜಿಯ) · ಟಿಬಿಲಿಸಿ",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ಜಾರ್ಜಿಯ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "150 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · ಸಂವಿಧಾನಾತ್ಮಕ ಆಧಾರ",
+          "detail": "ಜಾರ್ಜಿಯ — ಸ್ವತಂತ್ರ ಆಯೋಗ (ಟಿಬಿಲಿಸಿ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ಮುಖ್ಯ ಕಾನೂನು ದಾಖಲೆ",
+          "detail": "ಸಂವಿಧಾನ (ಜಾರ್ಜಿಯ)"
+        },
+        {
+          "year": "2024",
+          "title": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "detail": "2024-10-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "18",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "title": "List Proportional Representation",
+          "body": "Sakartvelos Parlamenti (Parliament) (Unicameral, List Proportional Representation) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ."
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Unicameral",
+          "body": "12 (9 Regions, 2 Autonomous Republics & Tbilisi Capital)"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ಜಾರ್ಜಿಯ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+          "body": "ಟಿಬಿಲಿಸಿ (2005-01-01)"
+        }
+      ]
+    },
+    "ID": {
+      "name": "ಇಂಡೋನೇಷ್ಯಾ",
+      "capital": "ಜಕಾರ್ತ",
+      "emb_name": "ಇಂಡೋನೇಷ್ಯಾ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+      "emb_native": "Komisi Pemilihan Umum Republik Indonesia",
+      "chamber_name": "Dewan Perwakilan Rakyat (House of Representatives)",
+      "legal_citation": "1945 ಸಂವಿಧಾನ (ವಿಧಿ 22E)",
+      "legal_summary": "ಇಂಡೋನೇಷ್ಯಾ — ಸ್ವತಂತ್ರ ಆಯೋಗ, ಜಕಾರ್ತ ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಸ್ವತಂತ್ರ ಆಯೋಗ ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: 1945 ಸಂವಿಧಾನ (ವಿಧಿ 22E).",
+      "elections_conducted": "Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 17 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "1945 ಸಂವಿಧಾನ (ವಿಧಿ 22E) · ಜಕಾರ್ತ",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ಇಂಡೋನೇಷ್ಯಾ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "580 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · ಸಂವಿಧಾನಾತ್ಮಕ ಆಧಾರ",
+          "detail": "ಇಂಡೋನೇಷ್ಯಾ — ಸ್ವತಂತ್ರ ಆಯೋಗ (ಜಕಾರ್ತ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ಮುಖ್ಯ ಕಾನೂನು ದಾಖಲೆ",
+          "detail": "1945 ಸಂವಿಧಾನ (ವಿಧಿ 22E)"
+        },
+        {
+          "year": "2024",
+          "title": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "detail": "2024-02-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "17",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 17 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "title": "List Proportional Representation",
+          "body": "Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ."
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Unicameral",
+          "body": "38 Provinces (including Special Regions)"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ಇಂಡೋನೇಷ್ಯಾ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+          "body": "ಜಕಾರ್ತ (2024-02-01)"
+        }
+      ]
+    },
+    "IL": {
+      "name": "ಇಸ್ರೇಲ್",
+      "capital": "ಜೆರುಸಲೆಂ",
+      "emb_name": "ಇಸ್ರೇಲ್ — ಮಿಶ್ರ ಮೇಲ್ವಿಚಾರಣೆ",
+      "emb_native": "ועדת הבחירות המרכזית",
+      "chamber_name": "Knesset (Parliament)",
+      "legal_citation": "ಮೂಲ ಕಾನೂನು: ನೆಸೆಟ್ (1958)",
+      "legal_summary": "ಇಸ್ರೇಲ್ — ಮಿಶ್ರ ಮೇಲ್ವಿಚಾರಣೆ, ಜೆರುಸಲೆಂ ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಮಿಶ್ರ ಮೇಲ್ವಿಚಾರಣೆ ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: ಮೂಲ ಕಾನೂನು: ನೆಸೆಟ್ (1958).",
+      "elections_conducted": "Knesset (Parliament) (Unicameral, List Proportional Representation) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "ಮೂಲ ಕಾನೂನು: ನೆಸೆಟ್ (1958) · ಜೆರುಸಲೆಂ",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ಇಸ್ರೇಲ್ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "120 · West Asia",
+      "timeline": [
+        {
+          "year": "1949",
+          "title": "01 · ಸಂವಿಧಾನಾತ್ಮಕ ಆಧಾರ",
+          "detail": "ಇಸ್ರೇಲ್ — ಮಿಶ್ರ ಮೇಲ್ವಿಚಾರಣೆ (ಜೆರುಸಲೆಂ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ಮುಖ್ಯ ಕಾನೂನು ದಾಖಲೆ",
+          "detail": "ಮೂಲ ಕಾನೂನು: ನೆಸೆಟ್ (1958)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "18",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "title": "List Proportional Representation",
+          "body": "Knesset (Parliament) (Unicameral, List Proportional Representation) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ."
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ಇಸ್ರೇಲ್ — ಮಿಶ್ರ ಮೇಲ್ವಿಚಾರಣೆ",
+          "body": "ಜೆರುಸಲೆಂ (2005-01-01)"
+        }
+      ]
+    },
+    "IN": {
+      "name": "ಭಾರತ",
+      "capital": "ನವ ದೆಹಲಿ",
+      "emb_name": "ಭಾರತೀಯ ಚುನಾವಣಾ ಆಯೋಗ",
+      "emb_native": "भारत निर्वाचन आयोग",
+      "chamber_name": "ಭಾರತದ ಸಂಸತ್ತು",
+      "legal_citation": "ಸಂವಿಧಾನ (ಭಾರತ), ವಿಧಿ 324",
+      "legal_summary": "ಭಾರತೀಯ ಚುನಾವಣಾ ಆಯೋಗ, ನವ ದೆಹಲಿ ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಸ್ವತಂತ್ರ ಆಯೋಗ ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: ಸಂವಿಧಾನ (ಭಾರತ), ವಿಧಿ 324.",
+      "elections_conducted": "ಭಾರತದ ಸಂಸತ್ತು (Bicameral, First-Past-the-Post (FPTP)) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "ಸಂವಿಧಾನ (ಭಾರತ), ವಿಧಿ 324 · ನವ ದೆಹಲಿ",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ಭಾರತ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "543 · South Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · ಸಂವಿಧಾನಾತ್ಮಕ ಆಧಾರ",
+          "detail": "ಸಂವಿಧಾನ (ಭಾರತ), ವಿಧಿ 324 · 1950"
+        },
+        {
+          "year": "1951",
+          "title": "ಮುಖ್ಯ ಕಾನೂನು ದಾಖಲೆ",
+          "detail": "ಭಾರತೀಯ ಚುನಾವಣಾ ಆಯೋಗ · 1951"
+        },
+        {
+          "year": "2013",
+          "title": "EVM + VVPAT",
+          "detail": "EVM + VVPAT · 2013"
+        },
+        {
+          "year": "2023",
+          "title": "ನಾಯಕತ್ವ ಮತ್ತು ನೇಮಕಾತಿ",
+          "detail": "ಭಾರತೀಯ ಚುನಾವಣಾ ಆಯೋಗ · 2023"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "18",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "ಭಾರತದ ಸಂಸತ್ತು (Bicameral, First-Past-the-Post (FPTP)) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ."
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Bicameral",
+          "body": "36 (28 States & 8 Union Territories)"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ಭಾರತೀಯ ಚುನಾವಣಾ ಆಯೋಗ",
+          "body": "ನವ ದೆಹಲಿ (2022-08-01)"
+        }
+      ]
+    },
+    "IQ": {
+      "name": "ಇರಾಕ್",
+      "capital": "ಬಾಗ್ದಾದ್",
+      "emb_name": "ಇರಾಕ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+      "emb_native": "المفوضية العليا المستقلة للانتخابات",
+      "chamber_name": "Council of Representatives of Iraq",
+      "legal_citation": "2005 ಸಂವಿಧಾನ (ಇರಾಕ್), ವಿಧಿ 102",
+      "legal_summary": "ಇರಾಕ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ, ಬಾಗ್ದಾದ್ ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಸ್ವತಂತ್ರ ಆಯೋಗ ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: 2005 ಸಂವಿಧಾನ (ಇರಾಕ್), ವಿಧಿ 102.",
+      "elections_conducted": "Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "2005 ಸಂವಿಧಾನ (ಇರಾಕ್), ವಿಧಿ 102 · ಬಾಗ್ದಾದ್",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ಇರಾಕ್ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "329 · West Asia",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · ಸಂವಿಧಾನಾತ್ಮಕ ಆಧಾರ",
+          "detail": "ಇರಾಕ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ (ಬಾಗ್ದಾದ್)"
+        },
+        {
+          "year": "Charter",
+          "title": "ಮುಖ್ಯ ಕಾನೂನು ದಾಖಲೆ",
+          "detail": "2005 ಸಂವಿಧಾನ (ಇರಾಕ್), ವಿಧಿ 102"
+        },
+        {
+          "year": "2025",
+          "title": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "detail": "2025-11-11"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2022-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "18",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "title": "Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)",
+          "body": "Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ."
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Unicameral",
+          "body": "19 Governorates (including 4 in Kurdistan Region)"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ಇರಾಕ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+          "body": "ಬಾಗ್ದಾದ್ (2022-01-01)"
+        }
+      ]
+    },
+    "IR": {
+      "name": "ಇರಾನ್",
+      "capital": "ತೆಹ್ರಾನ್",
+      "emb_name": "ಇರಾನ್ — ಮಿಶ್ರ ಮೇಲ್ವಿಚಾರಣೆ",
+      "emb_native": "شورای نگهبان و ستاد انتخابات کشور",
+      "chamber_name": "Majles Shoraye Eslami (Islamic Parliament of Iran)",
+      "legal_citation": "ಸಂವಿಧಾನ (ಇಸ್ಲಾಮಿಕ್ ಗಣರಾಜ್ಯ ಇರಾನ್), ವಿಧಿ 99",
+      "legal_summary": "ಇರಾನ್ — ಮಿಶ್ರ ಮೇಲ್ವಿಚಾರಣೆ, ತೆಹ್ರಾನ್ ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಮಿಶ್ರ ಮೇಲ್ವಿಚಾರಣೆ ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: ಸಂವಿಧಾನ (ಇಸ್ಲಾಮಿಕ್ ಗಣರಾಜ್ಯ ಇರಾನ್), ವಿಧಿ 99.",
+      "elections_conducted": "Majles Shoraye Eslami (Islamic Parliament of Iran) (Unicameral, Two-Round Majority) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "ಸಂವಿಧಾನ (ಇಸ್ಲಾಮಿಕ್ ಗಣರಾಜ್ಯ ಇರಾನ್), ವಿಧಿ 99 · ತೆಹ್ರಾನ್",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ಇರಾನ್ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "290 · South Asia",
+      "timeline": [
+        {
+          "year": "1979",
+          "title": "01 · ಸಂವಿಧಾನಾತ್ಮಕ ಆಧಾರ",
+          "detail": "ಇರಾನ್ — ಮಿಶ್ರ ಮೇಲ್ವಿಚಾರಣೆ (ತೆಹ್ರಾನ್)"
+        },
+        {
+          "year": "Charter",
+          "title": "ಮುಖ್ಯ ಕಾನೂನು ದಾಖಲೆ",
+          "detail": "ಸಂವಿಧಾನ (ಇಸ್ಲಾಮಿಕ್ ಗಣರಾಜ್ಯ ಇರಾನ್), ವಿಧಿ 99"
+        },
+        {
+          "year": "2024",
+          "title": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "detail": "2024-05-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2022-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "18",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "title": "Two-Round Majority",
+          "body": "Majles Shoraye Eslami (Islamic Parliament of Iran) (Unicameral, Two-Round Majority) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ."
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Unicameral",
+          "body": "31 Provinces"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ಇರಾನ್ — ಮಿಶ್ರ ಮೇಲ್ವಿಚಾರಣೆ",
+          "body": "ತೆಹ್ರಾನ್ (2022-05-01)"
+        }
+      ]
+    },
+    "JO": {
+      "name": "ಜೋರ್ಡಾನ್",
+      "capital": "ಅಮ್ಮಾನ್",
+      "emb_name": "ಜೋರ್ಡಾನ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+      "emb_native": "الهيئة المستقلة للانتخاب",
+      "chamber_name": "Majlis Al-Nuwaab (House of Representatives)",
+      "legal_citation": "ಸಂವಿಧಾನ (ಜೋರ್ಡಾನ್) (2011 ತಿದ್ದುಪಡಿಗಳು), ವಿಧಿ 67",
+      "legal_summary": "ಜೋರ್ಡಾನ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ, ಅಮ್ಮಾನ್ ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಸ್ವತಂತ್ರ ಆಯೋಗ ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: ಸಂವಿಧಾನ (ಜೋರ್ಡಾನ್) (2011 ತಿದ್ದುಪಡಿಗಳು), ವಿಧಿ 67.",
+      "elections_conducted": "Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "ಸಂವಿಧಾನ (ಜೋರ್ಡಾನ್) (2011 ತಿದ್ದುಪಡಿಗಳು), ವಿಧಿ 67 · ಅಮ್ಮಾನ್",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ಜೋರ್ಡಾನ್ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "138 · West Asia",
+      "timeline": [
+        {
+          "year": "2012",
+          "title": "01 · ಸಂವಿಧಾನಾತ್ಮಕ ಆಧಾರ",
+          "detail": "ಜೋರ್ಡಾನ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ (ಅಮ್ಮಾನ್)"
+        },
+        {
+          "year": "Charter",
+          "title": "ಮುಖ್ಯ ಕಾನೂನು ದಾಖಲೆ",
+          "detail": "ಸಂವಿಧಾನ (ಜೋರ್ಡಾನ್) (2011 ತಿದ್ದುಪಡಿಗಳು), ವಿಧಿ 67"
+        },
+        {
+          "year": "2024",
+          "title": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "detail": "2024-09-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2024-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "18",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ."
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Bicameral",
+          "body": "12 Governorates"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ಜೋರ್ಡಾನ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+          "body": "ಅಮ್ಮಾನ್ (2024-10-01)"
+        }
+      ]
+    },
+    "JP": {
+      "name": "ಜಪಾನ್",
+      "capital": "ಟೋಕ್ಯೊ",
+      "emb_name": "ಜಪಾನ್ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ",
+      "emb_native": "中央選挙管理会",
+      "chamber_name": "Shugiin (House of Representatives)",
+      "legal_citation": "ಸಂವಿಧಾನ (ಜಪಾನ್) (1947), ವಿಧಿಗಳು 43–47",
+      "legal_summary": "ಜಪಾನ್ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ, ಟೋಕ್ಯೊ ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: ಸಂವಿಧಾನ (ಜಪಾನ್) (1947), ವಿಧಿಗಳು 43–47.",
+      "elections_conducted": "Shugiin (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "ಸಂವಿಧಾನ (ಜಪಾನ್) (1947), ವಿಧಿಗಳು 43–47 · ಟೋಕ್ಯೊ",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ಜಪಾನ್ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "465 · East Asia",
+      "timeline": [
+        {
+          "year": "1952",
+          "title": "01 · ಸಂವಿಧಾನಾತ್ಮಕ ಆಧಾರ",
+          "detail": "ಜಪಾನ್ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ (ಟೋಕ್ಯೊ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ಮುಖ್ಯ ಕಾನೂನು ದಾಖಲೆ",
+          "detail": "ಸಂವಿಧಾನ (ಜಪಾನ್) (1947), ವಿಧಿಗಳು 43–47"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "18",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Shugiin (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ."
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Bicameral",
+          "body": "47 Prefectures"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ಜಪಾನ್ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ",
+          "body": "ಟೋಕ್ಯೊ (2022-07-01)"
+        }
+      ]
+    },
+    "KG": {
+      "name": "ಕಿರ್ಗಿಸ್ಥಾನ್",
+      "capital": "ಬಿಷ್ಕೆಕ್",
+      "emb_name": "ಕಿರ್ಗಿಸ್ಥಾನ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+      "emb_native": "Кыргыз Республикасынын Борбордук шайлоо комиссиясы",
+      "chamber_name": "Jogorku Kenesh (Supreme Council)",
+      "legal_citation": "ಸಂವಿಧಾನ (ಕಿರ್ಗಿಸ್ಥಾನ್) (2021), ವಿಧಿಗಳು 2 & 107",
+      "legal_summary": "ಕಿರ್ಗಿಸ್ಥಾನ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ, ಬಿಷ್ಕೆಕ್ ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಸ್ವತಂತ್ರ ಆಯೋಗ ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: ಸಂವಿಧಾನ (ಕಿರ್ಗಿಸ್ಥಾನ್) (2021), ವಿಧಿಗಳು 2 & 107.",
+      "elections_conducted": "Jogorku Kenesh (Supreme Council) (Unicameral, Single Non-Transferable Vote (SNTV)) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "ಸಂವಿಧಾನ (ಕಿರ್ಗಿಸ್ಥಾನ್) (2021), ವಿಧಿಗಳು 2 & 107 · ಬಿಷ್ಕೆಕ್",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ಕಿರ್ಗಿಸ್ಥಾನ್ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "90 · Central Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · ಸಂವಿಧಾನಾತ್ಮಕ ಆಧಾರ",
+          "detail": "ಕಿರ್ಗಿಸ್ಥಾನ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ (ಬಿಷ್ಕೆಕ್)"
+        },
+        {
+          "year": "Charter",
+          "title": "ಮುಖ್ಯ ಕಾನೂನು ದಾಖಲೆ",
+          "detail": "ಸಂವಿಧಾನ (ಕಿರ್ಗಿಸ್ಥಾನ್) (2021), ವಿಧಿಗಳು 2 & 107"
+        },
+        {
+          "year": "2025",
+          "title": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "detail": "2025-11-30"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2021-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "18",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Jogorku Kenesh (Supreme Council) (Unicameral, Single Non-Transferable Vote (SNTV)) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ."
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Unicameral",
+          "body": "9 (7 Regions & 2 Cities: Bishkek, Osh)"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ಕಿರ್ಗಿಸ್ಥಾನ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+          "body": "ಬಿಷ್ಕೆಕ್ (2021-11-01)"
+        }
+      ]
+    },
+    "KH": {
+      "name": "ಕಾಂಬೋಡಿಯ",
+      "capital": "ನೋಮ್ ಫೆನ್",
+      "emb_name": "ಕಾಂಬೋಡಿಯ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+      "emb_native": "គណៈកម្មាធិការជាតិរៀបចំការបោះឆ្នោត",
+      "chamber_name": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly)",
+      "legal_citation": "ಸಂವಿಧಾನ (ಕಾಂಬೋಡಿಯ) (ವಿಧಿ 150 ಹೊಸ)",
+      "legal_summary": "ಕಾಂಬೋಡಿಯ — ಸ್ವತಂತ್ರ ಆಯೋಗ, ನೋಮ್ ಫೆನ್ ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಸ್ವತಂತ್ರ ಆಯೋಗ ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: ಸಂವಿಧಾನ (ಕಾಂಬೋಡಿಯ) (ವಿಧಿ 150 ಹೊಸ).",
+      "elections_conducted": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "ಸಂವಿಧಾನ (ಕಾಂಬೋಡಿಯ) (ವಿಧಿ 150 ಹೊಸ) · ನೋಮ್ ಫೆನ್",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ಕಾಂಬೋಡಿಯ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "125 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1997",
+          "title": "01 · ಸಂವಿಧಾನಾತ್ಮಕ ಆಧಾರ",
+          "detail": "ಕಾಂಬೋಡಿಯ — ಸ್ವತಂತ್ರ ಆಯೋಗ (ನೋಮ್ ಫೆನ್)"
+        },
+        {
+          "year": "Charter",
+          "title": "ಮುಖ್ಯ ಕಾನೂನು ದಾಖಲೆ",
+          "detail": "ಸಂವಿಧಾನ (ಕಾಂಬೋಡಿಯ) (ವಿಧಿ 150 ಹೊಸ)"
+        },
+        {
+          "year": "2023",
+          "title": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "detail": "2023-07-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2019-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "18",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "title": "List Proportional Representation",
+          "body": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ."
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Bicameral",
+          "body": "25 (24 Provinces & Phnom Penh Municipality)"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ಕಾಂಬೋಡಿಯ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+          "body": "ನೋಮ್ ಫೆನ್ (2019-12-01)"
+        }
+      ]
+    },
+    "KP": {
+      "name": "ಉತ್ತರ ಕೊರಿಯಾ",
+      "capital": "ಪ್ಯೊನ್ಗ್ಯಾಂಗ್",
+      "emb_name": "ಉತ್ತರ ಕೊರಿಯಾ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ",
+      "emb_native": "조선민주주의인민공화국 중앙선거지도위원회",
+      "chamber_name": "Choe Go In Min Hoe Ui (Supreme People's Assembly)",
+      "legal_citation": "ಸಮಾಜವಾದಿ ಸಂವಿಧಾನ (ಉತ್ತರ ಕೊರಿಯಾ)",
+      "legal_summary": "ಉತ್ತರ ಕೊರಿಯಾ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ, ಪ್ಯೊನ್ಗ್ಯಾಂಗ್ ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: ಸಮಾಜವಾದಿ ಸಂವಿಧಾನ (ಉತ್ತರ ಕೊರಿಯಾ).",
+      "elections_conducted": "Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided)) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 17 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "ಸಮಾಜವಾದಿ ಸಂವಿಧಾನ (ಉತ್ತರ ಕೊರಿಯಾ) · ಪ್ಯೊನ್ಗ್ಯಾಂಗ್",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ಉತ್ತರ ಕೊರಿಯಾ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "687 · East Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "ಮುಖ್ಯ ಕಾನೂನು ದಾಖಲೆ",
+          "detail": "ಸಮಾಜವಾದಿ ಸಂವಿಧಾನ (ಉತ್ತರ ಕೊರಿಯಾ)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "17",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 17 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "title": "Single-Candidate Constituency (State-Guided)",
+          "body": "Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided)) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ."
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Unicameral",
+          "body": "9 Provinces & 4 Special Cities"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ಉತ್ತರ ಕೊರಿಯಾ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ",
+          "body": "ಪ್ಯೊನ್ಗ್ಯಾಂಗ್ (2005-01-01)"
+        }
+      ]
+    },
+    "KR": {
+      "name": "ದಕ್ಷಿಣ ಕೊರಿಯಾ",
+      "capital": "ಸೌಲ್",
+      "emb_name": "ದಕ್ಷಿಣ ಕೊರಿಯಾ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+      "emb_native": "중앙선거관리위원회",
+      "chamber_name": "Kuk Hoe (National Assembly)",
+      "legal_citation": "ಸಂವಿಧಾನ ಗಣರಾಜ್ಯ Korea, ವಿಧಿಗಳು 114–116",
+      "legal_summary": "ದಕ್ಷಿಣ ಕೊರಿಯಾ — ಸ್ವತಂತ್ರ ಆಯೋಗ, ಸೌಲ್ ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಸ್ವತಂತ್ರ ಆಯೋಗ ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: ಸಂವಿಧಾನ ಗಣರಾಜ್ಯ Korea, ವಿಧಿಗಳು 114–116.",
+      "elections_conducted": "Kuk Hoe (National Assembly) (Unicameral, Semi-Mixed-Member Proportional) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "ಸಂವಿಧಾನ ಗಣರಾಜ್ಯ Korea, ವಿಧಿಗಳು 114–116 · ಸೌಲ್",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ದಕ್ಷಿಣ ಕೊರಿಯಾ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "300 · East Asia",
+      "timeline": [
+        {
+          "year": "1963",
+          "title": "01 · ಸಂವಿಧಾನಾತ್ಮಕ ಆಧಾರ",
+          "detail": "ದಕ್ಷಿಣ ಕೊರಿಯಾ — ಸ್ವತಂತ್ರ ಆಯೋಗ (ಸೌಲ್)"
+        },
+        {
+          "year": "Charter",
+          "title": "ಮುಖ್ಯ ಕಾನೂನು ದಾಖಲೆ",
+          "detail": "ಸಂವಿಧಾನ ಗಣರಾಜ್ಯ Korea, ವಿಧಿಗಳು 114–116"
+        },
+        {
+          "year": "2024",
+          "title": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "detail": "2024-04-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "18",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "title": "Semi-Mixed-Member Proportional",
+          "body": "Kuk Hoe (National Assembly) (Unicameral, Semi-Mixed-Member Proportional) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ."
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Unicameral",
+          "body": "17 (9 Provinces, 6 Metropolitan Cities, 1 Special City & 1 Self-Governing City)"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ದಕ್ಷಿಣ ಕೊರಿಯಾ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+          "body": "ಸೌಲ್ (2005-01-01)"
+        }
+      ]
+    },
+    "KW": {
+      "name": "ಕುವೈತ್",
+      "capital": "ಕುವೈತ್ ನಗರ",
+      "emb_name": "ಕುವೈತ್ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ",
+      "emb_native": "إدارة شؤون الانتخابات",
+      "chamber_name": "Majles Al-Ommah (National Assembly)",
+      "legal_citation": "1962 ಸಂವಿಧಾನ (ಕುವೈತ್) (ಅಮಾನತು (2024))",
+      "legal_summary": "ಕುವೈತ್ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ, ಕುವೈತ್ ನಗರ ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: 1962 ಸಂವಿಧಾನ (ಕುವೈತ್) (ಅಮಾನತು (2024)).",
+      "elections_conducted": "Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV)) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 21 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "1962 ಸಂವಿಧಾನ (ಕುವೈತ್) (ಅಮಾನತು (2024)) · ಕುವೈತ್ ನಗರ",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ಕುವೈತ್ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "65 · West Asia",
+      "timeline": [
+        {
+          "year": "1962",
+          "title": "01 · ಸಂವಿಧಾನಾತ್ಮಕ ಆಧಾರ",
+          "detail": "ಕುವೈತ್ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ (ಕುವೈತ್ ನಗರ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ಮುಖ್ಯ ಕಾನೂನು ದಾಖಲೆ",
+          "detail": "1962 ಸಂವಿಧಾನ (ಕುವೈತ್) (ಅಮಾನತು (2024))"
+        },
+        {
+          "year": "2024",
+          "title": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "detail": "2024-04-04"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "21",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 21 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV)) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ."
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Unicameral",
+          "body": "6 Governorates"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ಕುವೈತ್ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ",
+          "body": "ಕುವೈತ್ ನಗರ (2024-02-01)"
+        }
+      ]
+    },
+    "KZ": {
+      "name": "ಕಜಾಕಸ್ಥಾನ್",
+      "capital": "ಅಸ್ತಾನ",
+      "emb_name": "ಕಜಾಕಸ್ಥಾನ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+      "emb_native": "Қазақстан Республикасы Орталық сайлау комиссиясы",
+      "chamber_name": "Kurultai",
+      "legal_citation": "2026 ಪರಿಷ್ಕೃತ ಸಂವಿಧಾನ (ಕಜಾಕಸ್ಥಾನ್)",
+      "legal_summary": "ಕಜಾಕಸ್ಥಾನ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ, ಅಸ್ತಾನ ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಸ್ವತಂತ್ರ ಆಯೋಗ ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: 2026 ಪರಿಷ್ಕೃತ ಸಂವಿಧಾನ (ಕಜಾಕಸ್ಥಾನ್).",
+      "elections_conducted": "Kurultai (Unicameral, List Proportional Representation) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "2026 ಪರಿಷ್ಕೃತ ಸಂವಿಧಾನ (ಕಜಾಕಸ್ಥಾನ್) · ಅಸ್ತಾನ",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ಕಜಾಕಸ್ಥಾನ್ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "145 · Central Asia",
+      "timeline": [
+        {
+          "year": "1993",
+          "title": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "1995",
+          "title": "01 · ಸಂವಿಧಾನಾತ್ಮಕ ಆಧಾರ",
+          "detail": "ಕಜಾಕಸ್ಥಾನ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ (ಅಸ್ತಾನ)"
+        },
+        {
+          "year": "2023",
+          "title": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2026-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "18",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "title": "List Proportional Representation",
+          "body": "Kurultai (Unicameral, List Proportional Representation) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ."
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Unicameral",
+          "body": "20 (17 Regions & 3 Cities: Astana, Almaty, Shymkent)"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ಕಜಾಕಸ್ಥಾನ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+          "body": "ಅಸ್ತಾನ (2026-07-01)"
+        }
+      ]
+    },
+    "LA": {
+      "name": "ಲಾವೋಸ್",
+      "capital": "ವಿಯೆನ್ ಟಿಯೇನ್",
+      "emb_name": "ಲಾವೋಸ್ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ",
+      "emb_native": "ຄະນະກຳມະການເລືອກຕັ້ງລະດັບຊາດ",
+      "chamber_name": "Sapha Heng Xat (National Assembly)",
+      "legal_citation": "ಸಂವಿಧಾನ (ಲಾವೋಸ್)",
+      "legal_summary": "ಲಾವೋಸ್ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ, ವಿಯೆನ್ ಟಿಯೇನ್ ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: ಸಂವಿಧಾನ (ಲಾವೋಸ್).",
+      "elections_conducted": "Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "ಸಂವಿಧಾನ (ಲಾವೋಸ್) · ವಿಯೆನ್ ಟಿಯೇನ್",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ಲಾವೋಸ್ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "175 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "ಮುಖ್ಯ ಕಾನೂನು ದಾಖಲೆ",
+          "detail": "ಸಂವಿಧಾನ (ಲಾವೋಸ್)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "18",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ."
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Unicameral",
+          "body": "18 (17 Provinces & Vientiane Prefecture)"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ಲಾವೋಸ್ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ",
+          "body": "ವಿಯೆನ್ ಟಿಯೇನ್ (2026-02-22)"
+        }
+      ]
+    },
+    "LB": {
+      "name": "ಲೆಬನಾನ್",
+      "capital": "ಬೈರುತ್",
+      "emb_name": "ಲೆಬನಾನ್ — ಮಿಶ್ರ ಮೇಲ್ವಿಚಾರಣೆ",
+      "emb_native": "هيئة الإشراف على الانتخابات",
+      "chamber_name": "Majlis Al-Nuwwab (National Assembly)",
+      "legal_citation": "ಸಂವಿಧಾನ (ಲೆಬನಾನ್)",
+      "legal_summary": "ಲೆಬನಾನ್ — ಮಿಶ್ರ ಮೇಲ್ವಿಚಾರಣೆ, ಬೈರುತ್ ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಮಿಶ್ರ ಮೇಲ್ವಿಚಾರಣೆ ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: ಸಂವಿಧಾನ (ಲೆಬನಾನ್).",
+      "elections_conducted": "Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 21 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "ಸಂವಿಧಾನ (ಲೆಬನಾನ್) · ಬೈರುತ್",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ಲೆಬನಾನ್ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "128 · West Asia",
+      "timeline": [
+        {
+          "year": "2017",
+          "title": "01 · ಸಂವಿಧಾನಾತ್ಮಕ ಆಧಾರ",
+          "detail": "ಲೆಬನಾನ್ — ಮಿಶ್ರ ಮೇಲ್ವಿಚಾರಣೆ (ಬೈರುತ್)"
+        },
+        {
+          "year": "Charter",
+          "title": "ಮುಖ್ಯ ಕಾನೂನು ದಾಖಲೆ",
+          "detail": "ಸಂವಿಧಾನ (ಲೆಬನಾನ್)"
+        },
+        {
+          "year": "2022",
+          "title": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "detail": "2022-05-15"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "21",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 21 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "title": "List Proportional Representation",
+          "body": "Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ."
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Unicameral",
+          "body": "9 Governorates"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ಲೆಬನಾನ್ — ಮಿಶ್ರ ಮೇಲ್ವಿಚಾರಣೆ",
+          "body": "ಬೈರುತ್ (2020-01-01)"
+        }
+      ]
+    },
+    "LK": {
+      "name": "ಶ್ರೀಲಂಕಾ",
+      "capital": "ಕೊಲಂಬೊ",
+      "emb_name": "ಶ್ರೀಲಂಕಾ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+      "emb_native": "මැතිවරණ කොමිෂන් සභාව",
+      "chamber_name": "Parliament",
+      "legal_citation": "ಸಂವಿಧಾನ (ಶ್ರೀಲಂಕಾ), ಅಧ್ಯಾಯ XIV A (19th & 21st ತಿದ್ದುಪಡಿಗಳು)",
+      "legal_summary": "ಶ್ರೀಲಂಕಾ — ಸ್ವತಂತ್ರ ಆಯೋಗ, ಕೊಲಂಬೊ ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಸ್ವತಂತ್ರ ಆಯೋಗ ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: ಸಂವಿಧಾನ (ಶ್ರೀಲಂಕಾ), ಅಧ್ಯಾಯ XIV A (19th & 21st ತಿದ್ದುಪಡಿಗಳು).",
+      "elections_conducted": "Parliament (Unicameral, List Proportional Representation) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "ಸಂವಿಧಾನ (ಶ್ರೀಲಂಕಾ), ಅಧ್ಯಾಯ XIV A (19th & 21st ತಿದ್ದುಪಡಿಗಳು) · ಕೊಲಂಬೊ",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ಶ್ರೀಲಂಕಾ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "225 · South Asia",
+      "timeline": [
+        {
+          "year": "2015",
+          "title": "01 · ಸಂವಿಧಾನಾತ್ಮಕ ಆಧಾರ",
+          "detail": "ಶ್ರೀಲಂಕಾ — ಸ್ವತಂತ್ರ ಆಯೋಗ (ಕೊಲಂಬೊ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ಮುಖ್ಯ ಕಾನೂನು ದಾಖಲೆ",
+          "detail": "ಸಂವಿಧಾನ (ಶ್ರೀಲಂಕಾ), ಅಧ್ಯಾಯ XIV A (19th & 21st ತಿದ್ದುಪಡಿಗಳು)"
+        },
+        {
+          "year": "2024",
+          "title": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "detail": "2024-11-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "18",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "title": "List Proportional Representation",
+          "body": "Parliament (Unicameral, List Proportional Representation) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ."
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Unicameral",
+          "body": "9 Provinces (25 Districts)"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ಶ್ರೀಲಂಕಾ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+          "body": "ಕೊಲಂಬೊ (2005-01-01)"
+        }
+      ]
+    },
+    "MM": {
+      "name": "ಮಯನ್ಮಾರ್",
+      "capital": "ನೇಪ್ಯಿಡಾವ್",
+      "emb_name": "ಮಯನ್ಮಾರ್ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ",
+      "emb_native": "ပြည်ထောင်စု ရွေးကောက်ပွဲ ကော်မရှင်",
+      "chamber_name": "Pyithu Hluttaw (House of Representatives)",
+      "legal_citation": "2008 ಸಂವಿಧಾನ (ವಿಧಿಗಳು 398–403)",
+      "legal_summary": "ಮಯನ್ಮಾರ್ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ, ನೇಪ್ಯಿಡಾವ್ ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: 2008 ಸಂವಿಧಾನ (ವಿಧಿಗಳು 398–403).",
+      "elections_conducted": "Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "2008 ಸಂವಿಧಾನ (ವಿಧಿಗಳು 398–403) · ನೇಪ್ಯಿಡಾವ್",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ಮಯನ್ಮಾರ್ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "440 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2010",
+          "title": "01 · ಸಂವಿಧಾನಾತ್ಮಕ ಆಧಾರ",
+          "detail": "ಮಯನ್ಮಾರ್ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ (ನೇಪ್ಯಿಡಾವ್)"
+        },
+        {
+          "year": "Charter",
+          "title": "ಮುಖ್ಯ ಕಾನೂನು ದಾಖಲೆ",
+          "detail": "2008 ಸಂವಿಧಾನ (ವಿಧಿಗಳು 398–403)"
+        },
+        {
+          "year": "2020",
+          "title": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "detail": "2020-11-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2022-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "18",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ."
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Bicameral",
+          "body": "15 (7 Regions, 7 States & Naypyidaw Union Territory)"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ಮಯನ್ಮಾರ್ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ",
+          "body": "ನೇಪ್ಯಿಡಾವ್ (2022-03-01)"
+        }
+      ]
+    },
+    "MN": {
+      "name": "ಮಂಗೋಲಿಯ",
+      "capital": "ಉಲಾನ್ ಬತೊರ್",
+      "emb_name": "ಮಂಗೋಲಿಯ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+      "emb_native": "Монгол Улсын Сонгуулийн Ерөнхий Хороо",
+      "chamber_name": "Ulsiin Ih Hural (State Great Hural)",
+      "legal_citation": "ಸಂವಿಧಾನ (ಮಂಗೋಲಿಯ) (1992)",
+      "legal_summary": "ಮಂಗೋಲಿಯ — ಸ್ವತಂತ್ರ ಆಯೋಗ, ಉಲಾನ್ ಬತೊರ್ ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಸ್ವತಂತ್ರ ಆಯೋಗ ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: ಸಂವಿಧಾನ (ಮಂಗೋಲಿಯ) (1992).",
+      "elections_conducted": "Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "ಸಂವಿಧಾನ (ಮಂಗೋಲಿಯ) (1992) · ಉಲಾನ್ ಬತೊರ್",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ಮಂಗೋಲಿಯ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "126 · East Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · ಸಂವಿಧಾನಾತ್ಮಕ ಆಧಾರ",
+          "detail": "ಮಂಗೋಲಿಯ — ಸ್ವತಂತ್ರ ಆಯೋಗ (ಉಲಾನ್ ಬತೊರ್)"
+        },
+        {
+          "year": "Charter",
+          "title": "ಮುಖ್ಯ ಕಾನೂನು ದಾಖಲೆ",
+          "detail": "ಸಂವಿಧಾನ (ಮಂಗೋಲಿಯ) (1992)"
+        },
+        {
+          "year": "2024",
+          "title": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "detail": "2024-06-28"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2024-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "18",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ."
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Unicameral",
+          "body": "22 (21 Aimags & Ulaanbaatar Capital City)"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ಮಂಗೋಲಿಯ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+          "body": "ಉಲಾನ್ ಬತೊರ್ (2024-06-01)"
+        }
+      ]
+    },
+    "MV": {
+      "name": "ಮಾಲ್ಡೀವ್ಸ್",
+      "capital": "ಮಾಲೆ",
+      "emb_name": "ಮಾಲ್ಡೀವ್ಸ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+      "emb_native": "އިލެކްޝަންސް ކޮމިޝަން",
+      "chamber_name": "Majlis (People's Majlis)",
+      "legal_citation": "ಸಂವಿಧಾನ (ಗಣರಾಜ್ಯ ಮಾಲ್ಡೀವ್ಸ್) (2008), ವಿಧಿಗಳು 167–178",
+      "legal_summary": "ಮಾಲ್ಡೀವ್ಸ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ, ಮಾಲೆ ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಸ್ವತಂತ್ರ ಆಯೋಗ ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: ಸಂವಿಧಾನ (ಗಣರಾಜ್ಯ ಮಾಲ್ಡೀವ್ಸ್) (2008), ವಿಧಿಗಳು 167–178.",
+      "elections_conducted": "Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "ಸಂವಿಧಾನ (ಗಣರಾಜ್ಯ ಮಾಲ್ಡೀವ್ಸ್) (2008), ವಿಧಿಗಳು 167–178 · ಮಾಲೆ",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ಮಾಲ್ಡೀವ್ಸ್ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "93 · South Asia",
+      "timeline": [
+        {
+          "year": "2008",
+          "title": "01 · ಸಂವಿಧಾನಾತ್ಮಕ ಆಧಾರ",
+          "detail": "ಮಾಲ್ಡೀವ್ಸ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ (ಮಾಲೆ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ಮುಖ್ಯ ಕಾನೂನು ದಾಖಲೆ",
+          "detail": "ಸಂವಿಧಾನ (ಗಣರಾಜ್ಯ ಮಾಲ್ಡೀವ್ಸ್) (2008), ವಿಧಿಗಳು 167–178"
+        },
+        {
+          "year": "2024",
+          "title": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "detail": "2024-04-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "18",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ."
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Unicameral",
+          "body": "20 Atolls & 5 Cities"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ಮಾಲ್ಡೀವ್ಸ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+          "body": "ಮಾಲೆ (2024-04-01)"
+        }
+      ]
+    },
+    "MY": {
+      "name": "ಮಲೇಶಿಯ",
+      "capital": "ಕೌಲಾಲಂಪುರ್",
+      "emb_name": "ಮಲೇಶಿಯ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+      "emb_native": "Suruhanjaya Pilihan Raya Malaysia",
+      "chamber_name": "Dewan Rakyat (House of Representatives)",
+      "legal_citation": "ಒಕ್ಕೂಟ ಸಂವಿಧಾನ (ಮಲೇಶಿಯ), ವಿಧಿಗಳು 113–120",
+      "legal_summary": "ಮಲೇಶಿಯ — ಸ್ವತಂತ್ರ ಆಯೋಗ, ಕೌಲಾಲಂಪುರ್ ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಸ್ವತಂತ್ರ ಆಯೋಗ ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: ಒಕ್ಕೂಟ ಸಂವಿಧಾನ (ಮಲೇಶಿಯ), ವಿಧಿಗಳು 113–120.",
+      "elections_conducted": "Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "ಒಕ್ಕೂಟ ಸಂವಿಧಾನ (ಮಲೇಶಿಯ), ವಿಧಿಗಳು 113–120 · ಕೌಲಾಲಂಪುರ್",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ಮಲೇಶಿಯ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "223 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1957",
+          "title": "01 · ಸಂವಿಧಾನಾತ್ಮಕ ಆಧಾರ",
+          "detail": "ಮಲೇಶಿಯ — ಸ್ವತಂತ್ರ ಆಯೋಗ (ಕೌಲಾಲಂಪುರ್)"
+        },
+        {
+          "year": "Charter",
+          "title": "ಮುಖ್ಯ ಕಾನೂನು ದಾಖಲೆ",
+          "detail": "ಒಕ್ಕೂಟ ಸಂವಿಧಾನ (ಮಲೇಶಿಯ), ವಿಧಿಗಳು 113–120"
+        },
+        {
+          "year": "2022",
+          "title": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2022-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "18",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ."
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Bicameral",
+          "body": "16 (13 States & 3 Federal Territories)"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ಮಲೇಶಿಯ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+          "body": "ಕೌಲಾಲಂಪುರ್ (2022-12-01)"
+        }
+      ]
+    },
+    "NP": {
+      "name": "ನೇಪಾಳ",
+      "capital": "ಕಠ್ಮಂಡು",
+      "emb_name": "ನೇಪಾಳ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+      "emb_native": "निर्वाचन आयोग, नेपाल",
+      "chamber_name": "Pratinidhi Sabha (House of Representatives)",
+      "legal_citation": "ಸಂವಿಧಾನ (ನೇಪಾಳ) (2015), ಭಾಗ 24 (ವಿಧಿಗಳು 245–247)",
+      "legal_summary": "ನೇಪಾಳ — ಸ್ವತಂತ್ರ ಆಯೋಗ, ಕಠ್ಮಂಡು ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಸ್ವತಂತ್ರ ಆಯೋಗ ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: ಸಂವಿಧಾನ (ನೇಪಾಳ) (2015), ಭಾಗ 24 (ವಿಧಿಗಳು 245–247).",
+      "elections_conducted": "Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "ಸಂವಿಧಾನ (ನೇಪಾಳ) (2015), ಭಾಗ 24 (ವಿಧಿಗಳು 245–247) · ಕಠ್ಮಂಡು",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ನೇಪಾಳ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "275 · South Asia",
+      "timeline": [
+        {
+          "year": "1951",
+          "title": "01 · ಸಂವಿಧಾನಾತ್ಮಕ ಆಧಾರ",
+          "detail": "ನೇಪಾಳ — ಸ್ವತಂತ್ರ ಆಯೋಗ (ಕಠ್ಮಂಡು)"
+        },
+        {
+          "year": "Charter",
+          "title": "ಮುಖ್ಯ ಕಾನೂನು ದಾಖಲೆ",
+          "detail": "ಸಂವಿಧಾನ (ನೇಪಾಳ) (2015), ಭಾಗ 24 (ವಿಧಿಗಳು 245–247)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "18",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ."
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Bicameral",
+          "body": "7 Provinces (77 Districts)"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ನೇಪಾಳ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+          "body": "ಕಠ್ಮಂಡು (2026-01-25)"
+        }
+      ]
+    },
+    "OM": {
+      "name": "ಒಮಾನ್",
+      "capital": "ಮಸ್ಕಟ್",
+      "emb_name": "ಒಮಾನ್ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ",
+      "emb_native": "اللجنة الرئيسية للانتخابات",
+      "chamber_name": "Majles A'Shura (Shura Council)",
+      "legal_citation": "ಮೂಲ ಶಾಸನ (ರಾಜ್ಯ) (2021 ರಾಜಾಜ್ಞೆ)",
+      "legal_summary": "ಒಮಾನ್ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ, ಮಸ್ಕಟ್ ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: ಮೂಲ ಶಾಸನ (ರಾಜ್ಯ) (2021 ರಾಜಾಜ್ಞೆ).",
+      "elections_conducted": "Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 21 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "ಮೂಲ ಶಾಸನ (ರಾಜ್ಯ) (2021 ರಾಜಾಜ್ಞೆ) · ಮಸ್ಕಟ್",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ಒಮಾನ್ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "90 · West Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · ಸಂವಿಧಾನಾತ್ಮಕ ಆಧಾರ",
+          "detail": "ಒಮಾನ್ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ (ಮಸ್ಕಟ್)"
+        },
+        {
+          "year": "Charter",
+          "title": "ಮುಖ್ಯ ಕಾನೂನು ದಾಖಲೆ",
+          "detail": "ಮೂಲ ಶಾಸನ (ರಾಜ್ಯ) (2021 ರಾಜಾಜ್ಞೆ)"
+        },
+        {
+          "year": "2023",
+          "title": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "detail": "2023-10-29"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2023-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "21",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 21 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ."
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Bicameral",
+          "body": "11 Governorates"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ಒಮಾನ್ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ",
+          "body": "ಮಸ್ಕಟ್ (2023-11-01)"
+        }
+      ]
+    },
+    "PH": {
+      "name": "ಫಿಲಿಪ್ಪೀನ್ಸ್",
+      "capital": "ಮನಿಲ",
+      "emb_name": "ಫಿಲಿಪ್ಪೀನ್ಸ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+      "emb_native": "Komisyon sa Halalan",
+      "chamber_name": "Kapulungan Ng Mga Kinatawan (House of Representatives)",
+      "legal_citation": "1987 ಸಂವಿಧಾನ ಫಿಲಿಪ್ಪೀನ್ಸ್, ವಿಧಿ IX-C",
+      "legal_summary": "ಫಿಲಿಪ್ಪೀನ್ಸ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ, ಮನಿಲ ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಸ್ವತಂತ್ರ ಆಯೋಗ ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: 1987 ಸಂವಿಧಾನ ಫಿಲಿಪ್ಪೀನ್ಸ್, ವಿಧಿ IX-C.",
+      "elections_conducted": "Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "1987 ಸಂವಿಧಾನ ಫಿಲಿಪ್ಪೀನ್ಸ್, ವಿಧಿ IX-C · ಮನಿಲ",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ಫಿಲಿಪ್ಪೀನ್ಸ್ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "317 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1940",
+          "title": "01 · ಸಂವಿಧಾನಾತ್ಮಕ ಆಧಾರ",
+          "detail": "ಫಿಲಿಪ್ಪೀನ್ಸ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ (ಮನಿಲ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ಮುಖ್ಯ ಕಾನೂನು ದಾಖಲೆ",
+          "detail": "1987 ಸಂವಿಧಾನ ಫಿಲಿಪ್ಪೀನ್ಸ್, ವಿಧಿ IX-C"
+        },
+        {
+          "year": "2025",
+          "title": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "detail": "2025-05-12"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2025-05-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "18",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ."
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Bicameral",
+          "body": "18 Regions (82 Provinces)"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ಫಿಲಿಪ್ಪೀನ್ಸ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+          "body": "ಮನಿಲ (2025-05-12)"
+        }
+      ]
+    },
+    "PK": {
+      "name": "ಪಾಕಿಸ್ತಾನ",
+      "capital": "ಇಸ್ಲಾಮಾಬಾದ್",
+      "emb_name": "ಪಾಕಿಸ್ತಾನ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+      "emb_native": "الیکشن کمیشن آف پاکستان",
+      "chamber_name": "National Assembly",
+      "legal_citation": "ಸಂವಿಧಾನ (ಪಾಕಿಸ್ತಾನ), ಭಾಗ VIII (ವಿಧಿಗಳು 213–226)",
+      "legal_summary": "ಪಾಕಿಸ್ತಾನ — ಸ್ವತಂತ್ರ ಆಯೋಗ, ಇಸ್ಲಾಮಾಬಾದ್ ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಸ್ವತಂತ್ರ ಆಯೋಗ ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: ಸಂವಿಧಾನ (ಪಾಕಿಸ್ತಾನ), ಭಾಗ VIII (ವಿಧಿಗಳು 213–226).",
+      "elections_conducted": "National Assembly (Bicameral, First-Past-the-Post (FPTP)) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "ಸಂವಿಧಾನ (ಪಾಕಿಸ್ತಾನ), ಭಾಗ VIII (ವಿಧಿಗಳು 213–226) · ಇಸ್ಲಾಮಾಬಾದ್",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ಪಾಕಿಸ್ತಾನ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "266 · South Asia",
+      "timeline": [
+        {
+          "year": "1956",
+          "title": "01 · ಸಂವಿಧಾನಾತ್ಮಕ ಆಧಾರ",
+          "detail": "ಪಾಕಿಸ್ತಾನ — ಸ್ವತಂತ್ರ ಆಯೋಗ (ಇಸ್ಲಾಮಾಬಾದ್)"
+        },
+        {
+          "year": "Charter",
+          "title": "ಮುಖ್ಯ ಕಾನೂನು ದಾಖಲೆ",
+          "detail": "ಸಂವಿಧಾನ (ಪಾಕಿಸ್ತಾನ), ಭಾಗ VIII (ವಿಧಿಗಳು 213–226)"
+        },
+        {
+          "year": "2024",
+          "title": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "detail": "2024-02-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "18",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "National Assembly (Bicameral, First-Past-the-Post (FPTP)) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ."
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Bicameral",
+          "body": "4 Provinces & 1 Federal Territory (ICT)"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ಪಾಕಿಸ್ತಾನ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+          "body": "ಇಸ್ಲಾಮಾಬಾದ್ (2024-04-01)"
+        }
+      ]
+    },
+    "PS": {
+      "name": "ಸ್ಟೇಟ್ ಆಫ್ ಪ್ಯಾಲೆಸ್ಟೈನ್",
+      "capital": "ರಾಮಾಲ್ಲಾ",
+      "emb_name": "ಸ್ಟೇಟ್ ಆಫ್ ಪ್ಯಾಲೆಸ್ಟೈನ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+      "emb_native": "لجنة الانتخابات المركزية الفلسطينية",
+      "chamber_name": "ಸ್ಟೇಟ್ ಆಫ್ ಪ್ಯಾಲೆಸ್ಟೈನ್",
+      "legal_citation": "ಪ್ಯಾಲೆಸ್ಟೀನ್ ಮೂಲ ಕಾನೂನು",
+      "legal_summary": "ಸ್ಟೇಟ್ ಆಫ್ ಪ್ಯಾಲೆಸ್ಟೈನ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ, ರಾಮಾಲ್ಲಾ ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಸ್ವತಂತ್ರ ಆಯೋಗ ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: ಪ್ಯಾಲೆಸ್ಟೀನ್ ಮೂಲ ಕಾನೂನು.",
+      "elections_conducted": "ಸ್ಟೇಟ್ ಆಫ್ ಪ್ಯಾಲೆಸ್ಟೈನ್ (not_applicable, Not applicable) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ — ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "ಪ್ಯಾಲೆಸ್ಟೀನ್ ಮೂಲ ಕಾನೂನು · ರಾಮಾಲ್ಲಾ",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ಸ್ಟೇಟ್ ಆಫ್ ಪ್ಯಾಲೆಸ್ಟೈನ್ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "0 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · ಸಂವಿಧಾನಾತ್ಮಕ ಆಧಾರ",
+          "detail": "ಸ್ಟೇಟ್ ಆಫ್ ಪ್ಯಾಲೆಸ್ಟೈನ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ (ರಾಮಾಲ್ಲಾ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ಮುಖ್ಯ ಕಾನೂನು ದಾಖಲೆ",
+          "detail": "ಪ್ಯಾಲೆಸ್ಟೀನ್ ಮೂಲ ಕಾನೂನು"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2026-12-27)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "—",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ — ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "title": "Not applicable",
+          "body": "ಸ್ಟೇಟ್ ಆಫ್ ಪ್ಯಾಲೆಸ್ಟೈನ್ (not_applicable, Not applicable) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ."
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "not_applicable",
+          "body": "16 Governorates (11 West Bank, 5 Gaza Strip)"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ಸ್ಟೇಟ್ ಆಫ್ ಪ್ಯಾಲೆಸ್ಟೈನ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+          "body": "ರಾಮಾಲ್ಲಾ (2026-12-27)"
+        }
+      ]
+    },
+    "QA": {
+      "name": "ಕಟಾರ್",
+      "capital": "ದೊಹಾ",
+      "emb_name": "ಕಟಾರ್ — ಸಲಹಾ / ನಗರಸಭೆ ಚೌಕಟ್ಟು",
+      "emb_native": "اللجنة الإشرافية على انتخابات مجلس الشورى",
+      "chamber_name": "Majlis Al-Shura (Shura Council)",
+      "legal_citation": "ಸಂವಿಧಾನ (ಕಟಾರ್) (ತಿದ್ದುಪಡಿ · 2024 ಜನಮತ)",
+      "legal_summary": "ಕಟಾರ್ — ಸಲಹಾ / ನಗರಸಭೆ ಚೌಕಟ್ಟು, ದೊಹಾ ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಸಲಹಾ / ನಗರಸಭೆ ಚೌಕಟ್ಟು ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: ಸಂವಿಧಾನ (ಕಟಾರ್) (ತಿದ್ದುಪಡಿ · 2024 ಜನಮತ).",
+      "elections_conducted": "Majlis Al-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "ಸಂವಿಧಾನ (ಕಟಾರ್) (ತಿದ್ದುಪಡಿ · 2024 ಜನಮತ) · ದೊಹಾ",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ಕಟಾರ್ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "ಸಲಹಾ / ನಗರಸಭೆ ಚೌಕಟ್ಟು",
+      "timeline": [
+        {
+          "year": "2021",
+          "title": "01 · ಸಂವಿಧಾನಾತ್ಮಕ ಆಧಾರ",
+          "detail": "ಕಟಾರ್ — ಸಲಹಾ / ನಗರಸಭೆ ಚೌಕಟ್ಟು (ದೊಹಾ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ಮುಖ್ಯ ಕಾನೂನು ದಾಖಲೆ",
+          "detail": "ಸಂವಿಧಾನ (ಕಟಾರ್) (ತಿದ್ದುಪಡಿ · 2024 ಜನಮತ)"
+        },
+        {
+          "year": "2025",
+          "title": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "detail": "2025-10-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2025-11-13)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "ಸಲಹಾ / ನಗರಸಭೆ ಚೌಕಟ್ಟು",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಾಯಕತ್ವ ಮತ್ತು ನೇಮಕಾತಿ",
+          "title": "ಸಂವಿಧಾನ (ಕಟಾರ್) (ತಿದ್ದುಪಡಿ · 2024 ಜನಮತ)",
+          "body": "ದೊಹಾ"
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Unicameral",
+          "body": "8 Municipalities"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ಕಟಾರ್ — ಸಲಹಾ / ನಗರಸಭೆ ಚೌಕಟ್ಟು",
+          "body": "ದೊಹಾ (2025-11-13)"
+        }
+      ]
+    },
+    "SA": {
+      "name": "ಸೌದಿ ಅರೇಬಿಯಾ",
+      "capital": "ರಿಯಾಧ್",
+      "emb_name": "ಸೌದಿ ಅರೇಬಿಯಾ — ಸಲಹಾ / ನಗರಸಭೆ ಚೌಕಟ್ಟು",
+      "emb_native": "اللجنة العامة للانتخابات البلدية",
+      "chamber_name": "Majlis Ash-Shura (Shura Council)",
+      "legal_citation": "ಮೂಲ ಕಾನೂನು (ಆಡಳಿತ) (1992)",
+      "legal_summary": "ಸೌದಿ ಅರೇಬಿಯಾ — ಸಲಹಾ / ನಗರಸಭೆ ಚೌಕಟ್ಟು, ರಿಯಾಧ್ ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಸಲಹಾ / ನಗರಸಭೆ ಚೌಕಟ್ಟು ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: ಮೂಲ ಕಾನೂನು (ಆಡಳಿತ) (1992).",
+      "elections_conducted": "Majlis Ash-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ N/A ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "ಮೂಲ ಕಾನೂನು (ಆಡಳಿತ) (1992) · ರಿಯಾಧ್",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ಸೌದಿ ಅರೇಬಿಯಾ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "ಸಲಹಾ / ನಗರಸಭೆ ಚೌಕಟ್ಟು",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2005",
+          "title": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2015",
+          "title": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "detail": "2024-09-02"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "ಸಲಹಾ / ನಗರಸಭೆ ಚೌಕಟ್ಟು",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ N/A ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಾಯಕತ್ವ ಮತ್ತು ನೇಮಕಾತಿ",
+          "title": "ಮೂಲ ಕಾನೂನು (ಆಡಳಿತ) (1992)",
+          "body": "ರಿಯಾಧ್"
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Unicameral",
+          "body": "13 Administrative Regions"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ಸೌದಿ ಅರೇಬಿಯಾ — ಸಲಹಾ / ನಗರಸಭೆ ಚೌಕಟ್ಟು",
+          "body": "ರಿಯಾಧ್ (2020-10-01)"
+        }
+      ]
+    },
+    "SG": {
+      "name": "ಸಿಂಗಾಪುರ್",
+      "capital": "ಸಿಂಗಾಪುರ್",
+      "emb_name": "ಸಿಂಗಾಪುರ್ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ",
+      "emb_native": "Jabatan Pilihan Raya Singapura",
+      "chamber_name": "Parliament",
+      "legal_citation": "ಸಂವಿಧಾನ (ಸಿಂಗಾಪುರ್), ಭಾಗ VI",
+      "legal_summary": "ಸಿಂಗಾಪುರ್ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ, ಸಿಂಗಾಪುರ್ ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: ಸಂವಿಧಾನ (ಸಿಂಗಾಪುರ್), ಭಾಗ VI.",
+      "elections_conducted": "Parliament (Unicameral, Multi-Member GRC & SMC (FPTP)) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 21 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "ಸಂವಿಧಾನ (ಸಿಂಗಾಪುರ್), ಭಾಗ VI · ಸಿಂಗಾಪುರ್",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ಸಿಂಗಾಪುರ್ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "108 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · ಸಂವಿಧಾನಾತ್ಮಕ ಆಧಾರ",
+          "detail": "ಸಿಂಗಾಪುರ್ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ (ಸಿಂಗಾಪುರ್)"
+        },
+        {
+          "year": "Charter",
+          "title": "ಮುಖ್ಯ ಕಾನೂನು ದಾಖಲೆ",
+          "detail": "ಸಂವಿಧಾನ (ಸಿಂಗಾಪುರ್), ಭಾಗ VI"
+        },
+        {
+          "year": "2025",
+          "title": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "detail": "2025-05-03"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2025-05-03)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "21",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 21 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "title": "Multi-Member GRC & SMC (FPTP)",
+          "body": "Parliament (Unicameral, Multi-Member GRC & SMC (FPTP)) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ."
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Unicameral",
+          "body": "City-State (5 CDC Districts; dynamic SMCs & GRCs)"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ಸಿಂಗಾಪುರ್ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ",
+          "body": "ಸಿಂಗಾಪುರ್ (2025-05-03)"
+        }
+      ]
+    },
+    "SY": {
+      "name": "ಸಿರಿಯಾ",
+      "capital": "ಡಮಾಸ್ಕಸ್",
+      "emb_name": "ಸಿರಿಯಾ — ಸಲಹಾ / ನಗರಸಭೆ ಚೌಕಟ್ಟು",
+      "emb_native": "اللجنة القضائية العليا للانتخابات",
+      "chamber_name": "Majlis ash-Sha'ab (People's Assembly)",
+      "legal_citation": "2025 ತಾತ್ಕಾಲಿಕ ಸಂವಿಧಾನ ಘೋಷಣೆ (2024)",
+      "legal_summary": "ಸಿರಿಯಾ — ಸಲಹಾ / ನಗರಸಭೆ ಚೌಕಟ್ಟು, ಡಮಾಸ್ಕಸ್ ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಸಲಹಾ / ನಗರಸಭೆ ಚೌಕಟ್ಟು ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: 2025 ತಾತ್ಕಾಲಿಕ ಸಂವಿಧಾನ ಘೋಷಣೆ (2024).",
+      "elections_conducted": "Majlis ash-Sha'ab (People's Assembly) (Unicameral, Transitional (2025 Constitutional Declaration)) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "2025 ತಾತ್ಕಾಲಿಕ ಸಂವಿಧಾನ ಘೋಷಣೆ (2024) · ಡಮಾಸ್ಕಸ್",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ಸಿರಿಯಾ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "ಸಲಹಾ / ನಗರಸಭೆ ಚೌಕಟ್ಟು",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2024",
+          "title": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2025",
+          "title": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "detail": "2025-10-05"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "ಸಲಹಾ / ನಗರಸಭೆ ಚೌಕಟ್ಟು",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಾಯಕತ್ವ ಮತ್ತು ನೇಮಕಾತಿ",
+          "title": "2025 ತಾತ್ಕಾಲಿಕ ಸಂವಿಧಾನ ಘೋಷಣೆ (2024)",
+          "body": "ಡಮಾಸ್ಕಸ್"
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Unicameral",
+          "body": "14 Governorates"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ಸಿರಿಯಾ — ಸಲಹಾ / ನಗರಸಭೆ ಚೌಕಟ್ಟು",
+          "body": "ಡಮಾಸ್ಕಸ್ (2025-12-18)"
+        }
+      ]
+    },
+    "TH": {
+      "name": "ಥೈಲ್ಯಾಂಡ್",
+      "capital": "ಬ್ಯಾಂಕಾಕ್",
+      "emb_name": "ಥೈಲ್ಯಾಂಡ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+      "emb_native": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "chamber_name": "Saphaphuthan Ratsadon (House of Representatives)",
+      "legal_citation": "2017 ಸಂವಿಧಾನ (ಥೈಲ್ಯಾಂಡ್), ಅಧ್ಯಾಯ XII (ವಿಭಾಗಗಳು 222–227)",
+      "legal_summary": "ಥೈಲ್ಯಾಂಡ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ, ಬ್ಯಾಂಕಾಕ್ ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಸ್ವತಂತ್ರ ಆಯೋಗ ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: 2017 ಸಂವಿಧಾನ (ಥೈಲ್ಯಾಂಡ್), ಅಧ್ಯಾಯ XII (ವಿಭಾಗಗಳು 222–227).",
+      "elections_conducted": "Saphaphuthan Ratsadon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "2017 ಸಂವಿಧಾನ (ಥೈಲ್ಯಾಂಡ್), ಅಧ್ಯಾಯ XII (ವಿಭಾಗಗಳು 222–227) · ಬ್ಯಾಂಕಾಕ್",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ಥೈಲ್ಯಾಂಡ್ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · ಸಂವಿಧಾನಾತ್ಮಕ ಆಧಾರ",
+          "detail": "ಥೈಲ್ಯಾಂಡ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ (ಬ್ಯಾಂಕಾಕ್)"
+        },
+        {
+          "year": "Charter",
+          "title": "ಮುಖ್ಯ ಕಾನೂನು ದಾಖಲೆ",
+          "detail": "2017 ಸಂವಿಧಾನ (ಥೈಲ್ಯಾಂಡ್), ಅಧ್ಯಾಯ XII (ವಿಭಾಗಗಳು 222–227)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "18",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Saphaphuthan Ratsadon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ."
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Bicameral",
+          "body": "77 (76 Provinces & Bangkok Special Administrative Area)"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ಥೈಲ್ಯಾಂಡ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+          "body": "ಬ್ಯಾಂಕಾಕ್ (2024-07-26)"
+        }
+      ]
+    },
+    "TJ": {
+      "name": "ತಜಿಕಿಸ್ತಾನ್",
+      "capital": "ದುಶಾಂಬೆ",
+      "emb_name": "ತಜಿಕಿಸ್ತಾನ್ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ",
+      "emb_native": "Комиссияи марказии интихобот ва раъйпурсӣ",
+      "chamber_name": "Majlisi namoyandogon (House of Representatives)",
+      "legal_citation": "ಸಂವಿಧಾನ (ತಜಿಕಿಸ್ತಾನ್)",
+      "legal_summary": "ತಜಿಕಿಸ್ತಾನ್ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ, ದುಶಾಂಬೆ ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: ಸಂವಿಧಾನ (ತಜಿಕಿಸ್ತಾನ್).",
+      "elections_conducted": "Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "ಸಂವಿಧಾನ (ತಜಿಕಿಸ್ತಾನ್) · ದುಶಾಂಬೆ",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ತಜಿಕಿಸ್ತಾನ್ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "63 · Central Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · ಸಂವಿಧಾನಾತ್ಮಕ ಆಧಾರ",
+          "detail": "ತಜಿಕಿಸ್ತಾನ್ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ (ದುಶಾಂಬೆ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ಮುಖ್ಯ ಕಾನೂನು ದಾಖಲೆ",
+          "detail": "ಸಂವಿಧಾನ (ತಜಿಕಿಸ್ತಾನ್)"
+        },
+        {
+          "year": "2025",
+          "title": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "detail": "2025-03-02"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2021-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "18",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ."
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Bicameral",
+          "body": "5 (2 Regions, GBAO Autonomous Region, Districts of Republican Subordination & Dushanbe)"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ತಜಿಕಿಸ್ತಾನ್ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ",
+          "body": "ದುಶಾಂಬೆ (2021-12-01)"
+        }
+      ]
+    },
+    "TL": {
+      "name": "ಪೂರ್ವ ಟೀಮೊರ್",
+      "capital": "ಡಿಲಿ",
+      "emb_name": "ಪೂರ್ವ ಟೀಮೊರ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+      "emb_native": "Comissão Nacional de Eleições",
+      "chamber_name": "National Parliament",
+      "legal_citation": "ಸಂವಿಧಾನ (ಪೂರ್ವ ಟೀಮೊರ್), ವಿಭಾಗ 65",
+      "legal_summary": "ಪೂರ್ವ ಟೀಮೊರ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ, ಡಿಲಿ ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಸ್ವತಂತ್ರ ಆಯೋಗ ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: ಸಂವಿಧಾನ (ಪೂರ್ವ ಟೀಮೊರ್), ವಿಭಾಗ 65.",
+      "elections_conducted": "National Parliament (Unicameral, List Proportional Representation) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 17 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "ಸಂವಿಧಾನ (ಪೂರ್ವ ಟೀಮೊರ್), ವಿಭಾಗ 65 · ಡಿಲಿ",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ಪೂರ್ವ ಟೀಮೊರ್ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "65 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · ಸಂವಿಧಾನಾತ್ಮಕ ಆಧಾರ",
+          "detail": "ಪೂರ್ವ ಟೀಮೊರ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ (ಡಿಲಿ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ಮುಖ್ಯ ಕಾನೂನು ದಾಖಲೆ",
+          "detail": "ಸಂವಿಧಾನ (ಪೂರ್ವ ಟೀಮೊರ್), ವಿಭಾಗ 65"
+        },
+        {
+          "year": "2023",
+          "title": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "detail": "2023-05-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2007-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "17",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 17 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "title": "List Proportional Representation",
+          "body": "National Parliament (Unicameral, List Proportional Representation) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ."
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Unicameral",
+          "body": "14 (13 Municipalities & Oecusse Special Region)"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ಪೂರ್ವ ಟೀಮೊರ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+          "body": "ಡಿಲಿ (2007-06-01)"
+        }
+      ]
+    },
+    "TM": {
+      "name": "ತುರ್ಕಮೆನಿಸ್ತಾನ್",
+      "capital": "ಅಶ್ಗಾಬಾತ್",
+      "emb_name": "ತುರ್ಕಮೆನಿಸ್ತಾನ್ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ",
+      "emb_native": "Türkmenistanda saýlawlary we sala salşyklary geçirmek boýunça merkezi topar",
+      "chamber_name": "Mejlis (Assembly)",
+      "legal_citation": "ಸಂವಿಧಾನ (ತುರ್ಕಮೆನಿಸ್ತಾನ್)",
+      "legal_summary": "ತುರ್ಕಮೆನಿಸ್ತಾನ್ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ, ಅಶ್ಗಾಬಾತ್ ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: ಸಂವಿಧಾನ (ತುರ್ಕಮೆನಿಸ್ತಾನ್).",
+      "elections_conducted": "Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP)) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "ಸಂವಿಧಾನ (ತುರ್ಕಮೆನಿಸ್ತಾನ್) · ಅಶ್ಗಾಬಾತ್",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ತುರ್ಕಮೆನಿಸ್ತಾನ್ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "125 · Central Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · ಸಂವಿಧಾನಾತ್ಮಕ ಆಧಾರ",
+          "detail": "ತುರ್ಕಮೆನಿಸ್ತಾನ್ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ (ಅಶ್ಗಾಬಾತ್)"
+        },
+        {
+          "year": "Charter",
+          "title": "ಮುಖ್ಯ ಕಾನೂನು ದಾಖಲೆ",
+          "detail": "ಸಂವಿಧಾನ (ತುರ್ಕಮೆನಿಸ್ತಾನ್)"
+        },
+        {
+          "year": "2023",
+          "title": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "detail": "2023-03-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "18",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP)) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ."
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Unicameral",
+          "body": "6 (5 Welayats & Ashgabat Capital City)"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ತುರ್ಕಮೆನಿಸ್ತಾನ್ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ",
+          "body": "ಅಶ್ಗಾಬಾತ್ (2005-01-01)"
+        }
+      ]
+    },
+    "TR": {
+      "name": "ಟರ್ಕಿ",
+      "capital": "ಅಂಕಾರಾ",
+      "emb_name": "ಟರ್ಕಿ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+      "emb_native": "Yüksek Seçim Kurulu",
+      "chamber_name": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye)",
+      "legal_citation": "ಸಂವಿಧಾನ (ಗಣರಾಜ್ಯ ಟರ್ಕಿ) (1982), ವಿಧಿ 79",
+      "legal_summary": "ಟರ್ಕಿ — ಸ್ವತಂತ್ರ ಆಯೋಗ, ಅಂಕಾರಾ ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಸ್ವತಂತ್ರ ಆಯೋಗ ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: ಸಂವಿಧಾನ (ಗಣರಾಜ್ಯ ಟರ್ಕಿ) (1982), ವಿಧಿ 79.",
+      "elections_conducted": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral, List Proportional Representation) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "ಸಂವಿಧಾನ (ಗಣರಾಜ್ಯ ಟರ್ಕಿ) (1982), ವಿಧಿ 79 · ಅಂಕಾರಾ",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ಟರ್ಕಿ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "600 · West Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · ಸಂವಿಧಾನಾತ್ಮಕ ಆಧಾರ",
+          "detail": "ಟರ್ಕಿ — ಸ್ವತಂತ್ರ ಆಯೋಗ (ಅಂಕಾರಾ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ಮುಖ್ಯ ಕಾನೂನು ದಾಖಲೆ",
+          "detail": "ಸಂವಿಧಾನ (ಗಣರಾಜ್ಯ ಟರ್ಕಿ) (1982), ವಿಧಿ 79"
+        },
+        {
+          "year": "2023",
+          "title": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "detail": "2023-05-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2018-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "18",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "title": "List Proportional Representation",
+          "body": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral, List Proportional Representation) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ."
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Unicameral",
+          "body": "81 Provinces"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ಟರ್ಕಿ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+          "body": "ಅಂಕಾರಾ (2018-06-01)"
+        }
+      ]
+    },
+    "UZ": {
+      "name": "ಉಜ್ಬೇಕಿಸ್ಥಾನ್",
+      "capital": "ತಾಷ್ಕೆಂಟ್",
+      "emb_name": "ಉಜ್ಬೇಕಿಸ್ಥಾನ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+      "emb_native": "Oʻzbekiston Respublikasi Markaziy saylov komissiyasi",
+      "chamber_name": "Qonunchilik palatasi (Legislative Chamber)",
+      "legal_citation": "ಸಂವಿಧಾನ (ಉಜ್ಬೇಕಿಸ್ಥಾನ್) (2023 ಪರಿಷ್ಕೃತ)",
+      "legal_summary": "ಉಜ್ಬೇಕಿಸ್ಥಾನ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ, ತಾಷ್ಕೆಂಟ್ ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಸ್ವತಂತ್ರ ಆಯೋಗ ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: ಸಂವಿಧಾನ (ಉಜ್ಬೇಕಿಸ್ಥಾನ್) (2023 ಪರಿಷ್ಕೃತ).",
+      "elections_conducted": "Qonunchilik palatasi (Legislative Chamber) (Bicameral, Parallel / Mixed Dual-Ballot) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "ಸಂವಿಧಾನ (ಉಜ್ಬೇಕಿಸ್ಥಾನ್) (2023 ಪರಿಷ್ಕೃತ) · ತಾಷ್ಕೆಂಟ್",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ಉಜ್ಬೇಕಿಸ್ಥಾನ್ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "150 · Central Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · ಸಂವಿಧಾನಾತ್ಮಕ ಆಧಾರ",
+          "detail": "ಉಜ್ಬೇಕಿಸ್ಥಾನ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ (ತಾಷ್ಕೆಂಟ್)"
+        },
+        {
+          "year": "Charter",
+          "title": "ಮುಖ್ಯ ಕಾನೂನು ದಾಖಲೆ",
+          "detail": "ಸಂವಿಧಾನ (ಉಜ್ಬೇಕಿಸ್ಥಾನ್) (2023 ಪರಿಷ್ಕೃತ)"
+        },
+        {
+          "year": "2024",
+          "title": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "detail": "2024-10-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2024-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "18",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Qonunchilik palatasi (Legislative Chamber) (Bicameral, Parallel / Mixed Dual-Ballot) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ."
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Bicameral",
+          "body": "14 (12 Regions, Karakalpakstan Autonomous Republic & Tashkent City)"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ಉಜ್ಬೇಕಿಸ್ಥಾನ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+          "body": "ತಾಷ್ಕೆಂಟ್ (2024-11-01)"
+        }
+      ]
+    },
+    "VN": {
+      "name": "ವಿಯೆಟ್ನಾಮ್",
+      "capital": "ಹಾನೊಯ್",
+      "emb_name": "ವಿಯೆಟ್ನಾಮ್ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ",
+      "emb_native": "Hội đồng Bầu cử Quốc gia",
+      "chamber_name": "Quoc-Hoi (National Assembly)",
+      "legal_citation": "2013 ಸಂವಿಧಾನ (ವಿಯೆಟ್ನಾಮ್), ವಿಧಿ 117",
+      "legal_summary": "ವಿಯೆಟ್ನಾಮ್ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ, ಹಾನೊಯ್ ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: 2013 ಸಂವಿಧಾನ (ವಿಯೆಟ್ನಾಮ್), ವಿಧಿ 117.",
+      "elections_conducted": "Quoc-Hoi (National Assembly) (Unicameral, Two-Round Majority) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "2013 ಸಂವಿಧಾನ (ವಿಯೆಟ್ನಾಮ್), ವಿಧಿ 117 · ಹಾನೊಯ್",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ವಿಯೆಟ್ನಾಮ್ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1946",
+          "title": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2013",
+          "title": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2025",
+          "title": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "detail": "2026-03-15"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "18",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "title": "Two-Round Majority",
+          "body": "Quoc-Hoi (National Assembly) (Unicameral, Two-Round Majority) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ."
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Unicameral",
+          "body": "34 (28 Provinces & 6 Centrally Governed Cities)"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ವಿಯೆಟ್ನಾಮ್ — ಸರ್ಕಾರಿ / ಸಚಿವಾಲಯ",
+          "body": "ಹಾನೊಯ್ (2021-03-01)"
+        }
+      ]
+    },
+    "YE": {
+      "name": "ಯೆಮೆನ್",
+      "capital": "ಸನಾ",
+      "emb_name": "ಯೆಮೆನ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+      "emb_native": "اللجنة العليا للانتخابات والاستفتاء",
+      "chamber_name": "Majlis Annowab (House of Representatives)",
+      "legal_citation": "ಸಂವಿಧಾನ (ಯೆಮೆನ್) (1991, ತಿದ್ದುಪಡಿ 2001)",
+      "legal_summary": "ಯೆಮೆನ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ, ಸನಾ ನಲ್ಲಿ ಪ್ರಧಾನ ಕಚೇರಿ ಹೊಂದಿರುವ ಸ್ವತಂತ್ರ ಆಯೋಗ ಆಗಿದೆ. ಕಾನೂನು ಆಧಾರ: ಸಂವಿಧಾನ (ಯೆಮೆನ್) (1991, ತಿದ್ದುಪಡಿ 2001).",
+      "elections_conducted": "Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.",
+      "voter_registry_model": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ.",
+      "leadership_and_tenure": "ಸಂವಿಧಾನ (ಯೆಮೆನ್) (1991, ತಿದ್ದುಪಡಿ 2001) · ಸನಾ",
+      "dispute_adjudication": "ಚುನಾವಣಾ ವಿವಾದಗಳನ್ನು ಯೆಮೆನ್ ಸಂವಿಧಾನಾತ್ಮಕ ನ್ಯಾಯಾಲಯಗಳು ಇತ್ಯರ್ಥಪಡಿಸುತ್ತವೆ.",
+      "chamber_sub": "301 · West Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · ಸಂವಿಧಾನಾತ್ಮಕ ಆಧಾರ",
+          "detail": "ಯೆಮೆನ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ (ಸನಾ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ಮುಖ್ಯ ಕಾನೂನು ದಾಖಲೆ",
+          "detail": "ಸಂವಿಧಾನ (ಯೆಮೆನ್) (1991, ತಿದ್ದುಪಡಿ 2001)"
+        },
+        {
+          "year": "2003",
+          "title": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "detail": "2003-04-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲುಗಳು",
+          "detail": "IPU Parline / Wikidata (2019-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ಮತದಾರರ ನೋಂದಣಿ ಮಾದರಿ",
+          "title": "18",
+          "body": "ರಾಷ್ಟ್ರೀಯ ಚುನಾವಣಾ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ 18 ವಯಸ್ಸಿನ ಅರ್ಹ ನಾಗರಿಕರ ಅಧಿಕೃತ ಮತದಾರರ ಪಟ್ಟಿ."
+        },
+        {
+          "kicker": "ನಡೆಸುವ ಚುನಾವಣೆಗಳು",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) ಚುನಾವಣೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ."
+        },
+        {
+          "kicker": "ಆಡಳಿತ ವಿಭಾಗಗಳು",
+          "title": "Bicameral",
+          "body": "22 (21 Governorates & Amanat Al Asimah / Sana'a Municipality)"
+        },
+        {
+          "kicker": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ",
+          "title": "ಯೆಮೆನ್ — ಸ್ವತಂತ್ರ ಆಯೋಗ",
+          "body": "ಸನಾ (2019-03-01)"
+        }
+      ]
+    }
+  }
+}

@@ -12,6 +12,7 @@ import {
 import { MODEL_PALETTE } from '../data/asiaGeoData'
 import {
   AsiaFlatMapSection,
+  GovernanceLegendBar,
   MobileTapPreviewSheet,
   useSharedAsiaAtlas,
 } from '../components/UnifiedGlobeAtlas'
@@ -21,12 +22,14 @@ import { ArchitecturalGalleryStrip } from '../components/ArchitecturalGalleryStr
 import { FlagMarqueeRibbon } from '../components/FlagMarqueeRibbon'
 import { CountryCard } from '../components/CountryCard'
 import { useMotion } from '../context/MotionContext'
+import { useI18n } from '../i18n/I18nContext'
 import type { EmbModel, Subregion } from '../types/electiq'
 
 let hasShownPreloader = false
 
 export function AsiaHubPage() {
   const { reduced } = useMotion()
+  const { t, formatModel, formatSubregion } = useI18n()
   const atlas = useSharedAsiaAtlas()
   const heroRef = useRef<HTMLElement>(null)
 
@@ -120,22 +123,22 @@ export function AsiaHubPage() {
             className="ll-editorial-masthead"
             style={reduced ? undefined : { y: titleY }}
           >
-            <div className="ll-masthead-kicker">ELECTIQ // SOVEREIGN 48</div>
+            <div className="ll-masthead-kicker">{t('hero_kicker')}</div>
             <h1 id="atlas-hero-title" className="ll-masthead-title">
               The <em>Living</em>
               <br />
               Atlas
             </h1>
             <p className="ll-masthead-sub">
-              48 Asian nations. One spatial civic atlas.
+              {t('hero_sub')}
             </p>
             <div className="ll-masthead-cta">
               <Link to="/country/IN" className="ll-primary-link">
-                <span>Enter Exhibition</span>
+                <span>{t('hero_enter')}</span>
                 <ArrowRight size={15} aria-hidden="true" />
               </Link>
               <a href="#asia-map" className="ll-secondary-link">
-                2D Vector Atlas
+                {t('hero_vector')}
               </a>
             </div>
           </motion.div>
@@ -152,18 +155,21 @@ export function AsiaHubPage() {
               onSelectCountry={atlas.setSelectedIso}
               onTapPreview={(c) => atlas.onTapPreview(c)}
             />
+            <div style={{ marginTop: 12, width: '100%', display: 'flex', justifyContent: 'center' }}>
+              <GovernanceLegendBar activeModel={atlas.activeModel} setActiveModel={atlas.setActiveModel} />
+            </div>
           </motion.div>
         </div>
 
         {/* Minimal Footer Cue */}
         <div className="ll-hero-bottom-cue">
-          <span className="ll-cue-meta">48 SOVEREIGN STATES · VERIFIED DEC 2026</span>
+          <span className="ll-cue-meta">{t('all_48_states')} · {t('verified_label')}</span>
           <a href="#asia-map" className="ll-scroll-cue" aria-label="Scroll to interactive 2D map of Asia">
-            <span>Scroll to Explore</span>
+            <span>{t('scroll_explore')}</span>
             <ArrowDown size={13} aria-hidden="true" />
           </a>
           <Link to="/knowledge" className="ll-cue-enter">
-            Compare &amp; Quiz →
+            {t('nav_knowledge')} →
           </Link>
         </div>
       </section>
@@ -188,12 +194,12 @@ export function AsiaHubPage() {
         <div className="container">
           <div style={{ marginBottom: 32, display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', flexWrap: 'wrap', gap: 18 }}>
             <div>
-              <div className="eyebrow-ink">Complete Collection</div>
+              <div className="eyebrow-ink">{t('dir_eyebrow')}</div>
               <h2
                 id="directory-heading"
                 style={{ fontFamily: 'var(--font-serif)', fontSize: 'clamp(2.1rem, 3.6vw, 3.1rem)', fontWeight: 500, marginTop: 8 }}
               >
-                All 48 Sovereign Asian States
+                {t('dir_title')}
               </h2>
             </div>
 
@@ -203,7 +209,7 @@ export function AsiaHubPage() {
                 className={`tab-btn ${modelFilter === 'ALL' ? 'active' : ''}`}
                 onClick={() => setModelFilter('ALL')}
               >
-                All Models
+                {t('dir_all_models')}
               </button>
               {EMB_MODELS.map((m) => (
                 <button
@@ -212,8 +218,8 @@ export function AsiaHubPage() {
                   className={`tab-btn ${modelFilter === m ? 'active' : ''}`}
                   onClick={() => setModelFilter(modelFilter === m ? 'ALL' : m)}
                 >
-                  <span className="legend-dot" style={{ width: 6, height: 6, background: MODEL_PALETTE[m].badge, display: 'inline-block', marginRight: 6 }} />
-                  {MODEL_PALETTE[m].short} ({govCounts[m]})
+                  <span className="legend-dot" style={{ width: 6, height: 6, background: MODEL_PALETTE[m].badge, display: 'inline-block', marginInlineEnd: 6 }} />
+                  {formatModel(m, true)} ({govCounts[m]})
                 </button>
               ))}
             </div>
@@ -228,7 +234,7 @@ export function AsiaHubPage() {
                 className={`tab-btn ${subregion === 'ALL' ? 'active' : ''}`}
                 onClick={() => setSubregion('ALL')}
               >
-                All 48
+                {t('legend_all')} 48
               </button>
               {SUBREGIONS.map((sr) => (
                 <button
@@ -239,7 +245,7 @@ export function AsiaHubPage() {
                   className={`tab-btn ${subregion === sr ? 'active' : ''}`}
                   onClick={() => setSubregion(sr)}
                 >
-                  {sr} ({subCounts[sr]})
+                  {formatSubregion(sr)} ({subCounts[sr]})
                 </button>
               ))}
             </div>
@@ -250,8 +256,8 @@ export function AsiaHubPage() {
                 type="text"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                placeholder="Search country, EMB, capital..."
-                aria-label="Filter Asian countries"
+                placeholder={t('dir_search_ph')}
+                aria-label={t('nav_search')}
               />
             </div>
           </div>
@@ -264,7 +270,7 @@ export function AsiaHubPage() {
 
           {filtered.length === 0 && (
             <div style={{ padding: '48px 20px', textAlign: 'center', color: 'var(--text-muted)' }}>
-              No sovereign Asian state matches your current filters.{' '}
+              {t('dir_empty')}{' '}
               <button
                 type="button"
                 onClick={() => {
@@ -274,7 +280,7 @@ export function AsiaHubPage() {
                 }}
                 style={{ border: 'none', background: 'none', color: 'var(--country-primary)', textDecoration: 'underline', cursor: 'pointer' }}
               >
-                Reset filters
+                {t('dir_reset')}
               </button>
             </div>
           )}

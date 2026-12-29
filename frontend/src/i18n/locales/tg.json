@@ -1,0 +1,2860 @@
+{
+  "locale": "tg",
+  "ui": {
+    "nav_atlas": "Атлас",
+    "nav_knowledge": "Омӯзиш ва тест",
+    "nav_search": "Ҷустуҷӯ",
+    "nav_countries": "Кишварҳо",
+    "hero_kicker": "ELECTIQ // SOVEREIGN 48",
+    "hero_sub": "48 давлати Осиё. Як атласи фазоии шаҳрвандӣ.",
+    "hero_enter": "Ворид шудан ба намоишгоҳ",
+    "hero_vector": "Харитаи вектории 2D",
+    "globe_label": "Глобуси 3D",
+    "globe_pause": "Таваққуф",
+    "globe_rotate": "Гардиш",
+    "legend_all": "Ҳама",
+    "scroll_explore": "Барои омӯзиш ҳаракат диҳед",
+    "replay_intro": "Аз нав дидан",
+    "view_civic": "Бинои парлумон →",
+    "native_toggle_label": "Хатти расмии миллӣ",
+    "locale_toggle_label": "Забон",
+    "act02_eyebrow": "БОБИ 02 · ПАРВАНДАИ ҲУҚУҚӢ ВА МАҚОМИ ИНТИХОБОТ",
+    "act03_eyebrow": "БОБИ 03 · ҲУДУД ВА АНДОЗАИ ПАРЛУМОН",
+    "act04_eyebrow": "БОБИ 04 · ҲУҚУҚИ ИНТИХОБОТИИ ШАҲРВАНДОН",
+    "act04_title": "Аз феҳристи интихобкунандагон то курсӣ",
+    "act04_title_consult": "Аз феҳристи интихобкунандагон то курсӣ",
+    "tab_charter": "01 · Асоси конститутсионӣ",
+    "tab_powers": "02 · Ваколатҳо ва феҳрист",
+    "tab_timeline": "03 · Марҳилаҳои таърихӣ",
+    "field_legal_citation": "Санади асосии ҳуқуқӣ",
+    "field_elections_conducted": "Интихоботҳои баргузоршаванда",
+    "field_voter_registry": "Низоми сабти интихобкунандагон",
+    "field_leadership": "Роҳбарӣ ва таъин",
+    "field_dispute": "Баррасии баҳсҳо",
+    "field_admin_territory": "Тақсимоти маъмурӣ",
+    "field_simple_majority": "Аксарияти одӣ (50%+1)",
+    "field_two_thirds": "Ҳадди ду сеюм",
+    "field_full_chamber": "Палатаи пурра",
+    "source_reference": "Истинод ба манбаъ",
+    "official_portal_btn": "Портали расмӣ",
+    "world_heritage": "Мероси фарҳангӣ",
+    "official_authority": "Мақоми расмии миллӣ",
+    "archival_plates_title": "Аксҳои бойгонӣ ва мерос",
+    "archival_plates_sub": "Аксҳои бойгонӣ ва мерос",
+    "close_lightbox": "Пӯшидан",
+    "role_civic_seat": "Мақоми расмии миллӣ",
+    "role_judicial_or_chamber": "Палатаи поёнӣ",
+    "role_cultural_monument": "Мероси фарҳангӣ",
+    "lower_chamber": "Палатаи поёнӣ",
+    "upper_chamber": "Палатаи болоӣ",
+    "est": "ТАЪСИС",
+    "age_label": "Age",
+    "open_btn": "Open",
+    "enter_btn": "Enter",
+    "non_electoral_badge": "Машваратӣ / Маҳаллӣ",
+    "non_electoral_note": "Машваратӣ / Маҳаллӣ",
+    "models": {
+      "Independent Commission": "Комиссияи мустақил",
+      "Governmental / Ministry": "Ҳукуматӣ / Вазорат",
+      "Mixed Supervisory": "Назорати омехта",
+      "Consultative / Municipal Framework": "Машваратӣ / Маҳаллӣ"
+    },
+    "models_short": {
+      "Independent Commission": "Комиссияи мустақил",
+      "Governmental / Ministry": "Ҳукуматӣ",
+      "Mixed Supervisory": "Назорати омехта",
+      "Consultative / Municipal Framework": "Машваратӣ"
+    },
+    "across_5_subregions": "ДАР ҲАМАИ 5 ЗЕРМИНТАҚА",
+    "continue_atlas": "Атласро идома диҳед",
+    "all_48_states": "Ҳамаи 48 давлати соҳибихтиёр",
+    "footer_tagline": "Атласи зинда",
+    "footer_about": "Осорхонаи рақамӣ ва атласи конститутсионӣ, ки ҳамаи 48 давлати соҳибихтиёри Осиёро фаро мегирад.",
+    "footer_verify": "Тартиби овоздиҳиро ҳамеша аз мақомоти расмии интихоботӣ санҷед.",
+    "footer_nav_atlas": "Atlas Entrance (48 Nations)",
+    "footer_nav_knowledge": "Омӯзиш ва тест (48)",
+    "gallery_eyebrow": "Plate III · Civic Architecture & Heritage",
+    "gallery_title": "Ҳамаи 48 парлумон ва ёдгорӣ",
+    "gallery_sub": "Swipe or scrub across every sovereign Asian state's verified parliament or heritage landmark.",
+    "gallery_cluster_cta": "Explore 48-Flag Cluster",
+    "map_eyebrow": "Explore the Map",
+    "map_title": "Харитаи 2D-и 48 кишвари Осиё",
+    "map_sub": "Hover or tap any country (or small-state pin below) to see who runs elections and open its visual story.",
+    "map_small_states": "Small States:",
+    "dir_eyebrow": "Complete Collection",
+    "dir_title": "Ҳамаи 48 давлати Осиё",
+    "dir_all_models": "All Models",
+    "dir_search_ph": "Search country, EMB, capital...",
+    "dir_empty": "No sovereign Asian state matches your current filters.",
+    "dir_reset": "Reset filters",
+    "heritage_prefix": "Мерос",
+    "ribbon_aria": "Dual continuous strips of all 48 Asian flags and cultural heritage monuments",
+    "search_ph": "Ҷустуҷӯ дар 48 кишвар…",
+    "search_empty": "No country matches",
+    "search_quiz_cta": "48-Flag Cluster & Quiz",
+    "knowledge_kicker": "Омӯзиш ва тест · 48",
+    "knowledge_title": "Омӯзиш ва тест",
+    "knowledge_sub": "Осорхонаи рақамӣ ва атласи конститутсионӣ, ки ҳамаи 48 давлати соҳибихтиёри Осиёро фаро мегирад.",
+    "tab_cluster": "48 Countries",
+    "tab_quiz": "Quick Quiz",
+    "tab_handbook": "Ask & Search",
+    "sr_South Asia": "Осиёи Ҷанубӣ",
+    "sr_East Asia": "Осиёи Шарқӣ",
+    "sr_Southeast Asia": "Осиёи Ҷанубу Шарқӣ",
+    "sr_Central Asia": "Осиёи Марказӣ",
+    "sr_West Asia": "Осиёи Ғарбӣ",
+    "verified_label": "Декабри 2026 тасдиқ шуд",
+    "sources_heading": "Манбаъҳои асосӣ"
+  },
+  "countries": {
+    "AE": {
+      "name": "Имороти Муттаҳидаи Арабӣ",
+      "capital": "Абузабӣ",
+      "emb_name": "Имороти Муттаҳидаи Арабӣ — Машваратӣ / Маҳаллӣ",
+      "emb_native": "اللجنة الوطنية للانتخابات",
+      "chamber_name": "Majlis Watani Itihadi (Federal National Council)",
+      "legal_citation": "Конститутсия (Имороти Муттаҳидаи Арабӣ), Моддаҳо 68–92",
+      "legal_summary": "Имороти Муттаҳидаи Арабӣ — Машваратӣ / Маҳаллӣ — Машваратӣ / Маҳаллӣ, ки маркази он дар Абузабӣ ҷойгир аст. Асоси ҳуқуқӣ: Конститутсия (Имороти Муттаҳидаи Арабӣ), Моддаҳо 68–92.",
+      "elections_conducted": "Равандҳои интихоботро барои Majlis Watani Itihadi (Federal National Council) (Unicameral, Single Non-Transferable Vote (SNTV)) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон 25 тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "Конститутсия (Имороти Муттаҳидаи Арабӣ), Моддаҳо 68–92 · Абузабӣ",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Имороти Муттаҳидаи Арабӣ муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "Машваратӣ / Маҳаллӣ",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Асоси конститутсионӣ",
+          "detail": "Имороти Муттаҳидаи Арабӣ — Машваратӣ / Маҳаллӣ (Абузабӣ)"
+        },
+        {
+          "year": "Charter",
+          "title": "Санади асосии ҳуқуқӣ",
+          "detail": "Конститутсия (Имороти Муттаҳидаи Арабӣ), Моддаҳо 68–92"
+        },
+        {
+          "year": "2023",
+          "title": "Интихоботҳои баргузоршаванда",
+          "detail": "2023-10-07"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2019-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "Машваратӣ / Маҳаллӣ",
+          "body": "Феҳристи расмии шаҳрвандони синнашон 25 тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Роҳбарӣ ва таъин",
+          "title": "Конститутсия (Имороти Муттаҳидаи Арабӣ), Моддаҳо 68–92",
+          "body": "Абузабӣ"
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Unicameral",
+          "body": "7 Emirates"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Имороти Муттаҳидаи Арабӣ — Машваратӣ / Маҳаллӣ",
+          "body": "Абузабӣ (2019-11-01)"
+        }
+      ]
+    },
+    "AF": {
+      "name": "Афғонистон",
+      "capital": "Кобул",
+      "emb_name": "Афғонистон — Машваратӣ / Маҳаллӣ",
+      "emb_native": "د افغانستان د ټاکنو خپلواک کمیسیون",
+      "chamber_name": "Wolesi Jirga (House of the People)",
+      "legal_citation": "2004 Конститутсия (муваққатан боздошташуда (2021))",
+      "legal_summary": "Афғонистон — Машваратӣ / Маҳаллӣ — Машваратӣ / Маҳаллӣ, ки маркази он дар Кобул ҷойгир аст. Асоси ҳуқуқӣ: 2004 Конститутсия (муваққатан боздошташуда (2021)).",
+      "elections_conducted": "Равандҳои интихоботро барои Wolesi Jirga (House of the People) (Bicameral, Not applicable) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон N/A тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "2004 Конститутсия (муваққатан боздошташуда (2021)) · Кобул",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Афғонистон муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "Машваратӣ / Маҳаллӣ",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · Асоси конститутсионӣ",
+          "detail": "Афғонистон — Машваратӣ / Маҳаллӣ (Кобул)"
+        },
+        {
+          "year": "Charter",
+          "title": "Санади асосии ҳуқуқӣ",
+          "detail": "2004 Конститутсия (муваққатан боздошташуда (2021))"
+        },
+        {
+          "year": "2018",
+          "title": "Интихоботҳои баргузоршаванда",
+          "detail": "2018-10-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "Машваратӣ / Маҳаллӣ",
+          "body": "Феҳристи расмии шаҳрвандони синнашон N/A тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Роҳбарӣ ва таъин",
+          "title": "2004 Конститутсия (муваққатан боздошташуда (2021))",
+          "body": "Кобул"
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Bicameral",
+          "body": "34 Provinces"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Афғонистон — Машваратӣ / Маҳаллӣ",
+          "body": "Кобул (2018-10-01)"
+        }
+      ]
+    },
+    "AM": {
+      "name": "Арманистон",
+      "capital": "Ереван",
+      "emb_name": "Арманистон — Комиссияи мустақил",
+      "emb_native": "Հայաստանի Հանրապետության կենտրոնական ընտրական հանձնաժողով",
+      "chamber_name": "Azgayin Zhoghov (National Assembly)",
+      "legal_citation": "Конститутсия (Арманистон) (2015), Модда 194",
+      "legal_summary": "Арманистон — Комиссияи мустақил — Комиссияи мустақил, ки маркази он дар Ереван ҷойгир аст. Асоси ҳуқуқӣ: Конститутсия (Арманистон) (2015), Модда 194.",
+      "elections_conducted": "Равандҳои интихоботро барои Azgayin Zhoghov (National Assembly) (Unicameral, List Proportional Representation) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "Конститутсия (Арманистон) (2015), Модда 194 · Ереван",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Арманистон муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "105 · West Asia",
+      "timeline": [
+        {
+          "year": "1995",
+          "title": "01 · Асоси конститутсионӣ",
+          "detail": "Арманистон — Комиссияи мустақил (Ереван)"
+        },
+        {
+          "year": "Charter",
+          "title": "Санади асосии ҳуқуқӣ",
+          "detail": "Конститутсия (Арманистон) (2015), Модда 194"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "18",
+          "body": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Интихоботҳои баргузоршаванда",
+          "title": "List Proportional Representation",
+          "body": "Равандҳои интихоботро барои Azgayin Zhoghov (National Assembly) (Unicameral, List Proportional Representation) идора мекунад."
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Unicameral",
+          "body": "11 (10 Marzer & Yerevan Capital)"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Арманистон — Комиссияи мустақил",
+          "body": "Ереван (2026-06-07)"
+        }
+      ]
+    },
+    "AZ": {
+      "name": "Озарбойҷон",
+      "capital": "Боку",
+      "emb_name": "Озарбойҷон — Комиссияи мустақил",
+      "emb_native": "Azərbaycan Respublikasının Mərkəzi Seçki Komissiyası",
+      "chamber_name": "Milli Majlis (National Assembly)",
+      "legal_citation": "Конститутсия (Озарбойҷон)",
+      "legal_summary": "Озарбойҷон — Комиссияи мустақил — Комиссияи мустақил, ки маркази он дар Боку ҷойгир аст. Асоси ҳуқуқӣ: Конститутсия (Озарбойҷон).",
+      "elections_conducted": "Равандҳои интихоботро барои Milli Majlis (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "Конститутсия (Озарбойҷон) · Боку",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Озарбойҷон муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "125 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · Асоси конститутсионӣ",
+          "detail": "Озарбойҷон — Комиссияи мустақил (Боку)"
+        },
+        {
+          "year": "Charter",
+          "title": "Санади асосии ҳуқуқӣ",
+          "detail": "Конститутсия (Озарбойҷон)"
+        },
+        {
+          "year": "2024",
+          "title": "Интихоботҳои баргузоршаванда",
+          "detail": "2024-09-01"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "18",
+          "body": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Интихоботҳои баргузоршаванда",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Равандҳои интихоботро барои Milli Majlis (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) идора мекунад."
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Unicameral",
+          "body": "66 Districts, 12 Cities & 1 Autonomous Republic (Nakhchivan)"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Озарбойҷон — Комиссияи мустақил",
+          "body": "Боку (2005-01-01)"
+        }
+      ]
+    },
+    "BD": {
+      "name": "Банглодеш",
+      "capital": "Дакка",
+      "emb_name": "Банглодеш — Комиссияи мустақил",
+      "emb_native": "বাংলাদেশ নির্বাচন কমিশন",
+      "chamber_name": "Jatiya Sangsad (Parliament)",
+      "legal_citation": "Конститутсия (Банглодеш), Моддаҳо 118–126",
+      "legal_summary": "Банглодеш — Комиссияи мустақил — Комиссияи мустақил, ки маркази он дар Дакка ҷойгир аст. Асоси ҳуқуқӣ: Конститутсия (Банглодеш), Моддаҳо 118–126.",
+      "elections_conducted": "Равандҳои интихоботро барои Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP)) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "Конститутсия (Банглодеш), Моддаҳо 118–126 · Дакка",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Банглодеш муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "350 · South Asia",
+      "timeline": [
+        {
+          "year": "1972",
+          "title": "01 · Асоси конститутсионӣ",
+          "detail": "Банглодеш — Комиссияи мустақил (Дакка)"
+        },
+        {
+          "year": "Charter",
+          "title": "Санади асосии ҳуқуқӣ",
+          "detail": "Конститутсия (Банглодеш), Моддаҳо 118–126"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "18",
+          "body": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Интихоботҳои баргузоршаванда",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Равандҳои интихоботро барои Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP)) идора мекунад."
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Unicameral",
+          "body": "8 Divisions (64 Districts)"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Банглодеш — Комиссияи мустақил",
+          "body": "Дакка (2026-02-12)"
+        }
+      ]
+    },
+    "BH": {
+      "name": "Баҳрайн",
+      "capital": "Манама",
+      "emb_name": "Баҳрайн — Ҳукуматӣ / Вазорат",
+      "emb_native": "اللجنة العليا للإشراف على سلامة الانتخاب",
+      "chamber_name": "Majlis Al-Nuwab (Council of Representatives)",
+      "legal_citation": "2002 Конститутсия (Баҳрайн)",
+      "legal_summary": "Баҳрайн — Ҳукуматӣ / Вазорат — Ҳукуматӣ / Вазорат, ки маркази он дар Манама ҷойгир аст. Асоси ҳуқуқӣ: 2002 Конститутсия (Баҳрайн).",
+      "elections_conducted": "Равандҳои интихоботро барои Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон 20 тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "2002 Конститутсия (Баҳрайн) · Манама",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Баҳрайн муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "40 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · Асоси конститутсионӣ",
+          "detail": "Баҳрайн — Ҳукуматӣ / Вазорат (Манама)"
+        },
+        {
+          "year": "Charter",
+          "title": "Санади асосии ҳуқуқӣ",
+          "detail": "2002 Конститутсия (Баҳрайн)"
+        },
+        {
+          "year": "2022",
+          "title": "Интихоботҳои баргузоршаванда",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2022-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "20",
+          "body": "Феҳристи расмии шаҳрвандони синнашон 20 тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Интихоботҳои баргузоршаванда",
+          "title": "Two-Round Majority",
+          "body": "Равандҳои интихоботро барои Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority) идора мекунад."
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Bicameral",
+          "body": "4 Governorates"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Баҳрайн — Ҳукуматӣ / Вазорат",
+          "body": "Манама (2022-11-01)"
+        }
+      ]
+    },
+    "BN": {
+      "name": "Бруней",
+      "capital": "Бандар-Сери-Бегаван",
+      "emb_name": "Бруней — Машваратӣ / Маҳаллӣ",
+      "emb_native": "Majlis Mesyuarat Negeri",
+      "chamber_name": "Majlis Mesyuarat Negara (Legislative Council)",
+      "legal_citation": "1959 Конститутсия (муваққатан боздошташуда (1962))",
+      "legal_summary": "Бруней — Машваратӣ / Маҳаллӣ — Машваратӣ / Маҳаллӣ, ки маркази он дар Бандар-Сери-Бегаван ҷойгир аст. Асоси ҳуқуқӣ: 1959 Конститутсия (муваққатан боздошташуда (1962)).",
+      "elections_conducted": "Равандҳои интихоботро барои Majlis Mesyuarat Negara (Legislative Council) (Unicameral, Consultative (Appointed Council)) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон N/A тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "1959 Конститутсия (муваққатан боздошташуда (1962)) · Бандар-Сери-Бегаван",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Бруней муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "Машваратӣ / Маҳаллӣ",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Санади асосии ҳуқуқӣ",
+          "detail": "1959 Конститутсия (муваққатан боздошташуда (1962))"
+        },
+        {
+          "year": "2023",
+          "title": "Интихоботҳои баргузоршаванда",
+          "detail": "2023-01-20"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2023-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "Машваратӣ / Маҳаллӣ",
+          "body": "Феҳристи расмии шаҳрвандони синнашон N/A тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Роҳбарӣ ва таъин",
+          "title": "1959 Конститутсия (муваққатан боздошташуда (1962))",
+          "body": "Бандар-Сери-Бегаван"
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Unicameral",
+          "body": "4 Districts (Daerah)"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Бруней — Машваратӣ / Маҳаллӣ",
+          "body": "Бандар-Сери-Бегаван (2023-05-01)"
+        }
+      ]
+    },
+    "BT": {
+      "name": "Бутон",
+      "capital": "Тхимпху",
+      "emb_name": "Бутон — Комиссияи мустақил",
+      "emb_native": "རྒྱལ་ཡོངས་འོས་བསྡུའི་ལྷན་ཚོགས།",
+      "chamber_name": "Tshogdu (National Assembly)",
+      "legal_citation": "Конститутсия (Шоҳигарӣ Бутон), Модда 24",
+      "legal_summary": "Бутон — Комиссияи мустақил — Комиссияи мустақил, ки маркази он дар Тхимпху ҷойгир аст. Асоси ҳуқуқӣ: Конститутсия (Шоҳигарӣ Бутон), Модда 24.",
+      "elections_conducted": "Равандҳои интихоботро барои Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP)) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "Конститутсия (Шоҳигарӣ Бутон), Модда 24 · Тхимпху",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Бутон муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "47 · South Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Асоси конститутсионӣ",
+          "detail": "Бутон — Комиссияи мустақил (Тхимпху)"
+        },
+        {
+          "year": "Charter",
+          "title": "Санади асосии ҳуқуқӣ",
+          "detail": "Конститутсия (Шоҳигарӣ Бутон), Модда 24"
+        },
+        {
+          "year": "2024",
+          "title": "Интихоботҳои баргузоршаванда",
+          "detail": "2024-01-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "18",
+          "body": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Интихоботҳои баргузоршаванда",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Равандҳои интихоботро барои Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP)) идора мекунад."
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Bicameral",
+          "body": "20 Dzongkhags (Districts)"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Бутон — Комиссияи мустақил",
+          "body": "Тхимпху (2018-10-01)"
+        }
+      ]
+    },
+    "CN": {
+      "name": "Ҷумҳурии Халқи Чин",
+      "capital": "Пекин",
+      "emb_name": "Ҷумҳурии Халқи Чин — Ҳукуматӣ / Вазорат",
+      "emb_native": "全国人民代表大会常务委员会",
+      "chamber_name": "Quanguo Renmin Daibiao Dahui (National People's Congress)",
+      "legal_citation": "Конститутсия (Ҷумҳурии Халқӣ Ҷумҳурии Халқи Чин) (1982)",
+      "legal_summary": "Ҷумҳурии Халқи Чин — Ҳукуматӣ / Вазорат — Ҳукуматӣ / Вазорат, ки маркази он дар Пекин ҷойгир аст. Асоси ҳуқуқӣ: Конститутсия (Ҷумҳурии Халқӣ Ҷумҳурии Халқи Чин) (1982).",
+      "elections_conducted": "Равандҳои интихоботро барои Quanguo Renmin Daibiao Dahui (National People's Congress) (Unicameral, Indirect Tiered Congress) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "Конститутсия (Ҷумҳурии Халқӣ Ҷумҳурии Халқи Чин) (1982) · Пекин",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Ҷумҳурии Халқи Чин муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "2,977 · East Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · Асоси конститутсионӣ",
+          "detail": "Ҷумҳурии Халқи Чин — Ҳукуматӣ / Вазорат (Пекин)"
+        },
+        {
+          "year": "Charter",
+          "title": "Санади асосии ҳуқуқӣ",
+          "detail": "Конститутсия (Ҷумҳурии Халқӣ Ҷумҳурии Халқи Чин) (1982)"
+        },
+        {
+          "year": "2023",
+          "title": "Интихоботҳои баргузоршаванда",
+          "detail": "2023-03-05"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "18",
+          "body": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Интихоботҳои баргузоршаванда",
+          "title": "Indirect Tiered Congress",
+          "body": "Равандҳои интихоботро барои Quanguo Renmin Daibiao Dahui (National People's Congress) (Unicameral, Indirect Tiered Congress) идора мекунад."
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Unicameral",
+          "body": "34 (23 Provinces, 5 Autonomous Regions, 4 Municipalities & 2 SARs)"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Ҷумҳурии Халқи Чин — Ҳукуматӣ / Вазорат",
+          "body": "Пекин (2020-01-01)"
+        }
+      ]
+    },
+    "CY": {
+      "name": "Кипр",
+      "capital": "Никосия",
+      "emb_name": "Кипр — Ҳукуматӣ / Вазорат",
+      "emb_native": "Κεντρική Υπηρεσία Εκλογών",
+      "chamber_name": "Vouli Antiprosopon (House of Representatives)",
+      "legal_citation": "Конститутсия (Ҷумҳурӣ Кипр) (1960), Модда 62",
+      "legal_summary": "Кипр — Ҳукуматӣ / Вазорат — Ҳукуматӣ / Вазорат, ки маркази он дар Никосия ҷойгир аст. Асоси ҳуқуқӣ: Конститутсия (Ҷумҳурӣ Кипр) (1960), Модда 62.",
+      "elections_conducted": "Равандҳои интихоботро барои Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "Конститутсия (Ҷумҳурӣ Кипр) (1960), Модда 62 · Никосия",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Кипр муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "56 · West Asia",
+      "timeline": [
+        {
+          "year": "1960",
+          "title": "01 · Асоси конститутсионӣ",
+          "detail": "Кипр — Ҳукуматӣ / Вазорат (Никосия)"
+        },
+        {
+          "year": "Charter",
+          "title": "Санади асосии ҳуқуқӣ",
+          "detail": "Конститутсия (Ҷумҳурӣ Кипр) (1960), Модда 62"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "18",
+          "body": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Интихоботҳои баргузоршаванда",
+          "title": "List Proportional Representation",
+          "body": "Равандҳои интихоботро барои Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation) идора мекунад."
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Кипр — Ҳукуматӣ / Вазорат",
+          "body": "Никосия (2021-06-01)"
+        }
+      ]
+    },
+    "GE": {
+      "name": "Гурҷистон",
+      "capital": "Тифлис",
+      "emb_name": "Гурҷистон — Комиссияи мустақил",
+      "emb_native": "საქართველოს ცენტრალური საარჩევნო კომისია",
+      "chamber_name": "Sakartvelos Parlamenti (Parliament)",
+      "legal_citation": "Конститутсия (Гурҷистон)",
+      "legal_summary": "Гурҷистон — Комиссияи мустақил — Комиссияи мустақил, ки маркази он дар Тифлис ҷойгир аст. Асоси ҳуқуқӣ: Конститутсия (Гурҷистон).",
+      "elections_conducted": "Равандҳои интихоботро барои Sakartvelos Parlamenti (Parliament) (Unicameral, List Proportional Representation) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "Конститутсия (Гурҷистон) · Тифлис",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Гурҷистон муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "150 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · Асоси конститутсионӣ",
+          "detail": "Гурҷистон — Комиссияи мустақил (Тифлис)"
+        },
+        {
+          "year": "Charter",
+          "title": "Санади асосии ҳуқуқӣ",
+          "detail": "Конститутсия (Гурҷистон)"
+        },
+        {
+          "year": "2024",
+          "title": "Интихоботҳои баргузоршаванда",
+          "detail": "2024-10-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "18",
+          "body": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Интихоботҳои баргузоршаванда",
+          "title": "List Proportional Representation",
+          "body": "Равандҳои интихоботро барои Sakartvelos Parlamenti (Parliament) (Unicameral, List Proportional Representation) идора мекунад."
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Unicameral",
+          "body": "12 (9 Regions, 2 Autonomous Republics & Tbilisi Capital)"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Гурҷистон — Комиссияи мустақил",
+          "body": "Тифлис (2005-01-01)"
+        }
+      ]
+    },
+    "ID": {
+      "name": "Индонезия",
+      "capital": "Ҷакарта",
+      "emb_name": "Индонезия — Комиссияи мустақил",
+      "emb_native": "Komisi Pemilihan Umum Republik Indonesia",
+      "chamber_name": "Dewan Perwakilan Rakyat (House of Representatives)",
+      "legal_citation": "1945 Конститутсия (Модда 22E)",
+      "legal_summary": "Индонезия — Комиссияи мустақил — Комиссияи мустақил, ки маркази он дар Ҷакарта ҷойгир аст. Асоси ҳуқуқӣ: 1945 Конститутсия (Модда 22E).",
+      "elections_conducted": "Равандҳои интихоботро барои Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон 17 тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "1945 Конститутсия (Модда 22E) · Ҷакарта",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Индонезия муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "580 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · Асоси конститутсионӣ",
+          "detail": "Индонезия — Комиссияи мустақил (Ҷакарта)"
+        },
+        {
+          "year": "Charter",
+          "title": "Санади асосии ҳуқуқӣ",
+          "detail": "1945 Конститутсия (Модда 22E)"
+        },
+        {
+          "year": "2024",
+          "title": "Интихоботҳои баргузоршаванда",
+          "detail": "2024-02-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "17",
+          "body": "Феҳристи расмии шаҳрвандони синнашон 17 тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Интихоботҳои баргузоршаванда",
+          "title": "List Proportional Representation",
+          "body": "Равандҳои интихоботро барои Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation) идора мекунад."
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Unicameral",
+          "body": "38 Provinces (including Special Regions)"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Индонезия — Комиссияи мустақил",
+          "body": "Ҷакарта (2024-02-01)"
+        }
+      ]
+    },
+    "IL": {
+      "name": "Исроил",
+      "capital": "Уршалим",
+      "emb_name": "Исроил — Назорати омехта",
+      "emb_native": "ועדת הבחירות המרכזית",
+      "chamber_name": "Knesset (Parliament)",
+      "legal_citation": "Қонуни асосӣ: Кнессет (1958)",
+      "legal_summary": "Исроил — Назорати омехта — Назорати омехта, ки маркази он дар Уршалим ҷойгир аст. Асоси ҳуқуқӣ: Қонуни асосӣ: Кнессет (1958).",
+      "elections_conducted": "Равандҳои интихоботро барои Knesset (Parliament) (Unicameral, List Proportional Representation) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "Қонуни асосӣ: Кнессет (1958) · Уршалим",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Исроил муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "120 · West Asia",
+      "timeline": [
+        {
+          "year": "1949",
+          "title": "01 · Асоси конститутсионӣ",
+          "detail": "Исроил — Назорати омехта (Уршалим)"
+        },
+        {
+          "year": "Charter",
+          "title": "Санади асосии ҳуқуқӣ",
+          "detail": "Қонуни асосӣ: Кнессет (1958)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "18",
+          "body": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Интихоботҳои баргузоршаванда",
+          "title": "List Proportional Representation",
+          "body": "Равандҳои интихоботро барои Knesset (Parliament) (Unicameral, List Proportional Representation) идора мекунад."
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Исроил — Назорати омехта",
+          "body": "Уршалим (2005-01-01)"
+        }
+      ]
+    },
+    "IN": {
+      "name": "Ҳиндустон",
+      "capital": "Ню-Дели",
+      "emb_name": "Ҳиндустон — Комиссияи мустақил",
+      "emb_native": "भारत निर्वाचन आयोग",
+      "chamber_name": "Lok Sabha (House of the People)",
+      "legal_citation": "Конститутсия (Ҳиндустон), Модда 324",
+      "legal_summary": "Ҳиндустон — Комиссияи мустақил — Комиссияи мустақил, ки маркази он дар Ню-Дели ҷойгир аст. Асоси ҳуқуқӣ: Конститутсия (Ҳиндустон), Модда 324.",
+      "elections_conducted": "Равандҳои интихоботро барои Lok Sabha (House of the People) (Bicameral, First-Past-the-Post (FPTP)) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "Конститутсия (Ҳиндустон), Модда 324 · Ню-Дели",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Ҳиндустон муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "543 · South Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · Асоси конститутсионӣ",
+          "detail": "Конститутсия (Ҳиндустон), Модда 324 · 1950"
+        },
+        {
+          "year": "1951",
+          "title": "Санади асосии ҳуқуқӣ",
+          "detail": "Ҳиндустон — Комиссияи мустақил · 1951"
+        },
+        {
+          "year": "2013",
+          "title": "EVM + VVPAT",
+          "detail": "EVM + VVPAT · 2013"
+        },
+        {
+          "year": "2023",
+          "title": "Роҳбарӣ ва таъин",
+          "detail": "Ҳиндустон — Комиссияи мустақил · 2023"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "18",
+          "body": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Интихоботҳои баргузоршаванда",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Равандҳои интихоботро барои Lok Sabha (House of the People) (Bicameral, First-Past-the-Post (FPTP)) идора мекунад."
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Bicameral",
+          "body": "36 (28 States & 8 Union Territories)"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Ҳиндустон — Комиссияи мустақил",
+          "body": "Ню-Дели (2022-08-01)"
+        }
+      ]
+    },
+    "IQ": {
+      "name": "Ироқ",
+      "capital": "Бағдод",
+      "emb_name": "Ироқ — Комиссияи мустақил",
+      "emb_native": "المفوضية العليا المستقلة للانتخابات",
+      "chamber_name": "Council of Representatives of Iraq",
+      "legal_citation": "2005 Конститутсия (Ироқ), Модда 102",
+      "legal_summary": "Ироқ — Комиссияи мустақил — Комиссияи мустақил, ки маркази он дар Бағдод ҷойгир аст. Асоси ҳуқуқӣ: 2005 Конститутсия (Ироқ), Модда 102.",
+      "elections_conducted": "Равандҳои интихоботро барои Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "2005 Конститутсия (Ироқ), Модда 102 · Бағдод",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Ироқ муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "329 · West Asia",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · Асоси конститутсионӣ",
+          "detail": "Ироқ — Комиссияи мустақил (Бағдод)"
+        },
+        {
+          "year": "Charter",
+          "title": "Санади асосии ҳуқуқӣ",
+          "detail": "2005 Конститутсия (Ироқ), Модда 102"
+        },
+        {
+          "year": "2025",
+          "title": "Интихоботҳои баргузоршаванда",
+          "detail": "2025-11-11"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2022-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "18",
+          "body": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Интихоботҳои баргузоршаванда",
+          "title": "Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)",
+          "body": "Равандҳои интихоботро барои Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) идора мекунад."
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Unicameral",
+          "body": "19 Governorates (including 4 in Kurdistan Region)"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Ироқ — Комиссияи мустақил",
+          "body": "Бағдод (2022-01-01)"
+        }
+      ]
+    },
+    "IR": {
+      "name": "Эрон",
+      "capital": "Теҳрон",
+      "emb_name": "Эрон — Назорати омехта",
+      "emb_native": "شورای نگهبان و ستاد انتخابات کشور",
+      "chamber_name": "Majles Shoraye Eslami (Islamic Parliament of Iran)",
+      "legal_citation": "Конститутсия (Ҷумҳурии Исломӣ Эрон), Модда 99",
+      "legal_summary": "Эрон — Назорати омехта — Назорати омехта, ки маркази он дар Теҳрон ҷойгир аст. Асоси ҳуқуқӣ: Конститутсия (Ҷумҳурии Исломӣ Эрон), Модда 99.",
+      "elections_conducted": "Равандҳои интихоботро барои Majles Shoraye Eslami (Islamic Parliament of Iran) (Unicameral, Two-Round Majority) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "Конститутсия (Ҷумҳурии Исломӣ Эрон), Модда 99 · Теҳрон",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Эрон муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "290 · South Asia",
+      "timeline": [
+        {
+          "year": "1979",
+          "title": "01 · Асоси конститутсионӣ",
+          "detail": "Эрон — Назорати омехта (Теҳрон)"
+        },
+        {
+          "year": "Charter",
+          "title": "Санади асосии ҳуқуқӣ",
+          "detail": "Конститутсия (Ҷумҳурии Исломӣ Эрон), Модда 99"
+        },
+        {
+          "year": "2024",
+          "title": "Интихоботҳои баргузоршаванда",
+          "detail": "2024-05-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2022-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "18",
+          "body": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Интихоботҳои баргузоршаванда",
+          "title": "Two-Round Majority",
+          "body": "Равандҳои интихоботро барои Majles Shoraye Eslami (Islamic Parliament of Iran) (Unicameral, Two-Round Majority) идора мекунад."
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Unicameral",
+          "body": "31 Provinces"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Эрон — Назорати омехта",
+          "body": "Теҳрон (2022-05-01)"
+        }
+      ]
+    },
+    "JO": {
+      "name": "Иордания",
+      "capital": "Аммон",
+      "emb_name": "Иордания — Комиссияи мустақил",
+      "emb_native": "الهيئة المستقلة للانتخاب",
+      "chamber_name": "Majlis Al-Nuwaab (House of Representatives)",
+      "legal_citation": "Конститутсия (Иордания) (2011 Ислоҳот), Модда 67",
+      "legal_summary": "Иордания — Комиссияи мустақил — Комиссияи мустақил, ки маркази он дар Аммон ҷойгир аст. Асоси ҳуқуқӣ: Конститутсия (Иордания) (2011 Ислоҳот), Модда 67.",
+      "elections_conducted": "Равандҳои интихоботро барои Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "Конститутсия (Иордания) (2011 Ислоҳот), Модда 67 · Аммон",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Иордания муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "138 · West Asia",
+      "timeline": [
+        {
+          "year": "2012",
+          "title": "01 · Асоси конститутсионӣ",
+          "detail": "Иордания — Комиссияи мустақил (Аммон)"
+        },
+        {
+          "year": "Charter",
+          "title": "Санади асосии ҳуқуқӣ",
+          "detail": "Конститутсия (Иордания) (2011 Ислоҳот), Модда 67"
+        },
+        {
+          "year": "2024",
+          "title": "Интихоботҳои баргузоршаванда",
+          "detail": "2024-09-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2024-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "18",
+          "body": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Интихоботҳои баргузоршаванда",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Равандҳои интихоботро барои Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) идора мекунад."
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Bicameral",
+          "body": "12 Governorates"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Иордания — Комиссияи мустақил",
+          "body": "Аммон (2024-10-01)"
+        }
+      ]
+    },
+    "JP": {
+      "name": "Ҷопон",
+      "capital": "Префектураи Токио",
+      "emb_name": "Ҷопон — Ҳукуматӣ / Вазорат",
+      "emb_native": "中央選挙管理会",
+      "chamber_name": "Shugiin (House of Representatives)",
+      "legal_citation": "Конститутсия (Ҷопон) (1947), Моддаҳо 43–47",
+      "legal_summary": "Ҷопон — Ҳукуматӣ / Вазорат — Ҳукуматӣ / Вазорат, ки маркази он дар Префектураи Токио ҷойгир аст. Асоси ҳуқуқӣ: Конститутсия (Ҷопон) (1947), Моддаҳо 43–47.",
+      "elections_conducted": "Равандҳои интихоботро барои Shugiin (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "Конститутсия (Ҷопон) (1947), Моддаҳо 43–47 · Префектураи Токио",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Ҷопон муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "465 · East Asia",
+      "timeline": [
+        {
+          "year": "1952",
+          "title": "01 · Асоси конститутсионӣ",
+          "detail": "Ҷопон — Ҳукуматӣ / Вазорат (Префектураи Токио)"
+        },
+        {
+          "year": "Charter",
+          "title": "Санади асосии ҳуқуқӣ",
+          "detail": "Конститутсия (Ҷопон) (1947), Моддаҳо 43–47"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "18",
+          "body": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Интихоботҳои баргузоршаванда",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Равандҳои интихоботро барои Shugiin (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) идора мекунад."
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Bicameral",
+          "body": "47 Prefectures"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Ҷопон — Ҳукуматӣ / Вазорат",
+          "body": "Префектураи Токио (2022-07-01)"
+        }
+      ]
+    },
+    "KG": {
+      "name": "Қирғизистон",
+      "capital": "Бишкек",
+      "emb_name": "Қирғизистон — Комиссияи мустақил",
+      "emb_native": "Кыргыз Республикасынын Борбордук шайлоо комиссиясы",
+      "chamber_name": "Жогорку Кенеш",
+      "legal_citation": "Конститутсия (Қирғизистон) (2021), Моддаҳо 2 & 107",
+      "legal_summary": "Қирғизистон — Комиссияи мустақил — Комиссияи мустақил, ки маркази он дар Бишкек ҷойгир аст. Асоси ҳуқуқӣ: Конститутсия (Қирғизистон) (2021), Моддаҳо 2 & 107.",
+      "elections_conducted": "Равандҳои интихоботро барои Жогорку Кенеш (Unicameral, Single Non-Transferable Vote (SNTV)) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "Конститутсия (Қирғизистон) (2021), Моддаҳо 2 & 107 · Бишкек",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Қирғизистон муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "90 · Central Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · Асоси конститутсионӣ",
+          "detail": "Қирғизистон — Комиссияи мустақил (Бишкек)"
+        },
+        {
+          "year": "Charter",
+          "title": "Санади асосии ҳуқуқӣ",
+          "detail": "Конститутсия (Қирғизистон) (2021), Моддаҳо 2 & 107"
+        },
+        {
+          "year": "2025",
+          "title": "Интихоботҳои баргузоршаванда",
+          "detail": "2025-11-30"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2021-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "18",
+          "body": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Интихоботҳои баргузоршаванда",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Равандҳои интихоботро барои Жогорку Кенеш (Unicameral, Single Non-Transferable Vote (SNTV)) идора мекунад."
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Unicameral",
+          "body": "9 (7 Regions & 2 Cities: Bishkek, Osh)"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Қирғизистон — Комиссияи мустақил",
+          "body": "Бишкек (2021-11-01)"
+        }
+      ]
+    },
+    "KH": {
+      "name": "Камбоҷа",
+      "capital": "Пномпен",
+      "emb_name": "Камбоҷа — Комиссияи мустақил",
+      "emb_native": "គណៈកម្មាធិការជាតិរៀបចំការបោះឆ្នោត",
+      "chamber_name": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly)",
+      "legal_citation": "Конститутсия (Камбоҷа) (Модда 150 Нав)",
+      "legal_summary": "Камбоҷа — Комиссияи мустақил — Комиссияи мустақил, ки маркази он дар Пномпен ҷойгир аст. Асоси ҳуқуқӣ: Конститутсия (Камбоҷа) (Модда 150 Нав).",
+      "elections_conducted": "Равандҳои интихоботро барои Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "Конститутсия (Камбоҷа) (Модда 150 Нав) · Пномпен",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Камбоҷа муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "125 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1997",
+          "title": "01 · Асоси конститутсионӣ",
+          "detail": "Камбоҷа — Комиссияи мустақил (Пномпен)"
+        },
+        {
+          "year": "Charter",
+          "title": "Санади асосии ҳуқуқӣ",
+          "detail": "Конститутсия (Камбоҷа) (Модда 150 Нав)"
+        },
+        {
+          "year": "2023",
+          "title": "Интихоботҳои баргузоршаванда",
+          "detail": "2023-07-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2019-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "18",
+          "body": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Интихоботҳои баргузоршаванда",
+          "title": "List Proportional Representation",
+          "body": "Равандҳои интихоботро барои Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation) идора мекунад."
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Bicameral",
+          "body": "25 (24 Provinces & Phnom Penh Municipality)"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Камбоҷа — Комиссияи мустақил",
+          "body": "Пномпен (2019-12-01)"
+        }
+      ]
+    },
+    "KP": {
+      "name": "Куриёи Шимолӣ",
+      "capital": "Пхенян",
+      "emb_name": "Куриёи Шимолӣ — Ҳукуматӣ / Вазорат",
+      "emb_native": "조선민주주의인민공화국 중앙선거지도위원회",
+      "chamber_name": "Choe Go In Min Hoe Ui (Supreme People's Assembly)",
+      "legal_citation": "Конститутсияи сотсиалистӣ (Куриёи Шимолӣ)",
+      "legal_summary": "Куриёи Шимолӣ — Ҳукуматӣ / Вазорат — Ҳукуматӣ / Вазорат, ки маркази он дар Пхенян ҷойгир аст. Асоси ҳуқуқӣ: Конститутсияи сотсиалистӣ (Куриёи Шимолӣ).",
+      "elections_conducted": "Равандҳои интихоботро барои Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided)) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон 17 тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "Конститутсияи сотсиалистӣ (Куриёи Шимолӣ) · Пхенян",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Куриёи Шимолӣ муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "687 · East Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Санади асосии ҳуқуқӣ",
+          "detail": "Конститутсияи сотсиалистӣ (Куриёи Шимолӣ)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "17",
+          "body": "Феҳристи расмии шаҳрвандони синнашон 17 тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Интихоботҳои баргузоршаванда",
+          "title": "Single-Candidate Constituency (State-Guided)",
+          "body": "Равандҳои интихоботро барои Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided)) идора мекунад."
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Unicameral",
+          "body": "9 Provinces & 4 Special Cities"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Куриёи Шимолӣ — Ҳукуматӣ / Вазорат",
+          "body": "Пхенян (2005-01-01)"
+        }
+      ]
+    },
+    "KR": {
+      "name": "Ҷумҳурии Корея",
+      "capital": "Сеул",
+      "emb_name": "Ҷумҳурии Корея — Комиссияи мустақил",
+      "emb_native": "중앙선거관리위원회",
+      "chamber_name": "Kuk Hoe (National Assembly)",
+      "legal_citation": "Конститутсия Ҷумҳурӣ Korea, Моддаҳо 114–116",
+      "legal_summary": "Ҷумҳурии Корея — Комиссияи мустақил — Комиссияи мустақил, ки маркази он дар Сеул ҷойгир аст. Асоси ҳуқуқӣ: Конститутсия Ҷумҳурӣ Korea, Моддаҳо 114–116.",
+      "elections_conducted": "Равандҳои интихоботро барои Kuk Hoe (National Assembly) (Unicameral, Semi-Mixed-Member Proportional) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "Конститутсия Ҷумҳурӣ Korea, Моддаҳо 114–116 · Сеул",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Ҷумҳурии Корея муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "300 · East Asia",
+      "timeline": [
+        {
+          "year": "1963",
+          "title": "01 · Асоси конститутсионӣ",
+          "detail": "Ҷумҳурии Корея — Комиссияи мустақил (Сеул)"
+        },
+        {
+          "year": "Charter",
+          "title": "Санади асосии ҳуқуқӣ",
+          "detail": "Конститутсия Ҷумҳурӣ Korea, Моддаҳо 114–116"
+        },
+        {
+          "year": "2024",
+          "title": "Интихоботҳои баргузоршаванда",
+          "detail": "2024-04-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "18",
+          "body": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Интихоботҳои баргузоршаванда",
+          "title": "Semi-Mixed-Member Proportional",
+          "body": "Равандҳои интихоботро барои Kuk Hoe (National Assembly) (Unicameral, Semi-Mixed-Member Proportional) идора мекунад."
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Unicameral",
+          "body": "17 (9 Provinces, 6 Metropolitan Cities, 1 Special City & 1 Self-Governing City)"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Ҷумҳурии Корея — Комиссияи мустақил",
+          "body": "Сеул (2005-01-01)"
+        }
+      ]
+    },
+    "KW": {
+      "name": "Кувайт",
+      "capital": "Ал-Кувейт",
+      "emb_name": "Кувайт — Ҳукуматӣ / Вазорат",
+      "emb_native": "إدارة شؤون الانتخابات",
+      "chamber_name": "Majles Al-Ommah (National Assembly)",
+      "legal_citation": "1962 Конститутсия (Кувайт) (муваққатан боздошташуда (2024))",
+      "legal_summary": "Кувайт — Ҳукуматӣ / Вазорат — Ҳукуматӣ / Вазорат, ки маркази он дар Ал-Кувейт ҷойгир аст. Асоси ҳуқуқӣ: 1962 Конститутсия (Кувайт) (муваққатан боздошташуда (2024)).",
+      "elections_conducted": "Равандҳои интихоботро барои Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV)) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон 21 тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "1962 Конститутсия (Кувайт) (муваққатан боздошташуда (2024)) · Ал-Кувейт",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Кувайт муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "65 · West Asia",
+      "timeline": [
+        {
+          "year": "1962",
+          "title": "01 · Асоси конститутсионӣ",
+          "detail": "Кувайт — Ҳукуматӣ / Вазорат (Ал-Кувейт)"
+        },
+        {
+          "year": "Charter",
+          "title": "Санади асосии ҳуқуқӣ",
+          "detail": "1962 Конститутсия (Кувайт) (муваққатан боздошташуда (2024))"
+        },
+        {
+          "year": "2024",
+          "title": "Интихоботҳои баргузоршаванда",
+          "detail": "2024-04-04"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "21",
+          "body": "Феҳристи расмии шаҳрвандони синнашон 21 тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Интихоботҳои баргузоршаванда",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Равандҳои интихоботро барои Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV)) идора мекунад."
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Unicameral",
+          "body": "6 Governorates"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Кувайт — Ҳукуматӣ / Вазорат",
+          "body": "Ал-Кувейт (2024-02-01)"
+        }
+      ]
+    },
+    "KZ": {
+      "name": "Қазоқистон",
+      "capital": "Остона",
+      "emb_name": "Қазоқистон — Комиссияи мустақил",
+      "emb_native": "Қазақстан Республикасы Орталық сайлау комиссиясы",
+      "chamber_name": "Парлумони Қазоқистон",
+      "legal_citation": "2026 бознигаришуда Конститутсия (Қазоқистон)",
+      "legal_summary": "Қазоқистон — Комиссияи мустақил — Комиссияи мустақил, ки маркази он дар Остона ҷойгир аст. Асоси ҳуқуқӣ: 2026 бознигаришуда Конститутсия (Қазоқистон).",
+      "elections_conducted": "Равандҳои интихоботро барои Парлумони Қазоқистон (Unicameral, List Proportional Representation) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "2026 бознигаришуда Конститутсия (Қазоқистон) · Остона",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Қазоқистон муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "145 · Central Asia",
+      "timeline": [
+        {
+          "year": "1993",
+          "title": "Интихоботҳои баргузоршаванда",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "1995",
+          "title": "01 · Асоси конститутсионӣ",
+          "detail": "Қазоқистон — Комиссияи мустақил (Остона)"
+        },
+        {
+          "year": "2023",
+          "title": "Интихоботҳои баргузоршаванда",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2026-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "18",
+          "body": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Интихоботҳои баргузоршаванда",
+          "title": "List Proportional Representation",
+          "body": "Равандҳои интихоботро барои Парлумони Қазоқистон (Unicameral, List Proportional Representation) идора мекунад."
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Unicameral",
+          "body": "20 (17 Regions & 3 Cities: Astana, Almaty, Shymkent)"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Қазоқистон — Комиссияи мустақил",
+          "body": "Остона (2026-07-01)"
+        }
+      ]
+    },
+    "LA": {
+      "name": "Лаос",
+      "capital": "Вйентян",
+      "emb_name": "Лаос — Ҳукуматӣ / Вазорат",
+      "emb_native": "ຄະນະກຳມະການເລືອກຕັ້ງລະດັບຊາດ",
+      "chamber_name": "Sapha Heng Xat (National Assembly)",
+      "legal_citation": "Конститутсия (Лаос)",
+      "legal_summary": "Лаос — Ҳукуматӣ / Вазорат — Ҳукуматӣ / Вазорат, ки маркази он дар Вйентян ҷойгир аст. Асоси ҳуқуқӣ: Конститутсия (Лаос).",
+      "elections_conducted": "Равандҳои интихоботро барои Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "Конститутсия (Лаос) · Вйентян",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Лаос муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "175 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Санади асосии ҳуқуқӣ",
+          "detail": "Конститутсия (Лаос)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "18",
+          "body": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Интихоботҳои баргузоршаванда",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Равандҳои интихоботро барои Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) идора мекунад."
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Unicameral",
+          "body": "18 (17 Provinces & Vientiane Prefecture)"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Лаос — Ҳукуматӣ / Вазорат",
+          "body": "Вйентян (2026-02-22)"
+        }
+      ]
+    },
+    "LB": {
+      "name": "Лубнон",
+      "capital": "Байрут",
+      "emb_name": "Лубнон — Назорати омехта",
+      "emb_native": "هيئة الإشراف على الانتخابات",
+      "chamber_name": "Majlis Al-Nuwwab (National Assembly)",
+      "legal_citation": "Конститутсия (Лубнон)",
+      "legal_summary": "Лубнон — Назорати омехта — Назорати омехта, ки маркази он дар Байрут ҷойгир аст. Асоси ҳуқуқӣ: Конститутсия (Лубнон).",
+      "elections_conducted": "Равандҳои интихоботро барои Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон 21 тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "Конститутсия (Лубнон) · Байрут",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Лубнон муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "128 · West Asia",
+      "timeline": [
+        {
+          "year": "2017",
+          "title": "01 · Асоси конститутсионӣ",
+          "detail": "Лубнон — Назорати омехта (Байрут)"
+        },
+        {
+          "year": "Charter",
+          "title": "Санади асосии ҳуқуқӣ",
+          "detail": "Конститутсия (Лубнон)"
+        },
+        {
+          "year": "2022",
+          "title": "Интихоботҳои баргузоршаванда",
+          "detail": "2022-05-15"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "21",
+          "body": "Феҳристи расмии шаҳрвандони синнашон 21 тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Интихоботҳои баргузоршаванда",
+          "title": "List Proportional Representation",
+          "body": "Равандҳои интихоботро барои Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation) идора мекунад."
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Unicameral",
+          "body": "9 Governorates"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Лубнон — Назорати омехта",
+          "body": "Байрут (2020-01-01)"
+        }
+      ]
+    },
+    "LK": {
+      "name": "Шри-Ланка",
+      "capital": "Коломбо",
+      "emb_name": "Шри-Ланка — Комиссияи мустақил",
+      "emb_native": "මැතිවරණ කොමිෂන් සභාව",
+      "chamber_name": "Parliament",
+      "legal_citation": "Конститутсия (Шри-Ланка), Боб XIV A (19th & 21st Ислоҳот)",
+      "legal_summary": "Шри-Ланка — Комиссияи мустақил — Комиссияи мустақил, ки маркази он дар Коломбо ҷойгир аст. Асоси ҳуқуқӣ: Конститутсия (Шри-Ланка), Боб XIV A (19th & 21st Ислоҳот).",
+      "elections_conducted": "Равандҳои интихоботро барои Parliament (Unicameral, List Proportional Representation) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "Конститутсия (Шри-Ланка), Боб XIV A (19th & 21st Ислоҳот) · Коломбо",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Шри-Ланка муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "225 · South Asia",
+      "timeline": [
+        {
+          "year": "2015",
+          "title": "01 · Асоси конститутсионӣ",
+          "detail": "Шри-Ланка — Комиссияи мустақил (Коломбо)"
+        },
+        {
+          "year": "Charter",
+          "title": "Санади асосии ҳуқуқӣ",
+          "detail": "Конститутсия (Шри-Ланка), Боб XIV A (19th & 21st Ислоҳот)"
+        },
+        {
+          "year": "2024",
+          "title": "Интихоботҳои баргузоршаванда",
+          "detail": "2024-11-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "18",
+          "body": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Интихоботҳои баргузоршаванда",
+          "title": "List Proportional Representation",
+          "body": "Равандҳои интихоботро барои Parliament (Unicameral, List Proportional Representation) идора мекунад."
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Unicameral",
+          "body": "9 Provinces (25 Districts)"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Шри-Ланка — Комиссияи мустақил",
+          "body": "Коломбо (2005-01-01)"
+        }
+      ]
+    },
+    "MM": {
+      "name": "Мянма",
+      "capital": "Нейпйидо",
+      "emb_name": "Мянма — Ҳукуматӣ / Вазорат",
+      "emb_native": "ပြည်ထောင်စု ရွေးကောက်ပွဲ ကော်မရှင်",
+      "chamber_name": "Pyithu Hluttaw (House of Representatives)",
+      "legal_citation": "2008 Конститутсия (Моддаҳо 398–403)",
+      "legal_summary": "Мянма — Ҳукуматӣ / Вазорат — Ҳукуматӣ / Вазорат, ки маркази он дар Нейпйидо ҷойгир аст. Асоси ҳуқуқӣ: 2008 Конститутсия (Моддаҳо 398–403).",
+      "elections_conducted": "Равандҳои интихоботро барои Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "2008 Конститутсия (Моддаҳо 398–403) · Нейпйидо",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Мянма муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "440 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2010",
+          "title": "01 · Асоси конститутсионӣ",
+          "detail": "Мянма — Ҳукуматӣ / Вазорат (Нейпйидо)"
+        },
+        {
+          "year": "Charter",
+          "title": "Санади асосии ҳуқуқӣ",
+          "detail": "2008 Конститутсия (Моддаҳо 398–403)"
+        },
+        {
+          "year": "2020",
+          "title": "Интихоботҳои баргузоршаванда",
+          "detail": "2020-11-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2022-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "18",
+          "body": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Интихоботҳои баргузоршаванда",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Равандҳои интихоботро барои Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) идора мекунад."
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Bicameral",
+          "body": "15 (7 Regions, 7 States & Naypyidaw Union Territory)"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Мянма — Ҳукуматӣ / Вазорат",
+          "body": "Нейпйидо (2022-03-01)"
+        }
+      ]
+    },
+    "MN": {
+      "name": "Муғулистон",
+      "capital": "Улан-Батор",
+      "emb_name": "Муғулистон — Комиссияи мустақил",
+      "emb_native": "Монгол Улсын Сонгуулийн Ерөнхий Хороо",
+      "chamber_name": "Ulsiin Ih Hural (State Great Hural)",
+      "legal_citation": "Конститутсия (Муғулистон) (1992)",
+      "legal_summary": "Муғулистон — Комиссияи мустақил — Комиссияи мустақил, ки маркази он дар Улан-Батор ҷойгир аст. Асоси ҳуқуқӣ: Конститутсия (Муғулистон) (1992).",
+      "elections_conducted": "Равандҳои интихоботро барои Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "Конститутсия (Муғулистон) (1992) · Улан-Батор",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Муғулистон муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "126 · East Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Асоси конститутсионӣ",
+          "detail": "Муғулистон — Комиссияи мустақил (Улан-Батор)"
+        },
+        {
+          "year": "Charter",
+          "title": "Санади асосии ҳуқуқӣ",
+          "detail": "Конститутсия (Муғулистон) (1992)"
+        },
+        {
+          "year": "2024",
+          "title": "Интихоботҳои баргузоршаванда",
+          "detail": "2024-06-28"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2024-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "18",
+          "body": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Интихоботҳои баргузоршаванда",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Равандҳои интихоботро барои Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot) идора мекунад."
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Unicameral",
+          "body": "22 (21 Aimags & Ulaanbaatar Capital City)"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Муғулистон — Комиссияи мустақил",
+          "body": "Улан-Батор (2024-06-01)"
+        }
+      ]
+    },
+    "MV": {
+      "name": "Малдив",
+      "capital": "Мале",
+      "emb_name": "Малдив — Комиссияи мустақил",
+      "emb_native": "އިލެކްޝަންސް ކޮމިޝަން",
+      "chamber_name": "Majlis (People's Majlis)",
+      "legal_citation": "Конститутсия (Ҷумҳурӣ Малдив) (2008), Моддаҳо 167–178",
+      "legal_summary": "Малдив — Комиссияи мустақил — Комиссияи мустақил, ки маркази он дар Мале ҷойгир аст. Асоси ҳуқуқӣ: Конститутсия (Ҷумҳурӣ Малдив) (2008), Моддаҳо 167–178.",
+      "elections_conducted": "Равандҳои интихоботро барои Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "Конститутсия (Ҷумҳурӣ Малдив) (2008), Моддаҳо 167–178 · Мале",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Малдив муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "93 · South Asia",
+      "timeline": [
+        {
+          "year": "2008",
+          "title": "01 · Асоси конститутсионӣ",
+          "detail": "Малдив — Комиссияи мустақил (Мале)"
+        },
+        {
+          "year": "Charter",
+          "title": "Санади асосии ҳуқуқӣ",
+          "detail": "Конститутсия (Ҷумҳурӣ Малдив) (2008), Моддаҳо 167–178"
+        },
+        {
+          "year": "2024",
+          "title": "Интихоботҳои баргузоршаванда",
+          "detail": "2024-04-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "18",
+          "body": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Интихоботҳои баргузоршаванда",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Равандҳои интихоботро барои Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)) идора мекунад."
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Unicameral",
+          "body": "20 Atolls & 5 Cities"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Малдив — Комиссияи мустақил",
+          "body": "Мале (2024-04-01)"
+        }
+      ]
+    },
+    "MY": {
+      "name": "Малайзия",
+      "capital": "Куала-Лумпур",
+      "emb_name": "Малайзия — Комиссияи мустақил",
+      "emb_native": "Suruhanjaya Pilihan Raya Malaysia",
+      "chamber_name": "Dewan Rakyat (House of Representatives)",
+      "legal_citation": "Конститутсияи федералӣ (Малайзия), Моддаҳо 113–120",
+      "legal_summary": "Малайзия — Комиссияи мустақил — Комиссияи мустақил, ки маркази он дар Куала-Лумпур ҷойгир аст. Асоси ҳуқуқӣ: Конститутсияи федералӣ (Малайзия), Моддаҳо 113–120.",
+      "elections_conducted": "Равандҳои интихоботро барои Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "Конститутсияи федералӣ (Малайзия), Моддаҳо 113–120 · Куала-Лумпур",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Малайзия муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "223 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1957",
+          "title": "01 · Асоси конститутсионӣ",
+          "detail": "Малайзия — Комиссияи мустақил (Куала-Лумпур)"
+        },
+        {
+          "year": "Charter",
+          "title": "Санади асосии ҳуқуқӣ",
+          "detail": "Конститутсияи федералӣ (Малайзия), Моддаҳо 113–120"
+        },
+        {
+          "year": "2022",
+          "title": "Интихоботҳои баргузоршаванда",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2022-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "18",
+          "body": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Интихоботҳои баргузоршаванда",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Равандҳои интихоботро барои Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) идора мекунад."
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Bicameral",
+          "body": "16 (13 States & 3 Federal Territories)"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Малайзия — Комиссияи мустақил",
+          "body": "Куала-Лумпур (2022-12-01)"
+        }
+      ]
+    },
+    "NP": {
+      "name": "Непал",
+      "capital": "Катманду",
+      "emb_name": "Непал — Комиссияи мустақил",
+      "emb_native": "निर्वाचन आयोग, नेपाल",
+      "chamber_name": "Pratinidhi Sabha (House of Representatives)",
+      "legal_citation": "Конститутсия (Непал) (2015), Қисм 24 (Моддаҳо 245–247)",
+      "legal_summary": "Непал — Комиссияи мустақил — Комиссияи мустақил, ки маркази он дар Катманду ҷойгир аст. Асоси ҳуқуқӣ: Конститутсия (Непал) (2015), Қисм 24 (Моддаҳо 245–247).",
+      "elections_conducted": "Равандҳои интихоботро барои Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "Конститутсия (Непал) (2015), Қисм 24 (Моддаҳо 245–247) · Катманду",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Непал муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "275 · South Asia",
+      "timeline": [
+        {
+          "year": "1951",
+          "title": "01 · Асоси конститутсионӣ",
+          "detail": "Непал — Комиссияи мустақил (Катманду)"
+        },
+        {
+          "year": "Charter",
+          "title": "Санади асосии ҳуқуқӣ",
+          "detail": "Конститутсия (Непал) (2015), Қисм 24 (Моддаҳо 245–247)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "18",
+          "body": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Интихоботҳои баргузоршаванда",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Равандҳои интихоботро барои Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) идора мекунад."
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Bicameral",
+          "body": "7 Provinces (77 Districts)"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Непал — Комиссияи мустақил",
+          "body": "Катманду (2026-01-25)"
+        }
+      ]
+    },
+    "OM": {
+      "name": "Умон",
+      "capital": "Масқат",
+      "emb_name": "Умон — Ҳукуматӣ / Вазорат",
+      "emb_native": "اللجنة الرئيسية للانتخابات",
+      "chamber_name": "Majles A'Shura (Shura Council)",
+      "legal_citation": "Низомномаи асосӣ (Давлат) (2021 Фармони шоҳона)",
+      "legal_summary": "Умон — Ҳукуматӣ / Вазорат — Ҳукуматӣ / Вазорат, ки маркази он дар Масқат ҷойгир аст. Асоси ҳуқуқӣ: Низомномаи асосӣ (Давлат) (2021 Фармони шоҳона).",
+      "elections_conducted": "Равандҳои интихоботро барои Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон 21 тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "Низомномаи асосӣ (Давлат) (2021 Фармони шоҳона) · Масқат",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Умон муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "90 · West Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · Асоси конститутсионӣ",
+          "detail": "Умон — Ҳукуматӣ / Вазорат (Масқат)"
+        },
+        {
+          "year": "Charter",
+          "title": "Санади асосии ҳуқуқӣ",
+          "detail": "Низомномаи асосӣ (Давлат) (2021 Фармони шоҳона)"
+        },
+        {
+          "year": "2023",
+          "title": "Интихоботҳои баргузоршаванда",
+          "detail": "2023-10-29"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2023-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "21",
+          "body": "Феҳристи расмии шаҳрвандони синнашон 21 тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Интихоботҳои баргузоршаванда",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Равандҳои интихоботро барои Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)) идора мекунад."
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Bicameral",
+          "body": "11 Governorates"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Умон — Ҳукуматӣ / Вазорат",
+          "body": "Масқат (2023-11-01)"
+        }
+      ]
+    },
+    "PH": {
+      "name": "Филиппин",
+      "capital": "Манила",
+      "emb_name": "Филиппин — Комиссияи мустақил",
+      "emb_native": "Komisyon sa Halalan",
+      "chamber_name": "Kapulungan Ng Mga Kinatawan (House of Representatives)",
+      "legal_citation": "1987 Конститутсия Филиппин, Модда IX-C",
+      "legal_summary": "Филиппин — Комиссияи мустақил — Комиссияи мустақил, ки маркази он дар Манила ҷойгир аст. Асоси ҳуқуқӣ: 1987 Конститутсия Филиппин, Модда IX-C.",
+      "elections_conducted": "Равандҳои интихоботро барои Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "1987 Конститутсия Филиппин, Модда IX-C · Манила",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Филиппин муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "317 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1940",
+          "title": "01 · Асоси конститутсионӣ",
+          "detail": "Филиппин — Комиссияи мустақил (Манила)"
+        },
+        {
+          "year": "Charter",
+          "title": "Санади асосии ҳуқуқӣ",
+          "detail": "1987 Конститутсия Филиппин, Модда IX-C"
+        },
+        {
+          "year": "2025",
+          "title": "Интихоботҳои баргузоршаванда",
+          "detail": "2025-05-12"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2025-05-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "18",
+          "body": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Интихоботҳои баргузоршаванда",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Равандҳои интихоботро барои Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) идора мекунад."
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Bicameral",
+          "body": "18 Regions (82 Provinces)"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Филиппин — Комиссияи мустақил",
+          "body": "Манила (2025-05-12)"
+        }
+      ]
+    },
+    "PK": {
+      "name": "Покистон",
+      "capital": "Исломобод",
+      "emb_name": "Покистон — Комиссияи мустақил",
+      "emb_native": "الیکشن کمیشن آف پاکستان",
+      "chamber_name": "National Assembly",
+      "legal_citation": "Конститутсия (Покистон), Қисм VIII (Моддаҳо 213–226)",
+      "legal_summary": "Покистон — Комиссияи мустақил — Комиссияи мустақил, ки маркази он дар Исломобод ҷойгир аст. Асоси ҳуқуқӣ: Конститутсия (Покистон), Қисм VIII (Моддаҳо 213–226).",
+      "elections_conducted": "Равандҳои интихоботро барои National Assembly (Bicameral, First-Past-the-Post (FPTP)) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "Конститутсия (Покистон), Қисм VIII (Моддаҳо 213–226) · Исломобод",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Покистон муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "266 · South Asia",
+      "timeline": [
+        {
+          "year": "1956",
+          "title": "01 · Асоси конститутсионӣ",
+          "detail": "Покистон — Комиссияи мустақил (Исломобод)"
+        },
+        {
+          "year": "Charter",
+          "title": "Санади асосии ҳуқуқӣ",
+          "detail": "Конститутсия (Покистон), Қисм VIII (Моддаҳо 213–226)"
+        },
+        {
+          "year": "2024",
+          "title": "Интихоботҳои баргузоршаванда",
+          "detail": "2024-02-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "18",
+          "body": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Интихоботҳои баргузоршаванда",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Равандҳои интихоботро барои National Assembly (Bicameral, First-Past-the-Post (FPTP)) идора мекунад."
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Bicameral",
+          "body": "4 Provinces & 1 Federal Territory (ICT)"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Покистон — Комиссияи мустақил",
+          "body": "Исломобод (2024-04-01)"
+        }
+      ]
+    },
+    "PS": {
+      "name": "Давлати Фаластин",
+      "capital": "Рамаллоҳ",
+      "emb_name": "Давлати Фаластин — Комиссияи мустақил",
+      "emb_native": "لجنة الانتخابات المركزية الفلسطينية",
+      "chamber_name": "Давлати Фаластин",
+      "legal_citation": "Қонуни асосии Фаластин",
+      "legal_summary": "Давлати Фаластин — Комиссияи мустақил — Комиссияи мустақил, ки маркази он дар Рамаллоҳ ҷойгир аст. Асоси ҳуқуқӣ: Қонуни асосии Фаластин.",
+      "elections_conducted": "Равандҳои интихоботро барои Давлати Фаластин (not_applicable, Not applicable) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон — тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "Қонуни асосии Фаластин · Рамаллоҳ",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Давлати Фаластин муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "0 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · Асоси конститутсионӣ",
+          "detail": "Давлати Фаластин — Комиссияи мустақил (Рамаллоҳ)"
+        },
+        {
+          "year": "Charter",
+          "title": "Санади асосии ҳуқуқӣ",
+          "detail": "Қонуни асосии Фаластин"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2026-12-27)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "—",
+          "body": "Феҳристи расмии шаҳрвандони синнашон — тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Интихоботҳои баргузоршаванда",
+          "title": "Not applicable",
+          "body": "Равандҳои интихоботро барои Давлати Фаластин (not_applicable, Not applicable) идора мекунад."
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "not_applicable",
+          "body": "16 Governorates (11 West Bank, 5 Gaza Strip)"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Давлати Фаластин — Комиссияи мустақил",
+          "body": "Рамаллоҳ (2026-12-27)"
+        }
+      ]
+    },
+    "QA": {
+      "name": "Қатар",
+      "capital": "Давҳа",
+      "emb_name": "Қатар — Машваратӣ / Маҳаллӣ",
+      "emb_native": "اللجنة الإشرافية على انتخابات مجلس الشورى",
+      "chamber_name": "Majlis Al-Shura (Shura Council)",
+      "legal_citation": "Конститутсия (Қатар) (тағйирдодашуда · 2024 раъйпурсӣ)",
+      "legal_summary": "Қатар — Машваратӣ / Маҳаллӣ — Машваратӣ / Маҳаллӣ, ки маркази он дар Давҳа ҷойгир аст. Асоси ҳуқуқӣ: Конститутсия (Қатар) (тағйирдодашуда · 2024 раъйпурсӣ).",
+      "elections_conducted": "Равандҳои интихоботро барои Majlis Al-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "Конститутсия (Қатар) (тағйирдодашуда · 2024 раъйпурсӣ) · Давҳа",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Қатар муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "Машваратӣ / Маҳаллӣ",
+      "timeline": [
+        {
+          "year": "2021",
+          "title": "01 · Асоси конститутсионӣ",
+          "detail": "Қатар — Машваратӣ / Маҳаллӣ (Давҳа)"
+        },
+        {
+          "year": "Charter",
+          "title": "Санади асосии ҳуқуқӣ",
+          "detail": "Конститутсия (Қатар) (тағйирдодашуда · 2024 раъйпурсӣ)"
+        },
+        {
+          "year": "2025",
+          "title": "Интихоботҳои баргузоршаванда",
+          "detail": "2025-10-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2025-11-13)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "Машваратӣ / Маҳаллӣ",
+          "body": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Роҳбарӣ ва таъин",
+          "title": "Конститутсия (Қатар) (тағйирдодашуда · 2024 раъйпурсӣ)",
+          "body": "Давҳа"
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Unicameral",
+          "body": "8 Municipalities"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Қатар — Машваратӣ / Маҳаллӣ",
+          "body": "Давҳа (2025-11-13)"
+        }
+      ]
+    },
+    "SA": {
+      "name": "Арабистони Саудӣ",
+      "capital": "Риёз",
+      "emb_name": "Арабистони Саудӣ — Машваратӣ / Маҳаллӣ",
+      "emb_native": "اللجنة العامة للانتخابات البلدية",
+      "chamber_name": "Majlis Ash-Shura (Shura Council)",
+      "legal_citation": "Қонуни асосӣ (Идоракунӣ) (1992)",
+      "legal_summary": "Арабистони Саудӣ — Машваратӣ / Маҳаллӣ — Машваратӣ / Маҳаллӣ, ки маркази он дар Риёз ҷойгир аст. Асоси ҳуқуқӣ: Қонуни асосӣ (Идоракунӣ) (1992).",
+      "elections_conducted": "Равандҳои интихоботро барои Majlis Ash-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон N/A тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "Қонуни асосӣ (Идоракунӣ) (1992) · Риёз",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Арабистони Саудӣ муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "Машваратӣ / Маҳаллӣ",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "Интихоботҳои баргузоршаванда",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2005",
+          "title": "Интихоботҳои баргузоршаванда",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2015",
+          "title": "Интихоботҳои баргузоршаванда",
+          "detail": "2024-09-02"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "Машваратӣ / Маҳаллӣ",
+          "body": "Феҳристи расмии шаҳрвандони синнашон N/A тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Роҳбарӣ ва таъин",
+          "title": "Қонуни асосӣ (Идоракунӣ) (1992)",
+          "body": "Риёз"
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Unicameral",
+          "body": "13 Administrative Regions"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Арабистони Саудӣ — Машваратӣ / Маҳаллӣ",
+          "body": "Риёз (2020-10-01)"
+        }
+      ]
+    },
+    "SG": {
+      "name": "Сингапур",
+      "capital": "Сингапур",
+      "emb_name": "Сингапур — Ҳукуматӣ / Вазорат",
+      "emb_native": "Jabatan Pilihan Raya Singapura",
+      "chamber_name": "Parliament",
+      "legal_citation": "Конститутсия (Сингапур), Қисм VI",
+      "legal_summary": "Сингапур — Ҳукуматӣ / Вазорат — Ҳукуматӣ / Вазорат, ки маркази он дар Сингапур ҷойгир аст. Асоси ҳуқуқӣ: Конститутсия (Сингапур), Қисм VI.",
+      "elections_conducted": "Равандҳои интихоботро барои Parliament (Unicameral, Multi-Member GRC & SMC (FPTP)) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон 21 тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "Конститутсия (Сингапур), Қисм VI · Сингапур",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Сингапур муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "108 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · Асоси конститутсионӣ",
+          "detail": "Сингапур — Ҳукуматӣ / Вазорат (Сингапур)"
+        },
+        {
+          "year": "Charter",
+          "title": "Санади асосии ҳуқуқӣ",
+          "detail": "Конститутсия (Сингапур), Қисм VI"
+        },
+        {
+          "year": "2025",
+          "title": "Интихоботҳои баргузоршаванда",
+          "detail": "2025-05-03"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2025-05-03)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "21",
+          "body": "Феҳристи расмии шаҳрвандони синнашон 21 тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Интихоботҳои баргузоршаванда",
+          "title": "Multi-Member GRC & SMC (FPTP)",
+          "body": "Равандҳои интихоботро барои Parliament (Unicameral, Multi-Member GRC & SMC (FPTP)) идора мекунад."
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Unicameral",
+          "body": "City-State (5 CDC Districts; dynamic SMCs & GRCs)"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Сингапур — Ҳукуматӣ / Вазорат",
+          "body": "Сингапур (2025-05-03)"
+        }
+      ]
+    },
+    "SY": {
+      "name": "Сурия",
+      "capital": "Димишқ",
+      "emb_name": "Сурия — Машваратӣ / Маҳаллӣ",
+      "emb_native": "اللجنة القضائية العليا للانتخابات",
+      "chamber_name": "Majlis ash-Sha'ab (People's Assembly)",
+      "legal_citation": "2025 Эъломияи гузариши конститутсионӣ (2024)",
+      "legal_summary": "Сурия — Машваратӣ / Маҳаллӣ — Машваратӣ / Маҳаллӣ, ки маркази он дар Димишқ ҷойгир аст. Асоси ҳуқуқӣ: 2025 Эъломияи гузариши конститутсионӣ (2024).",
+      "elections_conducted": "Равандҳои интихоботро барои Majlis ash-Sha'ab (People's Assembly) (Unicameral, Transitional (2025 Constitutional Declaration)) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "2025 Эъломияи гузариши конститутсионӣ (2024) · Димишқ",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Сурия муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "Машваратӣ / Маҳаллӣ",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "Интихоботҳои баргузоршаванда",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2024",
+          "title": "Интихоботҳои баргузоршаванда",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2025",
+          "title": "Интихоботҳои баргузоршаванда",
+          "detail": "2025-10-05"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "Машваратӣ / Маҳаллӣ",
+          "body": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Роҳбарӣ ва таъин",
+          "title": "2025 Эъломияи гузариши конститутсионӣ (2024)",
+          "body": "Димишқ"
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Unicameral",
+          "body": "14 Governorates"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Сурия — Машваратӣ / Маҳаллӣ",
+          "body": "Димишқ (2025-12-18)"
+        }
+      ]
+    },
+    "TH": {
+      "name": "Таиланд",
+      "capital": "Бангкок",
+      "emb_name": "Таиланд — Комиссияи мустақил",
+      "emb_native": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "chamber_name": "Saphaphuthan Ratsadon (House of Representatives)",
+      "legal_citation": "2017 Конститутсия (Таиланд), Боб XII (Бахшҳо 222–227)",
+      "legal_summary": "Таиланд — Комиссияи мустақил — Комиссияи мустақил, ки маркази он дар Бангкок ҷойгир аст. Асоси ҳуқуқӣ: 2017 Конститутсия (Таиланд), Боб XII (Бахшҳо 222–227).",
+      "elections_conducted": "Равандҳои интихоботро барои Saphaphuthan Ratsadon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "2017 Конститутсия (Таиланд), Боб XII (Бахшҳо 222–227) · Бангкок",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Таиланд муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · Асоси конститутсионӣ",
+          "detail": "Таиланд — Комиссияи мустақил (Бангкок)"
+        },
+        {
+          "year": "Charter",
+          "title": "Санади асосии ҳуқуқӣ",
+          "detail": "2017 Конститутсия (Таиланд), Боб XII (Бахшҳо 222–227)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "18",
+          "body": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Интихоботҳои баргузоршаванда",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Равандҳои интихоботро барои Saphaphuthan Ratsadon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) идора мекунад."
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Bicameral",
+          "body": "77 (76 Provinces & Bangkok Special Administrative Area)"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Таиланд — Комиссияи мустақил",
+          "body": "Бангкок (2024-07-26)"
+        }
+      ]
+    },
+    "TJ": {
+      "name": "Тоҷикистон",
+      "capital": "Душанбе",
+      "emb_name": "Комиссияи марказии интихобот ва раъйпурсии Тоҷикистон",
+      "emb_native": "Комиссияи марказии интихобот ва раъйпурсӣ",
+      "chamber_name": "Маҷлиси намояндагони Маҷлиси Олии Ҷумҳурии Тоҷикистон",
+      "legal_citation": "Конститутсия (Тоҷикистон)",
+      "legal_summary": "Комиссияи марказии интихобот ва раъйпурсии Тоҷикистон — Ҳукуматӣ / Вазорат, ки маркази он дар Душанбе ҷойгир аст. Асоси ҳуқуқӣ: Конститутсия (Тоҷикистон).",
+      "elections_conducted": "Равандҳои интихоботро барои Маҷлиси намояндагони Маҷлиси Олии Ҷумҳурии Тоҷикистон (Bicameral, Parallel Mixed (FPTP + List PR)) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "Конститутсия (Тоҷикистон) · Душанбе",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Тоҷикистон муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "63 · Central Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · Асоси конститутсионӣ",
+          "detail": "Комиссияи марказии интихобот ва раъйпурсии Тоҷикистон (Душанбе)"
+        },
+        {
+          "year": "Charter",
+          "title": "Санади асосии ҳуқуқӣ",
+          "detail": "Конститутсия (Тоҷикистон)"
+        },
+        {
+          "year": "2025",
+          "title": "Интихоботҳои баргузоршаванда",
+          "detail": "2025-03-02"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2021-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "18",
+          "body": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Интихоботҳои баргузоршаванда",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Равандҳои интихоботро барои Маҷлиси намояндагони Маҷлиси Олии Ҷумҳурии Тоҷикистон (Bicameral, Parallel Mixed (FPTP + List PR)) идора мекунад."
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Bicameral",
+          "body": "5 (2 Regions, GBAO Autonomous Region, Districts of Republican Subordination & Dushanbe)"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Комиссияи марказии интихобот ва раъйпурсии Тоҷикистон",
+          "body": "Душанбе (2021-12-01)"
+        }
+      ]
+    },
+    "TL": {
+      "name": "Тимори Шарқӣ",
+      "capital": "Дили",
+      "emb_name": "Тимори Шарқӣ — Комиссияи мустақил",
+      "emb_native": "Comissão Nacional de Eleições",
+      "chamber_name": "National Parliament",
+      "legal_citation": "Конститутсия (Тимори Шарқӣ), Бахш 65",
+      "legal_summary": "Тимори Шарқӣ — Комиссияи мустақил — Комиссияи мустақил, ки маркази он дар Дили ҷойгир аст. Асоси ҳуқуқӣ: Конститутсия (Тимори Шарқӣ), Бахш 65.",
+      "elections_conducted": "Равандҳои интихоботро барои National Parliament (Unicameral, List Proportional Representation) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон 17 тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "Конститутсия (Тимори Шарқӣ), Бахш 65 · Дили",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Тимори Шарқӣ муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "65 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Асоси конститутсионӣ",
+          "detail": "Тимори Шарқӣ — Комиссияи мустақил (Дили)"
+        },
+        {
+          "year": "Charter",
+          "title": "Санади асосии ҳуқуқӣ",
+          "detail": "Конститутсия (Тимори Шарқӣ), Бахш 65"
+        },
+        {
+          "year": "2023",
+          "title": "Интихоботҳои баргузоршаванда",
+          "detail": "2023-05-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2007-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "17",
+          "body": "Феҳристи расмии шаҳрвандони синнашон 17 тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Интихоботҳои баргузоршаванда",
+          "title": "List Proportional Representation",
+          "body": "Равандҳои интихоботро барои National Parliament (Unicameral, List Proportional Representation) идора мекунад."
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Unicameral",
+          "body": "14 (13 Municipalities & Oecusse Special Region)"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Тимори Шарқӣ — Комиссияи мустақил",
+          "body": "Дили (2007-06-01)"
+        }
+      ]
+    },
+    "TM": {
+      "name": "Туркманистон",
+      "capital": "Ишқобод",
+      "emb_name": "Туркманистон — Ҳукуматӣ / Вазорат",
+      "emb_native": "Türkmenistanda saýlawlary we sala salşyklary geçirmek boýunça merkezi topar",
+      "chamber_name": "Mejlis (Assembly)",
+      "legal_citation": "Конститутсия (Туркманистон)",
+      "legal_summary": "Туркманистон — Ҳукуматӣ / Вазорат — Ҳукуматӣ / Вазорат, ки маркази он дар Ишқобод ҷойгир аст. Асоси ҳуқуқӣ: Конститутсия (Туркманистон).",
+      "elections_conducted": "Равандҳои интихоботро барои Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP)) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "Конститутсия (Туркманистон) · Ишқобод",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Туркманистон муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "125 · Central Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Асоси конститутсионӣ",
+          "detail": "Туркманистон — Ҳукуматӣ / Вазорат (Ишқобод)"
+        },
+        {
+          "year": "Charter",
+          "title": "Санади асосии ҳуқуқӣ",
+          "detail": "Конститутсия (Туркманистон)"
+        },
+        {
+          "year": "2023",
+          "title": "Интихоботҳои баргузоршаванда",
+          "detail": "2023-03-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "18",
+          "body": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Интихоботҳои баргузоршаванда",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Равандҳои интихоботро барои Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP)) идора мекунад."
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Unicameral",
+          "body": "6 (5 Welayats & Ashgabat Capital City)"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Туркманистон — Ҳукуматӣ / Вазорат",
+          "body": "Ишқобод (2005-01-01)"
+        }
+      ]
+    },
+    "TR": {
+      "name": "Туркия",
+      "capital": "Анкара",
+      "emb_name": "Туркия — Комиссияи мустақил",
+      "emb_native": "Yüksek Seçim Kurulu",
+      "chamber_name": "Маҷлиси миллии бузурги Туркия",
+      "legal_citation": "Конститутсия (Ҷумҳурӣ Туркия) (1982), Модда 79",
+      "legal_summary": "Туркия — Комиссияи мустақил — Комиссияи мустақил, ки маркази он дар Анкара ҷойгир аст. Асоси ҳуқуқӣ: Конститутсия (Ҷумҳурӣ Туркия) (1982), Модда 79.",
+      "elections_conducted": "Равандҳои интихоботро барои Маҷлиси миллии бузурги Туркия (Unicameral, List Proportional Representation) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "Конститутсия (Ҷумҳурӣ Туркия) (1982), Модда 79 · Анкара",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Туркия муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "600 · West Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · Асоси конститутсионӣ",
+          "detail": "Туркия — Комиссияи мустақил (Анкара)"
+        },
+        {
+          "year": "Charter",
+          "title": "Санади асосии ҳуқуқӣ",
+          "detail": "Конститутсия (Ҷумҳурӣ Туркия) (1982), Модда 79"
+        },
+        {
+          "year": "2023",
+          "title": "Интихоботҳои баргузоршаванда",
+          "detail": "2023-05-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2018-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "18",
+          "body": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Интихоботҳои баргузоршаванда",
+          "title": "List Proportional Representation",
+          "body": "Равандҳои интихоботро барои Маҷлиси миллии бузурги Туркия (Unicameral, List Proportional Representation) идора мекунад."
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Unicameral",
+          "body": "81 Provinces"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Туркия — Комиссияи мустақил",
+          "body": "Анкара (2018-06-01)"
+        }
+      ]
+    },
+    "UZ": {
+      "name": "Ӯзбекистон",
+      "capital": "Тошканд",
+      "emb_name": "Ӯзбекистон — Комиссияи мустақил",
+      "emb_native": "Oʻzbekiston Respublikasi Markaziy saylov komissiyasi",
+      "chamber_name": "Маҷлиси Олии Ҷумҳурии Ӯзбекистон",
+      "legal_citation": "Конститутсия (Ӯзбекистон) (2023 бознигаришуда)",
+      "legal_summary": "Ӯзбекистон — Комиссияи мустақил — Комиссияи мустақил, ки маркази он дар Тошканд ҷойгир аст. Асоси ҳуқуқӣ: Конститутсия (Ӯзбекистон) (2023 бознигаришуда).",
+      "elections_conducted": "Равандҳои интихоботро барои Маҷлиси Олии Ҷумҳурии Ӯзбекистон (Bicameral, Parallel / Mixed Dual-Ballot) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "Конститутсия (Ӯзбекистон) (2023 бознигаришуда) · Тошканд",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Ӯзбекистон муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "150 · Central Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · Асоси конститутсионӣ",
+          "detail": "Ӯзбекистон — Комиссияи мустақил (Тошканд)"
+        },
+        {
+          "year": "Charter",
+          "title": "Санади асосии ҳуқуқӣ",
+          "detail": "Конститутсия (Ӯзбекистон) (2023 бознигаришуда)"
+        },
+        {
+          "year": "2024",
+          "title": "Интихоботҳои баргузоршаванда",
+          "detail": "2024-10-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2024-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "18",
+          "body": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Интихоботҳои баргузоршаванда",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Равандҳои интихоботро барои Маҷлиси Олии Ҷумҳурии Ӯзбекистон (Bicameral, Parallel / Mixed Dual-Ballot) идора мекунад."
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Bicameral",
+          "body": "14 (12 Regions, Karakalpakstan Autonomous Republic & Tashkent City)"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Ӯзбекистон — Комиссияи мустақил",
+          "body": "Тошканд (2024-11-01)"
+        }
+      ]
+    },
+    "VN": {
+      "name": "Ветнам",
+      "capital": "Ханой",
+      "emb_name": "Ветнам — Ҳукуматӣ / Вазорат",
+      "emb_native": "Hội đồng Bầu cử Quốc gia",
+      "chamber_name": "Quoc-Hoi (National Assembly)",
+      "legal_citation": "2013 Конститутсия (Ветнам), Модда 117",
+      "legal_summary": "Ветнам — Ҳукуматӣ / Вазорат — Ҳукуматӣ / Вазорат, ки маркази он дар Ханой ҷойгир аст. Асоси ҳуқуқӣ: 2013 Конститутсия (Ветнам), Модда 117.",
+      "elections_conducted": "Равандҳои интихоботро барои Quoc-Hoi (National Assembly) (Unicameral, Two-Round Majority) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "2013 Конститутсия (Ветнам), Модда 117 · Ханой",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Ветнам муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1946",
+          "title": "Интихоботҳои баргузоршаванда",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2013",
+          "title": "Интихоботҳои баргузоршаванда",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2025",
+          "title": "Интихоботҳои баргузоршаванда",
+          "detail": "2026-03-15"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "18",
+          "body": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Интихоботҳои баргузоршаванда",
+          "title": "Two-Round Majority",
+          "body": "Равандҳои интихоботро барои Quoc-Hoi (National Assembly) (Unicameral, Two-Round Majority) идора мекунад."
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Unicameral",
+          "body": "34 (28 Provinces & 6 Centrally Governed Cities)"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Ветнам — Ҳукуматӣ / Вазорат",
+          "body": "Ханой (2021-03-01)"
+        }
+      ]
+    },
+    "YE": {
+      "name": "Яман",
+      "capital": "Санъо",
+      "emb_name": "Яман — Комиссияи мустақил",
+      "emb_native": "اللجنة العليا للانتخابات والاستفتاء",
+      "chamber_name": "Majlis Annowab (House of Representatives)",
+      "legal_citation": "Конститутсия (Яман) (1991, тағйирдодашуда 2001)",
+      "legal_summary": "Яман — Комиссияи мустақил — Комиссияи мустақил, ки маркази он дар Санъо ҷойгир аст. Асоси ҳуқуқӣ: Конститутсия (Яман) (1991, тағйирдодашуда 2001).",
+      "elections_conducted": "Равандҳои интихоботро барои Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) идора мекунад.",
+      "voter_registry_model": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот.",
+      "leadership_and_tenure": "Конститутсия (Яман) (1991, тағйирдодашуда 2001) · Санъо",
+      "dispute_adjudication": "Шикоятҳои интихоботӣ дар судҳои тибқи конститутсияи Яман муайяншуда баррасӣ мешаванд.",
+      "chamber_sub": "301 · West Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Асоси конститутсионӣ",
+          "detail": "Яман — Комиссияи мустақил (Санъо)"
+        },
+        {
+          "year": "Charter",
+          "title": "Санади асосии ҳуқуқӣ",
+          "detail": "Конститутсия (Яман) (1991, тағйирдодашуда 2001)"
+        },
+        {
+          "year": "2003",
+          "title": "Интихоботҳои баргузоршаванда",
+          "detail": "2003-04-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Марҳилаҳои таърихӣ",
+          "detail": "IPU Parline / Wikidata (2019-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Низоми сабти интихобкунандагон",
+          "title": "18",
+          "body": "Феҳристи расмии шаҳрвандони синнашон 18 тибқи қонуни миллии интихобот."
+        },
+        {
+          "kicker": "Интихоботҳои баргузоршаванда",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Равандҳои интихоботро барои Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) идора мекунад."
+        },
+        {
+          "kicker": "Тақсимоти маъмурӣ",
+          "title": "Bicameral",
+          "body": "22 (21 Governorates & Amanat Al Asimah / Sana'a Municipality)"
+        },
+        {
+          "kicker": "Мақоми расмии миллӣ",
+          "title": "Яман — Комиссияи мустақил",
+          "body": "Санъо (2019-03-01)"
+        }
+      ]
+    }
+  }
+}

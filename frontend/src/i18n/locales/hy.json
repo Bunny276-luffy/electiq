@@ -1,0 +1,2860 @@
+{
+  "locale": "hy",
+  "ui": {
+    "nav_atlas": "Ատլաս",
+    "nav_knowledge": "Սովորել և թեստ",
+    "nav_search": "Որոնում",
+    "nav_countries": "Երկրներ",
+    "hero_kicker": "ELECTIQ // SOVEREIGN 48",
+    "hero_sub": "Ասիայի 48 երկրներ։ Մեկ տարածական քաղաքացիական ատլաս։",
+    "hero_enter": "Մտնել ցուցադրություն",
+    "hero_vector": "2D վեկտոր քարտեզ",
+    "globe_label": "3D գլոբուս",
+    "globe_pause": "Դադար",
+    "globe_rotate": "Պտտել",
+    "legend_all": "Բոլորը",
+    "scroll_explore": "Ոլորել ներքև",
+    "replay_intro": "Կրկնել",
+    "view_civic": "Խորհրդարան →",
+    "native_toggle_label": "Պաշտոնական գիր",
+    "locale_toggle_label": "Լեզու",
+    "act02_eyebrow": "ԳԼՈՒԽ 02 · ԻՐԱՎԱԿԱՆ ԳՈՐԾ ԵՎ ՀԱՆՁՆԱԺՈՂՈՎ",
+    "act03_eyebrow": "ԳԼՈՒԽ 03 · ՏԱՐԱԾՔ ԵՎ ՕՐԵՆՍԴԻՐ ՄԱՍՇՏԱԲ",
+    "act04_eyebrow": "ԳԼՈՒԽ 04 · ՔԱՂԱՔԱՑԻԱԿԱՆ ԸՆՏՐԱԿԱՆ ԻՐԱՎՈՒՆՔ",
+    "act04_title": "Ընտրողների ցուցակից մինչև մանդատ",
+    "act04_title_consult": "Ընտրողների ցուցակից մինչև մանդատ",
+    "tab_charter": "01 · Սահմանադրական հիմք",
+    "tab_powers": "02 · Լիազորություններ և ցուցակ",
+    "tab_timeline": "03 · Պատմական փուլեր",
+    "field_legal_citation": "Հիմնական իրավական ակտ",
+    "field_elections_conducted": "Անցկացվող ընտրություններ",
+    "field_voter_registry": "Ընտրողների գրանցում",
+    "field_leadership": "Ղեկավարություն և նշանակում",
+    "field_dispute": "Վեճերի լուծում",
+    "field_admin_territory": "Վարչական բաժանում",
+    "field_simple_majority": "Պարզ մեծամասնություն (50%+1)",
+    "field_two_thirds": "Երկու երրորդի շեմ",
+    "field_full_chamber": "Ամբողջ պալատ",
+    "source_reference": "Աղբյուրի հղում",
+    "official_portal_btn": "Պաշտոնական կայք",
+    "world_heritage": "Մշակութային ժառանգություն",
+    "official_authority": "Պաշտոնական մարմին",
+    "archival_plates_title": "Արխիվային լուսանկարներ",
+    "archival_plates_sub": "Արխիվային լուսանկարներ",
+    "close_lightbox": "Փակել",
+    "role_civic_seat": "Պաշտոնական մարմին",
+    "role_judicial_or_chamber": "Ստորին պալատ",
+    "role_cultural_monument": "Մշակութային ժառանգություն",
+    "lower_chamber": "Ստորին պալատ",
+    "upper_chamber": "Վերին պալատ",
+    "est": "ՀԻՄՆ.",
+    "age_label": "Age",
+    "open_btn": "Open",
+    "enter_btn": "Enter",
+    "non_electoral_badge": "Խորհրդատվական / ՏԻՄ",
+    "non_electoral_note": "Խորհրդատվական / ՏԻՄ",
+    "models": {
+      "Independent Commission": "Անկախ հանձնաժողով",
+      "Governmental / Ministry": "Կառավարական / Նախարարություն",
+      "Mixed Supervisory": "Խառը վերահսկողություն",
+      "Consultative / Municipal Framework": "Խորհրդատվական / ՏԻՄ"
+    },
+    "models_short": {
+      "Independent Commission": "Անկախ հանձնաժողով",
+      "Governmental / Ministry": "Կառավարական",
+      "Mixed Supervisory": "Խառը վերահսկողություն",
+      "Consultative / Municipal Framework": "Խորհրդատվական"
+    },
+    "across_5_subregions": "ԲՈԼՈՐ 5 ԵՆԹԱՏԱՐԱԾԱՇՐՋԱՆՆԵՐՈՒՄ",
+    "continue_atlas": "Շարունակել ատլասը",
+    "all_48_states": "Բոլոր 48 ինքնիշխան պետությունները",
+    "footer_tagline": "Կենդանի ատլաս",
+    "footer_about": "Թվային թանգարան և սահմանադրական ատլաս Ասիայի բոլոր 48 ինքնիշխան պետությունների համար:",
+    "footer_verify": "Քվեարկության կարգը միշտ ճշտեք պաշտոնական ընտրական մարմինների հետ:",
+    "footer_nav_atlas": "Atlas Entrance (48 Nations)",
+    "footer_nav_knowledge": "Սովորել և թեստ (48)",
+    "gallery_eyebrow": "Plate III · Civic Architecture & Heritage",
+    "gallery_title": "Բոլոր 48 պալատներն ու հուշարձանները",
+    "gallery_sub": "Swipe or scrub across every sovereign Asian state's verified parliament or heritage landmark.",
+    "gallery_cluster_cta": "Explore 48-Flag Cluster",
+    "map_eyebrow": "Explore the Map",
+    "map_title": "Ասիայի 48 երկրների ինտերակտիվ 2D քարտեզ",
+    "map_sub": "Hover or tap any country (or small-state pin below) to see who runs elections and open its visual story.",
+    "map_small_states": "Small States:",
+    "dir_eyebrow": "Complete Collection",
+    "dir_title": "Ասիայի բոլոր 48 պետությունները",
+    "dir_all_models": "All Models",
+    "dir_search_ph": "Search country, EMB, capital...",
+    "dir_empty": "No sovereign Asian state matches your current filters.",
+    "dir_reset": "Reset filters",
+    "heritage_prefix": "Ժառանգություն",
+    "ribbon_aria": "Dual continuous strips of all 48 Asian flags and cultural heritage monuments",
+    "search_ph": "Որոնել 48 երկրներում…",
+    "search_empty": "No country matches",
+    "search_quiz_cta": "48-Flag Cluster & Quiz",
+    "knowledge_kicker": "Սովորել և թեստ · 48",
+    "knowledge_title": "Սովորել և թեստ",
+    "knowledge_sub": "Թվային թանգարան և սահմանադրական ատլաս Ասիայի բոլոր 48 ինքնիշխան պետությունների համար:",
+    "tab_cluster": "48 Countries",
+    "tab_quiz": "Quick Quiz",
+    "tab_handbook": "Ask & Search",
+    "sr_South Asia": "Հարավային Ասիա",
+    "sr_East Asia": "Արևելյան Ասիա",
+    "sr_Southeast Asia": "Հարավարևելյան Ասիա",
+    "sr_Central Asia": "Կենտրոնական Ասիա",
+    "sr_West Asia": "Արևմտյան Ասիա",
+    "verified_label": "Հաստատված Դեկտեմբեր 2026",
+    "sources_heading": "Հիմնական աղբյուրներ"
+  },
+  "countries": {
+    "AE": {
+      "name": "Արաբական Միացյալ Էմիրություններ",
+      "capital": "Աբու Դաբի",
+      "emb_name": "Արաբական Միացյալ Էմիրություններ — Խորհրդատվական / ՏԻՄ",
+      "emb_native": "اللجنة الوطنية للانتخابات",
+      "chamber_name": "Majlis Watani Itihadi (Federal National Council)",
+      "legal_citation": "Սահմանադրություն (Արաբական Միացյալ Էմիրություններ), Հոդվածներ 68–92",
+      "legal_summary": "Արաբական Միացյալ Էմիրություններ — Խորհրդատվական / ՏԻՄ՝ Խորհրդատվական / ՏԻՄ, կենտրոնակայանը՝ Աբու Դաբի: Իրավական հիմքը՝ Սահմանադրություն (Արաբական Միացյալ Էմիրություններ), Հոդվածներ 68–92:",
+      "elections_conducted": "Կազմակերպում է Majlis Watani Itihadi (Federal National Council) (Unicameral, Single Non-Transferable Vote (SNTV)) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ 25 տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "Սահմանադրություն (Արաբական Միացյալ Էմիրություններ), Հոդվածներ 68–92 · Աբու Դաբի",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Արաբական Միացյալ Էմիրություններ-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "Խորհրդատվական / ՏԻՄ",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Սահմանադրական հիմք",
+          "detail": "Արաբական Միացյալ Էմիրություններ — Խորհրդատվական / ՏԻՄ (Աբու Դաբի)"
+        },
+        {
+          "year": "Charter",
+          "title": "Հիմնական իրավական ակտ",
+          "detail": "Սահմանադրություն (Արաբական Միացյալ Էմիրություններ), Հոդվածներ 68–92"
+        },
+        {
+          "year": "2023",
+          "title": "Անցկացվող ընտրություններ",
+          "detail": "2023-10-07"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2019-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "Խորհրդատվական / ՏԻՄ",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ 25 տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Ղեկավարություն և նշանակում",
+          "title": "Սահմանադրություն (Արաբական Միացյալ Էմիրություններ), Հոդվածներ 68–92",
+          "body": "Աբու Դաբի"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Unicameral",
+          "body": "7 Emirates"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Արաբական Միացյալ Էմիրություններ — Խորհրդատվական / ՏԻՄ",
+          "body": "Աբու Դաբի (2019-11-01)"
+        }
+      ]
+    },
+    "AF": {
+      "name": "Աֆղանստան",
+      "capital": "Քաբուլ",
+      "emb_name": "Աֆղանստան — Խորհրդատվական / ՏԻՄ",
+      "emb_native": "د افغانستان د ټاکنو خپلواک کمیسیون",
+      "chamber_name": "Wolesi Jirga (House of the People)",
+      "legal_citation": "2004 Սահմանադրություն (կասեցված (2021))",
+      "legal_summary": "Աֆղանստան — Խորհրդատվական / ՏԻՄ՝ Խորհրդատվական / ՏԻՄ, կենտրոնակայանը՝ Քաբուլ: Իրավական հիմքը՝ 2004 Սահմանադրություն (կասեցված (2021)):",
+      "elections_conducted": "Կազմակերպում է Wolesi Jirga (House of the People) (Bicameral, Not applicable) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ N/A տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "2004 Սահմանադրություն (կասեցված (2021)) · Քաբուլ",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Աֆղանստան-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "Խորհրդատվական / ՏԻՄ",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · Սահմանադրական հիմք",
+          "detail": "Աֆղանստան — Խորհրդատվական / ՏԻՄ (Քաբուլ)"
+        },
+        {
+          "year": "Charter",
+          "title": "Հիմնական իրավական ակտ",
+          "detail": "2004 Սահմանադրություն (կասեցված (2021))"
+        },
+        {
+          "year": "2018",
+          "title": "Անցկացվող ընտրություններ",
+          "detail": "2018-10-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "Խորհրդատվական / ՏԻՄ",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ N/A տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Ղեկավարություն և նշանակում",
+          "title": "2004 Սահմանադրություն (կասեցված (2021))",
+          "body": "Քաբուլ"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Bicameral",
+          "body": "34 Provinces"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Աֆղանստան — Խորհրդատվական / ՏԻՄ",
+          "body": "Քաբուլ (2018-10-01)"
+        }
+      ]
+    },
+    "AM": {
+      "name": "Հայաստան",
+      "capital": "Երևան",
+      "emb_name": "Հայաստան — Անկախ հանձնաժողով",
+      "emb_native": "Հայաստանի Հանրապետության կենտրոնական ընտրական հանձնաժողով",
+      "chamber_name": "Հայաստանի Ազգային ժողով",
+      "legal_citation": "Սահմանադրություն (Հայաստան) (2015), Հոդված 194",
+      "legal_summary": "Հայաստան — Անկախ հանձնաժողով՝ Անկախ հանձնաժողով, կենտրոնակայանը՝ Երևան: Իրավական հիմքը՝ Սահմանադրություն (Հայաստան) (2015), Հոդված 194:",
+      "elections_conducted": "Կազմակերպում է Հայաստանի Ազգային ժողով (Unicameral, List Proportional Representation) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "Սահմանադրություն (Հայաստան) (2015), Հոդված 194 · Երևան",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Հայաստան-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "105 · West Asia",
+      "timeline": [
+        {
+          "year": "1995",
+          "title": "01 · Սահմանադրական հիմք",
+          "detail": "Հայաստան — Անկախ հանձնաժողով (Երևան)"
+        },
+        {
+          "year": "Charter",
+          "title": "Հիմնական իրավական ակտ",
+          "detail": "Սահմանադրություն (Հայաստան) (2015), Հոդված 194"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "18",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Անցկացվող ընտրություններ",
+          "title": "List Proportional Representation",
+          "body": "Կազմակերպում է Հայաստանի Ազգային ժողով (Unicameral, List Proportional Representation) ընտրությունները:"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Unicameral",
+          "body": "11 (10 Marzer & Yerevan Capital)"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Հայաստան — Անկախ հանձնաժողով",
+          "body": "Երևան (2026-06-07)"
+        }
+      ]
+    },
+    "AZ": {
+      "name": "Ադրբեջան",
+      "capital": "Բաքու",
+      "emb_name": "Ադրբեջան — Անկախ հանձնաժողով",
+      "emb_native": "Azərbaycan Respublikasının Mərkəzi Seçki Komissiyası",
+      "chamber_name": "Ադրբեջանի ազգային ժողով",
+      "legal_citation": "Սահմանադրություն (Ադրբեջան)",
+      "legal_summary": "Ադրբեջան — Անկախ հանձնաժողով՝ Անկախ հանձնաժողով, կենտրոնակայանը՝ Բաքու: Իրավական հիմքը՝ Սահմանադրություն (Ադրբեջան):",
+      "elections_conducted": "Կազմակերպում է Ադրբեջանի ազգային ժողով (Unicameral, First-Past-the-Post (FPTP)) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "Սահմանադրություն (Ադրբեջան) · Բաքու",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Ադրբեջան-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "125 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · Սահմանադրական հիմք",
+          "detail": "Ադրբեջան — Անկախ հանձնաժողով (Բաքու)"
+        },
+        {
+          "year": "Charter",
+          "title": "Հիմնական իրավական ակտ",
+          "detail": "Սահմանադրություն (Ադրբեջան)"
+        },
+        {
+          "year": "2024",
+          "title": "Անցկացվող ընտրություններ",
+          "detail": "2024-09-01"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "18",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Անցկացվող ընտրություններ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Կազմակերպում է Ադրբեջանի ազգային ժողով (Unicameral, First-Past-the-Post (FPTP)) ընտրությունները:"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Unicameral",
+          "body": "66 Districts, 12 Cities & 1 Autonomous Republic (Nakhchivan)"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Ադրբեջան — Անկախ հանձնաժողով",
+          "body": "Բաքու (2005-01-01)"
+        }
+      ]
+    },
+    "BD": {
+      "name": "Բանգլադեշ",
+      "capital": "Դաքքա",
+      "emb_name": "Բանգլադեշ — Անկախ հանձնաժողով",
+      "emb_native": "বাংলাদেশ নির্বাচন কমিশন",
+      "chamber_name": "Jatiya Sangsad (Parliament)",
+      "legal_citation": "Սահմանադրություն (Բանգլադեշ), Հոդվածներ 118–126",
+      "legal_summary": "Բանգլադեշ — Անկախ հանձնաժողով՝ Անկախ հանձնաժողով, կենտրոնակայանը՝ Դաքքա: Իրավական հիմքը՝ Սահմանադրություն (Բանգլադեշ), Հոդվածներ 118–126:",
+      "elections_conducted": "Կազմակերպում է Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP)) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "Սահմանադրություն (Բանգլադեշ), Հոդվածներ 118–126 · Դաքքա",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Բանգլադեշ-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "350 · South Asia",
+      "timeline": [
+        {
+          "year": "1972",
+          "title": "01 · Սահմանադրական հիմք",
+          "detail": "Բանգլադեշ — Անկախ հանձնաժողով (Դաքքա)"
+        },
+        {
+          "year": "Charter",
+          "title": "Հիմնական իրավական ակտ",
+          "detail": "Սահմանադրություն (Բանգլադեշ), Հոդվածներ 118–126"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "18",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Անցկացվող ընտրություններ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Կազմակերպում է Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP)) ընտրությունները:"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Unicameral",
+          "body": "8 Divisions (64 Districts)"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Բանգլադեշ — Անկախ հանձնաժողով",
+          "body": "Դաքքա (2026-02-12)"
+        }
+      ]
+    },
+    "BH": {
+      "name": "Բահրեյն",
+      "capital": "Մանամա",
+      "emb_name": "Բահրեյն — Կառավարական / Նախարարություն",
+      "emb_native": "اللجنة العليا للإشراف على سلامة الانتخاب",
+      "chamber_name": "Majlis Al-Nuwab (Council of Representatives)",
+      "legal_citation": "2002 Սահմանադրություն (Բահրեյն)",
+      "legal_summary": "Բահրեյն — Կառավարական / Նախարարություն՝ Կառավարական / Նախարարություն, կենտրոնակայանը՝ Մանամա: Իրավական հիմքը՝ 2002 Սահմանադրություն (Բահրեյն):",
+      "elections_conducted": "Կազմակերպում է Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ 20 տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "2002 Սահմանադրություն (Բահրեյն) · Մանամա",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Բահրեյն-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "40 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · Սահմանադրական հիմք",
+          "detail": "Բահրեյն — Կառավարական / Նախարարություն (Մանամա)"
+        },
+        {
+          "year": "Charter",
+          "title": "Հիմնական իրավական ակտ",
+          "detail": "2002 Սահմանադրություն (Բահրեյն)"
+        },
+        {
+          "year": "2022",
+          "title": "Անցկացվող ընտրություններ",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2022-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "20",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ 20 տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Անցկացվող ընտրություններ",
+          "title": "Two-Round Majority",
+          "body": "Կազմակերպում է Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority) ընտրությունները:"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Bicameral",
+          "body": "4 Governorates"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Բահրեյն — Կառավարական / Նախարարություն",
+          "body": "Մանամա (2022-11-01)"
+        }
+      ]
+    },
+    "BN": {
+      "name": "Բրունեյ",
+      "capital": "Բանդար Սերի Բեգավան",
+      "emb_name": "Բրունեյ — Խորհրդատվական / ՏԻՄ",
+      "emb_native": "Majlis Mesyuarat Negeri",
+      "chamber_name": "Բրունեյի օրենսդիր խորհուրդ",
+      "legal_citation": "1959 Սահմանադրություն (կասեցված (1962))",
+      "legal_summary": "Բրունեյ — Խորհրդատվական / ՏԻՄ՝ Խորհրդատվական / ՏԻՄ, կենտրոնակայանը՝ Բանդար Սերի Բեգավան: Իրավական հիմքը՝ 1959 Սահմանադրություն (կասեցված (1962)):",
+      "elections_conducted": "Կազմակերպում է Բրունեյի օրենսդիր խորհուրդ (Unicameral, Consultative (Appointed Council)) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ N/A տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "1959 Սահմանադրություն (կասեցված (1962)) · Բանդար Սերի Բեգավան",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Բրունեյ-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "Խորհրդատվական / ՏԻՄ",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Հիմնական իրավական ակտ",
+          "detail": "1959 Սահմանադրություն (կասեցված (1962))"
+        },
+        {
+          "year": "2023",
+          "title": "Անցկացվող ընտրություններ",
+          "detail": "2023-01-20"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2023-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "Խորհրդատվական / ՏԻՄ",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ N/A տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Ղեկավարություն և նշանակում",
+          "title": "1959 Սահմանադրություն (կասեցված (1962))",
+          "body": "Բանդար Սերի Բեգավան"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Unicameral",
+          "body": "4 Districts (Daerah)"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Բրունեյ — Խորհրդատվական / ՏԻՄ",
+          "body": "Բանդար Սերի Բեգավան (2023-05-01)"
+        }
+      ]
+    },
+    "BT": {
+      "name": "Բութան",
+      "capital": "Թհիմփհու",
+      "emb_name": "Բութան — Անկախ հանձնաժողով",
+      "emb_native": "རྒྱལ་ཡོངས་འོས་བསྡུའི་ལྷན་ཚོགས།",
+      "chamber_name": "Tshogdu (National Assembly)",
+      "legal_citation": "Սահմանադրություն (Թագավորություն Բութան), Հոդված 24",
+      "legal_summary": "Բութան — Անկախ հանձնաժողով՝ Անկախ հանձնաժողով, կենտրոնակայանը՝ Թհիմփհու: Իրավական հիմքը՝ Սահմանադրություն (Թագավորություն Բութան), Հոդված 24:",
+      "elections_conducted": "Կազմակերպում է Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP)) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "Սահմանադրություն (Թագավորություն Բութան), Հոդված 24 · Թհիմփհու",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Բութան-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "47 · South Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Սահմանադրական հիմք",
+          "detail": "Բութան — Անկախ հանձնաժողով (Թհիմփհու)"
+        },
+        {
+          "year": "Charter",
+          "title": "Հիմնական իրավական ակտ",
+          "detail": "Սահմանադրություն (Թագավորություն Բութան), Հոդված 24"
+        },
+        {
+          "year": "2024",
+          "title": "Անցկացվող ընտրություններ",
+          "detail": "2024-01-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "18",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Անցկացվող ընտրություններ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Կազմակերպում է Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP)) ընտրությունները:"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Bicameral",
+          "body": "20 Dzongkhags (Districts)"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Բութան — Անկախ հանձնաժողով",
+          "body": "Թհիմփհու (2018-10-01)"
+        }
+      ]
+    },
+    "CN": {
+      "name": "Չինաստան",
+      "capital": "Պեկին",
+      "emb_name": "Չինաստան — Կառավարական / Նախարարություն",
+      "emb_native": "全国人民代表大会常务委员会",
+      "chamber_name": "Quanguo Renmin Daibiao Dahui (National People's Congress)",
+      "legal_citation": "Սահմանադրություն (Ժողովրդական Հանրապետություն Չինաստան) (1982)",
+      "legal_summary": "Չինաստան — Կառավարական / Նախարարություն՝ Կառավարական / Նախարարություն, կենտրոնակայանը՝ Պեկին: Իրավական հիմքը՝ Սահմանադրություն (Ժողովրդական Հանրապետություն Չինաստան) (1982):",
+      "elections_conducted": "Կազմակերպում է Quanguo Renmin Daibiao Dahui (National People's Congress) (Unicameral, Indirect Tiered Congress) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "Սահմանադրություն (Ժողովրդական Հանրապետություն Չինաստան) (1982) · Պեկին",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Չինաստան-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "2,977 · East Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · Սահմանադրական հիմք",
+          "detail": "Չինաստան — Կառավարական / Նախարարություն (Պեկին)"
+        },
+        {
+          "year": "Charter",
+          "title": "Հիմնական իրավական ակտ",
+          "detail": "Սահմանադրություն (Ժողովրդական Հանրապետություն Չինաստան) (1982)"
+        },
+        {
+          "year": "2023",
+          "title": "Անցկացվող ընտրություններ",
+          "detail": "2023-03-05"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "18",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Անցկացվող ընտրություններ",
+          "title": "Indirect Tiered Congress",
+          "body": "Կազմակերպում է Quanguo Renmin Daibiao Dahui (National People's Congress) (Unicameral, Indirect Tiered Congress) ընտրությունները:"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Unicameral",
+          "body": "34 (23 Provinces, 5 Autonomous Regions, 4 Municipalities & 2 SARs)"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Չինաստան — Կառավարական / Նախարարություն",
+          "body": "Պեկին (2020-01-01)"
+        }
+      ]
+    },
+    "CY": {
+      "name": "Կիպրոս",
+      "capital": "Նիկոսիա",
+      "emb_name": "Կիպրոս — Կառավարական / Նախարարություն",
+      "emb_native": "Κεντρική Υπηρεσία Εκλογών",
+      "chamber_name": "Կիպրոսի Հանրապետության խորհրդարան",
+      "legal_citation": "Սահմանադրություն (Հանրապետություն Կիպրոս) (1960), Հոդված 62",
+      "legal_summary": "Կիպրոս — Կառավարական / Նախարարություն՝ Կառավարական / Նախարարություն, կենտրոնակայանը՝ Նիկոսիա: Իրավական հիմքը՝ Սահմանադրություն (Հանրապետություն Կիպրոս) (1960), Հոդված 62:",
+      "elections_conducted": "Կազմակերպում է Կիպրոսի Հանրապետության խորհրդարան (Unicameral, List Proportional Representation) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "Սահմանադրություն (Հանրապետություն Կիպրոս) (1960), Հոդված 62 · Նիկոսիա",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Կիպրոս-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "56 · West Asia",
+      "timeline": [
+        {
+          "year": "1960",
+          "title": "01 · Սահմանադրական հիմք",
+          "detail": "Կիպրոս — Կառավարական / Նախարարություն (Նիկոսիա)"
+        },
+        {
+          "year": "Charter",
+          "title": "Հիմնական իրավական ակտ",
+          "detail": "Սահմանադրություն (Հանրապետություն Կիպրոս) (1960), Հոդված 62"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "18",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Անցկացվող ընտրություններ",
+          "title": "List Proportional Representation",
+          "body": "Կազմակերպում է Կիպրոսի Հանրապետության խորհրդարան (Unicameral, List Proportional Representation) ընտրությունները:"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Կիպրոս — Կառավարական / Նախարարություն",
+          "body": "Նիկոսիա (2021-06-01)"
+        }
+      ]
+    },
+    "GE": {
+      "name": "Վրաստան",
+      "capital": "Թբիլիսի",
+      "emb_name": "Վրաստանի կենտրոնական ընտրական հանձնաժողով",
+      "emb_native": "საქართველოს ცენტრალური საარჩევნო კომისია",
+      "chamber_name": "Վրաստանի խորհրդարան",
+      "legal_citation": "Սահմանադրություն (Վրաստան)",
+      "legal_summary": "Վրաստանի կենտրոնական ընտրական հանձնաժողով՝ Անկախ հանձնաժողով, կենտրոնակայանը՝ Թբիլիսի: Իրավական հիմքը՝ Սահմանադրություն (Վրաստան):",
+      "elections_conducted": "Կազմակերպում է Վրաստանի խորհրդարան (Unicameral, List Proportional Representation) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "Սահմանադրություն (Վրաստան) · Թբիլիսի",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Վրաստան-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "150 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · Սահմանադրական հիմք",
+          "detail": "Վրաստանի կենտրոնական ընտրական հանձնաժողով (Թբիլիսի)"
+        },
+        {
+          "year": "Charter",
+          "title": "Հիմնական իրավական ակտ",
+          "detail": "Սահմանադրություն (Վրաստան)"
+        },
+        {
+          "year": "2024",
+          "title": "Անցկացվող ընտրություններ",
+          "detail": "2024-10-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "18",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Անցկացվող ընտրություններ",
+          "title": "List Proportional Representation",
+          "body": "Կազմակերպում է Վրաստանի խորհրդարան (Unicameral, List Proportional Representation) ընտրությունները:"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Unicameral",
+          "body": "12 (9 Regions, 2 Autonomous Republics & Tbilisi Capital)"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Վրաստանի կենտրոնական ընտրական հանձնաժողով",
+          "body": "Թբիլիսի (2005-01-01)"
+        }
+      ]
+    },
+    "ID": {
+      "name": "Ինդոնեզիա",
+      "capital": "Ջակարտա",
+      "emb_name": "Ինդոնեզիա — Անկախ հանձնաժողով",
+      "emb_native": "Komisi Pemilihan Umum Republik Indonesia",
+      "chamber_name": "Dewan Perwakilan Rakyat (House of Representatives)",
+      "legal_citation": "1945 Սահմանադրություն (Հոդված 22E)",
+      "legal_summary": "Ինդոնեզիա — Անկախ հանձնաժողով՝ Անկախ հանձնաժողով, կենտրոնակայանը՝ Ջակարտա: Իրավական հիմքը՝ 1945 Սահմանադրություն (Հոդված 22E):",
+      "elections_conducted": "Կազմակերպում է Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ 17 տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "1945 Սահմանադրություն (Հոդված 22E) · Ջակարտա",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Ինդոնեզիա-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "580 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · Սահմանադրական հիմք",
+          "detail": "Ինդոնեզիա — Անկախ հանձնաժողով (Ջակարտա)"
+        },
+        {
+          "year": "Charter",
+          "title": "Հիմնական իրավական ակտ",
+          "detail": "1945 Սահմանադրություն (Հոդված 22E)"
+        },
+        {
+          "year": "2024",
+          "title": "Անցկացվող ընտրություններ",
+          "detail": "2024-02-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "17",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ 17 տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Անցկացվող ընտրություններ",
+          "title": "List Proportional Representation",
+          "body": "Կազմակերպում է Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation) ընտրությունները:"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Unicameral",
+          "body": "38 Provinces (including Special Regions)"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Ինդոնեզիա — Անկախ հանձնաժողով",
+          "body": "Ջակարտա (2024-02-01)"
+        }
+      ]
+    },
+    "IL": {
+      "name": "Իսրայել",
+      "capital": "Երուսաղեմ",
+      "emb_name": "Իսրայել — Խառը վերահսկողություն",
+      "emb_native": "ועדת הבחירות המרכזית",
+      "chamber_name": "Քնեսեթ",
+      "legal_citation": "Հիմնական օրենք: Քնեսեթ (1958)",
+      "legal_summary": "Իսրայել — Խառը վերահսկողություն՝ Խառը վերահսկողություն, կենտրոնակայանը՝ Երուսաղեմ: Իրավական հիմքը՝ Հիմնական օրենք: Քնեսեթ (1958):",
+      "elections_conducted": "Կազմակերպում է Քնեսեթ (Unicameral, List Proportional Representation) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "Հիմնական օրենք: Քնեսեթ (1958) · Երուսաղեմ",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Իսրայել-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "120 · West Asia",
+      "timeline": [
+        {
+          "year": "1949",
+          "title": "01 · Սահմանադրական հիմք",
+          "detail": "Իսրայել — Խառը վերահսկողություն (Երուսաղեմ)"
+        },
+        {
+          "year": "Charter",
+          "title": "Հիմնական իրավական ակտ",
+          "detail": "Հիմնական օրենք: Քնեսեթ (1958)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "18",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Անցկացվող ընտրություններ",
+          "title": "List Proportional Representation",
+          "body": "Կազմակերպում է Քնեսեթ (Unicameral, List Proportional Representation) ընտրությունները:"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Իսրայել — Խառը վերահսկողություն",
+          "body": "Երուսաղեմ (2005-01-01)"
+        }
+      ]
+    },
+    "IN": {
+      "name": "Հնդկաստան",
+      "capital": "Նյու Դելի",
+      "emb_name": "Հնդկաստան — Անկախ հանձնաժողով",
+      "emb_native": "भारत निर्वाचन आयोग",
+      "chamber_name": "Հնդկաստանի խորհրդարան",
+      "legal_citation": "Սահմանադրություն (Հնդկաստան), Հոդված 324",
+      "legal_summary": "Հնդկաստան — Անկախ հանձնաժողով՝ Անկախ հանձնաժողով, կենտրոնակայանը՝ Նյու Դելի: Իրավական հիմքը՝ Սահմանադրություն (Հնդկաստան), Հոդված 324:",
+      "elections_conducted": "Կազմակերպում է Հնդկաստանի խորհրդարան (Bicameral, First-Past-the-Post (FPTP)) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "Սահմանադրություն (Հնդկաստան), Հոդված 324 · Նյու Դելի",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Հնդկաստան-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "543 · South Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · Սահմանադրական հիմք",
+          "detail": "Սահմանադրություն (Հնդկաստան), Հոդված 324 · 1950"
+        },
+        {
+          "year": "1951",
+          "title": "Հիմնական իրավական ակտ",
+          "detail": "Հնդկաստան — Անկախ հանձնաժողով · 1951"
+        },
+        {
+          "year": "2013",
+          "title": "EVM + VVPAT",
+          "detail": "EVM + VVPAT · 2013"
+        },
+        {
+          "year": "2023",
+          "title": "Ղեկավարություն և նշանակում",
+          "detail": "Հնդկաստան — Անկախ հանձնաժողով · 2023"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "18",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Անցկացվող ընտրություններ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Կազմակերպում է Հնդկաստանի խորհրդարան (Bicameral, First-Past-the-Post (FPTP)) ընտրությունները:"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Bicameral",
+          "body": "36 (28 States & 8 Union Territories)"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Հնդկաստան — Անկախ հանձնաժողով",
+          "body": "Նյու Դելի (2022-08-01)"
+        }
+      ]
+    },
+    "IQ": {
+      "name": "Իրաք",
+      "capital": "Բաղդադ",
+      "emb_name": "Իրաք — Անկախ հանձնաժողով",
+      "emb_native": "المفوضية العليا المستقلة للانتخابات",
+      "chamber_name": "Council of Representatives of Iraq",
+      "legal_citation": "2005 Սահմանադրություն (Իրաք), Հոդված 102",
+      "legal_summary": "Իրաք — Անկախ հանձնաժողով՝ Անկախ հանձնաժողով, կենտրոնակայանը՝ Բաղդադ: Իրավական հիմքը՝ 2005 Սահմանադրություն (Իրաք), Հոդված 102:",
+      "elections_conducted": "Կազմակերպում է Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "2005 Սահմանադրություն (Իրաք), Հոդված 102 · Բաղդադ",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Իրաք-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "329 · West Asia",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · Սահմանադրական հիմք",
+          "detail": "Իրաք — Անկախ հանձնաժողով (Բաղդադ)"
+        },
+        {
+          "year": "Charter",
+          "title": "Հիմնական իրավական ակտ",
+          "detail": "2005 Սահմանադրություն (Իրաք), Հոդված 102"
+        },
+        {
+          "year": "2025",
+          "title": "Անցկացվող ընտրություններ",
+          "detail": "2025-11-11"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2022-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "18",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Անցկացվող ընտրություններ",
+          "title": "Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)",
+          "body": "Կազմակերպում է Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) ընտրությունները:"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Unicameral",
+          "body": "19 Governorates (including 4 in Kurdistan Region)"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Իրաք — Անկախ հանձնաժողով",
+          "body": "Բաղդադ (2022-01-01)"
+        }
+      ]
+    },
+    "IR": {
+      "name": "Իրան",
+      "capital": "Թեհրան",
+      "emb_name": "Իրան — Խառը վերահսկողություն",
+      "emb_native": "شورای نگهبان و ستاد انتخابات کشور",
+      "chamber_name": "Իսլամական խորհրդակցական ժողով",
+      "legal_citation": "Սահմանադրություն (Իսլամական Հանրապետություն Իրան), Հոդված 99",
+      "legal_summary": "Իրան — Խառը վերահսկողություն՝ Խառը վերահսկողություն, կենտրոնակայանը՝ Թեհրան: Իրավական հիմքը՝ Սահմանադրություն (Իսլամական Հանրապետություն Իրան), Հոդված 99:",
+      "elections_conducted": "Կազմակերպում է Իսլամական խորհրդակցական ժողով (Unicameral, Two-Round Majority) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "Սահմանադրություն (Իսլամական Հանրապետություն Իրան), Հոդված 99 · Թեհրան",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Իրան-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "290 · South Asia",
+      "timeline": [
+        {
+          "year": "1979",
+          "title": "01 · Սահմանադրական հիմք",
+          "detail": "Իրան — Խառը վերահսկողություն (Թեհրան)"
+        },
+        {
+          "year": "Charter",
+          "title": "Հիմնական իրավական ակտ",
+          "detail": "Սահմանադրություն (Իսլամական Հանրապետություն Իրան), Հոդված 99"
+        },
+        {
+          "year": "2024",
+          "title": "Անցկացվող ընտրություններ",
+          "detail": "2024-05-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2022-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "18",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Անցկացվող ընտրություններ",
+          "title": "Two-Round Majority",
+          "body": "Կազմակերպում է Իսլամական խորհրդակցական ժողով (Unicameral, Two-Round Majority) ընտրությունները:"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Unicameral",
+          "body": "31 Provinces"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Իրան — Խառը վերահսկողություն",
+          "body": "Թեհրան (2022-05-01)"
+        }
+      ]
+    },
+    "JO": {
+      "name": "Հորդանան",
+      "capital": "Ամման",
+      "emb_name": "Հորդանան — Անկախ հանձնաժողով",
+      "emb_native": "الهيئة المستقلة للانتخاب",
+      "chamber_name": "Հորդանանի խորհրդարան",
+      "legal_citation": "Սահմանադրություն (Հորդանան) (2011 Փոփոխություններ), Հոդված 67",
+      "legal_summary": "Հորդանան — Անկախ հանձնաժողով՝ Անկախ հանձնաժողով, կենտրոնակայանը՝ Ամման: Իրավական հիմքը՝ Սահմանադրություն (Հորդանան) (2011 Փոփոխություններ), Հոդված 67:",
+      "elections_conducted": "Կազմակերպում է Հորդանանի խորհրդարան (Bicameral, Parallel / Mixed Dual-Ballot) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "Սահմանադրություն (Հորդանան) (2011 Փոփոխություններ), Հոդված 67 · Ամման",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Հորդանան-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "138 · West Asia",
+      "timeline": [
+        {
+          "year": "2012",
+          "title": "01 · Սահմանադրական հիմք",
+          "detail": "Հորդանան — Անկախ հանձնաժողով (Ամման)"
+        },
+        {
+          "year": "Charter",
+          "title": "Հիմնական իրավական ակտ",
+          "detail": "Սահմանադրություն (Հորդանան) (2011 Փոփոխություններ), Հոդված 67"
+        },
+        {
+          "year": "2024",
+          "title": "Անցկացվող ընտրություններ",
+          "detail": "2024-09-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2024-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "18",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Անցկացվող ընտրություններ",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Կազմակերպում է Հորդանանի խորհրդարան (Bicameral, Parallel / Mixed Dual-Ballot) ընտրությունները:"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Bicameral",
+          "body": "12 Governorates"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Հորդանան — Անկախ հանձնաժողով",
+          "body": "Ամման (2024-10-01)"
+        }
+      ]
+    },
+    "JP": {
+      "name": "Ճապոնիա",
+      "capital": "Տոկիո",
+      "emb_name": "Ճապոնիա — Կառավարական / Նախարարություն",
+      "emb_native": "中央選挙管理会",
+      "chamber_name": "Shugiin (House of Representatives)",
+      "legal_citation": "Սահմանադրություն (Ճապոնիա) (1947), Հոդվածներ 43–47",
+      "legal_summary": "Ճապոնիա — Կառավարական / Նախարարություն՝ Կառավարական / Նախարարություն, կենտրոնակայանը՝ Տոկիո: Իրավական հիմքը՝ Սահմանադրություն (Ճապոնիա) (1947), Հոդվածներ 43–47:",
+      "elections_conducted": "Կազմակերպում է Shugiin (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "Սահմանադրություն (Ճապոնիա) (1947), Հոդվածներ 43–47 · Տոկիո",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Ճապոնիա-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "465 · East Asia",
+      "timeline": [
+        {
+          "year": "1952",
+          "title": "01 · Սահմանադրական հիմք",
+          "detail": "Ճապոնիա — Կառավարական / Նախարարություն (Տոկիո)"
+        },
+        {
+          "year": "Charter",
+          "title": "Հիմնական իրավական ակտ",
+          "detail": "Սահմանադրություն (Ճապոնիա) (1947), Հոդվածներ 43–47"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "18",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Անցկացվող ընտրություններ",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Կազմակերպում է Shugiin (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) ընտրությունները:"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Bicameral",
+          "body": "47 Prefectures"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Ճապոնիա — Կառավարական / Նախարարություն",
+          "body": "Տոկիո (2022-07-01)"
+        }
+      ]
+    },
+    "KG": {
+      "name": "Ղրղզստան",
+      "capital": "Բիշքեկ",
+      "emb_name": "Ղրղզստան — Անկախ հանձնաժողով",
+      "emb_native": "Кыргыз Республикасынын Борбордук шайлоо комиссиясы",
+      "chamber_name": "Jogorku Kenesh (Supreme Council)",
+      "legal_citation": "Սահմանադրություն (Ղրղզստան) (2021), Հոդվածներ 2 & 107",
+      "legal_summary": "Ղրղզստան — Անկախ հանձնաժողով՝ Անկախ հանձնաժողով, կենտրոնակայանը՝ Բիշքեկ: Իրավական հիմքը՝ Սահմանադրություն (Ղրղզստան) (2021), Հոդվածներ 2 & 107:",
+      "elections_conducted": "Կազմակերպում է Jogorku Kenesh (Supreme Council) (Unicameral, Single Non-Transferable Vote (SNTV)) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "Սահմանադրություն (Ղրղզստան) (2021), Հոդվածներ 2 & 107 · Բիշքեկ",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Ղրղզստան-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "90 · Central Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · Սահմանադրական հիմք",
+          "detail": "Ղրղզստան — Անկախ հանձնաժողով (Բիշքեկ)"
+        },
+        {
+          "year": "Charter",
+          "title": "Հիմնական իրավական ակտ",
+          "detail": "Սահմանադրություն (Ղրղզստան) (2021), Հոդվածներ 2 & 107"
+        },
+        {
+          "year": "2025",
+          "title": "Անցկացվող ընտրություններ",
+          "detail": "2025-11-30"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2021-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "18",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Անցկացվող ընտրություններ",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Կազմակերպում է Jogorku Kenesh (Supreme Council) (Unicameral, Single Non-Transferable Vote (SNTV)) ընտրությունները:"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Unicameral",
+          "body": "9 (7 Regions & 2 Cities: Bishkek, Osh)"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Ղրղզստան — Անկախ հանձնաժողով",
+          "body": "Բիշքեկ (2021-11-01)"
+        }
+      ]
+    },
+    "KH": {
+      "name": "Կամբոջա",
+      "capital": "Պնոմպեն",
+      "emb_name": "Կամբոջա — Անկախ հանձնաժողով",
+      "emb_native": "គណៈកម្មាធិការជាតិរៀបចំការបោះឆ្នោត",
+      "chamber_name": "Կամբոջայի խորհրդարան",
+      "legal_citation": "Սահմանադրություն (Կամբոջա) (Հոդված 150 Նոր)",
+      "legal_summary": "Կամբոջա — Անկախ հանձնաժողով՝ Անկախ հանձնաժողով, կենտրոնակայանը՝ Պնոմպեն: Իրավական հիմքը՝ Սահմանադրություն (Կամբոջա) (Հոդված 150 Նոր):",
+      "elections_conducted": "Կազմակերպում է Կամբոջայի խորհրդարան (Bicameral, List Proportional Representation) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "Սահմանադրություն (Կամբոջա) (Հոդված 150 Նոր) · Պնոմպեն",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Կամբոջա-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "125 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1997",
+          "title": "01 · Սահմանադրական հիմք",
+          "detail": "Կամբոջա — Անկախ հանձնաժողով (Պնոմպեն)"
+        },
+        {
+          "year": "Charter",
+          "title": "Հիմնական իրավական ակտ",
+          "detail": "Սահմանադրություն (Կամբոջա) (Հոդված 150 Նոր)"
+        },
+        {
+          "year": "2023",
+          "title": "Անցկացվող ընտրություններ",
+          "detail": "2023-07-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2019-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "18",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Անցկացվող ընտրություններ",
+          "title": "List Proportional Representation",
+          "body": "Կազմակերպում է Կամբոջայի խորհրդարան (Bicameral, List Proportional Representation) ընտրությունները:"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Bicameral",
+          "body": "25 (24 Provinces & Phnom Penh Municipality)"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Կամբոջա — Անկախ հանձնաժողով",
+          "body": "Պնոմպեն (2019-12-01)"
+        }
+      ]
+    },
+    "KP": {
+      "name": "Կորեայի Ժողովրդա-Դեմոկրատական Հանրապետություն",
+      "capital": "Փհենյան",
+      "emb_name": "Կորեայի Ժողովրդա-Դեմոկրատական Հանրապետություն — Կառավարական / Նախարարություն",
+      "emb_native": "조선민주주의인민공화국 중앙선거지도위원회",
+      "chamber_name": "Choe Go In Min Hoe Ui (Supreme People's Assembly)",
+      "legal_citation": "Սոցիալիստական սահմանադրություն (Կորեայի Ժողովրդա-Դեմոկրատական Հանրապետություն)",
+      "legal_summary": "Կորեայի Ժողովրդա-Դեմոկրատական Հանրապետություն — Կառավարական / Նախարարություն՝ Կառավարական / Նախարարություն, կենտրոնակայանը՝ Փհենյան: Իրավական հիմքը՝ Սոցիալիստական սահմանադրություն (Կորեայի Ժողովրդա-Դեմոկրատական Հանրապետություն):",
+      "elections_conducted": "Կազմակերպում է Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided)) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ 17 տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "Սոցիալիստական սահմանադրություն (Կորեայի Ժողովրդա-Դեմոկրատական Հանրապետություն) · Փհենյան",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Կորեայի Ժողովրդա-Դեմոկրատական Հանրապետություն-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "687 · East Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Հիմնական իրավական ակտ",
+          "detail": "Սոցիալիստական սահմանադրություն (Կորեայի Ժողովրդա-Դեմոկրատական Հանրապետություն)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "17",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ 17 տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Անցկացվող ընտրություններ",
+          "title": "Single-Candidate Constituency (State-Guided)",
+          "body": "Կազմակերպում է Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided)) ընտրությունները:"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Unicameral",
+          "body": "9 Provinces & 4 Special Cities"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Կորեայի Ժողովրդա-Դեմոկրատական Հանրապետություն — Կառավարական / Նախարարություն",
+          "body": "Փհենյան (2005-01-01)"
+        }
+      ]
+    },
+    "KR": {
+      "name": "Հարավային Կորեա",
+      "capital": "Սեուլ",
+      "emb_name": "Հարավային Կորեա — Անկախ հանձնաժողով",
+      "emb_native": "중앙선거관리위원회",
+      "chamber_name": "Հարավային Կորեայի խորհրդարան",
+      "legal_citation": "Սահմանադրություն Հանրապետություն Korea, Հոդվածներ 114–116",
+      "legal_summary": "Հարավային Կորեա — Անկախ հանձնաժողով՝ Անկախ հանձնաժողով, կենտրոնակայանը՝ Սեուլ: Իրավական հիմքը՝ Սահմանադրություն Հանրապետություն Korea, Հոդվածներ 114–116:",
+      "elections_conducted": "Կազմակերպում է Հարավային Կորեայի խորհրդարան (Unicameral, Semi-Mixed-Member Proportional) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "Սահմանադրություն Հանրապետություն Korea, Հոդվածներ 114–116 · Սեուլ",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Հարավային Կորեա-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "300 · East Asia",
+      "timeline": [
+        {
+          "year": "1963",
+          "title": "01 · Սահմանադրական հիմք",
+          "detail": "Հարավային Կորեա — Անկախ հանձնաժողով (Սեուլ)"
+        },
+        {
+          "year": "Charter",
+          "title": "Հիմնական իրավական ակտ",
+          "detail": "Սահմանադրություն Հանրապետություն Korea, Հոդվածներ 114–116"
+        },
+        {
+          "year": "2024",
+          "title": "Անցկացվող ընտրություններ",
+          "detail": "2024-04-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "18",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Անցկացվող ընտրություններ",
+          "title": "Semi-Mixed-Member Proportional",
+          "body": "Կազմակերպում է Հարավային Կորեայի խորհրդարան (Unicameral, Semi-Mixed-Member Proportional) ընտրությունները:"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Unicameral",
+          "body": "17 (9 Provinces, 6 Metropolitan Cities, 1 Special City & 1 Self-Governing City)"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Հարավային Կորեա — Անկախ հանձնաժողով",
+          "body": "Սեուլ (2005-01-01)"
+        }
+      ]
+    },
+    "KW": {
+      "name": "Քուվեյթ",
+      "capital": "Էլ Քուվեյթ",
+      "emb_name": "Քուվեյթ — Կառավարական / Նախարարություն",
+      "emb_native": "إدارة شؤون الانتخابات",
+      "chamber_name": "Majles Al-Ommah (National Assembly)",
+      "legal_citation": "1962 Սահմանադրություն (Քուվեյթ) (կասեցված (2024))",
+      "legal_summary": "Քուվեյթ — Կառավարական / Նախարարություն՝ Կառավարական / Նախարարություն, կենտրոնակայանը՝ Էլ Քուվեյթ: Իրավական հիմքը՝ 1962 Սահմանադրություն (Քուվեյթ) (կասեցված (2024)):",
+      "elections_conducted": "Կազմակերպում է Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV)) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ 21 տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "1962 Սահմանադրություն (Քուվեյթ) (կասեցված (2024)) · Էլ Քուվեյթ",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Քուվեյթ-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "65 · West Asia",
+      "timeline": [
+        {
+          "year": "1962",
+          "title": "01 · Սահմանադրական հիմք",
+          "detail": "Քուվեյթ — Կառավարական / Նախարարություն (Էլ Քուվեյթ)"
+        },
+        {
+          "year": "Charter",
+          "title": "Հիմնական իրավական ակտ",
+          "detail": "1962 Սահմանադրություն (Քուվեյթ) (կասեցված (2024))"
+        },
+        {
+          "year": "2024",
+          "title": "Անցկացվող ընտրություններ",
+          "detail": "2024-04-04"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "21",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ 21 տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Անցկացվող ընտրություններ",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Կազմակերպում է Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV)) ընտրությունները:"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Unicameral",
+          "body": "6 Governorates"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Քուվեյթ — Կառավարական / Նախարարություն",
+          "body": "Էլ Քուվեյթ (2024-02-01)"
+        }
+      ]
+    },
+    "KZ": {
+      "name": "Ղազախստան",
+      "capital": "Աստանա",
+      "emb_name": "Ղազախստան — Անկախ հանձնաժողով",
+      "emb_native": "Қазақстан Республикасы Орталық сайлау комиссиясы",
+      "chamber_name": "Ղազախստանի Հանրապետության խորհրդարան",
+      "legal_citation": "2026 վերանայված Սահմանադրություն (Ղազախստան)",
+      "legal_summary": "Ղազախստան — Անկախ հանձնաժողով՝ Անկախ հանձնաժողով, կենտրոնակայանը՝ Աստանա: Իրավական հիմքը՝ 2026 վերանայված Սահմանադրություն (Ղազախստան):",
+      "elections_conducted": "Կազմակերպում է Ղազախստանի Հանրապետության խորհրդարան (Unicameral, List Proportional Representation) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "2026 վերանայված Սահմանադրություն (Ղազախստան) · Աստանա",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Ղազախստան-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "145 · Central Asia",
+      "timeline": [
+        {
+          "year": "1993",
+          "title": "Անցկացվող ընտրություններ",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "1995",
+          "title": "01 · Սահմանադրական հիմք",
+          "detail": "Ղազախստան — Անկախ հանձնաժողով (Աստանա)"
+        },
+        {
+          "year": "2023",
+          "title": "Անցկացվող ընտրություններ",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2026-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "18",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Անցկացվող ընտրություններ",
+          "title": "List Proportional Representation",
+          "body": "Կազմակերպում է Ղազախստանի Հանրապետության խորհրդարան (Unicameral, List Proportional Representation) ընտրությունները:"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Unicameral",
+          "body": "20 (17 Regions & 3 Cities: Astana, Almaty, Shymkent)"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Ղազախստան — Անկախ հանձնաժողով",
+          "body": "Աստանա (2026-07-01)"
+        }
+      ]
+    },
+    "LA": {
+      "name": "Լաոս",
+      "capital": "Վիենտյան",
+      "emb_name": "Լաոս — Կառավարական / Նախարարություն",
+      "emb_native": "ຄະນະກຳມະການເລືອກຕັ້ງລະດັບຊາດ",
+      "chamber_name": "Sapha Heng Xat (National Assembly)",
+      "legal_citation": "Սահմանադրություն (Լաոս)",
+      "legal_summary": "Լաոս — Կառավարական / Նախարարություն՝ Կառավարական / Նախարարություն, կենտրոնակայանը՝ Վիենտյան: Իրավական հիմքը՝ Սահմանադրություն (Լաոս):",
+      "elections_conducted": "Կազմակերպում է Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "Սահմանադրություն (Լաոս) · Վիենտյան",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Լաոս-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "175 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Հիմնական իրավական ակտ",
+          "detail": "Սահմանադրություն (Լաոս)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "18",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Անցկացվող ընտրություններ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Կազմակերպում է Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) ընտրությունները:"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Unicameral",
+          "body": "18 (17 Provinces & Vientiane Prefecture)"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Լաոս — Կառավարական / Նախարարություն",
+          "body": "Վիենտյան (2026-02-22)"
+        }
+      ]
+    },
+    "LB": {
+      "name": "Լիբանան",
+      "capital": "Բեյրութ",
+      "emb_name": "Լիբանան — Խառը վերահսկողություն",
+      "emb_native": "هيئة الإشراف على الانتخابات",
+      "chamber_name": "Majlis Al-Nuwwab (National Assembly)",
+      "legal_citation": "Սահմանադրություն (Լիբանան)",
+      "legal_summary": "Լիբանան — Խառը վերահսկողություն՝ Խառը վերահսկողություն, կենտրոնակայանը՝ Բեյրութ: Իրավական հիմքը՝ Սահմանադրություն (Լիբանան):",
+      "elections_conducted": "Կազմակերպում է Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ 21 տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "Սահմանադրություն (Լիբանան) · Բեյրութ",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Լիբանան-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "128 · West Asia",
+      "timeline": [
+        {
+          "year": "2017",
+          "title": "01 · Սահմանադրական հիմք",
+          "detail": "Լիբանան — Խառը վերահսկողություն (Բեյրութ)"
+        },
+        {
+          "year": "Charter",
+          "title": "Հիմնական իրավական ակտ",
+          "detail": "Սահմանադրություն (Լիբանան)"
+        },
+        {
+          "year": "2022",
+          "title": "Անցկացվող ընտրություններ",
+          "detail": "2022-05-15"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "21",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ 21 տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Անցկացվող ընտրություններ",
+          "title": "List Proportional Representation",
+          "body": "Կազմակերպում է Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation) ընտրությունները:"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Unicameral",
+          "body": "9 Governorates"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Լիբանան — Խառը վերահսկողություն",
+          "body": "Բեյրութ (2020-01-01)"
+        }
+      ]
+    },
+    "LK": {
+      "name": "Շրի Լանկա",
+      "capital": "Կոլոմբո",
+      "emb_name": "Շրի Լանկա — Անկախ հանձնաժողով",
+      "emb_native": "මැතිවරණ කොමිෂන් සභාව",
+      "chamber_name": "Parliament",
+      "legal_citation": "Սահմանադրություն (Շրի Լանկա), Գլուխ XIV A (19th & 21st Փոփոխություններ)",
+      "legal_summary": "Շրի Լանկա — Անկախ հանձնաժողով՝ Անկախ հանձնաժողով, կենտրոնակայանը՝ Կոլոմբո: Իրավական հիմքը՝ Սահմանադրություն (Շրի Լանկա), Գլուխ XIV A (19th & 21st Փոփոխություններ):",
+      "elections_conducted": "Կազմակերպում է Parliament (Unicameral, List Proportional Representation) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "Սահմանադրություն (Շրի Լանկա), Գլուխ XIV A (19th & 21st Փոփոխություններ) · Կոլոմբո",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Շրի Լանկա-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "225 · South Asia",
+      "timeline": [
+        {
+          "year": "2015",
+          "title": "01 · Սահմանադրական հիմք",
+          "detail": "Շրի Լանկա — Անկախ հանձնաժողով (Կոլոմբո)"
+        },
+        {
+          "year": "Charter",
+          "title": "Հիմնական իրավական ակտ",
+          "detail": "Սահմանադրություն (Շրի Լանկա), Գլուխ XIV A (19th & 21st Փոփոխություններ)"
+        },
+        {
+          "year": "2024",
+          "title": "Անցկացվող ընտրություններ",
+          "detail": "2024-11-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "18",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Անցկացվող ընտրություններ",
+          "title": "List Proportional Representation",
+          "body": "Կազմակերպում է Parliament (Unicameral, List Proportional Representation) ընտրությունները:"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Unicameral",
+          "body": "9 Provinces (25 Districts)"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Շրի Լանկա — Անկախ հանձնաժողով",
+          "body": "Կոլոմբո (2005-01-01)"
+        }
+      ]
+    },
+    "MM": {
+      "name": "Մյանմա",
+      "capital": "Նայպյիդաու",
+      "emb_name": "Մյանմա — Կառավարական / Նախարարություն",
+      "emb_native": "ပြည်ထောင်စု ရွေးကောက်ပွဲ ကော်မရှင်",
+      "chamber_name": "Pyithu Hluttaw (House of Representatives)",
+      "legal_citation": "2008 Սահմանադրություն (Հոդվածներ 398–403)",
+      "legal_summary": "Մյանմա — Կառավարական / Նախարարություն՝ Կառավարական / Նախարարություն, կենտրոնակայանը՝ Նայպյիդաու: Իրավական հիմքը՝ 2008 Սահմանադրություն (Հոդվածներ 398–403):",
+      "elections_conducted": "Կազմակերպում է Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "2008 Սահմանադրություն (Հոդվածներ 398–403) · Նայպյիդաու",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Մյանմա-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "440 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2010",
+          "title": "01 · Սահմանադրական հիմք",
+          "detail": "Մյանմա — Կառավարական / Նախարարություն (Նայպյիդաու)"
+        },
+        {
+          "year": "Charter",
+          "title": "Հիմնական իրավական ակտ",
+          "detail": "2008 Սահմանադրություն (Հոդվածներ 398–403)"
+        },
+        {
+          "year": "2020",
+          "title": "Անցկացվող ընտրություններ",
+          "detail": "2020-11-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2022-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "18",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Անցկացվող ընտրություններ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Կազմակերպում է Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) ընտրությունները:"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Bicameral",
+          "body": "15 (7 Regions, 7 States & Naypyidaw Union Territory)"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Մյանմա — Կառավարական / Նախարարություն",
+          "body": "Նայպյիդաու (2022-03-01)"
+        }
+      ]
+    },
+    "MN": {
+      "name": "Մոնղոլիա",
+      "capital": "Ուլան Բատոր",
+      "emb_name": "Մոնղոլիա — Անկախ հանձնաժողով",
+      "emb_native": "Монгол Улсын Сонгуулийн Ерөнхий Хороо",
+      "chamber_name": "Ulsiin Ih Hural (State Great Hural)",
+      "legal_citation": "Սահմանադրություն (Մոնղոլիա) (1992)",
+      "legal_summary": "Մոնղոլիա — Անկախ հանձնաժողով՝ Անկախ հանձնաժողով, կենտրոնակայանը՝ Ուլան Բատոր: Իրավական հիմքը՝ Սահմանադրություն (Մոնղոլիա) (1992):",
+      "elections_conducted": "Կազմակերպում է Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "Սահմանադրություն (Մոնղոլիա) (1992) · Ուլան Բատոր",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Մոնղոլիա-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "126 · East Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Սահմանադրական հիմք",
+          "detail": "Մոնղոլիա — Անկախ հանձնաժողով (Ուլան Բատոր)"
+        },
+        {
+          "year": "Charter",
+          "title": "Հիմնական իրավական ակտ",
+          "detail": "Սահմանադրություն (Մոնղոլիա) (1992)"
+        },
+        {
+          "year": "2024",
+          "title": "Անցկացվող ընտրություններ",
+          "detail": "2024-06-28"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2024-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "18",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Անցկացվող ընտրություններ",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Կազմակերպում է Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot) ընտրությունները:"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Unicameral",
+          "body": "22 (21 Aimags & Ulaanbaatar Capital City)"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Մոնղոլիա — Անկախ հանձնաժողով",
+          "body": "Ուլան Բատոր (2024-06-01)"
+        }
+      ]
+    },
+    "MV": {
+      "name": "Մալդիվներ",
+      "capital": "Մալե",
+      "emb_name": "Մալդիվներ — Անկախ հանձնաժողով",
+      "emb_native": "އިލެކްޝަންސް ކޮމިޝަން",
+      "chamber_name": "Majlis (People's Majlis)",
+      "legal_citation": "Սահմանադրություն (Հանրապետություն Մալդիվներ) (2008), Հոդվածներ 167–178",
+      "legal_summary": "Մալդիվներ — Անկախ հանձնաժողով՝ Անկախ հանձնաժողով, կենտրոնակայանը՝ Մալե: Իրավական հիմքը՝ Սահմանադրություն (Հանրապետություն Մալդիվներ) (2008), Հոդվածներ 167–178:",
+      "elections_conducted": "Կազմակերպում է Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "Սահմանադրություն (Հանրապետություն Մալդիվներ) (2008), Հոդվածներ 167–178 · Մալե",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Մալդիվներ-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "93 · South Asia",
+      "timeline": [
+        {
+          "year": "2008",
+          "title": "01 · Սահմանադրական հիմք",
+          "detail": "Մալդիվներ — Անկախ հանձնաժողով (Մալե)"
+        },
+        {
+          "year": "Charter",
+          "title": "Հիմնական իրավական ակտ",
+          "detail": "Սահմանադրություն (Հանրապետություն Մալդիվներ) (2008), Հոդվածներ 167–178"
+        },
+        {
+          "year": "2024",
+          "title": "Անցկացվող ընտրություններ",
+          "detail": "2024-04-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "18",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Անցկացվող ընտրություններ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Կազմակերպում է Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)) ընտրությունները:"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Unicameral",
+          "body": "20 Atolls & 5 Cities"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Մալդիվներ — Անկախ հանձնաժողով",
+          "body": "Մալե (2024-04-01)"
+        }
+      ]
+    },
+    "MY": {
+      "name": "Մալայզիա",
+      "capital": "Կուալա Լումպուր",
+      "emb_name": "Մալայզիա — Անկախ հանձնաժողով",
+      "emb_native": "Suruhanjaya Pilihan Raya Malaysia",
+      "chamber_name": "Dewan Rakyat (House of Representatives)",
+      "legal_citation": "Դաշնային սահմանադրություն (Մալայզիա), Հոդվածներ 113–120",
+      "legal_summary": "Մալայզիա — Անկախ հանձնաժողով՝ Անկախ հանձնաժողով, կենտրոնակայանը՝ Կուալա Լումպուր: Իրավական հիմքը՝ Դաշնային սահմանադրություն (Մալայզիա), Հոդվածներ 113–120:",
+      "elections_conducted": "Կազմակերպում է Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "Դաշնային սահմանադրություն (Մալայզիա), Հոդվածներ 113–120 · Կուալա Լումպուր",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Մալայզիա-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "223 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1957",
+          "title": "01 · Սահմանադրական հիմք",
+          "detail": "Մալայզիա — Անկախ հանձնաժողով (Կուալա Լումպուր)"
+        },
+        {
+          "year": "Charter",
+          "title": "Հիմնական իրավական ակտ",
+          "detail": "Դաշնային սահմանադրություն (Մալայզիա), Հոդվածներ 113–120"
+        },
+        {
+          "year": "2022",
+          "title": "Անցկացվող ընտրություններ",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2022-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "18",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Անցկացվող ընտրություններ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Կազմակերպում է Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) ընտրությունները:"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Bicameral",
+          "body": "16 (13 States & 3 Federal Territories)"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Մալայզիա — Անկախ հանձնաժողով",
+          "body": "Կուալա Լումպուր (2022-12-01)"
+        }
+      ]
+    },
+    "NP": {
+      "name": "Նեպալ",
+      "capital": "Կատմանդու",
+      "emb_name": "Նեպալ — Անկախ հանձնաժողով",
+      "emb_native": "निर्वाचन आयोग, नेपाल",
+      "chamber_name": "Pratinidhi Sabha (House of Representatives)",
+      "legal_citation": "Սահմանադրություն (Նեպալ) (2015), Մաս 24 (Հոդվածներ 245–247)",
+      "legal_summary": "Նեպալ — Անկախ հանձնաժողով՝ Անկախ հանձնաժողով, կենտրոնակայանը՝ Կատմանդու: Իրավական հիմքը՝ Սահմանադրություն (Նեպալ) (2015), Մաս 24 (Հոդվածներ 245–247):",
+      "elections_conducted": "Կազմակերպում է Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "Սահմանադրություն (Նեպալ) (2015), Մաս 24 (Հոդվածներ 245–247) · Կատմանդու",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Նեպալ-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "275 · South Asia",
+      "timeline": [
+        {
+          "year": "1951",
+          "title": "01 · Սահմանադրական հիմք",
+          "detail": "Նեպալ — Անկախ հանձնաժողով (Կատմանդու)"
+        },
+        {
+          "year": "Charter",
+          "title": "Հիմնական իրավական ակտ",
+          "detail": "Սահմանադրություն (Նեպալ) (2015), Մաս 24 (Հոդվածներ 245–247)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "18",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Անցկացվող ընտրություններ",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Կազմակերպում է Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) ընտրությունները:"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Bicameral",
+          "body": "7 Provinces (77 Districts)"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Նեպալ — Անկախ հանձնաժողով",
+          "body": "Կատմանդու (2026-01-25)"
+        }
+      ]
+    },
+    "OM": {
+      "name": "Օման",
+      "capital": "Մասկատ",
+      "emb_name": "Օման — Կառավարական / Նախարարություն",
+      "emb_native": "اللجنة الرئيسية للانتخابات",
+      "chamber_name": "Majles A'Shura (Shura Council)",
+      "legal_citation": "Հիմնական կանոնադրություն (Պետություն) (2021 Թագավորական հրամանագիր)",
+      "legal_summary": "Օման — Կառավարական / Նախարարություն՝ Կառավարական / Նախարարություն, կենտրոնակայանը՝ Մասկատ: Իրավական հիմքը՝ Հիմնական կանոնադրություն (Պետություն) (2021 Թագավորական հրամանագիր):",
+      "elections_conducted": "Կազմակերպում է Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ 21 տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "Հիմնական կանոնադրություն (Պետություն) (2021 Թագավորական հրամանագիր) · Մասկատ",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Օման-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "90 · West Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · Սահմանադրական հիմք",
+          "detail": "Օման — Կառավարական / Նախարարություն (Մասկատ)"
+        },
+        {
+          "year": "Charter",
+          "title": "Հիմնական իրավական ակտ",
+          "detail": "Հիմնական կանոնադրություն (Պետություն) (2021 Թագավորական հրամանագիր)"
+        },
+        {
+          "year": "2023",
+          "title": "Անցկացվող ընտրություններ",
+          "detail": "2023-10-29"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2023-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "21",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ 21 տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Անցկացվող ընտրություններ",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Կազմակերպում է Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)) ընտրությունները:"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Bicameral",
+          "body": "11 Governorates"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Օման — Կառավարական / Նախարարություն",
+          "body": "Մասկատ (2023-11-01)"
+        }
+      ]
+    },
+    "PH": {
+      "name": "Ֆիլիպիններ",
+      "capital": "Մանիլա",
+      "emb_name": "Ֆիլիպիններ — Անկախ հանձնաժողով",
+      "emb_native": "Komisyon sa Halalan",
+      "chamber_name": "Kapulungan Ng Mga Kinatawan (House of Representatives)",
+      "legal_citation": "1987 Սահմանադրություն Ֆիլիպիններ, Հոդված IX-C",
+      "legal_summary": "Ֆիլիպիններ — Անկախ հանձնաժողով՝ Անկախ հանձնաժողով, կենտրոնակայանը՝ Մանիլա: Իրավական հիմքը՝ 1987 Սահմանադրություն Ֆիլիպիններ, Հոդված IX-C:",
+      "elections_conducted": "Կազմակերպում է Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "1987 Սահմանադրություն Ֆիլիպիններ, Հոդված IX-C · Մանիլա",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Ֆիլիպիններ-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "317 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1940",
+          "title": "01 · Սահմանադրական հիմք",
+          "detail": "Ֆիլիպիններ — Անկախ հանձնաժողով (Մանիլա)"
+        },
+        {
+          "year": "Charter",
+          "title": "Հիմնական իրավական ակտ",
+          "detail": "1987 Սահմանադրություն Ֆիլիպիններ, Հոդված IX-C"
+        },
+        {
+          "year": "2025",
+          "title": "Անցկացվող ընտրություններ",
+          "detail": "2025-05-12"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2025-05-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "18",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Անցկացվող ընտրություններ",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Կազմակերպում է Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) ընտրությունները:"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Bicameral",
+          "body": "18 Regions (82 Provinces)"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Ֆիլիպիններ — Անկախ հանձնաժողով",
+          "body": "Մանիլա (2025-05-12)"
+        }
+      ]
+    },
+    "PK": {
+      "name": "Պակիստան",
+      "capital": "Իսլամաբադ",
+      "emb_name": "Պակիստան — Անկախ հանձնաժողով",
+      "emb_native": "الیکشن کمیشن آف پاکستان",
+      "chamber_name": "Պակիստանի խորհրդարան",
+      "legal_citation": "Սահմանադրություն (Պակիստան), Մաս VIII (Հոդվածներ 213–226)",
+      "legal_summary": "Պակիստան — Անկախ հանձնաժողով՝ Անկախ հանձնաժողով, կենտրոնակայանը՝ Իսլամաբադ: Իրավական հիմքը՝ Սահմանադրություն (Պակիստան), Մաս VIII (Հոդվածներ 213–226):",
+      "elections_conducted": "Կազմակերպում է Պակիստանի խորհրդարան (Bicameral, First-Past-the-Post (FPTP)) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "Սահմանադրություն (Պակիստան), Մաս VIII (Հոդվածներ 213–226) · Իսլամաբադ",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Պակիստան-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "266 · South Asia",
+      "timeline": [
+        {
+          "year": "1956",
+          "title": "01 · Սահմանադրական հիմք",
+          "detail": "Պակիստան — Անկախ հանձնաժողով (Իսլամաբադ)"
+        },
+        {
+          "year": "Charter",
+          "title": "Հիմնական իրավական ակտ",
+          "detail": "Սահմանադրություն (Պակիստան), Մաս VIII (Հոդվածներ 213–226)"
+        },
+        {
+          "year": "2024",
+          "title": "Անցկացվող ընտրություններ",
+          "detail": "2024-02-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "18",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Անցկացվող ընտրություններ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Կազմակերպում է Պակիստանի խորհրդարան (Bicameral, First-Past-the-Post (FPTP)) ընտրությունները:"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Bicameral",
+          "body": "4 Provinces & 1 Federal Territory (ICT)"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Պակիստան — Անկախ հանձնաժողով",
+          "body": "Իսլամաբադ (2024-04-01)"
+        }
+      ]
+    },
+    "PS": {
+      "name": "Պաղեստին",
+      "capital": "Ռամալա",
+      "emb_name": "Պաղեստին — Անկախ հանձնաժողով",
+      "emb_native": "لجنة الانتخابات المركزية الفلسطينية",
+      "chamber_name": "Պաղեստին",
+      "legal_citation": "Պաղեստինի հիմնական օրենք",
+      "legal_summary": "Պաղեստին — Անկախ հանձնաժողով՝ Անկախ հանձնաժողով, կենտրոնակայանը՝ Ռամալա: Իրավական հիմքը՝ Պաղեստինի հիմնական օրենք:",
+      "elections_conducted": "Կազմակերպում է Պաղեստին (not_applicable, Not applicable) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ — տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "Պաղեստինի հիմնական օրենք · Ռամալա",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Պաղեստին-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "0 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · Սահմանադրական հիմք",
+          "detail": "Պաղեստին — Անկախ հանձնաժողով (Ռամալա)"
+        },
+        {
+          "year": "Charter",
+          "title": "Հիմնական իրավական ակտ",
+          "detail": "Պաղեստինի հիմնական օրենք"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2026-12-27)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "—",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ — տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Անցկացվող ընտրություններ",
+          "title": "Not applicable",
+          "body": "Կազմակերպում է Պաղեստին (not_applicable, Not applicable) ընտրությունները:"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "not_applicable",
+          "body": "16 Governorates (11 West Bank, 5 Gaza Strip)"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Պաղեստին — Անկախ հանձնաժողով",
+          "body": "Ռամալա (2026-12-27)"
+        }
+      ]
+    },
+    "QA": {
+      "name": "Կատար",
+      "capital": "Դոհա",
+      "emb_name": "Կատար — Խորհրդատվական / ՏԻՄ",
+      "emb_native": "اللجنة الإشرافية على انتخابات مجلس الشورى",
+      "chamber_name": "Majlis Al-Shura (Shura Council)",
+      "legal_citation": "Սահմանադրություն (Կատար) (փոփոխված · 2024 հանրաքվե)",
+      "legal_summary": "Կատար — Խորհրդատվական / ՏԻՄ՝ Խորհրդատվական / ՏԻՄ, կենտրոնակայանը՝ Դոհա: Իրավական հիմքը՝ Սահմանադրություն (Կատար) (փոփոխված · 2024 հանրաքվե):",
+      "elections_conducted": "Կազմակերպում է Majlis Al-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "Սահմանադրություն (Կատար) (փոփոխված · 2024 հանրաքվե) · Դոհա",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Կատար-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "Խորհրդատվական / ՏԻՄ",
+      "timeline": [
+        {
+          "year": "2021",
+          "title": "01 · Սահմանադրական հիմք",
+          "detail": "Կատար — Խորհրդատվական / ՏԻՄ (Դոհա)"
+        },
+        {
+          "year": "Charter",
+          "title": "Հիմնական իրավական ակտ",
+          "detail": "Սահմանադրություն (Կատար) (փոփոխված · 2024 հանրաքվե)"
+        },
+        {
+          "year": "2025",
+          "title": "Անցկացվող ընտրություններ",
+          "detail": "2025-10-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2025-11-13)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "Խորհրդատվական / ՏԻՄ",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Ղեկավարություն և նշանակում",
+          "title": "Սահմանադրություն (Կատար) (փոփոխված · 2024 հանրաքվե)",
+          "body": "Դոհա"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Unicameral",
+          "body": "8 Municipalities"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Կատար — Խորհրդատվական / ՏԻՄ",
+          "body": "Դոհա (2025-11-13)"
+        }
+      ]
+    },
+    "SA": {
+      "name": "Սաուդյան Արաբիա",
+      "capital": "Ալ-Ռիադ",
+      "emb_name": "Սաուդյան Արաբիա — Խորհրդատվական / ՏԻՄ",
+      "emb_native": "اللجنة العامة للانتخابات البلدية",
+      "chamber_name": "Majlis Ash-Shura (Shura Council)",
+      "legal_citation": "Հիմնական օրենք (Կառավարում) (1992)",
+      "legal_summary": "Սաուդյան Արաբիա — Խորհրդատվական / ՏԻՄ՝ Խորհրդատվական / ՏԻՄ, կենտրոնակայանը՝ Ալ-Ռիադ: Իրավական հիմքը՝ Հիմնական օրենք (Կառավարում) (1992):",
+      "elections_conducted": "Կազմակերպում է Majlis Ash-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ N/A տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "Հիմնական օրենք (Կառավարում) (1992) · Ալ-Ռիադ",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Սաուդյան Արաբիա-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "Խորհրդատվական / ՏԻՄ",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "Անցկացվող ընտրություններ",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2005",
+          "title": "Անցկացվող ընտրություններ",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2015",
+          "title": "Անցկացվող ընտրություններ",
+          "detail": "2024-09-02"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "Խորհրդատվական / ՏԻՄ",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ N/A տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Ղեկավարություն և նշանակում",
+          "title": "Հիմնական օրենք (Կառավարում) (1992)",
+          "body": "Ալ-Ռիադ"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Unicameral",
+          "body": "13 Administrative Regions"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Սաուդյան Արաբիա — Խորհրդատվական / ՏԻՄ",
+          "body": "Ալ-Ռիադ (2020-10-01)"
+        }
+      ]
+    },
+    "SG": {
+      "name": "Սինգապուր",
+      "capital": "Սինգապուր",
+      "emb_name": "Սինգապուր — Կառավարական / Նախարարություն",
+      "emb_native": "Jabatan Pilihan Raya Singapura",
+      "chamber_name": "Parliament",
+      "legal_citation": "Սահմանադրություն (Սինգապուր), Մաս VI",
+      "legal_summary": "Սինգապուր — Կառավարական / Նախարարություն՝ Կառավարական / Նախարարություն, կենտրոնակայանը՝ Սինգապուր: Իրավական հիմքը՝ Սահմանադրություն (Սինգապուր), Մաս VI:",
+      "elections_conducted": "Կազմակերպում է Parliament (Unicameral, Multi-Member GRC & SMC (FPTP)) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ 21 տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "Սահմանադրություն (Սինգապուր), Մաս VI · Սինգապուր",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Սինգապուր-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "108 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · Սահմանադրական հիմք",
+          "detail": "Սինգապուր — Կառավարական / Նախարարություն (Սինգապուր)"
+        },
+        {
+          "year": "Charter",
+          "title": "Հիմնական իրավական ակտ",
+          "detail": "Սահմանադրություն (Սինգապուր), Մաս VI"
+        },
+        {
+          "year": "2025",
+          "title": "Անցկացվող ընտրություններ",
+          "detail": "2025-05-03"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2025-05-03)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "21",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ 21 տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Անցկացվող ընտրություններ",
+          "title": "Multi-Member GRC & SMC (FPTP)",
+          "body": "Կազմակերպում է Parliament (Unicameral, Multi-Member GRC & SMC (FPTP)) ընտրությունները:"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Unicameral",
+          "body": "City-State (5 CDC Districts; dynamic SMCs & GRCs)"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Սինգապուր — Կառավարական / Նախարարություն",
+          "body": "Սինգապուր (2025-05-03)"
+        }
+      ]
+    },
+    "SY": {
+      "name": "Սիրիա",
+      "capital": "Դամասկոս",
+      "emb_name": "Սիրիա — Խորհրդատվական / ՏԻՄ",
+      "emb_native": "اللجنة القضائية العليا للانتخابات",
+      "chamber_name": "Սիրիայի ժողովրդական խորհուրդ",
+      "legal_citation": "2025 Անցումային սահմանադրական հռչակագիր (2024)",
+      "legal_summary": "Սիրիա — Խորհրդատվական / ՏԻՄ՝ Խորհրդատվական / ՏԻՄ, կենտրոնակայանը՝ Դամասկոս: Իրավական հիմքը՝ 2025 Անցումային սահմանադրական հռչակագիր (2024):",
+      "elections_conducted": "Կազմակերպում է Սիրիայի ժողովրդական խորհուրդ (Unicameral, Transitional (2025 Constitutional Declaration)) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "2025 Անցումային սահմանադրական հռչակագիր (2024) · Դամասկոս",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Սիրիա-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "Խորհրդատվական / ՏԻՄ",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "Անցկացվող ընտրություններ",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2024",
+          "title": "Անցկացվող ընտրություններ",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2025",
+          "title": "Անցկացվող ընտրություններ",
+          "detail": "2025-10-05"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "Խորհրդատվական / ՏԻՄ",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Ղեկավարություն և նշանակում",
+          "title": "2025 Անցումային սահմանադրական հռչակագիր (2024)",
+          "body": "Դամասկոս"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Unicameral",
+          "body": "14 Governorates"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Սիրիա — Խորհրդատվական / ՏԻՄ",
+          "body": "Դամասկոս (2025-12-18)"
+        }
+      ]
+    },
+    "TH": {
+      "name": "Թաիլանդ",
+      "capital": "Բանգկոկ",
+      "emb_name": "Թաիլանդ — Անկախ հանձնաժողով",
+      "emb_native": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "chamber_name": "Saphaphuthan Ratsadon (House of Representatives)",
+      "legal_citation": "2017 Սահմանադրություն (Թաիլանդ), Գլուխ XII (Բաժիններ 222–227)",
+      "legal_summary": "Թաիլանդ — Անկախ հանձնաժողով՝ Անկախ հանձնաժողով, կենտրոնակայանը՝ Բանգկոկ: Իրավական հիմքը՝ 2017 Սահմանադրություն (Թաիլանդ), Գլուխ XII (Բաժիններ 222–227):",
+      "elections_conducted": "Կազմակերպում է Saphaphuthan Ratsadon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "2017 Սահմանադրություն (Թաիլանդ), Գլուխ XII (Բաժիններ 222–227) · Բանգկոկ",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Թաիլանդ-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · Սահմանադրական հիմք",
+          "detail": "Թաիլանդ — Անկախ հանձնաժողով (Բանգկոկ)"
+        },
+        {
+          "year": "Charter",
+          "title": "Հիմնական իրավական ակտ",
+          "detail": "2017 Սահմանադրություն (Թաիլանդ), Գլուխ XII (Բաժիններ 222–227)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "18",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Անցկացվող ընտրություններ",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Կազմակերպում է Saphaphuthan Ratsadon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) ընտրությունները:"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Bicameral",
+          "body": "77 (76 Provinces & Bangkok Special Administrative Area)"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Թաիլանդ — Անկախ հանձնաժողով",
+          "body": "Բանգկոկ (2024-07-26)"
+        }
+      ]
+    },
+    "TJ": {
+      "name": "Տաջիկստան",
+      "capital": "Դուշանբե",
+      "emb_name": "Տաջիկստան — Կառավարական / Նախարարություն",
+      "emb_native": "Комиссияи марказии интихобот ва раъйпурсӣ",
+      "chamber_name": "Majlisi namoyandogon (House of Representatives)",
+      "legal_citation": "Սահմանադրություն (Տաջիկստան)",
+      "legal_summary": "Տաջիկստան — Կառավարական / Նախարարություն՝ Կառավարական / Նախարարություն, կենտրոնակայանը՝ Դուշանբե: Իրավական հիմքը՝ Սահմանադրություն (Տաջիկստան):",
+      "elections_conducted": "Կազմակերպում է Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "Սահմանադրություն (Տաջիկստան) · Դուշանբե",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Տաջիկստան-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "63 · Central Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · Սահմանադրական հիմք",
+          "detail": "Տաջիկստան — Կառավարական / Նախարարություն (Դուշանբե)"
+        },
+        {
+          "year": "Charter",
+          "title": "Հիմնական իրավական ակտ",
+          "detail": "Սահմանադրություն (Տաջիկստան)"
+        },
+        {
+          "year": "2025",
+          "title": "Անցկացվող ընտրություններ",
+          "detail": "2025-03-02"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2021-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "18",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Անցկացվող ընտրություններ",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Կազմակերպում է Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) ընտրությունները:"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Bicameral",
+          "body": "5 (2 Regions, GBAO Autonomous Region, Districts of Republican Subordination & Dushanbe)"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Տաջիկստան — Կառավարական / Նախարարություն",
+          "body": "Դուշանբե (2021-12-01)"
+        }
+      ]
+    },
+    "TL": {
+      "name": "Արևելյան Թիմոր",
+      "capital": "Դիլի",
+      "emb_name": "Արևելյան Թիմոր — Անկախ հանձնաժողով",
+      "emb_native": "Comissão Nacional de Eleições",
+      "chamber_name": "National Parliament",
+      "legal_citation": "Սահմանադրություն (Արևելյան Թիմոր), Բաժին 65",
+      "legal_summary": "Արևելյան Թիմոր — Անկախ հանձնաժողով՝ Անկախ հանձնաժողով, կենտրոնակայանը՝ Դիլի: Իրավական հիմքը՝ Սահմանադրություն (Արևելյան Թիմոր), Բաժին 65:",
+      "elections_conducted": "Կազմակերպում է National Parliament (Unicameral, List Proportional Representation) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ 17 տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "Սահմանադրություն (Արևելյան Թիմոր), Բաժին 65 · Դիլի",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Արևելյան Թիմոր-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "65 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Սահմանադրական հիմք",
+          "detail": "Արևելյան Թիմոր — Անկախ հանձնաժողով (Դիլի)"
+        },
+        {
+          "year": "Charter",
+          "title": "Հիմնական իրավական ակտ",
+          "detail": "Սահմանադրություն (Արևելյան Թիմոր), Բաժին 65"
+        },
+        {
+          "year": "2023",
+          "title": "Անցկացվող ընտրություններ",
+          "detail": "2023-05-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2007-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "17",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ 17 տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Անցկացվող ընտրություններ",
+          "title": "List Proportional Representation",
+          "body": "Կազմակերպում է National Parliament (Unicameral, List Proportional Representation) ընտրությունները:"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Unicameral",
+          "body": "14 (13 Municipalities & Oecusse Special Region)"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Արևելյան Թիմոր — Անկախ հանձնաժողով",
+          "body": "Դիլի (2007-06-01)"
+        }
+      ]
+    },
+    "TM": {
+      "name": "Թուրքմենստան",
+      "capital": "Աշխաբադ",
+      "emb_name": "Թուրքմենստան — Կառավարական / Նախարարություն",
+      "emb_native": "Türkmenistanda saýlawlary we sala salşyklary geçirmek boýunça merkezi topar",
+      "chamber_name": "Mejlis (Assembly)",
+      "legal_citation": "Սահմանադրություն (Թուրքմենստան)",
+      "legal_summary": "Թուրքմենստան — Կառավարական / Նախարարություն՝ Կառավարական / Նախարարություն, կենտրոնակայանը՝ Աշխաբադ: Իրավական հիմքը՝ Սահմանադրություն (Թուրքմենստան):",
+      "elections_conducted": "Կազմակերպում է Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP)) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "Սահմանադրություն (Թուրքմենստան) · Աշխաբադ",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Թուրքմենստան-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "125 · Central Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Սահմանադրական հիմք",
+          "detail": "Թուրքմենստան — Կառավարական / Նախարարություն (Աշխաբադ)"
+        },
+        {
+          "year": "Charter",
+          "title": "Հիմնական իրավական ակտ",
+          "detail": "Սահմանադրություն (Թուրքմենստան)"
+        },
+        {
+          "year": "2023",
+          "title": "Անցկացվող ընտրություններ",
+          "detail": "2023-03-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "18",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Անցկացվող ընտրություններ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Կազմակերպում է Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP)) ընտրությունները:"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Unicameral",
+          "body": "6 (5 Welayats & Ashgabat Capital City)"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Թուրքմենստան — Կառավարական / Նախարարություն",
+          "body": "Աշխաբադ (2005-01-01)"
+        }
+      ]
+    },
+    "TR": {
+      "name": "Թուրքիա",
+      "capital": "Անկարա",
+      "emb_name": "Թուրքիա — Անկախ հանձնաժողով",
+      "emb_native": "Yüksek Seçim Kurulu",
+      "chamber_name": "Թուրքիայի Ազգային մեծ ժողով",
+      "legal_citation": "Սահմանադրություն (Հանրապետություն Թուրքիա) (1982), Հոդված 79",
+      "legal_summary": "Թուրքիա — Անկախ հանձնաժողով՝ Անկախ հանձնաժողով, կենտրոնակայանը՝ Անկարա: Իրավական հիմքը՝ Սահմանադրություն (Հանրապետություն Թուրքիա) (1982), Հոդված 79:",
+      "elections_conducted": "Կազմակերպում է Թուրքիայի Ազգային մեծ ժողով (Unicameral, List Proportional Representation) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "Սահմանադրություն (Հանրապետություն Թուրքիա) (1982), Հոդված 79 · Անկարա",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Թուրքիա-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "600 · West Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · Սահմանադրական հիմք",
+          "detail": "Թուրքիա — Անկախ հանձնաժողով (Անկարա)"
+        },
+        {
+          "year": "Charter",
+          "title": "Հիմնական իրավական ակտ",
+          "detail": "Սահմանադրություն (Հանրապետություն Թուրքիա) (1982), Հոդված 79"
+        },
+        {
+          "year": "2023",
+          "title": "Անցկացվող ընտրություններ",
+          "detail": "2023-05-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2018-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "18",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Անցկացվող ընտրություններ",
+          "title": "List Proportional Representation",
+          "body": "Կազմակերպում է Թուրքիայի Ազգային մեծ ժողով (Unicameral, List Proportional Representation) ընտրությունները:"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Unicameral",
+          "body": "81 Provinces"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Թուրքիա — Անկախ հանձնաժողով",
+          "body": "Անկարա (2018-06-01)"
+        }
+      ]
+    },
+    "UZ": {
+      "name": "Ուզբեկստան",
+      "capital": "Տաշքենդ",
+      "emb_name": "Ուզբեկստան — Անկախ հանձնաժողով",
+      "emb_native": "Oʻzbekiston Respublikasi Markaziy saylov komissiyasi",
+      "chamber_name": "Qonunchilik palatasi (Legislative Chamber)",
+      "legal_citation": "Սահմանադրություն (Ուզբեկստան) (2023 վերանայված)",
+      "legal_summary": "Ուզբեկստան — Անկախ հանձնաժողով՝ Անկախ հանձնաժողով, կենտրոնակայանը՝ Տաշքենդ: Իրավական հիմքը՝ Սահմանադրություն (Ուզբեկստան) (2023 վերանայված):",
+      "elections_conducted": "Կազմակերպում է Qonunchilik palatasi (Legislative Chamber) (Bicameral, Parallel / Mixed Dual-Ballot) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "Սահմանադրություն (Ուզբեկստան) (2023 վերանայված) · Տաշքենդ",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Ուզբեկստան-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "150 · Central Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · Սահմանադրական հիմք",
+          "detail": "Ուզբեկստան — Անկախ հանձնաժողով (Տաշքենդ)"
+        },
+        {
+          "year": "Charter",
+          "title": "Հիմնական իրավական ակտ",
+          "detail": "Սահմանադրություն (Ուզբեկստան) (2023 վերանայված)"
+        },
+        {
+          "year": "2024",
+          "title": "Անցկացվող ընտրություններ",
+          "detail": "2024-10-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2024-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "18",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Անցկացվող ընտրություններ",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Կազմակերպում է Qonunchilik palatasi (Legislative Chamber) (Bicameral, Parallel / Mixed Dual-Ballot) ընտրությունները:"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Bicameral",
+          "body": "14 (12 Regions, Karakalpakstan Autonomous Republic & Tashkent City)"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Ուզբեկստան — Անկախ հանձնաժողով",
+          "body": "Տաշքենդ (2024-11-01)"
+        }
+      ]
+    },
+    "VN": {
+      "name": "Վիետնամ",
+      "capital": "Հանոյ",
+      "emb_name": "Վիետնամ — Կառավարական / Նախարարություն",
+      "emb_native": "Hội đồng Bầu cử Quốc gia",
+      "chamber_name": "Quoc-Hoi (National Assembly)",
+      "legal_citation": "2013 Սահմանադրություն (Վիետնամ), Հոդված 117",
+      "legal_summary": "Վիետնամ — Կառավարական / Նախարարություն՝ Կառավարական / Նախարարություն, կենտրոնակայանը՝ Հանոյ: Իրավական հիմքը՝ 2013 Սահմանադրություն (Վիետնամ), Հոդված 117:",
+      "elections_conducted": "Կազմակերպում է Quoc-Hoi (National Assembly) (Unicameral, Two-Round Majority) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "2013 Սահմանադրություն (Վիետնամ), Հոդված 117 · Հանոյ",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Վիետնամ-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1946",
+          "title": "Անցկացվող ընտրություններ",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2013",
+          "title": "Անցկացվող ընտրություններ",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2025",
+          "title": "Անցկացվող ընտրություններ",
+          "detail": "2026-03-15"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "18",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Անցկացվող ընտրություններ",
+          "title": "Two-Round Majority",
+          "body": "Կազմակերպում է Quoc-Hoi (National Assembly) (Unicameral, Two-Round Majority) ընտրությունները:"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Unicameral",
+          "body": "34 (28 Provinces & 6 Centrally Governed Cities)"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Վիետնամ — Կառավարական / Նախարարություն",
+          "body": "Հանոյ (2021-03-01)"
+        }
+      ]
+    },
+    "YE": {
+      "name": "Եմեն",
+      "capital": "Սանաա",
+      "emb_name": "Եմեն — Անկախ հանձնաժողով",
+      "emb_native": "اللجنة العليا للانتخابات والاستفتاء",
+      "chamber_name": "Majlis Annowab (House of Representatives)",
+      "legal_citation": "Սահմանադրություն (Եմեն) (1991, փոփոխված 2001)",
+      "legal_summary": "Եմեն — Անկախ հանձնաժողով՝ Անկախ հանձնաժողով, կենտրոնակայանը՝ Սանաա: Իրավական հիմքը՝ Սահմանադրություն (Եմեն) (1991, փոփոխված 2001):",
+      "elections_conducted": "Կազմակերպում է Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) ընտրությունները:",
+      "voter_registry_model": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:",
+      "leadership_and_tenure": "Սահմանադրություն (Եմեն) (1991, փոփոխված 2001) · Սանաա",
+      "dispute_adjudication": "Ընտրական վեճերը լուծվում են Եմեն-ի սահմանադրական դատական կարգով:",
+      "chamber_sub": "301 · West Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Սահմանադրական հիմք",
+          "detail": "Եմեն — Անկախ հանձնաժողով (Սանաա)"
+        },
+        {
+          "year": "Charter",
+          "title": "Հիմնական իրավական ակտ",
+          "detail": "Սահմանադրություն (Եմեն) (1991, փոփոխված 2001)"
+        },
+        {
+          "year": "2003",
+          "title": "Անցկացվող ընտրություններ",
+          "detail": "2003-04-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Պատմական փուլեր",
+          "detail": "IPU Parline / Wikidata (2019-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Ընտրողների գրանցում",
+          "title": "18",
+          "body": "Պաշտոնական ընտրողների ցուցակ՝ 18 տարիքից բարձր քաղաքացիների համար:"
+        },
+        {
+          "kicker": "Անցկացվող ընտրություններ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Կազմակերպում է Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) ընտրությունները:"
+        },
+        {
+          "kicker": "Վարչական բաժանում",
+          "title": "Bicameral",
+          "body": "22 (21 Governorates & Amanat Al Asimah / Sana'a Municipality)"
+        },
+        {
+          "kicker": "Պաշտոնական մարմին",
+          "title": "Եմեն — Անկախ հանձնաժողով",
+          "body": "Սանաա (2019-03-01)"
+        }
+      ]
+    }
+  }
+}

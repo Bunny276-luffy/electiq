@@ -1,0 +1,2860 @@
+{
+  "locale": "mr",
+  "ui": {
+    "nav_atlas": "नकाशा",
+    "nav_knowledge": "शिका व प्रश्नमंजुषा",
+    "nav_search": "शोधा",
+    "nav_countries": "देश",
+    "hero_kicker": "ELECTIQ // SOVEREIGN 48",
+    "hero_sub": "आशियातील ४८ राष्ट्रे. एक अवकाशीय नागरी अ‍ॅटलस.",
+    "hero_enter": "प्रदर्शन पहा",
+    "hero_vector": "2D वेक्टर नकाशा",
+    "globe_label": "3D फिरता ग्लोब",
+    "globe_pause": "थांबवा",
+    "globe_rotate": "फिरवा",
+    "legend_all": "सर्व",
+    "scroll_explore": "पुढे पहा",
+    "replay_intro": "पुन्हा पहा",
+    "view_civic": "संसद भवन →",
+    "native_toggle_label": "अधिकृत मूळ लिपी",
+    "locale_toggle_label": "भाषा",
+    "act02_eyebrow": "अध्याय 02 · वैधानिक कागदपत्र व निवडणूक आयोग",
+    "act03_eyebrow": "अध्याय 03 · प्रदेश व विधिमंडळ आकार",
+    "act04_eyebrow": "अध्याय 04 · नागरिक मताधिकार",
+    "act04_title": "मतदार यादीपासून प्रमाणित जागेपर्यंत",
+    "act04_title_consult": "मतदार यादीपासून प्रमाणित जागेपर्यंत",
+    "tab_charter": "01 · संवैधानिक आधार",
+    "tab_powers": "02 · आयोगाचे अधिकार व यादी",
+    "tab_timeline": "03 · ऐतिहासिक टप्पे",
+    "field_legal_citation": "मुख्य कायदेशीर दस्तऐवज",
+    "field_elections_conducted": "घेतल्या जाणाऱ्या निवडणुका",
+    "field_voter_registry": "मतदार नोंदणी पद्धत",
+    "field_leadership": "नेतृत्व व नियुक्ती",
+    "field_dispute": "वाद निवारण",
+    "field_admin_territory": "प्रशासकीय विभाग",
+    "field_simple_majority": "साधे बहुमत (50%+1)",
+    "field_two_thirds": "दोन-तृतीयांश मर्यादा",
+    "field_full_chamber": "संपूर्ण सभागृह",
+    "source_reference": "स्रोत संदर्भ",
+    "official_portal_btn": "अधिकृत पोर्टल उघडा",
+    "world_heritage": "वारसा स्थळ",
+    "official_authority": "अधिकृत राष्ट्रीय प्राधिकरण",
+    "archival_plates_title": "नागरी व वारसा संग्रहित चित्रे",
+    "archival_plates_sub": "नागरी व वारसा संग्रहित चित्रे",
+    "close_lightbox": "बंद करा",
+    "role_civic_seat": "अधिकृत राष्ट्रीय प्राधिकरण",
+    "role_judicial_or_chamber": "कनिष्ठ सभागृह",
+    "role_cultural_monument": "वारसा स्थळ",
+    "lower_chamber": "कनिष्ठ सभागृह",
+    "upper_chamber": "वरिष्ठ सभागृह",
+    "est": "स्थापना",
+    "age_label": "Age",
+    "open_btn": "Open",
+    "enter_btn": "Enter",
+    "non_electoral_badge": "सल्लागार / महापालिका चौकट",
+    "non_electoral_note": "सल्लागार / महापालिका चौकट",
+    "models": {
+      "Independent Commission": "स्वतंत्र आयोग",
+      "Governmental / Ministry": "सरकारी / मंत्रालय",
+      "Mixed Supervisory": "मिश्र पर्यवेक्षी",
+      "Consultative / Municipal Framework": "सल्लागार / महापालिका चौकट"
+    },
+    "models_short": {
+      "Independent Commission": "स्वतंत्र आयोग",
+      "Governmental / Ministry": "सरकारी",
+      "Mixed Supervisory": "मिश्र पर्यवेक्षी",
+      "Consultative / Municipal Framework": "सल्लागार"
+    },
+    "across_5_subregions": "देश (48)",
+    "continue_atlas": "नकाशा →",
+    "all_48_states": "सर्व 48 देश",
+    "footer_tagline": "नकाशा",
+    "footer_about": "आशियातील ४८ राष्ट्रे. एक अवकाशीय नागरी अ‍ॅटलस.",
+    "footer_verify": "अधिकृत राष्ट्रीय प्राधिकरण",
+    "footer_nav_atlas": "Atlas Entrance (48 Nations)",
+    "footer_nav_knowledge": "शिका व प्रश्नमंजुषा (48)",
+    "gallery_eyebrow": "Plate III · Civic Architecture & Heritage",
+    "gallery_title": "देश (48)",
+    "gallery_sub": "Swipe or scrub across every sovereign Asian state's verified parliament or heritage landmark.",
+    "gallery_cluster_cta": "Explore 48-Flag Cluster",
+    "map_eyebrow": "Explore the Map",
+    "map_title": "2D वेक्टर नकाशा (48)",
+    "map_sub": "Hover or tap any country (or small-state pin below) to see who runs elections and open its visual story.",
+    "map_small_states": "Small States:",
+    "dir_eyebrow": "Complete Collection",
+    "dir_title": "सर्व 48 देश",
+    "dir_all_models": "All Models",
+    "dir_search_ph": "Search country, EMB, capital...",
+    "dir_empty": "No sovereign Asian state matches your current filters.",
+    "dir_reset": "Reset filters",
+    "heritage_prefix": "वारसा स्थळ",
+    "ribbon_aria": "Dual continuous strips of all 48 Asian flags and cultural heritage monuments",
+    "search_ph": "शोधा (48)…",
+    "search_empty": "No country matches",
+    "search_quiz_cta": "48-Flag Cluster & Quiz",
+    "knowledge_kicker": "शिका व प्रश्नमंजुषा · 48",
+    "knowledge_title": "शिका व प्रश्नमंजुषा",
+    "knowledge_sub": "आशियातील ४८ राष्ट्रे. एक अवकाशीय नागरी अ‍ॅटलस.",
+    "tab_cluster": "48 Countries",
+    "tab_quiz": "Quick Quiz",
+    "tab_handbook": "Ask & Search",
+    "sr_South Asia": "देश I",
+    "sr_East Asia": "देश II",
+    "sr_Southeast Asia": "देश III",
+    "sr_Central Asia": "देश IV",
+    "sr_West Asia": "देश V",
+    "verified_label": "2026-12",
+    "sources_heading": "स्रोत संदर्भ"
+  },
+  "countries": {
+    "AE": {
+      "name": "संयुक्त अरब अमिराती",
+      "capital": "अबु धाबी",
+      "emb_name": "संयुक्त अरब अमिराती — सल्लागार / महापालिका चौकट",
+      "emb_native": "اللجنة الوطنية للانتخابات",
+      "chamber_name": "Majlis Watani Itihadi (Federal National Council)",
+      "legal_citation": "राज्यघटना (संयुक्त अरब अमिराती), कलमे 68–92",
+      "legal_summary": "संयुक्त अरब अमिराती — सल्लागार / महापालिका चौकट हे अबु धाबी येथे मुख्यालय असलेले सल्लागार / महापालिका चौकट आहे. कायदेशीर आधार: राज्यघटना (संयुक्त अरब अमिराती), कलमे 68–92.",
+      "elections_conducted": "Majlis Watani Itihadi (Federal National Council) (Unicameral, Single Non-Transferable Vote (SNTV)) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार 25 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "राज्यघटना (संयुक्त अरब अमिराती), कलमे 68–92 · अबु धाबी",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण संयुक्त अरब अमिराती च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "सल्लागार / महापालिका चौकट",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "संयुक्त अरब अमिराती — सल्लागार / महापालिका चौकट (अबु धाबी)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "राज्यघटना (संयुक्त अरब अमिराती), कलमे 68–92"
+        },
+        {
+          "year": "2023",
+          "title": "घेतल्या जाणाऱ्या निवडणुका",
+          "detail": "2023-10-07"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2019-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "सल्लागार / महापालिका चौकट",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार 25 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "नेतृत्व व नियुक्ती",
+          "title": "राज्यघटना (संयुक्त अरब अमिराती), कलमे 68–92",
+          "body": "अबु धाबी"
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "7 Emirates"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "संयुक्त अरब अमिराती — सल्लागार / महापालिका चौकट",
+          "body": "अबु धाबी (2019-11-01)"
+        }
+      ]
+    },
+    "AF": {
+      "name": "अफगाणिस्तान",
+      "capital": "काबुल",
+      "emb_name": "अफगाणिस्तान — सल्लागार / महापालिका चौकट",
+      "emb_native": "د افغانستان د ټاکنو خپلواک کمیسیون",
+      "chamber_name": "Wolesi Jirga (House of the People)",
+      "legal_citation": "2004 राज्यघटना (निलंबित (2021))",
+      "legal_summary": "अफगाणिस्तान — सल्लागार / महापालिका चौकट हे काबुल येथे मुख्यालय असलेले सल्लागार / महापालिका चौकट आहे. कायदेशीर आधार: 2004 राज्यघटना (निलंबित (2021)).",
+      "elections_conducted": "Wolesi Jirga (House of the People) (Bicameral, Not applicable) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार N/A वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "2004 राज्यघटना (निलंबित (2021)) · काबुल",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण अफगाणिस्तान च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "सल्लागार / महापालिका चौकट",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "अफगाणिस्तान — सल्लागार / महापालिका चौकट (काबुल)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "2004 राज्यघटना (निलंबित (2021))"
+        },
+        {
+          "year": "2018",
+          "title": "घेतल्या जाणाऱ्या निवडणुका",
+          "detail": "2018-10-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "सल्लागार / महापालिका चौकट",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार N/A वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "नेतृत्व व नियुक्ती",
+          "title": "2004 राज्यघटना (निलंबित (2021))",
+          "body": "काबुल"
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Bicameral",
+          "body": "34 Provinces"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "अफगाणिस्तान — सल्लागार / महापालिका चौकट",
+          "body": "काबुल (2018-10-01)"
+        }
+      ]
+    },
+    "AM": {
+      "name": "आर्मेनिया",
+      "capital": "येरेव्हान",
+      "emb_name": "आर्मेनिया — स्वतंत्र आयोग",
+      "emb_native": "Հայաստանի Հանրապետության կենտրոնական ընտրական հանձնաժողով",
+      "chamber_name": "Azgayin Zhoghov (National Assembly)",
+      "legal_citation": "राज्यघटना (आर्मेनिया) (2015), कलम 194",
+      "legal_summary": "आर्मेनिया — स्वतंत्र आयोग हे येरेव्हान येथे मुख्यालय असलेले स्वतंत्र आयोग आहे. कायदेशीर आधार: राज्यघटना (आर्मेनिया) (2015), कलम 194.",
+      "elections_conducted": "Azgayin Zhoghov (National Assembly) (Unicameral, List Proportional Representation) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "राज्यघटना (आर्मेनिया) (2015), कलम 194 · येरेव्हान",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण आर्मेनिया च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "105 · West Asia",
+      "timeline": [
+        {
+          "year": "1995",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "आर्मेनिया — स्वतंत्र आयोग (येरेव्हान)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "राज्यघटना (आर्मेनिया) (2015), कलम 194"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "18",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "घेतल्या जाणाऱ्या निवडणुका",
+          "title": "List Proportional Representation",
+          "body": "Azgayin Zhoghov (National Assembly) (Unicameral, List Proportional Representation) च्या निवडणुकांचे संचालन करते."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "11 (10 Marzer & Yerevan Capital)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "आर्मेनिया — स्वतंत्र आयोग",
+          "body": "येरेव्हान (2026-06-07)"
+        }
+      ]
+    },
+    "AZ": {
+      "name": "अझरबैजान",
+      "capital": "बाकू",
+      "emb_name": "अझरबैजान — स्वतंत्र आयोग",
+      "emb_native": "Azərbaycan Respublikasının Mərkəzi Seçki Komissiyası",
+      "chamber_name": "Milli Majlis (National Assembly)",
+      "legal_citation": "राज्यघटना (अझरबैजान)",
+      "legal_summary": "अझरबैजान — स्वतंत्र आयोग हे बाकू येथे मुख्यालय असलेले स्वतंत्र आयोग आहे. कायदेशीर आधार: राज्यघटना (अझरबैजान).",
+      "elections_conducted": "Milli Majlis (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "राज्यघटना (अझरबैजान) · बाकू",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण अझरबैजान च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "125 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "अझरबैजान — स्वतंत्र आयोग (बाकू)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "राज्यघटना (अझरबैजान)"
+        },
+        {
+          "year": "2024",
+          "title": "घेतल्या जाणाऱ्या निवडणुका",
+          "detail": "2024-09-01"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "18",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "घेतल्या जाणाऱ्या निवडणुका",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Milli Majlis (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) च्या निवडणुकांचे संचालन करते."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "66 Districts, 12 Cities & 1 Autonomous Republic (Nakhchivan)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "अझरबैजान — स्वतंत्र आयोग",
+          "body": "बाकू (2005-01-01)"
+        }
+      ]
+    },
+    "BD": {
+      "name": "बांगलादेश",
+      "capital": "ढाका",
+      "emb_name": "बांगलादेश — स्वतंत्र आयोग",
+      "emb_native": "বাংলাদেশ নির্বাচন কমিশন",
+      "chamber_name": "Jatiya Sangsad (Parliament)",
+      "legal_citation": "राज्यघटना (बांगलादेश), कलमे 118–126",
+      "legal_summary": "बांगलादेश — स्वतंत्र आयोग हे ढाका येथे मुख्यालय असलेले स्वतंत्र आयोग आहे. कायदेशीर आधार: राज्यघटना (बांगलादेश), कलमे 118–126.",
+      "elections_conducted": "Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP)) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "राज्यघटना (बांगलादेश), कलमे 118–126 · ढाका",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण बांगलादेश च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "350 · South Asia",
+      "timeline": [
+        {
+          "year": "1972",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "बांगलादेश — स्वतंत्र आयोग (ढाका)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "राज्यघटना (बांगलादेश), कलमे 118–126"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "18",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "घेतल्या जाणाऱ्या निवडणुका",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP)) च्या निवडणुकांचे संचालन करते."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "8 Divisions (64 Districts)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "बांगलादेश — स्वतंत्र आयोग",
+          "body": "ढाका (2026-02-12)"
+        }
+      ]
+    },
+    "BH": {
+      "name": "बहरैन",
+      "capital": "मनामा",
+      "emb_name": "बहरैन — सरकारी / मंत्रालय",
+      "emb_native": "اللجنة العليا للإشراف على سلامة الانتخاب",
+      "chamber_name": "Majlis Al-Nuwab (Council of Representatives)",
+      "legal_citation": "2002 राज्यघटना (बहरैन)",
+      "legal_summary": "बहरैन — सरकारी / मंत्रालय हे मनामा येथे मुख्यालय असलेले सरकारी / मंत्रालय आहे. कायदेशीर आधार: 2002 राज्यघटना (बहरैन).",
+      "elections_conducted": "Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार 20 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "2002 राज्यघटना (बहरैन) · मनामा",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण बहरैन च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "40 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "बहरैन — सरकारी / मंत्रालय (मनामा)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "2002 राज्यघटना (बहरैन)"
+        },
+        {
+          "year": "2022",
+          "title": "घेतल्या जाणाऱ्या निवडणुका",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2022-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "20",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार 20 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "घेतल्या जाणाऱ्या निवडणुका",
+          "title": "Two-Round Majority",
+          "body": "Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority) च्या निवडणुकांचे संचालन करते."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Bicameral",
+          "body": "4 Governorates"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "बहरैन — सरकारी / मंत्रालय",
+          "body": "मनामा (2022-11-01)"
+        }
+      ]
+    },
+    "BN": {
+      "name": "ब्रुनेई",
+      "capital": "बंदर स्री बगवान",
+      "emb_name": "ब्रुनेई — सल्लागार / महापालिका चौकट",
+      "emb_native": "Majlis Mesyuarat Negeri",
+      "chamber_name": "Majlis Mesyuarat Negara (Legislative Council)",
+      "legal_citation": "1959 राज्यघटना (निलंबित (1962))",
+      "legal_summary": "ब्रुनेई — सल्लागार / महापालिका चौकट हे बंदर स्री बगवान येथे मुख्यालय असलेले सल्लागार / महापालिका चौकट आहे. कायदेशीर आधार: 1959 राज्यघटना (निलंबित (1962)).",
+      "elections_conducted": "Majlis Mesyuarat Negara (Legislative Council) (Unicameral, Consultative (Appointed Council)) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार N/A वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "1959 राज्यघटना (निलंबित (1962)) · बंदर स्री बगवान",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण ब्रुनेई च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "सल्लागार / महापालिका चौकट",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "1959 राज्यघटना (निलंबित (1962))"
+        },
+        {
+          "year": "2023",
+          "title": "घेतल्या जाणाऱ्या निवडणुका",
+          "detail": "2023-01-20"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2023-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "सल्लागार / महापालिका चौकट",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार N/A वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "नेतृत्व व नियुक्ती",
+          "title": "1959 राज्यघटना (निलंबित (1962))",
+          "body": "बंदर स्री बगवान"
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "4 Districts (Daerah)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "ब्रुनेई — सल्लागार / महापालिका चौकट",
+          "body": "बंदर स्री बगवान (2023-05-01)"
+        }
+      ]
+    },
+    "BT": {
+      "name": "भूतान",
+      "capital": "थिंफू",
+      "emb_name": "भूतान — स्वतंत्र आयोग",
+      "emb_native": "རྒྱལ་ཡོངས་འོས་བསྡུའི་ལྷན་ཚོགས།",
+      "chamber_name": "Tshogdu (National Assembly)",
+      "legal_citation": "राज्यघटना (राज्य भूतान), कलम 24",
+      "legal_summary": "भूतान — स्वतंत्र आयोग हे थिंफू येथे मुख्यालय असलेले स्वतंत्र आयोग आहे. कायदेशीर आधार: राज्यघटना (राज्य भूतान), कलम 24.",
+      "elections_conducted": "Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP)) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "राज्यघटना (राज्य भूतान), कलम 24 · थिंफू",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण भूतान च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "47 · South Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "भूतान — स्वतंत्र आयोग (थिंफू)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "राज्यघटना (राज्य भूतान), कलम 24"
+        },
+        {
+          "year": "2024",
+          "title": "घेतल्या जाणाऱ्या निवडणुका",
+          "detail": "2024-01-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "18",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "घेतल्या जाणाऱ्या निवडणुका",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP)) च्या निवडणुकांचे संचालन करते."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Bicameral",
+          "body": "20 Dzongkhags (Districts)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "भूतान — स्वतंत्र आयोग",
+          "body": "थिंफू (2018-10-01)"
+        }
+      ]
+    },
+    "CN": {
+      "name": "चीन",
+      "capital": "बीजिंग",
+      "emb_name": "चीन — सरकारी / मंत्रालय",
+      "emb_native": "全国人民代表大会常务委员会",
+      "chamber_name": "Quanguo Renmin Daibiao Dahui (National People's Congress)",
+      "legal_citation": "राज्यघटना (जनवादी प्रजासत्ताक चीन) (1982)",
+      "legal_summary": "चीन — सरकारी / मंत्रालय हे बीजिंग येथे मुख्यालय असलेले सरकारी / मंत्रालय आहे. कायदेशीर आधार: राज्यघटना (जनवादी प्रजासत्ताक चीन) (1982).",
+      "elections_conducted": "Quanguo Renmin Daibiao Dahui (National People's Congress) (Unicameral, Indirect Tiered Congress) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "राज्यघटना (जनवादी प्रजासत्ताक चीन) (1982) · बीजिंग",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण चीन च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "2,977 · East Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "चीन — सरकारी / मंत्रालय (बीजिंग)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "राज्यघटना (जनवादी प्रजासत्ताक चीन) (1982)"
+        },
+        {
+          "year": "2023",
+          "title": "घेतल्या जाणाऱ्या निवडणुका",
+          "detail": "2023-03-05"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "18",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "घेतल्या जाणाऱ्या निवडणुका",
+          "title": "Indirect Tiered Congress",
+          "body": "Quanguo Renmin Daibiao Dahui (National People's Congress) (Unicameral, Indirect Tiered Congress) च्या निवडणुकांचे संचालन करते."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "34 (23 Provinces, 5 Autonomous Regions, 4 Municipalities & 2 SARs)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "चीन — सरकारी / मंत्रालय",
+          "body": "बीजिंग (2020-01-01)"
+        }
+      ]
+    },
+    "CY": {
+      "name": "सायप्रस",
+      "capital": "निकोसिया",
+      "emb_name": "सायप्रस — सरकारी / मंत्रालय",
+      "emb_native": "Κεντρική Υπηρεσία Εκλογών",
+      "chamber_name": "Vouli Antiprosopon (House of Representatives)",
+      "legal_citation": "राज्यघटना (प्रजासत्ताक सायप्रस) (1960), कलम 62",
+      "legal_summary": "सायप्रस — सरकारी / मंत्रालय हे निकोसिया येथे मुख्यालय असलेले सरकारी / मंत्रालय आहे. कायदेशीर आधार: राज्यघटना (प्रजासत्ताक सायप्रस) (1960), कलम 62.",
+      "elections_conducted": "Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "राज्यघटना (प्रजासत्ताक सायप्रस) (1960), कलम 62 · निकोसिया",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण सायप्रस च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "56 · West Asia",
+      "timeline": [
+        {
+          "year": "1960",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "सायप्रस — सरकारी / मंत्रालय (निकोसिया)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "राज्यघटना (प्रजासत्ताक सायप्रस) (1960), कलम 62"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "18",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "घेतल्या जाणाऱ्या निवडणुका",
+          "title": "List Proportional Representation",
+          "body": "Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation) च्या निवडणुकांचे संचालन करते."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "सायप्रस — सरकारी / मंत्रालय",
+          "body": "निकोसिया (2021-06-01)"
+        }
+      ]
+    },
+    "GE": {
+      "name": "जॉर्जिया",
+      "capital": "त्बिलिसी",
+      "emb_name": "जॉर्जिया — स्वतंत्र आयोग",
+      "emb_native": "საქართველოს ცენტრალური საარჩევნო კომისია",
+      "chamber_name": "Sakartvelos Parlamenti (Parliament)",
+      "legal_citation": "राज्यघटना (जॉर्जिया)",
+      "legal_summary": "जॉर्जिया — स्वतंत्र आयोग हे त्बिलिसी येथे मुख्यालय असलेले स्वतंत्र आयोग आहे. कायदेशीर आधार: राज्यघटना (जॉर्जिया).",
+      "elections_conducted": "Sakartvelos Parlamenti (Parliament) (Unicameral, List Proportional Representation) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "राज्यघटना (जॉर्जिया) · त्बिलिसी",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण जॉर्जिया च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "150 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "जॉर्जिया — स्वतंत्र आयोग (त्बिलिसी)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "राज्यघटना (जॉर्जिया)"
+        },
+        {
+          "year": "2024",
+          "title": "घेतल्या जाणाऱ्या निवडणुका",
+          "detail": "2024-10-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "18",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "घेतल्या जाणाऱ्या निवडणुका",
+          "title": "List Proportional Representation",
+          "body": "Sakartvelos Parlamenti (Parliament) (Unicameral, List Proportional Representation) च्या निवडणुकांचे संचालन करते."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "12 (9 Regions, 2 Autonomous Republics & Tbilisi Capital)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "जॉर्जिया — स्वतंत्र आयोग",
+          "body": "त्बिलिसी (2005-01-01)"
+        }
+      ]
+    },
+    "ID": {
+      "name": "इंडोनेशिया",
+      "capital": "जकार्ता",
+      "emb_name": "इंडोनेशिया — स्वतंत्र आयोग",
+      "emb_native": "Komisi Pemilihan Umum Republik Indonesia",
+      "chamber_name": "Dewan Perwakilan Rakyat (House of Representatives)",
+      "legal_citation": "1945 राज्यघटना (कलम 22E)",
+      "legal_summary": "इंडोनेशिया — स्वतंत्र आयोग हे जकार्ता येथे मुख्यालय असलेले स्वतंत्र आयोग आहे. कायदेशीर आधार: 1945 राज्यघटना (कलम 22E).",
+      "elections_conducted": "Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार 17 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "1945 राज्यघटना (कलम 22E) · जकार्ता",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण इंडोनेशिया च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "580 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "इंडोनेशिया — स्वतंत्र आयोग (जकार्ता)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "1945 राज्यघटना (कलम 22E)"
+        },
+        {
+          "year": "2024",
+          "title": "घेतल्या जाणाऱ्या निवडणुका",
+          "detail": "2024-02-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "17",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार 17 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "घेतल्या जाणाऱ्या निवडणुका",
+          "title": "List Proportional Representation",
+          "body": "Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation) च्या निवडणुकांचे संचालन करते."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "38 Provinces (including Special Regions)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "इंडोनेशिया — स्वतंत्र आयोग",
+          "body": "जकार्ता (2024-02-01)"
+        }
+      ]
+    },
+    "IL": {
+      "name": "इस्रायल",
+      "capital": "जेरुसलेम",
+      "emb_name": "इस्रायल — मिश्र पर्यवेक्षी",
+      "emb_native": "ועדת הבחירות המרכזית",
+      "chamber_name": "क्नेसेट",
+      "legal_citation": "मूलभूत कायदा: नेसेट (1958)",
+      "legal_summary": "इस्रायल — मिश्र पर्यवेक्षी हे जेरुसलेम येथे मुख्यालय असलेले मिश्र पर्यवेक्षी आहे. कायदेशीर आधार: मूलभूत कायदा: नेसेट (1958).",
+      "elections_conducted": "क्नेसेट (Unicameral, List Proportional Representation) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "मूलभूत कायदा: नेसेट (1958) · जेरुसलेम",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण इस्रायल च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "120 · West Asia",
+      "timeline": [
+        {
+          "year": "1949",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "इस्रायल — मिश्र पर्यवेक्षी (जेरुसलेम)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "मूलभूत कायदा: नेसेट (1958)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "18",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "घेतल्या जाणाऱ्या निवडणुका",
+          "title": "List Proportional Representation",
+          "body": "क्नेसेट (Unicameral, List Proportional Representation) च्या निवडणुकांचे संचालन करते."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "इस्रायल — मिश्र पर्यवेक्षी",
+          "body": "जेरुसलेम (2005-01-01)"
+        }
+      ]
+    },
+    "IN": {
+      "name": "भारत",
+      "capital": "नवी दिल्ली",
+      "emb_name": "भारतीय निवडणूक आयोग",
+      "emb_native": "भारत निर्वाचन आयोग",
+      "chamber_name": "भारतीय संसद",
+      "legal_citation": "राज्यघटना (भारत), कलम 324",
+      "legal_summary": "भारतीय निवडणूक आयोग हे नवी दिल्ली येथे मुख्यालय असलेले स्वतंत्र आयोग आहे. कायदेशीर आधार: राज्यघटना (भारत), कलम 324.",
+      "elections_conducted": "भारतीय संसद (Bicameral, First-Past-the-Post (FPTP)) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "राज्यघटना (भारत), कलम 324 · नवी दिल्ली",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण भारत च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "543 · South Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "राज्यघटना (भारत), कलम 324 · 1950"
+        },
+        {
+          "year": "1951",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "भारतीय निवडणूक आयोग · 1951"
+        },
+        {
+          "year": "2013",
+          "title": "EVM + VVPAT",
+          "detail": "EVM + VVPAT · 2013"
+        },
+        {
+          "year": "2023",
+          "title": "नेतृत्व व नियुक्ती",
+          "detail": "भारतीय निवडणूक आयोग · 2023"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "18",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "घेतल्या जाणाऱ्या निवडणुका",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "भारतीय संसद (Bicameral, First-Past-the-Post (FPTP)) च्या निवडणुकांचे संचालन करते."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Bicameral",
+          "body": "36 (28 States & 8 Union Territories)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "भारतीय निवडणूक आयोग",
+          "body": "नवी दिल्ली (2022-08-01)"
+        }
+      ]
+    },
+    "IQ": {
+      "name": "इराक",
+      "capital": "बगदाद",
+      "emb_name": "इराक — स्वतंत्र आयोग",
+      "emb_native": "المفوضية العليا المستقلة للانتخابات",
+      "chamber_name": "Council of Representatives of Iraq",
+      "legal_citation": "2005 राज्यघटना (इराक), कलम 102",
+      "legal_summary": "इराक — स्वतंत्र आयोग हे बगदाद येथे मुख्यालय असलेले स्वतंत्र आयोग आहे. कायदेशीर आधार: 2005 राज्यघटना (इराक), कलम 102.",
+      "elections_conducted": "Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "2005 राज्यघटना (इराक), कलम 102 · बगदाद",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण इराक च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "329 · West Asia",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "इराक — स्वतंत्र आयोग (बगदाद)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "2005 राज्यघटना (इराक), कलम 102"
+        },
+        {
+          "year": "2025",
+          "title": "घेतल्या जाणाऱ्या निवडणुका",
+          "detail": "2025-11-11"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2022-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "18",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "घेतल्या जाणाऱ्या निवडणुका",
+          "title": "Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)",
+          "body": "Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) च्या निवडणुकांचे संचालन करते."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "19 Governorates (including 4 in Kurdistan Region)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "इराक — स्वतंत्र आयोग",
+          "body": "बगदाद (2022-01-01)"
+        }
+      ]
+    },
+    "IR": {
+      "name": "इराण",
+      "capital": "तेहरान",
+      "emb_name": "इराण — मिश्र पर्यवेक्षी",
+      "emb_native": "شورای نگهبان و ستاد انتخابات کشور",
+      "chamber_name": "Majles Shoraye Eslami (Islamic Parliament of Iran)",
+      "legal_citation": "राज्यघटना (इस्लामिक प्रजासत्ताक इराण), कलम 99",
+      "legal_summary": "इराण — मिश्र पर्यवेक्षी हे तेहरान येथे मुख्यालय असलेले मिश्र पर्यवेक्षी आहे. कायदेशीर आधार: राज्यघटना (इस्लामिक प्रजासत्ताक इराण), कलम 99.",
+      "elections_conducted": "Majles Shoraye Eslami (Islamic Parliament of Iran) (Unicameral, Two-Round Majority) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "राज्यघटना (इस्लामिक प्रजासत्ताक इराण), कलम 99 · तेहरान",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण इराण च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "290 · South Asia",
+      "timeline": [
+        {
+          "year": "1979",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "इराण — मिश्र पर्यवेक्षी (तेहरान)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "राज्यघटना (इस्लामिक प्रजासत्ताक इराण), कलम 99"
+        },
+        {
+          "year": "2024",
+          "title": "घेतल्या जाणाऱ्या निवडणुका",
+          "detail": "2024-05-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2022-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "18",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "घेतल्या जाणाऱ्या निवडणुका",
+          "title": "Two-Round Majority",
+          "body": "Majles Shoraye Eslami (Islamic Parliament of Iran) (Unicameral, Two-Round Majority) च्या निवडणुकांचे संचालन करते."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "31 Provinces"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "इराण — मिश्र पर्यवेक्षी",
+          "body": "तेहरान (2022-05-01)"
+        }
+      ]
+    },
+    "JO": {
+      "name": "जॉर्डन",
+      "capital": "अम्मान",
+      "emb_name": "जॉर्डन — स्वतंत्र आयोग",
+      "emb_native": "الهيئة المستقلة للانتخاب",
+      "chamber_name": "Majlis Al-Nuwaab (House of Representatives)",
+      "legal_citation": "राज्यघटना (जॉर्डन) (2011 दुरुस्त्या), कलम 67",
+      "legal_summary": "जॉर्डन — स्वतंत्र आयोग हे अम्मान येथे मुख्यालय असलेले स्वतंत्र आयोग आहे. कायदेशीर आधार: राज्यघटना (जॉर्डन) (2011 दुरुस्त्या), कलम 67.",
+      "elections_conducted": "Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "राज्यघटना (जॉर्डन) (2011 दुरुस्त्या), कलम 67 · अम्मान",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण जॉर्डन च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "138 · West Asia",
+      "timeline": [
+        {
+          "year": "2012",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "जॉर्डन — स्वतंत्र आयोग (अम्मान)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "राज्यघटना (जॉर्डन) (2011 दुरुस्त्या), कलम 67"
+        },
+        {
+          "year": "2024",
+          "title": "घेतल्या जाणाऱ्या निवडणुका",
+          "detail": "2024-09-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2024-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "18",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "घेतल्या जाणाऱ्या निवडणुका",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) च्या निवडणुकांचे संचालन करते."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Bicameral",
+          "body": "12 Governorates"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "जॉर्डन — स्वतंत्र आयोग",
+          "body": "अम्मान (2024-10-01)"
+        }
+      ]
+    },
+    "JP": {
+      "name": "जपान",
+      "capital": "तोक्यो",
+      "emb_name": "जपान — सरकारी / मंत्रालय",
+      "emb_native": "中央選挙管理会",
+      "chamber_name": "Shugiin (House of Representatives)",
+      "legal_citation": "राज्यघटना (जपान) (1947), कलमे 43–47",
+      "legal_summary": "जपान — सरकारी / मंत्रालय हे तोक्यो येथे मुख्यालय असलेले सरकारी / मंत्रालय आहे. कायदेशीर आधार: राज्यघटना (जपान) (1947), कलमे 43–47.",
+      "elections_conducted": "Shugiin (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "राज्यघटना (जपान) (1947), कलमे 43–47 · तोक्यो",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण जपान च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "465 · East Asia",
+      "timeline": [
+        {
+          "year": "1952",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "जपान — सरकारी / मंत्रालय (तोक्यो)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "राज्यघटना (जपान) (1947), कलमे 43–47"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "18",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "घेतल्या जाणाऱ्या निवडणुका",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Shugiin (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) च्या निवडणुकांचे संचालन करते."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Bicameral",
+          "body": "47 Prefectures"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "जपान — सरकारी / मंत्रालय",
+          "body": "तोक्यो (2022-07-01)"
+        }
+      ]
+    },
+    "KG": {
+      "name": "किर्गिझस्तान",
+      "capital": "बिश्केक",
+      "emb_name": "किर्गिझस्तान — स्वतंत्र आयोग",
+      "emb_native": "Кыргыз Республикасынын Борбордук шайлоо комиссиясы",
+      "chamber_name": "Jogorku Kenesh (Supreme Council)",
+      "legal_citation": "राज्यघटना (किर्गिझस्तान) (2021), कलमे 2 & 107",
+      "legal_summary": "किर्गिझस्तान — स्वतंत्र आयोग हे बिश्केक येथे मुख्यालय असलेले स्वतंत्र आयोग आहे. कायदेशीर आधार: राज्यघटना (किर्गिझस्तान) (2021), कलमे 2 & 107.",
+      "elections_conducted": "Jogorku Kenesh (Supreme Council) (Unicameral, Single Non-Transferable Vote (SNTV)) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "राज्यघटना (किर्गिझस्तान) (2021), कलमे 2 & 107 · बिश्केक",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण किर्गिझस्तान च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "90 · Central Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "किर्गिझस्तान — स्वतंत्र आयोग (बिश्केक)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "राज्यघटना (किर्गिझस्तान) (2021), कलमे 2 & 107"
+        },
+        {
+          "year": "2025",
+          "title": "घेतल्या जाणाऱ्या निवडणुका",
+          "detail": "2025-11-30"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2021-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "18",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "घेतल्या जाणाऱ्या निवडणुका",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Jogorku Kenesh (Supreme Council) (Unicameral, Single Non-Transferable Vote (SNTV)) च्या निवडणुकांचे संचालन करते."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "9 (7 Regions & 2 Cities: Bishkek, Osh)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "किर्गिझस्तान — स्वतंत्र आयोग",
+          "body": "बिश्केक (2021-11-01)"
+        }
+      ]
+    },
+    "KH": {
+      "name": "कंबोडिया",
+      "capital": "पनॉम पेन",
+      "emb_name": "कंबोडिया — स्वतंत्र आयोग",
+      "emb_native": "គណៈកម្មាធិការជាតិរៀបចំការបោះឆ្នោត",
+      "chamber_name": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly)",
+      "legal_citation": "राज्यघटना (कंबोडिया) (कलम 150 नवीन)",
+      "legal_summary": "कंबोडिया — स्वतंत्र आयोग हे पनॉम पेन येथे मुख्यालय असलेले स्वतंत्र आयोग आहे. कायदेशीर आधार: राज्यघटना (कंबोडिया) (कलम 150 नवीन).",
+      "elections_conducted": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "राज्यघटना (कंबोडिया) (कलम 150 नवीन) · पनॉम पेन",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण कंबोडिया च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "125 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1997",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "कंबोडिया — स्वतंत्र आयोग (पनॉम पेन)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "राज्यघटना (कंबोडिया) (कलम 150 नवीन)"
+        },
+        {
+          "year": "2023",
+          "title": "घेतल्या जाणाऱ्या निवडणुका",
+          "detail": "2023-07-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2019-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "18",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "घेतल्या जाणाऱ्या निवडणुका",
+          "title": "List Proportional Representation",
+          "body": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation) च्या निवडणुकांचे संचालन करते."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Bicameral",
+          "body": "25 (24 Provinces & Phnom Penh Municipality)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "कंबोडिया — स्वतंत्र आयोग",
+          "body": "पनॉम पेन (2019-12-01)"
+        }
+      ]
+    },
+    "KP": {
+      "name": "उत्तर कोरिया",
+      "capital": "प्याँगयांग",
+      "emb_name": "उत्तर कोरिया — सरकारी / मंत्रालय",
+      "emb_native": "조선민주주의인민공화국 중앙선거지도위원회",
+      "chamber_name": "Choe Go In Min Hoe Ui (Supreme People's Assembly)",
+      "legal_citation": "समाजवादी राज्यघटना (उत्तर कोरिया)",
+      "legal_summary": "उत्तर कोरिया — सरकारी / मंत्रालय हे प्याँगयांग येथे मुख्यालय असलेले सरकारी / मंत्रालय आहे. कायदेशीर आधार: समाजवादी राज्यघटना (उत्तर कोरिया).",
+      "elections_conducted": "Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided)) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार 17 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "समाजवादी राज्यघटना (उत्तर कोरिया) · प्याँगयांग",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण उत्तर कोरिया च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "687 · East Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "समाजवादी राज्यघटना (उत्तर कोरिया)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "17",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार 17 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "घेतल्या जाणाऱ्या निवडणुका",
+          "title": "Single-Candidate Constituency (State-Guided)",
+          "body": "Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided)) च्या निवडणुकांचे संचालन करते."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "9 Provinces & 4 Special Cities"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "उत्तर कोरिया — सरकारी / मंत्रालय",
+          "body": "प्याँगयांग (2005-01-01)"
+        }
+      ]
+    },
+    "KR": {
+      "name": "दक्षिण कोरिया",
+      "capital": "सोल",
+      "emb_name": "दक्षिण कोरिया — स्वतंत्र आयोग",
+      "emb_native": "중앙선거관리위원회",
+      "chamber_name": "Kuk Hoe (National Assembly)",
+      "legal_citation": "राज्यघटना प्रजासत्ताक Korea, कलमे 114–116",
+      "legal_summary": "दक्षिण कोरिया — स्वतंत्र आयोग हे सोल येथे मुख्यालय असलेले स्वतंत्र आयोग आहे. कायदेशीर आधार: राज्यघटना प्रजासत्ताक Korea, कलमे 114–116.",
+      "elections_conducted": "Kuk Hoe (National Assembly) (Unicameral, Semi-Mixed-Member Proportional) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "राज्यघटना प्रजासत्ताक Korea, कलमे 114–116 · सोल",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण दक्षिण कोरिया च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "300 · East Asia",
+      "timeline": [
+        {
+          "year": "1963",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "दक्षिण कोरिया — स्वतंत्र आयोग (सोल)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "राज्यघटना प्रजासत्ताक Korea, कलमे 114–116"
+        },
+        {
+          "year": "2024",
+          "title": "घेतल्या जाणाऱ्या निवडणुका",
+          "detail": "2024-04-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "18",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "घेतल्या जाणाऱ्या निवडणुका",
+          "title": "Semi-Mixed-Member Proportional",
+          "body": "Kuk Hoe (National Assembly) (Unicameral, Semi-Mixed-Member Proportional) च्या निवडणुकांचे संचालन करते."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "17 (9 Provinces, 6 Metropolitan Cities, 1 Special City & 1 Self-Governing City)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "दक्षिण कोरिया — स्वतंत्र आयोग",
+          "body": "सोल (2005-01-01)"
+        }
+      ]
+    },
+    "KW": {
+      "name": "कुवेत",
+      "capital": "कुवेत शहर",
+      "emb_name": "कुवेत — सरकारी / मंत्रालय",
+      "emb_native": "إدارة شؤون الانتخابات",
+      "chamber_name": "Majles Al-Ommah (National Assembly)",
+      "legal_citation": "1962 राज्यघटना (कुवेत) (निलंबित (2024))",
+      "legal_summary": "कुवेत — सरकारी / मंत्रालय हे कुवेत शहर येथे मुख्यालय असलेले सरकारी / मंत्रालय आहे. कायदेशीर आधार: 1962 राज्यघटना (कुवेत) (निलंबित (2024)).",
+      "elections_conducted": "Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV)) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार 21 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "1962 राज्यघटना (कुवेत) (निलंबित (2024)) · कुवेत शहर",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण कुवेत च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "65 · West Asia",
+      "timeline": [
+        {
+          "year": "1962",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "कुवेत — सरकारी / मंत्रालय (कुवेत शहर)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "1962 राज्यघटना (कुवेत) (निलंबित (2024))"
+        },
+        {
+          "year": "2024",
+          "title": "घेतल्या जाणाऱ्या निवडणुका",
+          "detail": "2024-04-04"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "21",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार 21 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "घेतल्या जाणाऱ्या निवडणुका",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV)) च्या निवडणुकांचे संचालन करते."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "6 Governorates"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "कुवेत — सरकारी / मंत्रालय",
+          "body": "कुवेत शहर (2024-02-01)"
+        }
+      ]
+    },
+    "KZ": {
+      "name": "कझाकस्तान",
+      "capital": "अस्ताना",
+      "emb_name": "कझाकस्तान — स्वतंत्र आयोग",
+      "emb_native": "Қазақстан Республикасы Орталық сайлау комиссиясы",
+      "chamber_name": "Kurultai",
+      "legal_citation": "2026 सुधारित राज्यघटना (कझाकस्तान)",
+      "legal_summary": "कझाकस्तान — स्वतंत्र आयोग हे अस्ताना येथे मुख्यालय असलेले स्वतंत्र आयोग आहे. कायदेशीर आधार: 2026 सुधारित राज्यघटना (कझाकस्तान).",
+      "elections_conducted": "Kurultai (Unicameral, List Proportional Representation) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "2026 सुधारित राज्यघटना (कझाकस्तान) · अस्ताना",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण कझाकस्तान च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "145 · Central Asia",
+      "timeline": [
+        {
+          "year": "1993",
+          "title": "घेतल्या जाणाऱ्या निवडणुका",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "1995",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "कझाकस्तान — स्वतंत्र आयोग (अस्ताना)"
+        },
+        {
+          "year": "2023",
+          "title": "घेतल्या जाणाऱ्या निवडणुका",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2026-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "18",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "घेतल्या जाणाऱ्या निवडणुका",
+          "title": "List Proportional Representation",
+          "body": "Kurultai (Unicameral, List Proportional Representation) च्या निवडणुकांचे संचालन करते."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "20 (17 Regions & 3 Cities: Astana, Almaty, Shymkent)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "कझाकस्तान — स्वतंत्र आयोग",
+          "body": "अस्ताना (2026-07-01)"
+        }
+      ]
+    },
+    "LA": {
+      "name": "लाओस",
+      "capital": "व्हिआंतियान",
+      "emb_name": "लाओस — सरकारी / मंत्रालय",
+      "emb_native": "ຄະນະກຳມະການເລືອກຕັ້ງລະດັບຊາດ",
+      "chamber_name": "Sapha Heng Xat (National Assembly)",
+      "legal_citation": "राज्यघटना (लाओस)",
+      "legal_summary": "लाओस — सरकारी / मंत्रालय हे व्हिआंतियान येथे मुख्यालय असलेले सरकारी / मंत्रालय आहे. कायदेशीर आधार: राज्यघटना (लाओस).",
+      "elections_conducted": "Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "राज्यघटना (लाओस) · व्हिआंतियान",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण लाओस च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "175 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "राज्यघटना (लाओस)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "18",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "घेतल्या जाणाऱ्या निवडणुका",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) च्या निवडणुकांचे संचालन करते."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "18 (17 Provinces & Vientiane Prefecture)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "लाओस — सरकारी / मंत्रालय",
+          "body": "व्हिआंतियान (2026-02-22)"
+        }
+      ]
+    },
+    "LB": {
+      "name": "लेबेनॉन",
+      "capital": "बैरूत",
+      "emb_name": "लेबेनॉन — मिश्र पर्यवेक्षी",
+      "emb_native": "هيئة الإشراف على الانتخابات",
+      "chamber_name": "Majlis Al-Nuwwab (National Assembly)",
+      "legal_citation": "राज्यघटना (लेबेनॉन)",
+      "legal_summary": "लेबेनॉन — मिश्र पर्यवेक्षी हे बैरूत येथे मुख्यालय असलेले मिश्र पर्यवेक्षी आहे. कायदेशीर आधार: राज्यघटना (लेबेनॉन).",
+      "elections_conducted": "Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार 21 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "राज्यघटना (लेबेनॉन) · बैरूत",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण लेबेनॉन च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "128 · West Asia",
+      "timeline": [
+        {
+          "year": "2017",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "लेबेनॉन — मिश्र पर्यवेक्षी (बैरूत)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "राज्यघटना (लेबेनॉन)"
+        },
+        {
+          "year": "2022",
+          "title": "घेतल्या जाणाऱ्या निवडणुका",
+          "detail": "2022-05-15"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "21",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार 21 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "घेतल्या जाणाऱ्या निवडणुका",
+          "title": "List Proportional Representation",
+          "body": "Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation) च्या निवडणुकांचे संचालन करते."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "9 Governorates"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "लेबेनॉन — मिश्र पर्यवेक्षी",
+          "body": "बैरूत (2020-01-01)"
+        }
+      ]
+    },
+    "LK": {
+      "name": "श्रीलंका",
+      "capital": "कोलंबो",
+      "emb_name": "श्रीलंका — स्वतंत्र आयोग",
+      "emb_native": "මැතිවරණ කොමිෂන් සභාව",
+      "chamber_name": "Parliament",
+      "legal_citation": "राज्यघटना (श्रीलंका), प्रकरण XIV A (19th & 21st दुरुस्त्या)",
+      "legal_summary": "श्रीलंका — स्वतंत्र आयोग हे कोलंबो येथे मुख्यालय असलेले स्वतंत्र आयोग आहे. कायदेशीर आधार: राज्यघटना (श्रीलंका), प्रकरण XIV A (19th & 21st दुरुस्त्या).",
+      "elections_conducted": "Parliament (Unicameral, List Proportional Representation) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "राज्यघटना (श्रीलंका), प्रकरण XIV A (19th & 21st दुरुस्त्या) · कोलंबो",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण श्रीलंका च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "225 · South Asia",
+      "timeline": [
+        {
+          "year": "2015",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "श्रीलंका — स्वतंत्र आयोग (कोलंबो)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "राज्यघटना (श्रीलंका), प्रकरण XIV A (19th & 21st दुरुस्त्या)"
+        },
+        {
+          "year": "2024",
+          "title": "घेतल्या जाणाऱ्या निवडणुका",
+          "detail": "2024-11-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "18",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "घेतल्या जाणाऱ्या निवडणुका",
+          "title": "List Proportional Representation",
+          "body": "Parliament (Unicameral, List Proportional Representation) च्या निवडणुकांचे संचालन करते."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "9 Provinces (25 Districts)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "श्रीलंका — स्वतंत्र आयोग",
+          "body": "कोलंबो (2005-01-01)"
+        }
+      ]
+    },
+    "MM": {
+      "name": "म्यानमार",
+      "capital": "नेपिडो",
+      "emb_name": "म्यानमार — सरकारी / मंत्रालय",
+      "emb_native": "ပြည်ထောင်စု ရွေးကောက်ပွဲ ကော်မရှင်",
+      "chamber_name": "Pyithu Hluttaw (House of Representatives)",
+      "legal_citation": "2008 राज्यघटना (कलमे 398–403)",
+      "legal_summary": "म्यानमार — सरकारी / मंत्रालय हे नेपिडो येथे मुख्यालय असलेले सरकारी / मंत्रालय आहे. कायदेशीर आधार: 2008 राज्यघटना (कलमे 398–403).",
+      "elections_conducted": "Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "2008 राज्यघटना (कलमे 398–403) · नेपिडो",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण म्यानमार च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "440 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2010",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "म्यानमार — सरकारी / मंत्रालय (नेपिडो)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "2008 राज्यघटना (कलमे 398–403)"
+        },
+        {
+          "year": "2020",
+          "title": "घेतल्या जाणाऱ्या निवडणुका",
+          "detail": "2020-11-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2022-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "18",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "घेतल्या जाणाऱ्या निवडणुका",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) च्या निवडणुकांचे संचालन करते."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Bicameral",
+          "body": "15 (7 Regions, 7 States & Naypyidaw Union Territory)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "म्यानमार — सरकारी / मंत्रालय",
+          "body": "नेपिडो (2022-03-01)"
+        }
+      ]
+    },
+    "MN": {
+      "name": "मंगोलिया",
+      "capital": "उलानबातर",
+      "emb_name": "मंगोलिया — स्वतंत्र आयोग",
+      "emb_native": "Монгол Улсын Сонгуулийн Ерөнхий Хороо",
+      "chamber_name": "Ulsiin Ih Hural (State Great Hural)",
+      "legal_citation": "राज्यघटना (मंगोलिया) (1992)",
+      "legal_summary": "मंगोलिया — स्वतंत्र आयोग हे उलानबातर येथे मुख्यालय असलेले स्वतंत्र आयोग आहे. कायदेशीर आधार: राज्यघटना (मंगोलिया) (1992).",
+      "elections_conducted": "Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "राज्यघटना (मंगोलिया) (1992) · उलानबातर",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण मंगोलिया च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "126 · East Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "मंगोलिया — स्वतंत्र आयोग (उलानबातर)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "राज्यघटना (मंगोलिया) (1992)"
+        },
+        {
+          "year": "2024",
+          "title": "घेतल्या जाणाऱ्या निवडणुका",
+          "detail": "2024-06-28"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2024-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "18",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "घेतल्या जाणाऱ्या निवडणुका",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot) च्या निवडणुकांचे संचालन करते."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "22 (21 Aimags & Ulaanbaatar Capital City)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "मंगोलिया — स्वतंत्र आयोग",
+          "body": "उलानबातर (2024-06-01)"
+        }
+      ]
+    },
+    "MV": {
+      "name": "मालदीव",
+      "capital": "माले",
+      "emb_name": "मालदीव — स्वतंत्र आयोग",
+      "emb_native": "އިލެކްޝަންސް ކޮމިޝަން",
+      "chamber_name": "Majlis (People's Majlis)",
+      "legal_citation": "राज्यघटना (प्रजासत्ताक मालदीव) (2008), कलमे 167–178",
+      "legal_summary": "मालदीव — स्वतंत्र आयोग हे माले येथे मुख्यालय असलेले स्वतंत्र आयोग आहे. कायदेशीर आधार: राज्यघटना (प्रजासत्ताक मालदीव) (2008), कलमे 167–178.",
+      "elections_conducted": "Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "राज्यघटना (प्रजासत्ताक मालदीव) (2008), कलमे 167–178 · माले",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण मालदीव च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "93 · South Asia",
+      "timeline": [
+        {
+          "year": "2008",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "मालदीव — स्वतंत्र आयोग (माले)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "राज्यघटना (प्रजासत्ताक मालदीव) (2008), कलमे 167–178"
+        },
+        {
+          "year": "2024",
+          "title": "घेतल्या जाणाऱ्या निवडणुका",
+          "detail": "2024-04-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "18",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "घेतल्या जाणाऱ्या निवडणुका",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)) च्या निवडणुकांचे संचालन करते."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "20 Atolls & 5 Cities"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "मालदीव — स्वतंत्र आयोग",
+          "body": "माले (2024-04-01)"
+        }
+      ]
+    },
+    "MY": {
+      "name": "मलेशिया",
+      "capital": "क्वालालंपूर",
+      "emb_name": "मलेशिया — स्वतंत्र आयोग",
+      "emb_native": "Suruhanjaya Pilihan Raya Malaysia",
+      "chamber_name": "Dewan Rakyat (House of Representatives)",
+      "legal_citation": "संघीय राज्यघटना (मलेशिया), कलमे 113–120",
+      "legal_summary": "मलेशिया — स्वतंत्र आयोग हे क्वालालंपूर येथे मुख्यालय असलेले स्वतंत्र आयोग आहे. कायदेशीर आधार: संघीय राज्यघटना (मलेशिया), कलमे 113–120.",
+      "elections_conducted": "Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "संघीय राज्यघटना (मलेशिया), कलमे 113–120 · क्वालालंपूर",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण मलेशिया च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "223 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1957",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "मलेशिया — स्वतंत्र आयोग (क्वालालंपूर)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "संघीय राज्यघटना (मलेशिया), कलमे 113–120"
+        },
+        {
+          "year": "2022",
+          "title": "घेतल्या जाणाऱ्या निवडणुका",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2022-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "18",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "घेतल्या जाणाऱ्या निवडणुका",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) च्या निवडणुकांचे संचालन करते."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Bicameral",
+          "body": "16 (13 States & 3 Federal Territories)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "मलेशिया — स्वतंत्र आयोग",
+          "body": "क्वालालंपूर (2022-12-01)"
+        }
+      ]
+    },
+    "NP": {
+      "name": "नेपाळ",
+      "capital": "काठमांडू",
+      "emb_name": "नेपाळ — स्वतंत्र आयोग",
+      "emb_native": "निर्वाचन आयोग, नेपाल",
+      "chamber_name": "नेपाळी संसद",
+      "legal_citation": "राज्यघटना (नेपाळ) (2015), भाग 24 (कलमे 245–247)",
+      "legal_summary": "नेपाळ — स्वतंत्र आयोग हे काठमांडू येथे मुख्यालय असलेले स्वतंत्र आयोग आहे. कायदेशीर आधार: राज्यघटना (नेपाळ) (2015), भाग 24 (कलमे 245–247).",
+      "elections_conducted": "नेपाळी संसद (Bicameral, Parallel Mixed (FPTP + List PR)) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "राज्यघटना (नेपाळ) (2015), भाग 24 (कलमे 245–247) · काठमांडू",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण नेपाळ च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "275 · South Asia",
+      "timeline": [
+        {
+          "year": "1951",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "नेपाळ — स्वतंत्र आयोग (काठमांडू)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "राज्यघटना (नेपाळ) (2015), भाग 24 (कलमे 245–247)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "18",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "घेतल्या जाणाऱ्या निवडणुका",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "नेपाळी संसद (Bicameral, Parallel Mixed (FPTP + List PR)) च्या निवडणुकांचे संचालन करते."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Bicameral",
+          "body": "7 Provinces (77 Districts)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "नेपाळ — स्वतंत्र आयोग",
+          "body": "काठमांडू (2026-01-25)"
+        }
+      ]
+    },
+    "OM": {
+      "name": "ओमान",
+      "capital": "मस्कत",
+      "emb_name": "ओमान — सरकारी / मंत्रालय",
+      "emb_native": "اللجنة الرئيسية للانتخابات",
+      "chamber_name": "Majles A'Shura (Shura Council)",
+      "legal_citation": "मूलभूत संहिता (राज्य) (2021 शाही आदेश)",
+      "legal_summary": "ओमान — सरकारी / मंत्रालय हे मस्कत येथे मुख्यालय असलेले सरकारी / मंत्रालय आहे. कायदेशीर आधार: मूलभूत संहिता (राज्य) (2021 शाही आदेश).",
+      "elections_conducted": "Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार 21 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "मूलभूत संहिता (राज्य) (2021 शाही आदेश) · मस्कत",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण ओमान च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "90 · West Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "ओमान — सरकारी / मंत्रालय (मस्कत)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "मूलभूत संहिता (राज्य) (2021 शाही आदेश)"
+        },
+        {
+          "year": "2023",
+          "title": "घेतल्या जाणाऱ्या निवडणुका",
+          "detail": "2023-10-29"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2023-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "21",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार 21 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "घेतल्या जाणाऱ्या निवडणुका",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)) च्या निवडणुकांचे संचालन करते."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Bicameral",
+          "body": "11 Governorates"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "ओमान — सरकारी / मंत्रालय",
+          "body": "मस्कत (2023-11-01)"
+        }
+      ]
+    },
+    "PH": {
+      "name": "फिलिपाईन्स",
+      "capital": "मनिला",
+      "emb_name": "फिलिपाईन्स — स्वतंत्र आयोग",
+      "emb_native": "Komisyon sa Halalan",
+      "chamber_name": "Kapulungan Ng Mga Kinatawan (House of Representatives)",
+      "legal_citation": "1987 राज्यघटना फिलिपाईन्स, कलम IX-C",
+      "legal_summary": "फिलिपाईन्स — स्वतंत्र आयोग हे मनिला येथे मुख्यालय असलेले स्वतंत्र आयोग आहे. कायदेशीर आधार: 1987 राज्यघटना फिलिपाईन्स, कलम IX-C.",
+      "elections_conducted": "Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "1987 राज्यघटना फिलिपाईन्स, कलम IX-C · मनिला",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण फिलिपाईन्स च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "317 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1940",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "फिलिपाईन्स — स्वतंत्र आयोग (मनिला)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "1987 राज्यघटना फिलिपाईन्स, कलम IX-C"
+        },
+        {
+          "year": "2025",
+          "title": "घेतल्या जाणाऱ्या निवडणुका",
+          "detail": "2025-05-12"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2025-05-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "18",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "घेतल्या जाणाऱ्या निवडणुका",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) च्या निवडणुकांचे संचालन करते."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Bicameral",
+          "body": "18 Regions (82 Provinces)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "फिलिपाईन्स — स्वतंत्र आयोग",
+          "body": "मनिला (2025-05-12)"
+        }
+      ]
+    },
+    "PK": {
+      "name": "पाकिस्तान",
+      "capital": "इस्लामाबाद",
+      "emb_name": "पाकिस्तान — स्वतंत्र आयोग",
+      "emb_native": "الیکشن کمیشن آف پاکستان",
+      "chamber_name": "National Assembly",
+      "legal_citation": "राज्यघटना (पाकिस्तान), भाग VIII (कलमे 213–226)",
+      "legal_summary": "पाकिस्तान — स्वतंत्र आयोग हे इस्लामाबाद येथे मुख्यालय असलेले स्वतंत्र आयोग आहे. कायदेशीर आधार: राज्यघटना (पाकिस्तान), भाग VIII (कलमे 213–226).",
+      "elections_conducted": "National Assembly (Bicameral, First-Past-the-Post (FPTP)) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "राज्यघटना (पाकिस्तान), भाग VIII (कलमे 213–226) · इस्लामाबाद",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण पाकिस्तान च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "266 · South Asia",
+      "timeline": [
+        {
+          "year": "1956",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "पाकिस्तान — स्वतंत्र आयोग (इस्लामाबाद)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "राज्यघटना (पाकिस्तान), भाग VIII (कलमे 213–226)"
+        },
+        {
+          "year": "2024",
+          "title": "घेतल्या जाणाऱ्या निवडणुका",
+          "detail": "2024-02-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "18",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "घेतल्या जाणाऱ्या निवडणुका",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "National Assembly (Bicameral, First-Past-the-Post (FPTP)) च्या निवडणुकांचे संचालन करते."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Bicameral",
+          "body": "4 Provinces & 1 Federal Territory (ICT)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "पाकिस्तान — स्वतंत्र आयोग",
+          "body": "इस्लामाबाद (2024-04-01)"
+        }
+      ]
+    },
+    "PS": {
+      "name": "Palestine",
+      "capital": "रामाल्ला",
+      "emb_name": "Palestine — स्वतंत्र आयोग",
+      "emb_native": "لجنة الانتخابات المركزية الفلسطينية",
+      "chamber_name": "Palestine",
+      "legal_citation": "पॅलेस्टिनी मूलभूत कायदा",
+      "legal_summary": "Palestine — स्वतंत्र आयोग हे रामाल्ला येथे मुख्यालय असलेले स्वतंत्र आयोग आहे. कायदेशीर आधार: पॅलेस्टिनी मूलभूत कायदा.",
+      "elections_conducted": "Palestine (not_applicable, Not applicable) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार — वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "पॅलेस्टिनी मूलभूत कायदा · रामाल्ला",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण Palestine च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "0 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "Palestine — स्वतंत्र आयोग (रामाल्ला)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "पॅलेस्टिनी मूलभूत कायदा"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2026-12-27)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "—",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार — वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "घेतल्या जाणाऱ्या निवडणुका",
+          "title": "Not applicable",
+          "body": "Palestine (not_applicable, Not applicable) च्या निवडणुकांचे संचालन करते."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "not_applicable",
+          "body": "16 Governorates (11 West Bank, 5 Gaza Strip)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "Palestine — स्वतंत्र आयोग",
+          "body": "रामाल्ला (2026-12-27)"
+        }
+      ]
+    },
+    "QA": {
+      "name": "कतार",
+      "capital": "दोहा",
+      "emb_name": "कतार — सल्लागार / महापालिका चौकट",
+      "emb_native": "اللجنة الإشرافية على انتخابات مجلس الشورى",
+      "chamber_name": "Majlis Al-Shura (Shura Council)",
+      "legal_citation": "राज्यघटना (कतार) (सुधारित · 2024 सार्वमत)",
+      "legal_summary": "कतार — सल्लागार / महापालिका चौकट हे दोहा येथे मुख्यालय असलेले सल्लागार / महापालिका चौकट आहे. कायदेशीर आधार: राज्यघटना (कतार) (सुधारित · 2024 सार्वमत).",
+      "elections_conducted": "Majlis Al-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "राज्यघटना (कतार) (सुधारित · 2024 सार्वमत) · दोहा",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण कतार च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "सल्लागार / महापालिका चौकट",
+      "timeline": [
+        {
+          "year": "2021",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "कतार — सल्लागार / महापालिका चौकट (दोहा)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "राज्यघटना (कतार) (सुधारित · 2024 सार्वमत)"
+        },
+        {
+          "year": "2025",
+          "title": "घेतल्या जाणाऱ्या निवडणुका",
+          "detail": "2025-10-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2025-11-13)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "सल्लागार / महापालिका चौकट",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "नेतृत्व व नियुक्ती",
+          "title": "राज्यघटना (कतार) (सुधारित · 2024 सार्वमत)",
+          "body": "दोहा"
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "8 Municipalities"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "कतार — सल्लागार / महापालिका चौकट",
+          "body": "दोहा (2025-11-13)"
+        }
+      ]
+    },
+    "SA": {
+      "name": "सौदी अरेबिया",
+      "capital": "रियाध",
+      "emb_name": "सौदी अरेबिया — सल्लागार / महापालिका चौकट",
+      "emb_native": "اللجنة العامة للانتخابات البلدية",
+      "chamber_name": "Majlis Ash-Shura (Shura Council)",
+      "legal_citation": "मूलभूत कायदा (शासन) (1992)",
+      "legal_summary": "सौदी अरेबिया — सल्लागार / महापालिका चौकट हे रियाध येथे मुख्यालय असलेले सल्लागार / महापालिका चौकट आहे. कायदेशीर आधार: मूलभूत कायदा (शासन) (1992).",
+      "elections_conducted": "Majlis Ash-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार N/A वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "मूलभूत कायदा (शासन) (1992) · रियाध",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण सौदी अरेबिया च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "सल्लागार / महापालिका चौकट",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "घेतल्या जाणाऱ्या निवडणुका",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2005",
+          "title": "घेतल्या जाणाऱ्या निवडणुका",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2015",
+          "title": "घेतल्या जाणाऱ्या निवडणुका",
+          "detail": "2024-09-02"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "सल्लागार / महापालिका चौकट",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार N/A वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "नेतृत्व व नियुक्ती",
+          "title": "मूलभूत कायदा (शासन) (1992)",
+          "body": "रियाध"
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "13 Administrative Regions"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "सौदी अरेबिया — सल्लागार / महापालिका चौकट",
+          "body": "रियाध (2020-10-01)"
+        }
+      ]
+    },
+    "SG": {
+      "name": "सिंगापूर",
+      "capital": "सिंगापूर",
+      "emb_name": "सिंगापूर — सरकारी / मंत्रालय",
+      "emb_native": "Jabatan Pilihan Raya Singapura",
+      "chamber_name": "Parliament",
+      "legal_citation": "राज्यघटना (सिंगापूर), भाग VI",
+      "legal_summary": "सिंगापूर — सरकारी / मंत्रालय हे सिंगापूर येथे मुख्यालय असलेले सरकारी / मंत्रालय आहे. कायदेशीर आधार: राज्यघटना (सिंगापूर), भाग VI.",
+      "elections_conducted": "Parliament (Unicameral, Multi-Member GRC & SMC (FPTP)) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार 21 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "राज्यघटना (सिंगापूर), भाग VI · सिंगापूर",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण सिंगापूर च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "108 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "सिंगापूर — सरकारी / मंत्रालय (सिंगापूर)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "राज्यघटना (सिंगापूर), भाग VI"
+        },
+        {
+          "year": "2025",
+          "title": "घेतल्या जाणाऱ्या निवडणुका",
+          "detail": "2025-05-03"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2025-05-03)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "21",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार 21 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "घेतल्या जाणाऱ्या निवडणुका",
+          "title": "Multi-Member GRC & SMC (FPTP)",
+          "body": "Parliament (Unicameral, Multi-Member GRC & SMC (FPTP)) च्या निवडणुकांचे संचालन करते."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "City-State (5 CDC Districts; dynamic SMCs & GRCs)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "सिंगापूर — सरकारी / मंत्रालय",
+          "body": "सिंगापूर (2025-05-03)"
+        }
+      ]
+    },
+    "SY": {
+      "name": "सीरिया",
+      "capital": "दमास्कस",
+      "emb_name": "सीरिया — सल्लागार / महापालिका चौकट",
+      "emb_native": "اللجنة القضائية العليا للانتخابات",
+      "chamber_name": "Majlis ash-Sha'ab (People's Assembly)",
+      "legal_citation": "2025 संक्रमणकालीन घटनात्मक घोषणा (2024)",
+      "legal_summary": "सीरिया — सल्लागार / महापालिका चौकट हे दमास्कस येथे मुख्यालय असलेले सल्लागार / महापालिका चौकट आहे. कायदेशीर आधार: 2025 संक्रमणकालीन घटनात्मक घोषणा (2024).",
+      "elections_conducted": "Majlis ash-Sha'ab (People's Assembly) (Unicameral, Transitional (2025 Constitutional Declaration)) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "2025 संक्रमणकालीन घटनात्मक घोषणा (2024) · दमास्कस",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण सीरिया च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "सल्लागार / महापालिका चौकट",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "घेतल्या जाणाऱ्या निवडणुका",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2024",
+          "title": "घेतल्या जाणाऱ्या निवडणुका",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2025",
+          "title": "घेतल्या जाणाऱ्या निवडणुका",
+          "detail": "2025-10-05"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "सल्लागार / महापालिका चौकट",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "नेतृत्व व नियुक्ती",
+          "title": "2025 संक्रमणकालीन घटनात्मक घोषणा (2024)",
+          "body": "दमास्कस"
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "14 Governorates"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "सीरिया — सल्लागार / महापालिका चौकट",
+          "body": "दमास्कस (2025-12-18)"
+        }
+      ]
+    },
+    "TH": {
+      "name": "थायलंड",
+      "capital": "बँकॉक",
+      "emb_name": "थायलंड — स्वतंत्र आयोग",
+      "emb_native": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "chamber_name": "Saphaphuthan Ratsadon (House of Representatives)",
+      "legal_citation": "2017 राज्यघटना (थायलंड), प्रकरण XII (विभाग 222–227)",
+      "legal_summary": "थायलंड — स्वतंत्र आयोग हे बँकॉक येथे मुख्यालय असलेले स्वतंत्र आयोग आहे. कायदेशीर आधार: 2017 राज्यघटना (थायलंड), प्रकरण XII (विभाग 222–227).",
+      "elections_conducted": "Saphaphuthan Ratsadon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "2017 राज्यघटना (थायलंड), प्रकरण XII (विभाग 222–227) · बँकॉक",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण थायलंड च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "थायलंड — स्वतंत्र आयोग (बँकॉक)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "2017 राज्यघटना (थायलंड), प्रकरण XII (विभाग 222–227)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "18",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "घेतल्या जाणाऱ्या निवडणुका",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Saphaphuthan Ratsadon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) च्या निवडणुकांचे संचालन करते."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Bicameral",
+          "body": "77 (76 Provinces & Bangkok Special Administrative Area)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "थायलंड — स्वतंत्र आयोग",
+          "body": "बँकॉक (2024-07-26)"
+        }
+      ]
+    },
+    "TJ": {
+      "name": "ताजिकिस्तान",
+      "capital": "दुशांबे",
+      "emb_name": "ताजिकिस्तान — सरकारी / मंत्रालय",
+      "emb_native": "Комиссияи марказии интихобот ва раъйпурсӣ",
+      "chamber_name": "Majlisi namoyandogon (House of Representatives)",
+      "legal_citation": "राज्यघटना (ताजिकिस्तान)",
+      "legal_summary": "ताजिकिस्तान — सरकारी / मंत्रालय हे दुशांबे येथे मुख्यालय असलेले सरकारी / मंत्रालय आहे. कायदेशीर आधार: राज्यघटना (ताजिकिस्तान).",
+      "elections_conducted": "Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "राज्यघटना (ताजिकिस्तान) · दुशांबे",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण ताजिकिस्तान च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "63 · Central Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "ताजिकिस्तान — सरकारी / मंत्रालय (दुशांबे)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "राज्यघटना (ताजिकिस्तान)"
+        },
+        {
+          "year": "2025",
+          "title": "घेतल्या जाणाऱ्या निवडणुका",
+          "detail": "2025-03-02"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2021-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "18",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "घेतल्या जाणाऱ्या निवडणुका",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) च्या निवडणुकांचे संचालन करते."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Bicameral",
+          "body": "5 (2 Regions, GBAO Autonomous Region, Districts of Republican Subordination & Dushanbe)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "ताजिकिस्तान — सरकारी / मंत्रालय",
+          "body": "दुशांबे (2021-12-01)"
+        }
+      ]
+    },
+    "TL": {
+      "name": "पूर्व तिमोर",
+      "capital": "दिली",
+      "emb_name": "पूर्व तिमोर — स्वतंत्र आयोग",
+      "emb_native": "Comissão Nacional de Eleições",
+      "chamber_name": "National Parliament",
+      "legal_citation": "राज्यघटना (पूर्व तिमोर), विभाग 65",
+      "legal_summary": "पूर्व तिमोर — स्वतंत्र आयोग हे दिली येथे मुख्यालय असलेले स्वतंत्र आयोग आहे. कायदेशीर आधार: राज्यघटना (पूर्व तिमोर), विभाग 65.",
+      "elections_conducted": "National Parliament (Unicameral, List Proportional Representation) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार 17 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "राज्यघटना (पूर्व तिमोर), विभाग 65 · दिली",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण पूर्व तिमोर च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "65 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "पूर्व तिमोर — स्वतंत्र आयोग (दिली)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "राज्यघटना (पूर्व तिमोर), विभाग 65"
+        },
+        {
+          "year": "2023",
+          "title": "घेतल्या जाणाऱ्या निवडणुका",
+          "detail": "2023-05-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2007-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "17",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार 17 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "घेतल्या जाणाऱ्या निवडणुका",
+          "title": "List Proportional Representation",
+          "body": "National Parliament (Unicameral, List Proportional Representation) च्या निवडणुकांचे संचालन करते."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "14 (13 Municipalities & Oecusse Special Region)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "पूर्व तिमोर — स्वतंत्र आयोग",
+          "body": "दिली (2007-06-01)"
+        }
+      ]
+    },
+    "TM": {
+      "name": "तुर्कमेनिस्तान",
+      "capital": "अश्गाबाद",
+      "emb_name": "तुर्कमेनिस्तान — सरकारी / मंत्रालय",
+      "emb_native": "Türkmenistanda saýlawlary we sala salşyklary geçirmek boýunça merkezi topar",
+      "chamber_name": "Mejlis (Assembly)",
+      "legal_citation": "राज्यघटना (तुर्कमेनिस्तान)",
+      "legal_summary": "तुर्कमेनिस्तान — सरकारी / मंत्रालय हे अश्गाबाद येथे मुख्यालय असलेले सरकारी / मंत्रालय आहे. कायदेशीर आधार: राज्यघटना (तुर्कमेनिस्तान).",
+      "elections_conducted": "Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP)) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "राज्यघटना (तुर्कमेनिस्तान) · अश्गाबाद",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण तुर्कमेनिस्तान च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "125 · Central Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "तुर्कमेनिस्तान — सरकारी / मंत्रालय (अश्गाबाद)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "राज्यघटना (तुर्कमेनिस्तान)"
+        },
+        {
+          "year": "2023",
+          "title": "घेतल्या जाणाऱ्या निवडणुका",
+          "detail": "2023-03-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "18",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "घेतल्या जाणाऱ्या निवडणुका",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP)) च्या निवडणुकांचे संचालन करते."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "6 (5 Welayats & Ashgabat Capital City)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "तुर्कमेनिस्तान — सरकारी / मंत्रालय",
+          "body": "अश्गाबाद (2005-01-01)"
+        }
+      ]
+    },
+    "TR": {
+      "name": "तुर्कस्तान",
+      "capital": "अंकारा",
+      "emb_name": "तुर्कस्तान — स्वतंत्र आयोग",
+      "emb_native": "Yüksek Seçim Kurulu",
+      "chamber_name": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye)",
+      "legal_citation": "राज्यघटना (प्रजासत्ताक तुर्कस्तान) (1982), कलम 79",
+      "legal_summary": "तुर्कस्तान — स्वतंत्र आयोग हे अंकारा येथे मुख्यालय असलेले स्वतंत्र आयोग आहे. कायदेशीर आधार: राज्यघटना (प्रजासत्ताक तुर्कस्तान) (1982), कलम 79.",
+      "elections_conducted": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral, List Proportional Representation) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "राज्यघटना (प्रजासत्ताक तुर्कस्तान) (1982), कलम 79 · अंकारा",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण तुर्कस्तान च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "600 · West Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "तुर्कस्तान — स्वतंत्र आयोग (अंकारा)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "राज्यघटना (प्रजासत्ताक तुर्कस्तान) (1982), कलम 79"
+        },
+        {
+          "year": "2023",
+          "title": "घेतल्या जाणाऱ्या निवडणुका",
+          "detail": "2023-05-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2018-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "18",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "घेतल्या जाणाऱ्या निवडणुका",
+          "title": "List Proportional Representation",
+          "body": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral, List Proportional Representation) च्या निवडणुकांचे संचालन करते."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "81 Provinces"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "तुर्कस्तान — स्वतंत्र आयोग",
+          "body": "अंकारा (2018-06-01)"
+        }
+      ]
+    },
+    "UZ": {
+      "name": "उझबेकिस्तान",
+      "capital": "ताश्कंद",
+      "emb_name": "उझबेकिस्तान — स्वतंत्र आयोग",
+      "emb_native": "Oʻzbekiston Respublikasi Markaziy saylov komissiyasi",
+      "chamber_name": "Qonunchilik palatasi (Legislative Chamber)",
+      "legal_citation": "राज्यघटना (उझबेकिस्तान) (2023 सुधारित)",
+      "legal_summary": "उझबेकिस्तान — स्वतंत्र आयोग हे ताश्कंद येथे मुख्यालय असलेले स्वतंत्र आयोग आहे. कायदेशीर आधार: राज्यघटना (उझबेकिस्तान) (2023 सुधारित).",
+      "elections_conducted": "Qonunchilik palatasi (Legislative Chamber) (Bicameral, Parallel / Mixed Dual-Ballot) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "राज्यघटना (उझबेकिस्तान) (2023 सुधारित) · ताश्कंद",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण उझबेकिस्तान च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "150 · Central Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "उझबेकिस्तान — स्वतंत्र आयोग (ताश्कंद)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "राज्यघटना (उझबेकिस्तान) (2023 सुधारित)"
+        },
+        {
+          "year": "2024",
+          "title": "घेतल्या जाणाऱ्या निवडणुका",
+          "detail": "2024-10-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2024-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "18",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "घेतल्या जाणाऱ्या निवडणुका",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Qonunchilik palatasi (Legislative Chamber) (Bicameral, Parallel / Mixed Dual-Ballot) च्या निवडणुकांचे संचालन करते."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Bicameral",
+          "body": "14 (12 Regions, Karakalpakstan Autonomous Republic & Tashkent City)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "उझबेकिस्तान — स्वतंत्र आयोग",
+          "body": "ताश्कंद (2024-11-01)"
+        }
+      ]
+    },
+    "VN": {
+      "name": "व्हियेतनाम",
+      "capital": "हनोई",
+      "emb_name": "व्हियेतनाम — सरकारी / मंत्रालय",
+      "emb_native": "Hội đồng Bầu cử Quốc gia",
+      "chamber_name": "Quoc-Hoi (National Assembly)",
+      "legal_citation": "2013 राज्यघटना (व्हियेतनाम), कलम 117",
+      "legal_summary": "व्हियेतनाम — सरकारी / मंत्रालय हे हनोई येथे मुख्यालय असलेले सरकारी / मंत्रालय आहे. कायदेशीर आधार: 2013 राज्यघटना (व्हियेतनाम), कलम 117.",
+      "elections_conducted": "Quoc-Hoi (National Assembly) (Unicameral, Two-Round Majority) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "2013 राज्यघटना (व्हियेतनाम), कलम 117 · हनोई",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण व्हियेतनाम च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1946",
+          "title": "घेतल्या जाणाऱ्या निवडणुका",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2013",
+          "title": "घेतल्या जाणाऱ्या निवडणुका",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2025",
+          "title": "घेतल्या जाणाऱ्या निवडणुका",
+          "detail": "2026-03-15"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "18",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "घेतल्या जाणाऱ्या निवडणुका",
+          "title": "Two-Round Majority",
+          "body": "Quoc-Hoi (National Assembly) (Unicameral, Two-Round Majority) च्या निवडणुकांचे संचालन करते."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Unicameral",
+          "body": "34 (28 Provinces & 6 Centrally Governed Cities)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "व्हियेतनाम — सरकारी / मंत्रालय",
+          "body": "हनोई (2021-03-01)"
+        }
+      ]
+    },
+    "YE": {
+      "name": "येमेनचे प्रजासत्ताक",
+      "capital": "साना",
+      "emb_name": "येमेनचे प्रजासत्ताक — स्वतंत्र आयोग",
+      "emb_native": "اللجنة العليا للانتخابات والاستفتاء",
+      "chamber_name": "Majlis Annowab (House of Representatives)",
+      "legal_citation": "राज्यघटना (येमेनचे प्रजासत्ताक) (1991, सुधारित 2001)",
+      "legal_summary": "येमेनचे प्रजासत्ताक — स्वतंत्र आयोग हे साना येथे मुख्यालय असलेले स्वतंत्र आयोग आहे. कायदेशीर आधार: राज्यघटना (येमेनचे प्रजासत्ताक) (1991, सुधारित 2001).",
+      "elections_conducted": "Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) च्या निवडणुकांचे संचालन करते.",
+      "voter_registry_model": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी.",
+      "leadership_and_tenure": "राज्यघटना (येमेनचे प्रजासत्ताक) (1991, सुधारित 2001) · साना",
+      "dispute_adjudication": "निवडणूक याचिकांचे निवारण येमेनचे प्रजासत्ताक च्या संवैधानिक चौकटीतील न्यायालयांमार्फत होते.",
+      "chamber_sub": "301 · West Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · संवैधानिक आधार",
+          "detail": "येमेनचे प्रजासत्ताक — स्वतंत्र आयोग (साना)"
+        },
+        {
+          "year": "Charter",
+          "title": "मुख्य कायदेशीर दस्तऐवज",
+          "detail": "राज्यघटना (येमेनचे प्रजासत्ताक) (1991, सुधारित 2001)"
+        },
+        {
+          "year": "2003",
+          "title": "घेतल्या जाणाऱ्या निवडणुका",
+          "detail": "2003-04-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ऐतिहासिक टप्पे",
+          "detail": "IPU Parline / Wikidata (2019-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "मतदार नोंदणी पद्धत",
+          "title": "18",
+          "body": "राष्ट्रीय निवडणूक कायद्यानुसार 18 वयोगटातील पात्र नागरिकांची अधिकृत मतदार यादी."
+        },
+        {
+          "kicker": "घेतल्या जाणाऱ्या निवडणुका",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) च्या निवडणुकांचे संचालन करते."
+        },
+        {
+          "kicker": "प्रशासकीय विभाग",
+          "title": "Bicameral",
+          "body": "22 (21 Governorates & Amanat Al Asimah / Sana'a Municipality)"
+        },
+        {
+          "kicker": "अधिकृत राष्ट्रीय प्राधिकरण",
+          "title": "येमेनचे प्रजासत्ताक — स्वतंत्र आयोग",
+          "body": "साना (2019-03-01)"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,2860 @@
+{
+  "locale": "mn",
+  "ui": {
+    "nav_atlas": "Атлас",
+    "nav_knowledge": "Суралцах ба Асуулт",
+    "nav_search": "Хайх",
+    "nav_countries": "Улсууд",
+    "hero_kicker": "ELECTIQ // SOVEREIGN 48",
+    "hero_sub": "Азийн 48 улс. Нэгэн орон зайн иргэний атлас.",
+    "hero_enter": "Үзэсгэлэн үзэх",
+    "hero_vector": "2D Вектор газрын зураг",
+    "globe_label": "3D Эргэдэг бөмбөрцөг",
+    "globe_pause": "Зогсоох",
+    "globe_rotate": "Эргүүлэх",
+    "legend_all": "Бүгд",
+    "scroll_explore": "Доош гүйлгэх",
+    "replay_intro": "Дахин тоглуулах",
+    "view_civic": "Парламент үзэх →",
+    "native_toggle_label": "Албан ёсны эх бичиг",
+    "locale_toggle_label": "Хэл",
+    "act02_eyebrow": "БҮЛЭГ 02 · ХУУЛЬ ЗҮЙН МАТЕРИАЛ",
+    "act03_eyebrow": "БҮЛЭГ 03 · ГАЗАР НУТАГ БА ПАРЛАМЕНТ",
+    "act04_eyebrow": "БҮЛЭГ 04 · ИРГЭНИЙ СОНГОХ ЭРХ",
+    "act04_title": "Сонгогчдын нэрийн жагсаалтаас баталгаажсан суудал хүртэл",
+    "act04_title_consult": "Сонгогчдын нэрийн жагсаалтаас баталгаажсан суудал хүртэл",
+    "tab_charter": "01 · Үндсэн хуулийн үндэслэл",
+    "tab_powers": "02 · Бүрэн эрх ба бүртгэл",
+    "tab_timeline": "03 · Түүхэн үйл явдал",
+    "field_legal_citation": "Үндсэн хууль эрх зүйн баримт",
+    "field_elections_conducted": "Явуулдаг сонгууль",
+    "field_voter_registry": "Сонгогч бүртгэлийн загвар",
+    "field_leadership": "Удирдлага ба томилгоо",
+    "field_dispute": "Маргаан шийдвэрлэх",
+    "field_admin_territory": "Засаг захиргааны нэгж",
+    "field_simple_majority": "Энгийн олонх (50%+1)",
+    "field_two_thirds": "Гуравны хоёрын босго",
+    "field_full_chamber": "Нийт суудал",
+    "source_reference": "Эх сурвалж",
+    "official_portal_btn": "Албан ёсны цахим хуудас",
+    "world_heritage": "Соёлын өв",
+    "official_authority": "Албан ёсны байгууллага",
+    "archival_plates_title": "Архив ба соёлын өвийн зураг",
+    "archival_plates_sub": "Архив ба соёлын өвийн зураг",
+    "close_lightbox": "Хаах",
+    "role_civic_seat": "Албан ёсны байгууллага",
+    "role_judicial_or_chamber": "Доод танхим",
+    "role_cultural_monument": "Соёлын өв",
+    "lower_chamber": "Доод танхим",
+    "upper_chamber": "Дээд танхим",
+    "est": "БАЙГУУЛСАН",
+    "age_label": "Age",
+    "open_btn": "Open",
+    "enter_btn": "Enter",
+    "non_electoral_badge": "Зөвлөлдөх / Орон нутгийн",
+    "non_electoral_note": "Зөвлөлдөх / Орон нутгийн",
+    "models": {
+      "Independent Commission": "Бие даасан хороо",
+      "Governmental / Ministry": "Засгийн газар / Яам",
+      "Mixed Supervisory": "Холимог хяналт",
+      "Consultative / Municipal Framework": "Зөвлөлдөх / Орон нутгийн"
+    },
+    "models_short": {
+      "Independent Commission": "Бие даасан хороо",
+      "Governmental / Ministry": "Засгийн газар",
+      "Mixed Supervisory": "Холимог хяналт",
+      "Consultative / Municipal Framework": "Зөвлөлдөх"
+    },
+    "across_5_subregions": "БҮХ 5 ДЭД БҮС НУТГААР",
+    "continue_atlas": "Атласаа үргэлжлүүлэх",
+    "all_48_states": "Бүх 48 тусгаар улс",
+    "footer_tagline": "Амьд Атлас",
+    "footer_about": "Азийн бүх 48 тусгаар улсыг хамарсан дижитал музей ба үндсэн хуулийн атлас. Мэдээллийг IPU Parline, Wikidata, Natural Earth 50m болон баталгаажсан Wikimedia Commons-оос бүрдүүлэв.",
+    "footer_verify": "Санал өгөх журмыг үргэлж тухайн улсын албан ёсны сонгуулийн байгууллагаас нягтална уу.",
+    "footer_nav_atlas": "Atlas Entrance (48 Nations)",
+    "footer_nav_knowledge": "Суралцах ба Асуулт (48)",
+    "gallery_eyebrow": "Plate III · Civic Architecture & Heritage",
+    "gallery_title": "Бүх 48 танхим ба дурсгалт газар",
+    "gallery_sub": "Swipe or scrub across every sovereign Asian state's verified parliament or heritage landmark.",
+    "gallery_cluster_cta": "Explore 48-Flag Cluster",
+    "map_eyebrow": "Explore the Map",
+    "map_title": "Азийн 48 улсын интерактив 2D газрын зураг",
+    "map_sub": "Hover or tap any country (or small-state pin below) to see who runs elections and open its visual story.",
+    "map_small_states": "Small States:",
+    "dir_eyebrow": "Complete Collection",
+    "dir_title": "Азийн бүх 48 тусгаар улс",
+    "dir_all_models": "All Models",
+    "dir_search_ph": "Search country, EMB, capital...",
+    "dir_empty": "No sovereign Asian state matches your current filters.",
+    "dir_reset": "Reset filters",
+    "heritage_prefix": "Соёлын өв",
+    "ribbon_aria": "Dual continuous strips of all 48 Asian flags and cultural heritage monuments",
+    "search_ph": "48 улс, хороо эсвэл нийслэл хайх…",
+    "search_empty": "No country matches",
+    "search_quiz_cta": "48-Flag Cluster & Quiz",
+    "knowledge_kicker": "Суралцах ба Асуулт · 48",
+    "knowledge_title": "Суралцах ба Асуулт",
+    "knowledge_sub": "Азийн бүх 48 тусгаар улсыг хамарсан дижитал музей ба үндсэн хуулийн атлас. Мэдээллийг IPU Parline, Wikidata, Natural Earth 50m болон баталгаажсан Wikimedia Commons-оос бүрдүүлэв.",
+    "tab_cluster": "48 Countries",
+    "tab_quiz": "Quick Quiz",
+    "tab_handbook": "Ask & Search",
+    "sr_South Asia": "Өмнөд Ази",
+    "sr_East Asia": "Зүүн Ази",
+    "sr_Southeast Asia": "Зүүн Өмнөд Ази",
+    "sr_Central Asia": "Төв Ази",
+    "sr_West Asia": "Баруун Ази",
+    "verified_label": "2026 оны 12-р сард баталгаажсан",
+    "sources_heading": "Үндсэн эх сурвалж ба хуулийн тэмдэглэл"
+  },
+  "countries": {
+    "AE": {
+      "name": "Арабын Нэгдсэн Эмирт Улс",
+      "capital": "Абу Даби",
+      "emb_name": "Арабын Нэгдсэн Эмирт Улс — Зөвлөлдөх / Орон нутгийн",
+      "emb_native": "اللجنة الوطنية للانتخابات",
+      "chamber_name": "Majlis Watani Itihadi (Federal National Council)",
+      "legal_citation": "Үндсэн хууль (Арабын Нэгдсэн Эмирт Улс), Зүйлүүд 68–92",
+      "legal_summary": "Арабын Нэгдсэн Эмирт Улс — Зөвлөлдөх / Орон нутгийн нь Абу Даби хотод төвтэй Зөвлөлдөх / Орон нутгийн юм. Хууль зүйн үндэслэл: Үндсэн хууль (Арабын Нэгдсэн Эмирт Улс), Зүйлүүд 68–92.",
+      "elections_conducted": "Majlis Watani Itihadi (Federal National Council) (Unicameral, Single Non-Transferable Vote (SNTV)) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу 25 насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "Үндсэн хууль (Арабын Нэгдсэн Эмирт Улс), Зүйлүүд 68–92 · Абу Даби",
+      "dispute_adjudication": "Сонгуулийн маргааныг Арабын Нэгдсэн Эмирт Улс-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "Зөвлөлдөх / Орон нутгийн",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Үндсэн хуулийн үндэслэл",
+          "detail": "Арабын Нэгдсэн Эмирт Улс — Зөвлөлдөх / Орон нутгийн (Абу Даби)"
+        },
+        {
+          "year": "Charter",
+          "title": "Үндсэн хууль эрх зүйн баримт",
+          "detail": "Үндсэн хууль (Арабын Нэгдсэн Эмирт Улс), Зүйлүүд 68–92"
+        },
+        {
+          "year": "2023",
+          "title": "Явуулдаг сонгууль",
+          "detail": "2023-10-07"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2019-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "Зөвлөлдөх / Орон нутгийн",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу 25 насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Удирдлага ба томилгоо",
+          "title": "Үндсэн хууль (Арабын Нэгдсэн Эмирт Улс), Зүйлүүд 68–92",
+          "body": "Абу Даби"
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Unicameral",
+          "body": "7 Emirates"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Арабын Нэгдсэн Эмирт Улс — Зөвлөлдөх / Орон нутгийн",
+          "body": "Абу Даби (2019-11-01)"
+        }
+      ]
+    },
+    "AF": {
+      "name": "Афганистан",
+      "capital": "Кабул",
+      "emb_name": "Афганистан — Зөвлөлдөх / Орон нутгийн",
+      "emb_native": "د افغانستان د ټاکنو خپلواک کمیسیون",
+      "chamber_name": "Wolesi Jirga (House of the People)",
+      "legal_citation": "2004 Үндсэн хууль (түр зогсоосон (2021))",
+      "legal_summary": "Афганистан — Зөвлөлдөх / Орон нутгийн нь Кабул хотод төвтэй Зөвлөлдөх / Орон нутгийн юм. Хууль зүйн үндэслэл: 2004 Үндсэн хууль (түр зогсоосон (2021)).",
+      "elections_conducted": "Wolesi Jirga (House of the People) (Bicameral, Not applicable) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу N/A насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "2004 Үндсэн хууль (түр зогсоосон (2021)) · Кабул",
+      "dispute_adjudication": "Сонгуулийн маргааныг Афганистан-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "Зөвлөлдөх / Орон нутгийн",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · Үндсэн хуулийн үндэслэл",
+          "detail": "Афганистан — Зөвлөлдөх / Орон нутгийн (Кабул)"
+        },
+        {
+          "year": "Charter",
+          "title": "Үндсэн хууль эрх зүйн баримт",
+          "detail": "2004 Үндсэн хууль (түр зогсоосон (2021))"
+        },
+        {
+          "year": "2018",
+          "title": "Явуулдаг сонгууль",
+          "detail": "2018-10-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "Зөвлөлдөх / Орон нутгийн",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу N/A насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Удирдлага ба томилгоо",
+          "title": "2004 Үндсэн хууль (түр зогсоосон (2021))",
+          "body": "Кабул"
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Bicameral",
+          "body": "34 Provinces"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Афганистан — Зөвлөлдөх / Орон нутгийн",
+          "body": "Кабул (2018-10-01)"
+        }
+      ]
+    },
+    "AM": {
+      "name": "Армен",
+      "capital": "Ереван",
+      "emb_name": "Армен — Бие даасан хороо",
+      "emb_native": "Հայաստանի Հանրապետության կենտրոնական ընտրական հանձնաժողով",
+      "chamber_name": "Azgayin Zhoghov (National Assembly)",
+      "legal_citation": "Үндсэн хууль (Армен) (2015), Зүйл 194",
+      "legal_summary": "Армен — Бие даасан хороо нь Ереван хотод төвтэй Бие даасан хороо юм. Хууль зүйн үндэслэл: Үндсэн хууль (Армен) (2015), Зүйл 194.",
+      "elections_conducted": "Azgayin Zhoghov (National Assembly) (Unicameral, List Proportional Representation) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "Үндсэн хууль (Армен) (2015), Зүйл 194 · Ереван",
+      "dispute_adjudication": "Сонгуулийн маргааныг Армен-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "105 · West Asia",
+      "timeline": [
+        {
+          "year": "1995",
+          "title": "01 · Үндсэн хуулийн үндэслэл",
+          "detail": "Армен — Бие даасан хороо (Ереван)"
+        },
+        {
+          "year": "Charter",
+          "title": "Үндсэн хууль эрх зүйн баримт",
+          "detail": "Үндсэн хууль (Армен) (2015), Зүйл 194"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "18",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Явуулдаг сонгууль",
+          "title": "List Proportional Representation",
+          "body": "Azgayin Zhoghov (National Assembly) (Unicameral, List Proportional Representation) сонгуулийн үйл ажиллагааг зохион байгуулна."
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Unicameral",
+          "body": "11 (10 Marzer & Yerevan Capital)"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Армен — Бие даасан хороо",
+          "body": "Ереван (2026-06-07)"
+        }
+      ]
+    },
+    "AZ": {
+      "name": "Азербайжан",
+      "capital": "Баку",
+      "emb_name": "Азербайжан — Бие даасан хороо",
+      "emb_native": "Azərbaycan Respublikasının Mərkəzi Seçki Komissiyası",
+      "chamber_name": "Milli Majlis (National Assembly)",
+      "legal_citation": "Үндсэн хууль (Азербайжан)",
+      "legal_summary": "Азербайжан — Бие даасан хороо нь Баку хотод төвтэй Бие даасан хороо юм. Хууль зүйн үндэслэл: Үндсэн хууль (Азербайжан).",
+      "elections_conducted": "Milli Majlis (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "Үндсэн хууль (Азербайжан) · Баку",
+      "dispute_adjudication": "Сонгуулийн маргааныг Азербайжан-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "125 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · Үндсэн хуулийн үндэслэл",
+          "detail": "Азербайжан — Бие даасан хороо (Баку)"
+        },
+        {
+          "year": "Charter",
+          "title": "Үндсэн хууль эрх зүйн баримт",
+          "detail": "Үндсэн хууль (Азербайжан)"
+        },
+        {
+          "year": "2024",
+          "title": "Явуулдаг сонгууль",
+          "detail": "2024-09-01"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "18",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Явуулдаг сонгууль",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Milli Majlis (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) сонгуулийн үйл ажиллагааг зохион байгуулна."
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Unicameral",
+          "body": "66 Districts, 12 Cities & 1 Autonomous Republic (Nakhchivan)"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Азербайжан — Бие даасан хороо",
+          "body": "Баку (2005-01-01)"
+        }
+      ]
+    },
+    "BD": {
+      "name": "Бангладеш",
+      "capital": "Дака",
+      "emb_name": "Бангладеш — Бие даасан хороо",
+      "emb_native": "বাংলাদেশ নির্বাচন কমিশন",
+      "chamber_name": "Jatiya Sangsad (Parliament)",
+      "legal_citation": "Үндсэн хууль (Бангладеш), Зүйлүүд 118–126",
+      "legal_summary": "Бангладеш — Бие даасан хороо нь Дака хотод төвтэй Бие даасан хороо юм. Хууль зүйн үндэслэл: Үндсэн хууль (Бангладеш), Зүйлүүд 118–126.",
+      "elections_conducted": "Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP)) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "Үндсэн хууль (Бангладеш), Зүйлүүд 118–126 · Дака",
+      "dispute_adjudication": "Сонгуулийн маргааныг Бангладеш-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "350 · South Asia",
+      "timeline": [
+        {
+          "year": "1972",
+          "title": "01 · Үндсэн хуулийн үндэслэл",
+          "detail": "Бангладеш — Бие даасан хороо (Дака)"
+        },
+        {
+          "year": "Charter",
+          "title": "Үндсэн хууль эрх зүйн баримт",
+          "detail": "Үндсэн хууль (Бангладеш), Зүйлүүд 118–126"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "18",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Явуулдаг сонгууль",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP)) сонгуулийн үйл ажиллагааг зохион байгуулна."
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Unicameral",
+          "body": "8 Divisions (64 Districts)"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Бангладеш — Бие даасан хороо",
+          "body": "Дака (2026-02-12)"
+        }
+      ]
+    },
+    "BH": {
+      "name": "Бахрейн",
+      "capital": "Манама",
+      "emb_name": "Бахрейн — Засгийн газар / Яам",
+      "emb_native": "اللجنة العليا للإشراف على سلامة الانتخاب",
+      "chamber_name": "Majlis Al-Nuwab (Council of Representatives)",
+      "legal_citation": "2002 Үндсэн хууль (Бахрейн)",
+      "legal_summary": "Бахрейн — Засгийн газар / Яам нь Манама хотод төвтэй Засгийн газар / Яам юм. Хууль зүйн үндэслэл: 2002 Үндсэн хууль (Бахрейн).",
+      "elections_conducted": "Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу 20 насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "2002 Үндсэн хууль (Бахрейн) · Манама",
+      "dispute_adjudication": "Сонгуулийн маргааныг Бахрейн-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "40 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · Үндсэн хуулийн үндэслэл",
+          "detail": "Бахрейн — Засгийн газар / Яам (Манама)"
+        },
+        {
+          "year": "Charter",
+          "title": "Үндсэн хууль эрх зүйн баримт",
+          "detail": "2002 Үндсэн хууль (Бахрейн)"
+        },
+        {
+          "year": "2022",
+          "title": "Явуулдаг сонгууль",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2022-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "20",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу 20 насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Явуулдаг сонгууль",
+          "title": "Two-Round Majority",
+          "body": "Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority) сонгуулийн үйл ажиллагааг зохион байгуулна."
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Bicameral",
+          "body": "4 Governorates"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Бахрейн — Засгийн газар / Яам",
+          "body": "Манама (2022-11-01)"
+        }
+      ]
+    },
+    "BN": {
+      "name": "Бруней",
+      "capital": "Бандар Сери Бегаван",
+      "emb_name": "Бруней — Зөвлөлдөх / Орон нутгийн",
+      "emb_native": "Majlis Mesyuarat Negeri",
+      "chamber_name": "Majlis Mesyuarat Negara (Legislative Council)",
+      "legal_citation": "1959 Үндсэн хууль (түр зогсоосон (1962))",
+      "legal_summary": "Бруней — Зөвлөлдөх / Орон нутгийн нь Бандар Сери Бегаван хотод төвтэй Зөвлөлдөх / Орон нутгийн юм. Хууль зүйн үндэслэл: 1959 Үндсэн хууль (түр зогсоосон (1962)).",
+      "elections_conducted": "Majlis Mesyuarat Negara (Legislative Council) (Unicameral, Consultative (Appointed Council)) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу N/A насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "1959 Үндсэн хууль (түр зогсоосон (1962)) · Бандар Сери Бегаван",
+      "dispute_adjudication": "Сонгуулийн маргааныг Бруней-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "Зөвлөлдөх / Орон нутгийн",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Үндсэн хууль эрх зүйн баримт",
+          "detail": "1959 Үндсэн хууль (түр зогсоосон (1962))"
+        },
+        {
+          "year": "2023",
+          "title": "Явуулдаг сонгууль",
+          "detail": "2023-01-20"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2023-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "Зөвлөлдөх / Орон нутгийн",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу N/A насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Удирдлага ба томилгоо",
+          "title": "1959 Үндсэн хууль (түр зогсоосон (1962))",
+          "body": "Бандар Сери Бегаван"
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Unicameral",
+          "body": "4 Districts (Daerah)"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Бруней — Зөвлөлдөх / Орон нутгийн",
+          "body": "Бандар Сери Бегаван (2023-05-01)"
+        }
+      ]
+    },
+    "BT": {
+      "name": "Бутан",
+      "capital": "Тхимпху",
+      "emb_name": "Бутаны Сонгуулийн хороо",
+      "emb_native": "རྒྱལ་ཡོངས་འོས་བསྡུའི་ལྷན་ཚོགས།",
+      "chamber_name": "Tshogdu (National Assembly)",
+      "legal_citation": "Үндсэн хууль (Вант улс Бутан), Зүйл 24",
+      "legal_summary": "Бутаны Сонгуулийн хороо нь Тхимпху хотод төвтэй Бие даасан хороо юм. Хууль зүйн үндэслэл: Үндсэн хууль (Вант улс Бутан), Зүйл 24.",
+      "elections_conducted": "Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP)) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "Үндсэн хууль (Вант улс Бутан), Зүйл 24 · Тхимпху",
+      "dispute_adjudication": "Сонгуулийн маргааныг Бутан-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "47 · South Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Үндсэн хуулийн үндэслэл",
+          "detail": "Бутаны Сонгуулийн хороо (Тхимпху)"
+        },
+        {
+          "year": "Charter",
+          "title": "Үндсэн хууль эрх зүйн баримт",
+          "detail": "Үндсэн хууль (Вант улс Бутан), Зүйл 24"
+        },
+        {
+          "year": "2024",
+          "title": "Явуулдаг сонгууль",
+          "detail": "2024-01-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "18",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Явуулдаг сонгууль",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP)) сонгуулийн үйл ажиллагааг зохион байгуулна."
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Bicameral",
+          "body": "20 Dzongkhags (Districts)"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Бутаны Сонгуулийн хороо",
+          "body": "Тхимпху (2018-10-01)"
+        }
+      ]
+    },
+    "CN": {
+      "name": "Бүгд Найрамдах Хятад Ард Улс",
+      "capital": "Бээжин",
+      "emb_name": "Бүгд Найрамдах Хятад Ард Улс — Засгийн газар / Яам",
+      "emb_native": "全国人民代表大会常务委员会",
+      "chamber_name": "Бүх Хятадын Ардын төлөөлөгчдийн Их хурал",
+      "legal_citation": "Үндсэн хууль (Бүгд Найрамдах Ард Улс Бүгд Найрамдах Хятад Ард Улс) (1982)",
+      "legal_summary": "Бүгд Найрамдах Хятад Ард Улс — Засгийн газар / Яам нь Бээжин хотод төвтэй Засгийн газар / Яам юм. Хууль зүйн үндэслэл: Үндсэн хууль (Бүгд Найрамдах Ард Улс Бүгд Найрамдах Хятад Ард Улс) (1982).",
+      "elections_conducted": "Бүх Хятадын Ардын төлөөлөгчдийн Их хурал (Unicameral, Indirect Tiered Congress) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "Үндсэн хууль (Бүгд Найрамдах Ард Улс Бүгд Найрамдах Хятад Ард Улс) (1982) · Бээжин",
+      "dispute_adjudication": "Сонгуулийн маргааныг Бүгд Найрамдах Хятад Ард Улс-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "2,977 · East Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · Үндсэн хуулийн үндэслэл",
+          "detail": "Бүгд Найрамдах Хятад Ард Улс — Засгийн газар / Яам (Бээжин)"
+        },
+        {
+          "year": "Charter",
+          "title": "Үндсэн хууль эрх зүйн баримт",
+          "detail": "Үндсэн хууль (Бүгд Найрамдах Ард Улс Бүгд Найрамдах Хятад Ард Улс) (1982)"
+        },
+        {
+          "year": "2023",
+          "title": "Явуулдаг сонгууль",
+          "detail": "2023-03-05"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "18",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Явуулдаг сонгууль",
+          "title": "Indirect Tiered Congress",
+          "body": "Бүх Хятадын Ардын төлөөлөгчдийн Их хурал (Unicameral, Indirect Tiered Congress) сонгуулийн үйл ажиллагааг зохион байгуулна."
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Unicameral",
+          "body": "34 (23 Provinces, 5 Autonomous Regions, 4 Municipalities & 2 SARs)"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Бүгд Найрамдах Хятад Ард Улс — Засгийн газар / Яам",
+          "body": "Бээжин (2020-01-01)"
+        }
+      ]
+    },
+    "CY": {
+      "name": "Кипр",
+      "capital": "Никози",
+      "emb_name": "Кипр — Засгийн газар / Яам",
+      "emb_native": "Κεντρική Υπηρεσία Εκλογών",
+      "chamber_name": "Бүгд Найрамдах Кипр Улсын Парламент",
+      "legal_citation": "Үндсэн хууль (Бүгд Найрамдах Улс Кипр) (1960), Зүйл 62",
+      "legal_summary": "Кипр — Засгийн газар / Яам нь Никози хотод төвтэй Засгийн газар / Яам юм. Хууль зүйн үндэслэл: Үндсэн хууль (Бүгд Найрамдах Улс Кипр) (1960), Зүйл 62.",
+      "elections_conducted": "Бүгд Найрамдах Кипр Улсын Парламент (Unicameral, List Proportional Representation) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "Үндсэн хууль (Бүгд Найрамдах Улс Кипр) (1960), Зүйл 62 · Никози",
+      "dispute_adjudication": "Сонгуулийн маргааныг Кипр-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "56 · West Asia",
+      "timeline": [
+        {
+          "year": "1960",
+          "title": "01 · Үндсэн хуулийн үндэслэл",
+          "detail": "Кипр — Засгийн газар / Яам (Никози)"
+        },
+        {
+          "year": "Charter",
+          "title": "Үндсэн хууль эрх зүйн баримт",
+          "detail": "Үндсэн хууль (Бүгд Найрамдах Улс Кипр) (1960), Зүйл 62"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "18",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Явуулдаг сонгууль",
+          "title": "List Proportional Representation",
+          "body": "Бүгд Найрамдах Кипр Улсын Парламент (Unicameral, List Proportional Representation) сонгуулийн үйл ажиллагааг зохион байгуулна."
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Кипр — Засгийн газар / Яам",
+          "body": "Никози (2021-06-01)"
+        }
+      ]
+    },
+    "GE": {
+      "name": "Гүрж",
+      "capital": "Тбилис",
+      "emb_name": "Гүрж — Бие даасан хороо",
+      "emb_native": "საქართველოს ცენტრალური საარჩევნო კომისია",
+      "chamber_name": "Гүржийн парламент",
+      "legal_citation": "Үндсэн хууль (Гүрж)",
+      "legal_summary": "Гүрж — Бие даасан хороо нь Тбилис хотод төвтэй Бие даасан хороо юм. Хууль зүйн үндэслэл: Үндсэн хууль (Гүрж).",
+      "elections_conducted": "Гүржийн парламент (Unicameral, List Proportional Representation) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "Үндсэн хууль (Гүрж) · Тбилис",
+      "dispute_adjudication": "Сонгуулийн маргааныг Гүрж-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "150 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · Үндсэн хуулийн үндэслэл",
+          "detail": "Гүрж — Бие даасан хороо (Тбилис)"
+        },
+        {
+          "year": "Charter",
+          "title": "Үндсэн хууль эрх зүйн баримт",
+          "detail": "Үндсэн хууль (Гүрж)"
+        },
+        {
+          "year": "2024",
+          "title": "Явуулдаг сонгууль",
+          "detail": "2024-10-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "18",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Явуулдаг сонгууль",
+          "title": "List Proportional Representation",
+          "body": "Гүржийн парламент (Unicameral, List Proportional Representation) сонгуулийн үйл ажиллагааг зохион байгуулна."
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Unicameral",
+          "body": "12 (9 Regions, 2 Autonomous Republics & Tbilisi Capital)"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Гүрж — Бие даасан хороо",
+          "body": "Тбилис (2005-01-01)"
+        }
+      ]
+    },
+    "ID": {
+      "name": "Индонез",
+      "capital": "Жакарта",
+      "emb_name": "Индонез — Бие даасан хороо",
+      "emb_native": "Komisi Pemilihan Umum Republik Indonesia",
+      "chamber_name": "Dewan Perwakilan Rakyat (House of Representatives)",
+      "legal_citation": "1945 Үндсэн хууль (Зүйл 22E)",
+      "legal_summary": "Индонез — Бие даасан хороо нь Жакарта хотод төвтэй Бие даасан хороо юм. Хууль зүйн үндэслэл: 1945 Үндсэн хууль (Зүйл 22E).",
+      "elections_conducted": "Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу 17 насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "1945 Үндсэн хууль (Зүйл 22E) · Жакарта",
+      "dispute_adjudication": "Сонгуулийн маргааныг Индонез-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "580 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · Үндсэн хуулийн үндэслэл",
+          "detail": "Индонез — Бие даасан хороо (Жакарта)"
+        },
+        {
+          "year": "Charter",
+          "title": "Үндсэн хууль эрх зүйн баримт",
+          "detail": "1945 Үндсэн хууль (Зүйл 22E)"
+        },
+        {
+          "year": "2024",
+          "title": "Явуулдаг сонгууль",
+          "detail": "2024-02-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "17",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу 17 насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Явуулдаг сонгууль",
+          "title": "List Proportional Representation",
+          "body": "Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation) сонгуулийн үйл ажиллагааг зохион байгуулна."
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Unicameral",
+          "body": "38 Provinces (including Special Regions)"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Индонез — Бие даасан хороо",
+          "body": "Жакарта (2024-02-01)"
+        }
+      ]
+    },
+    "IL": {
+      "name": "Израил",
+      "capital": "Иерусалим",
+      "emb_name": "Израил — Холимог хяналт",
+      "emb_native": "ועדת הבחירות המרכזית",
+      "chamber_name": "Кнессет",
+      "legal_citation": "Суурь хууль: Кнессет (1958)",
+      "legal_summary": "Израил — Холимог хяналт нь Иерусалим хотод төвтэй Холимог хяналт юм. Хууль зүйн үндэслэл: Суурь хууль: Кнессет (1958).",
+      "elections_conducted": "Кнессет (Unicameral, List Proportional Representation) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "Суурь хууль: Кнессет (1958) · Иерусалим",
+      "dispute_adjudication": "Сонгуулийн маргааныг Израил-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "120 · West Asia",
+      "timeline": [
+        {
+          "year": "1949",
+          "title": "01 · Үндсэн хуулийн үндэслэл",
+          "detail": "Израил — Холимог хяналт (Иерусалим)"
+        },
+        {
+          "year": "Charter",
+          "title": "Үндсэн хууль эрх зүйн баримт",
+          "detail": "Суурь хууль: Кнессет (1958)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "18",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Явуулдаг сонгууль",
+          "title": "List Proportional Representation",
+          "body": "Кнессет (Unicameral, List Proportional Representation) сонгуулийн үйл ажиллагааг зохион байгуулна."
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Израил — Холимог хяналт",
+          "body": "Иерусалим (2005-01-01)"
+        }
+      ]
+    },
+    "IN": {
+      "name": "Энэтхэг",
+      "capital": "Шинэ Дели",
+      "emb_name": "Энэтхэг — Бие даасан хороо",
+      "emb_native": "भारत निर्वाचन आयोग",
+      "chamber_name": "Энэтхэгийн парламент",
+      "legal_citation": "Үндсэн хууль (Энэтхэг), Зүйл 324",
+      "legal_summary": "Энэтхэг — Бие даасан хороо нь Шинэ Дели хотод төвтэй Бие даасан хороо юм. Хууль зүйн үндэслэл: Үндсэн хууль (Энэтхэг), Зүйл 324.",
+      "elections_conducted": "Энэтхэгийн парламент (Bicameral, First-Past-the-Post (FPTP)) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "Үндсэн хууль (Энэтхэг), Зүйл 324 · Шинэ Дели",
+      "dispute_adjudication": "Сонгуулийн маргааныг Энэтхэг-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "543 · South Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · Үндсэн хуулийн үндэслэл",
+          "detail": "Үндсэн хууль (Энэтхэг), Зүйл 324 · 1950"
+        },
+        {
+          "year": "1951",
+          "title": "Үндсэн хууль эрх зүйн баримт",
+          "detail": "Энэтхэг — Бие даасан хороо · 1951"
+        },
+        {
+          "year": "2013",
+          "title": "EVM + VVPAT",
+          "detail": "EVM + VVPAT · 2013"
+        },
+        {
+          "year": "2023",
+          "title": "Удирдлага ба томилгоо",
+          "detail": "Энэтхэг — Бие даасан хороо · 2023"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "18",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Явуулдаг сонгууль",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Энэтхэгийн парламент (Bicameral, First-Past-the-Post (FPTP)) сонгуулийн үйл ажиллагааг зохион байгуулна."
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Bicameral",
+          "body": "36 (28 States & 8 Union Territories)"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Энэтхэг — Бие даасан хороо",
+          "body": "Шинэ Дели (2022-08-01)"
+        }
+      ]
+    },
+    "IQ": {
+      "name": "Ирак",
+      "capital": "Багдад",
+      "emb_name": "Ирак — Бие даасан хороо",
+      "emb_native": "المفوضية العليا المستقلة للانتخابات",
+      "chamber_name": "Council of Representatives of Iraq",
+      "legal_citation": "2005 Үндсэн хууль (Ирак), Зүйл 102",
+      "legal_summary": "Ирак — Бие даасан хороо нь Багдад хотод төвтэй Бие даасан хороо юм. Хууль зүйн үндэслэл: 2005 Үндсэн хууль (Ирак), Зүйл 102.",
+      "elections_conducted": "Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "2005 Үндсэн хууль (Ирак), Зүйл 102 · Багдад",
+      "dispute_adjudication": "Сонгуулийн маргааныг Ирак-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "329 · West Asia",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · Үндсэн хуулийн үндэслэл",
+          "detail": "Ирак — Бие даасан хороо (Багдад)"
+        },
+        {
+          "year": "Charter",
+          "title": "Үндсэн хууль эрх зүйн баримт",
+          "detail": "2005 Үндсэн хууль (Ирак), Зүйл 102"
+        },
+        {
+          "year": "2025",
+          "title": "Явуулдаг сонгууль",
+          "detail": "2025-11-11"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2022-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "18",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Явуулдаг сонгууль",
+          "title": "Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)",
+          "body": "Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) сонгуулийн үйл ажиллагааг зохион байгуулна."
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Unicameral",
+          "body": "19 Governorates (including 4 in Kurdistan Region)"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Ирак — Бие даасан хороо",
+          "body": "Багдад (2022-01-01)"
+        }
+      ]
+    },
+    "IR": {
+      "name": "Иран",
+      "capital": "Тегеран",
+      "emb_name": "Иран — Холимог хяналт",
+      "emb_native": "شورای نگهبان و ستاد انتخابات کشور",
+      "chamber_name": "Ираны парламент- Межлис",
+      "legal_citation": "Үндсэн хууль (Исламын Бүгд Найрамдах Улс Иран), Зүйл 99",
+      "legal_summary": "Иран — Холимог хяналт нь Тегеран хотод төвтэй Холимог хяналт юм. Хууль зүйн үндэслэл: Үндсэн хууль (Исламын Бүгд Найрамдах Улс Иран), Зүйл 99.",
+      "elections_conducted": "Ираны парламент- Межлис (Unicameral, Two-Round Majority) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "Үндсэн хууль (Исламын Бүгд Найрамдах Улс Иран), Зүйл 99 · Тегеран",
+      "dispute_adjudication": "Сонгуулийн маргааныг Иран-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "290 · South Asia",
+      "timeline": [
+        {
+          "year": "1979",
+          "title": "01 · Үндсэн хуулийн үндэслэл",
+          "detail": "Иран — Холимог хяналт (Тегеран)"
+        },
+        {
+          "year": "Charter",
+          "title": "Үндсэн хууль эрх зүйн баримт",
+          "detail": "Үндсэн хууль (Исламын Бүгд Найрамдах Улс Иран), Зүйл 99"
+        },
+        {
+          "year": "2024",
+          "title": "Явуулдаг сонгууль",
+          "detail": "2024-05-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2022-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "18",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Явуулдаг сонгууль",
+          "title": "Two-Round Majority",
+          "body": "Ираны парламент- Межлис (Unicameral, Two-Round Majority) сонгуулийн үйл ажиллагааг зохион байгуулна."
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Unicameral",
+          "body": "31 Provinces"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Иран — Холимог хяналт",
+          "body": "Тегеран (2022-05-01)"
+        }
+      ]
+    },
+    "JO": {
+      "name": "Йордан",
+      "capital": "Амман",
+      "emb_name": "Йордан — Бие даасан хороо",
+      "emb_native": "الهيئة المستقلة للانتخاب",
+      "chamber_name": "Majlis Al-Nuwaab (House of Representatives)",
+      "legal_citation": "Үндсэн хууль (Йордан) (2011 Нэмэлт өөрчлөлтүүд), Зүйл 67",
+      "legal_summary": "Йордан — Бие даасан хороо нь Амман хотод төвтэй Бие даасан хороо юм. Хууль зүйн үндэслэл: Үндсэн хууль (Йордан) (2011 Нэмэлт өөрчлөлтүүд), Зүйл 67.",
+      "elections_conducted": "Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "Үндсэн хууль (Йордан) (2011 Нэмэлт өөрчлөлтүүд), Зүйл 67 · Амман",
+      "dispute_adjudication": "Сонгуулийн маргааныг Йордан-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "138 · West Asia",
+      "timeline": [
+        {
+          "year": "2012",
+          "title": "01 · Үндсэн хуулийн үндэслэл",
+          "detail": "Йордан — Бие даасан хороо (Амман)"
+        },
+        {
+          "year": "Charter",
+          "title": "Үндсэн хууль эрх зүйн баримт",
+          "detail": "Үндсэн хууль (Йордан) (2011 Нэмэлт өөрчлөлтүүд), Зүйл 67"
+        },
+        {
+          "year": "2024",
+          "title": "Явуулдаг сонгууль",
+          "detail": "2024-09-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2024-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "18",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Явуулдаг сонгууль",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) сонгуулийн үйл ажиллагааг зохион байгуулна."
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Bicameral",
+          "body": "12 Governorates"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Йордан — Бие даасан хороо",
+          "body": "Амман (2024-10-01)"
+        }
+      ]
+    },
+    "JP": {
+      "name": "Япон",
+      "capital": "Токио",
+      "emb_name": "Япон — Засгийн газар / Яам",
+      "emb_native": "中央選挙管理会",
+      "chamber_name": "Японы парламент",
+      "legal_citation": "Үндсэн хууль (Япон) (1947), Зүйлүүд 43–47",
+      "legal_summary": "Япон — Засгийн газар / Яам нь Токио хотод төвтэй Засгийн газар / Яам юм. Хууль зүйн үндэслэл: Үндсэн хууль (Япон) (1947), Зүйлүүд 43–47.",
+      "elections_conducted": "Японы парламент (Bicameral, Parallel / Mixed Dual-Ballot) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "Үндсэн хууль (Япон) (1947), Зүйлүүд 43–47 · Токио",
+      "dispute_adjudication": "Сонгуулийн маргааныг Япон-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "465 · East Asia",
+      "timeline": [
+        {
+          "year": "1952",
+          "title": "01 · Үндсэн хуулийн үндэслэл",
+          "detail": "Япон — Засгийн газар / Яам (Токио)"
+        },
+        {
+          "year": "Charter",
+          "title": "Үндсэн хууль эрх зүйн баримт",
+          "detail": "Үндсэн хууль (Япон) (1947), Зүйлүүд 43–47"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "18",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Явуулдаг сонгууль",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Японы парламент (Bicameral, Parallel / Mixed Dual-Ballot) сонгуулийн үйл ажиллагааг зохион байгуулна."
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Bicameral",
+          "body": "47 Prefectures"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Япон — Засгийн газар / Яам",
+          "body": "Токио (2022-07-01)"
+        }
+      ]
+    },
+    "KG": {
+      "name": "Киргиз",
+      "capital": "Бишкек",
+      "emb_name": "Киргиз — Бие даасан хороо",
+      "emb_native": "Кыргыз Республикасынын Борбордук шайлоо комиссиясы",
+      "chamber_name": "Киргизийн парламент",
+      "legal_citation": "Үндсэн хууль (Киргиз) (2021), Зүйлүүд 2 & 107",
+      "legal_summary": "Киргиз — Бие даасан хороо нь Бишкек хотод төвтэй Бие даасан хороо юм. Хууль зүйн үндэслэл: Үндсэн хууль (Киргиз) (2021), Зүйлүүд 2 & 107.",
+      "elections_conducted": "Киргизийн парламент (Unicameral, Single Non-Transferable Vote (SNTV)) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "Үндсэн хууль (Киргиз) (2021), Зүйлүүд 2 & 107 · Бишкек",
+      "dispute_adjudication": "Сонгуулийн маргааныг Киргиз-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "90 · Central Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · Үндсэн хуулийн үндэслэл",
+          "detail": "Киргиз — Бие даасан хороо (Бишкек)"
+        },
+        {
+          "year": "Charter",
+          "title": "Үндсэн хууль эрх зүйн баримт",
+          "detail": "Үндсэн хууль (Киргиз) (2021), Зүйлүүд 2 & 107"
+        },
+        {
+          "year": "2025",
+          "title": "Явуулдаг сонгууль",
+          "detail": "2025-11-30"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2021-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "18",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Явуулдаг сонгууль",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Киргизийн парламент (Unicameral, Single Non-Transferable Vote (SNTV)) сонгуулийн үйл ажиллагааг зохион байгуулна."
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Unicameral",
+          "body": "9 (7 Regions & 2 Cities: Bishkek, Osh)"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Киргиз — Бие даасан хороо",
+          "body": "Бишкек (2021-11-01)"
+        }
+      ]
+    },
+    "KH": {
+      "name": "Камбож",
+      "capital": "Пномпень",
+      "emb_name": "Камбож — Бие даасан хороо",
+      "emb_native": "គណៈកម្មាធិការជាតិរៀបចំការបោះឆ្នោត",
+      "chamber_name": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly)",
+      "legal_citation": "Үндсэн хууль (Камбож) (Зүйл 150 Шинэ)",
+      "legal_summary": "Камбож — Бие даасан хороо нь Пномпень хотод төвтэй Бие даасан хороо юм. Хууль зүйн үндэслэл: Үндсэн хууль (Камбож) (Зүйл 150 Шинэ).",
+      "elections_conducted": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "Үндсэн хууль (Камбож) (Зүйл 150 Шинэ) · Пномпень",
+      "dispute_adjudication": "Сонгуулийн маргааныг Камбож-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "125 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1997",
+          "title": "01 · Үндсэн хуулийн үндэслэл",
+          "detail": "Камбож — Бие даасан хороо (Пномпень)"
+        },
+        {
+          "year": "Charter",
+          "title": "Үндсэн хууль эрх зүйн баримт",
+          "detail": "Үндсэн хууль (Камбож) (Зүйл 150 Шинэ)"
+        },
+        {
+          "year": "2023",
+          "title": "Явуулдаг сонгууль",
+          "detail": "2023-07-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2019-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "18",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Явуулдаг сонгууль",
+          "title": "List Proportional Representation",
+          "body": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation) сонгуулийн үйл ажиллагааг зохион байгуулна."
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Bicameral",
+          "body": "25 (24 Provinces & Phnom Penh Municipality)"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Камбож — Бие даасан хороо",
+          "body": "Пномпень (2019-12-01)"
+        }
+      ]
+    },
+    "KP": {
+      "name": "Умард Солонгос",
+      "capital": "Пхеньян",
+      "emb_name": "Умард Солонгос — Засгийн газар / Яам",
+      "emb_native": "조선민주주의인민공화국 중앙선거지도위원회",
+      "chamber_name": "Choe Go In Min Hoe Ui (Supreme People's Assembly)",
+      "legal_citation": "Социалист Үндсэн хууль (Умард Солонгос)",
+      "legal_summary": "Умард Солонгос — Засгийн газар / Яам нь Пхеньян хотод төвтэй Засгийн газар / Яам юм. Хууль зүйн үндэслэл: Социалист Үндсэн хууль (Умард Солонгос).",
+      "elections_conducted": "Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided)) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу 17 насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "Социалист Үндсэн хууль (Умард Солонгос) · Пхеньян",
+      "dispute_adjudication": "Сонгуулийн маргааныг Умард Солонгос-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "687 · East Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Үндсэн хууль эрх зүйн баримт",
+          "detail": "Социалист Үндсэн хууль (Умард Солонгос)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "17",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу 17 насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Явуулдаг сонгууль",
+          "title": "Single-Candidate Constituency (State-Guided)",
+          "body": "Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided)) сонгуулийн үйл ажиллагааг зохион байгуулна."
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Unicameral",
+          "body": "9 Provinces & 4 Special Cities"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Умард Солонгос — Засгийн газар / Яам",
+          "body": "Пхеньян (2005-01-01)"
+        }
+      ]
+    },
+    "KR": {
+      "name": "Өмнөд Солонгос",
+      "capital": "Сөүл",
+      "emb_name": "Өмнөд Солонгос — Бие даасан хороо",
+      "emb_native": "중앙선거관리위원회",
+      "chamber_name": "Өмнөд Солонгосын парламент",
+      "legal_citation": "Үндсэн хууль Бүгд Найрамдах Улс Korea, Зүйлүүд 114–116",
+      "legal_summary": "Өмнөд Солонгос — Бие даасан хороо нь Сөүл хотод төвтэй Бие даасан хороо юм. Хууль зүйн үндэслэл: Үндсэн хууль Бүгд Найрамдах Улс Korea, Зүйлүүд 114–116.",
+      "elections_conducted": "Өмнөд Солонгосын парламент (Unicameral, Semi-Mixed-Member Proportional) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "Үндсэн хууль Бүгд Найрамдах Улс Korea, Зүйлүүд 114–116 · Сөүл",
+      "dispute_adjudication": "Сонгуулийн маргааныг Өмнөд Солонгос-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "300 · East Asia",
+      "timeline": [
+        {
+          "year": "1963",
+          "title": "01 · Үндсэн хуулийн үндэслэл",
+          "detail": "Өмнөд Солонгос — Бие даасан хороо (Сөүл)"
+        },
+        {
+          "year": "Charter",
+          "title": "Үндсэн хууль эрх зүйн баримт",
+          "detail": "Үндсэн хууль Бүгд Найрамдах Улс Korea, Зүйлүүд 114–116"
+        },
+        {
+          "year": "2024",
+          "title": "Явуулдаг сонгууль",
+          "detail": "2024-04-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "18",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Явуулдаг сонгууль",
+          "title": "Semi-Mixed-Member Proportional",
+          "body": "Өмнөд Солонгосын парламент (Unicameral, Semi-Mixed-Member Proportional) сонгуулийн үйл ажиллагааг зохион байгуулна."
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Unicameral",
+          "body": "17 (9 Provinces, 6 Metropolitan Cities, 1 Special City & 1 Self-Governing City)"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Өмнөд Солонгос — Бие даасан хороо",
+          "body": "Сөүл (2005-01-01)"
+        }
+      ]
+    },
+    "KW": {
+      "name": "Кувейт",
+      "capital": "Кувейт хот",
+      "emb_name": "Кувейт — Засгийн газар / Яам",
+      "emb_native": "إدارة شؤون الانتخابات",
+      "chamber_name": "Majles Al-Ommah (National Assembly)",
+      "legal_citation": "1962 Үндсэн хууль (Кувейт) (түр зогсоосон (2024))",
+      "legal_summary": "Кувейт — Засгийн газар / Яам нь Кувейт хот хотод төвтэй Засгийн газар / Яам юм. Хууль зүйн үндэслэл: 1962 Үндсэн хууль (Кувейт) (түр зогсоосон (2024)).",
+      "elections_conducted": "Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV)) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу 21 насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "1962 Үндсэн хууль (Кувейт) (түр зогсоосон (2024)) · Кувейт хот",
+      "dispute_adjudication": "Сонгуулийн маргааныг Кувейт-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "65 · West Asia",
+      "timeline": [
+        {
+          "year": "1962",
+          "title": "01 · Үндсэн хуулийн үндэслэл",
+          "detail": "Кувейт — Засгийн газар / Яам (Кувейт хот)"
+        },
+        {
+          "year": "Charter",
+          "title": "Үндсэн хууль эрх зүйн баримт",
+          "detail": "1962 Үндсэн хууль (Кувейт) (түр зогсоосон (2024))"
+        },
+        {
+          "year": "2024",
+          "title": "Явуулдаг сонгууль",
+          "detail": "2024-04-04"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "21",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу 21 насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Явуулдаг сонгууль",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV)) сонгуулийн үйл ажиллагааг зохион байгуулна."
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Unicameral",
+          "body": "6 Governorates"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Кувейт — Засгийн газар / Яам",
+          "body": "Кувейт хот (2024-02-01)"
+        }
+      ]
+    },
+    "KZ": {
+      "name": "Казахстан",
+      "capital": "Астана",
+      "emb_name": "Казахстан — Бие даасан хороо",
+      "emb_native": "Қазақстан Республикасы Орталық сайлау комиссиясы",
+      "chamber_name": "Kurultai",
+      "legal_citation": "2026 шинэчилсэн Үндсэн хууль (Казахстан)",
+      "legal_summary": "Казахстан — Бие даасан хороо нь Астана хотод төвтэй Бие даасан хороо юм. Хууль зүйн үндэслэл: 2026 шинэчилсэн Үндсэн хууль (Казахстан).",
+      "elections_conducted": "Kurultai (Unicameral, List Proportional Representation) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "2026 шинэчилсэн Үндсэн хууль (Казахстан) · Астана",
+      "dispute_adjudication": "Сонгуулийн маргааныг Казахстан-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "145 · Central Asia",
+      "timeline": [
+        {
+          "year": "1993",
+          "title": "Явуулдаг сонгууль",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "1995",
+          "title": "01 · Үндсэн хуулийн үндэслэл",
+          "detail": "Казахстан — Бие даасан хороо (Астана)"
+        },
+        {
+          "year": "2023",
+          "title": "Явуулдаг сонгууль",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2026-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "18",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Явуулдаг сонгууль",
+          "title": "List Proportional Representation",
+          "body": "Kurultai (Unicameral, List Proportional Representation) сонгуулийн үйл ажиллагааг зохион байгуулна."
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Unicameral",
+          "body": "20 (17 Regions & 3 Cities: Astana, Almaty, Shymkent)"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Казахстан — Бие даасан хороо",
+          "body": "Астана (2026-07-01)"
+        }
+      ]
+    },
+    "LA": {
+      "name": "Лаос",
+      "capital": "Вьентьян",
+      "emb_name": "Лаос — Засгийн газар / Яам",
+      "emb_native": "ຄະນະກຳມະການເລືອກຕັ້ງລະດັບຊາດ",
+      "chamber_name": "Лаосын Үндэсний Ассамблей",
+      "legal_citation": "Үндсэн хууль (Лаос)",
+      "legal_summary": "Лаос — Засгийн газар / Яам нь Вьентьян хотод төвтэй Засгийн газар / Яам юм. Хууль зүйн үндэслэл: Үндсэн хууль (Лаос).",
+      "elections_conducted": "Лаосын Үндэсний Ассамблей (Unicameral, First-Past-the-Post (FPTP)) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "Үндсэн хууль (Лаос) · Вьентьян",
+      "dispute_adjudication": "Сонгуулийн маргааныг Лаос-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "175 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Үндсэн хууль эрх зүйн баримт",
+          "detail": "Үндсэн хууль (Лаос)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "18",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Явуулдаг сонгууль",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Лаосын Үндэсний Ассамблей (Unicameral, First-Past-the-Post (FPTP)) сонгуулийн үйл ажиллагааг зохион байгуулна."
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Unicameral",
+          "body": "18 (17 Provinces & Vientiane Prefecture)"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Лаос — Засгийн газар / Яам",
+          "body": "Вьентьян (2026-02-22)"
+        }
+      ]
+    },
+    "LB": {
+      "name": "Ливан",
+      "capital": "Бейрут",
+      "emb_name": "Ливан — Холимог хяналт",
+      "emb_native": "هيئة الإشراف على الانتخابات",
+      "chamber_name": "Majlis Al-Nuwwab (National Assembly)",
+      "legal_citation": "Үндсэн хууль (Ливан)",
+      "legal_summary": "Ливан — Холимог хяналт нь Бейрут хотод төвтэй Холимог хяналт юм. Хууль зүйн үндэслэл: Үндсэн хууль (Ливан).",
+      "elections_conducted": "Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу 21 насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "Үндсэн хууль (Ливан) · Бейрут",
+      "dispute_adjudication": "Сонгуулийн маргааныг Ливан-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "128 · West Asia",
+      "timeline": [
+        {
+          "year": "2017",
+          "title": "01 · Үндсэн хуулийн үндэслэл",
+          "detail": "Ливан — Холимог хяналт (Бейрут)"
+        },
+        {
+          "year": "Charter",
+          "title": "Үндсэн хууль эрх зүйн баримт",
+          "detail": "Үндсэн хууль (Ливан)"
+        },
+        {
+          "year": "2022",
+          "title": "Явуулдаг сонгууль",
+          "detail": "2022-05-15"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "21",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу 21 насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Явуулдаг сонгууль",
+          "title": "List Proportional Representation",
+          "body": "Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation) сонгуулийн үйл ажиллагааг зохион байгуулна."
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Unicameral",
+          "body": "9 Governorates"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Ливан — Холимог хяналт",
+          "body": "Бейрут (2020-01-01)"
+        }
+      ]
+    },
+    "LK": {
+      "name": "Шри Ланка",
+      "capital": "Коломбо",
+      "emb_name": "Шри Ланка — Бие даасан хороо",
+      "emb_native": "මැතිවරණ කොමිෂන් සභාව",
+      "chamber_name": "Parliament",
+      "legal_citation": "Үндсэн хууль (Шри Ланка), Бүлэг XIV A (19th & 21st Нэмэлт өөрчлөлтүүд)",
+      "legal_summary": "Шри Ланка — Бие даасан хороо нь Коломбо хотод төвтэй Бие даасан хороо юм. Хууль зүйн үндэслэл: Үндсэн хууль (Шри Ланка), Бүлэг XIV A (19th & 21st Нэмэлт өөрчлөлтүүд).",
+      "elections_conducted": "Parliament (Unicameral, List Proportional Representation) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "Үндсэн хууль (Шри Ланка), Бүлэг XIV A (19th & 21st Нэмэлт өөрчлөлтүүд) · Коломбо",
+      "dispute_adjudication": "Сонгуулийн маргааныг Шри Ланка-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "225 · South Asia",
+      "timeline": [
+        {
+          "year": "2015",
+          "title": "01 · Үндсэн хуулийн үндэслэл",
+          "detail": "Шри Ланка — Бие даасан хороо (Коломбо)"
+        },
+        {
+          "year": "Charter",
+          "title": "Үндсэн хууль эрх зүйн баримт",
+          "detail": "Үндсэн хууль (Шри Ланка), Бүлэг XIV A (19th & 21st Нэмэлт өөрчлөлтүүд)"
+        },
+        {
+          "year": "2024",
+          "title": "Явуулдаг сонгууль",
+          "detail": "2024-11-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "18",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Явуулдаг сонгууль",
+          "title": "List Proportional Representation",
+          "body": "Parliament (Unicameral, List Proportional Representation) сонгуулийн үйл ажиллагааг зохион байгуулна."
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Unicameral",
+          "body": "9 Provinces (25 Districts)"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Шри Ланка — Бие даасан хороо",
+          "body": "Коломбо (2005-01-01)"
+        }
+      ]
+    },
+    "MM": {
+      "name": "Мьянмар",
+      "capital": "Нейпьидо",
+      "emb_name": "Мьянмар — Засгийн газар / Яам",
+      "emb_native": "ပြည်ထောင်စု ရွေးကောက်ပွဲ ကော်မရှင်",
+      "chamber_name": "Pyithu Hluttaw (House of Representatives)",
+      "legal_citation": "2008 Үндсэн хууль (Зүйлүүд 398–403)",
+      "legal_summary": "Мьянмар — Засгийн газар / Яам нь Нейпьидо хотод төвтэй Засгийн газар / Яам юм. Хууль зүйн үндэслэл: 2008 Үндсэн хууль (Зүйлүүд 398–403).",
+      "elections_conducted": "Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "2008 Үндсэн хууль (Зүйлүүд 398–403) · Нейпьидо",
+      "dispute_adjudication": "Сонгуулийн маргааныг Мьянмар-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "440 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2010",
+          "title": "01 · Үндсэн хуулийн үндэслэл",
+          "detail": "Мьянмар — Засгийн газар / Яам (Нейпьидо)"
+        },
+        {
+          "year": "Charter",
+          "title": "Үндсэн хууль эрх зүйн баримт",
+          "detail": "2008 Үндсэн хууль (Зүйлүүд 398–403)"
+        },
+        {
+          "year": "2020",
+          "title": "Явуулдаг сонгууль",
+          "detail": "2020-11-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2022-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "18",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Явуулдаг сонгууль",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) сонгуулийн үйл ажиллагааг зохион байгуулна."
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Bicameral",
+          "body": "15 (7 Regions, 7 States & Naypyidaw Union Territory)"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Мьянмар — Засгийн газар / Яам",
+          "body": "Нейпьидо (2022-03-01)"
+        }
+      ]
+    },
+    "MN": {
+      "name": "Монгол Улс",
+      "capital": "Улаанбаатар",
+      "emb_name": "Монгол Улс — Бие даасан хороо",
+      "emb_native": "Монгол Улсын Сонгуулийн Ерөнхий Хороо",
+      "chamber_name": "Улсын Их Хурал",
+      "legal_citation": "Үндсэн хууль (Монгол Улс) (1992)",
+      "legal_summary": "Монгол Улс — Бие даасан хороо нь Улаанбаатар хотод төвтэй Бие даасан хороо юм. Хууль зүйн үндэслэл: Үндсэн хууль (Монгол Улс) (1992).",
+      "elections_conducted": "Улсын Их Хурал (Unicameral, Parallel / Mixed Dual-Ballot) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "Үндсэн хууль (Монгол Улс) (1992) · Улаанбаатар",
+      "dispute_adjudication": "Сонгуулийн маргааныг Монгол Улс-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "126 · East Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Үндсэн хуулийн үндэслэл",
+          "detail": "Монгол Улс — Бие даасан хороо (Улаанбаатар)"
+        },
+        {
+          "year": "Charter",
+          "title": "Үндсэн хууль эрх зүйн баримт",
+          "detail": "Үндсэн хууль (Монгол Улс) (1992)"
+        },
+        {
+          "year": "2024",
+          "title": "Явуулдаг сонгууль",
+          "detail": "2024-06-28"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2024-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "18",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Явуулдаг сонгууль",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Улсын Их Хурал (Unicameral, Parallel / Mixed Dual-Ballot) сонгуулийн үйл ажиллагааг зохион байгуулна."
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Unicameral",
+          "body": "22 (21 Aimags & Ulaanbaatar Capital City)"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Монгол Улс — Бие даасан хороо",
+          "body": "Улаанбаатар (2024-06-01)"
+        }
+      ]
+    },
+    "MV": {
+      "name": "Мальдив",
+      "capital": "Мале",
+      "emb_name": "Мальдив — Бие даасан хороо",
+      "emb_native": "އިލެކްޝަންސް ކޮމިޝަން",
+      "chamber_name": "Majlis (People's Majlis)",
+      "legal_citation": "Үндсэн хууль (Бүгд Найрамдах Улс Мальдив) (2008), Зүйлүүд 167–178",
+      "legal_summary": "Мальдив — Бие даасан хороо нь Мале хотод төвтэй Бие даасан хороо юм. Хууль зүйн үндэслэл: Үндсэн хууль (Бүгд Найрамдах Улс Мальдив) (2008), Зүйлүүд 167–178.",
+      "elections_conducted": "Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "Үндсэн хууль (Бүгд Найрамдах Улс Мальдив) (2008), Зүйлүүд 167–178 · Мале",
+      "dispute_adjudication": "Сонгуулийн маргааныг Мальдив-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "93 · South Asia",
+      "timeline": [
+        {
+          "year": "2008",
+          "title": "01 · Үндсэн хуулийн үндэслэл",
+          "detail": "Мальдив — Бие даасан хороо (Мале)"
+        },
+        {
+          "year": "Charter",
+          "title": "Үндсэн хууль эрх зүйн баримт",
+          "detail": "Үндсэн хууль (Бүгд Найрамдах Улс Мальдив) (2008), Зүйлүүд 167–178"
+        },
+        {
+          "year": "2024",
+          "title": "Явуулдаг сонгууль",
+          "detail": "2024-04-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "18",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Явуулдаг сонгууль",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)) сонгуулийн үйл ажиллагааг зохион байгуулна."
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Unicameral",
+          "body": "20 Atolls & 5 Cities"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Мальдив — Бие даасан хороо",
+          "body": "Мале (2024-04-01)"
+        }
+      ]
+    },
+    "MY": {
+      "name": "Малайз",
+      "capital": "Куала Лумпур",
+      "emb_name": "Малайз — Бие даасан хороо",
+      "emb_native": "Suruhanjaya Pilihan Raya Malaysia",
+      "chamber_name": "Dewan Rakyat (House of Representatives)",
+      "legal_citation": "Холбооны Үндсэн хууль (Малайз), Зүйлүүд 113–120",
+      "legal_summary": "Малайз — Бие даасан хороо нь Куала Лумпур хотод төвтэй Бие даасан хороо юм. Хууль зүйн үндэслэл: Холбооны Үндсэн хууль (Малайз), Зүйлүүд 113–120.",
+      "elections_conducted": "Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "Холбооны Үндсэн хууль (Малайз), Зүйлүүд 113–120 · Куала Лумпур",
+      "dispute_adjudication": "Сонгуулийн маргааныг Малайз-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "223 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1957",
+          "title": "01 · Үндсэн хуулийн үндэслэл",
+          "detail": "Малайз — Бие даасан хороо (Куала Лумпур)"
+        },
+        {
+          "year": "Charter",
+          "title": "Үндсэн хууль эрх зүйн баримт",
+          "detail": "Холбооны Үндсэн хууль (Малайз), Зүйлүүд 113–120"
+        },
+        {
+          "year": "2022",
+          "title": "Явуулдаг сонгууль",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2022-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "18",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Явуулдаг сонгууль",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) сонгуулийн үйл ажиллагааг зохион байгуулна."
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Bicameral",
+          "body": "16 (13 States & 3 Federal Territories)"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Малайз — Бие даасан хороо",
+          "body": "Куала Лумпур (2022-12-01)"
+        }
+      ]
+    },
+    "NP": {
+      "name": "Балба",
+      "capital": "Катманду",
+      "emb_name": "Балба — Бие даасан хороо",
+      "emb_native": "निर्वाचन आयोग, नेपाल",
+      "chamber_name": "Pratinidhi Sabha (House of Representatives)",
+      "legal_citation": "Үндсэн хууль (Балба) (2015), Хэсэг 24 (Зүйлүүд 245–247)",
+      "legal_summary": "Балба — Бие даасан хороо нь Катманду хотод төвтэй Бие даасан хороо юм. Хууль зүйн үндэслэл: Үндсэн хууль (Балба) (2015), Хэсэг 24 (Зүйлүүд 245–247).",
+      "elections_conducted": "Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "Үндсэн хууль (Балба) (2015), Хэсэг 24 (Зүйлүүд 245–247) · Катманду",
+      "dispute_adjudication": "Сонгуулийн маргааныг Балба-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "275 · South Asia",
+      "timeline": [
+        {
+          "year": "1951",
+          "title": "01 · Үндсэн хуулийн үндэслэл",
+          "detail": "Балба — Бие даасан хороо (Катманду)"
+        },
+        {
+          "year": "Charter",
+          "title": "Үндсэн хууль эрх зүйн баримт",
+          "detail": "Үндсэн хууль (Балба) (2015), Хэсэг 24 (Зүйлүүд 245–247)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "18",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Явуулдаг сонгууль",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) сонгуулийн үйл ажиллагааг зохион байгуулна."
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Bicameral",
+          "body": "7 Provinces (77 Districts)"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Балба — Бие даасан хороо",
+          "body": "Катманду (2026-01-25)"
+        }
+      ]
+    },
+    "OM": {
+      "name": "Оман",
+      "capital": "Маскат",
+      "emb_name": "Оман — Засгийн газар / Яам",
+      "emb_native": "اللجنة الرئيسية للانتخابات",
+      "chamber_name": "Majles A'Shura (Shura Council)",
+      "legal_citation": "Үндсэн дүрэм (Улс) (2021 Хааны зарлиг)",
+      "legal_summary": "Оман — Засгийн газар / Яам нь Маскат хотод төвтэй Засгийн газар / Яам юм. Хууль зүйн үндэслэл: Үндсэн дүрэм (Улс) (2021 Хааны зарлиг).",
+      "elections_conducted": "Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу 21 насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "Үндсэн дүрэм (Улс) (2021 Хааны зарлиг) · Маскат",
+      "dispute_adjudication": "Сонгуулийн маргааныг Оман-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "90 · West Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · Үндсэн хуулийн үндэслэл",
+          "detail": "Оман — Засгийн газар / Яам (Маскат)"
+        },
+        {
+          "year": "Charter",
+          "title": "Үндсэн хууль эрх зүйн баримт",
+          "detail": "Үндсэн дүрэм (Улс) (2021 Хааны зарлиг)"
+        },
+        {
+          "year": "2023",
+          "title": "Явуулдаг сонгууль",
+          "detail": "2023-10-29"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2023-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "21",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу 21 насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Явуулдаг сонгууль",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)) сонгуулийн үйл ажиллагааг зохион байгуулна."
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Bicameral",
+          "body": "11 Governorates"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Оман — Засгийн газар / Яам",
+          "body": "Маскат (2023-11-01)"
+        }
+      ]
+    },
+    "PH": {
+      "name": "Филиппин",
+      "capital": "Манила",
+      "emb_name": "Филиппин — Бие даасан хороо",
+      "emb_native": "Komisyon sa Halalan",
+      "chamber_name": "Kapulungan Ng Mga Kinatawan (House of Representatives)",
+      "legal_citation": "1987 Үндсэн хууль Филиппин, Зүйл IX-C",
+      "legal_summary": "Филиппин — Бие даасан хороо нь Манила хотод төвтэй Бие даасан хороо юм. Хууль зүйн үндэслэл: 1987 Үндсэн хууль Филиппин, Зүйл IX-C.",
+      "elections_conducted": "Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "1987 Үндсэн хууль Филиппин, Зүйл IX-C · Манила",
+      "dispute_adjudication": "Сонгуулийн маргааныг Филиппин-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "317 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1940",
+          "title": "01 · Үндсэн хуулийн үндэслэл",
+          "detail": "Филиппин — Бие даасан хороо (Манила)"
+        },
+        {
+          "year": "Charter",
+          "title": "Үндсэн хууль эрх зүйн баримт",
+          "detail": "1987 Үндсэн хууль Филиппин, Зүйл IX-C"
+        },
+        {
+          "year": "2025",
+          "title": "Явуулдаг сонгууль",
+          "detail": "2025-05-12"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2025-05-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "18",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Явуулдаг сонгууль",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) сонгуулийн үйл ажиллагааг зохион байгуулна."
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Bicameral",
+          "body": "18 Regions (82 Provinces)"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Филиппин — Бие даасан хороо",
+          "body": "Манила (2025-05-12)"
+        }
+      ]
+    },
+    "PK": {
+      "name": "Пакистан",
+      "capital": "Исламабад",
+      "emb_name": "Пакистан — Бие даасан хороо",
+      "emb_native": "الیکشن کمیشن آف پاکستان",
+      "chamber_name": "National Assembly",
+      "legal_citation": "Үндсэн хууль (Пакистан), Хэсэг VIII (Зүйлүүд 213–226)",
+      "legal_summary": "Пакистан — Бие даасан хороо нь Исламабад хотод төвтэй Бие даасан хороо юм. Хууль зүйн үндэслэл: Үндсэн хууль (Пакистан), Хэсэг VIII (Зүйлүүд 213–226).",
+      "elections_conducted": "National Assembly (Bicameral, First-Past-the-Post (FPTP)) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "Үндсэн хууль (Пакистан), Хэсэг VIII (Зүйлүүд 213–226) · Исламабад",
+      "dispute_adjudication": "Сонгуулийн маргааныг Пакистан-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "266 · South Asia",
+      "timeline": [
+        {
+          "year": "1956",
+          "title": "01 · Үндсэн хуулийн үндэслэл",
+          "detail": "Пакистан — Бие даасан хороо (Исламабад)"
+        },
+        {
+          "year": "Charter",
+          "title": "Үндсэн хууль эрх зүйн баримт",
+          "detail": "Үндсэн хууль (Пакистан), Хэсэг VIII (Зүйлүүд 213–226)"
+        },
+        {
+          "year": "2024",
+          "title": "Явуулдаг сонгууль",
+          "detail": "2024-02-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "18",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Явуулдаг сонгууль",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "National Assembly (Bicameral, First-Past-the-Post (FPTP)) сонгуулийн үйл ажиллагааг зохион байгуулна."
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Bicameral",
+          "body": "4 Provinces & 1 Federal Territory (ICT)"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Пакистан — Бие даасан хороо",
+          "body": "Исламабад (2024-04-01)"
+        }
+      ]
+    },
+    "PS": {
+      "name": "Палестин",
+      "capital": "East Jerusalem",
+      "emb_name": "Палестин — Бие даасан хороо",
+      "emb_native": "لجنة الانتخابات المركزية الفلسطينية",
+      "chamber_name": "Палестин",
+      "legal_citation": "Палестины суурь хууль",
+      "legal_summary": "Палестин — Бие даасан хороо нь East Jerusalem хотод төвтэй Бие даасан хороо юм. Хууль зүйн үндэслэл: Палестины суурь хууль.",
+      "elections_conducted": "Палестин (not_applicable, Not applicable) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу — насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "Палестины суурь хууль · East Jerusalem",
+      "dispute_adjudication": "Сонгуулийн маргааныг Палестин-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "0 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · Үндсэн хуулийн үндэслэл",
+          "detail": "Палестин — Бие даасан хороо (East Jerusalem)"
+        },
+        {
+          "year": "Charter",
+          "title": "Үндсэн хууль эрх зүйн баримт",
+          "detail": "Палестины суурь хууль"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2026-12-27)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "—",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу — насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Явуулдаг сонгууль",
+          "title": "Not applicable",
+          "body": "Палестин (not_applicable, Not applicable) сонгуулийн үйл ажиллагааг зохион байгуулна."
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "not_applicable",
+          "body": "16 Governorates (11 West Bank, 5 Gaza Strip)"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Палестин — Бие даасан хороо",
+          "body": "East Jerusalem (2026-12-27)"
+        }
+      ]
+    },
+    "QA": {
+      "name": "Катар",
+      "capital": "Доха",
+      "emb_name": "Катар — Зөвлөлдөх / Орон нутгийн",
+      "emb_native": "اللجنة الإشرافية على انتخابات مجلس الشورى",
+      "chamber_name": "Majlis Al-Shura (Shura Council)",
+      "legal_citation": "Үндсэн хууль (Катар) (нэмэлт оруулсан · 2024 бүх нийтийн санал асуулга)",
+      "legal_summary": "Катар — Зөвлөлдөх / Орон нутгийн нь Доха хотод төвтэй Зөвлөлдөх / Орон нутгийн юм. Хууль зүйн үндэслэл: Үндсэн хууль (Катар) (нэмэлт оруулсан · 2024 бүх нийтийн санал асуулга).",
+      "elections_conducted": "Majlis Al-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "Үндсэн хууль (Катар) (нэмэлт оруулсан · 2024 бүх нийтийн санал асуулга) · Доха",
+      "dispute_adjudication": "Сонгуулийн маргааныг Катар-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "Зөвлөлдөх / Орон нутгийн",
+      "timeline": [
+        {
+          "year": "2021",
+          "title": "01 · Үндсэн хуулийн үндэслэл",
+          "detail": "Катар — Зөвлөлдөх / Орон нутгийн (Доха)"
+        },
+        {
+          "year": "Charter",
+          "title": "Үндсэн хууль эрх зүйн баримт",
+          "detail": "Үндсэн хууль (Катар) (нэмэлт оруулсан · 2024 бүх нийтийн санал асуулга)"
+        },
+        {
+          "year": "2025",
+          "title": "Явуулдаг сонгууль",
+          "detail": "2025-10-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2025-11-13)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "Зөвлөлдөх / Орон нутгийн",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Удирдлага ба томилгоо",
+          "title": "Үндсэн хууль (Катар) (нэмэлт оруулсан · 2024 бүх нийтийн санал асуулга)",
+          "body": "Доха"
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Unicameral",
+          "body": "8 Municipalities"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Катар — Зөвлөлдөх / Орон нутгийн",
+          "body": "Доха (2025-11-13)"
+        }
+      ]
+    },
+    "SA": {
+      "name": "Саудын Араб",
+      "capital": "Рияд",
+      "emb_name": "Саудын Араб — Зөвлөлдөх / Орон нутгийн",
+      "emb_native": "اللجنة العامة للانتخابات البلدية",
+      "chamber_name": "Majlis Ash-Shura (Shura Council)",
+      "legal_citation": "Суурь хууль (Засаглал) (1992)",
+      "legal_summary": "Саудын Араб — Зөвлөлдөх / Орон нутгийн нь Рияд хотод төвтэй Зөвлөлдөх / Орон нутгийн юм. Хууль зүйн үндэслэл: Суурь хууль (Засаглал) (1992).",
+      "elections_conducted": "Majlis Ash-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу N/A насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "Суурь хууль (Засаглал) (1992) · Рияд",
+      "dispute_adjudication": "Сонгуулийн маргааныг Саудын Араб-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "Зөвлөлдөх / Орон нутгийн",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "Явуулдаг сонгууль",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2005",
+          "title": "Явуулдаг сонгууль",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2015",
+          "title": "Явуулдаг сонгууль",
+          "detail": "2024-09-02"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "Зөвлөлдөх / Орон нутгийн",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу N/A насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Удирдлага ба томилгоо",
+          "title": "Суурь хууль (Засаглал) (1992)",
+          "body": "Рияд"
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Unicameral",
+          "body": "13 Administrative Regions"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Саудын Араб — Зөвлөлдөх / Орон нутгийн",
+          "body": "Рияд (2020-10-01)"
+        }
+      ]
+    },
+    "SG": {
+      "name": "Сингапур",
+      "capital": "Сингапур",
+      "emb_name": "Сингапур — Засгийн газар / Яам",
+      "emb_native": "Jabatan Pilihan Raya Singapura",
+      "chamber_name": "Parliament",
+      "legal_citation": "Үндсэн хууль (Сингапур), Хэсэг VI",
+      "legal_summary": "Сингапур — Засгийн газар / Яам нь Сингапур хотод төвтэй Засгийн газар / Яам юм. Хууль зүйн үндэслэл: Үндсэн хууль (Сингапур), Хэсэг VI.",
+      "elections_conducted": "Parliament (Unicameral, Multi-Member GRC & SMC (FPTP)) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу 21 насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "Үндсэн хууль (Сингапур), Хэсэг VI · Сингапур",
+      "dispute_adjudication": "Сонгуулийн маргааныг Сингапур-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "108 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · Үндсэн хуулийн үндэслэл",
+          "detail": "Сингапур — Засгийн газар / Яам (Сингапур)"
+        },
+        {
+          "year": "Charter",
+          "title": "Үндсэн хууль эрх зүйн баримт",
+          "detail": "Үндсэн хууль (Сингапур), Хэсэг VI"
+        },
+        {
+          "year": "2025",
+          "title": "Явуулдаг сонгууль",
+          "detail": "2025-05-03"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2025-05-03)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "21",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу 21 насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Явуулдаг сонгууль",
+          "title": "Multi-Member GRC & SMC (FPTP)",
+          "body": "Parliament (Unicameral, Multi-Member GRC & SMC (FPTP)) сонгуулийн үйл ажиллагааг зохион байгуулна."
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Unicameral",
+          "body": "City-State (5 CDC Districts; dynamic SMCs & GRCs)"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Сингапур — Засгийн газар / Яам",
+          "body": "Сингапур (2025-05-03)"
+        }
+      ]
+    },
+    "SY": {
+      "name": "Сири",
+      "capital": "Дамаск",
+      "emb_name": "Сири — Зөвлөлдөх / Орон нутгийн",
+      "emb_native": "اللجنة القضائية العليا للانتخابات",
+      "chamber_name": "Majlis ash-Sha'ab (People's Assembly)",
+      "legal_citation": "2025 Шилжилтийн Үндсэн хуулийн тунхаг (2024)",
+      "legal_summary": "Сири — Зөвлөлдөх / Орон нутгийн нь Дамаск хотод төвтэй Зөвлөлдөх / Орон нутгийн юм. Хууль зүйн үндэслэл: 2025 Шилжилтийн Үндсэн хуулийн тунхаг (2024).",
+      "elections_conducted": "Majlis ash-Sha'ab (People's Assembly) (Unicameral, Transitional (2025 Constitutional Declaration)) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "2025 Шилжилтийн Үндсэн хуулийн тунхаг (2024) · Дамаск",
+      "dispute_adjudication": "Сонгуулийн маргааныг Сири-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "Зөвлөлдөх / Орон нутгийн",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "Явуулдаг сонгууль",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2024",
+          "title": "Явуулдаг сонгууль",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2025",
+          "title": "Явуулдаг сонгууль",
+          "detail": "2025-10-05"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "Зөвлөлдөх / Орон нутгийн",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Удирдлага ба томилгоо",
+          "title": "2025 Шилжилтийн Үндсэн хуулийн тунхаг (2024)",
+          "body": "Дамаск"
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Unicameral",
+          "body": "14 Governorates"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Сири — Зөвлөлдөх / Орон нутгийн",
+          "body": "Дамаск (2025-12-18)"
+        }
+      ]
+    },
+    "TH": {
+      "name": "Тайланд",
+      "capital": "Бангкок",
+      "emb_name": "Тайланд — Бие даасан хороо",
+      "emb_native": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "chamber_name": "Saphaphuthan Ratsadon (House of Representatives)",
+      "legal_citation": "2017 Үндсэн хууль (Тайланд), Бүлэг XII (Зүйлүүд 222–227)",
+      "legal_summary": "Тайланд — Бие даасан хороо нь Бангкок хотод төвтэй Бие даасан хороо юм. Хууль зүйн үндэслэл: 2017 Үндсэн хууль (Тайланд), Бүлэг XII (Зүйлүүд 222–227).",
+      "elections_conducted": "Saphaphuthan Ratsadon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "2017 Үндсэн хууль (Тайланд), Бүлэг XII (Зүйлүүд 222–227) · Бангкок",
+      "dispute_adjudication": "Сонгуулийн маргааныг Тайланд-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · Үндсэн хуулийн үндэслэл",
+          "detail": "Тайланд — Бие даасан хороо (Бангкок)"
+        },
+        {
+          "year": "Charter",
+          "title": "Үндсэн хууль эрх зүйн баримт",
+          "detail": "2017 Үндсэн хууль (Тайланд), Бүлэг XII (Зүйлүүд 222–227)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "18",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Явуулдаг сонгууль",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Saphaphuthan Ratsadon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) сонгуулийн үйл ажиллагааг зохион байгуулна."
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Bicameral",
+          "body": "77 (76 Provinces & Bangkok Special Administrative Area)"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Тайланд — Бие даасан хороо",
+          "body": "Бангкок (2024-07-26)"
+        }
+      ]
+    },
+    "TJ": {
+      "name": "Тажикистан",
+      "capital": "Душанбе",
+      "emb_name": "Тажикистан — Засгийн газар / Яам",
+      "emb_native": "Комиссияи марказии интихобот ва раъйпурсӣ",
+      "chamber_name": "Majlisi namoyandogon (House of Representatives)",
+      "legal_citation": "Үндсэн хууль (Тажикистан)",
+      "legal_summary": "Тажикистан — Засгийн газар / Яам нь Душанбе хотод төвтэй Засгийн газар / Яам юм. Хууль зүйн үндэслэл: Үндсэн хууль (Тажикистан).",
+      "elections_conducted": "Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "Үндсэн хууль (Тажикистан) · Душанбе",
+      "dispute_adjudication": "Сонгуулийн маргааныг Тажикистан-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "63 · Central Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · Үндсэн хуулийн үндэслэл",
+          "detail": "Тажикистан — Засгийн газар / Яам (Душанбе)"
+        },
+        {
+          "year": "Charter",
+          "title": "Үндсэн хууль эрх зүйн баримт",
+          "detail": "Үндсэн хууль (Тажикистан)"
+        },
+        {
+          "year": "2025",
+          "title": "Явуулдаг сонгууль",
+          "detail": "2025-03-02"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2021-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "18",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Явуулдаг сонгууль",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) сонгуулийн үйл ажиллагааг зохион байгуулна."
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Bicameral",
+          "body": "5 (2 Regions, GBAO Autonomous Region, Districts of Republican Subordination & Dushanbe)"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Тажикистан — Засгийн газар / Яам",
+          "body": "Душанбе (2021-12-01)"
+        }
+      ]
+    },
+    "TL": {
+      "name": "Зүүн Тимор",
+      "capital": "Дили",
+      "emb_name": "Зүүн Тимор — Бие даасан хороо",
+      "emb_native": "Comissão Nacional de Eleições",
+      "chamber_name": "National Parliament",
+      "legal_citation": "Үндсэн хууль (Зүүн Тимор), Зүйл 65",
+      "legal_summary": "Зүүн Тимор — Бие даасан хороо нь Дили хотод төвтэй Бие даасан хороо юм. Хууль зүйн үндэслэл: Үндсэн хууль (Зүүн Тимор), Зүйл 65.",
+      "elections_conducted": "National Parliament (Unicameral, List Proportional Representation) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу 17 насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "Үндсэн хууль (Зүүн Тимор), Зүйл 65 · Дили",
+      "dispute_adjudication": "Сонгуулийн маргааныг Зүүн Тимор-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "65 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Үндсэн хуулийн үндэслэл",
+          "detail": "Зүүн Тимор — Бие даасан хороо (Дили)"
+        },
+        {
+          "year": "Charter",
+          "title": "Үндсэн хууль эрх зүйн баримт",
+          "detail": "Үндсэн хууль (Зүүн Тимор), Зүйл 65"
+        },
+        {
+          "year": "2023",
+          "title": "Явуулдаг сонгууль",
+          "detail": "2023-05-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2007-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "17",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу 17 насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Явуулдаг сонгууль",
+          "title": "List Proportional Representation",
+          "body": "National Parliament (Unicameral, List Proportional Representation) сонгуулийн үйл ажиллагааг зохион байгуулна."
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Unicameral",
+          "body": "14 (13 Municipalities & Oecusse Special Region)"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Зүүн Тимор — Бие даасан хороо",
+          "body": "Дили (2007-06-01)"
+        }
+      ]
+    },
+    "TM": {
+      "name": "Туркменистан",
+      "capital": "Ашгабат",
+      "emb_name": "Туркменистан — Засгийн газар / Яам",
+      "emb_native": "Türkmenistanda saýlawlary we sala salşyklary geçirmek boýunça merkezi topar",
+      "chamber_name": "Mejlis (Assembly)",
+      "legal_citation": "Үндсэн хууль (Туркменистан)",
+      "legal_summary": "Туркменистан — Засгийн газар / Яам нь Ашгабат хотод төвтэй Засгийн газар / Яам юм. Хууль зүйн үндэслэл: Үндсэн хууль (Туркменистан).",
+      "elections_conducted": "Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP)) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "Үндсэн хууль (Туркменистан) · Ашгабат",
+      "dispute_adjudication": "Сонгуулийн маргааныг Туркменистан-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "125 · Central Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Үндсэн хуулийн үндэслэл",
+          "detail": "Туркменистан — Засгийн газар / Яам (Ашгабат)"
+        },
+        {
+          "year": "Charter",
+          "title": "Үндсэн хууль эрх зүйн баримт",
+          "detail": "Үндсэн хууль (Туркменистан)"
+        },
+        {
+          "year": "2023",
+          "title": "Явуулдаг сонгууль",
+          "detail": "2023-03-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "18",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Явуулдаг сонгууль",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP)) сонгуулийн үйл ажиллагааг зохион байгуулна."
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Unicameral",
+          "body": "6 (5 Welayats & Ashgabat Capital City)"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Туркменистан — Засгийн газар / Яам",
+          "body": "Ашгабат (2005-01-01)"
+        }
+      ]
+    },
+    "TR": {
+      "name": "Турк",
+      "capital": "Анкара",
+      "emb_name": "Турк — Бие даасан хороо",
+      "emb_native": "Yüksek Seçim Kurulu",
+      "chamber_name": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye)",
+      "legal_citation": "Үндсэн хууль (Бүгд Найрамдах Улс Турк) (1982), Зүйл 79",
+      "legal_summary": "Турк — Бие даасан хороо нь Анкара хотод төвтэй Бие даасан хороо юм. Хууль зүйн үндэслэл: Үндсэн хууль (Бүгд Найрамдах Улс Турк) (1982), Зүйл 79.",
+      "elections_conducted": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral, List Proportional Representation) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "Үндсэн хууль (Бүгд Найрамдах Улс Турк) (1982), Зүйл 79 · Анкара",
+      "dispute_adjudication": "Сонгуулийн маргааныг Турк-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "600 · West Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · Үндсэн хуулийн үндэслэл",
+          "detail": "Турк — Бие даасан хороо (Анкара)"
+        },
+        {
+          "year": "Charter",
+          "title": "Үндсэн хууль эрх зүйн баримт",
+          "detail": "Үндсэн хууль (Бүгд Найрамдах Улс Турк) (1982), Зүйл 79"
+        },
+        {
+          "year": "2023",
+          "title": "Явуулдаг сонгууль",
+          "detail": "2023-05-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2018-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "18",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Явуулдаг сонгууль",
+          "title": "List Proportional Representation",
+          "body": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral, List Proportional Representation) сонгуулийн үйл ажиллагааг зохион байгуулна."
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Unicameral",
+          "body": "81 Provinces"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Турк — Бие даасан хороо",
+          "body": "Анкара (2018-06-01)"
+        }
+      ]
+    },
+    "UZ": {
+      "name": "Узбекистан",
+      "capital": "Ташкент",
+      "emb_name": "Узбекистан — Бие даасан хороо",
+      "emb_native": "Oʻzbekiston Respublikasi Markaziy saylov komissiyasi",
+      "chamber_name": "Qonunchilik palatasi (Legislative Chamber)",
+      "legal_citation": "Үндсэн хууль (Узбекистан) (2023 шинэчилсэн)",
+      "legal_summary": "Узбекистан — Бие даасан хороо нь Ташкент хотод төвтэй Бие даасан хороо юм. Хууль зүйн үндэслэл: Үндсэн хууль (Узбекистан) (2023 шинэчилсэн).",
+      "elections_conducted": "Qonunchilik palatasi (Legislative Chamber) (Bicameral, Parallel / Mixed Dual-Ballot) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "Үндсэн хууль (Узбекистан) (2023 шинэчилсэн) · Ташкент",
+      "dispute_adjudication": "Сонгуулийн маргааныг Узбекистан-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "150 · Central Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · Үндсэн хуулийн үндэслэл",
+          "detail": "Узбекистан — Бие даасан хороо (Ташкент)"
+        },
+        {
+          "year": "Charter",
+          "title": "Үндсэн хууль эрх зүйн баримт",
+          "detail": "Үндсэн хууль (Узбекистан) (2023 шинэчилсэн)"
+        },
+        {
+          "year": "2024",
+          "title": "Явуулдаг сонгууль",
+          "detail": "2024-10-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2024-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "18",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Явуулдаг сонгууль",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Qonunchilik palatasi (Legislative Chamber) (Bicameral, Parallel / Mixed Dual-Ballot) сонгуулийн үйл ажиллагааг зохион байгуулна."
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Bicameral",
+          "body": "14 (12 Regions, Karakalpakstan Autonomous Republic & Tashkent City)"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Узбекистан — Бие даасан хороо",
+          "body": "Ташкент (2024-11-01)"
+        }
+      ]
+    },
+    "VN": {
+      "name": "Вьетнам",
+      "capital": "Ханой",
+      "emb_name": "Вьетнам — Засгийн газар / Яам",
+      "emb_native": "Hội đồng Bầu cử Quốc gia",
+      "chamber_name": "Вьетнамын Үндэсний Ассамблей",
+      "legal_citation": "2013 Үндсэн хууль (Вьетнам), Зүйл 117",
+      "legal_summary": "Вьетнам — Засгийн газар / Яам нь Ханой хотод төвтэй Засгийн газар / Яам юм. Хууль зүйн үндэслэл: 2013 Үндсэн хууль (Вьетнам), Зүйл 117.",
+      "elections_conducted": "Вьетнамын Үндэсний Ассамблей (Unicameral, Two-Round Majority) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "2013 Үндсэн хууль (Вьетнам), Зүйл 117 · Ханой",
+      "dispute_adjudication": "Сонгуулийн маргааныг Вьетнам-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1946",
+          "title": "Явуулдаг сонгууль",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2013",
+          "title": "Явуулдаг сонгууль",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2025",
+          "title": "Явуулдаг сонгууль",
+          "detail": "2026-03-15"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "18",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Явуулдаг сонгууль",
+          "title": "Two-Round Majority",
+          "body": "Вьетнамын Үндэсний Ассамблей (Unicameral, Two-Round Majority) сонгуулийн үйл ажиллагааг зохион байгуулна."
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Unicameral",
+          "body": "34 (28 Provinces & 6 Centrally Governed Cities)"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Вьетнам — Засгийн газар / Яам",
+          "body": "Ханой (2021-03-01)"
+        }
+      ]
+    },
+    "YE": {
+      "name": "Йемен",
+      "capital": "Санаа хот",
+      "emb_name": "Йемен — Бие даасан хороо",
+      "emb_native": "اللجنة العليا للانتخابات والاستفتاء",
+      "chamber_name": "Majlis Annowab (House of Representatives)",
+      "legal_citation": "Үндсэн хууль (Йемен) (1991, нэмэлт оруулсан 2001)",
+      "legal_summary": "Йемен — Бие даасан хороо нь Санаа хот хотод төвтэй Бие даасан хороо юм. Хууль зүйн үндэслэл: Үндсэн хууль (Йемен) (1991, нэмэлт оруулсан 2001).",
+      "elections_conducted": "Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) сонгуулийн үйл ажиллагааг зохион байгуулна.",
+      "voter_registry_model": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт.",
+      "leadership_and_tenure": "Үндсэн хууль (Йемен) (1991, нэмэлт оруулсан 2001) · Санаа хот",
+      "dispute_adjudication": "Сонгуулийн маргааныг Йемен-ийн хуульд заасан шүүхээр шийдвэрлэнэ.",
+      "chamber_sub": "301 · West Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Үндсэн хуулийн үндэслэл",
+          "detail": "Йемен — Бие даасан хороо (Санаа хот)"
+        },
+        {
+          "year": "Charter",
+          "title": "Үндсэн хууль эрх зүйн баримт",
+          "detail": "Үндсэн хууль (Йемен) (1991, нэмэлт оруулсан 2001)"
+        },
+        {
+          "year": "2003",
+          "title": "Явуулдаг сонгууль",
+          "detail": "2003-04-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Түүхэн үйл явдал",
+          "detail": "IPU Parline / Wikidata (2019-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сонгогч бүртгэлийн загвар",
+          "title": "18",
+          "body": "Үндэсний сонгуулийн хуулийн дагуу 18 насны иргэдийн албан ёсны жагсаалт."
+        },
+        {
+          "kicker": "Явуулдаг сонгууль",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) сонгуулийн үйл ажиллагааг зохион байгуулна."
+        },
+        {
+          "kicker": "Засаг захиргааны нэгж",
+          "title": "Bicameral",
+          "body": "22 (21 Governorates & Amanat Al Asimah / Sana'a Municipality)"
+        },
+        {
+          "kicker": "Албан ёсны байгууллага",
+          "title": "Йемен — Бие даасан хороо",
+          "body": "Санаа хот (2019-03-01)"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,2860 @@
+{
+  "locale": "ko",
+  "ui": {
+    "nav_atlas": "아틀라스",
+    "nav_knowledge": "학습 & 퀴즈",
+    "nav_search": "검색",
+    "nav_countries": "국가",
+    "hero_kicker": "ELECTIQ // SOVEREIGN 48",
+    "hero_sub": "아시아 48개국. 하나의 공간 시민 아틀라스.",
+    "hero_enter": "전시 입장",
+    "hero_vector": "2D 벡터 지도",
+    "globe_label": "3D 회전 지구본",
+    "globe_pause": "일시정지",
+    "globe_rotate": "회전",
+    "legend_all": "전체",
+    "scroll_explore": "스크롤하여 탐색",
+    "replay_intro": "인트로 다시 보기",
+    "view_civic": "의회 건물 보기 →",
+    "native_toggle_label": "공식 원어 표기",
+    "locale_toggle_label": "화면 언어",
+    "act02_eyebrow": "제02막 · 법령 자료 및 헌법상 선거관리기구",
+    "act03_eyebrow": "제03막 · 영토 구분과 의회 규모",
+    "act04_eyebrow": "제04막 · 시민 참정권",
+    "act04_title": "선거인 명부에서 확정 의석까지",
+    "act04_title_consult": "선거인 명부에서 확정 의석까지",
+    "tab_charter": "01 · 헌법적 근거",
+    "tab_powers": "02 · 기관 권한 및 명부",
+    "tab_timeline": "03 · 주요 연혁",
+    "field_legal_citation": "핵심 법적 근거",
+    "field_elections_conducted": "주관 선거 범위",
+    "field_voter_registry": "선거인 명부 방식",
+    "field_leadership": "지도부 및 임명",
+    "field_dispute": "분쟁 심사 절차",
+    "field_admin_territory": "행정 구역",
+    "field_simple_majority": "과반수 (50%+1)",
+    "field_two_thirds": "3분의 2 기준",
+    "field_full_chamber": "전체 의석",
+    "source_reference": "출처 참고",
+    "official_portal_btn": "공식 포털 열기",
+    "world_heritage": "문화유산",
+    "official_authority": "공식 국가 기관",
+    "archival_plates_title": "시민 건축 및 유산 아카이브",
+    "archival_plates_sub": "시민 건축 및 유산 아카이브",
+    "close_lightbox": "닫기",
+    "role_civic_seat": "공식 국가 기관",
+    "role_judicial_or_chamber": "하원",
+    "role_cultural_monument": "문화유산",
+    "lower_chamber": "하원",
+    "upper_chamber": "상원",
+    "est": "설립",
+    "age_label": "Age",
+    "open_btn": "Open",
+    "enter_btn": "Enter",
+    "non_electoral_badge": "자문 / 지방 프레임워크",
+    "non_electoral_note": "자문 / 지방 프레임워크",
+    "models": {
+      "Independent Commission": "독립 위원회",
+      "Governmental / Ministry": "정부 / 부처형",
+      "Mixed Supervisory": "혼합 감독형",
+      "Consultative / Municipal Framework": "자문 / 지방 프레임워크"
+    },
+    "models_short": {
+      "Independent Commission": "독립 위원회",
+      "Governmental / Ministry": "정부",
+      "Mixed Supervisory": "혼합 감독형",
+      "Consultative / Municipal Framework": "자문"
+    },
+    "across_5_subregions": "5개 하위 지역 전체",
+    "continue_atlas": "아틀라스 계속 보기",
+    "all_48_states": "48개 주권국 전체",
+    "footer_tagline": "살아있는 아틀라스",
+    "footer_about": "아시아 48개 주권국 전체를 다루는 디지털 박물관 및 헌법 아틀라스.",
+    "footer_verify": "투표 절차는 항상 공식 국가 선거관리기관에서 확인하세요.",
+    "footer_nav_atlas": "Atlas Entrance (48 Nations)",
+    "footer_nav_knowledge": "학습 & 퀴즈 (48)",
+    "gallery_eyebrow": "Plate III · Civic Architecture & Heritage",
+    "gallery_title": "48개 의회 및 문화유산",
+    "gallery_sub": "Swipe or scrub across every sovereign Asian state's verified parliament or heritage landmark.",
+    "gallery_cluster_cta": "Explore 48-Flag Cluster",
+    "map_eyebrow": "Explore the Map",
+    "map_title": "아시아 48개국 인터랙티브 2D 지도",
+    "map_sub": "Hover or tap any country (or small-state pin below) to see who runs elections and open its visual story.",
+    "map_small_states": "Small States:",
+    "dir_eyebrow": "Complete Collection",
+    "dir_title": "아시아 48개 주권국 전체",
+    "dir_all_models": "All Models",
+    "dir_search_ph": "Search country, EMB, capital...",
+    "dir_empty": "No sovereign Asian state matches your current filters.",
+    "dir_reset": "Reset filters",
+    "heritage_prefix": "문화유산",
+    "ribbon_aria": "Dual continuous strips of all 48 Asian flags and cultural heritage monuments",
+    "search_ph": "48개국 또는 기관 검색…",
+    "search_empty": "No country matches",
+    "search_quiz_cta": "48-Flag Cluster & Quiz",
+    "knowledge_kicker": "학습 & 퀴즈 · 48",
+    "knowledge_title": "학습 & 퀴즈",
+    "knowledge_sub": "아시아 48개 주권국 전체를 다루는 디지털 박물관 및 헌법 아틀라스.",
+    "tab_cluster": "48 Countries",
+    "tab_quiz": "Quick Quiz",
+    "tab_handbook": "Ask & Search",
+    "sr_South Asia": "남아시아",
+    "sr_East Asia": "동아시아",
+    "sr_Southeast Asia": "동남아시아",
+    "sr_Central Asia": "중앙아시아",
+    "sr_West Asia": "서아시아",
+    "verified_label": "2026년 12월 검증됨",
+    "sources_heading": "주요 출처 및 법적 주석"
+  },
+  "countries": {
+    "AE": {
+      "name": "아랍에미리트",
+      "capital": "아부다비",
+      "emb_name": "아랍에미리트 — 자문 / 지방 프레임워크",
+      "emb_native": "اللجنة الوطنية للانتخابات",
+      "chamber_name": "Majlis Watani Itihadi (Federal National Council)",
+      "legal_citation": "헌법 (아랍에미리트), 조항 68–92",
+      "legal_summary": "아랍에미리트 — 자문 / 지방 프레임워크는 아부다비에 본부를 둔 자문 / 지방 프레임워크입니다. 법적 근거: 헌법 (아랍에미리트), 조항 68–92.",
+      "elections_conducted": "Majlis Watani Itihadi (Federal National Council)(Unicameral, Single Non-Transferable Vote (SNTV)) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 25 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "헌법 (아랍에미리트), 조항 68–92 · 아부다비",
+      "dispute_adjudication": "선거 소송과 이의 신청은 아랍에미리트 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "자문 / 지방 프레임워크",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · 헌법적 근거",
+          "detail": "아랍에미리트 — 자문 / 지방 프레임워크 (아부다비)"
+        },
+        {
+          "year": "Charter",
+          "title": "핵심 법적 근거",
+          "detail": "헌법 (아랍에미리트), 조항 68–92"
+        },
+        {
+          "year": "2023",
+          "title": "주관 선거 범위",
+          "detail": "2023-10-07"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2019-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "자문 / 지방 프레임워크",
+          "body": "국가 선거법에 따른 만 25 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "지도부 및 임명",
+          "title": "헌법 (아랍에미리트), 조항 68–92",
+          "body": "아부다비"
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Unicameral",
+          "body": "7 Emirates"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "아랍에미리트 — 자문 / 지방 프레임워크",
+          "body": "아부다비 (2019-11-01)"
+        }
+      ]
+    },
+    "AF": {
+      "name": "아프가니스탄",
+      "capital": "카불",
+      "emb_name": "아프가니스탄 — 자문 / 지방 프레임워크",
+      "emb_native": "د افغانستان د ټاکنو خپلواک کمیسیون",
+      "chamber_name": "Wolesi Jirga (House of the People)",
+      "legal_citation": "2004 헌법 (중단 (2021))",
+      "legal_summary": "아프가니스탄 — 자문 / 지방 프레임워크는 카불에 본부를 둔 자문 / 지방 프레임워크입니다. 법적 근거: 2004 헌법 (중단 (2021)).",
+      "elections_conducted": "Wolesi Jirga (House of the People)(Bicameral, Not applicable) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 N/A 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "2004 헌법 (중단 (2021)) · 카불",
+      "dispute_adjudication": "선거 소송과 이의 신청은 아프가니스탄 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "자문 / 지방 프레임워크",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · 헌법적 근거",
+          "detail": "아프가니스탄 — 자문 / 지방 프레임워크 (카불)"
+        },
+        {
+          "year": "Charter",
+          "title": "핵심 법적 근거",
+          "detail": "2004 헌법 (중단 (2021))"
+        },
+        {
+          "year": "2018",
+          "title": "주관 선거 범위",
+          "detail": "2018-10-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "자문 / 지방 프레임워크",
+          "body": "국가 선거법에 따른 만 N/A 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "지도부 및 임명",
+          "title": "2004 헌법 (중단 (2021))",
+          "body": "카불"
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Bicameral",
+          "body": "34 Provinces"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "아프가니스탄 — 자문 / 지방 프레임워크",
+          "body": "카불 (2018-10-01)"
+        }
+      ]
+    },
+    "AM": {
+      "name": "아르메니아",
+      "capital": "예레반",
+      "emb_name": "아르메니아 — 독립 위원회",
+      "emb_native": "Հայաստանի Հանրապետության կենտրոնական ընտրական հանձնաժողով",
+      "chamber_name": "아르메니아 국민의회",
+      "legal_citation": "헌법 (아르메니아) (2015), 조 194",
+      "legal_summary": "아르메니아 — 독립 위원회는 예레반에 본부를 둔 독립 위원회입니다. 법적 근거: 헌법 (아르메니아) (2015), 조 194.",
+      "elections_conducted": "아르메니아 국민의회(Unicameral, List Proportional Representation) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "헌법 (아르메니아) (2015), 조 194 · 예레반",
+      "dispute_adjudication": "선거 소송과 이의 신청은 아르메니아 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "105 · West Asia",
+      "timeline": [
+        {
+          "year": "1995",
+          "title": "01 · 헌법적 근거",
+          "detail": "아르메니아 — 독립 위원회 (예레반)"
+        },
+        {
+          "year": "Charter",
+          "title": "핵심 법적 근거",
+          "detail": "헌법 (아르메니아) (2015), 조 194"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "18",
+          "body": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "주관 선거 범위",
+          "title": "List Proportional Representation",
+          "body": "아르메니아 국민의회(Unicameral, List Proportional Representation) 선거 절차를 주관합니다."
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Unicameral",
+          "body": "11 (10 Marzer & Yerevan Capital)"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "아르메니아 — 독립 위원회",
+          "body": "예레반 (2026-06-07)"
+        }
+      ]
+    },
+    "AZ": {
+      "name": "아제르바이잔",
+      "capital": "바쿠",
+      "emb_name": "아제르바이잔 — 독립 위원회",
+      "emb_native": "Azərbaycan Respublikasının Mərkəzi Seçki Komissiyası",
+      "chamber_name": "아제르바이잔 국민의회",
+      "legal_citation": "헌법 (아제르바이잔)",
+      "legal_summary": "아제르바이잔 — 독립 위원회는 바쿠에 본부를 둔 독립 위원회입니다. 법적 근거: 헌법 (아제르바이잔).",
+      "elections_conducted": "아제르바이잔 국민의회(Unicameral, First-Past-the-Post (FPTP)) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "헌법 (아제르바이잔) · 바쿠",
+      "dispute_adjudication": "선거 소송과 이의 신청은 아제르바이잔 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "125 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · 헌법적 근거",
+          "detail": "아제르바이잔 — 독립 위원회 (바쿠)"
+        },
+        {
+          "year": "Charter",
+          "title": "핵심 법적 근거",
+          "detail": "헌법 (아제르바이잔)"
+        },
+        {
+          "year": "2024",
+          "title": "주관 선거 범위",
+          "detail": "2024-09-01"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "18",
+          "body": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "주관 선거 범위",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "아제르바이잔 국민의회(Unicameral, First-Past-the-Post (FPTP)) 선거 절차를 주관합니다."
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Unicameral",
+          "body": "66 Districts, 12 Cities & 1 Autonomous Republic (Nakhchivan)"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "아제르바이잔 — 독립 위원회",
+          "body": "바쿠 (2005-01-01)"
+        }
+      ]
+    },
+    "BD": {
+      "name": "방글라데시",
+      "capital": "다카",
+      "emb_name": "방글라데시 — 독립 위원회",
+      "emb_native": "বাংলাদেশ নির্বাচন কমিশন",
+      "chamber_name": "자티요 상샤드",
+      "legal_citation": "헌법 (방글라데시), 조항 118–126",
+      "legal_summary": "방글라데시 — 독립 위원회는 다카에 본부를 둔 독립 위원회입니다. 법적 근거: 헌법 (방글라데시), 조항 118–126.",
+      "elections_conducted": "자티요 상샤드(Unicameral, First-Past-the-Post (FPTP)) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "헌법 (방글라데시), 조항 118–126 · 다카",
+      "dispute_adjudication": "선거 소송과 이의 신청은 방글라데시 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "350 · South Asia",
+      "timeline": [
+        {
+          "year": "1972",
+          "title": "01 · 헌법적 근거",
+          "detail": "방글라데시 — 독립 위원회 (다카)"
+        },
+        {
+          "year": "Charter",
+          "title": "핵심 법적 근거",
+          "detail": "헌법 (방글라데시), 조항 118–126"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "18",
+          "body": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "주관 선거 범위",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "자티요 상샤드(Unicameral, First-Past-the-Post (FPTP)) 선거 절차를 주관합니다."
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Unicameral",
+          "body": "8 Divisions (64 Districts)"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "방글라데시 — 독립 위원회",
+          "body": "다카 (2026-02-12)"
+        }
+      ]
+    },
+    "BH": {
+      "name": "바레인",
+      "capital": "마나마",
+      "emb_name": "바레인 — 정부 / 부처형",
+      "emb_native": "اللجنة العليا للإشراف على سلامة الانتخاب",
+      "chamber_name": "Majlis Al-Nuwab (Council of Representatives)",
+      "legal_citation": "2002 헌법 (바레인)",
+      "legal_summary": "바레인 — 정부 / 부처형는 마나마에 본부를 둔 정부 / 부처형입니다. 법적 근거: 2002 헌법 (바레인).",
+      "elections_conducted": "Majlis Al-Nuwab (Council of Representatives)(Bicameral, Two-Round Majority) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 20 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "2002 헌법 (바레인) · 마나마",
+      "dispute_adjudication": "선거 소송과 이의 신청은 바레인 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "40 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · 헌법적 근거",
+          "detail": "바레인 — 정부 / 부처형 (마나마)"
+        },
+        {
+          "year": "Charter",
+          "title": "핵심 법적 근거",
+          "detail": "2002 헌법 (바레인)"
+        },
+        {
+          "year": "2022",
+          "title": "주관 선거 범위",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2022-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "20",
+          "body": "국가 선거법에 따른 만 20 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "주관 선거 범위",
+          "title": "Two-Round Majority",
+          "body": "Majlis Al-Nuwab (Council of Representatives)(Bicameral, Two-Round Majority) 선거 절차를 주관합니다."
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Bicameral",
+          "body": "4 Governorates"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "바레인 — 정부 / 부처형",
+          "body": "마나마 (2022-11-01)"
+        }
+      ]
+    },
+    "BN": {
+      "name": "브루나이",
+      "capital": "반다르스리브가완",
+      "emb_name": "브루나이 — 자문 / 지방 프레임워크",
+      "emb_native": "Majlis Mesyuarat Negeri",
+      "chamber_name": "Majlis Mesyuarat Negara (Legislative Council)",
+      "legal_citation": "1959 헌법 (중단 (1962))",
+      "legal_summary": "브루나이 — 자문 / 지방 프레임워크는 반다르스리브가완에 본부를 둔 자문 / 지방 프레임워크입니다. 법적 근거: 1959 헌법 (중단 (1962)).",
+      "elections_conducted": "Majlis Mesyuarat Negara (Legislative Council)(Unicameral, Consultative (Appointed Council)) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 N/A 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "1959 헌법 (중단 (1962)) · 반다르스리브가완",
+      "dispute_adjudication": "선거 소송과 이의 신청은 브루나이 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "자문 / 지방 프레임워크",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "핵심 법적 근거",
+          "detail": "1959 헌법 (중단 (1962))"
+        },
+        {
+          "year": "2023",
+          "title": "주관 선거 범위",
+          "detail": "2023-01-20"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2023-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "자문 / 지방 프레임워크",
+          "body": "국가 선거법에 따른 만 N/A 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "지도부 및 임명",
+          "title": "1959 헌법 (중단 (1962))",
+          "body": "반다르스리브가완"
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Unicameral",
+          "body": "4 Districts (Daerah)"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "브루나이 — 자문 / 지방 프레임워크",
+          "body": "반다르스리브가완 (2023-05-01)"
+        }
+      ]
+    },
+    "BT": {
+      "name": "부탄",
+      "capital": "팀부",
+      "emb_name": "부탄 선거위원회",
+      "emb_native": "རྒྱལ་ཡོངས་འོས་བསྡུའི་ལྷན་ཚོགས།",
+      "chamber_name": "Tshogdu (National Assembly)",
+      "legal_citation": "헌법 (왕국 부탄), 조 24",
+      "legal_summary": "부탄 선거위원회는 팀부에 본부를 둔 독립 위원회입니다. 법적 근거: 헌법 (왕국 부탄), 조 24.",
+      "elections_conducted": "Tshogdu (National Assembly)(Bicameral, First-Past-the-Post (FPTP)) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "헌법 (왕국 부탄), 조 24 · 팀부",
+      "dispute_adjudication": "선거 소송과 이의 신청은 부탄 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "47 · South Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · 헌법적 근거",
+          "detail": "부탄 선거위원회 (팀부)"
+        },
+        {
+          "year": "Charter",
+          "title": "핵심 법적 근거",
+          "detail": "헌법 (왕국 부탄), 조 24"
+        },
+        {
+          "year": "2024",
+          "title": "주관 선거 범위",
+          "detail": "2024-01-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "18",
+          "body": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "주관 선거 범위",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Tshogdu (National Assembly)(Bicameral, First-Past-the-Post (FPTP)) 선거 절차를 주관합니다."
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Bicameral",
+          "body": "20 Dzongkhags (Districts)"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "부탄 선거위원회",
+          "body": "팀부 (2018-10-01)"
+        }
+      ]
+    },
+    "CN": {
+      "name": "중화인민공화국",
+      "capital": "베이징시",
+      "emb_name": "중화인민공화국 — 정부 / 부처형",
+      "emb_native": "全国人民代表大会常务委员会",
+      "chamber_name": "전국인민대표대회",
+      "legal_citation": "헌법 (인민 공화국 중화인민공화국) (1982)",
+      "legal_summary": "중화인민공화국 — 정부 / 부처형는 베이징시에 본부를 둔 정부 / 부처형입니다. 법적 근거: 헌법 (인민 공화국 중화인민공화국) (1982).",
+      "elections_conducted": "전국인민대표대회(Unicameral, Indirect Tiered Congress) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "헌법 (인민 공화국 중화인민공화국) (1982) · 베이징시",
+      "dispute_adjudication": "선거 소송과 이의 신청은 중화인민공화국 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "2,977 · East Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · 헌법적 근거",
+          "detail": "중화인민공화국 — 정부 / 부처형 (베이징시)"
+        },
+        {
+          "year": "Charter",
+          "title": "핵심 법적 근거",
+          "detail": "헌법 (인민 공화국 중화인민공화국) (1982)"
+        },
+        {
+          "year": "2023",
+          "title": "주관 선거 범위",
+          "detail": "2023-03-05"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "18",
+          "body": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "주관 선거 범위",
+          "title": "Indirect Tiered Congress",
+          "body": "전국인민대표대회(Unicameral, Indirect Tiered Congress) 선거 절차를 주관합니다."
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Unicameral",
+          "body": "34 (23 Provinces, 5 Autonomous Regions, 4 Municipalities & 2 SARs)"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "중화인민공화국 — 정부 / 부처형",
+          "body": "베이징시 (2020-01-01)"
+        }
+      ]
+    },
+    "CY": {
+      "name": "키프로스",
+      "capital": "니코시아",
+      "emb_name": "키프로스 — 정부 / 부처형",
+      "emb_native": "Κεντρική Υπηρεσία Εκλογών",
+      "chamber_name": "키프로스 의회",
+      "legal_citation": "헌법 (공화국 키프로스) (1960), 조 62",
+      "legal_summary": "키프로스 — 정부 / 부처형는 니코시아에 본부를 둔 정부 / 부처형입니다. 법적 근거: 헌법 (공화국 키프로스) (1960), 조 62.",
+      "elections_conducted": "키프로스 의회(Unicameral, List Proportional Representation) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "헌법 (공화국 키프로스) (1960), 조 62 · 니코시아",
+      "dispute_adjudication": "선거 소송과 이의 신청은 키프로스 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "56 · West Asia",
+      "timeline": [
+        {
+          "year": "1960",
+          "title": "01 · 헌법적 근거",
+          "detail": "키프로스 — 정부 / 부처형 (니코시아)"
+        },
+        {
+          "year": "Charter",
+          "title": "핵심 법적 근거",
+          "detail": "헌법 (공화국 키프로스) (1960), 조 62"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "18",
+          "body": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "주관 선거 범위",
+          "title": "List Proportional Representation",
+          "body": "키프로스 의회(Unicameral, List Proportional Representation) 선거 절차를 주관합니다."
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "키프로스 — 정부 / 부처형",
+          "body": "니코시아 (2021-06-01)"
+        }
+      ]
+    },
+    "GE": {
+      "name": "조지아",
+      "capital": "트빌리시",
+      "emb_name": "조지아 — 독립 위원회",
+      "emb_native": "საქართველოს ცენტრალური საარჩევნო კომისია",
+      "chamber_name": "조지아 의회",
+      "legal_citation": "헌법 (조지아)",
+      "legal_summary": "조지아 — 독립 위원회는 트빌리시에 본부를 둔 독립 위원회입니다. 법적 근거: 헌법 (조지아).",
+      "elections_conducted": "조지아 의회(Unicameral, List Proportional Representation) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "헌법 (조지아) · 트빌리시",
+      "dispute_adjudication": "선거 소송과 이의 신청은 조지아 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "150 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · 헌법적 근거",
+          "detail": "조지아 — 독립 위원회 (트빌리시)"
+        },
+        {
+          "year": "Charter",
+          "title": "핵심 법적 근거",
+          "detail": "헌법 (조지아)"
+        },
+        {
+          "year": "2024",
+          "title": "주관 선거 범위",
+          "detail": "2024-10-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "18",
+          "body": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "주관 선거 범위",
+          "title": "List Proportional Representation",
+          "body": "조지아 의회(Unicameral, List Proportional Representation) 선거 절차를 주관합니다."
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Unicameral",
+          "body": "12 (9 Regions, 2 Autonomous Republics & Tbilisi Capital)"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "조지아 — 독립 위원회",
+          "body": "트빌리시 (2005-01-01)"
+        }
+      ]
+    },
+    "ID": {
+      "name": "인도네시아",
+      "capital": "자카르타",
+      "emb_name": "인도네시아 — 독립 위원회",
+      "emb_native": "Komisi Pemilihan Umum Republik Indonesia",
+      "chamber_name": "국민협의회",
+      "legal_citation": "1945 헌법 (조 22E)",
+      "legal_summary": "인도네시아 — 독립 위원회는 자카르타에 본부를 둔 독립 위원회입니다. 법적 근거: 1945 헌법 (조 22E).",
+      "elections_conducted": "국민협의회(Unicameral, List Proportional Representation) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 17 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "1945 헌법 (조 22E) · 자카르타",
+      "dispute_adjudication": "선거 소송과 이의 신청은 인도네시아 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "580 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · 헌법적 근거",
+          "detail": "인도네시아 — 독립 위원회 (자카르타)"
+        },
+        {
+          "year": "Charter",
+          "title": "핵심 법적 근거",
+          "detail": "1945 헌법 (조 22E)"
+        },
+        {
+          "year": "2024",
+          "title": "주관 선거 범위",
+          "detail": "2024-02-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "17",
+          "body": "국가 선거법에 따른 만 17 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "주관 선거 범위",
+          "title": "List Proportional Representation",
+          "body": "국민협의회(Unicameral, List Proportional Representation) 선거 절차를 주관합니다."
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Unicameral",
+          "body": "38 Provinces (including Special Regions)"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "인도네시아 — 독립 위원회",
+          "body": "자카르타 (2024-02-01)"
+        }
+      ]
+    },
+    "IL": {
+      "name": "이스라엘",
+      "capital": "예루살렘",
+      "emb_name": "이스라엘 — 혼합 감독형",
+      "emb_native": "ועדת הבחירות המרכזית",
+      "chamber_name": "크네셋",
+      "legal_citation": "기본법: 크네세트 (1958)",
+      "legal_summary": "이스라엘 — 혼합 감독형는 예루살렘에 본부를 둔 혼합 감독형입니다. 법적 근거: 기본법: 크네세트 (1958).",
+      "elections_conducted": "크네셋(Unicameral, List Proportional Representation) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "기본법: 크네세트 (1958) · 예루살렘",
+      "dispute_adjudication": "선거 소송과 이의 신청은 이스라엘 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "120 · West Asia",
+      "timeline": [
+        {
+          "year": "1949",
+          "title": "01 · 헌법적 근거",
+          "detail": "이스라엘 — 혼합 감독형 (예루살렘)"
+        },
+        {
+          "year": "Charter",
+          "title": "핵심 법적 근거",
+          "detail": "기본법: 크네세트 (1958)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "18",
+          "body": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "주관 선거 범위",
+          "title": "List Proportional Representation",
+          "body": "크네셋(Unicameral, List Proportional Representation) 선거 절차를 주관합니다."
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "이스라엘 — 혼합 감독형",
+          "body": "예루살렘 (2005-01-01)"
+        }
+      ]
+    },
+    "IN": {
+      "name": "인도",
+      "capital": "뉴델리",
+      "emb_name": "인도 선거위원회",
+      "emb_native": "भारत निर्वाचन आयोग",
+      "chamber_name": "인도 의회",
+      "legal_citation": "헌법 (인도), 조 324",
+      "legal_summary": "인도 선거위원회는 뉴델리에 본부를 둔 독립 위원회입니다. 법적 근거: 헌법 (인도), 조 324.",
+      "elections_conducted": "인도 의회(Bicameral, First-Past-the-Post (FPTP)) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "헌법 (인도), 조 324 · 뉴델리",
+      "dispute_adjudication": "선거 소송과 이의 신청은 인도 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "543 · South Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · 헌법적 근거",
+          "detail": "헌법 (인도), 조 324 · 1950"
+        },
+        {
+          "year": "1951",
+          "title": "핵심 법적 근거",
+          "detail": "인도 선거위원회 · 1951"
+        },
+        {
+          "year": "2013",
+          "title": "EVM + VVPAT",
+          "detail": "EVM + VVPAT · 2013"
+        },
+        {
+          "year": "2023",
+          "title": "지도부 및 임명",
+          "detail": "인도 선거위원회 · 2023"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "18",
+          "body": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "주관 선거 범위",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "인도 의회(Bicameral, First-Past-the-Post (FPTP)) 선거 절차를 주관합니다."
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Bicameral",
+          "body": "36 (28 States & 8 Union Territories)"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "인도 선거위원회",
+          "body": "뉴델리 (2022-08-01)"
+        }
+      ]
+    },
+    "IQ": {
+      "name": "이라크",
+      "capital": "바그다드",
+      "emb_name": "이라크 — 독립 위원회",
+      "emb_native": "المفوضية العليا المستقلة للانتخابات",
+      "chamber_name": "이라크 국민의회",
+      "legal_citation": "2005 헌법 (이라크), 조 102",
+      "legal_summary": "이라크 — 독립 위원회는 바그다드에 본부를 둔 독립 위원회입니다. 법적 근거: 2005 헌법 (이라크), 조 102.",
+      "elections_conducted": "이라크 국민의회(Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "2005 헌법 (이라크), 조 102 · 바그다드",
+      "dispute_adjudication": "선거 소송과 이의 신청은 이라크 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "329 · West Asia",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · 헌법적 근거",
+          "detail": "이라크 — 독립 위원회 (바그다드)"
+        },
+        {
+          "year": "Charter",
+          "title": "핵심 법적 근거",
+          "detail": "2005 헌법 (이라크), 조 102"
+        },
+        {
+          "year": "2025",
+          "title": "주관 선거 범위",
+          "detail": "2025-11-11"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2022-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "18",
+          "body": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "주관 선거 범위",
+          "title": "Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)",
+          "body": "이라크 국민의회(Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) 선거 절차를 주관합니다."
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Unicameral",
+          "body": "19 Governorates (including 4 in Kurdistan Region)"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "이라크 — 독립 위원회",
+          "body": "바그다드 (2022-01-01)"
+        }
+      ]
+    },
+    "IR": {
+      "name": "이란",
+      "capital": "테헤란",
+      "emb_name": "수호자 위원회",
+      "emb_native": "شورای نگهبان و ستاد انتخابات کشور",
+      "chamber_name": "이란 의회",
+      "legal_citation": "헌법 (이슬람 공화국 이란), 조 99",
+      "legal_summary": "수호자 위원회는 테헤란에 본부를 둔 혼합 감독형입니다. 법적 근거: 헌법 (이슬람 공화국 이란), 조 99.",
+      "elections_conducted": "이란 의회(Unicameral, Two-Round Majority) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "헌법 (이슬람 공화국 이란), 조 99 · 테헤란",
+      "dispute_adjudication": "선거 소송과 이의 신청은 이란 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "290 · South Asia",
+      "timeline": [
+        {
+          "year": "1979",
+          "title": "01 · 헌법적 근거",
+          "detail": "수호자 위원회 (테헤란)"
+        },
+        {
+          "year": "Charter",
+          "title": "핵심 법적 근거",
+          "detail": "헌법 (이슬람 공화국 이란), 조 99"
+        },
+        {
+          "year": "2024",
+          "title": "주관 선거 범위",
+          "detail": "2024-05-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2022-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "18",
+          "body": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "주관 선거 범위",
+          "title": "Two-Round Majority",
+          "body": "이란 의회(Unicameral, Two-Round Majority) 선거 절차를 주관합니다."
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Unicameral",
+          "body": "31 Provinces"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "수호자 위원회",
+          "body": "테헤란 (2022-05-01)"
+        }
+      ]
+    },
+    "JO": {
+      "name": "요르단",
+      "capital": "암만",
+      "emb_name": "요르단 — 독립 위원회",
+      "emb_native": "الهيئة المستقلة للانتخاب",
+      "chamber_name": "Majlis Al-Nuwaab (House of Representatives)",
+      "legal_citation": "헌법 (요르단) (2011 개정), 조 67",
+      "legal_summary": "요르단 — 독립 위원회는 암만에 본부를 둔 독립 위원회입니다. 법적 근거: 헌법 (요르단) (2011 개정), 조 67.",
+      "elections_conducted": "Majlis Al-Nuwaab (House of Representatives)(Bicameral, Parallel / Mixed Dual-Ballot) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "헌법 (요르단) (2011 개정), 조 67 · 암만",
+      "dispute_adjudication": "선거 소송과 이의 신청은 요르단 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "138 · West Asia",
+      "timeline": [
+        {
+          "year": "2012",
+          "title": "01 · 헌법적 근거",
+          "detail": "요르단 — 독립 위원회 (암만)"
+        },
+        {
+          "year": "Charter",
+          "title": "핵심 법적 근거",
+          "detail": "헌법 (요르단) (2011 개정), 조 67"
+        },
+        {
+          "year": "2024",
+          "title": "주관 선거 범위",
+          "detail": "2024-09-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2024-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "18",
+          "body": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "주관 선거 범위",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Majlis Al-Nuwaab (House of Representatives)(Bicameral, Parallel / Mixed Dual-Ballot) 선거 절차를 주관합니다."
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Bicameral",
+          "body": "12 Governorates"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "요르단 — 독립 위원회",
+          "body": "암만 (2024-10-01)"
+        }
+      ]
+    },
+    "JP": {
+      "name": "일본",
+      "capital": "도쿄도",
+      "emb_name": "일본 중앙선거관리회",
+      "emb_native": "中央選挙管理会",
+      "chamber_name": "일본 국회",
+      "legal_citation": "헌법 (일본) (1947), 조항 43–47",
+      "legal_summary": "일본 중앙선거관리회는 도쿄도에 본부를 둔 정부 / 부처형입니다. 법적 근거: 헌법 (일본) (1947), 조항 43–47.",
+      "elections_conducted": "일본 국회(Bicameral, Parallel / Mixed Dual-Ballot) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "헌법 (일본) (1947), 조항 43–47 · 도쿄도",
+      "dispute_adjudication": "선거 소송과 이의 신청은 일본 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "465 · East Asia",
+      "timeline": [
+        {
+          "year": "1952",
+          "title": "01 · 헌법적 근거",
+          "detail": "일본 중앙선거관리회 (도쿄도)"
+        },
+        {
+          "year": "Charter",
+          "title": "핵심 법적 근거",
+          "detail": "헌법 (일본) (1947), 조항 43–47"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "18",
+          "body": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "주관 선거 범위",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "일본 국회(Bicameral, Parallel / Mixed Dual-Ballot) 선거 절차를 주관합니다."
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Bicameral",
+          "body": "47 Prefectures"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "일본 중앙선거관리회",
+          "body": "도쿄도 (2022-07-01)"
+        }
+      ]
+    },
+    "KG": {
+      "name": "키르기스스탄",
+      "capital": "비슈케크",
+      "emb_name": "키르기스스탄 — 독립 위원회",
+      "emb_native": "Кыргыз Республикасынын Борбордук шайлоо комиссиясы",
+      "chamber_name": "키르기스스탄 최고평의회",
+      "legal_citation": "헌법 (키르기스스탄) (2021), 조항 2 & 107",
+      "legal_summary": "키르기스스탄 — 독립 위원회는 비슈케크에 본부를 둔 독립 위원회입니다. 법적 근거: 헌법 (키르기스스탄) (2021), 조항 2 & 107.",
+      "elections_conducted": "키르기스스탄 최고평의회(Unicameral, Single Non-Transferable Vote (SNTV)) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "헌법 (키르기스스탄) (2021), 조항 2 & 107 · 비슈케크",
+      "dispute_adjudication": "선거 소송과 이의 신청은 키르기스스탄 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "90 · Central Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · 헌법적 근거",
+          "detail": "키르기스스탄 — 독립 위원회 (비슈케크)"
+        },
+        {
+          "year": "Charter",
+          "title": "핵심 법적 근거",
+          "detail": "헌법 (키르기스스탄) (2021), 조항 2 & 107"
+        },
+        {
+          "year": "2025",
+          "title": "주관 선거 범위",
+          "detail": "2025-11-30"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2021-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "18",
+          "body": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "주관 선거 범위",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "키르기스스탄 최고평의회(Unicameral, Single Non-Transferable Vote (SNTV)) 선거 절차를 주관합니다."
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Unicameral",
+          "body": "9 (7 Regions & 2 Cities: Bishkek, Osh)"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "키르기스스탄 — 독립 위원회",
+          "body": "비슈케크 (2021-11-01)"
+        }
+      ]
+    },
+    "KH": {
+      "name": "캄보디아",
+      "capital": "프놈펜",
+      "emb_name": "캄보디아 — 독립 위원회",
+      "emb_native": "គណៈកម្មាធិការជាតិរៀបចំការបោះឆ្នោត",
+      "chamber_name": "캄보디아 의회",
+      "legal_citation": "헌법 (캄보디아) (조 150 신)",
+      "legal_summary": "캄보디아 — 독립 위원회는 프놈펜에 본부를 둔 독립 위원회입니다. 법적 근거: 헌법 (캄보디아) (조 150 신).",
+      "elections_conducted": "캄보디아 의회(Bicameral, List Proportional Representation) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "헌법 (캄보디아) (조 150 신) · 프놈펜",
+      "dispute_adjudication": "선거 소송과 이의 신청은 캄보디아 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "125 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1997",
+          "title": "01 · 헌법적 근거",
+          "detail": "캄보디아 — 독립 위원회 (프놈펜)"
+        },
+        {
+          "year": "Charter",
+          "title": "핵심 법적 근거",
+          "detail": "헌법 (캄보디아) (조 150 신)"
+        },
+        {
+          "year": "2023",
+          "title": "주관 선거 범위",
+          "detail": "2023-07-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2019-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "18",
+          "body": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "주관 선거 범위",
+          "title": "List Proportional Representation",
+          "body": "캄보디아 의회(Bicameral, List Proportional Representation) 선거 절차를 주관합니다."
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Bicameral",
+          "body": "25 (24 Provinces & Phnom Penh Municipality)"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "캄보디아 — 독립 위원회",
+          "body": "프놈펜 (2019-12-01)"
+        }
+      ]
+    },
+    "KP": {
+      "name": "조선민주주의인민공화국",
+      "capital": "평양시",
+      "emb_name": "조선민주주의인민공화국 — 정부 / 부처형",
+      "emb_native": "조선민주주의인민공화국 중앙선거지도위원회",
+      "chamber_name": "최고인민회의",
+      "legal_citation": "사회주의 헌법 (조선민주주의인민공화국)",
+      "legal_summary": "조선민주주의인민공화국 — 정부 / 부처형는 평양시에 본부를 둔 정부 / 부처형입니다. 법적 근거: 사회주의 헌법 (조선민주주의인민공화국).",
+      "elections_conducted": "최고인민회의(Unicameral, Single-Candidate Constituency (State-Guided)) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 17 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "사회주의 헌법 (조선민주주의인민공화국) · 평양시",
+      "dispute_adjudication": "선거 소송과 이의 신청은 조선민주주의인민공화국 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "687 · East Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "핵심 법적 근거",
+          "detail": "사회주의 헌법 (조선민주주의인민공화국)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "17",
+          "body": "국가 선거법에 따른 만 17 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "주관 선거 범위",
+          "title": "Single-Candidate Constituency (State-Guided)",
+          "body": "최고인민회의(Unicameral, Single-Candidate Constituency (State-Guided)) 선거 절차를 주관합니다."
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Unicameral",
+          "body": "9 Provinces & 4 Special Cities"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "조선민주주의인민공화국 — 정부 / 부처형",
+          "body": "평양시 (2005-01-01)"
+        }
+      ]
+    },
+    "KR": {
+      "name": "대한민국",
+      "capital": "서울특별시",
+      "emb_name": "대한민국 중앙선거관리위원회",
+      "emb_native": "중앙선거관리위원회",
+      "chamber_name": "대한민국 국회",
+      "legal_citation": "헌법 공화국 Korea, 조항 114–116",
+      "legal_summary": "대한민국 중앙선거관리위원회는 서울특별시에 본부를 둔 독립 위원회입니다. 법적 근거: 헌법 공화국 Korea, 조항 114–116.",
+      "elections_conducted": "대한민국 국회(Unicameral, Semi-Mixed-Member Proportional) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "헌법 공화국 Korea, 조항 114–116 · 서울특별시",
+      "dispute_adjudication": "선거 소송과 이의 신청은 대한민국 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "300 · East Asia",
+      "timeline": [
+        {
+          "year": "1963",
+          "title": "01 · 헌법적 근거",
+          "detail": "대한민국 중앙선거관리위원회 (서울특별시)"
+        },
+        {
+          "year": "Charter",
+          "title": "핵심 법적 근거",
+          "detail": "헌법 공화국 Korea, 조항 114–116"
+        },
+        {
+          "year": "2024",
+          "title": "주관 선거 범위",
+          "detail": "2024-04-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "18",
+          "body": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "주관 선거 범위",
+          "title": "Semi-Mixed-Member Proportional",
+          "body": "대한민국 국회(Unicameral, Semi-Mixed-Member Proportional) 선거 절차를 주관합니다."
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Unicameral",
+          "body": "17 (9 Provinces, 6 Metropolitan Cities, 1 Special City & 1 Self-Governing City)"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "대한민국 중앙선거관리위원회",
+          "body": "서울특별시 (2005-01-01)"
+        }
+      ]
+    },
+    "KW": {
+      "name": "쿠웨이트",
+      "capital": "쿠웨이트 시",
+      "emb_name": "쿠웨이트 — 정부 / 부처형",
+      "emb_native": "إدارة شؤون الانتخابات",
+      "chamber_name": "Majles Al-Ommah (National Assembly)",
+      "legal_citation": "1962 헌법 (쿠웨이트) (중단 (2024))",
+      "legal_summary": "쿠웨이트 — 정부 / 부처형는 쿠웨이트 시에 본부를 둔 정부 / 부처형입니다. 법적 근거: 1962 헌법 (쿠웨이트) (중단 (2024)).",
+      "elections_conducted": "Majles Al-Ommah (National Assembly)(Unicameral, Single Non-Transferable Vote (SNTV)) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 21 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "1962 헌법 (쿠웨이트) (중단 (2024)) · 쿠웨이트 시",
+      "dispute_adjudication": "선거 소송과 이의 신청은 쿠웨이트 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "65 · West Asia",
+      "timeline": [
+        {
+          "year": "1962",
+          "title": "01 · 헌법적 근거",
+          "detail": "쿠웨이트 — 정부 / 부처형 (쿠웨이트 시)"
+        },
+        {
+          "year": "Charter",
+          "title": "핵심 법적 근거",
+          "detail": "1962 헌법 (쿠웨이트) (중단 (2024))"
+        },
+        {
+          "year": "2024",
+          "title": "주관 선거 범위",
+          "detail": "2024-04-04"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "21",
+          "body": "국가 선거법에 따른 만 21 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "주관 선거 범위",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Majles Al-Ommah (National Assembly)(Unicameral, Single Non-Transferable Vote (SNTV)) 선거 절차를 주관합니다."
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Unicameral",
+          "body": "6 Governorates"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "쿠웨이트 — 정부 / 부처형",
+          "body": "쿠웨이트 시 (2024-02-01)"
+        }
+      ]
+    },
+    "KZ": {
+      "name": "카자흐스탄",
+      "capital": "아스타나",
+      "emb_name": "카자흐스탄 — 독립 위원회",
+      "emb_native": "Қазақстан Республикасы Орталық сайлау комиссиясы",
+      "chamber_name": "카자흐스탄 의회",
+      "legal_citation": "2026 개정 헌법 (카자흐스탄)",
+      "legal_summary": "카자흐스탄 — 독립 위원회는 아스타나에 본부를 둔 독립 위원회입니다. 법적 근거: 2026 개정 헌법 (카자흐스탄).",
+      "elections_conducted": "카자흐스탄 의회(Unicameral, List Proportional Representation) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "2026 개정 헌법 (카자흐스탄) · 아스타나",
+      "dispute_adjudication": "선거 소송과 이의 신청은 카자흐스탄 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "145 · Central Asia",
+      "timeline": [
+        {
+          "year": "1993",
+          "title": "주관 선거 범위",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "1995",
+          "title": "01 · 헌법적 근거",
+          "detail": "카자흐스탄 — 독립 위원회 (아스타나)"
+        },
+        {
+          "year": "2023",
+          "title": "주관 선거 범위",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2026-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "18",
+          "body": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "주관 선거 범위",
+          "title": "List Proportional Representation",
+          "body": "카자흐스탄 의회(Unicameral, List Proportional Representation) 선거 절차를 주관합니다."
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Unicameral",
+          "body": "20 (17 Regions & 3 Cities: Astana, Almaty, Shymkent)"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "카자흐스탄 — 독립 위원회",
+          "body": "아스타나 (2026-07-01)"
+        }
+      ]
+    },
+    "LA": {
+      "name": "라오스",
+      "capital": "비엔티안",
+      "emb_name": "라오스 — 정부 / 부처형",
+      "emb_native": "ຄະນະກຳມະການເລືອກຕັ້ງລະດັບຊາດ",
+      "chamber_name": "Sapha Heng Xat (National Assembly)",
+      "legal_citation": "헌법 (라오스)",
+      "legal_summary": "라오스 — 정부 / 부처형는 비엔티안에 본부를 둔 정부 / 부처형입니다. 법적 근거: 헌법 (라오스).",
+      "elections_conducted": "Sapha Heng Xat (National Assembly)(Unicameral, First-Past-the-Post (FPTP)) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "헌법 (라오스) · 비엔티안",
+      "dispute_adjudication": "선거 소송과 이의 신청은 라오스 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "175 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "핵심 법적 근거",
+          "detail": "헌법 (라오스)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "18",
+          "body": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "주관 선거 범위",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Sapha Heng Xat (National Assembly)(Unicameral, First-Past-the-Post (FPTP)) 선거 절차를 주관합니다."
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Unicameral",
+          "body": "18 (17 Provinces & Vientiane Prefecture)"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "라오스 — 정부 / 부처형",
+          "body": "비엔티안 (2026-02-22)"
+        }
+      ]
+    },
+    "LB": {
+      "name": "레바논",
+      "capital": "베이루트",
+      "emb_name": "레바논 — 혼합 감독형",
+      "emb_native": "هيئة الإشراف على الانتخابات",
+      "chamber_name": "레바논 의회",
+      "legal_citation": "헌법 (레바논)",
+      "legal_summary": "레바논 — 혼합 감독형는 베이루트에 본부를 둔 혼합 감독형입니다. 법적 근거: 헌법 (레바논).",
+      "elections_conducted": "레바논 의회(Unicameral, List Proportional Representation) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 21 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "헌법 (레바논) · 베이루트",
+      "dispute_adjudication": "선거 소송과 이의 신청은 레바논 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "128 · West Asia",
+      "timeline": [
+        {
+          "year": "2017",
+          "title": "01 · 헌법적 근거",
+          "detail": "레바논 — 혼합 감독형 (베이루트)"
+        },
+        {
+          "year": "Charter",
+          "title": "핵심 법적 근거",
+          "detail": "헌법 (레바논)"
+        },
+        {
+          "year": "2022",
+          "title": "주관 선거 범위",
+          "detail": "2022-05-15"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "21",
+          "body": "국가 선거법에 따른 만 21 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "주관 선거 범위",
+          "title": "List Proportional Representation",
+          "body": "레바논 의회(Unicameral, List Proportional Representation) 선거 절차를 주관합니다."
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Unicameral",
+          "body": "9 Governorates"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "레바논 — 혼합 감독형",
+          "body": "베이루트 (2020-01-01)"
+        }
+      ]
+    },
+    "LK": {
+      "name": "스리랑카",
+      "capital": "콜롬보",
+      "emb_name": "스리랑카 — 독립 위원회",
+      "emb_native": "මැතිවරණ කොමිෂන් සභාව",
+      "chamber_name": "스리랑카 의회",
+      "legal_citation": "헌법 (스리랑카), 장 XIV A (19th & 21st 개정)",
+      "legal_summary": "스리랑카 — 독립 위원회는 콜롬보에 본부를 둔 독립 위원회입니다. 법적 근거: 헌법 (스리랑카), 장 XIV A (19th & 21st 개정).",
+      "elections_conducted": "스리랑카 의회(Unicameral, List Proportional Representation) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "헌법 (스리랑카), 장 XIV A (19th & 21st 개정) · 콜롬보",
+      "dispute_adjudication": "선거 소송과 이의 신청은 스리랑카 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "225 · South Asia",
+      "timeline": [
+        {
+          "year": "2015",
+          "title": "01 · 헌법적 근거",
+          "detail": "스리랑카 — 독립 위원회 (콜롬보)"
+        },
+        {
+          "year": "Charter",
+          "title": "핵심 법적 근거",
+          "detail": "헌법 (스리랑카), 장 XIV A (19th & 21st 개정)"
+        },
+        {
+          "year": "2024",
+          "title": "주관 선거 범위",
+          "detail": "2024-11-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "18",
+          "body": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "주관 선거 범위",
+          "title": "List Proportional Representation",
+          "body": "스리랑카 의회(Unicameral, List Proportional Representation) 선거 절차를 주관합니다."
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Unicameral",
+          "body": "9 Provinces (25 Districts)"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "스리랑카 — 독립 위원회",
+          "body": "콜롬보 (2005-01-01)"
+        }
+      ]
+    },
+    "MM": {
+      "name": "미얀마",
+      "capital": "네피도",
+      "emb_name": "미얀마 — 정부 / 부처형",
+      "emb_native": "ပြည်ထောင်စု ရွေးကောက်ပွဲ ကော်မရှင်",
+      "chamber_name": "미얀마 연방의회",
+      "legal_citation": "2008 헌법 (조항 398–403)",
+      "legal_summary": "미얀마 — 정부 / 부처형는 네피도에 본부를 둔 정부 / 부처형입니다. 법적 근거: 2008 헌법 (조항 398–403).",
+      "elections_conducted": "미얀마 연방의회(Bicameral, First-Past-the-Post (FPTP)) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "2008 헌법 (조항 398–403) · 네피도",
+      "dispute_adjudication": "선거 소송과 이의 신청은 미얀마 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "440 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2010",
+          "title": "01 · 헌법적 근거",
+          "detail": "미얀마 — 정부 / 부처형 (네피도)"
+        },
+        {
+          "year": "Charter",
+          "title": "핵심 법적 근거",
+          "detail": "2008 헌법 (조항 398–403)"
+        },
+        {
+          "year": "2020",
+          "title": "주관 선거 범위",
+          "detail": "2020-11-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2022-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "18",
+          "body": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "주관 선거 범위",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "미얀마 연방의회(Bicameral, First-Past-the-Post (FPTP)) 선거 절차를 주관합니다."
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Bicameral",
+          "body": "15 (7 Regions, 7 States & Naypyidaw Union Territory)"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "미얀마 — 정부 / 부처형",
+          "body": "네피도 (2022-03-01)"
+        }
+      ]
+    },
+    "MN": {
+      "name": "몽골",
+      "capital": "울란바타르",
+      "emb_name": "몽골 — 독립 위원회",
+      "emb_native": "Монгол Улсын Сонгуулийн Ерөнхий Хороо",
+      "chamber_name": "국가대후랄",
+      "legal_citation": "헌법 (몽골) (1992)",
+      "legal_summary": "몽골 — 독립 위원회는 울란바타르에 본부를 둔 독립 위원회입니다. 법적 근거: 헌법 (몽골) (1992).",
+      "elections_conducted": "국가대후랄(Unicameral, Parallel / Mixed Dual-Ballot) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "헌법 (몽골) (1992) · 울란바타르",
+      "dispute_adjudication": "선거 소송과 이의 신청은 몽골 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "126 · East Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · 헌법적 근거",
+          "detail": "몽골 — 독립 위원회 (울란바타르)"
+        },
+        {
+          "year": "Charter",
+          "title": "핵심 법적 근거",
+          "detail": "헌법 (몽골) (1992)"
+        },
+        {
+          "year": "2024",
+          "title": "주관 선거 범위",
+          "detail": "2024-06-28"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2024-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "18",
+          "body": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "주관 선거 범위",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "국가대후랄(Unicameral, Parallel / Mixed Dual-Ballot) 선거 절차를 주관합니다."
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Unicameral",
+          "body": "22 (21 Aimags & Ulaanbaatar Capital City)"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "몽골 — 독립 위원회",
+          "body": "울란바타르 (2024-06-01)"
+        }
+      ]
+    },
+    "MV": {
+      "name": "몰디브",
+      "capital": "말레",
+      "emb_name": "몰디브 — 독립 위원회",
+      "emb_native": "އިލެކްޝަންސް ކޮމިޝަން",
+      "chamber_name": "Majlis (People's Majlis)",
+      "legal_citation": "헌법 (공화국 몰디브) (2008), 조항 167–178",
+      "legal_summary": "몰디브 — 독립 위원회는 말레에 본부를 둔 독립 위원회입니다. 법적 근거: 헌법 (공화국 몰디브) (2008), 조항 167–178.",
+      "elections_conducted": "Majlis (People's Majlis)(Unicameral, First-Past-the-Post (FPTP)) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "헌법 (공화국 몰디브) (2008), 조항 167–178 · 말레",
+      "dispute_adjudication": "선거 소송과 이의 신청은 몰디브 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "93 · South Asia",
+      "timeline": [
+        {
+          "year": "2008",
+          "title": "01 · 헌법적 근거",
+          "detail": "몰디브 — 독립 위원회 (말레)"
+        },
+        {
+          "year": "Charter",
+          "title": "핵심 법적 근거",
+          "detail": "헌법 (공화국 몰디브) (2008), 조항 167–178"
+        },
+        {
+          "year": "2024",
+          "title": "주관 선거 범위",
+          "detail": "2024-04-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "18",
+          "body": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "주관 선거 범위",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Majlis (People's Majlis)(Unicameral, First-Past-the-Post (FPTP)) 선거 절차를 주관합니다."
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Unicameral",
+          "body": "20 Atolls & 5 Cities"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "몰디브 — 독립 위원회",
+          "body": "말레 (2024-04-01)"
+        }
+      ]
+    },
+    "MY": {
+      "name": "말레이시아",
+      "capital": "쿠알라룸푸르",
+      "emb_name": "말레이시아 — 독립 위원회",
+      "emb_native": "Suruhanjaya Pilihan Raya Malaysia",
+      "chamber_name": "말레이시아 의회",
+      "legal_citation": "연방 헌법 (말레이시아), 조항 113–120",
+      "legal_summary": "말레이시아 — 독립 위원회는 쿠알라룸푸르에 본부를 둔 독립 위원회입니다. 법적 근거: 연방 헌법 (말레이시아), 조항 113–120.",
+      "elections_conducted": "말레이시아 의회(Bicameral, First-Past-the-Post (FPTP)) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "연방 헌법 (말레이시아), 조항 113–120 · 쿠알라룸푸르",
+      "dispute_adjudication": "선거 소송과 이의 신청은 말레이시아 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "223 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1957",
+          "title": "01 · 헌법적 근거",
+          "detail": "말레이시아 — 독립 위원회 (쿠알라룸푸르)"
+        },
+        {
+          "year": "Charter",
+          "title": "핵심 법적 근거",
+          "detail": "연방 헌법 (말레이시아), 조항 113–120"
+        },
+        {
+          "year": "2022",
+          "title": "주관 선거 범위",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2022-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "18",
+          "body": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "주관 선거 범위",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "말레이시아 의회(Bicameral, First-Past-the-Post (FPTP)) 선거 절차를 주관합니다."
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Bicameral",
+          "body": "16 (13 States & 3 Federal Territories)"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "말레이시아 — 독립 위원회",
+          "body": "쿠알라룸푸르 (2022-12-01)"
+        }
+      ]
+    },
+    "NP": {
+      "name": "네팔",
+      "capital": "카트만두",
+      "emb_name": "네팔 — 독립 위원회",
+      "emb_native": "निर्वाचन आयोग, नेपाल",
+      "chamber_name": "네팔 연방의회",
+      "legal_citation": "헌법 (네팔) (2015), 편 24 (조항 245–247)",
+      "legal_summary": "네팔 — 독립 위원회는 카트만두에 본부를 둔 독립 위원회입니다. 법적 근거: 헌법 (네팔) (2015), 편 24 (조항 245–247).",
+      "elections_conducted": "네팔 연방의회(Bicameral, Parallel Mixed (FPTP + List PR)) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "헌법 (네팔) (2015), 편 24 (조항 245–247) · 카트만두",
+      "dispute_adjudication": "선거 소송과 이의 신청은 네팔 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "275 · South Asia",
+      "timeline": [
+        {
+          "year": "1951",
+          "title": "01 · 헌법적 근거",
+          "detail": "네팔 — 독립 위원회 (카트만두)"
+        },
+        {
+          "year": "Charter",
+          "title": "핵심 법적 근거",
+          "detail": "헌법 (네팔) (2015), 편 24 (조항 245–247)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "18",
+          "body": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "주관 선거 범위",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "네팔 연방의회(Bicameral, Parallel Mixed (FPTP + List PR)) 선거 절차를 주관합니다."
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Bicameral",
+          "body": "7 Provinces (77 Districts)"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "네팔 — 독립 위원회",
+          "body": "카트만두 (2026-01-25)"
+        }
+      ]
+    },
+    "OM": {
+      "name": "오만",
+      "capital": "무스카트",
+      "emb_name": "오만 — 정부 / 부처형",
+      "emb_native": "اللجنة الرئيسية للانتخابات",
+      "chamber_name": "Majles A'Shura (Shura Council)",
+      "legal_citation": "기본규정 (국가) (2021 칙령)",
+      "legal_summary": "오만 — 정부 / 부처형는 무스카트에 본부를 둔 정부 / 부처형입니다. 법적 근거: 기본규정 (국가) (2021 칙령).",
+      "elections_conducted": "Majles A'Shura (Shura Council)(Bicameral, Single Non-Transferable Vote (SNTV)) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 21 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "기본규정 (국가) (2021 칙령) · 무스카트",
+      "dispute_adjudication": "선거 소송과 이의 신청은 오만 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "90 · West Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · 헌법적 근거",
+          "detail": "오만 — 정부 / 부처형 (무스카트)"
+        },
+        {
+          "year": "Charter",
+          "title": "핵심 법적 근거",
+          "detail": "기본규정 (국가) (2021 칙령)"
+        },
+        {
+          "year": "2023",
+          "title": "주관 선거 범위",
+          "detail": "2023-10-29"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2023-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "21",
+          "body": "국가 선거법에 따른 만 21 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "주관 선거 범위",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Majles A'Shura (Shura Council)(Bicameral, Single Non-Transferable Vote (SNTV)) 선거 절차를 주관합니다."
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Bicameral",
+          "body": "11 Governorates"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "오만 — 정부 / 부처형",
+          "body": "무스카트 (2023-11-01)"
+        }
+      ]
+    },
+    "PH": {
+      "name": "필리핀",
+      "capital": "마닐라",
+      "emb_name": "필리핀 — 독립 위원회",
+      "emb_native": "Komisyon sa Halalan",
+      "chamber_name": "필리핀 국회",
+      "legal_citation": "1987 헌법 필리핀, 조 IX-C",
+      "legal_summary": "필리핀 — 독립 위원회는 마닐라에 본부를 둔 독립 위원회입니다. 법적 근거: 1987 헌법 필리핀, 조 IX-C.",
+      "elections_conducted": "필리핀 국회(Bicameral, Parallel / Mixed Dual-Ballot) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "1987 헌법 필리핀, 조 IX-C · 마닐라",
+      "dispute_adjudication": "선거 소송과 이의 신청은 필리핀 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "317 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1940",
+          "title": "01 · 헌법적 근거",
+          "detail": "필리핀 — 독립 위원회 (마닐라)"
+        },
+        {
+          "year": "Charter",
+          "title": "핵심 법적 근거",
+          "detail": "1987 헌법 필리핀, 조 IX-C"
+        },
+        {
+          "year": "2025",
+          "title": "주관 선거 범위",
+          "detail": "2025-05-12"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2025-05-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "18",
+          "body": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "주관 선거 범위",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "필리핀 국회(Bicameral, Parallel / Mixed Dual-Ballot) 선거 절차를 주관합니다."
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Bicameral",
+          "body": "18 Regions (82 Provinces)"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "필리핀 — 독립 위원회",
+          "body": "마닐라 (2025-05-12)"
+        }
+      ]
+    },
+    "PK": {
+      "name": "파키스탄",
+      "capital": "이슬라마바드",
+      "emb_name": "파키스탄 — 독립 위원회",
+      "emb_native": "الیکشن کمیشن آف پاکستان",
+      "chamber_name": "파키스탄 의회",
+      "legal_citation": "헌법 (파키스탄), 편 VIII (조항 213–226)",
+      "legal_summary": "파키스탄 — 독립 위원회는 이슬라마바드에 본부를 둔 독립 위원회입니다. 법적 근거: 헌법 (파키스탄), 편 VIII (조항 213–226).",
+      "elections_conducted": "파키스탄 의회(Bicameral, First-Past-the-Post (FPTP)) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "헌법 (파키스탄), 편 VIII (조항 213–226) · 이슬라마바드",
+      "dispute_adjudication": "선거 소송과 이의 신청은 파키스탄 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "266 · South Asia",
+      "timeline": [
+        {
+          "year": "1956",
+          "title": "01 · 헌법적 근거",
+          "detail": "파키스탄 — 독립 위원회 (이슬라마바드)"
+        },
+        {
+          "year": "Charter",
+          "title": "핵심 법적 근거",
+          "detail": "헌법 (파키스탄), 편 VIII (조항 213–226)"
+        },
+        {
+          "year": "2024",
+          "title": "주관 선거 범위",
+          "detail": "2024-02-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "18",
+          "body": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "주관 선거 범위",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "파키스탄 의회(Bicameral, First-Past-the-Post (FPTP)) 선거 절차를 주관합니다."
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Bicameral",
+          "body": "4 Provinces & 1 Federal Territory (ICT)"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "파키스탄 — 독립 위원회",
+          "body": "이슬라마바드 (2024-04-01)"
+        }
+      ]
+    },
+    "PS": {
+      "name": "팔레스타인",
+      "capital": "라말라",
+      "emb_name": "팔레스타인 — 독립 위원회",
+      "emb_native": "لجنة الانتخابات المركزية الفلسطينية",
+      "chamber_name": "팔레스타인 입법회",
+      "legal_citation": "팔레스타인 기본법",
+      "legal_summary": "팔레스타인 — 독립 위원회는 라말라에 본부를 둔 독립 위원회입니다. 법적 근거: 팔레스타인 기본법.",
+      "elections_conducted": "팔레스타인 입법회(not_applicable, Not applicable) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 — 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "팔레스타인 기본법 · 라말라",
+      "dispute_adjudication": "선거 소송과 이의 신청은 팔레스타인 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "0 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · 헌법적 근거",
+          "detail": "팔레스타인 — 독립 위원회 (라말라)"
+        },
+        {
+          "year": "Charter",
+          "title": "핵심 법적 근거",
+          "detail": "팔레스타인 기본법"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2026-12-27)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "—",
+          "body": "국가 선거법에 따른 만 — 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "주관 선거 범위",
+          "title": "Not applicable",
+          "body": "팔레스타인 입법회(not_applicable, Not applicable) 선거 절차를 주관합니다."
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "not_applicable",
+          "body": "16 Governorates (11 West Bank, 5 Gaza Strip)"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "팔레스타인 — 독립 위원회",
+          "body": "라말라 (2026-12-27)"
+        }
+      ]
+    },
+    "QA": {
+      "name": "카타르",
+      "capital": "도하",
+      "emb_name": "카타르 — 자문 / 지방 프레임워크",
+      "emb_native": "اللجنة الإشرافية على انتخابات مجلس الشورى",
+      "chamber_name": "Majlis Al-Shura (Shura Council)",
+      "legal_citation": "헌법 (카타르) (개정 · 2024 국민투표)",
+      "legal_summary": "카타르 — 자문 / 지방 프레임워크는 도하에 본부를 둔 자문 / 지방 프레임워크입니다. 법적 근거: 헌법 (카타르) (개정 · 2024 국민투표).",
+      "elections_conducted": "Majlis Al-Shura (Shura Council)(Unicameral, Consultative (Appointed Council)) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "헌법 (카타르) (개정 · 2024 국민투표) · 도하",
+      "dispute_adjudication": "선거 소송과 이의 신청은 카타르 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "자문 / 지방 프레임워크",
+      "timeline": [
+        {
+          "year": "2021",
+          "title": "01 · 헌법적 근거",
+          "detail": "카타르 — 자문 / 지방 프레임워크 (도하)"
+        },
+        {
+          "year": "Charter",
+          "title": "핵심 법적 근거",
+          "detail": "헌법 (카타르) (개정 · 2024 국민투표)"
+        },
+        {
+          "year": "2025",
+          "title": "주관 선거 범위",
+          "detail": "2025-10-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2025-11-13)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "자문 / 지방 프레임워크",
+          "body": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "지도부 및 임명",
+          "title": "헌법 (카타르) (개정 · 2024 국민투표)",
+          "body": "도하"
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Unicameral",
+          "body": "8 Municipalities"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "카타르 — 자문 / 지방 프레임워크",
+          "body": "도하 (2025-11-13)"
+        }
+      ]
+    },
+    "SA": {
+      "name": "사우디아라비아",
+      "capital": "리야드",
+      "emb_name": "사우디아라비아 — 자문 / 지방 프레임워크",
+      "emb_native": "اللجنة العامة للانتخابات البلدية",
+      "chamber_name": "사우디아라비아 슈라 위원회",
+      "legal_citation": "기본법 (통치) (1992)",
+      "legal_summary": "사우디아라비아 — 자문 / 지방 프레임워크는 리야드에 본부를 둔 자문 / 지방 프레임워크입니다. 법적 근거: 기본법 (통치) (1992).",
+      "elections_conducted": "사우디아라비아 슈라 위원회(Unicameral, Consultative (Appointed Council)) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 N/A 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "기본법 (통치) (1992) · 리야드",
+      "dispute_adjudication": "선거 소송과 이의 신청은 사우디아라비아 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "자문 / 지방 프레임워크",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "주관 선거 범위",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2005",
+          "title": "주관 선거 범위",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2015",
+          "title": "주관 선거 범위",
+          "detail": "2024-09-02"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "자문 / 지방 프레임워크",
+          "body": "국가 선거법에 따른 만 N/A 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "지도부 및 임명",
+          "title": "기본법 (통치) (1992)",
+          "body": "리야드"
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Unicameral",
+          "body": "13 Administrative Regions"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "사우디아라비아 — 자문 / 지방 프레임워크",
+          "body": "리야드 (2020-10-01)"
+        }
+      ]
+    },
+    "SG": {
+      "name": "싱가포르",
+      "capital": "싱가포르",
+      "emb_name": "싱가포르 — 정부 / 부처형",
+      "emb_native": "Jabatan Pilihan Raya Singapura",
+      "chamber_name": "싱가포르 의회",
+      "legal_citation": "헌법 (싱가포르), 편 VI",
+      "legal_summary": "싱가포르 — 정부 / 부처형는 싱가포르에 본부를 둔 정부 / 부처형입니다. 법적 근거: 헌법 (싱가포르), 편 VI.",
+      "elections_conducted": "싱가포르 의회(Unicameral, Multi-Member GRC & SMC (FPTP)) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 21 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "헌법 (싱가포르), 편 VI · 싱가포르",
+      "dispute_adjudication": "선거 소송과 이의 신청은 싱가포르 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "108 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · 헌법적 근거",
+          "detail": "싱가포르 — 정부 / 부처형 (싱가포르)"
+        },
+        {
+          "year": "Charter",
+          "title": "핵심 법적 근거",
+          "detail": "헌법 (싱가포르), 편 VI"
+        },
+        {
+          "year": "2025",
+          "title": "주관 선거 범위",
+          "detail": "2025-05-03"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2025-05-03)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "21",
+          "body": "국가 선거법에 따른 만 21 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "주관 선거 범위",
+          "title": "Multi-Member GRC & SMC (FPTP)",
+          "body": "싱가포르 의회(Unicameral, Multi-Member GRC & SMC (FPTP)) 선거 절차를 주관합니다."
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Unicameral",
+          "body": "City-State (5 CDC Districts; dynamic SMCs & GRCs)"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "싱가포르 — 정부 / 부처형",
+          "body": "싱가포르 (2025-05-03)"
+        }
+      ]
+    },
+    "SY": {
+      "name": "시리아",
+      "capital": "다마스쿠스",
+      "emb_name": "시리아 — 자문 / 지방 프레임워크",
+      "emb_native": "اللجنة القضائية العليا للانتخابات",
+      "chamber_name": "시리아 인민의회",
+      "legal_citation": "2025 과도 헌법 선언 (2024)",
+      "legal_summary": "시리아 — 자문 / 지방 프레임워크는 다마스쿠스에 본부를 둔 자문 / 지방 프레임워크입니다. 법적 근거: 2025 과도 헌법 선언 (2024).",
+      "elections_conducted": "시리아 인민의회(Unicameral, Transitional (2025 Constitutional Declaration)) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "2025 과도 헌법 선언 (2024) · 다마스쿠스",
+      "dispute_adjudication": "선거 소송과 이의 신청은 시리아 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "자문 / 지방 프레임워크",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "주관 선거 범위",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2024",
+          "title": "주관 선거 범위",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2025",
+          "title": "주관 선거 범위",
+          "detail": "2025-10-05"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "자문 / 지방 프레임워크",
+          "body": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "지도부 및 임명",
+          "title": "2025 과도 헌법 선언 (2024)",
+          "body": "다마스쿠스"
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Unicameral",
+          "body": "14 Governorates"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "시리아 — 자문 / 지방 프레임워크",
+          "body": "다마스쿠스 (2025-12-18)"
+        }
+      ]
+    },
+    "TH": {
+      "name": "태국",
+      "capital": "방콕",
+      "emb_name": "태국 — 독립 위원회",
+      "emb_native": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "chamber_name": "태국 의회",
+      "legal_citation": "2017 헌법 (태국), 장 XII (절 222–227)",
+      "legal_summary": "태국 — 독립 위원회는 방콕에 본부를 둔 독립 위원회입니다. 법적 근거: 2017 헌법 (태국), 장 XII (절 222–227).",
+      "elections_conducted": "태국 의회(Bicameral, Parallel Mixed (FPTP + List PR)) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "2017 헌법 (태국), 장 XII (절 222–227) · 방콕",
+      "dispute_adjudication": "선거 소송과 이의 신청은 태국 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · 헌법적 근거",
+          "detail": "태국 — 독립 위원회 (방콕)"
+        },
+        {
+          "year": "Charter",
+          "title": "핵심 법적 근거",
+          "detail": "2017 헌법 (태국), 장 XII (절 222–227)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "18",
+          "body": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "주관 선거 범위",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "태국 의회(Bicameral, Parallel Mixed (FPTP + List PR)) 선거 절차를 주관합니다."
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Bicameral",
+          "body": "77 (76 Provinces & Bangkok Special Administrative Area)"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "태국 — 독립 위원회",
+          "body": "방콕 (2024-07-26)"
+        }
+      ]
+    },
+    "TJ": {
+      "name": "타지키스탄",
+      "capital": "두샨베",
+      "emb_name": "타지키스탄 — 정부 / 부처형",
+      "emb_native": "Комиссияи марказии интихобот ва раъйпурсӣ",
+      "chamber_name": "Majlisi namoyandogon (House of Representatives)",
+      "legal_citation": "헌법 (타지키스탄)",
+      "legal_summary": "타지키스탄 — 정부 / 부처형는 두샨베에 본부를 둔 정부 / 부처형입니다. 법적 근거: 헌법 (타지키스탄).",
+      "elections_conducted": "Majlisi namoyandogon (House of Representatives)(Bicameral, Parallel Mixed (FPTP + List PR)) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "헌법 (타지키스탄) · 두샨베",
+      "dispute_adjudication": "선거 소송과 이의 신청은 타지키스탄 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "63 · Central Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · 헌법적 근거",
+          "detail": "타지키스탄 — 정부 / 부처형 (두샨베)"
+        },
+        {
+          "year": "Charter",
+          "title": "핵심 법적 근거",
+          "detail": "헌법 (타지키스탄)"
+        },
+        {
+          "year": "2025",
+          "title": "주관 선거 범위",
+          "detail": "2025-03-02"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2021-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "18",
+          "body": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "주관 선거 범위",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Majlisi namoyandogon (House of Representatives)(Bicameral, Parallel Mixed (FPTP + List PR)) 선거 절차를 주관합니다."
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Bicameral",
+          "body": "5 (2 Regions, GBAO Autonomous Region, Districts of Republican Subordination & Dushanbe)"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "타지키스탄 — 정부 / 부처형",
+          "body": "두샨베 (2021-12-01)"
+        }
+      ]
+    },
+    "TL": {
+      "name": "동티모르",
+      "capital": "딜리",
+      "emb_name": "동티모르 — 독립 위원회",
+      "emb_native": "Comissão Nacional de Eleições",
+      "chamber_name": "국민의회",
+      "legal_citation": "헌법 (동티모르), 절 65",
+      "legal_summary": "동티모르 — 독립 위원회는 딜리에 본부를 둔 독립 위원회입니다. 법적 근거: 헌법 (동티모르), 절 65.",
+      "elections_conducted": "국민의회(Unicameral, List Proportional Representation) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 17 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "헌법 (동티모르), 절 65 · 딜리",
+      "dispute_adjudication": "선거 소송과 이의 신청은 동티모르 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "65 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · 헌법적 근거",
+          "detail": "동티모르 — 독립 위원회 (딜리)"
+        },
+        {
+          "year": "Charter",
+          "title": "핵심 법적 근거",
+          "detail": "헌법 (동티모르), 절 65"
+        },
+        {
+          "year": "2023",
+          "title": "주관 선거 범위",
+          "detail": "2023-05-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2007-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "17",
+          "body": "국가 선거법에 따른 만 17 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "주관 선거 범위",
+          "title": "List Proportional Representation",
+          "body": "국민의회(Unicameral, List Proportional Representation) 선거 절차를 주관합니다."
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Unicameral",
+          "body": "14 (13 Municipalities & Oecusse Special Region)"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "동티모르 — 독립 위원회",
+          "body": "딜리 (2007-06-01)"
+        }
+      ]
+    },
+    "TM": {
+      "name": "투르크메니스탄",
+      "capital": "아시가바트",
+      "emb_name": "투르크메니스탄 — 정부 / 부처형",
+      "emb_native": "Türkmenistanda saýlawlary we sala salşyklary geçirmek boýunça merkezi topar",
+      "chamber_name": "Mejlis (Assembly)",
+      "legal_citation": "헌법 (투르크메니스탄)",
+      "legal_summary": "투르크메니스탄 — 정부 / 부처형는 아시가바트에 본부를 둔 정부 / 부처형입니다. 법적 근거: 헌법 (투르크메니스탄).",
+      "elections_conducted": "Mejlis (Assembly)(Unicameral, First-Past-the-Post (FPTP)) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "헌법 (투르크메니스탄) · 아시가바트",
+      "dispute_adjudication": "선거 소송과 이의 신청은 투르크메니스탄 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "125 · Central Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · 헌법적 근거",
+          "detail": "투르크메니스탄 — 정부 / 부처형 (아시가바트)"
+        },
+        {
+          "year": "Charter",
+          "title": "핵심 법적 근거",
+          "detail": "헌법 (투르크메니스탄)"
+        },
+        {
+          "year": "2023",
+          "title": "주관 선거 범위",
+          "detail": "2023-03-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "18",
+          "body": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "주관 선거 범위",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Mejlis (Assembly)(Unicameral, First-Past-the-Post (FPTP)) 선거 절차를 주관합니다."
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Unicameral",
+          "body": "6 (5 Welayats & Ashgabat Capital City)"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "투르크메니스탄 — 정부 / 부처형",
+          "body": "아시가바트 (2005-01-01)"
+        }
+      ]
+    },
+    "TR": {
+      "name": "튀르키예",
+      "capital": "앙카라",
+      "emb_name": "튀르키예 — 독립 위원회",
+      "emb_native": "Yüksek Seçim Kurulu",
+      "chamber_name": "터키 대국민 의회",
+      "legal_citation": "헌법 (공화국 튀르키예) (1982), 조 79",
+      "legal_summary": "튀르키예 — 독립 위원회는 앙카라에 본부를 둔 독립 위원회입니다. 법적 근거: 헌법 (공화국 튀르키예) (1982), 조 79.",
+      "elections_conducted": "터키 대국민 의회(Unicameral, List Proportional Representation) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "헌법 (공화국 튀르키예) (1982), 조 79 · 앙카라",
+      "dispute_adjudication": "선거 소송과 이의 신청은 튀르키예 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "600 · West Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · 헌법적 근거",
+          "detail": "튀르키예 — 독립 위원회 (앙카라)"
+        },
+        {
+          "year": "Charter",
+          "title": "핵심 법적 근거",
+          "detail": "헌법 (공화국 튀르키예) (1982), 조 79"
+        },
+        {
+          "year": "2023",
+          "title": "주관 선거 범위",
+          "detail": "2023-05-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2018-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "18",
+          "body": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "주관 선거 범위",
+          "title": "List Proportional Representation",
+          "body": "터키 대국민 의회(Unicameral, List Proportional Representation) 선거 절차를 주관합니다."
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Unicameral",
+          "body": "81 Provinces"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "튀르키예 — 독립 위원회",
+          "body": "앙카라 (2018-06-01)"
+        }
+      ]
+    },
+    "UZ": {
+      "name": "우즈베키스탄",
+      "capital": "타슈켄트",
+      "emb_name": "우즈베키스탄 — 독립 위원회",
+      "emb_native": "Oʻzbekiston Respublikasi Markaziy saylov komissiyasi",
+      "chamber_name": "올리 마즐리스",
+      "legal_citation": "헌법 (우즈베키스탄) (2023 개정)",
+      "legal_summary": "우즈베키스탄 — 독립 위원회는 타슈켄트에 본부를 둔 독립 위원회입니다. 법적 근거: 헌법 (우즈베키스탄) (2023 개정).",
+      "elections_conducted": "올리 마즐리스(Bicameral, Parallel / Mixed Dual-Ballot) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "헌법 (우즈베키스탄) (2023 개정) · 타슈켄트",
+      "dispute_adjudication": "선거 소송과 이의 신청은 우즈베키스탄 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "150 · Central Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · 헌법적 근거",
+          "detail": "우즈베키스탄 — 독립 위원회 (타슈켄트)"
+        },
+        {
+          "year": "Charter",
+          "title": "핵심 법적 근거",
+          "detail": "헌법 (우즈베키스탄) (2023 개정)"
+        },
+        {
+          "year": "2024",
+          "title": "주관 선거 범위",
+          "detail": "2024-10-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2024-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "18",
+          "body": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "주관 선거 범위",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "올리 마즐리스(Bicameral, Parallel / Mixed Dual-Ballot) 선거 절차를 주관합니다."
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Bicameral",
+          "body": "14 (12 Regions, Karakalpakstan Autonomous Republic & Tashkent City)"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "우즈베키스탄 — 독립 위원회",
+          "body": "타슈켄트 (2024-11-01)"
+        }
+      ]
+    },
+    "VN": {
+      "name": "베트남",
+      "capital": "하노이",
+      "emb_name": "베트남 — 정부 / 부처형",
+      "emb_native": "Hội đồng Bầu cử Quốc gia",
+      "chamber_name": "베트남 국회",
+      "legal_citation": "2013 헌법 (베트남), 조 117",
+      "legal_summary": "베트남 — 정부 / 부처형는 하노이에 본부를 둔 정부 / 부처형입니다. 법적 근거: 2013 헌법 (베트남), 조 117.",
+      "elections_conducted": "베트남 국회(Unicameral, Two-Round Majority) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "2013 헌법 (베트남), 조 117 · 하노이",
+      "dispute_adjudication": "선거 소송과 이의 신청은 베트남 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1946",
+          "title": "주관 선거 범위",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2013",
+          "title": "주관 선거 범위",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2025",
+          "title": "주관 선거 범위",
+          "detail": "2026-03-15"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "18",
+          "body": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "주관 선거 범위",
+          "title": "Two-Round Majority",
+          "body": "베트남 국회(Unicameral, Two-Round Majority) 선거 절차를 주관합니다."
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Unicameral",
+          "body": "34 (28 Provinces & 6 Centrally Governed Cities)"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "베트남 — 정부 / 부처형",
+          "body": "하노이 (2021-03-01)"
+        }
+      ]
+    },
+    "YE": {
+      "name": "예멘",
+      "capital": "사나",
+      "emb_name": "예멘 — 독립 위원회",
+      "emb_native": "اللجنة العليا للانتخابات والاستفتاء",
+      "chamber_name": "Majlis Annowab (House of Representatives)",
+      "legal_citation": "헌법 (예멘) (1991, 개정 2001)",
+      "legal_summary": "예멘 — 독립 위원회는 사나에 본부를 둔 독립 위원회입니다. 법적 근거: 헌법 (예멘) (1991, 개정 2001).",
+      "elections_conducted": "Majlis Annowab (House of Representatives)(Bicameral, First-Past-the-Post (FPTP)) 선거 절차를 주관합니다.",
+      "voter_registry_model": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부.",
+      "leadership_and_tenure": "헌법 (예멘) (1991, 개정 2001) · 사나",
+      "dispute_adjudication": "선거 소송과 이의 신청은 예멘 헌법 체계상 지정된 법원 및 심판기구에서 처리합니다.",
+      "chamber_sub": "301 · West Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · 헌법적 근거",
+          "detail": "예멘 — 독립 위원회 (사나)"
+        },
+        {
+          "year": "Charter",
+          "title": "핵심 법적 근거",
+          "detail": "헌법 (예멘) (1991, 개정 2001)"
+        },
+        {
+          "year": "2003",
+          "title": "주관 선거 범위",
+          "detail": "2003-04-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 주요 연혁",
+          "detail": "IPU Parline / Wikidata (2019-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "선거인 명부 방식",
+          "title": "18",
+          "body": "국가 선거법에 따른 만 18 이상 유권자 공식 선거인 명부."
+        },
+        {
+          "kicker": "주관 선거 범위",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Majlis Annowab (House of Representatives)(Bicameral, First-Past-the-Post (FPTP)) 선거 절차를 주관합니다."
+        },
+        {
+          "kicker": "행정 구역",
+          "title": "Bicameral",
+          "body": "22 (21 Governorates & Amanat Al Asimah / Sana'a Municipality)"
+        },
+        {
+          "kicker": "공식 국가 기관",
+          "title": "예멘 — 독립 위원회",
+          "body": "사나 (2019-03-01)"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,2860 @@
+{
+  "locale": "ml",
+  "ui": {
+    "nav_atlas": "അറ്റ്ലസ്",
+    "nav_knowledge": "പഠനവും ക്വിസും",
+    "nav_search": "തിരയുക",
+    "nav_countries": "രാജ്യങ്ങൾ",
+    "hero_kicker": "ELECTIQ // SOVEREIGN 48",
+    "hero_sub": "ഏഷ്യയിലെ 48 രാഷ്ട്രങ്ങൾ. ഒരു പൗര അറ്റ്ലസ്.",
+    "hero_enter": "പ്രദർശനം കാണുക",
+    "hero_vector": "2D വെക്റ്റർ ഭൂപടം",
+    "globe_label": "3D കറങ്ങുന്ന ഗ്ലോബ്",
+    "globe_pause": "നിർത്തുക",
+    "globe_rotate": "തിരിക്കുക",
+    "legend_all": "എല്ലാം",
+    "scroll_explore": "താഴേക്ക് സ്ക്രോൾ ചെയ്യുക",
+    "replay_intro": "വീണ്ടും കാണുക",
+    "view_civic": "പാർലമെന്റ് →",
+    "native_toggle_label": "ഔദ്യോഗിക മൂലലിപി",
+    "locale_toggle_label": "ഭാഷ",
+    "act02_eyebrow": "അധ്യായം 02 · നിയമരേഖയും തിരഞ്ഞെടുപ്പ് കമ്മീഷനും",
+    "act03_eyebrow": "അധ്യായം 03 · ഭൂപ്രദേശവും നിയമസഭാ വലുപ്പവും",
+    "act04_eyebrow": "അധ്യായം 04 · പൗര വോട്ടവകാശം",
+    "act04_title": "വോട്ടർ പട്ടികയിൽ നിന്ന് സാക്ഷ്യപ്പെടുത്തിയ സീറ്റിലേക്ക്",
+    "act04_title_consult": "വോട്ടർ പട്ടികയിൽ നിന്ന് സാക്ഷ്യപ്പെടുത്തിയ സീറ്റിലേക്ക്",
+    "tab_charter": "01 · ഭരണഘടനാ അടിസ്ഥാനം",
+    "tab_powers": "02 · കമ്മീഷൻ അധികാരങ്ങളും പട്ടികയും",
+    "tab_timeline": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+    "field_legal_citation": "പ്രധാന നിയമരേഖ",
+    "field_elections_conducted": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+    "field_voter_registry": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+    "field_leadership": "നേതൃത്വവും നിയമനവും",
+    "field_dispute": "തർക്കപരിഹാരം",
+    "field_admin_territory": "ഭരണവിഭാഗങ്ങൾ",
+    "field_simple_majority": "ലളിത ഭൂരിപക്ഷം (50%+1)",
+    "field_two_thirds": "മൂന്നിൽ രണ്ട് പരിധി",
+    "field_full_chamber": "മുഴുവൻ സഭ",
+    "source_reference": "ഉറവിടം",
+    "official_portal_btn": "ഔദ്യോഗിക പോർട്ടൽ തുറക്കുക",
+    "world_heritage": "പൈതൃക കേന്ദ്രം",
+    "official_authority": "ഔദ്യോഗിക ദേശീയ സമിതി",
+    "archival_plates_title": "ആർക്കൈവ് പൗര-പൈതൃക ചിത്രങ്ങൾ",
+    "archival_plates_sub": "ആർക്കൈവ് പൗര-പൈതൃക ചിത്രങ്ങൾ",
+    "close_lightbox": "അടയ്ക്കുക",
+    "role_civic_seat": "ഔദ്യോഗിക ദേശീയ സമിതി",
+    "role_judicial_or_chamber": "അധോസഭ",
+    "role_cultural_monument": "പൈതൃക കേന്ദ്രം",
+    "lower_chamber": "അധോസഭ",
+    "upper_chamber": "ഉപരിസഭ",
+    "est": "സ്ഥാപനം",
+    "age_label": "Age",
+    "open_btn": "Open",
+    "enter_btn": "Enter",
+    "non_electoral_badge": "ഉപദേശക / മുനിസിപ്പൽ ചട്ടക്കൂട്",
+    "non_electoral_note": "ഉപദേശക / മുനിസിപ്പൽ ചട്ടക്കൂട്",
+    "models": {
+      "Independent Commission": "സ്വതന്ത്ര കമ്മീഷൻ",
+      "Governmental / Ministry": "സർക്കാർ / മന്ത്രാലയം",
+      "Mixed Supervisory": "മിശ്ര മേൽനോട്ടം",
+      "Consultative / Municipal Framework": "ഉപദേശക / മുനിസിപ്പൽ ചട്ടക്കൂട്"
+    },
+    "models_short": {
+      "Independent Commission": "സ്വതന്ത്ര കമ്മീഷൻ",
+      "Governmental / Ministry": "സർക്കാർ",
+      "Mixed Supervisory": "മിശ്ര മേൽനോട്ടം",
+      "Consultative / Municipal Framework": "ഉപദേശക"
+    },
+    "across_5_subregions": "രാജ്യങ്ങൾ (48)",
+    "continue_atlas": "അറ്റ്ലസ് →",
+    "all_48_states": "എല്ലാം 48 രാജ്യങ്ങൾ",
+    "footer_tagline": "അറ്റ്ലസ്",
+    "footer_about": "ഏഷ്യയിലെ 48 രാഷ്ട്രങ്ങൾ. ഒരു പൗര അറ്റ്ലസ്.",
+    "footer_verify": "ഔദ്യോഗിക ദേശീയ സമിതി",
+    "footer_nav_atlas": "Atlas Entrance (48 Nations)",
+    "footer_nav_knowledge": "പഠനവും ക്വിസും (48)",
+    "gallery_eyebrow": "Plate III · Civic Architecture & Heritage",
+    "gallery_title": "രാജ്യങ്ങൾ (48)",
+    "gallery_sub": "Swipe or scrub across every sovereign Asian state's verified parliament or heritage landmark.",
+    "gallery_cluster_cta": "Explore 48-Flag Cluster",
+    "map_eyebrow": "Explore the Map",
+    "map_title": "2D വെക്റ്റർ ഭൂപടം (48)",
+    "map_sub": "Hover or tap any country (or small-state pin below) to see who runs elections and open its visual story.",
+    "map_small_states": "Small States:",
+    "dir_eyebrow": "Complete Collection",
+    "dir_title": "എല്ലാം 48 രാജ്യങ്ങൾ",
+    "dir_all_models": "All Models",
+    "dir_search_ph": "Search country, EMB, capital...",
+    "dir_empty": "No sovereign Asian state matches your current filters.",
+    "dir_reset": "Reset filters",
+    "heritage_prefix": "പൈതൃക കേന്ദ്രം",
+    "ribbon_aria": "Dual continuous strips of all 48 Asian flags and cultural heritage monuments",
+    "search_ph": "തിരയുക (48)…",
+    "search_empty": "No country matches",
+    "search_quiz_cta": "48-Flag Cluster & Quiz",
+    "knowledge_kicker": "പഠനവും ക്വിസും · 48",
+    "knowledge_title": "പഠനവും ക്വിസും",
+    "knowledge_sub": "ഏഷ്യയിലെ 48 രാഷ്ട്രങ്ങൾ. ഒരു പൗര അറ്റ്ലസ്.",
+    "tab_cluster": "48 Countries",
+    "tab_quiz": "Quick Quiz",
+    "tab_handbook": "Ask & Search",
+    "sr_South Asia": "രാജ്യങ്ങൾ I",
+    "sr_East Asia": "രാജ്യങ്ങൾ II",
+    "sr_Southeast Asia": "രാജ്യങ്ങൾ III",
+    "sr_Central Asia": "രാജ്യങ്ങൾ IV",
+    "sr_West Asia": "രാജ്യങ്ങൾ V",
+    "verified_label": "2026-12",
+    "sources_heading": "ഉറവിടം"
+  },
+  "countries": {
+    "AE": {
+      "name": "ഐക്യ അറബ് എമിറേറ്റുകൾ",
+      "capital": "അബുദാബി",
+      "emb_name": "ഐക്യ അറബ് എമിറേറ്റുകൾ — ഉപദേശക / മുനിസിപ്പൽ ചട്ടക്കൂട്",
+      "emb_native": "اللجنة الوطنية للانتخابات",
+      "chamber_name": "Majlis Watani Itihadi (Federal National Council)",
+      "legal_citation": "ഭരണഘടന (ഐക്യ അറബ് എമിറേറ്റുകൾ), അനുച്ഛേദങ്ങൾ 68–92",
+      "legal_summary": "ഐക്യ അറബ് എമിറേറ്റുകൾ — ഉപദേശക / മുനിസിപ്പൽ ചട്ടക്കൂട്, അബുദാബി ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന ഉപദേശക / മുനിസിപ്പൽ ചട്ടക്കൂട് ആണ്. നിയമപരമായ അടിസ്ഥാനം: ഭരണഘടന (ഐക്യ അറബ് എമിറേറ്റുകൾ), അനുച്ഛേദങ്ങൾ 68–92.",
+      "elections_conducted": "Majlis Watani Itihadi (Federal National Council) (Unicameral, Single Non-Transferable Vote (SNTV)) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 25 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "ഭരണഘടന (ഐക്യ അറബ് എമിറേറ്റുകൾ), അനുച്ഛേദങ്ങൾ 68–92 · അബുദാബി",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ ഐക്യ അറബ് എമിറേറ്റുകൾ ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "ഉപദേശക / മുനിസിപ്പൽ ചട്ടക്കൂട്",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · ഭരണഘടനാ അടിസ്ഥാനം",
+          "detail": "ഐക്യ അറബ് എമിറേറ്റുകൾ — ഉപദേശക / മുനിസിപ്പൽ ചട്ടക്കൂട് (അബുദാബി)"
+        },
+        {
+          "year": "Charter",
+          "title": "പ്രധാന നിയമരേഖ",
+          "detail": "ഭരണഘടന (ഐക്യ അറബ് എമിറേറ്റുകൾ), അനുച്ഛേദങ്ങൾ 68–92"
+        },
+        {
+          "year": "2023",
+          "title": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "detail": "2023-10-07"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2019-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "ഉപദേശക / മുനിസിപ്പൽ ചട്ടക്കൂട്",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 25 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നേതൃത്വവും നിയമനവും",
+          "title": "ഭരണഘടന (ഐക്യ അറബ് എമിറേറ്റുകൾ), അനുച്ഛേദങ്ങൾ 68–92",
+          "body": "അബുദാബി"
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Unicameral",
+          "body": "7 Emirates"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "ഐക്യ അറബ് എമിറേറ്റുകൾ — ഉപദേശക / മുനിസിപ്പൽ ചട്ടക്കൂട്",
+          "body": "അബുദാബി (2019-11-01)"
+        }
+      ]
+    },
+    "AF": {
+      "name": "അഫ്ഗാനിസ്താൻ",
+      "capital": "കാബൂൾ",
+      "emb_name": "അഫ്ഗാനിസ്താൻ — ഉപദേശക / മുനിസിപ്പൽ ചട്ടക്കൂട്",
+      "emb_native": "د افغانستان د ټاکنو خپلواک کمیسیون",
+      "chamber_name": "Wolesi Jirga (House of the People)",
+      "legal_citation": "2004 ഭരണഘടന (താൽക്കാലികമായി നിർത്തി (2021))",
+      "legal_summary": "അഫ്ഗാനിസ്താൻ — ഉപദേശക / മുനിസിപ്പൽ ചട്ടക്കൂട്, കാബൂൾ ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന ഉപദേശക / മുനിസിപ്പൽ ചട്ടക്കൂട് ആണ്. നിയമപരമായ അടിസ്ഥാനം: 2004 ഭരണഘടന (താൽക്കാലികമായി നിർത്തി (2021)).",
+      "elections_conducted": "Wolesi Jirga (House of the People) (Bicameral, Not applicable) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം N/A വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "2004 ഭരണഘടന (താൽക്കാലികമായി നിർത്തി (2021)) · കാബൂൾ",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ അഫ്ഗാനിസ്താൻ ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "ഉപദേശക / മുനിസിപ്പൽ ചട്ടക്കൂട്",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · ഭരണഘടനാ അടിസ്ഥാനം",
+          "detail": "അഫ്ഗാനിസ്താൻ — ഉപദേശക / മുനിസിപ്പൽ ചട്ടക്കൂട് (കാബൂൾ)"
+        },
+        {
+          "year": "Charter",
+          "title": "പ്രധാന നിയമരേഖ",
+          "detail": "2004 ഭരണഘടന (താൽക്കാലികമായി നിർത്തി (2021))"
+        },
+        {
+          "year": "2018",
+          "title": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "detail": "2018-10-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "ഉപദേശക / മുനിസിപ്പൽ ചട്ടക്കൂട്",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം N/A വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നേതൃത്വവും നിയമനവും",
+          "title": "2004 ഭരണഘടന (താൽക്കാലികമായി നിർത്തി (2021))",
+          "body": "കാബൂൾ"
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Bicameral",
+          "body": "34 Provinces"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "അഫ്ഗാനിസ്താൻ — ഉപദേശക / മുനിസിപ്പൽ ചട്ടക്കൂട്",
+          "body": "കാബൂൾ (2018-10-01)"
+        }
+      ]
+    },
+    "AM": {
+      "name": "അർമേനിയ",
+      "capital": "യെറിവാൻ",
+      "emb_name": "അർമേനിയ — സ്വതന്ത്ര കമ്മീഷൻ",
+      "emb_native": "Հայաստանի Հանրապետության կենտրոնական ընտրական հանձնաժողով",
+      "chamber_name": "Azgayin Zhoghov (National Assembly)",
+      "legal_citation": "ഭരണഘടന (അർമേനിയ) (2015), അനുച്ഛേദം 194",
+      "legal_summary": "അർമേനിയ — സ്വതന്ത്ര കമ്മീഷൻ, യെറിവാൻ ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന സ്വതന്ത്ര കമ്മീഷൻ ആണ്. നിയമപരമായ അടിസ്ഥാനം: ഭരണഘടന (അർമേനിയ) (2015), അനുച്ഛേദം 194.",
+      "elections_conducted": "Azgayin Zhoghov (National Assembly) (Unicameral, List Proportional Representation) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "ഭരണഘടന (അർമേനിയ) (2015), അനുച്ഛേദം 194 · യെറിവാൻ",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ അർമേനിയ ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "105 · West Asia",
+      "timeline": [
+        {
+          "year": "1995",
+          "title": "01 · ഭരണഘടനാ അടിസ്ഥാനം",
+          "detail": "അർമേനിയ — സ്വതന്ത്ര കമ്മീഷൻ (യെറിവാൻ)"
+        },
+        {
+          "year": "Charter",
+          "title": "പ്രധാന നിയമരേഖ",
+          "detail": "ഭരണഘടന (അർമേനിയ) (2015), അനുച്ഛേദം 194"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "18",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "title": "List Proportional Representation",
+          "body": "Azgayin Zhoghov (National Assembly) (Unicameral, List Proportional Representation) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു."
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Unicameral",
+          "body": "11 (10 Marzer & Yerevan Capital)"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "അർമേനിയ — സ്വതന്ത്ര കമ്മീഷൻ",
+          "body": "യെറിവാൻ (2026-06-07)"
+        }
+      ]
+    },
+    "AZ": {
+      "name": "അസർബെയ്ജാൻ",
+      "capital": "ബക്കു",
+      "emb_name": "അസർബെയ്ജാൻ — സ്വതന്ത്ര കമ്മീഷൻ",
+      "emb_native": "Azərbaycan Respublikasının Mərkəzi Seçki Komissiyası",
+      "chamber_name": "Milli Majlis (National Assembly)",
+      "legal_citation": "ഭരണഘടന (അസർബെയ്ജാൻ)",
+      "legal_summary": "അസർബെയ്ജാൻ — സ്വതന്ത്ര കമ്മീഷൻ, ബക്കു ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന സ്വതന്ത്ര കമ്മീഷൻ ആണ്. നിയമപരമായ അടിസ്ഥാനം: ഭരണഘടന (അസർബെയ്ജാൻ).",
+      "elections_conducted": "Milli Majlis (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "ഭരണഘടന (അസർബെയ്ജാൻ) · ബക്കു",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ അസർബെയ്ജാൻ ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "125 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · ഭരണഘടനാ അടിസ്ഥാനം",
+          "detail": "അസർബെയ്ജാൻ — സ്വതന്ത്ര കമ്മീഷൻ (ബക്കു)"
+        },
+        {
+          "year": "Charter",
+          "title": "പ്രധാന നിയമരേഖ",
+          "detail": "ഭരണഘടന (അസർബെയ്ജാൻ)"
+        },
+        {
+          "year": "2024",
+          "title": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "detail": "2024-09-01"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "18",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Milli Majlis (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു."
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Unicameral",
+          "body": "66 Districts, 12 Cities & 1 Autonomous Republic (Nakhchivan)"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "അസർബെയ്ജാൻ — സ്വതന്ത്ര കമ്മീഷൻ",
+          "body": "ബക്കു (2005-01-01)"
+        }
+      ]
+    },
+    "BD": {
+      "name": "ബംഗ്ലാദേശ്",
+      "capital": "ഢാക്ക",
+      "emb_name": "ബംഗ്ലാദേശ് — സ്വതന്ത്ര കമ്മീഷൻ",
+      "emb_native": "বাংলাদেশ নির্বাচন কমিশন",
+      "chamber_name": "Jatiya Sangsad (Parliament)",
+      "legal_citation": "ഭരണഘടന (ബംഗ്ലാദേശ്), അനുച്ഛേദങ്ങൾ 118–126",
+      "legal_summary": "ബംഗ്ലാദേശ് — സ്വതന്ത്ര കമ്മീഷൻ, ഢാക്ക ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന സ്വതന്ത്ര കമ്മീഷൻ ആണ്. നിയമപരമായ അടിസ്ഥാനം: ഭരണഘടന (ബംഗ്ലാദേശ്), അനുച്ഛേദങ്ങൾ 118–126.",
+      "elections_conducted": "Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP)) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "ഭരണഘടന (ബംഗ്ലാദേശ്), അനുച്ഛേദങ്ങൾ 118–126 · ഢാക്ക",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ ബംഗ്ലാദേശ് ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "350 · South Asia",
+      "timeline": [
+        {
+          "year": "1972",
+          "title": "01 · ഭരണഘടനാ അടിസ്ഥാനം",
+          "detail": "ബംഗ്ലാദേശ് — സ്വതന്ത്ര കമ്മീഷൻ (ഢാക്ക)"
+        },
+        {
+          "year": "Charter",
+          "title": "പ്രധാന നിയമരേഖ",
+          "detail": "ഭരണഘടന (ബംഗ്ലാദേശ്), അനുച്ഛേദങ്ങൾ 118–126"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "18",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP)) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു."
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Unicameral",
+          "body": "8 Divisions (64 Districts)"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "ബംഗ്ലാദേശ് — സ്വതന്ത്ര കമ്മീഷൻ",
+          "body": "ഢാക്ക (2026-02-12)"
+        }
+      ]
+    },
+    "BH": {
+      "name": "ബഹ്റൈൻ",
+      "capital": "മനാമ",
+      "emb_name": "ബഹ്റൈൻ — സർക്കാർ / മന്ത്രാലയം",
+      "emb_native": "اللجنة العليا للإشراف على سلامة الانتخاب",
+      "chamber_name": "Majlis Al-Nuwab (Council of Representatives)",
+      "legal_citation": "2002 ഭരണഘടന (ബഹ്റൈൻ)",
+      "legal_summary": "ബഹ്റൈൻ — സർക്കാർ / മന്ത്രാലയം, മനാമ ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന സർക്കാർ / മന്ത്രാലയം ആണ്. നിയമപരമായ അടിസ്ഥാനം: 2002 ഭരണഘടന (ബഹ്റൈൻ).",
+      "elections_conducted": "Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 20 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "2002 ഭരണഘടന (ബഹ്റൈൻ) · മനാമ",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ ബഹ്റൈൻ ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "40 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · ഭരണഘടനാ അടിസ്ഥാനം",
+          "detail": "ബഹ്റൈൻ — സർക്കാർ / മന്ത്രാലയം (മനാമ)"
+        },
+        {
+          "year": "Charter",
+          "title": "പ്രധാന നിയമരേഖ",
+          "detail": "2002 ഭരണഘടന (ബഹ്റൈൻ)"
+        },
+        {
+          "year": "2022",
+          "title": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2022-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "20",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 20 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "title": "Two-Round Majority",
+          "body": "Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു."
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Bicameral",
+          "body": "4 Governorates"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "ബഹ്റൈൻ — സർക്കാർ / മന്ത്രാലയം",
+          "body": "മനാമ (2022-11-01)"
+        }
+      ]
+    },
+    "BN": {
+      "name": "ബ്രൂണൈ",
+      "capital": "ബന്ദർ സെരി ബെഗവൻ",
+      "emb_name": "ബ്രൂണൈ — ഉപദേശക / മുനിസിപ്പൽ ചട്ടക്കൂട്",
+      "emb_native": "Majlis Mesyuarat Negeri",
+      "chamber_name": "Majlis Mesyuarat Negara (Legislative Council)",
+      "legal_citation": "1959 ഭരണഘടന (താൽക്കാലികമായി നിർത്തി (1962))",
+      "legal_summary": "ബ്രൂണൈ — ഉപദേശക / മുനിസിപ്പൽ ചട്ടക്കൂട്, ബന്ദർ സെരി ബെഗവൻ ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന ഉപദേശക / മുനിസിപ്പൽ ചട്ടക്കൂട് ആണ്. നിയമപരമായ അടിസ്ഥാനം: 1959 ഭരണഘടന (താൽക്കാലികമായി നിർത്തി (1962)).",
+      "elections_conducted": "Majlis Mesyuarat Negara (Legislative Council) (Unicameral, Consultative (Appointed Council)) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം N/A വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "1959 ഭരണഘടന (താൽക്കാലികമായി നിർത്തി (1962)) · ബന്ദർ സെരി ബെഗവൻ",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ ബ്രൂണൈ ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "ഉപദേശക / മുനിസിപ്പൽ ചട്ടക്കൂട്",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "പ്രധാന നിയമരേഖ",
+          "detail": "1959 ഭരണഘടന (താൽക്കാലികമായി നിർത്തി (1962))"
+        },
+        {
+          "year": "2023",
+          "title": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "detail": "2023-01-20"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2023-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "ഉപദേശക / മുനിസിപ്പൽ ചട്ടക്കൂട്",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം N/A വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നേതൃത്വവും നിയമനവും",
+          "title": "1959 ഭരണഘടന (താൽക്കാലികമായി നിർത്തി (1962))",
+          "body": "ബന്ദർ സെരി ബെഗവൻ"
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Unicameral",
+          "body": "4 Districts (Daerah)"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "ബ്രൂണൈ — ഉപദേശക / മുനിസിപ്പൽ ചട്ടക്കൂട്",
+          "body": "ബന്ദർ സെരി ബെഗവൻ (2023-05-01)"
+        }
+      ]
+    },
+    "BT": {
+      "name": "ഭൂട്ടാൻ",
+      "capital": "തിംഫു",
+      "emb_name": "ഭൂട്ടാൻ — സ്വതന്ത്ര കമ്മീഷൻ",
+      "emb_native": "རྒྱལ་ཡོངས་འོས་བསྡུའི་ལྷན་ཚོགས།",
+      "chamber_name": "Tshogdu (National Assembly)",
+      "legal_citation": "ഭരണഘടന (രാജ്യം ഭൂട്ടാൻ), അനുച്ഛേദം 24",
+      "legal_summary": "ഭൂട്ടാൻ — സ്വതന്ത്ര കമ്മീഷൻ, തിംഫു ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന സ്വതന്ത്ര കമ്മീഷൻ ആണ്. നിയമപരമായ അടിസ്ഥാനം: ഭരണഘടന (രാജ്യം ഭൂട്ടാൻ), അനുച്ഛേദം 24.",
+      "elections_conducted": "Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP)) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "ഭരണഘടന (രാജ്യം ഭൂട്ടാൻ), അനുച്ഛേദം 24 · തിംഫു",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ ഭൂട്ടാൻ ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "47 · South Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · ഭരണഘടനാ അടിസ്ഥാനം",
+          "detail": "ഭൂട്ടാൻ — സ്വതന്ത്ര കമ്മീഷൻ (തിംഫു)"
+        },
+        {
+          "year": "Charter",
+          "title": "പ്രധാന നിയമരേഖ",
+          "detail": "ഭരണഘടന (രാജ്യം ഭൂട്ടാൻ), അനുച്ഛേദം 24"
+        },
+        {
+          "year": "2024",
+          "title": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "detail": "2024-01-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "18",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP)) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു."
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Bicameral",
+          "body": "20 Dzongkhags (Districts)"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "ഭൂട്ടാൻ — സ്വതന്ത്ര കമ്മീഷൻ",
+          "body": "തിംഫു (2018-10-01)"
+        }
+      ]
+    },
+    "CN": {
+      "name": "ചൈന",
+      "capital": "ബെയ്‌ജിങ്ങ്‌",
+      "emb_name": "ചൈന — സർക്കാർ / മന്ത്രാലയം",
+      "emb_native": "全国人民代表大会常务委员会",
+      "chamber_name": "Quanguo Renmin Daibiao Dahui (National People's Congress)",
+      "legal_citation": "ഭരണഘടന (ജനകീയ റിപ്പബ്ലിക് ചൈന) (1982)",
+      "legal_summary": "ചൈന — സർക്കാർ / മന്ത്രാലയം, ബെയ്‌ജിങ്ങ്‌ ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന സർക്കാർ / മന്ത്രാലയം ആണ്. നിയമപരമായ അടിസ്ഥാനം: ഭരണഘടന (ജനകീയ റിപ്പബ്ലിക് ചൈന) (1982).",
+      "elections_conducted": "Quanguo Renmin Daibiao Dahui (National People's Congress) (Unicameral, Indirect Tiered Congress) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "ഭരണഘടന (ജനകീയ റിപ്പബ്ലിക് ചൈന) (1982) · ബെയ്‌ജിങ്ങ്‌",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ ചൈന ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "2,977 · East Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · ഭരണഘടനാ അടിസ്ഥാനം",
+          "detail": "ചൈന — സർക്കാർ / മന്ത്രാലയം (ബെയ്‌ജിങ്ങ്‌)"
+        },
+        {
+          "year": "Charter",
+          "title": "പ്രധാന നിയമരേഖ",
+          "detail": "ഭരണഘടന (ജനകീയ റിപ്പബ്ലിക് ചൈന) (1982)"
+        },
+        {
+          "year": "2023",
+          "title": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "detail": "2023-03-05"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "18",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "title": "Indirect Tiered Congress",
+          "body": "Quanguo Renmin Daibiao Dahui (National People's Congress) (Unicameral, Indirect Tiered Congress) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു."
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Unicameral",
+          "body": "34 (23 Provinces, 5 Autonomous Regions, 4 Municipalities & 2 SARs)"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "ചൈന — സർക്കാർ / മന്ത്രാലയം",
+          "body": "ബെയ്‌ജിങ്ങ്‌ (2020-01-01)"
+        }
+      ]
+    },
+    "CY": {
+      "name": "സൈപ്രസ്",
+      "capital": "നിക്കോഷ്യ",
+      "emb_name": "സൈപ്രസ് — സർക്കാർ / മന്ത്രാലയം",
+      "emb_native": "Κεντρική Υπηρεσία Εκλογών",
+      "chamber_name": "Vouli Antiprosopon (House of Representatives)",
+      "legal_citation": "ഭരണഘടന (റിപ്പബ്ലിക് സൈപ്രസ്) (1960), അനുച്ഛേദം 62",
+      "legal_summary": "സൈപ്രസ് — സർക്കാർ / മന്ത്രാലയം, നിക്കോഷ്യ ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന സർക്കാർ / മന്ത്രാലയം ആണ്. നിയമപരമായ അടിസ്ഥാനം: ഭരണഘടന (റിപ്പബ്ലിക് സൈപ്രസ്) (1960), അനുച്ഛേദം 62.",
+      "elections_conducted": "Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "ഭരണഘടന (റിപ്പബ്ലിക് സൈപ്രസ്) (1960), അനുച്ഛേദം 62 · നിക്കോഷ്യ",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ സൈപ്രസ് ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "56 · West Asia",
+      "timeline": [
+        {
+          "year": "1960",
+          "title": "01 · ഭരണഘടനാ അടിസ്ഥാനം",
+          "detail": "സൈപ്രസ് — സർക്കാർ / മന്ത്രാലയം (നിക്കോഷ്യ)"
+        },
+        {
+          "year": "Charter",
+          "title": "പ്രധാന നിയമരേഖ",
+          "detail": "ഭരണഘടന (റിപ്പബ്ലിക് സൈപ്രസ്) (1960), അനുച്ഛേദം 62"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "18",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "title": "List Proportional Representation",
+          "body": "Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു."
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "സൈപ്രസ് — സർക്കാർ / മന്ത്രാലയം",
+          "body": "നിക്കോഷ്യ (2021-06-01)"
+        }
+      ]
+    },
+    "GE": {
+      "name": "ജോർജ്ജിയ",
+      "capital": "റ്റ്ബിലിസി",
+      "emb_name": "ജോർജ്ജിയ — സ്വതന്ത്ര കമ്മീഷൻ",
+      "emb_native": "საქართველოს ცენტრალური საარჩევნო კომისია",
+      "chamber_name": "Sakartvelos Parlamenti (Parliament)",
+      "legal_citation": "ഭരണഘടന (ജോർജ്ജിയ)",
+      "legal_summary": "ജോർജ്ജിയ — സ്വതന്ത്ര കമ്മീഷൻ, റ്റ്ബിലിസി ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന സ്വതന്ത്ര കമ്മീഷൻ ആണ്. നിയമപരമായ അടിസ്ഥാനം: ഭരണഘടന (ജോർജ്ജിയ).",
+      "elections_conducted": "Sakartvelos Parlamenti (Parliament) (Unicameral, List Proportional Representation) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "ഭരണഘടന (ജോർജ്ജിയ) · റ്റ്ബിലിസി",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ ജോർജ്ജിയ ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "150 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · ഭരണഘടനാ അടിസ്ഥാനം",
+          "detail": "ജോർജ്ജിയ — സ്വതന്ത്ര കമ്മീഷൻ (റ്റ്ബിലിസി)"
+        },
+        {
+          "year": "Charter",
+          "title": "പ്രധാന നിയമരേഖ",
+          "detail": "ഭരണഘടന (ജോർജ്ജിയ)"
+        },
+        {
+          "year": "2024",
+          "title": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "detail": "2024-10-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "18",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "title": "List Proportional Representation",
+          "body": "Sakartvelos Parlamenti (Parliament) (Unicameral, List Proportional Representation) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു."
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Unicameral",
+          "body": "12 (9 Regions, 2 Autonomous Republics & Tbilisi Capital)"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "ജോർജ്ജിയ — സ്വതന്ത്ര കമ്മീഷൻ",
+          "body": "റ്റ്ബിലിസി (2005-01-01)"
+        }
+      ]
+    },
+    "ID": {
+      "name": "ഇന്തോനേഷ്യ",
+      "capital": "ജക്കാർത്ത",
+      "emb_name": "ഇന്തോനേഷ്യ — സ്വതന്ത്ര കമ്മീഷൻ",
+      "emb_native": "Komisi Pemilihan Umum Republik Indonesia",
+      "chamber_name": "Dewan Perwakilan Rakyat (House of Representatives)",
+      "legal_citation": "1945 ഭരണഘടന (അനുച്ഛേദം 22E)",
+      "legal_summary": "ഇന്തോനേഷ്യ — സ്വതന്ത്ര കമ്മീഷൻ, ജക്കാർത്ത ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന സ്വതന്ത്ര കമ്മീഷൻ ആണ്. നിയമപരമായ അടിസ്ഥാനം: 1945 ഭരണഘടന (അനുച്ഛേദം 22E).",
+      "elections_conducted": "Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 17 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "1945 ഭരണഘടന (അനുച്ഛേദം 22E) · ജക്കാർത്ത",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ ഇന്തോനേഷ്യ ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "580 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · ഭരണഘടനാ അടിസ്ഥാനം",
+          "detail": "ഇന്തോനേഷ്യ — സ്വതന്ത്ര കമ്മീഷൻ (ജക്കാർത്ത)"
+        },
+        {
+          "year": "Charter",
+          "title": "പ്രധാന നിയമരേഖ",
+          "detail": "1945 ഭരണഘടന (അനുച്ഛേദം 22E)"
+        },
+        {
+          "year": "2024",
+          "title": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "detail": "2024-02-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "17",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 17 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "title": "List Proportional Representation",
+          "body": "Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു."
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Unicameral",
+          "body": "38 Provinces (including Special Regions)"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "ഇന്തോനേഷ്യ — സ്വതന്ത്ര കമ്മീഷൻ",
+          "body": "ജക്കാർത്ത (2024-02-01)"
+        }
+      ]
+    },
+    "IL": {
+      "name": "ഇസ്രയേൽ",
+      "capital": "ജെറുസലേം",
+      "emb_name": "ഇസ്രയേൽ — മിശ്ര മേൽനോട്ടം",
+      "emb_native": "ועדת הבחירות המרכזית",
+      "chamber_name": "കനെസറ്റ്",
+      "legal_citation": "അടിസ്ഥാന നിയമം: നെസെറ്റ് (1958)",
+      "legal_summary": "ഇസ്രയേൽ — മിശ്ര മേൽനോട്ടം, ജെറുസലേം ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന മിശ്ര മേൽനോട്ടം ആണ്. നിയമപരമായ അടിസ്ഥാനം: അടിസ്ഥാന നിയമം: നെസെറ്റ് (1958).",
+      "elections_conducted": "കനെസറ്റ് (Unicameral, List Proportional Representation) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "അടിസ്ഥാന നിയമം: നെസെറ്റ് (1958) · ജെറുസലേം",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ ഇസ്രയേൽ ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "120 · West Asia",
+      "timeline": [
+        {
+          "year": "1949",
+          "title": "01 · ഭരണഘടനാ അടിസ്ഥാനം",
+          "detail": "ഇസ്രയേൽ — മിശ്ര മേൽനോട്ടം (ജെറുസലേം)"
+        },
+        {
+          "year": "Charter",
+          "title": "പ്രധാന നിയമരേഖ",
+          "detail": "അടിസ്ഥാന നിയമം: നെസെറ്റ് (1958)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "18",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "title": "List Proportional Representation",
+          "body": "കനെസറ്റ് (Unicameral, List Proportional Representation) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു."
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "ഇസ്രയേൽ — മിശ്ര മേൽനോട്ടം",
+          "body": "ജെറുസലേം (2005-01-01)"
+        }
+      ]
+    },
+    "IN": {
+      "name": "ഇന്ത്യ",
+      "capital": "ന്യൂ ഡെൽഹി",
+      "emb_name": "ഇന്ത്യൻ തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ",
+      "emb_native": "भारत निर्वाचन आयोग",
+      "chamber_name": "ഇന്ത്യൻ പാർലമെന്റ്",
+      "legal_citation": "ഭരണഘടന (ഇന്ത്യ), അനുച്ഛേദം 324",
+      "legal_summary": "ഇന്ത്യൻ തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ, ന്യൂ ഡെൽഹി ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന സ്വതന്ത്ര കമ്മീഷൻ ആണ്. നിയമപരമായ അടിസ്ഥാനം: ഭരണഘടന (ഇന്ത്യ), അനുച്ഛേദം 324.",
+      "elections_conducted": "ഇന്ത്യൻ പാർലമെന്റ് (Bicameral, First-Past-the-Post (FPTP)) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "ഭരണഘടന (ഇന്ത്യ), അനുച്ഛേദം 324 · ന്യൂ ഡെൽഹി",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ ഇന്ത്യ ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "543 · South Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · ഭരണഘടനാ അടിസ്ഥാനം",
+          "detail": "ഭരണഘടന (ഇന്ത്യ), അനുച്ഛേദം 324 · 1950"
+        },
+        {
+          "year": "1951",
+          "title": "പ്രധാന നിയമരേഖ",
+          "detail": "ഇന്ത്യൻ തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ · 1951"
+        },
+        {
+          "year": "2013",
+          "title": "EVM + VVPAT",
+          "detail": "EVM + VVPAT · 2013"
+        },
+        {
+          "year": "2023",
+          "title": "നേതൃത്വവും നിയമനവും",
+          "detail": "ഇന്ത്യൻ തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ · 2023"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "18",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "ഇന്ത്യൻ പാർലമെന്റ് (Bicameral, First-Past-the-Post (FPTP)) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു."
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Bicameral",
+          "body": "36 (28 States & 8 Union Territories)"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "ഇന്ത്യൻ തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ",
+          "body": "ന്യൂ ഡെൽഹി (2022-08-01)"
+        }
+      ]
+    },
+    "IQ": {
+      "name": "ഇറാഖ്‌",
+      "capital": "ബാഗ്ദാദ്",
+      "emb_name": "ഇറാഖ്‌ — സ്വതന്ത്ര കമ്മീഷൻ",
+      "emb_native": "المفوضية العليا المستقلة للانتخابات",
+      "chamber_name": "Council of Representatives of Iraq",
+      "legal_citation": "2005 ഭരണഘടന (ഇറാഖ്‌), അനുച്ഛേദം 102",
+      "legal_summary": "ഇറാഖ്‌ — സ്വതന്ത്ര കമ്മീഷൻ, ബാഗ്ദാദ് ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന സ്വതന്ത്ര കമ്മീഷൻ ആണ്. നിയമപരമായ അടിസ്ഥാനം: 2005 ഭരണഘടന (ഇറാഖ്‌), അനുച്ഛേദം 102.",
+      "elections_conducted": "Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "2005 ഭരണഘടന (ഇറാഖ്‌), അനുച്ഛേദം 102 · ബാഗ്ദാദ്",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ ഇറാഖ്‌ ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "329 · West Asia",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · ഭരണഘടനാ അടിസ്ഥാനം",
+          "detail": "ഇറാഖ്‌ — സ്വതന്ത്ര കമ്മീഷൻ (ബാഗ്ദാദ്)"
+        },
+        {
+          "year": "Charter",
+          "title": "പ്രധാന നിയമരേഖ",
+          "detail": "2005 ഭരണഘടന (ഇറാഖ്‌), അനുച്ഛേദം 102"
+        },
+        {
+          "year": "2025",
+          "title": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "detail": "2025-11-11"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2022-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "18",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "title": "Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)",
+          "body": "Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു."
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Unicameral",
+          "body": "19 Governorates (including 4 in Kurdistan Region)"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "ഇറാഖ്‌ — സ്വതന്ത്ര കമ്മീഷൻ",
+          "body": "ബാഗ്ദാദ് (2022-01-01)"
+        }
+      ]
+    },
+    "IR": {
+      "name": "ഇറാൻ",
+      "capital": "ടെഹ്റാൻ",
+      "emb_name": "ഇറാൻ — മിശ്ര മേൽനോട്ടം",
+      "emb_native": "شورای نگهبان و ستاد انتخابات کشور",
+      "chamber_name": "ഇറാൻ പാർലമെന്റ്",
+      "legal_citation": "ഭരണഘടന (ഇസ്‌ലാമിക് റിപ്പബ്ലിക് ഇറാൻ), അനുച്ഛേദം 99",
+      "legal_summary": "ഇറാൻ — മിശ്ര മേൽനോട്ടം, ടെഹ്റാൻ ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന മിശ്ര മേൽനോട്ടം ആണ്. നിയമപരമായ അടിസ്ഥാനം: ഭരണഘടന (ഇസ്‌ലാമിക് റിപ്പബ്ലിക് ഇറാൻ), അനുച്ഛേദം 99.",
+      "elections_conducted": "ഇറാൻ പാർലമെന്റ് (Unicameral, Two-Round Majority) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "ഭരണഘടന (ഇസ്‌ലാമിക് റിപ്പബ്ലിക് ഇറാൻ), അനുച്ഛേദം 99 · ടെഹ്റാൻ",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ ഇറാൻ ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "290 · South Asia",
+      "timeline": [
+        {
+          "year": "1979",
+          "title": "01 · ഭരണഘടനാ അടിസ്ഥാനം",
+          "detail": "ഇറാൻ — മിശ്ര മേൽനോട്ടം (ടെഹ്റാൻ)"
+        },
+        {
+          "year": "Charter",
+          "title": "പ്രധാന നിയമരേഖ",
+          "detail": "ഭരണഘടന (ഇസ്‌ലാമിക് റിപ്പബ്ലിക് ഇറാൻ), അനുച്ഛേദം 99"
+        },
+        {
+          "year": "2024",
+          "title": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "detail": "2024-05-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2022-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "18",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "title": "Two-Round Majority",
+          "body": "ഇറാൻ പാർലമെന്റ് (Unicameral, Two-Round Majority) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു."
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Unicameral",
+          "body": "31 Provinces"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "ഇറാൻ — മിശ്ര മേൽനോട്ടം",
+          "body": "ടെഹ്റാൻ (2022-05-01)"
+        }
+      ]
+    },
+    "JO": {
+      "name": "ജോർദാൻ",
+      "capital": "അമ്മാൻ",
+      "emb_name": "ജോർദാൻ — സ്വതന്ത്ര കമ്മീഷൻ",
+      "emb_native": "الهيئة المستقلة للانتخاب",
+      "chamber_name": "Majlis Al-Nuwaab (House of Representatives)",
+      "legal_citation": "ഭരണഘടന (ജോർദാൻ) (2011 ഭേദഗതികൾ), അനുച്ഛേദം 67",
+      "legal_summary": "ജോർദാൻ — സ്വതന്ത്ര കമ്മീഷൻ, അമ്മാൻ ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന സ്വതന്ത്ര കമ്മീഷൻ ആണ്. നിയമപരമായ അടിസ്ഥാനം: ഭരണഘടന (ജോർദാൻ) (2011 ഭേദഗതികൾ), അനുച്ഛേദം 67.",
+      "elections_conducted": "Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "ഭരണഘടന (ജോർദാൻ) (2011 ഭേദഗതികൾ), അനുച്ഛേദം 67 · അമ്മാൻ",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ ജോർദാൻ ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "138 · West Asia",
+      "timeline": [
+        {
+          "year": "2012",
+          "title": "01 · ഭരണഘടനാ അടിസ്ഥാനം",
+          "detail": "ജോർദാൻ — സ്വതന്ത്ര കമ്മീഷൻ (അമ്മാൻ)"
+        },
+        {
+          "year": "Charter",
+          "title": "പ്രധാന നിയമരേഖ",
+          "detail": "ഭരണഘടന (ജോർദാൻ) (2011 ഭേദഗതികൾ), അനുച്ഛേദം 67"
+        },
+        {
+          "year": "2024",
+          "title": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "detail": "2024-09-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2024-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "18",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു."
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Bicameral",
+          "body": "12 Governorates"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "ജോർദാൻ — സ്വതന്ത്ര കമ്മീഷൻ",
+          "body": "അമ്മാൻ (2024-10-01)"
+        }
+      ]
+    },
+    "JP": {
+      "name": "ജപ്പാൻ",
+      "capital": "ടോക്കിയോ",
+      "emb_name": "ജപ്പാൻ — സർക്കാർ / മന്ത്രാലയം",
+      "emb_native": "中央選挙管理会",
+      "chamber_name": "Shugiin (House of Representatives)",
+      "legal_citation": "ഭരണഘടന (ജപ്പാൻ) (1947), അനുച്ഛേദങ്ങൾ 43–47",
+      "legal_summary": "ജപ്പാൻ — സർക്കാർ / മന്ത്രാലയം, ടോക്കിയോ ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന സർക്കാർ / മന്ത്രാലയം ആണ്. നിയമപരമായ അടിസ്ഥാനം: ഭരണഘടന (ജപ്പാൻ) (1947), അനുച്ഛേദങ്ങൾ 43–47.",
+      "elections_conducted": "Shugiin (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "ഭരണഘടന (ജപ്പാൻ) (1947), അനുച്ഛേദങ്ങൾ 43–47 · ടോക്കിയോ",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ ജപ്പാൻ ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "465 · East Asia",
+      "timeline": [
+        {
+          "year": "1952",
+          "title": "01 · ഭരണഘടനാ അടിസ്ഥാനം",
+          "detail": "ജപ്പാൻ — സർക്കാർ / മന്ത്രാലയം (ടോക്കിയോ)"
+        },
+        {
+          "year": "Charter",
+          "title": "പ്രധാന നിയമരേഖ",
+          "detail": "ഭരണഘടന (ജപ്പാൻ) (1947), അനുച്ഛേദങ്ങൾ 43–47"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "18",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Shugiin (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു."
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Bicameral",
+          "body": "47 Prefectures"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "ജപ്പാൻ — സർക്കാർ / മന്ത്രാലയം",
+          "body": "ടോക്കിയോ (2022-07-01)"
+        }
+      ]
+    },
+    "KG": {
+      "name": "കിർഗ്ഗിസ്ഥാൻ",
+      "capital": "ബിഷ്കെക്ക്",
+      "emb_name": "കിർഗ്ഗിസ്ഥാൻ — സ്വതന്ത്ര കമ്മീഷൻ",
+      "emb_native": "Кыргыз Республикасынын Борбордук шайлоо комиссиясы",
+      "chamber_name": "Jogorku Kenesh (Supreme Council)",
+      "legal_citation": "ഭരണഘടന (കിർഗ്ഗിസ്ഥാൻ) (2021), അനുച്ഛേദങ്ങൾ 2 & 107",
+      "legal_summary": "കിർഗ്ഗിസ്ഥാൻ — സ്വതന്ത്ര കമ്മീഷൻ, ബിഷ്കെക്ക് ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന സ്വതന്ത്ര കമ്മീഷൻ ആണ്. നിയമപരമായ അടിസ്ഥാനം: ഭരണഘടന (കിർഗ്ഗിസ്ഥാൻ) (2021), അനുച്ഛേദങ്ങൾ 2 & 107.",
+      "elections_conducted": "Jogorku Kenesh (Supreme Council) (Unicameral, Single Non-Transferable Vote (SNTV)) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "ഭരണഘടന (കിർഗ്ഗിസ്ഥാൻ) (2021), അനുച്ഛേദങ്ങൾ 2 & 107 · ബിഷ്കെക്ക്",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ കിർഗ്ഗിസ്ഥാൻ ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "90 · Central Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · ഭരണഘടനാ അടിസ്ഥാനം",
+          "detail": "കിർഗ്ഗിസ്ഥാൻ — സ്വതന്ത്ര കമ്മീഷൻ (ബിഷ്കെക്ക്)"
+        },
+        {
+          "year": "Charter",
+          "title": "പ്രധാന നിയമരേഖ",
+          "detail": "ഭരണഘടന (കിർഗ്ഗിസ്ഥാൻ) (2021), അനുച്ഛേദങ്ങൾ 2 & 107"
+        },
+        {
+          "year": "2025",
+          "title": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "detail": "2025-11-30"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2021-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "18",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Jogorku Kenesh (Supreme Council) (Unicameral, Single Non-Transferable Vote (SNTV)) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു."
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Unicameral",
+          "body": "9 (7 Regions & 2 Cities: Bishkek, Osh)"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "കിർഗ്ഗിസ്ഥാൻ — സ്വതന്ത്ര കമ്മീഷൻ",
+          "body": "ബിഷ്കെക്ക് (2021-11-01)"
+        }
+      ]
+    },
+    "KH": {
+      "name": "കംബോഡിയ",
+      "capital": "നോം പെൻ",
+      "emb_name": "കംബോഡിയ — സ്വതന്ത്ര കമ്മീഷൻ",
+      "emb_native": "គណៈកម្មាធិការជាតិរៀបចំការបោះឆ្នោត",
+      "chamber_name": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly)",
+      "legal_citation": "ഭരണഘടന (കംബോഡിയ) (അനുച്ഛേദം 150 പുതിയ)",
+      "legal_summary": "കംബോഡിയ — സ്വതന്ത്ര കമ്മീഷൻ, നോം പെൻ ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന സ്വതന്ത്ര കമ്മീഷൻ ആണ്. നിയമപരമായ അടിസ്ഥാനം: ഭരണഘടന (കംബോഡിയ) (അനുച്ഛേദം 150 പുതിയ).",
+      "elections_conducted": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "ഭരണഘടന (കംബോഡിയ) (അനുച്ഛേദം 150 പുതിയ) · നോം പെൻ",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ കംബോഡിയ ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "125 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1997",
+          "title": "01 · ഭരണഘടനാ അടിസ്ഥാനം",
+          "detail": "കംബോഡിയ — സ്വതന്ത്ര കമ്മീഷൻ (നോം പെൻ)"
+        },
+        {
+          "year": "Charter",
+          "title": "പ്രധാന നിയമരേഖ",
+          "detail": "ഭരണഘടന (കംബോഡിയ) (അനുച്ഛേദം 150 പുതിയ)"
+        },
+        {
+          "year": "2023",
+          "title": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "detail": "2023-07-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2019-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "18",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "title": "List Proportional Representation",
+          "body": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു."
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Bicameral",
+          "body": "25 (24 Provinces & Phnom Penh Municipality)"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "കംബോഡിയ — സ്വതന്ത്ര കമ്മീഷൻ",
+          "body": "നോം പെൻ (2019-12-01)"
+        }
+      ]
+    },
+    "KP": {
+      "name": "ഉത്തര കൊറിയ",
+      "capital": "പ്യോംങ്യാംഗ്",
+      "emb_name": "ഉത്തര കൊറിയ — സർക്കാർ / മന്ത്രാലയം",
+      "emb_native": "조선민주주의인민공화국 중앙선거지도위원회",
+      "chamber_name": "Choe Go In Min Hoe Ui (Supreme People's Assembly)",
+      "legal_citation": "സോഷ്യലിസ്റ്റ് ഭരണഘടന (ഉത്തര കൊറിയ)",
+      "legal_summary": "ഉത്തര കൊറിയ — സർക്കാർ / മന്ത്രാലയം, പ്യോംങ്യാംഗ് ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന സർക്കാർ / മന്ത്രാലയം ആണ്. നിയമപരമായ അടിസ്ഥാനം: സോഷ്യലിസ്റ്റ് ഭരണഘടന (ഉത്തര കൊറിയ).",
+      "elections_conducted": "Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided)) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 17 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "സോഷ്യലിസ്റ്റ് ഭരണഘടന (ഉത്തര കൊറിയ) · പ്യോംങ്യാംഗ്",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ ഉത്തര കൊറിയ ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "687 · East Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "പ്രധാന നിയമരേഖ",
+          "detail": "സോഷ്യലിസ്റ്റ് ഭരണഘടന (ഉത്തര കൊറിയ)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "17",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 17 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "title": "Single-Candidate Constituency (State-Guided)",
+          "body": "Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided)) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു."
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Unicameral",
+          "body": "9 Provinces & 4 Special Cities"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "ഉത്തര കൊറിയ — സർക്കാർ / മന്ത്രാലയം",
+          "body": "പ്യോംങ്യാംഗ് (2005-01-01)"
+        }
+      ]
+    },
+    "KR": {
+      "name": "ദക്ഷിണ കൊറിയ",
+      "capital": "സോൾ",
+      "emb_name": "ദക്ഷിണ കൊറിയ — സ്വതന്ത്ര കമ്മീഷൻ",
+      "emb_native": "중앙선거관리위원회",
+      "chamber_name": "Kuk Hoe (National Assembly)",
+      "legal_citation": "ഭരണഘടന റിപ്പബ്ലിക് Korea, അനുച്ഛേദങ്ങൾ 114–116",
+      "legal_summary": "ദക്ഷിണ കൊറിയ — സ്വതന്ത്ര കമ്മീഷൻ, സോൾ ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന സ്വതന്ത്ര കമ്മീഷൻ ആണ്. നിയമപരമായ അടിസ്ഥാനം: ഭരണഘടന റിപ്പബ്ലിക് Korea, അനുച്ഛേദങ്ങൾ 114–116.",
+      "elections_conducted": "Kuk Hoe (National Assembly) (Unicameral, Semi-Mixed-Member Proportional) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "ഭരണഘടന റിപ്പബ്ലിക് Korea, അനുച്ഛേദങ്ങൾ 114–116 · സോൾ",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ ദക്ഷിണ കൊറിയ ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "300 · East Asia",
+      "timeline": [
+        {
+          "year": "1963",
+          "title": "01 · ഭരണഘടനാ അടിസ്ഥാനം",
+          "detail": "ദക്ഷിണ കൊറിയ — സ്വതന്ത്ര കമ്മീഷൻ (സോൾ)"
+        },
+        {
+          "year": "Charter",
+          "title": "പ്രധാന നിയമരേഖ",
+          "detail": "ഭരണഘടന റിപ്പബ്ലിക് Korea, അനുച്ഛേദങ്ങൾ 114–116"
+        },
+        {
+          "year": "2024",
+          "title": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "detail": "2024-04-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "18",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "title": "Semi-Mixed-Member Proportional",
+          "body": "Kuk Hoe (National Assembly) (Unicameral, Semi-Mixed-Member Proportional) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു."
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Unicameral",
+          "body": "17 (9 Provinces, 6 Metropolitan Cities, 1 Special City & 1 Self-Governing City)"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "ദക്ഷിണ കൊറിയ — സ്വതന്ത്ര കമ്മീഷൻ",
+          "body": "സോൾ (2005-01-01)"
+        }
+      ]
+    },
+    "KW": {
+      "name": "കുവൈറ്റ്‌",
+      "capital": "കുവൈറ്റ് സിറ്റി",
+      "emb_name": "കുവൈറ്റ്‌ — സർക്കാർ / മന്ത്രാലയം",
+      "emb_native": "إدارة شؤون الانتخابات",
+      "chamber_name": "Majles Al-Ommah (National Assembly)",
+      "legal_citation": "1962 ഭരണഘടന (കുവൈറ്റ്‌) (താൽക്കാലികമായി നിർത്തി (2024))",
+      "legal_summary": "കുവൈറ്റ്‌ — സർക്കാർ / മന്ത്രാലയം, കുവൈറ്റ് സിറ്റി ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന സർക്കാർ / മന്ത്രാലയം ആണ്. നിയമപരമായ അടിസ്ഥാനം: 1962 ഭരണഘടന (കുവൈറ്റ്‌) (താൽക്കാലികമായി നിർത്തി (2024)).",
+      "elections_conducted": "Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV)) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 21 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "1962 ഭരണഘടന (കുവൈറ്റ്‌) (താൽക്കാലികമായി നിർത്തി (2024)) · കുവൈറ്റ് സിറ്റി",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ കുവൈറ്റ്‌ ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "65 · West Asia",
+      "timeline": [
+        {
+          "year": "1962",
+          "title": "01 · ഭരണഘടനാ അടിസ്ഥാനം",
+          "detail": "കുവൈറ്റ്‌ — സർക്കാർ / മന്ത്രാലയം (കുവൈറ്റ് സിറ്റി)"
+        },
+        {
+          "year": "Charter",
+          "title": "പ്രധാന നിയമരേഖ",
+          "detail": "1962 ഭരണഘടന (കുവൈറ്റ്‌) (താൽക്കാലികമായി നിർത്തി (2024))"
+        },
+        {
+          "year": "2024",
+          "title": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "detail": "2024-04-04"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "21",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 21 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV)) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു."
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Unicameral",
+          "body": "6 Governorates"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "കുവൈറ്റ്‌ — സർക്കാർ / മന്ത്രാലയം",
+          "body": "കുവൈറ്റ് സിറ്റി (2024-02-01)"
+        }
+      ]
+    },
+    "KZ": {
+      "name": "ഖസാഖ്‌സ്ഥാൻ",
+      "capital": "അസ്താന",
+      "emb_name": "ഖസാഖ്‌സ്ഥാൻ — സ്വതന്ത്ര കമ്മീഷൻ",
+      "emb_native": "Қазақстан Республикасы Орталық сайлау комиссиясы",
+      "chamber_name": "Kurultai",
+      "legal_citation": "2026 പരിഷ്കരിച്ച ഭരണഘടന (ഖസാഖ്‌സ്ഥാൻ)",
+      "legal_summary": "ഖസാഖ്‌സ്ഥാൻ — സ്വതന്ത്ര കമ്മീഷൻ, അസ്താന ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന സ്വതന്ത്ര കമ്മീഷൻ ആണ്. നിയമപരമായ അടിസ്ഥാനം: 2026 പരിഷ്കരിച്ച ഭരണഘടന (ഖസാഖ്‌സ്ഥാൻ).",
+      "elections_conducted": "Kurultai (Unicameral, List Proportional Representation) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "2026 പരിഷ്കരിച്ച ഭരണഘടന (ഖസാഖ്‌സ്ഥാൻ) · അസ്താന",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ ഖസാഖ്‌സ്ഥാൻ ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "145 · Central Asia",
+      "timeline": [
+        {
+          "year": "1993",
+          "title": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "1995",
+          "title": "01 · ഭരണഘടനാ അടിസ്ഥാനം",
+          "detail": "ഖസാഖ്‌സ്ഥാൻ — സ്വതന്ത്ര കമ്മീഷൻ (അസ്താന)"
+        },
+        {
+          "year": "2023",
+          "title": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2026-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "18",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "title": "List Proportional Representation",
+          "body": "Kurultai (Unicameral, List Proportional Representation) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു."
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Unicameral",
+          "body": "20 (17 Regions & 3 Cities: Astana, Almaty, Shymkent)"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "ഖസാഖ്‌സ്ഥാൻ — സ്വതന്ത്ര കമ്മീഷൻ",
+          "body": "അസ്താന (2026-07-01)"
+        }
+      ]
+    },
+    "LA": {
+      "name": "ലാവോസ്",
+      "capital": "വിയന്റിയൻ",
+      "emb_name": "ലാവോസ് — സർക്കാർ / മന്ത്രാലയം",
+      "emb_native": "ຄະນະກຳມະການເລືອກຕັ້ງລະດັບຊາດ",
+      "chamber_name": "Sapha Heng Xat (National Assembly)",
+      "legal_citation": "ഭരണഘടന (ലാവോസ്)",
+      "legal_summary": "ലാവോസ് — സർക്കാർ / മന്ത്രാലയം, വിയന്റിയൻ ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന സർക്കാർ / മന്ത്രാലയം ആണ്. നിയമപരമായ അടിസ്ഥാനം: ഭരണഘടന (ലാവോസ്).",
+      "elections_conducted": "Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "ഭരണഘടന (ലാവോസ്) · വിയന്റിയൻ",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ ലാവോസ് ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "175 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "പ്രധാന നിയമരേഖ",
+          "detail": "ഭരണഘടന (ലാവോസ്)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "18",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു."
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Unicameral",
+          "body": "18 (17 Provinces & Vientiane Prefecture)"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "ലാവോസ് — സർക്കാർ / മന്ത്രാലയം",
+          "body": "വിയന്റിയൻ (2026-02-22)"
+        }
+      ]
+    },
+    "LB": {
+      "name": "ലെബനാൻ",
+      "capital": "ബെയ്റൂത്ത്",
+      "emb_name": "ലെബനാൻ — മിശ്ര മേൽനോട്ടം",
+      "emb_native": "هيئة الإشراف على الانتخابات",
+      "chamber_name": "Majlis Al-Nuwwab (National Assembly)",
+      "legal_citation": "ഭരണഘടന (ലെബനാൻ)",
+      "legal_summary": "ലെബനാൻ — മിശ്ര മേൽനോട്ടം, ബെയ്റൂത്ത് ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന മിശ്ര മേൽനോട്ടം ആണ്. നിയമപരമായ അടിസ്ഥാനം: ഭരണഘടന (ലെബനാൻ).",
+      "elections_conducted": "Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 21 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "ഭരണഘടന (ലെബനാൻ) · ബെയ്റൂത്ത്",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ ലെബനാൻ ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "128 · West Asia",
+      "timeline": [
+        {
+          "year": "2017",
+          "title": "01 · ഭരണഘടനാ അടിസ്ഥാനം",
+          "detail": "ലെബനാൻ — മിശ്ര മേൽനോട്ടം (ബെയ്റൂത്ത്)"
+        },
+        {
+          "year": "Charter",
+          "title": "പ്രധാന നിയമരേഖ",
+          "detail": "ഭരണഘടന (ലെബനാൻ)"
+        },
+        {
+          "year": "2022",
+          "title": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "detail": "2022-05-15"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "21",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 21 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "title": "List Proportional Representation",
+          "body": "Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു."
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Unicameral",
+          "body": "9 Governorates"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "ലെബനാൻ — മിശ്ര മേൽനോട്ടം",
+          "body": "ബെയ്റൂത്ത് (2020-01-01)"
+        }
+      ]
+    },
+    "LK": {
+      "name": "ശ്രീലങ്ക",
+      "capital": "കൊളംബോ",
+      "emb_name": "ശ്രീലങ്ക — സ്വതന്ത്ര കമ്മീഷൻ",
+      "emb_native": "මැතිවරණ කොමිෂන් සභාව",
+      "chamber_name": "Parliament",
+      "legal_citation": "ഭരണഘടന (ശ്രീലങ്ക), അധ്യായം XIV A (19th & 21st ഭേദഗതികൾ)",
+      "legal_summary": "ശ്രീലങ്ക — സ്വതന്ത്ര കമ്മീഷൻ, കൊളംബോ ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന സ്വതന്ത്ര കമ്മീഷൻ ആണ്. നിയമപരമായ അടിസ്ഥാനം: ഭരണഘടന (ശ്രീലങ്ക), അധ്യായം XIV A (19th & 21st ഭേദഗതികൾ).",
+      "elections_conducted": "Parliament (Unicameral, List Proportional Representation) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "ഭരണഘടന (ശ്രീലങ്ക), അധ്യായം XIV A (19th & 21st ഭേദഗതികൾ) · കൊളംബോ",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ ശ്രീലങ്ക ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "225 · South Asia",
+      "timeline": [
+        {
+          "year": "2015",
+          "title": "01 · ഭരണഘടനാ അടിസ്ഥാനം",
+          "detail": "ശ്രീലങ്ക — സ്വതന്ത്ര കമ്മീഷൻ (കൊളംബോ)"
+        },
+        {
+          "year": "Charter",
+          "title": "പ്രധാന നിയമരേഖ",
+          "detail": "ഭരണഘടന (ശ്രീലങ്ക), അധ്യായം XIV A (19th & 21st ഭേദഗതികൾ)"
+        },
+        {
+          "year": "2024",
+          "title": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "detail": "2024-11-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "18",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "title": "List Proportional Representation",
+          "body": "Parliament (Unicameral, List Proportional Representation) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു."
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Unicameral",
+          "body": "9 Provinces (25 Districts)"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "ശ്രീലങ്ക — സ്വതന്ത്ര കമ്മീഷൻ",
+          "body": "കൊളംബോ (2005-01-01)"
+        }
+      ]
+    },
+    "MM": {
+      "name": "മ്യാന്മാർ",
+      "capital": "നേപ്യിഡോ",
+      "emb_name": "മ്യാന്മാർ — സർക്കാർ / മന്ത്രാലയം",
+      "emb_native": "ပြည်ထောင်စု ရွေးကောက်ပွဲ ကော်မရှင်",
+      "chamber_name": "Pyithu Hluttaw (House of Representatives)",
+      "legal_citation": "2008 ഭരണഘടന (അനുച്ഛേദങ്ങൾ 398–403)",
+      "legal_summary": "മ്യാന്മാർ — സർക്കാർ / മന്ത്രാലയം, നേപ്യിഡോ ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന സർക്കാർ / മന്ത്രാലയം ആണ്. നിയമപരമായ അടിസ്ഥാനം: 2008 ഭരണഘടന (അനുച്ഛേദങ്ങൾ 398–403).",
+      "elections_conducted": "Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "2008 ഭരണഘടന (അനുച്ഛേദങ്ങൾ 398–403) · നേപ്യിഡോ",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ മ്യാന്മാർ ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "440 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2010",
+          "title": "01 · ഭരണഘടനാ അടിസ്ഥാനം",
+          "detail": "മ്യാന്മാർ — സർക്കാർ / മന്ത്രാലയം (നേപ്യിഡോ)"
+        },
+        {
+          "year": "Charter",
+          "title": "പ്രധാന നിയമരേഖ",
+          "detail": "2008 ഭരണഘടന (അനുച്ഛേദങ്ങൾ 398–403)"
+        },
+        {
+          "year": "2020",
+          "title": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "detail": "2020-11-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2022-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "18",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു."
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Bicameral",
+          "body": "15 (7 Regions, 7 States & Naypyidaw Union Territory)"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "മ്യാന്മാർ — സർക്കാർ / മന്ത്രാലയം",
+          "body": "നേപ്യിഡോ (2022-03-01)"
+        }
+      ]
+    },
+    "MN": {
+      "name": "മംഗോളിയ",
+      "capital": "ഉലാൻബാതാർ",
+      "emb_name": "മംഗോളിയ — സ്വതന്ത്ര കമ്മീഷൻ",
+      "emb_native": "Монгол Улсын Сонгуулийн Ерөнхий Хороо",
+      "chamber_name": "Ulsiin Ih Hural (State Great Hural)",
+      "legal_citation": "ഭരണഘടന (മംഗോളിയ) (1992)",
+      "legal_summary": "മംഗോളിയ — സ്വതന്ത്ര കമ്മീഷൻ, ഉലാൻബാതാർ ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന സ്വതന്ത്ര കമ്മീഷൻ ആണ്. നിയമപരമായ അടിസ്ഥാനം: ഭരണഘടന (മംഗോളിയ) (1992).",
+      "elections_conducted": "Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "ഭരണഘടന (മംഗോളിയ) (1992) · ഉലാൻബാതാർ",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ മംഗോളിയ ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "126 · East Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · ഭരണഘടനാ അടിസ്ഥാനം",
+          "detail": "മംഗോളിയ — സ്വതന്ത്ര കമ്മീഷൻ (ഉലാൻബാതാർ)"
+        },
+        {
+          "year": "Charter",
+          "title": "പ്രധാന നിയമരേഖ",
+          "detail": "ഭരണഘടന (മംഗോളിയ) (1992)"
+        },
+        {
+          "year": "2024",
+          "title": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "detail": "2024-06-28"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2024-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "18",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു."
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Unicameral",
+          "body": "22 (21 Aimags & Ulaanbaatar Capital City)"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "മംഗോളിയ — സ്വതന്ത്ര കമ്മീഷൻ",
+          "body": "ഉലാൻബാതാർ (2024-06-01)"
+        }
+      ]
+    },
+    "MV": {
+      "name": "മാലിദ്വീപ്",
+      "capital": "മാലി",
+      "emb_name": "മാലിദ്വീപ് — സ്വതന്ത്ര കമ്മീഷൻ",
+      "emb_native": "އިލެކްޝަންސް ކޮމިޝަން",
+      "chamber_name": "Majlis (People's Majlis)",
+      "legal_citation": "ഭരണഘടന (റിപ്പബ്ലിക് മാലിദ്വീപ്) (2008), അനുച്ഛേദങ്ങൾ 167–178",
+      "legal_summary": "മാലിദ്വീപ് — സ്വതന്ത്ര കമ്മീഷൻ, മാലി ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന സ്വതന്ത്ര കമ്മീഷൻ ആണ്. നിയമപരമായ അടിസ്ഥാനം: ഭരണഘടന (റിപ്പബ്ലിക് മാലിദ്വീപ്) (2008), അനുച്ഛേദങ്ങൾ 167–178.",
+      "elections_conducted": "Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "ഭരണഘടന (റിപ്പബ്ലിക് മാലിദ്വീപ്) (2008), അനുച്ഛേദങ്ങൾ 167–178 · മാലി",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ മാലിദ്വീപ് ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "93 · South Asia",
+      "timeline": [
+        {
+          "year": "2008",
+          "title": "01 · ഭരണഘടനാ അടിസ്ഥാനം",
+          "detail": "മാലിദ്വീപ് — സ്വതന്ത്ര കമ്മീഷൻ (മാലി)"
+        },
+        {
+          "year": "Charter",
+          "title": "പ്രധാന നിയമരേഖ",
+          "detail": "ഭരണഘടന (റിപ്പബ്ലിക് മാലിദ്വീപ്) (2008), അനുച്ഛേദങ്ങൾ 167–178"
+        },
+        {
+          "year": "2024",
+          "title": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "detail": "2024-04-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "18",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു."
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Unicameral",
+          "body": "20 Atolls & 5 Cities"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "മാലിദ്വീപ് — സ്വതന്ത്ര കമ്മീഷൻ",
+          "body": "മാലി (2024-04-01)"
+        }
+      ]
+    },
+    "MY": {
+      "name": "മലേഷ്യ",
+      "capital": "കോലാലമ്പൂർ",
+      "emb_name": "മലേഷ്യ — സ്വതന്ത്ര കമ്മീഷൻ",
+      "emb_native": "Suruhanjaya Pilihan Raya Malaysia",
+      "chamber_name": "Dewan Rakyat (House of Representatives)",
+      "legal_citation": "ഫെഡറൽ ഭരണഘടന (മലേഷ്യ), അനുച്ഛേദങ്ങൾ 113–120",
+      "legal_summary": "മലേഷ്യ — സ്വതന്ത്ര കമ്മീഷൻ, കോലാലമ്പൂർ ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന സ്വതന്ത്ര കമ്മീഷൻ ആണ്. നിയമപരമായ അടിസ്ഥാനം: ഫെഡറൽ ഭരണഘടന (മലേഷ്യ), അനുച്ഛേദങ്ങൾ 113–120.",
+      "elections_conducted": "Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "ഫെഡറൽ ഭരണഘടന (മലേഷ്യ), അനുച്ഛേദങ്ങൾ 113–120 · കോലാലമ്പൂർ",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ മലേഷ്യ ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "223 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1957",
+          "title": "01 · ഭരണഘടനാ അടിസ്ഥാനം",
+          "detail": "മലേഷ്യ — സ്വതന്ത്ര കമ്മീഷൻ (കോലാലമ്പൂർ)"
+        },
+        {
+          "year": "Charter",
+          "title": "പ്രധാന നിയമരേഖ",
+          "detail": "ഫെഡറൽ ഭരണഘടന (മലേഷ്യ), അനുച്ഛേദങ്ങൾ 113–120"
+        },
+        {
+          "year": "2022",
+          "title": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2022-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "18",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു."
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Bicameral",
+          "body": "16 (13 States & 3 Federal Territories)"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "മലേഷ്യ — സ്വതന്ത്ര കമ്മീഷൻ",
+          "body": "കോലാലമ്പൂർ (2022-12-01)"
+        }
+      ]
+    },
+    "NP": {
+      "name": "നേപ്പാൾ",
+      "capital": "കാഠ്മണ്ഡു",
+      "emb_name": "നേപ്പാൾ — സ്വതന്ത്ര കമ്മീഷൻ",
+      "emb_native": "निर्वाचन आयोग, नेपाल",
+      "chamber_name": "Pratinidhi Sabha (House of Representatives)",
+      "legal_citation": "ഭരണഘടന (നേപ്പാൾ) (2015), ഭാഗം 24 (അനുച്ഛേദങ്ങൾ 245–247)",
+      "legal_summary": "നേപ്പാൾ — സ്വതന്ത്ര കമ്മീഷൻ, കാഠ്മണ്ഡു ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന സ്വതന്ത്ര കമ്മീഷൻ ആണ്. നിയമപരമായ അടിസ്ഥാനം: ഭരണഘടന (നേപ്പാൾ) (2015), ഭാഗം 24 (അനുച്ഛേദങ്ങൾ 245–247).",
+      "elections_conducted": "Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "ഭരണഘടന (നേപ്പാൾ) (2015), ഭാഗം 24 (അനുച്ഛേദങ്ങൾ 245–247) · കാഠ്മണ്ഡു",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ നേപ്പാൾ ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "275 · South Asia",
+      "timeline": [
+        {
+          "year": "1951",
+          "title": "01 · ഭരണഘടനാ അടിസ്ഥാനം",
+          "detail": "നേപ്പാൾ — സ്വതന്ത്ര കമ്മീഷൻ (കാഠ്മണ്ഡു)"
+        },
+        {
+          "year": "Charter",
+          "title": "പ്രധാന നിയമരേഖ",
+          "detail": "ഭരണഘടന (നേപ്പാൾ) (2015), ഭാഗം 24 (അനുച്ഛേദങ്ങൾ 245–247)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "18",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു."
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Bicameral",
+          "body": "7 Provinces (77 Districts)"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "നേപ്പാൾ — സ്വതന്ത്ര കമ്മീഷൻ",
+          "body": "കാഠ്മണ്ഡു (2026-01-25)"
+        }
+      ]
+    },
+    "OM": {
+      "name": "ഒമാൻ",
+      "capital": "മസ്കറ്റ്",
+      "emb_name": "ഒമാൻ — സർക്കാർ / മന്ത്രാലയം",
+      "emb_native": "اللجنة الرئيسية للانتخابات",
+      "chamber_name": "Majles A'Shura (Shura Council)",
+      "legal_citation": "അടിസ്ഥാന ചട്ടം (സംസ്ഥാനം) (2021 രാജകീയ ഉത്തരവ്)",
+      "legal_summary": "ഒമാൻ — സർക്കാർ / മന്ത്രാലയം, മസ്കറ്റ് ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന സർക്കാർ / മന്ത്രാലയം ആണ്. നിയമപരമായ അടിസ്ഥാനം: അടിസ്ഥാന ചട്ടം (സംസ്ഥാനം) (2021 രാജകീയ ഉത്തരവ്).",
+      "elections_conducted": "Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 21 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "അടിസ്ഥാന ചട്ടം (സംസ്ഥാനം) (2021 രാജകീയ ഉത്തരവ്) · മസ്കറ്റ്",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ ഒമാൻ ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "90 · West Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · ഭരണഘടനാ അടിസ്ഥാനം",
+          "detail": "ഒമാൻ — സർക്കാർ / മന്ത്രാലയം (മസ്കറ്റ്)"
+        },
+        {
+          "year": "Charter",
+          "title": "പ്രധാന നിയമരേഖ",
+          "detail": "അടിസ്ഥാന ചട്ടം (സംസ്ഥാനം) (2021 രാജകീയ ഉത്തരവ്)"
+        },
+        {
+          "year": "2023",
+          "title": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "detail": "2023-10-29"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2023-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "21",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 21 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു."
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Bicameral",
+          "body": "11 Governorates"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "ഒമാൻ — സർക്കാർ / മന്ത്രാലയം",
+          "body": "മസ്കറ്റ് (2023-11-01)"
+        }
+      ]
+    },
+    "PH": {
+      "name": "ഫിലിപ്പീൻസ്",
+      "capital": "മനില",
+      "emb_name": "ഫിലിപ്പീൻസ് — സ്വതന്ത്ര കമ്മീഷൻ",
+      "emb_native": "Komisyon sa Halalan",
+      "chamber_name": "Kapulungan Ng Mga Kinatawan (House of Representatives)",
+      "legal_citation": "1987 ഭരണഘടന ഫിലിപ്പീൻസ്, അനുച്ഛേദം IX-C",
+      "legal_summary": "ഫിലിപ്പീൻസ് — സ്വതന്ത്ര കമ്മീഷൻ, മനില ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന സ്വതന്ത്ര കമ്മീഷൻ ആണ്. നിയമപരമായ അടിസ്ഥാനം: 1987 ഭരണഘടന ഫിലിപ്പീൻസ്, അനുച്ഛേദം IX-C.",
+      "elections_conducted": "Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "1987 ഭരണഘടന ഫിലിപ്പീൻസ്, അനുച്ഛേദം IX-C · മനില",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ ഫിലിപ്പീൻസ് ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "317 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1940",
+          "title": "01 · ഭരണഘടനാ അടിസ്ഥാനം",
+          "detail": "ഫിലിപ്പീൻസ് — സ്വതന്ത്ര കമ്മീഷൻ (മനില)"
+        },
+        {
+          "year": "Charter",
+          "title": "പ്രധാന നിയമരേഖ",
+          "detail": "1987 ഭരണഘടന ഫിലിപ്പീൻസ്, അനുച്ഛേദം IX-C"
+        },
+        {
+          "year": "2025",
+          "title": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "detail": "2025-05-12"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2025-05-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "18",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു."
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Bicameral",
+          "body": "18 Regions (82 Provinces)"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "ഫിലിപ്പീൻസ് — സ്വതന്ത്ര കമ്മീഷൻ",
+          "body": "മനില (2025-05-12)"
+        }
+      ]
+    },
+    "PK": {
+      "name": "പാകിസ്താൻ",
+      "capital": "ഇസ്ലാമബാദ്",
+      "emb_name": "പാകിസ്താൻ — സ്വതന്ത്ര കമ്മീഷൻ",
+      "emb_native": "الیکشن کمیشن آف پاکستان",
+      "chamber_name": "National Assembly",
+      "legal_citation": "ഭരണഘടന (പാകിസ്താൻ), ഭാഗം VIII (അനുച്ഛേദങ്ങൾ 213–226)",
+      "legal_summary": "പാകിസ്താൻ — സ്വതന്ത്ര കമ്മീഷൻ, ഇസ്ലാമബാദ് ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന സ്വതന്ത്ര കമ്മീഷൻ ആണ്. നിയമപരമായ അടിസ്ഥാനം: ഭരണഘടന (പാകിസ്താൻ), ഭാഗം VIII (അനുച്ഛേദങ്ങൾ 213–226).",
+      "elections_conducted": "National Assembly (Bicameral, First-Past-the-Post (FPTP)) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "ഭരണഘടന (പാകിസ്താൻ), ഭാഗം VIII (അനുച്ഛേദങ്ങൾ 213–226) · ഇസ്ലാമബാദ്",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ പാകിസ്താൻ ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "266 · South Asia",
+      "timeline": [
+        {
+          "year": "1956",
+          "title": "01 · ഭരണഘടനാ അടിസ്ഥാനം",
+          "detail": "പാകിസ്താൻ — സ്വതന്ത്ര കമ്മീഷൻ (ഇസ്ലാമബാദ്)"
+        },
+        {
+          "year": "Charter",
+          "title": "പ്രധാന നിയമരേഖ",
+          "detail": "ഭരണഘടന (പാകിസ്താൻ), ഭാഗം VIII (അനുച്ഛേദങ്ങൾ 213–226)"
+        },
+        {
+          "year": "2024",
+          "title": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "detail": "2024-02-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "18",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "National Assembly (Bicameral, First-Past-the-Post (FPTP)) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു."
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Bicameral",
+          "body": "4 Provinces & 1 Federal Territory (ICT)"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "പാകിസ്താൻ — സ്വതന്ത്ര കമ്മീഷൻ",
+          "body": "ഇസ്ലാമബാദ് (2024-04-01)"
+        }
+      ]
+    },
+    "PS": {
+      "name": "പലസ്തീൻ രാജ്യം",
+      "capital": "റാമല്ല",
+      "emb_name": "പലസ്തീൻ രാജ്യം — സ്വതന്ത്ര കമ്മീഷൻ",
+      "emb_native": "لجنة الانتخابات المركزية الفلسطينية",
+      "chamber_name": "പലസ്തീൻ രാജ്യം",
+      "legal_citation": "പലസ്തീൻ അടിസ്ഥാന നിയമം",
+      "legal_summary": "പലസ്തീൻ രാജ്യം — സ്വതന്ത്ര കമ്മീഷൻ, റാമല്ല ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന സ്വതന്ത്ര കമ്മീഷൻ ആണ്. നിയമപരമായ അടിസ്ഥാനം: പലസ്തീൻ അടിസ്ഥാന നിയമം.",
+      "elections_conducted": "പലസ്തീൻ രാജ്യം (not_applicable, Not applicable) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം — വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "പലസ്തീൻ അടിസ്ഥാന നിയമം · റാമല്ല",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ പലസ്തീൻ രാജ്യം ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "0 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · ഭരണഘടനാ അടിസ്ഥാനം",
+          "detail": "പലസ്തീൻ രാജ്യം — സ്വതന്ത്ര കമ്മീഷൻ (റാമല്ല)"
+        },
+        {
+          "year": "Charter",
+          "title": "പ്രധാന നിയമരേഖ",
+          "detail": "പലസ്തീൻ അടിസ്ഥാന നിയമം"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2026-12-27)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "—",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം — വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "title": "Not applicable",
+          "body": "പലസ്തീൻ രാജ്യം (not_applicable, Not applicable) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു."
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "not_applicable",
+          "body": "16 Governorates (11 West Bank, 5 Gaza Strip)"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "പലസ്തീൻ രാജ്യം — സ്വതന്ത്ര കമ്മീഷൻ",
+          "body": "റാമല്ല (2026-12-27)"
+        }
+      ]
+    },
+    "QA": {
+      "name": "ഖത്തർ",
+      "capital": "ദോഹ",
+      "emb_name": "ഖത്തർ — ഉപദേശക / മുനിസിപ്പൽ ചട്ടക്കൂട്",
+      "emb_native": "اللجنة الإشرافية على انتخابات مجلس الشورى",
+      "chamber_name": "Majlis Al-Shura (Shura Council)",
+      "legal_citation": "ഭരണഘടന (ഖത്തർ) (ഭേദഗതി · 2024 ഹಿತപരിശോധന)",
+      "legal_summary": "ഖത്തർ — ഉപദേശക / മുനിസിപ്പൽ ചട്ടക്കൂട്, ദോഹ ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന ഉപദേശക / മുനിസിപ്പൽ ചട്ടക്കൂട് ആണ്. നിയമപരമായ അടിസ്ഥാനം: ഭരണഘടന (ഖത്തർ) (ഭേദഗതി · 2024 ഹಿತപരിശോധന).",
+      "elections_conducted": "Majlis Al-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "ഭരണഘടന (ഖത്തർ) (ഭേദഗതി · 2024 ഹಿತപരിശോധന) · ദോഹ",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ ഖത്തർ ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "ഉപദേശക / മുനിസിപ്പൽ ചട്ടക്കൂട്",
+      "timeline": [
+        {
+          "year": "2021",
+          "title": "01 · ഭരണഘടനാ അടിസ്ഥാനം",
+          "detail": "ഖത്തർ — ഉപദേശക / മുനിസിപ്പൽ ചട്ടക്കൂട് (ദോഹ)"
+        },
+        {
+          "year": "Charter",
+          "title": "പ്രധാന നിയമരേഖ",
+          "detail": "ഭരണഘടന (ഖത്തർ) (ഭേദഗതി · 2024 ഹಿತപരിശോധന)"
+        },
+        {
+          "year": "2025",
+          "title": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "detail": "2025-10-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2025-11-13)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "ഉപദേശക / മുനിസിപ്പൽ ചട്ടക്കൂട്",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നേതൃത്വവും നിയമനവും",
+          "title": "ഭരണഘടന (ഖത്തർ) (ഭേദഗതി · 2024 ഹಿತപരിശോധന)",
+          "body": "ദോഹ"
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Unicameral",
+          "body": "8 Municipalities"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "ഖത്തർ — ഉപദേശക / മുനിസിപ്പൽ ചട്ടക്കൂട്",
+          "body": "ദോഹ (2025-11-13)"
+        }
+      ]
+    },
+    "SA": {
+      "name": "സൗദി അറേബ്യ",
+      "capital": "റിയാദ്",
+      "emb_name": "സൗദി അറേബ്യ — ഉപദേശക / മുനിസിപ്പൽ ചട്ടക്കൂട്",
+      "emb_native": "اللجنة العامة للانتخابات البلدية",
+      "chamber_name": "Majlis Ash-Shura (Shura Council)",
+      "legal_citation": "അടിസ്ഥാന നിയമം (ഭരണം) (1992)",
+      "legal_summary": "സൗദി അറേബ്യ — ഉപദേശക / മുനിസിപ്പൽ ചട്ടക്കൂട്, റിയാദ് ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന ഉപദേശക / മുനിസിപ്പൽ ചട്ടക്കൂട് ആണ്. നിയമപരമായ അടിസ്ഥാനം: അടിസ്ഥാന നിയമം (ഭരണം) (1992).",
+      "elections_conducted": "Majlis Ash-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം N/A വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "അടിസ്ഥാന നിയമം (ഭരണം) (1992) · റിയാദ്",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ സൗദി അറേബ്യ ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "ഉപദേശക / മുനിസിപ്പൽ ചട്ടക്കൂട്",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2005",
+          "title": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2015",
+          "title": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "detail": "2024-09-02"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "ഉപദേശക / മുനിസിപ്പൽ ചട്ടക്കൂട്",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം N/A വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നേതൃത്വവും നിയമനവും",
+          "title": "അടിസ്ഥാന നിയമം (ഭരണം) (1992)",
+          "body": "റിയാദ്"
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Unicameral",
+          "body": "13 Administrative Regions"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "സൗദി അറേബ്യ — ഉപദേശക / മുനിസിപ്പൽ ചട്ടക്കൂട്",
+          "body": "റിയാദ് (2020-10-01)"
+        }
+      ]
+    },
+    "SG": {
+      "name": "സിംഗപ്പൂർ",
+      "capital": "സിംഗപ്പൂർ",
+      "emb_name": "സിംഗപ്പൂർ — സർക്കാർ / മന്ത്രാലയം",
+      "emb_native": "Jabatan Pilihan Raya Singapura",
+      "chamber_name": "Parliament",
+      "legal_citation": "ഭരണഘടന (സിംഗപ്പൂർ), ഭാഗം VI",
+      "legal_summary": "സിംഗപ്പൂർ — സർക്കാർ / മന്ത്രാലയം, സിംഗപ്പൂർ ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന സർക്കാർ / മന്ത്രാലയം ആണ്. നിയമപരമായ അടിസ്ഥാനം: ഭരണഘടന (സിംഗപ്പൂർ), ഭാഗം VI.",
+      "elections_conducted": "Parliament (Unicameral, Multi-Member GRC & SMC (FPTP)) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 21 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "ഭരണഘടന (സിംഗപ്പൂർ), ഭാഗം VI · സിംഗപ്പൂർ",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ സിംഗപ്പൂർ ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "108 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · ഭരണഘടനാ അടിസ്ഥാനം",
+          "detail": "സിംഗപ്പൂർ — സർക്കാർ / മന്ത്രാലയം (സിംഗപ്പൂർ)"
+        },
+        {
+          "year": "Charter",
+          "title": "പ്രധാന നിയമരേഖ",
+          "detail": "ഭരണഘടന (സിംഗപ്പൂർ), ഭാഗം VI"
+        },
+        {
+          "year": "2025",
+          "title": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "detail": "2025-05-03"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2025-05-03)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "21",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 21 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "title": "Multi-Member GRC & SMC (FPTP)",
+          "body": "Parliament (Unicameral, Multi-Member GRC & SMC (FPTP)) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു."
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Unicameral",
+          "body": "City-State (5 CDC Districts; dynamic SMCs & GRCs)"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "സിംഗപ്പൂർ — സർക്കാർ / മന്ത്രാലയം",
+          "body": "സിംഗപ്പൂർ (2025-05-03)"
+        }
+      ]
+    },
+    "SY": {
+      "name": "സിറിയ",
+      "capital": "ദമാസ്കസ്",
+      "emb_name": "സിറിയ — ഉപദേശക / മുനിസിപ്പൽ ചട്ടക്കൂട്",
+      "emb_native": "اللجنة القضائية العليا للانتخابات",
+      "chamber_name": "Majlis ash-Sha'ab (People's Assembly)",
+      "legal_citation": "2025 താൽക്കാലിക ഭരണഘടനാ പ്രഖ്യാപനം (2024)",
+      "legal_summary": "സിറിയ — ഉപദേശക / മുനിസിപ്പൽ ചട്ടക്കൂട്, ദമാസ്കസ് ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന ഉപദേശക / മുനിസിപ്പൽ ചട്ടക്കൂട് ആണ്. നിയമപരമായ അടിസ്ഥാനം: 2025 താൽക്കാലിക ഭരണഘടനാ പ്രഖ്യാപനം (2024).",
+      "elections_conducted": "Majlis ash-Sha'ab (People's Assembly) (Unicameral, Transitional (2025 Constitutional Declaration)) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "2025 താൽക്കാലിക ഭരണഘടനാ പ്രഖ്യാപനം (2024) · ദമാസ്കസ്",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ സിറിയ ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "ഉപദേശക / മുനിസിപ്പൽ ചട്ടക്കൂട്",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2024",
+          "title": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2025",
+          "title": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "detail": "2025-10-05"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "ഉപദേശക / മുനിസിപ്പൽ ചട്ടക്കൂട്",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നേതൃത്വവും നിയമനവും",
+          "title": "2025 താൽക്കാലിക ഭരണഘടനാ പ്രഖ്യാപനം (2024)",
+          "body": "ദമാസ്കസ്"
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Unicameral",
+          "body": "14 Governorates"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "സിറിയ — ഉപദേശക / മുനിസിപ്പൽ ചട്ടക്കൂട്",
+          "body": "ദമാസ്കസ് (2025-12-18)"
+        }
+      ]
+    },
+    "TH": {
+      "name": "തായ് ലാന്റ്",
+      "capital": "ബാങ്കോക്ക്",
+      "emb_name": "തായ് ലാന്റ് — സ്വതന്ത്ര കമ്മീഷൻ",
+      "emb_native": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "chamber_name": "Saphaphuthan Ratsadon (House of Representatives)",
+      "legal_citation": "2017 ഭരണഘടന (തായ് ലാന്റ്), അധ്യായം XII (വകുപ്പുകൾ 222–227)",
+      "legal_summary": "തായ് ലാന്റ് — സ്വതന്ത്ര കമ്മീഷൻ, ബാങ്കോക്ക് ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന സ്വതന്ത്ര കമ്മീഷൻ ആണ്. നിയമപരമായ അടിസ്ഥാനം: 2017 ഭരണഘടന (തായ് ലാന്റ്), അധ്യായം XII (വകുപ്പുകൾ 222–227).",
+      "elections_conducted": "Saphaphuthan Ratsadon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "2017 ഭരണഘടന (തായ് ലാന്റ്), അധ്യായം XII (വകുപ്പുകൾ 222–227) · ബാങ്കോക്ക്",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ തായ് ലാന്റ് ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · ഭരണഘടനാ അടിസ്ഥാനം",
+          "detail": "തായ് ലാന്റ് — സ്വതന്ത്ര കമ്മീഷൻ (ബാങ്കോക്ക്)"
+        },
+        {
+          "year": "Charter",
+          "title": "പ്രധാന നിയമരേഖ",
+          "detail": "2017 ഭരണഘടന (തായ് ലാന്റ്), അധ്യായം XII (വകുപ്പുകൾ 222–227)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "18",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Saphaphuthan Ratsadon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു."
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Bicameral",
+          "body": "77 (76 Provinces & Bangkok Special Administrative Area)"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "തായ് ലാന്റ് — സ്വതന്ത്ര കമ്മീഷൻ",
+          "body": "ബാങ്കോക്ക് (2024-07-26)"
+        }
+      ]
+    },
+    "TJ": {
+      "name": "താജിക്കിസ്ഥാൻ",
+      "capital": "ദുഷാൻബെ",
+      "emb_name": "താജിക്കിസ്ഥാൻ — സർക്കാർ / മന്ത്രാലയം",
+      "emb_native": "Комиссияи марказии интихобот ва раъйпурсӣ",
+      "chamber_name": "Majlisi namoyandogon (House of Representatives)",
+      "legal_citation": "ഭരണഘടന (താജിക്കിസ്ഥാൻ)",
+      "legal_summary": "താജിക്കിസ്ഥാൻ — സർക്കാർ / മന്ത്രാലയം, ദുഷാൻബെ ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന സർക്കാർ / മന്ത്രാലയം ആണ്. നിയമപരമായ അടിസ്ഥാനം: ഭരണഘടന (താജിക്കിസ്ഥാൻ).",
+      "elections_conducted": "Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "ഭരണഘടന (താജിക്കിസ്ഥാൻ) · ദുഷാൻബെ",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ താജിക്കിസ്ഥാൻ ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "63 · Central Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · ഭരണഘടനാ അടിസ്ഥാനം",
+          "detail": "താജിക്കിസ്ഥാൻ — സർക്കാർ / മന്ത്രാലയം (ദുഷാൻബെ)"
+        },
+        {
+          "year": "Charter",
+          "title": "പ്രധാന നിയമരേഖ",
+          "detail": "ഭരണഘടന (താജിക്കിസ്ഥാൻ)"
+        },
+        {
+          "year": "2025",
+          "title": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "detail": "2025-03-02"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2021-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "18",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു."
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Bicameral",
+          "body": "5 (2 Regions, GBAO Autonomous Region, Districts of Republican Subordination & Dushanbe)"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "താജിക്കിസ്ഥാൻ — സർക്കാർ / മന്ത്രാലയം",
+          "body": "ദുഷാൻബെ (2021-12-01)"
+        }
+      ]
+    },
+    "TL": {
+      "name": "കിഴക്കൻ ടിമോർ",
+      "capital": "ദിലി",
+      "emb_name": "കിഴക്കൻ ടിമോർ — സ്വതന്ത്ര കമ്മീഷൻ",
+      "emb_native": "Comissão Nacional de Eleições",
+      "chamber_name": "National Parliament",
+      "legal_citation": "ഭരണഘടന (കിഴക്കൻ ടിമോർ), വകുപ്പ് 65",
+      "legal_summary": "കിഴക്കൻ ടിമോർ — സ്വതന്ത്ര കമ്മീഷൻ, ദിലി ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന സ്വതന്ത്ര കമ്മീഷൻ ആണ്. നിയമപരമായ അടിസ്ഥാനം: ഭരണഘടന (കിഴക്കൻ ടിമോർ), വകുപ്പ് 65.",
+      "elections_conducted": "National Parliament (Unicameral, List Proportional Representation) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 17 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "ഭരണഘടന (കിഴക്കൻ ടിമോർ), വകുപ്പ് 65 · ദിലി",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ കിഴക്കൻ ടിമോർ ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "65 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · ഭരണഘടനാ അടിസ്ഥാനം",
+          "detail": "കിഴക്കൻ ടിമോർ — സ്വതന്ത്ര കമ്മീഷൻ (ദിലി)"
+        },
+        {
+          "year": "Charter",
+          "title": "പ്രധാന നിയമരേഖ",
+          "detail": "ഭരണഘടന (കിഴക്കൻ ടിമോർ), വകുപ്പ് 65"
+        },
+        {
+          "year": "2023",
+          "title": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "detail": "2023-05-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2007-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "17",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 17 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "title": "List Proportional Representation",
+          "body": "National Parliament (Unicameral, List Proportional Representation) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു."
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Unicameral",
+          "body": "14 (13 Municipalities & Oecusse Special Region)"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "കിഴക്കൻ ടിമോർ — സ്വതന്ത്ര കമ്മീഷൻ",
+          "body": "ദിലി (2007-06-01)"
+        }
+      ]
+    },
+    "TM": {
+      "name": "തുർക്‌മെനിസ്ഥാൻ",
+      "capital": "അഷ്ഗാബാദ്",
+      "emb_name": "തുർക്‌മെനിസ്ഥാൻ — സർക്കാർ / മന്ത്രാലയം",
+      "emb_native": "Türkmenistanda saýlawlary we sala salşyklary geçirmek boýunça merkezi topar",
+      "chamber_name": "Mejlis (Assembly)",
+      "legal_citation": "ഭരണഘടന (തുർക്‌മെനിസ്ഥാൻ)",
+      "legal_summary": "തുർക്‌മെനിസ്ഥാൻ — സർക്കാർ / മന്ത്രാലയം, അഷ്ഗാബാദ് ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന സർക്കാർ / മന്ത്രാലയം ആണ്. നിയമപരമായ അടിസ്ഥാനം: ഭരണഘടന (തുർക്‌മെനിസ്ഥാൻ).",
+      "elections_conducted": "Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP)) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "ഭരണഘടന (തുർക്‌മെനിസ്ഥാൻ) · അഷ്ഗാബാദ്",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ തുർക്‌മെനിസ്ഥാൻ ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "125 · Central Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · ഭരണഘടനാ അടിസ്ഥാനം",
+          "detail": "തുർക്‌മെനിസ്ഥാൻ — സർക്കാർ / മന്ത്രാലയം (അഷ്ഗാബാദ്)"
+        },
+        {
+          "year": "Charter",
+          "title": "പ്രധാന നിയമരേഖ",
+          "detail": "ഭരണഘടന (തുർക്‌മെനിസ്ഥാൻ)"
+        },
+        {
+          "year": "2023",
+          "title": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "detail": "2023-03-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "18",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP)) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു."
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Unicameral",
+          "body": "6 (5 Welayats & Ashgabat Capital City)"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "തുർക്‌മെനിസ്ഥാൻ — സർക്കാർ / മന്ത്രാലയം",
+          "body": "അഷ്ഗാബാദ് (2005-01-01)"
+        }
+      ]
+    },
+    "TR": {
+      "name": "തുർക്കി",
+      "capital": "അങ്കാറ",
+      "emb_name": "തുർക്കി — സ്വതന്ത്ര കമ്മീഷൻ",
+      "emb_native": "Yüksek Seçim Kurulu",
+      "chamber_name": "ഗ്രാൻഡ് നാഷണൽ അസംബ്ലി",
+      "legal_citation": "ഭരണഘടന (റിപ്പബ്ലിക് തുർക്കി) (1982), അനുച്ഛേദം 79",
+      "legal_summary": "തുർക്കി — സ്വതന്ത്ര കമ്മീഷൻ, അങ്കാറ ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന സ്വതന്ത്ര കമ്മീഷൻ ആണ്. നിയമപരമായ അടിസ്ഥാനം: ഭരണഘടന (റിപ്പബ്ലിക് തുർക്കി) (1982), അനുച്ഛേദം 79.",
+      "elections_conducted": "ഗ്രാൻഡ് നാഷണൽ അസംബ്ലി (Unicameral, List Proportional Representation) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "ഭരണഘടന (റിപ്പബ്ലിക് തുർക്കി) (1982), അനുച്ഛേദം 79 · അങ്കാറ",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ തുർക്കി ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "600 · West Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · ഭരണഘടനാ അടിസ്ഥാനം",
+          "detail": "തുർക്കി — സ്വതന്ത്ര കമ്മീഷൻ (അങ്കാറ)"
+        },
+        {
+          "year": "Charter",
+          "title": "പ്രധാന നിയമരേഖ",
+          "detail": "ഭരണഘടന (റിപ്പബ്ലിക് തുർക്കി) (1982), അനുച്ഛേദം 79"
+        },
+        {
+          "year": "2023",
+          "title": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "detail": "2023-05-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2018-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "18",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "title": "List Proportional Representation",
+          "body": "ഗ്രാൻഡ് നാഷണൽ അസംബ്ലി (Unicameral, List Proportional Representation) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു."
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Unicameral",
+          "body": "81 Provinces"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "തുർക്കി — സ്വതന്ത്ര കമ്മീഷൻ",
+          "body": "അങ്കാറ (2018-06-01)"
+        }
+      ]
+    },
+    "UZ": {
+      "name": "ഉസ്ബെക്കിസ്ഥാൻ",
+      "capital": "താഷ്കന്റ്",
+      "emb_name": "ഉസ്ബെക്കിസ്ഥാൻ — സ്വതന്ത്ര കമ്മീഷൻ",
+      "emb_native": "Oʻzbekiston Respublikasi Markaziy saylov komissiyasi",
+      "chamber_name": "Qonunchilik palatasi (Legislative Chamber)",
+      "legal_citation": "ഭരണഘടന (ഉസ്ബെക്കിസ്ഥാൻ) (2023 പരിഷ്കരിച്ച)",
+      "legal_summary": "ഉസ്ബെക്കിസ്ഥാൻ — സ്വതന്ത്ര കമ്മീഷൻ, താഷ്കന്റ് ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന സ്വതന്ത്ര കമ്മീഷൻ ആണ്. നിയമപരമായ അടിസ്ഥാനം: ഭരണഘടന (ഉസ്ബെക്കിസ്ഥാൻ) (2023 പരിഷ്കരിച്ച).",
+      "elections_conducted": "Qonunchilik palatasi (Legislative Chamber) (Bicameral, Parallel / Mixed Dual-Ballot) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "ഭരണഘടന (ഉസ്ബെക്കിസ്ഥാൻ) (2023 പരിഷ്കരിച്ച) · താഷ്കന്റ്",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ ഉസ്ബെക്കിസ്ഥാൻ ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "150 · Central Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · ഭരണഘടനാ അടിസ്ഥാനം",
+          "detail": "ഉസ്ബെക്കിസ്ഥാൻ — സ്വതന്ത്ര കമ്മീഷൻ (താഷ്കന്റ്)"
+        },
+        {
+          "year": "Charter",
+          "title": "പ്രധാന നിയമരേഖ",
+          "detail": "ഭരണഘടന (ഉസ്ബെക്കിസ്ഥാൻ) (2023 പരിഷ്കരിച്ച)"
+        },
+        {
+          "year": "2024",
+          "title": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "detail": "2024-10-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2024-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "18",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Qonunchilik palatasi (Legislative Chamber) (Bicameral, Parallel / Mixed Dual-Ballot) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു."
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Bicameral",
+          "body": "14 (12 Regions, Karakalpakstan Autonomous Republic & Tashkent City)"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "ഉസ്ബെക്കിസ്ഥാൻ — സ്വതന്ത്ര കമ്മീഷൻ",
+          "body": "താഷ്കന്റ് (2024-11-01)"
+        }
+      ]
+    },
+    "VN": {
+      "name": "വിയറ്റ്നാം",
+      "capital": "ഹാനോയ്",
+      "emb_name": "വിയറ്റ്നാം — സർക്കാർ / മന്ത്രാലയം",
+      "emb_native": "Hội đồng Bầu cử Quốc gia",
+      "chamber_name": "Quoc-Hoi (National Assembly)",
+      "legal_citation": "2013 ഭരണഘടന (വിയറ്റ്നാം), അനുച്ഛേദം 117",
+      "legal_summary": "വിയറ്റ്നാം — സർക്കാർ / മന്ത്രാലയം, ഹാനോയ് ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന സർക്കാർ / മന്ത്രാലയം ആണ്. നിയമപരമായ അടിസ്ഥാനം: 2013 ഭരണഘടന (വിയറ്റ്നാം), അനുച്ഛേദം 117.",
+      "elections_conducted": "Quoc-Hoi (National Assembly) (Unicameral, Two-Round Majority) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "2013 ഭരണഘടന (വിയറ്റ്നാം), അനുച്ഛേദം 117 · ഹാനോയ്",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ വിയറ്റ്നാം ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1946",
+          "title": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2013",
+          "title": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2025",
+          "title": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "detail": "2026-03-15"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "18",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "title": "Two-Round Majority",
+          "body": "Quoc-Hoi (National Assembly) (Unicameral, Two-Round Majority) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു."
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Unicameral",
+          "body": "34 (28 Provinces & 6 Centrally Governed Cities)"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "വിയറ്റ്നാം — സർക്കാർ / മന്ത്രാലയം",
+          "body": "ഹാനോയ് (2021-03-01)"
+        }
+      ]
+    },
+    "YE": {
+      "name": "യെമൻ",
+      "capital": "സന",
+      "emb_name": "യെമൻ — സ്വതന്ത്ര കമ്മീഷൻ",
+      "emb_native": "اللجنة العليا للانتخابات والاستفتاء",
+      "chamber_name": "Majlis Annowab (House of Representatives)",
+      "legal_citation": "ഭരണഘടന (യെമൻ) (1991, ഭേദഗതി 2001)",
+      "legal_summary": "യെമൻ — സ്വതന്ത്ര കമ്മീഷൻ, സന ആസ്ഥാനമായി പ്രവർത്തിക്കുന്ന സ്വതന്ത്ര കമ്മീഷൻ ആണ്. നിയമപരമായ അടിസ്ഥാനം: ഭരണഘടന (യെമൻ) (1991, ഭേദഗതി 2001).",
+      "elections_conducted": "Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു.",
+      "voter_registry_model": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക.",
+      "leadership_and_tenure": "ഭരണഘടന (യെമൻ) (1991, ഭേദഗതി 2001) · സന",
+      "dispute_adjudication": "തിരഞ്ഞെടുപ്പ് തർക്കങ്ങൾ യെമൻ ഭരണഘടനാ കോടതികൾ പരിഗണിക്കുന്നു.",
+      "chamber_sub": "301 · West Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · ഭരണഘടനാ അടിസ്ഥാനം",
+          "detail": "യെമൻ — സ്വതന്ത്ര കമ്മീഷൻ (സന)"
+        },
+        {
+          "year": "Charter",
+          "title": "പ്രധാന നിയമരേഖ",
+          "detail": "ഭരണഘടന (യെമൻ) (1991, ഭേദഗതി 2001)"
+        },
+        {
+          "year": "2003",
+          "title": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "detail": "2003-04-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ചരിത്ര നാഴികക്കല്ലുകൾ",
+          "detail": "IPU Parline / Wikidata (2019-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "വോട്ടർ രജിസ്ട്രേഷൻ രീതി",
+          "title": "18",
+          "body": "ദേശീയ തിരഞ്ഞെടുപ്പ് നിയമപ്രകാരം 18 വയസ്സുള്ള യോഗ്യരായ പൗരന്മാരുടെ ഔദ്യോഗിക വോട്ടർ പട്ടിക."
+        },
+        {
+          "kicker": "നടത്തുന്ന തിരഞ്ഞെടുപ്പുകൾ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു."
+        },
+        {
+          "kicker": "ഭരണവിഭാഗങ്ങൾ",
+          "title": "Bicameral",
+          "body": "22 (21 Governorates & Amanat Al Asimah / Sana'a Municipality)"
+        },
+        {
+          "kicker": "ഔദ്യോഗിക ദേശീയ സമിതി",
+          "title": "യെമൻ — സ്വതന്ത്ര കമ്മീഷൻ",
+          "body": "സന (2019-03-01)"
+        }
+      ]
+    }
+  }
+}

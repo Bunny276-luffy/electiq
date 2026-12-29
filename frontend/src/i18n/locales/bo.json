@@ -1,0 +1,2860 @@
+{
+  "locale": "bo",
+  "ui": {
+    "nav_atlas": "ས་ཁྲ",
+    "nav_knowledge": "སློབ་སྦྱོང་དང་དྲི་བ",
+    "nav_search": "འཚོལ",
+    "nav_countries": "རྒྱལ་ཁབ",
+    "hero_kicker": "ELECTIQ // SOVEREIGN 48",
+    "hero_sub": "ཨེ་ཤི་ཡའི་རྒྱལ་ཁབ་ 48 གཅིག་བསྡུས་ས་ཁྲ།",
+    "hero_enter": "འགྲེམས་སྟོན་ནང་འཛུལ",
+    "hero_vector": "2D ས་ཁྲ",
+    "globe_label": "3D འཛམ་གླིང་",
+    "globe_pause": "མཚམས་འཇོག",
+    "globe_rotate": "སྐོར",
+    "legend_all": "ཚང་མ",
+    "scroll_explore": "མར་བལྟ",
+    "replay_intro": "བསྐྱར་བལྟ",
+    "view_civic": "གྲོས་ཚོགས་ →",
+    "native_toggle_label": "གཞུང་འབྲེལ་ཡིག་རིགས",
+    "locale_toggle_label": "སྐད་ཡིག",
+    "act02_eyebrow": "ལེའུ་ 02 · ཁྲིམས་དང་འོས་བསྡུ་ལྷན་ཚོགས",
+    "act03_eyebrow": "ལེའུ་ 03 · ས་ཁོངས་དང་གྲོས་ཚོགས",
+    "act04_eyebrow": "ལེའུ་ 04 · མི་སེར་གྱི་འོས་ཐོབ",
+    "act04_title": "འོས་འཕེན་ཐོ་ནས་གདན་ཐོབ་བར",
+    "act04_title_consult": "འོས་འཕེན་ཐོ་ནས་གདན་ཐོབ་བར",
+    "tab_charter": "01 · རྩ་ཁྲིམས་གཞི་རྩ",
+    "tab_powers": "02 · དབང་ཚད་དང་ཐོ་གཞུང",
+    "tab_timeline": "03 · ལོ་རྒྱུས",
+    "field_legal_citation": "གཙོ་བོའི་ཁྲིམས་ཡིག",
+    "field_elections_conducted": "འོས་བསྡུ",
+    "field_voter_registry": "འོས་འཕེན་ཐོ་འགོད",
+    "field_leadership": "འགོ་ཁྲིད་དང་བསྐོ་བཞག",
+    "field_dispute": "རྩོད་གཞི་ཐག་གཅོད",
+    "field_admin_territory": "སྲིད་འཛིན་ས་ཁོངས",
+    "field_simple_majority": "མང་མོས་ (50%+1)",
+    "field_two_thirds": "གསུམ་ཆ་གཉིས",
+    "field_full_chamber": "གྲོས་ཚོགས་ཆ་ཚང",
+    "source_reference": "ཁུངས་གཏུག",
+    "official_portal_btn": "གཞུང་འབྲེལ་དྲ་ཚིགས",
+    "world_heritage": "རིག་གནས་ཤུལ་བཞག",
+    "official_authority": "གཞུང་འབྲེལ་ལས་ཁུངས",
+    "archival_plates_title": "ཡིག་ཚང་པར་རིས",
+    "archival_plates_sub": "ཡིག་ཚང་པར་རིས",
+    "close_lightbox": "ཁ་རྒྱག",
+    "role_civic_seat": "གཞུང་འབྲེལ་ལས་ཁུངས",
+    "role_judicial_or_chamber": "འོག་མའི་ཚོགས་ཁང",
+    "role_cultural_monument": "རིག་གནས་ཤུལ་བཞག",
+    "lower_chamber": "འོག་མའི་ཚོགས་ཁང",
+    "upper_chamber": "གོང་མའི་ཚོགས་ཁང",
+    "est": "བཙུགས",
+    "age_label": "Age",
+    "open_btn": "Open",
+    "enter_btn": "Enter",
+    "non_electoral_badge": "གྲོས་འདྲི་ / གྲོང་སྡེ",
+    "non_electoral_note": "གྲོས་འདྲི་ / གྲོང་སྡེ",
+    "models": {
+      "Independent Commission": "རང་དབང་ལྷན་ཚོགས",
+      "Governmental / Ministry": "སྲིད་གཞུང་ / ལྷན་ཁང",
+      "Mixed Supervisory": "མཉམ་འདྲེས་ལྟ་རྟོག",
+      "Consultative / Municipal Framework": "གྲོས་འདྲི་ / གྲོང་སྡེ"
+    },
+    "models_short": {
+      "Independent Commission": "རང་དབང་ལྷན་ཚོགས",
+      "Governmental / Ministry": "སྲིད་གཞུང་",
+      "Mixed Supervisory": "མཉམ་འདྲེས་ལྟ་རྟོག",
+      "Consultative / Municipal Framework": "གྲོས་འདྲི་"
+    },
+    "across_5_subregions": "རྒྱལ་ཁབ (48)",
+    "continue_atlas": "ས་ཁྲ →",
+    "all_48_states": "ཚང་མ 48 རྒྱལ་ཁབ",
+    "footer_tagline": "ས་ཁྲ",
+    "footer_about": "ཨེ་ཤི་ཡའི་རྒྱལ་ཁབ་ 48 གཅིག་བསྡུས་ས་ཁྲ།",
+    "footer_verify": "གཞུང་འབྲེལ་ལས་ཁུངས",
+    "footer_nav_atlas": "Atlas Entrance (48 Nations)",
+    "footer_nav_knowledge": "སློབ་སྦྱོང་དང་དྲི་བ (48)",
+    "gallery_eyebrow": "Plate III · Civic Architecture & Heritage",
+    "gallery_title": "རྒྱལ་ཁབ (48)",
+    "gallery_sub": "Swipe or scrub across every sovereign Asian state's verified parliament or heritage landmark.",
+    "gallery_cluster_cta": "Explore 48-Flag Cluster",
+    "map_eyebrow": "Explore the Map",
+    "map_title": "2D ས་ཁྲ (48)",
+    "map_sub": "Hover or tap any country (or small-state pin below) to see who runs elections and open its visual story.",
+    "map_small_states": "Small States:",
+    "dir_eyebrow": "Complete Collection",
+    "dir_title": "ཚང་མ 48 རྒྱལ་ཁབ",
+    "dir_all_models": "All Models",
+    "dir_search_ph": "Search country, EMB, capital...",
+    "dir_empty": "No sovereign Asian state matches your current filters.",
+    "dir_reset": "Reset filters",
+    "heritage_prefix": "རིག་གནས་ཤུལ་བཞག",
+    "ribbon_aria": "Dual continuous strips of all 48 Asian flags and cultural heritage monuments",
+    "search_ph": "འཚོལ (48)…",
+    "search_empty": "No country matches",
+    "search_quiz_cta": "48-Flag Cluster & Quiz",
+    "knowledge_kicker": "སློབ་སྦྱོང་དང་དྲི་བ · 48",
+    "knowledge_title": "སློབ་སྦྱོང་དང་དྲི་བ",
+    "knowledge_sub": "ཨེ་ཤི་ཡའི་རྒྱལ་ཁབ་ 48 གཅིག་བསྡུས་ས་ཁྲ།",
+    "tab_cluster": "48 Countries",
+    "tab_quiz": "Quick Quiz",
+    "tab_handbook": "Ask & Search",
+    "sr_South Asia": "རྒྱལ་ཁབ I",
+    "sr_East Asia": "རྒྱལ་ཁབ II",
+    "sr_Southeast Asia": "རྒྱལ་ཁབ III",
+    "sr_Central Asia": "རྒྱལ་ཁབ IV",
+    "sr_West Asia": "རྒྱལ་ཁབ V",
+    "verified_label": "2026-12",
+    "sources_heading": "ཁུངས་གཏུག"
+  },
+  "countries": {
+    "AE": {
+      "name": "ཡི་ནེ་ཁྲེ་ཀྲི་ཨ་རབ་ཨེ་མེ་རེ་ཁྲི།",
+      "capital": "ཨ་པོའུ་དྷ་པེ།",
+      "emb_name": "ཡི་ནེ་ཁྲེ་ཀྲི་ཨ་རབ་ཨེ་མེ་རེ་ཁྲི། — གྲོས་འདྲི་ / གྲོང་སྡེ",
+      "emb_native": "اللجنة الوطنية للانتخابات",
+      "chamber_name": "Majlis Watani Itihadi (Federal National Council)",
+      "legal_citation": "རྩ་ཁྲིམས (ཡི་ནེ་ཁྲེ་ཀྲི་ཨ་རབ་ཨེ་མེ་རེ་ཁྲི།), དོན་ཚན 68–92",
+      "legal_summary": "ཡི་ནེ་ཁྲེ་ཀྲི་ཨ་རབ་ཨེ་མེ་རེ་ཁྲི། — གྲོས་འདྲི་ / གྲོང་སྡེ ནི་ ཨ་པོའུ་དྷ་པེ། ལ་ཡོད་པའི་ གྲོས་འདྲི་ / གྲོང་སྡེ ཡིན། ཁྲིམས་གཞི་: རྩ་ཁྲིམས (ཡི་ནེ་ཁྲེ་ཀྲི་ཨ་རབ་ཨེ་མེ་རེ་ཁྲི།), དོན་ཚན 68–92།",
+      "elections_conducted": "Majlis Watani Itihadi (Federal National Council) (Unicameral, Single Non-Transferable Vote (SNTV)) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 25 ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "རྩ་ཁྲིམས (ཡི་ནེ་ཁྲེ་ཀྲི་ཨ་རབ་ཨེ་མེ་རེ་ཁྲི།), དོན་ཚན 68–92 · ཨ་པོའུ་དྷ་པེ།",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ ཡི་ནེ་ཁྲེ་ཀྲི་ཨ་རབ་ཨེ་མེ་རེ་ཁྲི། གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "གྲོས་འདྲི་ / གྲོང་སྡེ",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · རྩ་ཁྲིམས་གཞི་རྩ",
+          "detail": "ཡི་ནེ་ཁྲེ་ཀྲི་ཨ་རབ་ཨེ་མེ་རེ་ཁྲི། — གྲོས་འདྲི་ / གྲོང་སྡེ (ཨ་པོའུ་དྷ་པེ།)"
+        },
+        {
+          "year": "Charter",
+          "title": "གཙོ་བོའི་ཁྲིམས་ཡིག",
+          "detail": "རྩ་ཁྲིམས (ཡི་ནེ་ཁྲེ་ཀྲི་ཨ་རབ་ཨེ་མེ་རེ་ཁྲི།), དོན་ཚན 68–92"
+        },
+        {
+          "year": "2023",
+          "title": "འོས་བསྡུ",
+          "detail": "2023-10-07"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2019-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "གྲོས་འདྲི་ / གྲོང་སྡེ",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 25 ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འགོ་ཁྲིད་དང་བསྐོ་བཞག",
+          "title": "རྩ་ཁྲིམས (ཡི་ནེ་ཁྲེ་ཀྲི་ཨ་རབ་ཨེ་མེ་རེ་ཁྲི།), དོན་ཚན 68–92",
+          "body": "ཨ་པོའུ་དྷ་པེ།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Unicameral",
+          "body": "7 Emirates"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "ཡི་ནེ་ཁྲེ་ཀྲི་ཨ་རབ་ཨེ་མེ་རེ་ཁྲི། — གྲོས་འདྲི་ / གྲོང་སྡེ",
+          "body": "ཨ་པོའུ་དྷ་པེ། (2019-11-01)"
+        }
+      ]
+    },
+    "AF": {
+      "name": "ཨ་ཧྥུའུ་རྒན་སི་ཐན།",
+      "capital": "ཁ་པུལ།",
+      "emb_name": "ཨ་ཧྥུའུ་རྒན་སི་ཐན། — གྲོས་འདྲི་ / གྲོང་སྡེ",
+      "emb_native": "د افغانستان د ټاکنو خپلواک کمیسیون",
+      "chamber_name": "Wolesi Jirga (House of the People)",
+      "legal_citation": "2004 རྩ་ཁྲིམས (མཚམས་བཞག (2021))",
+      "legal_summary": "ཨ་ཧྥུའུ་རྒན་སི་ཐན། — གྲོས་འདྲི་ / གྲོང་སྡེ ནི་ ཁ་པུལ། ལ་ཡོད་པའི་ གྲོས་འདྲི་ / གྲོང་སྡེ ཡིན། ཁྲིམས་གཞི་: 2004 རྩ་ཁྲིམས (མཚམས་བཞག (2021))།",
+      "elections_conducted": "Wolesi Jirga (House of the People) (Bicameral, Not applicable) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ N/A ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "2004 རྩ་ཁྲིམས (མཚམས་བཞག (2021)) · ཁ་པུལ།",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ ཨ་ཧྥུའུ་རྒན་སི་ཐན། གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "གྲོས་འདྲི་ / གྲོང་སྡེ",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · རྩ་ཁྲིམས་གཞི་རྩ",
+          "detail": "ཨ་ཧྥུའུ་རྒན་སི་ཐན། — གྲོས་འདྲི་ / གྲོང་སྡེ (ཁ་པུལ།)"
+        },
+        {
+          "year": "Charter",
+          "title": "གཙོ་བོའི་ཁྲིམས་ཡིག",
+          "detail": "2004 རྩ་ཁྲིམས (མཚམས་བཞག (2021))"
+        },
+        {
+          "year": "2018",
+          "title": "འོས་བསྡུ",
+          "detail": "2018-10-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "གྲོས་འདྲི་ / གྲོང་སྡེ",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ N/A ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འགོ་ཁྲིད་དང་བསྐོ་བཞག",
+          "title": "2004 རྩ་ཁྲིམས (མཚམས་བཞག (2021))",
+          "body": "ཁ་པུལ།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Bicameral",
+          "body": "34 Provinces"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "ཨ་ཧྥུའུ་རྒན་སི་ཐན། — གྲོས་འདྲི་ / གྲོང་སྡེ",
+          "body": "ཁ་པུལ། (2018-10-01)"
+        }
+      ]
+    },
+    "AM": {
+      "name": "ཨར་མེ་ནི་ཡ།",
+      "capital": "ཡེ་རེ་ཝན།",
+      "emb_name": "ཨར་མེ་ནི་ཡ། — རང་དབང་ལྷན་ཚོགས",
+      "emb_native": "Հայաստանի Հանրապետության կենտրոնական ընտրական հանձնաժողով",
+      "chamber_name": "Azgayin Zhoghov (National Assembly)",
+      "legal_citation": "རྩ་ཁྲིམས (ཨར་མེ་ནི་ཡ།) (2015), དོན་ཚན 194",
+      "legal_summary": "ཨར་མེ་ནི་ཡ། — རང་དབང་ལྷན་ཚོགས ནི་ ཡེ་རེ་ཝན། ལ་ཡོད་པའི་ རང་དབང་ལྷན་ཚོགས ཡིན། ཁྲིམས་གཞི་: རྩ་ཁྲིམས (ཨར་མེ་ནི་ཡ།) (2015), དོན་ཚན 194།",
+      "elections_conducted": "Azgayin Zhoghov (National Assembly) (Unicameral, List Proportional Representation) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "རྩ་ཁྲིམས (ཨར་མེ་ནི་ཡ།) (2015), དོན་ཚན 194 · ཡེ་རེ་ཝན།",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ ཨར་མེ་ནི་ཡ། གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "105 · West Asia",
+      "timeline": [
+        {
+          "year": "1995",
+          "title": "01 · རྩ་ཁྲིམས་གཞི་རྩ",
+          "detail": "ཨར་མེ་ནི་ཡ། — རང་དབང་ལྷན་ཚོགས (ཡེ་རེ་ཝན།)"
+        },
+        {
+          "year": "Charter",
+          "title": "གཙོ་བོའི་ཁྲིམས་ཡིག",
+          "detail": "རྩ་ཁྲིམས (ཨར་མེ་ནི་ཡ།) (2015), དོན་ཚན 194"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "18",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འོས་བསྡུ",
+          "title": "List Proportional Representation",
+          "body": "Azgayin Zhoghov (National Assembly) (Unicameral, List Proportional Representation) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Unicameral",
+          "body": "11 (10 Marzer & Yerevan Capital)"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "ཨར་མེ་ནི་ཡ། — རང་དབང་ལྷན་ཚོགས",
+          "body": "ཡེ་རེ་ཝན། (2026-06-07)"
+        }
+      ]
+    },
+    "AZ": {
+      "name": "ཨ་ཛར་བཡི་ཇན།",
+      "capital": "པཱ་ཁི།",
+      "emb_name": "ཨ་ཛར་བཡི་ཇན། — རང་དབང་ལྷན་ཚོགས",
+      "emb_native": "Azərbaycan Respublikasının Mərkəzi Seçki Komissiyası",
+      "chamber_name": "Milli Majlis (National Assembly)",
+      "legal_citation": "རྩ་ཁྲིམས (ཨ་ཛར་བཡི་ཇན།)",
+      "legal_summary": "ཨ་ཛར་བཡི་ཇན། — རང་དབང་ལྷན་ཚོགས ནི་ པཱ་ཁི། ལ་ཡོད་པའི་ རང་དབང་ལྷན་ཚོགས ཡིན། ཁྲིམས་གཞི་: རྩ་ཁྲིམས (ཨ་ཛར་བཡི་ཇན།)།",
+      "elections_conducted": "Milli Majlis (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "རྩ་ཁྲིམས (ཨ་ཛར་བཡི་ཇན།) · པཱ་ཁི།",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ ཨ་ཛར་བཡི་ཇན། གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "125 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · རྩ་ཁྲིམས་གཞི་རྩ",
+          "detail": "ཨ་ཛར་བཡི་ཇན། — རང་དབང་ལྷན་ཚོགས (པཱ་ཁི།)"
+        },
+        {
+          "year": "Charter",
+          "title": "གཙོ་བོའི་ཁྲིམས་ཡིག",
+          "detail": "རྩ་ཁྲིམས (ཨ་ཛར་བཡི་ཇན།)"
+        },
+        {
+          "year": "2024",
+          "title": "འོས་བསྡུ",
+          "detail": "2024-09-01"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "18",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འོས་བསྡུ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Milli Majlis (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Unicameral",
+          "body": "66 Districts, 12 Cities & 1 Autonomous Republic (Nakhchivan)"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "ཨ་ཛར་བཡི་ཇན། — རང་དབང་ལྷན་ཚོགས",
+          "body": "པཱ་ཁི། (2005-01-01)"
+        }
+      ]
+    },
+    "BD": {
+      "name": "བྷང་ལ་རྡེ་ཤུ།",
+      "capital": "དྷ་ཁ།",
+      "emb_name": "བྷང་ལ་རྡེ་ཤུ། — རང་དབང་ལྷན་ཚོགས",
+      "emb_native": "বাংলাদেশ নির্বাচন কমিশন",
+      "chamber_name": "Jatiya Sangsad (Parliament)",
+      "legal_citation": "རྩ་ཁྲིམས (བྷང་ལ་རྡེ་ཤུ།), དོན་ཚན 118–126",
+      "legal_summary": "བྷང་ལ་རྡེ་ཤུ། — རང་དབང་ལྷན་ཚོགས ནི་ དྷ་ཁ། ལ་ཡོད་པའི་ རང་དབང་ལྷན་ཚོགས ཡིན། ཁྲིམས་གཞི་: རྩ་ཁྲིམས (བྷང་ལ་རྡེ་ཤུ།), དོན་ཚན 118–126།",
+      "elections_conducted": "Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP)) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "རྩ་ཁྲིམས (བྷང་ལ་རྡེ་ཤུ།), དོན་ཚན 118–126 · དྷ་ཁ།",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ བྷང་ལ་རྡེ་ཤུ། གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "350 · South Asia",
+      "timeline": [
+        {
+          "year": "1972",
+          "title": "01 · རྩ་ཁྲིམས་གཞི་རྩ",
+          "detail": "བྷང་ལ་རྡེ་ཤུ། — རང་དབང་ལྷན་ཚོགས (དྷ་ཁ།)"
+        },
+        {
+          "year": "Charter",
+          "title": "གཙོ་བོའི་ཁྲིམས་ཡིག",
+          "detail": "རྩ་ཁྲིམས (བྷང་ལ་རྡེ་ཤུ།), དོན་ཚན 118–126"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "18",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འོས་བསྡུ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP)) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Unicameral",
+          "body": "8 Divisions (64 Districts)"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "བྷང་ལ་རྡེ་ཤུ། — རང་དབང་ལྷན་ཚོགས",
+          "body": "དྷ་ཁ། (2026-02-12)"
+        }
+      ]
+    },
+    "BH": {
+      "name": "བྷཧ་རཡིན།",
+      "capital": "མ་ན་མ།",
+      "emb_name": "བྷཧ་རཡིན། — སྲིད་གཞུང་ / ལྷན་ཁང",
+      "emb_native": "اللجنة العليا للإشراف على سلامة الانتخاب",
+      "chamber_name": "Majlis Al-Nuwab (Council of Representatives)",
+      "legal_citation": "2002 རྩ་ཁྲིམས (བྷཧ་རཡིན།)",
+      "legal_summary": "བྷཧ་རཡིན། — སྲིད་གཞུང་ / ལྷན་ཁང ནི་ མ་ན་མ། ལ་ཡོད་པའི་ སྲིད་གཞུང་ / ལྷན་ཁང ཡིན། ཁྲིམས་གཞི་: 2002 རྩ་ཁྲིམས (བྷཧ་རཡིན།)།",
+      "elections_conducted": "Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 20 ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "2002 རྩ་ཁྲིམས (བྷཧ་རཡིན།) · མ་ན་མ།",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ བྷཧ་རཡིན། གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "40 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · རྩ་ཁྲིམས་གཞི་རྩ",
+          "detail": "བྷཧ་རཡིན། — སྲིད་གཞུང་ / ལྷན་ཁང (མ་ན་མ།)"
+        },
+        {
+          "year": "Charter",
+          "title": "གཙོ་བོའི་ཁྲིམས་ཡིག",
+          "detail": "2002 རྩ་ཁྲིམས (བྷཧ་རཡིན།)"
+        },
+        {
+          "year": "2022",
+          "title": "འོས་བསྡུ",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2022-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "20",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 20 ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འོས་བསྡུ",
+          "title": "Two-Round Majority",
+          "body": "Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Bicameral",
+          "body": "4 Governorates"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "བྷཧ་རཡིན། — སྲིད་གཞུང་ / ལྷན་ཁང",
+          "body": "མ་ན་མ། (2022-11-01)"
+        }
+      ]
+    },
+    "BN": {
+      "name": "བྷི་རུ་ནི།",
+      "capital": "སི་རི་པེ་ཀ་མཚོ་ཁུགས་གྲོང་ཁྱེར​།",
+      "emb_name": "བྷི་རུ་ནི། — གྲོས་འདྲི་ / གྲོང་སྡེ",
+      "emb_native": "Majlis Mesyuarat Negeri",
+      "chamber_name": "Majlis Mesyuarat Negara (Legislative Council)",
+      "legal_citation": "1959 རྩ་ཁྲིམས (མཚམས་བཞག (1962))",
+      "legal_summary": "བྷི་རུ་ནི། — གྲོས་འདྲི་ / གྲོང་སྡེ ནི་ སི་རི་པེ་ཀ་མཚོ་ཁུགས་གྲོང་ཁྱེར​། ལ་ཡོད་པའི་ གྲོས་འདྲི་ / གྲོང་སྡེ ཡིན། ཁྲིམས་གཞི་: 1959 རྩ་ཁྲིམས (མཚམས་བཞག (1962))།",
+      "elections_conducted": "Majlis Mesyuarat Negara (Legislative Council) (Unicameral, Consultative (Appointed Council)) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ N/A ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "1959 རྩ་ཁྲིམས (མཚམས་བཞག (1962)) · སི་རི་པེ་ཀ་མཚོ་ཁུགས་གྲོང་ཁྱེར​།",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ བྷི་རུ་ནི། གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "གྲོས་འདྲི་ / གྲོང་སྡེ",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "གཙོ་བོའི་ཁྲིམས་ཡིག",
+          "detail": "1959 རྩ་ཁྲིམས (མཚམས་བཞག (1962))"
+        },
+        {
+          "year": "2023",
+          "title": "འོས་བསྡུ",
+          "detail": "2023-01-20"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2023-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "གྲོས་འདྲི་ / གྲོང་སྡེ",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ N/A ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འགོ་ཁྲིད་དང་བསྐོ་བཞག",
+          "title": "1959 རྩ་ཁྲིམས (མཚམས་བཞག (1962))",
+          "body": "སི་རི་པེ་ཀ་མཚོ་ཁུགས་གྲོང་ཁྱེར​།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Unicameral",
+          "body": "4 Districts (Daerah)"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "བྷི་རུ་ནི། — གྲོས་འདྲི་ / གྲོང་སྡེ",
+          "body": "སི་རི་པེ་ཀ་མཚོ་ཁུགས་གྲོང་ཁྱེར​། (2023-05-01)"
+        }
+      ]
+    },
+    "BT": {
+      "name": "འབྲུག་ཡུལ།",
+      "capital": "ཐིམ་ཕུ།",
+      "emb_name": "འབྲུག་ཡུལ། — རང་དབང་ལྷན་ཚོགས",
+      "emb_native": "རྒྱལ་ཡོངས་འོས་བསྡུའི་ལྷན་ཚོགས།",
+      "chamber_name": "Tshogdu (National Assembly)",
+      "legal_citation": "རྩ་ཁྲིམས (རྒྱལ་ཁབ འབྲུག་ཡུལ།), དོན་ཚན 24",
+      "legal_summary": "འབྲུག་ཡུལ། — རང་དབང་ལྷན་ཚོགས ནི་ ཐིམ་ཕུ། ལ་ཡོད་པའི་ རང་དབང་ལྷན་ཚོགས ཡིན། ཁྲིམས་གཞི་: རྩ་ཁྲིམས (རྒྱལ་ཁབ འབྲུག་ཡུལ།), དོན་ཚན 24།",
+      "elections_conducted": "Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP)) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "རྩ་ཁྲིམས (རྒྱལ་ཁབ འབྲུག་ཡུལ།), དོན་ཚན 24 · ཐིམ་ཕུ།",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ འབྲུག་ཡུལ། གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "47 · South Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · རྩ་ཁྲིམས་གཞི་རྩ",
+          "detail": "འབྲུག་ཡུལ། — རང་དབང་ལྷན་ཚོགས (ཐིམ་ཕུ།)"
+        },
+        {
+          "year": "Charter",
+          "title": "གཙོ་བོའི་ཁྲིམས་ཡིག",
+          "detail": "རྩ་ཁྲིམས (རྒྱལ་ཁབ འབྲུག་ཡུལ།), དོན་ཚན 24"
+        },
+        {
+          "year": "2024",
+          "title": "འོས་བསྡུ",
+          "detail": "2024-01-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "18",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འོས་བསྡུ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP)) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Bicameral",
+          "body": "20 Dzongkhags (Districts)"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "འབྲུག་ཡུལ། — རང་དབང་ལྷན་ཚོགས",
+          "body": "ཐིམ་ཕུ། (2018-10-01)"
+        }
+      ]
+    },
+    "CN": {
+      "name": "ཀྲུང་ཧྭ་མི་དམངས་སྤྱི་མཐུན་རྒྱལ་ཁབ།",
+      "capital": "པེ་ཅིང་གྲོང་ཁྱེར།",
+      "emb_name": "རྒྱལ་ཡོངས་མི་དམངས་འཐུས་མི་ཚོགས་ཆེན།",
+      "emb_native": "全国人民代表大会常务委员会",
+      "chamber_name": "རྒྱལ་ཡོངས་མི་དམངས་འཐུས་མི་ཚོགས་ཆེན་",
+      "legal_citation": "རྩ་ཁྲིམས (མི་དམངས་སྤྱི་མཐུན་རྒྱལ་ཁབ ཀྲུང་ཧྭ་མི་དམངས་སྤྱི་མཐུན་རྒྱལ་ཁབ།) (1982)",
+      "legal_summary": "རྒྱལ་ཡོངས་མི་དམངས་འཐུས་མི་ཚོགས་ཆེན། ནི་ པེ་ཅིང་གྲོང་ཁྱེར། ལ་ཡོད་པའི་ སྲིད་གཞུང་ / ལྷན་ཁང ཡིན། ཁྲིམས་གཞི་: རྩ་ཁྲིམས (མི་དམངས་སྤྱི་མཐུན་རྒྱལ་ཁབ ཀྲུང་ཧྭ་མི་དམངས་སྤྱི་མཐུན་རྒྱལ་ཁབ།) (1982)།",
+      "elections_conducted": "རྒྱལ་ཡོངས་མི་དམངས་འཐུས་མི་ཚོགས་ཆེན་ (Unicameral, Indirect Tiered Congress) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "རྩ་ཁྲིམས (མི་དམངས་སྤྱི་མཐུན་རྒྱལ་ཁབ ཀྲུང་ཧྭ་མི་དམངས་སྤྱི་མཐུན་རྒྱལ་ཁབ།) (1982) · པེ་ཅིང་གྲོང་ཁྱེར།",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ ཀྲུང་ཧྭ་མི་དམངས་སྤྱི་མཐུན་རྒྱལ་ཁབ། གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "2,977 · East Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · རྩ་ཁྲིམས་གཞི་རྩ",
+          "detail": "རྒྱལ་ཡོངས་མི་དམངས་འཐུས་མི་ཚོགས་ཆེན། (པེ་ཅིང་གྲོང་ཁྱེར།)"
+        },
+        {
+          "year": "Charter",
+          "title": "གཙོ་བོའི་ཁྲིམས་ཡིག",
+          "detail": "རྩ་ཁྲིམས (མི་དམངས་སྤྱི་མཐུན་རྒྱལ་ཁབ ཀྲུང་ཧྭ་མི་དམངས་སྤྱི་མཐུན་རྒྱལ་ཁབ།) (1982)"
+        },
+        {
+          "year": "2023",
+          "title": "འོས་བསྡུ",
+          "detail": "2023-03-05"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "18",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འོས་བསྡུ",
+          "title": "Indirect Tiered Congress",
+          "body": "རྒྱལ་ཡོངས་མི་དམངས་འཐུས་མི་ཚོགས་ཆེན་ (Unicameral, Indirect Tiered Congress) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Unicameral",
+          "body": "34 (23 Provinces, 5 Autonomous Regions, 4 Municipalities & 2 SARs)"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "རྒྱལ་ཡོངས་མི་དམངས་འཐུས་མི་ཚོགས་ཆེན།",
+          "body": "པེ་ཅིང་གྲོང་ཁྱེར། (2020-01-01)"
+        }
+      ]
+    },
+    "CY": {
+      "name": "སེ་པི་རི་སི།",
+      "capital": "ནེ་ཁོ་ཤི་ཡ།",
+      "emb_name": "སེ་པི་རི་སི། — སྲིད་གཞུང་ / ལྷན་ཁང",
+      "emb_native": "Κεντρική Υπηρεσία Εκλογών",
+      "chamber_name": "Vouli Antiprosopon (House of Representatives)",
+      "legal_citation": "རྩ་ཁྲིམས (སྤྱི་མཐུན་རྒྱལ་ཁབ སེ་པི་རི་སི།) (1960), དོན་ཚན 62",
+      "legal_summary": "སེ་པི་རི་སི། — སྲིད་གཞུང་ / ལྷན་ཁང ནི་ ནེ་ཁོ་ཤི་ཡ། ལ་ཡོད་པའི་ སྲིད་གཞུང་ / ལྷན་ཁང ཡིན། ཁྲིམས་གཞི་: རྩ་ཁྲིམས (སྤྱི་མཐུན་རྒྱལ་ཁབ སེ་པི་རི་སི།) (1960), དོན་ཚན 62།",
+      "elections_conducted": "Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "རྩ་ཁྲིམས (སྤྱི་མཐུན་རྒྱལ་ཁབ སེ་པི་རི་སི།) (1960), དོན་ཚན 62 · ནེ་ཁོ་ཤི་ཡ།",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ སེ་པི་རི་སི། གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "56 · West Asia",
+      "timeline": [
+        {
+          "year": "1960",
+          "title": "01 · རྩ་ཁྲིམས་གཞི་རྩ",
+          "detail": "སེ་པི་རི་སི། — སྲིད་གཞུང་ / ལྷན་ཁང (ནེ་ཁོ་ཤི་ཡ།)"
+        },
+        {
+          "year": "Charter",
+          "title": "གཙོ་བོའི་ཁྲིམས་ཡིག",
+          "detail": "རྩ་ཁྲིམས (སྤྱི་མཐུན་རྒྱལ་ཁབ སེ་པི་རི་སི།) (1960), དོན་ཚན 62"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "18",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འོས་བསྡུ",
+          "title": "List Proportional Representation",
+          "body": "Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "སེ་པི་རི་སི། — སྲིད་གཞུང་ / ལྷན་ཁང",
+          "body": "ནེ་ཁོ་ཤི་ཡ། (2021-06-01)"
+        }
+      ]
+    },
+    "GE": {
+      "name": "འཇོར་ཇི་ཡ།",
+      "capital": "ཁྲེ་བྷི་ལི་སི།",
+      "emb_name": "འཇོར་ཇི་ཡ། — རང་དབང་ལྷན་ཚོགས",
+      "emb_native": "საქართველოს ცენტრალური საარჩევნო კომისია",
+      "chamber_name": "Sakartvelos Parlamenti (Parliament)",
+      "legal_citation": "རྩ་ཁྲིམས (འཇོར་ཇི་ཡ།)",
+      "legal_summary": "འཇོར་ཇི་ཡ། — རང་དབང་ལྷན་ཚོགས ནི་ ཁྲེ་བྷི་ལི་སི། ལ་ཡོད་པའི་ རང་དབང་ལྷན་ཚོགས ཡིན། ཁྲིམས་གཞི་: རྩ་ཁྲིམས (འཇོར་ཇི་ཡ།)།",
+      "elections_conducted": "Sakartvelos Parlamenti (Parliament) (Unicameral, List Proportional Representation) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "རྩ་ཁྲིམས (འཇོར་ཇི་ཡ།) · ཁྲེ་བྷི་ལི་སི།",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ འཇོར་ཇི་ཡ། གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "150 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · རྩ་ཁྲིམས་གཞི་རྩ",
+          "detail": "འཇོར་ཇི་ཡ། — རང་དབང་ལྷན་ཚོགས (ཁྲེ་བྷི་ལི་སི།)"
+        },
+        {
+          "year": "Charter",
+          "title": "གཙོ་བོའི་ཁྲིམས་ཡིག",
+          "detail": "རྩ་ཁྲིམས (འཇོར་ཇི་ཡ།)"
+        },
+        {
+          "year": "2024",
+          "title": "འོས་བསྡུ",
+          "detail": "2024-10-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "18",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འོས་བསྡུ",
+          "title": "List Proportional Representation",
+          "body": "Sakartvelos Parlamenti (Parliament) (Unicameral, List Proportional Representation) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Unicameral",
+          "body": "12 (9 Regions, 2 Autonomous Republics & Tbilisi Capital)"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "འཇོར་ཇི་ཡ། — རང་དབང་ལྷན་ཚོགས",
+          "body": "ཁྲེ་བྷི་ལི་སི། (2005-01-01)"
+        }
+      ]
+    },
+    "ID": {
+      "name": "ཨིན་རྡུ་ནི་ཤིས་ཡ།",
+      "capital": "ཊ་ཁར་ཏ།",
+      "emb_name": "ཨིན་རྡུ་ནི་ཤིས་ཡ། — རང་དབང་ལྷན་ཚོགས",
+      "emb_native": "Komisi Pemilihan Umum Republik Indonesia",
+      "chamber_name": "Dewan Perwakilan Rakyat (House of Representatives)",
+      "legal_citation": "1945 རྩ་ཁྲིམས (དོན་ཚན 22E)",
+      "legal_summary": "ཨིན་རྡུ་ནི་ཤིས་ཡ། — རང་དབང་ལྷན་ཚོགས ནི་ ཊ་ཁར་ཏ། ལ་ཡོད་པའི་ རང་དབང་ལྷན་ཚོགས ཡིན། ཁྲིམས་གཞི་: 1945 རྩ་ཁྲིམས (དོན་ཚན 22E)།",
+      "elections_conducted": "Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 17 ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "1945 རྩ་ཁྲིམས (དོན་ཚན 22E) · ཊ་ཁར་ཏ།",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ ཨིན་རྡུ་ནི་ཤིས་ཡ། གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "580 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · རྩ་ཁྲིམས་གཞི་རྩ",
+          "detail": "ཨིན་རྡུ་ནི་ཤིས་ཡ། — རང་དབང་ལྷན་ཚོགས (ཊ་ཁར་ཏ།)"
+        },
+        {
+          "year": "Charter",
+          "title": "གཙོ་བོའི་ཁྲིམས་ཡིག",
+          "detail": "1945 རྩ་ཁྲིམས (དོན་ཚན 22E)"
+        },
+        {
+          "year": "2024",
+          "title": "འོས་བསྡུ",
+          "detail": "2024-02-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "17",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 17 ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འོས་བསྡུ",
+          "title": "List Proportional Representation",
+          "body": "Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Unicameral",
+          "body": "38 Provinces (including Special Regions)"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "ཨིན་རྡུ་ནི་ཤིས་ཡ། — རང་དབང་ལྷན་ཚོགས",
+          "body": "ཊ་ཁར་ཏ། (2024-02-01)"
+        }
+      ]
+    },
+    "IL": {
+      "name": "ཨི་སི་ར་ཨེལ།",
+      "capital": "ཇེ་རུ་ས་ལེམ།",
+      "emb_name": "ཨི་སི་ར་ཨེལ། — མཉམ་འདྲེས་ལྟ་རྟོག",
+      "emb_native": "ועדת הבחירות המרכזית",
+      "chamber_name": "Knesset (Parliament)",
+      "legal_citation": "གཞི་རྩའི་ཁྲིམས: ནེ་སེཊ (1958)",
+      "legal_summary": "ཨི་སི་ར་ཨེལ། — མཉམ་འདྲེས་ལྟ་རྟོག ནི་ ཇེ་རུ་ས་ལེམ། ལ་ཡོད་པའི་ མཉམ་འདྲེས་ལྟ་རྟོག ཡིན། ཁྲིམས་གཞི་: གཞི་རྩའི་ཁྲིམས: ནེ་སེཊ (1958)།",
+      "elections_conducted": "Knesset (Parliament) (Unicameral, List Proportional Representation) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "གཞི་རྩའི་ཁྲིམས: ནེ་སེཊ (1958) · ཇེ་རུ་ས་ལེམ།",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ ཨི་སི་ར་ཨེལ། གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "120 · West Asia",
+      "timeline": [
+        {
+          "year": "1949",
+          "title": "01 · རྩ་ཁྲིམས་གཞི་རྩ",
+          "detail": "ཨི་སི་ར་ཨེལ། — མཉམ་འདྲེས་ལྟ་རྟོག (ཇེ་རུ་ས་ལེམ།)"
+        },
+        {
+          "year": "Charter",
+          "title": "གཙོ་བོའི་ཁྲིམས་ཡིག",
+          "detail": "གཞི་རྩའི་ཁྲིམས: ནེ་སེཊ (1958)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "18",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འོས་བསྡུ",
+          "title": "List Proportional Representation",
+          "body": "Knesset (Parliament) (Unicameral, List Proportional Representation) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "ཨི་སི་ར་ཨེལ། — མཉམ་འདྲེས་ལྟ་རྟོག",
+          "body": "ཇེ་རུ་ས་ལེམ། (2005-01-01)"
+        }
+      ]
+    },
+    "IN": {
+      "name": "རྒྱ་གར།",
+      "capital": "ནེའུ་དིལ་ལི།",
+      "emb_name": "རྒྱ་གར། — རང་དབང་ལྷན་ཚོགས",
+      "emb_native": "भारत निर्वाचन आयोग",
+      "chamber_name": "Lok Sabha (House of the People)",
+      "legal_citation": "རྩ་ཁྲིམས (རྒྱ་གར།), དོན་ཚན 324",
+      "legal_summary": "རྒྱ་གར། — རང་དབང་ལྷན་ཚོགས ནི་ ནེའུ་དིལ་ལི། ལ་ཡོད་པའི་ རང་དབང་ལྷན་ཚོགས ཡིན། ཁྲིམས་གཞི་: རྩ་ཁྲིམས (རྒྱ་གར།), དོན་ཚན 324།",
+      "elections_conducted": "Lok Sabha (House of the People) (Bicameral, First-Past-the-Post (FPTP)) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "རྩ་ཁྲིམས (རྒྱ་གར།), དོན་ཚན 324 · ནེའུ་དིལ་ལི།",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ རྒྱ་གར། གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "543 · South Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · རྩ་ཁྲིམས་གཞི་རྩ",
+          "detail": "རྩ་ཁྲིམས (རྒྱ་གར།), དོན་ཚན 324 · 1950"
+        },
+        {
+          "year": "1951",
+          "title": "གཙོ་བོའི་ཁྲིམས་ཡིག",
+          "detail": "རྒྱ་གར། — རང་དབང་ལྷན་ཚོགས · 1951"
+        },
+        {
+          "year": "2013",
+          "title": "EVM + VVPAT",
+          "detail": "EVM + VVPAT · 2013"
+        },
+        {
+          "year": "2023",
+          "title": "འགོ་ཁྲིད་དང་བསྐོ་བཞག",
+          "detail": "རྒྱ་གར། — རང་དབང་ལྷན་ཚོགས · 2023"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "18",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འོས་བསྡུ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Lok Sabha (House of the People) (Bicameral, First-Past-the-Post (FPTP)) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Bicameral",
+          "body": "36 (28 States & 8 Union Territories)"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "རྒྱ་གར། — རང་དབང་ལྷན་ཚོགས",
+          "body": "ནེའུ་དིལ་ལི། (2022-08-01)"
+        }
+      ]
+    },
+    "IQ": {
+      "name": "ཡི་ལའ་ཁོ།",
+      "capital": "པ་ག་ཏ",
+      "emb_name": "ཡི་ལའ་ཁོ། — རང་དབང་ལྷན་ཚོགས",
+      "emb_native": "المفوضية العليا المستقلة للانتخابات",
+      "chamber_name": "Council of Representatives of Iraq",
+      "legal_citation": "2005 རྩ་ཁྲིམས (ཡི་ལའ་ཁོ།), དོན་ཚན 102",
+      "legal_summary": "ཡི་ལའ་ཁོ། — རང་དབང་ལྷན་ཚོགས ནི་ པ་ག་ཏ ལ་ཡོད་པའི་ རང་དབང་ལྷན་ཚོགས ཡིན། ཁྲིམས་གཞི་: 2005 རྩ་ཁྲིམས (ཡི་ལའ་ཁོ།), དོན་ཚན 102།",
+      "elections_conducted": "Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "2005 རྩ་ཁྲིམས (ཡི་ལའ་ཁོ།), དོན་ཚན 102 · པ་ག་ཏ",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ ཡི་ལའ་ཁོ། གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "329 · West Asia",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · རྩ་ཁྲིམས་གཞི་རྩ",
+          "detail": "ཡི་ལའ་ཁོ། — རང་དབང་ལྷན་ཚོགས (པ་ག་ཏ)"
+        },
+        {
+          "year": "Charter",
+          "title": "གཙོ་བོའི་ཁྲིམས་ཡིག",
+          "detail": "2005 རྩ་ཁྲིམས (ཡི་ལའ་ཁོ།), དོན་ཚན 102"
+        },
+        {
+          "year": "2025",
+          "title": "འོས་བསྡུ",
+          "detail": "2025-11-11"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2022-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "18",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འོས་བསྡུ",
+          "title": "Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)",
+          "body": "Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Unicameral",
+          "body": "19 Governorates (including 4 in Kurdistan Region)"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "ཡི་ལའ་ཁོ། — རང་དབང་ལྷན་ཚོགས",
+          "body": "པ་ག་ཏ (2022-01-01)"
+        }
+      ]
+    },
+    "IR": {
+      "name": "ཡི་ལང་།",
+      "capital": "ཏེ་ཧི་རན​།",
+      "emb_name": "ཡི་ལང་། — མཉམ་འདྲེས་ལྟ་རྟོག",
+      "emb_native": "شورای نگهبان و ستاد انتخابات کشور",
+      "chamber_name": "Majles Shoraye Eslami (Islamic Parliament of Iran)",
+      "legal_citation": "རྩ་ཁྲིམས (ཨིསི་ལ་མིག་རྒྱལ་ཁབ ཡི་ལང་།), དོན་ཚན 99",
+      "legal_summary": "ཡི་ལང་། — མཉམ་འདྲེས་ལྟ་རྟོག ནི་ ཏེ་ཧི་རན​། ལ་ཡོད་པའི་ མཉམ་འདྲེས་ལྟ་རྟོག ཡིན། ཁྲིམས་གཞི་: རྩ་ཁྲིམས (ཨིསི་ལ་མིག་རྒྱལ་ཁབ ཡི་ལང་།), དོན་ཚན 99།",
+      "elections_conducted": "Majles Shoraye Eslami (Islamic Parliament of Iran) (Unicameral, Two-Round Majority) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "རྩ་ཁྲིམས (ཨིསི་ལ་མིག་རྒྱལ་ཁབ ཡི་ལང་།), དོན་ཚན 99 · ཏེ་ཧི་རན​།",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ ཡི་ལང་། གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "290 · South Asia",
+      "timeline": [
+        {
+          "year": "1979",
+          "title": "01 · རྩ་ཁྲིམས་གཞི་རྩ",
+          "detail": "ཡི་ལང་། — མཉམ་འདྲེས་ལྟ་རྟོག (ཏེ་ཧི་རན​།)"
+        },
+        {
+          "year": "Charter",
+          "title": "གཙོ་བོའི་ཁྲིམས་ཡིག",
+          "detail": "རྩ་ཁྲིམས (ཨིསི་ལ་མིག་རྒྱལ་ཁབ ཡི་ལང་།), དོན་ཚན 99"
+        },
+        {
+          "year": "2024",
+          "title": "འོས་བསྡུ",
+          "detail": "2024-05-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2022-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "18",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འོས་བསྡུ",
+          "title": "Two-Round Majority",
+          "body": "Majles Shoraye Eslami (Islamic Parliament of Iran) (Unicameral, Two-Round Majority) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Unicameral",
+          "body": "31 Provinces"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "ཡི་ལང་། — མཉམ་འདྲེས་ལྟ་རྟོག",
+          "body": "ཏེ་ཧི་རན​། (2022-05-01)"
+        }
+      ]
+    },
+    "JO": {
+      "name": "རྗོར་ཌན།",
+      "capital": "ཨམ་མན།",
+      "emb_name": "རྗོར་ཌན། — རང་དབང་ལྷན་ཚོགས",
+      "emb_native": "الهيئة المستقلة للانتخاب",
+      "chamber_name": "Majlis Al-Nuwaab (House of Representatives)",
+      "legal_citation": "རྩ་ཁྲིམས (རྗོར་ཌན།) (2011 བསྐྱར་བཅོས), དོན་ཚན 67",
+      "legal_summary": "རྗོར་ཌན། — རང་དབང་ལྷན་ཚོགས ནི་ ཨམ་མན། ལ་ཡོད་པའི་ རང་དབང་ལྷན་ཚོགས ཡིན། ཁྲིམས་གཞི་: རྩ་ཁྲིམས (རྗོར་ཌན།) (2011 བསྐྱར་བཅོས), དོན་ཚན 67།",
+      "elections_conducted": "Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "རྩ་ཁྲིམས (རྗོར་ཌན།) (2011 བསྐྱར་བཅོས), དོན་ཚན 67 · ཨམ་མན།",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ རྗོར་ཌན། གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "138 · West Asia",
+      "timeline": [
+        {
+          "year": "2012",
+          "title": "01 · རྩ་ཁྲིམས་གཞི་རྩ",
+          "detail": "རྗོར་ཌན། — རང་དབང་ལྷན་ཚོགས (ཨམ་མན།)"
+        },
+        {
+          "year": "Charter",
+          "title": "གཙོ་བོའི་ཁྲིམས་ཡིག",
+          "detail": "རྩ་ཁྲིམས (རྗོར་ཌན།) (2011 བསྐྱར་བཅོས), དོན་ཚན 67"
+        },
+        {
+          "year": "2024",
+          "title": "འོས་བསྡུ",
+          "detail": "2024-09-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2024-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "18",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འོས་བསྡུ",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Bicameral",
+          "body": "12 Governorates"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "རྗོར་ཌན། — རང་དབང་ལྷན་ཚོགས",
+          "body": "ཨམ་མན། (2024-10-01)"
+        }
+      ]
+    },
+    "JP": {
+      "name": "རི་པིན།",
+      "capital": "ཐོ་ཁེ་ཡོ།",
+      "emb_name": "རི་པིན། — སྲིད་གཞུང་ / ལྷན་ཁང",
+      "emb_native": "中央選挙管理会",
+      "chamber_name": "Shugiin (House of Representatives)",
+      "legal_citation": "རྩ་ཁྲིམས (རི་པིན།) (1947), དོན་ཚན 43–47",
+      "legal_summary": "རི་པིན། — སྲིད་གཞུང་ / ལྷན་ཁང ནི་ ཐོ་ཁེ་ཡོ། ལ་ཡོད་པའི་ སྲིད་གཞུང་ / ལྷན་ཁང ཡིན། ཁྲིམས་གཞི་: རྩ་ཁྲིམས (རི་པིན།) (1947), དོན་ཚན 43–47།",
+      "elections_conducted": "Shugiin (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "རྩ་ཁྲིམས (རི་པིན།) (1947), དོན་ཚན 43–47 · ཐོ་ཁེ་ཡོ།",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ རི་པིན། གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "465 · East Asia",
+      "timeline": [
+        {
+          "year": "1952",
+          "title": "01 · རྩ་ཁྲིམས་གཞི་རྩ",
+          "detail": "རི་པིན། — སྲིད་གཞུང་ / ལྷན་ཁང (ཐོ་ཁེ་ཡོ།)"
+        },
+        {
+          "year": "Charter",
+          "title": "གཙོ་བོའི་ཁྲིམས་ཡིག",
+          "detail": "རྩ་ཁྲིམས (རི་པིན།) (1947), དོན་ཚན 43–47"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "18",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འོས་བསྡུ",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Shugiin (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Bicameral",
+          "body": "47 Prefectures"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "རི་པིན། — སྲིད་གཞུང་ / ལྷན་ཁང",
+          "body": "ཐོ་ཁེ་ཡོ། (2022-07-01)"
+        }
+      ]
+    },
+    "KG": {
+      "name": "ཀེ་རེ་གེཛུ་སུཏེན།",
+      "capital": "པི་སི་ཁེག",
+      "emb_name": "ཀེ་རེ་གེཛུ་སུཏེན། — རང་དབང་ལྷན་ཚོགས",
+      "emb_native": "Кыргыз Республикасынын Борбордук шайлоо комиссиясы",
+      "chamber_name": "Jogorku Kenesh (Supreme Council)",
+      "legal_citation": "རྩ་ཁྲིམས (ཀེ་རེ་གེཛུ་སུཏེན།) (2021), དོན་ཚན 2 & 107",
+      "legal_summary": "ཀེ་རེ་གེཛུ་སུཏེན། — རང་དབང་ལྷན་ཚོགས ནི་ པི་སི་ཁེག ལ་ཡོད་པའི་ རང་དབང་ལྷན་ཚོགས ཡིན། ཁྲིམས་གཞི་: རྩ་ཁྲིམས (ཀེ་རེ་གེཛུ་སུཏེན།) (2021), དོན་ཚན 2 & 107།",
+      "elections_conducted": "Jogorku Kenesh (Supreme Council) (Unicameral, Single Non-Transferable Vote (SNTV)) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "རྩ་ཁྲིམས (ཀེ་རེ་གེཛུ་སུཏེན།) (2021), དོན་ཚན 2 & 107 · པི་སི་ཁེག",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ ཀེ་རེ་གེཛུ་སུཏེན། གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "90 · Central Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · རྩ་ཁྲིམས་གཞི་རྩ",
+          "detail": "ཀེ་རེ་གེཛུ་སུཏེན། — རང་དབང་ལྷན་ཚོགས (པི་སི་ཁེག)"
+        },
+        {
+          "year": "Charter",
+          "title": "གཙོ་བོའི་ཁྲིམས་ཡིག",
+          "detail": "རྩ་ཁྲིམས (ཀེ་རེ་གེཛུ་སུཏེན།) (2021), དོན་ཚན 2 & 107"
+        },
+        {
+          "year": "2025",
+          "title": "འོས་བསྡུ",
+          "detail": "2025-11-30"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2021-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "18",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འོས་བསྡུ",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Jogorku Kenesh (Supreme Council) (Unicameral, Single Non-Transferable Vote (SNTV)) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Unicameral",
+          "body": "9 (7 Regions & 2 Cities: Bishkek, Osh)"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "ཀེ་རེ་གེཛུ་སུཏེན། — རང་དབང་ལྷན་ཚོགས",
+          "body": "པི་སི་ཁེག (2021-11-01)"
+        }
+      ]
+    },
+    "KH": {
+      "name": "ཁམ་པོ་ཛ།",
+      "capital": "ཕོམ་ཕེན།",
+      "emb_name": "ཁམ་པོ་ཛ། — རང་དབང་ལྷན་ཚོགས",
+      "emb_native": "គណៈកម្មាធិការជាតិរៀបចំការបោះឆ្នោត",
+      "chamber_name": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly)",
+      "legal_citation": "རྩ་ཁྲིམས (ཁམ་པོ་ཛ།) (དོན་ཚན 150 གསར་པ)",
+      "legal_summary": "ཁམ་པོ་ཛ། — རང་དབང་ལྷན་ཚོགས ནི་ ཕོམ་ཕེན། ལ་ཡོད་པའི་ རང་དབང་ལྷན་ཚོགས ཡིན། ཁྲིམས་གཞི་: རྩ་ཁྲིམས (ཁམ་པོ་ཛ།) (དོན་ཚན 150 གསར་པ)།",
+      "elections_conducted": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "རྩ་ཁྲིམས (ཁམ་པོ་ཛ།) (དོན་ཚན 150 གསར་པ) · ཕོམ་ཕེན།",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ ཁམ་པོ་ཛ། གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "125 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1997",
+          "title": "01 · རྩ་ཁྲིམས་གཞི་རྩ",
+          "detail": "ཁམ་པོ་ཛ། — རང་དབང་ལྷན་ཚོགས (ཕོམ་ཕེན།)"
+        },
+        {
+          "year": "Charter",
+          "title": "གཙོ་བོའི་ཁྲིམས་ཡིག",
+          "detail": "རྩ་ཁྲིམས (ཁམ་པོ་ཛ།) (དོན་ཚན 150 གསར་པ)"
+        },
+        {
+          "year": "2023",
+          "title": "འོས་བསྡུ",
+          "detail": "2023-07-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2019-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "18",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འོས་བསྡུ",
+          "title": "List Proportional Representation",
+          "body": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Bicameral",
+          "body": "25 (24 Provinces & Phnom Penh Municipality)"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "ཁམ་པོ་ཛ། — རང་དབང་ལྷན་ཚོགས",
+          "body": "ཕོམ་ཕེན། (2019-12-01)"
+        }
+      ]
+    },
+    "KP": {
+      "name": "བྱང་ཀོ་རི་ཡ།",
+      "capital": "ཕོང་ཡང་།",
+      "emb_name": "བྱང་ཀོ་རི་ཡ། — སྲིད་གཞུང་ / ལྷན་ཁང",
+      "emb_native": "조선민주주의인민공화국 중앙선거지도위원회",
+      "chamber_name": "Choe Go In Min Hoe Ui (Supreme People's Assembly)",
+      "legal_citation": "སྤྱི་ཚོགས་རིང་ལུགས་རྩ་ཁྲིམས (བྱང་ཀོ་རི་ཡ།)",
+      "legal_summary": "བྱང་ཀོ་རི་ཡ། — སྲིད་གཞུང་ / ལྷན་ཁང ནི་ ཕོང་ཡང་། ལ་ཡོད་པའི་ སྲིད་གཞུང་ / ལྷན་ཁང ཡིན། ཁྲིམས་གཞི་: སྤྱི་ཚོགས་རིང་ལུགས་རྩ་ཁྲིམས (བྱང་ཀོ་རི་ཡ།)།",
+      "elections_conducted": "Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided)) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 17 ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "སྤྱི་ཚོགས་རིང་ལུགས་རྩ་ཁྲིམས (བྱང་ཀོ་རི་ཡ།) · ཕོང་ཡང་།",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ བྱང་ཀོ་རི་ཡ། གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "687 · East Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "གཙོ་བོའི་ཁྲིམས་ཡིག",
+          "detail": "སྤྱི་ཚོགས་རིང་ལུགས་རྩ་ཁྲིམས (བྱང་ཀོ་རི་ཡ།)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "17",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 17 ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འོས་བསྡུ",
+          "title": "Single-Candidate Constituency (State-Guided)",
+          "body": "Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided)) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Unicameral",
+          "body": "9 Provinces & 4 Special Cities"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "བྱང་ཀོ་རི་ཡ། — སྲིད་གཞུང་ / ལྷན་ཁང",
+          "body": "ཕོང་ཡང་། (2005-01-01)"
+        }
+      ]
+    },
+    "KR": {
+      "name": "ལྷོ་ཀོ་རི་ཡ།",
+      "capital": "སེ་ཨུལ།",
+      "emb_name": "ལྷོ་ཀོ་རི་ཡ། — རང་དབང་ལྷན་ཚོགས",
+      "emb_native": "중앙선거관리위원회",
+      "chamber_name": "Kuk Hoe (National Assembly)",
+      "legal_citation": "རྩ་ཁྲིམས སྤྱི་མཐུན་རྒྱལ་ཁབ Korea, དོན་ཚན 114–116",
+      "legal_summary": "ལྷོ་ཀོ་རི་ཡ། — རང་དབང་ལྷན་ཚོགས ནི་ སེ་ཨུལ། ལ་ཡོད་པའི་ རང་དབང་ལྷན་ཚོགས ཡིན། ཁྲིམས་གཞི་: རྩ་ཁྲིམས སྤྱི་མཐུན་རྒྱལ་ཁབ Korea, དོན་ཚན 114–116།",
+      "elections_conducted": "Kuk Hoe (National Assembly) (Unicameral, Semi-Mixed-Member Proportional) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "རྩ་ཁྲིམས སྤྱི་མཐུན་རྒྱལ་ཁབ Korea, དོན་ཚན 114–116 · སེ་ཨུལ།",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ ལྷོ་ཀོ་རི་ཡ། གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "300 · East Asia",
+      "timeline": [
+        {
+          "year": "1963",
+          "title": "01 · རྩ་ཁྲིམས་གཞི་རྩ",
+          "detail": "ལྷོ་ཀོ་རི་ཡ། — རང་དབང་ལྷན་ཚོགས (སེ་ཨུལ།)"
+        },
+        {
+          "year": "Charter",
+          "title": "གཙོ་བོའི་ཁྲིམས་ཡིག",
+          "detail": "རྩ་ཁྲིམས སྤྱི་མཐུན་རྒྱལ་ཁབ Korea, དོན་ཚན 114–116"
+        },
+        {
+          "year": "2024",
+          "title": "འོས་བསྡུ",
+          "detail": "2024-04-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "18",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འོས་བསྡུ",
+          "title": "Semi-Mixed-Member Proportional",
+          "body": "Kuk Hoe (National Assembly) (Unicameral, Semi-Mixed-Member Proportional) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Unicameral",
+          "body": "17 (9 Provinces, 6 Metropolitan Cities, 1 Special City & 1 Self-Governing City)"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "ལྷོ་ཀོ་རི་ཡ། — རང་དབང་ལྷན་ཚོགས",
+          "body": "སེ་ཨུལ། (2005-01-01)"
+        }
+      ]
+    },
+    "KW": {
+      "name": "ཁུ་ཝི་ཐི།",
+      "capital": "ཁུ་ཝི་ཐི།",
+      "emb_name": "ཁུ་ཝི་ཐི། — སྲིད་གཞུང་ / ལྷན་ཁང",
+      "emb_native": "إدارة شؤون الانتخابات",
+      "chamber_name": "Majles Al-Ommah (National Assembly)",
+      "legal_citation": "1962 རྩ་ཁྲིམས (ཁུ་ཝི་ཐི།) (མཚམས་བཞག (2024))",
+      "legal_summary": "ཁུ་ཝི་ཐི། — སྲིད་གཞུང་ / ལྷན་ཁང ནི་ ཁུ་ཝི་ཐི། ལ་ཡོད་པའི་ སྲིད་གཞུང་ / ལྷན་ཁང ཡིན། ཁྲིམས་གཞི་: 1962 རྩ་ཁྲིམས (ཁུ་ཝི་ཐི།) (མཚམས་བཞག (2024))།",
+      "elections_conducted": "Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV)) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 21 ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "1962 རྩ་ཁྲིམས (ཁུ་ཝི་ཐི།) (མཚམས་བཞག (2024)) · ཁུ་ཝི་ཐི།",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ ཁུ་ཝི་ཐི། གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "65 · West Asia",
+      "timeline": [
+        {
+          "year": "1962",
+          "title": "01 · རྩ་ཁྲིམས་གཞི་རྩ",
+          "detail": "ཁུ་ཝི་ཐི། — སྲིད་གཞུང་ / ལྷན་ཁང (ཁུ་ཝི་ཐི།)"
+        },
+        {
+          "year": "Charter",
+          "title": "གཙོ་བོའི་ཁྲིམས་ཡིག",
+          "detail": "1962 རྩ་ཁྲིམས (ཁུ་ཝི་ཐི།) (མཚམས་བཞག (2024))"
+        },
+        {
+          "year": "2024",
+          "title": "འོས་བསྡུ",
+          "detail": "2024-04-04"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "21",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 21 ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འོས་བསྡུ",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV)) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Unicameral",
+          "body": "6 Governorates"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "ཁུ་ཝི་ཐི། — སྲིད་གཞུང་ / ལྷན་ཁང",
+          "body": "ཁུ་ཝི་ཐི། (2024-02-01)"
+        }
+      ]
+    },
+    "KZ": {
+      "name": "ཀཛ་ཀིསུ་གཏན།",
+      "capital": "ཨ་སི་ཐ་ན།",
+      "emb_name": "ཀཛ་ཀིསུ་གཏན། — རང་དབང་ལྷན་ཚོགས",
+      "emb_native": "Қазақстан Республикасы Орталық сайлау комиссиясы",
+      "chamber_name": "Kurultai",
+      "legal_citation": "2026 བསྐྱར་བཅོས རྩ་ཁྲིམས (ཀཛ་ཀིསུ་གཏན།)",
+      "legal_summary": "ཀཛ་ཀིསུ་གཏན། — རང་དབང་ལྷན་ཚོགས ནི་ ཨ་སི་ཐ་ན། ལ་ཡོད་པའི་ རང་དབང་ལྷན་ཚོགས ཡིན། ཁྲིམས་གཞི་: 2026 བསྐྱར་བཅོས རྩ་ཁྲིམས (ཀཛ་ཀིསུ་གཏན།)།",
+      "elections_conducted": "Kurultai (Unicameral, List Proportional Representation) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "2026 བསྐྱར་བཅོས རྩ་ཁྲིམས (ཀཛ་ཀིསུ་གཏན།) · ཨ་སི་ཐ་ན།",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ ཀཛ་ཀིསུ་གཏན། གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "145 · Central Asia",
+      "timeline": [
+        {
+          "year": "1993",
+          "title": "འོས་བསྡུ",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "1995",
+          "title": "01 · རྩ་ཁྲིམས་གཞི་རྩ",
+          "detail": "ཀཛ་ཀིསུ་གཏན། — རང་དབང་ལྷན་ཚོགས (ཨ་སི་ཐ་ན།)"
+        },
+        {
+          "year": "2023",
+          "title": "འོས་བསྡུ",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2026-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "18",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འོས་བསྡུ",
+          "title": "List Proportional Representation",
+          "body": "Kurultai (Unicameral, List Proportional Representation) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Unicameral",
+          "body": "20 (17 Regions & 3 Cities: Astana, Almaty, Shymkent)"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "ཀཛ་ཀིསུ་གཏན། — རང་དབང་ལྷན་ཚོགས",
+          "body": "ཨ་སི་ཐ་ན། (2026-07-01)"
+        }
+      ]
+    },
+    "LA": {
+      "name": "ལའོ་སུ།",
+      "capital": "ཝིན་ཆིའང་",
+      "emb_name": "ལའོ་སུ། — སྲིད་གཞུང་ / ལྷན་ཁང",
+      "emb_native": "ຄະນະກຳມະການເລືອກຕັ້ງລະດັບຊາດ",
+      "chamber_name": "Sapha Heng Xat (National Assembly)",
+      "legal_citation": "རྩ་ཁྲིམས (ལའོ་སུ།)",
+      "legal_summary": "ལའོ་སུ། — སྲིད་གཞུང་ / ལྷན་ཁང ནི་ ཝིན་ཆིའང་ ལ་ཡོད་པའི་ སྲིད་གཞུང་ / ལྷན་ཁང ཡིན། ཁྲིམས་གཞི་: རྩ་ཁྲིམས (ལའོ་སུ།)།",
+      "elections_conducted": "Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "རྩ་ཁྲིམས (ལའོ་སུ།) · ཝིན་ཆིའང་",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ ལའོ་སུ། གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "175 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "གཙོ་བོའི་ཁྲིམས་ཡིག",
+          "detail": "རྩ་ཁྲིམས (ལའོ་སུ།)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "18",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འོས་བསྡུ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Unicameral",
+          "body": "18 (17 Provinces & Vientiane Prefecture)"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "ལའོ་སུ། — སྲིད་གཞུང་ / ལྷན་ཁང",
+          "body": "ཝིན་ཆིའང་ (2026-02-22)"
+        }
+      ]
+    },
+    "LB": {
+      "name": "ལེ་པ་ནོན།",
+      "capital": "པེ་རུ་ཐེ།",
+      "emb_name": "ལེ་པ་ནོན། — མཉམ་འདྲེས་ལྟ་རྟོག",
+      "emb_native": "هيئة الإشراف على الانتخابات",
+      "chamber_name": "Majlis Al-Nuwwab (National Assembly)",
+      "legal_citation": "རྩ་ཁྲིམས (ལེ་པ་ནོན།)",
+      "legal_summary": "ལེ་པ་ནོན། — མཉམ་འདྲེས་ལྟ་རྟོག ནི་ པེ་རུ་ཐེ། ལ་ཡོད་པའི་ མཉམ་འདྲེས་ལྟ་རྟོག ཡིན། ཁྲིམས་གཞི་: རྩ་ཁྲིམས (ལེ་པ་ནོན།)།",
+      "elections_conducted": "Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 21 ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "རྩ་ཁྲིམས (ལེ་པ་ནོན།) · པེ་རུ་ཐེ།",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ ལེ་པ་ནོན། གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "128 · West Asia",
+      "timeline": [
+        {
+          "year": "2017",
+          "title": "01 · རྩ་ཁྲིམས་གཞི་རྩ",
+          "detail": "ལེ་པ་ནོན། — མཉམ་འདྲེས་ལྟ་རྟོག (པེ་རུ་ཐེ།)"
+        },
+        {
+          "year": "Charter",
+          "title": "གཙོ་བོའི་ཁྲིམས་ཡིག",
+          "detail": "རྩ་ཁྲིམས (ལེ་པ་ནོན།)"
+        },
+        {
+          "year": "2022",
+          "title": "འོས་བསྡུ",
+          "detail": "2022-05-15"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "21",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 21 ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འོས་བསྡུ",
+          "title": "List Proportional Representation",
+          "body": "Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Unicameral",
+          "body": "9 Governorates"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "ལེ་པ་ནོན། — མཉམ་འདྲེས་ལྟ་རྟོག",
+          "body": "པེ་རུ་ཐེ། (2020-01-01)"
+        }
+      ]
+    },
+    "LK": {
+      "name": "སེང་ག་གླིང་།",
+      "capital": "ཁོ་ལུམ་པོ།",
+      "emb_name": "སེང་ག་གླིང་། — རང་དབང་ལྷན་ཚོགས",
+      "emb_native": "මැතිවරණ කොමිෂන් සභාව",
+      "chamber_name": "Parliament",
+      "legal_citation": "རྩ་ཁྲིམས (སེང་ག་གླིང་།), ལེའུ XIV A (19th & 21st བསྐྱར་བཅོས)",
+      "legal_summary": "སེང་ག་གླིང་། — རང་དབང་ལྷན་ཚོགས ནི་ ཁོ་ལུམ་པོ། ལ་ཡོད་པའི་ རང་དབང་ལྷན་ཚོགས ཡིན། ཁྲིམས་གཞི་: རྩ་ཁྲིམས (སེང་ག་གླིང་།), ལེའུ XIV A (19th & 21st བསྐྱར་བཅོས)།",
+      "elections_conducted": "Parliament (Unicameral, List Proportional Representation) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "རྩ་ཁྲིམས (སེང་ག་གླིང་།), ལེའུ XIV A (19th & 21st བསྐྱར་བཅོས) · ཁོ་ལུམ་པོ།",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ སེང་ག་གླིང་། གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "225 · South Asia",
+      "timeline": [
+        {
+          "year": "2015",
+          "title": "01 · རྩ་ཁྲིམས་གཞི་རྩ",
+          "detail": "སེང་ག་གླིང་། — རང་དབང་ལྷན་ཚོགས (ཁོ་ལུམ་པོ།)"
+        },
+        {
+          "year": "Charter",
+          "title": "གཙོ་བོའི་ཁྲིམས་ཡིག",
+          "detail": "རྩ་ཁྲིམས (སེང་ག་གླིང་།), ལེའུ XIV A (19th & 21st བསྐྱར་བཅོས)"
+        },
+        {
+          "year": "2024",
+          "title": "འོས་བསྡུ",
+          "detail": "2024-11-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "18",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འོས་བསྡུ",
+          "title": "List Proportional Representation",
+          "body": "Parliament (Unicameral, List Proportional Representation) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Unicameral",
+          "body": "9 Provinces (25 Districts)"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "སེང་ག་གླིང་། — རང་དབང་ལྷན་ཚོགས",
+          "body": "ཁོ་ལུམ་པོ། (2005-01-01)"
+        }
+      ]
+    },
+    "MM": {
+      "name": "བྷར་མ།",
+      "capital": "Naypyidaw",
+      "emb_name": "བྷར་མ། — སྲིད་གཞུང་ / ལྷན་ཁང",
+      "emb_native": "ပြည်ထောင်စု ရွေးကောက်ပွဲ ကော်မရှင်",
+      "chamber_name": "Pyithu Hluttaw (House of Representatives)",
+      "legal_citation": "2008 རྩ་ཁྲིམས (དོན་ཚན 398–403)",
+      "legal_summary": "བྷར་མ། — སྲིད་གཞུང་ / ལྷན་ཁང ནི་ Naypyidaw ལ་ཡོད་པའི་ སྲིད་གཞུང་ / ལྷན་ཁང ཡིན། ཁྲིམས་གཞི་: 2008 རྩ་ཁྲིམས (དོན་ཚན 398–403)།",
+      "elections_conducted": "Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "2008 རྩ་ཁྲིམས (དོན་ཚན 398–403) · Naypyidaw",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ བྷར་མ། གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "440 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2010",
+          "title": "01 · རྩ་ཁྲིམས་གཞི་རྩ",
+          "detail": "བྷར་མ། — སྲིད་གཞུང་ / ལྷན་ཁང (Naypyidaw)"
+        },
+        {
+          "year": "Charter",
+          "title": "གཙོ་བོའི་ཁྲིམས་ཡིག",
+          "detail": "2008 རྩ་ཁྲིམས (དོན་ཚན 398–403)"
+        },
+        {
+          "year": "2020",
+          "title": "འོས་བསྡུ",
+          "detail": "2020-11-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2022-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "18",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འོས་བསྡུ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Bicameral",
+          "body": "15 (7 Regions, 7 States & Naypyidaw Union Territory)"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "བྷར་མ། — སྲིད་གཞུང་ / ལྷན་ཁང",
+          "body": "Naypyidaw (2022-03-01)"
+        }
+      ]
+    },
+    "MN": {
+      "name": "མོང་གོལ།",
+      "capital": "ཝུ་ལན་བ་ཐུར",
+      "emb_name": "མོང་གོལ། — རང་དབང་ལྷན་ཚོགས",
+      "emb_native": "Монгол Улсын Сонгуулийн Ерөнхий Хороо",
+      "chamber_name": "Ulsiin Ih Hural (State Great Hural)",
+      "legal_citation": "རྩ་ཁྲིམས (མོང་གོལ།) (1992)",
+      "legal_summary": "མོང་གོལ། — རང་དབང་ལྷན་ཚོགས ནི་ ཝུ་ལན་བ་ཐུར ལ་ཡོད་པའི་ རང་དབང་ལྷན་ཚོགས ཡིན། ཁྲིམས་གཞི་: རྩ་ཁྲིམས (མོང་གོལ།) (1992)།",
+      "elections_conducted": "Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "རྩ་ཁྲིམས (མོང་གོལ།) (1992) · ཝུ་ལན་བ་ཐུར",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ མོང་གོལ། གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "126 · East Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · རྩ་ཁྲིམས་གཞི་རྩ",
+          "detail": "མོང་གོལ། — རང་དབང་ལྷན་ཚོགས (ཝུ་ལན་བ་ཐུར)"
+        },
+        {
+          "year": "Charter",
+          "title": "གཙོ་བོའི་ཁྲིམས་ཡིག",
+          "detail": "རྩ་ཁྲིམས (མོང་གོལ།) (1992)"
+        },
+        {
+          "year": "2024",
+          "title": "འོས་བསྡུ",
+          "detail": "2024-06-28"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2024-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "18",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འོས་བསྡུ",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Unicameral",
+          "body": "22 (21 Aimags & Ulaanbaatar Capital City)"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "མོང་གོལ། — རང་དབང་ལྷན་ཚོགས",
+          "body": "ཝུ་ལན་བ་ཐུར (2024-06-01)"
+        }
+      ]
+    },
+    "MV": {
+      "name": "མལ་དི་ཝེསུ།",
+      "capital": "མ་ལེ།",
+      "emb_name": "མལ་དི་ཝེསུ། — རང་དབང་ལྷན་ཚོགས",
+      "emb_native": "އިލެކްޝަންސް ކޮމިޝަން",
+      "chamber_name": "Majlis (People's Majlis)",
+      "legal_citation": "རྩ་ཁྲིམས (སྤྱི་མཐུན་རྒྱལ་ཁབ མལ་དི་ཝེསུ།) (2008), དོན་ཚན 167–178",
+      "legal_summary": "མལ་དི་ཝེསུ། — རང་དབང་ལྷན་ཚོགས ནི་ མ་ལེ། ལ་ཡོད་པའི་ རང་དབང་ལྷན་ཚོགས ཡིན། ཁྲིམས་གཞི་: རྩ་ཁྲིམས (སྤྱི་མཐུན་རྒྱལ་ཁབ མལ་དི་ཝེསུ།) (2008), དོན་ཚན 167–178།",
+      "elections_conducted": "Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "རྩ་ཁྲིམས (སྤྱི་མཐུན་རྒྱལ་ཁབ མལ་དི་ཝེསུ།) (2008), དོན་ཚན 167–178 · མ་ལེ།",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ མལ་དི་ཝེསུ། གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "93 · South Asia",
+      "timeline": [
+        {
+          "year": "2008",
+          "title": "01 · རྩ་ཁྲིམས་གཞི་རྩ",
+          "detail": "མལ་དི་ཝེསུ། — རང་དབང་ལྷན་ཚོགས (མ་ལེ།)"
+        },
+        {
+          "year": "Charter",
+          "title": "གཙོ་བོའི་ཁྲིམས་ཡིག",
+          "detail": "རྩ་ཁྲིམས (སྤྱི་མཐུན་རྒྱལ་ཁབ མལ་དི་ཝེསུ།) (2008), དོན་ཚན 167–178"
+        },
+        {
+          "year": "2024",
+          "title": "འོས་བསྡུ",
+          "detail": "2024-04-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "18",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འོས་བསྡུ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Unicameral",
+          "body": "20 Atolls & 5 Cities"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "མལ་དི་ཝེསུ། — རང་དབང་ལྷན་ཚོགས",
+          "body": "མ་ལེ། (2024-04-01)"
+        }
+      ]
+    },
+    "MY": {
+      "name": "མ་ལ་ཤི་ཡ།",
+      "capital": "ཁལ་ལུང་ཕུ།",
+      "emb_name": "མ་ལ་ཤི་ཡ། — རང་དབང་ལྷན་ཚོགས",
+      "emb_native": "Suruhanjaya Pilihan Raya Malaysia",
+      "chamber_name": "Dewan Rakyat (House of Representatives)",
+      "legal_citation": "མཉམ་འབྲེལ་རྩ་ཁྲིམས (མ་ལ་ཤི་ཡ།), དོན་ཚན 113–120",
+      "legal_summary": "མ་ལ་ཤི་ཡ། — རང་དབང་ལྷན་ཚོགས ནི་ ཁལ་ལུང་ཕུ། ལ་ཡོད་པའི་ རང་དབང་ལྷན་ཚོགས ཡིན། ཁྲིམས་གཞི་: མཉམ་འབྲེལ་རྩ་ཁྲིམས (མ་ལ་ཤི་ཡ།), དོན་ཚན 113–120།",
+      "elections_conducted": "Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "མཉམ་འབྲེལ་རྩ་ཁྲིམས (མ་ལ་ཤི་ཡ།), དོན་ཚན 113–120 · ཁལ་ལུང་ཕུ།",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ མ་ལ་ཤི་ཡ། གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "223 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1957",
+          "title": "01 · རྩ་ཁྲིམས་གཞི་རྩ",
+          "detail": "མ་ལ་ཤི་ཡ། — རང་དབང་ལྷན་ཚོགས (ཁལ་ལུང་ཕུ།)"
+        },
+        {
+          "year": "Charter",
+          "title": "གཙོ་བོའི་ཁྲིམས་ཡིག",
+          "detail": "མཉམ་འབྲེལ་རྩ་ཁྲིམས (མ་ལ་ཤི་ཡ།), དོན་ཚན 113–120"
+        },
+        {
+          "year": "2022",
+          "title": "འོས་བསྡུ",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2022-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "18",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འོས་བསྡུ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Bicameral",
+          "body": "16 (13 States & 3 Federal Territories)"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "མ་ལ་ཤི་ཡ། — རང་དབང་ལྷན་ཚོགས",
+          "body": "ཁལ་ལུང་ཕུ། (2022-12-01)"
+        }
+      ]
+    },
+    "NP": {
+      "name": "བལ་ཡུལ།",
+      "capital": "ཀ་ཏ་མན་ཏུ།",
+      "emb_name": "བལ་ཡུལ། — རང་དབང་ལྷན་ཚོགས",
+      "emb_native": "निर्वाचन आयोग, नेपाल",
+      "chamber_name": "Pratinidhi Sabha (House of Representatives)",
+      "legal_citation": "རྩ་ཁྲིམས (བལ་ཡུལ།) (2015), ཆ་ཤས 24 (དོན་ཚན 245–247)",
+      "legal_summary": "བལ་ཡུལ། — རང་དབང་ལྷན་ཚོགས ནི་ ཀ་ཏ་མན་ཏུ། ལ་ཡོད་པའི་ རང་དབང་ལྷན་ཚོགས ཡིན། ཁྲིམས་གཞི་: རྩ་ཁྲིམས (བལ་ཡུལ།) (2015), ཆ་ཤས 24 (དོན་ཚན 245–247)།",
+      "elections_conducted": "Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "རྩ་ཁྲིམས (བལ་ཡུལ།) (2015), ཆ་ཤས 24 (དོན་ཚན 245–247) · ཀ་ཏ་མན་ཏུ།",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ བལ་ཡུལ། གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "275 · South Asia",
+      "timeline": [
+        {
+          "year": "1951",
+          "title": "01 · རྩ་ཁྲིམས་གཞི་རྩ",
+          "detail": "བལ་ཡུལ། — རང་དབང་ལྷན་ཚོགས (ཀ་ཏ་མན་ཏུ།)"
+        },
+        {
+          "year": "Charter",
+          "title": "གཙོ་བོའི་ཁྲིམས་ཡིག",
+          "detail": "རྩ་ཁྲིམས (བལ་ཡུལ།) (2015), ཆ་ཤས 24 (དོན་ཚན 245–247)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "18",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འོས་བསྡུ",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Bicameral",
+          "body": "7 Provinces (77 Districts)"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "བལ་ཡུལ། — རང་དབང་ལྷན་ཚོགས",
+          "body": "ཀ་ཏ་མན་ཏུ། (2026-01-25)"
+        }
+      ]
+    },
+    "OM": {
+      "name": "ཨོ་མན།",
+      "capital": "མི་སི་ཁ་ཁྲི།",
+      "emb_name": "ཨོ་མན། — སྲིད་གཞུང་ / ལྷན་ཁང",
+      "emb_native": "اللجنة الرئيسية للانتخابات",
+      "chamber_name": "Majles A'Shura (Shura Council)",
+      "legal_citation": "གཞི་རྩའི་སྒྲིག་གཞི (རྒྱལ་ཁབ) (2021 རྒྱལ་པོའི་བཀའ)",
+      "legal_summary": "ཨོ་མན། — སྲིད་གཞུང་ / ལྷན་ཁང ནི་ མི་སི་ཁ་ཁྲི། ལ་ཡོད་པའི་ སྲིད་གཞུང་ / ལྷན་ཁང ཡིན། ཁྲིམས་གཞི་: གཞི་རྩའི་སྒྲིག་གཞི (རྒྱལ་ཁབ) (2021 རྒྱལ་པོའི་བཀའ)།",
+      "elections_conducted": "Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 21 ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "གཞི་རྩའི་སྒྲིག་གཞི (རྒྱལ་ཁབ) (2021 རྒྱལ་པོའི་བཀའ) · མི་སི་ཁ་ཁྲི།",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ ཨོ་མན། གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "90 · West Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · རྩ་ཁྲིམས་གཞི་རྩ",
+          "detail": "ཨོ་མན། — སྲིད་གཞུང་ / ལྷན་ཁང (མི་སི་ཁ་ཁྲི།)"
+        },
+        {
+          "year": "Charter",
+          "title": "གཙོ་བོའི་ཁྲིམས་ཡིག",
+          "detail": "གཞི་རྩའི་སྒྲིག་གཞི (རྒྱལ་ཁབ) (2021 རྒྱལ་པོའི་བཀའ)"
+        },
+        {
+          "year": "2023",
+          "title": "འོས་བསྡུ",
+          "detail": "2023-10-29"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2023-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "21",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 21 ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འོས་བསྡུ",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Bicameral",
+          "body": "11 Governorates"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "ཨོ་མན། — སྲིད་གཞུང་ / ལྷན་ཁང",
+          "body": "མི་སི་ཁ་ཁྲི། (2023-11-01)"
+        }
+      ]
+    },
+    "PH": {
+      "name": "ཧྥི་ལི་པིན​།",
+      "capital": "མ་ནི་ལ།",
+      "emb_name": "ཧྥི་ལི་པིན​། — རང་དབང་ལྷན་ཚོགས",
+      "emb_native": "Komisyon sa Halalan",
+      "chamber_name": "Kapulungan Ng Mga Kinatawan (House of Representatives)",
+      "legal_citation": "1987 རྩ་ཁྲིམས ཧྥི་ལི་པིན​།, དོན་ཚན IX-C",
+      "legal_summary": "ཧྥི་ལི་པིན​། — རང་དབང་ལྷན་ཚོགས ནི་ མ་ནི་ལ། ལ་ཡོད་པའི་ རང་དབང་ལྷན་ཚོགས ཡིན། ཁྲིམས་གཞི་: 1987 རྩ་ཁྲིམས ཧྥི་ལི་པིན​།, དོན་ཚན IX-C།",
+      "elections_conducted": "Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "1987 རྩ་ཁྲིམས ཧྥི་ལི་པིན​།, དོན་ཚན IX-C · མ་ནི་ལ།",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ ཧྥི་ལི་པིན​། གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "317 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1940",
+          "title": "01 · རྩ་ཁྲིམས་གཞི་རྩ",
+          "detail": "ཧྥི་ལི་པིན​། — རང་དབང་ལྷན་ཚོགས (མ་ནི་ལ།)"
+        },
+        {
+          "year": "Charter",
+          "title": "གཙོ་བོའི་ཁྲིམས་ཡིག",
+          "detail": "1987 རྩ་ཁྲིམས ཧྥི་ལི་པིན​།, དོན་ཚན IX-C"
+        },
+        {
+          "year": "2025",
+          "title": "འོས་བསྡུ",
+          "detail": "2025-05-12"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2025-05-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "18",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འོས་བསྡུ",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Bicameral",
+          "body": "18 Regions (82 Provinces)"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "ཧྥི་ལི་པིན​། — རང་དབང་ལྷན་ཚོགས",
+          "body": "མ་ནི་ལ། (2025-05-12)"
+        }
+      ]
+    },
+    "PK": {
+      "name": "པ་ཀི་སི་ཐན",
+      "capital": "ཨི་སི་ལམ་བོ།",
+      "emb_name": "པ་ཀི་སི་ཐན — རང་དབང་ལྷན་ཚོགས",
+      "emb_native": "الیکشن کمیشن آف پاکستان",
+      "chamber_name": "National Assembly",
+      "legal_citation": "རྩ་ཁྲིམས (པ་ཀི་སི་ཐན), ཆ་ཤས VIII (དོན་ཚན 213–226)",
+      "legal_summary": "པ་ཀི་སི་ཐན — རང་དབང་ལྷན་ཚོགས ནི་ ཨི་སི་ལམ་བོ། ལ་ཡོད་པའི་ རང་དབང་ལྷན་ཚོགས ཡིན། ཁྲིམས་གཞི་: རྩ་ཁྲིམས (པ་ཀི་སི་ཐན), ཆ་ཤས VIII (དོན་ཚན 213–226)།",
+      "elections_conducted": "National Assembly (Bicameral, First-Past-the-Post (FPTP)) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "རྩ་ཁྲིམས (པ་ཀི་སི་ཐན), ཆ་ཤས VIII (དོན་ཚན 213–226) · ཨི་སི་ལམ་བོ།",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ པ་ཀི་སི་ཐན གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "266 · South Asia",
+      "timeline": [
+        {
+          "year": "1956",
+          "title": "01 · རྩ་ཁྲིམས་གཞི་རྩ",
+          "detail": "པ་ཀི་སི་ཐན — རང་དབང་ལྷན་ཚོགས (ཨི་སི་ལམ་བོ།)"
+        },
+        {
+          "year": "Charter",
+          "title": "གཙོ་བོའི་ཁྲིམས་ཡིག",
+          "detail": "རྩ་ཁྲིམས (པ་ཀི་སི་ཐན), ཆ་ཤས VIII (དོན་ཚན 213–226)"
+        },
+        {
+          "year": "2024",
+          "title": "འོས་བསྡུ",
+          "detail": "2024-02-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "18",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འོས་བསྡུ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "National Assembly (Bicameral, First-Past-the-Post (FPTP)) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Bicameral",
+          "body": "4 Provinces & 1 Federal Territory (ICT)"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "པ་ཀི་སི་ཐན — རང་དབང་ལྷན་ཚོགས",
+          "body": "ཨི་སི་ལམ་བོ། (2024-04-01)"
+        }
+      ]
+    },
+    "PS": {
+      "name": "Palestine",
+      "capital": "East Jerusalem",
+      "emb_name": "Palestine — རང་དབང་ལྷན་ཚོགས",
+      "emb_native": "لجنة الانتخابات المركزية الفلسطينية",
+      "chamber_name": "Palestine",
+      "legal_citation": "པེ་ལེསི་ཊེན་གཞི་རྩའི་ཁྲིམས",
+      "legal_summary": "Palestine — རང་དབང་ལྷན་ཚོགས ནི་ East Jerusalem ལ་ཡོད་པའི་ རང་དབང་ལྷན་ཚོགས ཡིན། ཁྲིམས་གཞི་: པེ་ལེསི་ཊེན་གཞི་རྩའི་ཁྲིམས།",
+      "elections_conducted": "Palestine (not_applicable, Not applicable) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ — ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "པེ་ལེསི་ཊེན་གཞི་རྩའི་ཁྲིམས · East Jerusalem",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ Palestine གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "0 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · རྩ་ཁྲིམས་གཞི་རྩ",
+          "detail": "Palestine — རང་དབང་ལྷན་ཚོགས (East Jerusalem)"
+        },
+        {
+          "year": "Charter",
+          "title": "གཙོ་བོའི་ཁྲིམས་ཡིག",
+          "detail": "པེ་ལེསི་ཊེན་གཞི་རྩའི་ཁྲིམས"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2026-12-27)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "—",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ — ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འོས་བསྡུ",
+          "title": "Not applicable",
+          "body": "Palestine (not_applicable, Not applicable) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "not_applicable",
+          "body": "16 Governorates (11 West Bank, 5 Gaza Strip)"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "Palestine — རང་དབང་ལྷན་ཚོགས",
+          "body": "East Jerusalem (2026-12-27)"
+        }
+      ]
+    },
+    "QA": {
+      "name": "ཁ་ཏར།",
+      "capital": "དྷོ་ཧ།",
+      "emb_name": "ཁ་ཏར། — གྲོས་འདྲི་ / གྲོང་སྡེ",
+      "emb_native": "اللجنة الإشرافية على انتخابات مجلس الشورى",
+      "chamber_name": "Majlis Al-Shura (Shura Council)",
+      "legal_citation": "རྩ་ཁྲིམས (ཁ་ཏར།) (བསྐྱར་བཅོས · 2024 མང་མོས་འོས་བསྡུ)",
+      "legal_summary": "ཁ་ཏར། — གྲོས་འདྲི་ / གྲོང་སྡེ ནི་ དྷོ་ཧ། ལ་ཡོད་པའི་ གྲོས་འདྲི་ / གྲོང་སྡེ ཡིན། ཁྲིམས་གཞི་: རྩ་ཁྲིམས (ཁ་ཏར།) (བསྐྱར་བཅོས · 2024 མང་མོས་འོས་བསྡུ)།",
+      "elections_conducted": "Majlis Al-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "རྩ་ཁྲིམས (ཁ་ཏར།) (བསྐྱར་བཅོས · 2024 མང་མོས་འོས་བསྡུ) · དྷོ་ཧ།",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ ཁ་ཏར། གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "གྲོས་འདྲི་ / གྲོང་སྡེ",
+      "timeline": [
+        {
+          "year": "2021",
+          "title": "01 · རྩ་ཁྲིམས་གཞི་རྩ",
+          "detail": "ཁ་ཏར། — གྲོས་འདྲི་ / གྲོང་སྡེ (དྷོ་ཧ།)"
+        },
+        {
+          "year": "Charter",
+          "title": "གཙོ་བོའི་ཁྲིམས་ཡིག",
+          "detail": "རྩ་ཁྲིམས (ཁ་ཏར།) (བསྐྱར་བཅོས · 2024 མང་མོས་འོས་བསྡུ)"
+        },
+        {
+          "year": "2025",
+          "title": "འོས་བསྡུ",
+          "detail": "2025-10-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2025-11-13)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "གྲོས་འདྲི་ / གྲོང་སྡེ",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འགོ་ཁྲིད་དང་བསྐོ་བཞག",
+          "title": "རྩ་ཁྲིམས (ཁ་ཏར།) (བསྐྱར་བཅོས · 2024 མང་མོས་འོས་བསྡུ)",
+          "body": "དྷོ་ཧ།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Unicameral",
+          "body": "8 Municipalities"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "ཁ་ཏར། — གྲོས་འདྲི་ / གྲོང་སྡེ",
+          "body": "དྷོ་ཧ། (2025-11-13)"
+        }
+      ]
+    },
+    "SA": {
+      "name": "སའུ་དི་ཨ་ར་པི་ཡ།",
+      "capital": "རིས་ཡག",
+      "emb_name": "སའུ་དི་ཨ་ར་པི་ཡ། — གྲོས་འདྲི་ / གྲོང་སྡེ",
+      "emb_native": "اللجنة العامة للانتخابات البلدية",
+      "chamber_name": "Majlis Ash-Shura (Shura Council)",
+      "legal_citation": "གཞི་རྩའི་ཁྲིམས (སྲིད་སྐྱོང) (1992)",
+      "legal_summary": "སའུ་དི་ཨ་ར་པི་ཡ། — གྲོས་འདྲི་ / གྲོང་སྡེ ནི་ རིས་ཡག ལ་ཡོད་པའི་ གྲོས་འདྲི་ / གྲོང་སྡེ ཡིན། ཁྲིམས་གཞི་: གཞི་རྩའི་ཁྲིམས (སྲིད་སྐྱོང) (1992)།",
+      "elections_conducted": "Majlis Ash-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ N/A ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "གཞི་རྩའི་ཁྲིམས (སྲིད་སྐྱོང) (1992) · རིས་ཡག",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ སའུ་དི་ཨ་ར་པི་ཡ། གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "གྲོས་འདྲི་ / གྲོང་སྡེ",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "འོས་བསྡུ",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2005",
+          "title": "འོས་བསྡུ",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2015",
+          "title": "འོས་བསྡུ",
+          "detail": "2024-09-02"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "གྲོས་འདྲི་ / གྲོང་སྡེ",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ N/A ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འགོ་ཁྲིད་དང་བསྐོ་བཞག",
+          "title": "གཞི་རྩའི་ཁྲིམས (སྲིད་སྐྱོང) (1992)",
+          "body": "རིས་ཡག"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Unicameral",
+          "body": "13 Administrative Regions"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "སའུ་དི་ཨ་ར་པི་ཡ། — གྲོས་འདྲི་ / གྲོང་སྡེ",
+          "body": "རིས་ཡག (2020-10-01)"
+        }
+      ]
+    },
+    "SG": {
+      "name": "སེང་ག་ཕོར།",
+      "capital": "སེང་ག་ཕོར།",
+      "emb_name": "སེང་ག་ཕོར། — སྲིད་གཞུང་ / ལྷན་ཁང",
+      "emb_native": "Jabatan Pilihan Raya Singapura",
+      "chamber_name": "Parliament",
+      "legal_citation": "རྩ་ཁྲིམས (སེང་ག་ཕོར།), ཆ་ཤས VI",
+      "legal_summary": "སེང་ག་ཕོར། — སྲིད་གཞུང་ / ལྷན་ཁང ནི་ སེང་ག་ཕོར། ལ་ཡོད་པའི་ སྲིད་གཞུང་ / ལྷན་ཁང ཡིན། ཁྲིམས་གཞི་: རྩ་ཁྲིམས (སེང་ག་ཕོར།), ཆ་ཤས VI།",
+      "elections_conducted": "Parliament (Unicameral, Multi-Member GRC & SMC (FPTP)) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 21 ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "རྩ་ཁྲིམས (སེང་ག་ཕོར།), ཆ་ཤས VI · སེང་ག་ཕོར།",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ སེང་ག་ཕོར། གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "108 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · རྩ་ཁྲིམས་གཞི་རྩ",
+          "detail": "སེང་ག་ཕོར། — སྲིད་གཞུང་ / ལྷན་ཁང (སེང་ག་ཕོར།)"
+        },
+        {
+          "year": "Charter",
+          "title": "གཙོ་བོའི་ཁྲིམས་ཡིག",
+          "detail": "རྩ་ཁྲིམས (སེང་ག་ཕོར།), ཆ་ཤས VI"
+        },
+        {
+          "year": "2025",
+          "title": "འོས་བསྡུ",
+          "detail": "2025-05-03"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2025-05-03)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "21",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 21 ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འོས་བསྡུ",
+          "title": "Multi-Member GRC & SMC (FPTP)",
+          "body": "Parliament (Unicameral, Multi-Member GRC & SMC (FPTP)) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Unicameral",
+          "body": "City-State (5 CDC Districts; dynamic SMCs & GRCs)"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "སེང་ག་ཕོར། — སྲིད་གཞུང་ / ལྷན་ཁང",
+          "body": "སེང་ག་ཕོར། (2025-05-03)"
+        }
+      ]
+    },
+    "SY": {
+      "name": "སི་རི་ཡ།",
+      "capital": "དྷ་མ་སི་ཁོ་སི།",
+      "emb_name": "སི་རི་ཡ། — གྲོས་འདྲི་ / གྲོང་སྡེ",
+      "emb_native": "اللجنة القضائية العليا للانتخابات",
+      "chamber_name": "Majlis ash-Sha'ab (People's Assembly)",
+      "legal_citation": "2025 གནས་སྐབས་རྩ་ཁྲིམས (2024)",
+      "legal_summary": "སི་རི་ཡ། — གྲོས་འདྲི་ / གྲོང་སྡེ ནི་ དྷ་མ་སི་ཁོ་སི། ལ་ཡོད་པའི་ གྲོས་འདྲི་ / གྲོང་སྡེ ཡིན། ཁྲིམས་གཞི་: 2025 གནས་སྐབས་རྩ་ཁྲིམས (2024)།",
+      "elections_conducted": "Majlis ash-Sha'ab (People's Assembly) (Unicameral, Transitional (2025 Constitutional Declaration)) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "2025 གནས་སྐབས་རྩ་ཁྲིམས (2024) · དྷ་མ་སི་ཁོ་སི།",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ སི་རི་ཡ། གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "གྲོས་འདྲི་ / གྲོང་སྡེ",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "འོས་བསྡུ",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2024",
+          "title": "འོས་བསྡུ",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2025",
+          "title": "འོས་བསྡུ",
+          "detail": "2025-10-05"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "གྲོས་འདྲི་ / གྲོང་སྡེ",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འགོ་ཁྲིད་དང་བསྐོ་བཞག",
+          "title": "2025 གནས་སྐབས་རྩ་ཁྲིམས (2024)",
+          "body": "དྷ་མ་སི་ཁོ་སི།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Unicameral",
+          "body": "14 Governorates"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "སི་རི་ཡ། — གྲོས་འདྲི་ / གྲོང་སྡེ",
+          "body": "དྷ་མ་སི་ཁོ་སི། (2025-12-18)"
+        }
+      ]
+    },
+    "TH": {
+      "name": "ཐའི་ལེན།",
+      "capital": "པན་ཀོག",
+      "emb_name": "ཐའི་ལེན། — རང་དབང་ལྷན་ཚོགས",
+      "emb_native": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "chamber_name": "Saphaphuthan Ratsadon (House of Representatives)",
+      "legal_citation": "2017 རྩ་ཁྲིམས (ཐའི་ལེན།), ལེའུ XII (དོན་ཚན 222–227)",
+      "legal_summary": "ཐའི་ལེན། — རང་དབང་ལྷན་ཚོགས ནི་ པན་ཀོག ལ་ཡོད་པའི་ རང་དབང་ལྷན་ཚོགས ཡིན། ཁྲིམས་གཞི་: 2017 རྩ་ཁྲིམས (ཐའི་ལེན།), ལེའུ XII (དོན་ཚན 222–227)།",
+      "elections_conducted": "Saphaphuthan Ratsadon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "2017 རྩ་ཁྲིམས (ཐའི་ལེན།), ལེའུ XII (དོན་ཚན 222–227) · པན་ཀོག",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ ཐའི་ལེན། གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · རྩ་ཁྲིམས་གཞི་རྩ",
+          "detail": "ཐའི་ལེན། — རང་དབང་ལྷན་ཚོགས (པན་ཀོག)"
+        },
+        {
+          "year": "Charter",
+          "title": "གཙོ་བོའི་ཁྲིམས་ཡིག",
+          "detail": "2017 རྩ་ཁྲིམས (ཐའི་ལེན།), ལེའུ XII (དོན་ཚན 222–227)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "18",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འོས་བསྡུ",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Saphaphuthan Ratsadon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Bicameral",
+          "body": "77 (76 Provinces & Bangkok Special Administrative Area)"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "ཐའི་ལེན། — རང་དབང་ལྷན་ཚོགས",
+          "body": "པན་ཀོག (2024-07-26)"
+        }
+      ]
+    },
+    "TJ": {
+      "name": "ཐ་ཇི་ཁེ་སི་ཏན།",
+      "capital": "དུ་ཤང་པེ།",
+      "emb_name": "ཐ་ཇི་ཁེ་སི་ཏན། — སྲིད་གཞུང་ / ལྷན་ཁང",
+      "emb_native": "Комиссияи марказии интихобот ва раъйпурсӣ",
+      "chamber_name": "Majlisi namoyandogon (House of Representatives)",
+      "legal_citation": "རྩ་ཁྲིམས (ཐ་ཇི་ཁེ་སི་ཏན།)",
+      "legal_summary": "ཐ་ཇི་ཁེ་སི་ཏན། — སྲིད་གཞུང་ / ལྷན་ཁང ནི་ དུ་ཤང་པེ། ལ་ཡོད་པའི་ སྲིད་གཞུང་ / ལྷན་ཁང ཡིན། ཁྲིམས་གཞི་: རྩ་ཁྲིམས (ཐ་ཇི་ཁེ་སི་ཏན།)།",
+      "elections_conducted": "Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "རྩ་ཁྲིམས (ཐ་ཇི་ཁེ་སི་ཏན།) · དུ་ཤང་པེ།",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ ཐ་ཇི་ཁེ་སི་ཏན། གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "63 · Central Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · རྩ་ཁྲིམས་གཞི་རྩ",
+          "detail": "ཐ་ཇི་ཁེ་སི་ཏན། — སྲིད་གཞུང་ / ལྷན་ཁང (དུ་ཤང་པེ།)"
+        },
+        {
+          "year": "Charter",
+          "title": "གཙོ་བོའི་ཁྲིམས་ཡིག",
+          "detail": "རྩ་ཁྲིམས (ཐ་ཇི་ཁེ་སི་ཏན།)"
+        },
+        {
+          "year": "2025",
+          "title": "འོས་བསྡུ",
+          "detail": "2025-03-02"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2021-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "18",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འོས་བསྡུ",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Bicameral",
+          "body": "5 (2 Regions, GBAO Autonomous Region, Districts of Republican Subordination & Dushanbe)"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "ཐ་ཇི་ཁེ་སི་ཏན། — སྲིད་གཞུང་ / ལྷན་ཁང",
+          "body": "དུ་ཤང་པེ། (2021-12-01)"
+        }
+      ]
+    },
+    "TL": {
+      "name": "ཤར་ཏིམོར།",
+      "capital": "དྷི་ལི།",
+      "emb_name": "ཤར་ཏིམོར། — རང་དབང་ལྷན་ཚོགས",
+      "emb_native": "Comissão Nacional de Eleições",
+      "chamber_name": "National Parliament",
+      "legal_citation": "རྩ་ཁྲིམས (ཤར་ཏིམོར།), དོན་ཚན 65",
+      "legal_summary": "ཤར་ཏིམོར། — རང་དབང་ལྷན་ཚོགས ནི་ དྷི་ལི། ལ་ཡོད་པའི་ རང་དབང་ལྷན་ཚོགས ཡིན། ཁྲིམས་གཞི་: རྩ་ཁྲིམས (ཤར་ཏིམོར།), དོན་ཚན 65།",
+      "elections_conducted": "National Parliament (Unicameral, List Proportional Representation) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 17 ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "རྩ་ཁྲིམས (ཤར་ཏིམོར།), དོན་ཚན 65 · དྷི་ལི།",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ ཤར་ཏིམོར། གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "65 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · རྩ་ཁྲིམས་གཞི་རྩ",
+          "detail": "ཤར་ཏིམོར། — རང་དབང་ལྷན་ཚོགས (དྷི་ལི།)"
+        },
+        {
+          "year": "Charter",
+          "title": "གཙོ་བོའི་ཁྲིམས་ཡིག",
+          "detail": "རྩ་ཁྲིམས (ཤར་ཏིམོར།), དོན་ཚན 65"
+        },
+        {
+          "year": "2023",
+          "title": "འོས་བསྡུ",
+          "detail": "2023-05-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2007-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "17",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 17 ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འོས་བསྡུ",
+          "title": "List Proportional Representation",
+          "body": "National Parliament (Unicameral, List Proportional Representation) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Unicameral",
+          "body": "14 (13 Municipalities & Oecusse Special Region)"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "ཤར་ཏིམོར། — རང་དབང་ལྷན་ཚོགས",
+          "body": "དྷི་ལི། (2007-06-01)"
+        }
+      ]
+    },
+    "TM": {
+      "name": "ཏུརཀ་མེ་ནི་སུཏན།",
+      "capital": "ཨ་ཧྲི་ཁ་པད​།",
+      "emb_name": "ཏུརཀ་མེ་ནི་སུཏན། — སྲིད་གཞུང་ / ལྷན་ཁང",
+      "emb_native": "Türkmenistanda saýlawlary we sala salşyklary geçirmek boýunça merkezi topar",
+      "chamber_name": "Mejlis (Assembly)",
+      "legal_citation": "རྩ་ཁྲིམས (ཏུརཀ་མེ་ནི་སུཏན།)",
+      "legal_summary": "ཏུརཀ་མེ་ནི་སུཏན། — སྲིད་གཞུང་ / ལྷན་ཁང ནི་ ཨ་ཧྲི་ཁ་པད​། ལ་ཡོད་པའི་ སྲིད་གཞུང་ / ལྷན་ཁང ཡིན། ཁྲིམས་གཞི་: རྩ་ཁྲིམས (ཏུརཀ་མེ་ནི་སུཏན།)།",
+      "elections_conducted": "Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP)) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "རྩ་ཁྲིམས (ཏུརཀ་མེ་ནི་སུཏན།) · ཨ་ཧྲི་ཁ་པད​།",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ ཏུརཀ་མེ་ནི་སུཏན། གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "125 · Central Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · རྩ་ཁྲིམས་གཞི་རྩ",
+          "detail": "ཏུརཀ་མེ་ནི་སུཏན། — སྲིད་གཞུང་ / ལྷན་ཁང (ཨ་ཧྲི་ཁ་པད​།)"
+        },
+        {
+          "year": "Charter",
+          "title": "གཙོ་བོའི་ཁྲིམས་ཡིག",
+          "detail": "རྩ་ཁྲིམས (ཏུརཀ་མེ་ནི་སུཏན།)"
+        },
+        {
+          "year": "2023",
+          "title": "འོས་བསྡུ",
+          "detail": "2023-03-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "18",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འོས་བསྡུ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP)) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Unicameral",
+          "body": "6 (5 Welayats & Ashgabat Capital City)"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "ཏུརཀ་མེ་ནི་སུཏན། — སྲིད་གཞུང་ / ལྷན་ཁང",
+          "body": "ཨ་ཧྲི་ཁ་པད​། (2005-01-01)"
+        }
+      ]
+    },
+    "TR": {
+      "name": "ཏུར་ཀི།",
+      "capital": "ཨན་ཁ་ར།",
+      "emb_name": "ཏུར་ཀི། — རང་དབང་ལྷན་ཚོགས",
+      "emb_native": "Yüksek Seçim Kurulu",
+      "chamber_name": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye)",
+      "legal_citation": "རྩ་ཁྲིམས (སྤྱི་མཐུན་རྒྱལ་ཁབ ཏུར་ཀི།) (1982), དོན་ཚན 79",
+      "legal_summary": "ཏུར་ཀི། — རང་དབང་ལྷན་ཚོགས ནི་ ཨན་ཁ་ར། ལ་ཡོད་པའི་ རང་དབང་ལྷན་ཚོགས ཡིན། ཁྲིམས་གཞི་: རྩ་ཁྲིམས (སྤྱི་མཐུན་རྒྱལ་ཁབ ཏུར་ཀི།) (1982), དོན་ཚན 79།",
+      "elections_conducted": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral, List Proportional Representation) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "རྩ་ཁྲིམས (སྤྱི་མཐུན་རྒྱལ་ཁབ ཏུར་ཀི།) (1982), དོན་ཚན 79 · ཨན་ཁ་ར།",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ ཏུར་ཀི། གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "600 · West Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · རྩ་ཁྲིམས་གཞི་རྩ",
+          "detail": "ཏུར་ཀི། — རང་དབང་ལྷན་ཚོགས (ཨན་ཁ་ར།)"
+        },
+        {
+          "year": "Charter",
+          "title": "གཙོ་བོའི་ཁྲིམས་ཡིག",
+          "detail": "རྩ་ཁྲིམས (སྤྱི་མཐུན་རྒྱལ་ཁབ ཏུར་ཀི།) (1982), དོན་ཚན 79"
+        },
+        {
+          "year": "2023",
+          "title": "འོས་བསྡུ",
+          "detail": "2023-05-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2018-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "18",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འོས་བསྡུ",
+          "title": "List Proportional Representation",
+          "body": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral, List Proportional Representation) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Unicameral",
+          "body": "81 Provinces"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "ཏུར་ཀི། — རང་དབང་ལྷན་ཚོགས",
+          "body": "ཨན་ཁ་ར། (2018-06-01)"
+        }
+      ]
+    },
+    "UZ": {
+      "name": "ཨུ་ཟ་བྷེ་ཁི་སི་ཐན།",
+      "capital": "ཐ་ཧྲི་ཀན།",
+      "emb_name": "ཨུ་ཟ་བྷེ་ཁི་སི་ཐན། — རང་དབང་ལྷན་ཚོགས",
+      "emb_native": "Oʻzbekiston Respublikasi Markaziy saylov komissiyasi",
+      "chamber_name": "Qonunchilik palatasi (Legislative Chamber)",
+      "legal_citation": "རྩ་ཁྲིམས (ཨུ་ཟ་བྷེ་ཁི་སི་ཐན།) (2023 བསྐྱར་བཅོས)",
+      "legal_summary": "ཨུ་ཟ་བྷེ་ཁི་སི་ཐན། — རང་དབང་ལྷན་ཚོགས ནི་ ཐ་ཧྲི་ཀན། ལ་ཡོད་པའི་ རང་དབང་ལྷན་ཚོགས ཡིན། ཁྲིམས་གཞི་: རྩ་ཁྲིམས (ཨུ་ཟ་བྷེ་ཁི་སི་ཐན།) (2023 བསྐྱར་བཅོས)།",
+      "elections_conducted": "Qonunchilik palatasi (Legislative Chamber) (Bicameral, Parallel / Mixed Dual-Ballot) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "རྩ་ཁྲིམས (ཨུ་ཟ་བྷེ་ཁི་སི་ཐན།) (2023 བསྐྱར་བཅོས) · ཐ་ཧྲི་ཀན།",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ ཨུ་ཟ་བྷེ་ཁི་སི་ཐན། གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "150 · Central Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · རྩ་ཁྲིམས་གཞི་རྩ",
+          "detail": "ཨུ་ཟ་བྷེ་ཁི་སི་ཐན། — རང་དབང་ལྷན་ཚོགས (ཐ་ཧྲི་ཀན།)"
+        },
+        {
+          "year": "Charter",
+          "title": "གཙོ་བོའི་ཁྲིམས་ཡིག",
+          "detail": "རྩ་ཁྲིམས (ཨུ་ཟ་བྷེ་ཁི་སི་ཐན།) (2023 བསྐྱར་བཅོས)"
+        },
+        {
+          "year": "2024",
+          "title": "འོས་བསྡུ",
+          "detail": "2024-10-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2024-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "18",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འོས་བསྡུ",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Qonunchilik palatasi (Legislative Chamber) (Bicameral, Parallel / Mixed Dual-Ballot) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Bicameral",
+          "body": "14 (12 Regions, Karakalpakstan Autonomous Republic & Tashkent City)"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "ཨུ་ཟ་བྷེ་ཁི་སི་ཐན། — རང་དབང་ལྷན་ཚོགས",
+          "body": "ཐ་ཧྲི་ཀན། (2024-11-01)"
+        }
+      ]
+    },
+    "VN": {
+      "name": "ཝི་ཏི་ནམ།",
+      "capital": "ཧེ་ནོ།",
+      "emb_name": "ཝི་ཏི་ནམ། — སྲིད་གཞུང་ / ལྷན་ཁང",
+      "emb_native": "Hội đồng Bầu cử Quốc gia",
+      "chamber_name": "Quoc-Hoi (National Assembly)",
+      "legal_citation": "2013 རྩ་ཁྲིམས (ཝི་ཏི་ནམ།), དོན་ཚན 117",
+      "legal_summary": "ཝི་ཏི་ནམ། — སྲིད་གཞུང་ / ལྷན་ཁང ནི་ ཧེ་ནོ། ལ་ཡོད་པའི་ སྲིད་གཞུང་ / ལྷན་ཁང ཡིན། ཁྲིམས་གཞི་: 2013 རྩ་ཁྲིམས (ཝི་ཏི་ནམ།), དོན་ཚན 117།",
+      "elections_conducted": "Quoc-Hoi (National Assembly) (Unicameral, Two-Round Majority) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "2013 རྩ་ཁྲིམས (ཝི་ཏི་ནམ།), དོན་ཚན 117 · ཧེ་ནོ།",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ ཝི་ཏི་ནམ། གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1946",
+          "title": "འོས་བསྡུ",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2013",
+          "title": "འོས་བསྡུ",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2025",
+          "title": "འོས་བསྡུ",
+          "detail": "2026-03-15"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "18",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འོས་བསྡུ",
+          "title": "Two-Round Majority",
+          "body": "Quoc-Hoi (National Assembly) (Unicameral, Two-Round Majority) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Unicameral",
+          "body": "34 (28 Provinces & 6 Centrally Governed Cities)"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "ཝི་ཏི་ནམ། — སྲིད་གཞུང་ / ལྷན་ཁང",
+          "body": "ཧེ་ནོ། (2021-03-01)"
+        }
+      ]
+    },
+    "YE": {
+      "name": "ཡེ་མེན།",
+      "capital": "ས་ནཱ།",
+      "emb_name": "ཡེ་མེན། — རང་དབང་ལྷན་ཚོགས",
+      "emb_native": "اللجنة العليا للانتخابات والاستفتاء",
+      "chamber_name": "Majlis Annowab (House of Representatives)",
+      "legal_citation": "རྩ་ཁྲིམས (ཡེ་མེན།) (1991, བསྐྱར་བཅོས 2001)",
+      "legal_summary": "ཡེ་མེན། — རང་དབང་ལྷན་ཚོགས ནི་ ས་ནཱ། ལ་ཡོད་པའི་ རང་དབང་ལྷན་ཚོགས ཡིན། ཁྲིམས་གཞི་: རྩ་ཁྲིམས (ཡེ་མེན།) (1991, བསྐྱར་བཅོས 2001)།",
+      "elections_conducted": "Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།",
+      "voter_registry_model": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།",
+      "leadership_and_tenure": "རྩ་ཁྲིམས (ཡེ་མེན།) (1991, བསྐྱར་བཅོས 2001) · ས་ནཱ།",
+      "dispute_adjudication": "འོས་བསྡུའི་རྩོད་གཞི་ ཡེ་མེན། གི་ཁྲིམས་ཁང་ནས་ཐག་གཅོད་བྱེད།",
+      "chamber_sub": "301 · West Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · རྩ་ཁྲིམས་གཞི་རྩ",
+          "detail": "ཡེ་མེན། — རང་དབང་ལྷན་ཚོགས (ས་ནཱ།)"
+        },
+        {
+          "year": "Charter",
+          "title": "གཙོ་བོའི་ཁྲིམས་ཡིག",
+          "detail": "རྩ་ཁྲིམས (ཡེ་མེན།) (1991, བསྐྱར་བཅོས 2001)"
+        },
+        {
+          "year": "2003",
+          "title": "འོས་བསྡུ",
+          "detail": "2003-04-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ལོ་རྒྱུས",
+          "detail": "IPU Parline / Wikidata (2019-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "འོས་འཕེན་ཐོ་འགོད",
+          "title": "18",
+          "body": "རྒྱལ་ཁབ་ཁྲིམས་ལྟར་ལོ་ཚད་ 18 ཅན་གྱི་འོས་འཕེན་ཐོ།"
+        },
+        {
+          "kicker": "འོས་བསྡུ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) འོས་བསྡུ་སྒྲུབ་ཀྱི་ཡོད།"
+        },
+        {
+          "kicker": "སྲིད་འཛིན་ས་ཁོངས",
+          "title": "Bicameral",
+          "body": "22 (21 Governorates & Amanat Al Asimah / Sana'a Municipality)"
+        },
+        {
+          "kicker": "གཞུང་འབྲེལ་ལས་ཁུངས",
+          "title": "ཡེ་མེན། — རང་དབང་ལྷན་ཚོགས",
+          "body": "ས་ནཱ། (2019-03-01)"
+        }
+      ]
+    }
+  }
+}

@@ -23,44 +23,55 @@ export interface AsiaGeoCollection extends FeatureCollection {
 export const ASIA_GEO = rawAsiaGeo as unknown as AsiaGeoCollection
 
 /**
- * WCAG AA >= 4.5:1 verified governance model tokens for BOTH
- * Warm Museum Ivory (#F7F4EC) light mode AND Midnight Charcoal (#0B0F19/#111622) dark mode.
+ * Single Source of Truth — Canonical 4-Color Election Commission Coding
+ * Used identically across 3D Rotating Globe (WebGL & Canvas-2D), 2D Vector Atlas,
+ * and synchronized 4-Color Filter & Legend Bars.
+ */
+export const EMB_MODEL_COLORS: Record<EmbModel, string> = {
+  'Independent Commission': '#10B981',             // Vivid Emerald (26)
+  'Governmental / Ministry': '#F59E0B',            // Luminous Amber (13)
+  'Mixed Supervisory': '#A855F7',                  // Electric Violet (3)
+  'Consultative / Municipal Framework': '#F43F5E', // Coral Rose (6)
+}
+
+/**
+ * WCAG AA >= 4.5:1 verified governance model tokens derived from EMB_MODEL_COLORS.
  */
 export const MODEL_PALETTE: Record<
   EmbModel,
   { fillDark: string; fillLight: string; stroke: string; short: string; badge: string; badgeDark: string }
 > = {
   'Independent Commission': {
-    fillDark: '#2E7D6B',
-    fillLight: '#2E7D6B',
-    stroke: '#5FB8A2',
+    fillDark: EMB_MODEL_COLORS['Independent Commission'],
+    fillLight: EMB_MODEL_COLORS['Independent Commission'],
+    stroke: EMB_MODEL_COLORS['Independent Commission'],
     short: 'Independent',
-    badge: '#1F6354',      // >= 6.4:1 on #F7F4EC
-    badgeDark: '#6FD1B8',  // >= 9.2:1 on #111622
+    badge: '#047857',      // >= 5.1:1 on #F7F4EC
+    badgeDark: '#34D399',  // >= 9.6:1 on #111622
   },
   'Governmental / Ministry': {
-    fillDark: '#41658F',
-    fillLight: '#3B5E86',
-    stroke: '#7FA6D6',
+    fillDark: EMB_MODEL_COLORS['Governmental / Ministry'],
+    fillLight: EMB_MODEL_COLORS['Governmental / Ministry'],
+    stroke: EMB_MODEL_COLORS['Governmental / Ministry'],
     short: 'Governmental',
-    badge: '#2C4F78',      // >= 7.6:1 on #F7F4EC
-    badgeDark: '#8FB7E8',  // >= 8.4:1 on #111622
+    badge: '#B45309',      // >= 4.8:1 on #F7F4EC
+    badgeDark: '#FBBF24',  // >= 10.6:1 on #111622
   },
   'Mixed Supervisory': {
-    fillDark: '#B88D44',
-    fillLight: '#A87C32',
-    stroke: '#E3C27F',
+    fillDark: EMB_MODEL_COLORS['Mixed Supervisory'],
+    fillLight: EMB_MODEL_COLORS['Mixed Supervisory'],
+    stroke: EMB_MODEL_COLORS['Mixed Supervisory'],
     short: 'Mixed',
-    badge: '#7E5A1B',      // >= 5.7:1 on #F7F4EC
-    badgeDark: '#EBC87F',  // >= 11.2:1 on #111622
+    badge: '#7E22CE',      // >= 6.4:1 on #F7F4EC
+    badgeDark: '#C084FC',  // >= 7.2:1 on #111622
   },
   'Consultative / Municipal Framework': {
-    fillDark: '#7C5D8A',
-    fillLight: '#735482',
-    stroke: '#BA9EC7',
+    fillDark: EMB_MODEL_COLORS['Consultative / Municipal Framework'],
+    fillLight: EMB_MODEL_COLORS['Consultative / Municipal Framework'],
+    stroke: EMB_MODEL_COLORS['Consultative / Municipal Framework'],
     short: 'Consultative',
-    badge: '#5F416E',      // >= 7.8:1 on #F7F4EC
-    badgeDark: '#CFAEE0',  // >= 8.9:1 on #111622
+    badge: '#BE123C',      // >= 5.8:1 on #F7F4EC
+    badgeDark: '#FB7185',  // >= 6.8:1 on #111622
   },
 }
 

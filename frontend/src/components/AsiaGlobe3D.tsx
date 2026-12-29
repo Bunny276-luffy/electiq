@@ -5,21 +5,20 @@ import { feature, mesh } from 'topojson-client'
 import type { Topology, GeometryCollection } from 'topojson-specification'
 import type { FeatureCollection, MultiLineString, Position } from 'geojson'
 import worldAtlas from 'world-atlas/countries-110m.json'
-import { ArrowRight, Globe2, Layers, Orbit, Pause, Play, RotateCw } from 'lucide-react'
+import { ArrowRight, Pause, Play, RotateCw } from 'lucide-react'
 import {
   ALL_COUNTRIES,
   EMB_MODELS,
   SUBREGIONS,
   formatPrimarySeats,
   formatVotingAge,
-  getGovernanceCounts,
-  getSubregionCounts,
 } from '../data/electoralData'
-import { ASIA_GEO, MODEL_PALETTE } from '../data/asiaGeoData'
+import { ASIA_GEO, EMB_MODEL_COLORS, MODEL_PALETTE } from '../data/asiaGeoData'
 import { getCountryArt } from '../data/countryArtManifest'
 import { useMotion } from '../context/MotionContext'
-import { useAtlasStore, type MultiverseMode } from '../store/useAtlasStore'
-import { playMorphHarmonic, playNavClick } from '../utils/webAudio'
+import { useI18n } from '../i18n/I18nContext'
+import { useAtlasStore } from '../store/useAtlasStore'
+import { playNavClick } from '../utils/webAudio'
 import { Canvas2DGlobe3D } from './Canvas2DGlobe3D'
 import type { CountryRecord, EmbModel, Subregion } from '../types/electiq'
 
@@ -52,10 +51,10 @@ const SUBREGION_PLATE_META: Record<Subregion, { pos: [number, number, number]; c
 }
 
 const CLUSTER_RING_META: Record<EmbModel, { pos: [number, number, number]; color: string; radius: number; label: string }> = {
-  'Independent Commission': { pos: [-0.72, 0.35, 0.15], color: '#5FB8A2', radius: 0.66, label: '26 Independent' },
-  'Governmental / Ministry': { pos: [0.85, 0.36, 0.08], color: '#7FA6D6', radius: 0.5, label: '13 Governmental' },
-  'Mixed Supervisory': { pos: [-0.62, -0.68, 0.22], color: '#E3C27F', radius: 0.28, label: '3 Mixed Supervisory' },
-  'Consultative / Municipal Framework': { pos: [0.72, -0.64, 0.18], color: '#BA9EC7', radius: 0.38, label: '6 Consultative / Indirect' },
+  'Independent Commission': { pos: [-0.72, 0.35, 0.15], color: EMB_MODEL_COLORS['Independent Commission'], radius: 0.66, label: '26 Independent' },
+  'Governmental / Ministry': { pos: [0.85, 0.36, 0.08], color: EMB_MODEL_COLORS['Governmental / Ministry'], radius: 0.5, label: '13 Governmental' },
+  'Mixed Supervisory': { pos: [-0.62, -0.68, 0.22], color: EMB_MODEL_COLORS['Mixed Supervisory'], radius: 0.28, label: '3 Mixed Supervisory' },
+  'Consultative / Municipal Framework': { pos: [0.72, -0.64, 0.18], color: EMB_MODEL_COLORS['Consultative / Municipal Framework'], radius: 0.38, label: '6 Consultative / Indirect' },
 }
 
 function buildGoldenEarthTexture(): THREE.CanvasTexture {
@@ -295,10 +294,9 @@ export function AsiaGlobe3D({
   const [flyingTo, setFlyingTo] = useState<string | null>(null)
 
   const multiverseMode = useAtlasStore((s) => s.multiverseMode)
-  const setMultiverseMode = useAtlasStore((s) => s.setMultiverseMode)
   const triggerWipe = useAtlasStore((s) => s.triggerWipe)
 
-  const modeRef = useRef<MultiverseMode>(multiverseMode)
+  const modeRef = useRef<'globe' | 'subregions' | 'clusters'>(multiverseMode)
   const targetRotRef = useRef<{ x: number; y: number } | null>(null)
   const pausedRef = useRef<boolean>(paused)
   const reducedRef = useRef<boolean>(reduced)
@@ -312,14 +310,12 @@ export function AsiaGlobe3D({
   const rendererRef = useRef<THREE.WebGLRenderer | null>(null)
   const focusFnRef = useRef<(c: CountryRecord, navigateAfter?: boolean, viaTap?: boolean) => void>(() => {})
 
-  modeRef.current = multiverseMode
+  modeRef.current = 'globe'
   pausedRef.current = paused
   reducedRef.current = reduced
   compactRef.current = compact
 
   const selectedIso = selectedIso2 ?? internalIso
-  const govCounts = useMemo(() => getGovernanceCounts(), [])
-  const subCounts = useMemo(() => getSubregionCounts(), [])
 
   const countriesWithCoords = useMemo(
     () => ALL_COUNTRIES.filter((c) => Boolean(c.capital_coords)),
@@ -331,12 +327,6 @@ export function AsiaGlobe3D({
       ALL_COUNTRIES[0],
     [hoveredIso, selectedIso]
   )
-
-  const handleModeSwitch = (next: MultiverseMode) => {
-    setMultiverseMode(next)
-    playMorphHarmonic(next)
-    dirtyRenderRef.current = true
-  }
 
   const focusCountry = (c: CountryRecord, navigateAfter = false, viaTap = false) => {
     setInternalIso(c.iso2)
@@ -1022,7 +1012,7 @@ export function AsiaGlobe3D({
       const isSelected = s.iso2 === selectedIso
       const dimmed = activeModel !== 'ALL' && s.model !== activeModel
       const spireLen = isSelected ? 0.165 : dimmed ? 0.04 : 0.075
-      const pinColor = isSelected ? '#f6d893' : MODEL_PALETTE[s.model].stroke
+      const pinColor = isSelected ? '#f6d893' : EMB_MODEL_COLORS[s.model]
       s.globeTip.copy(latLonToVec3(s.lat, s.lon, R_GLOBE + 0.006 + spireLen))
       s.tipMesh.scale.setScalar(isSelected ? 1.55 : dimmed ? 0.72 : 1.0)
       s.lineMat.color.set(pinColor)
@@ -1038,47 +1028,37 @@ export function AsiaGlobe3D({
     dirtyRenderRef.current = true
   }, [selectedIso, activeModel, compact, reduced, multiverseMode, webglOk])
 
+  const { t, tCountry } = useI18n()
+  const activeCountryLoc = tCountry(activeCountry)
   return (
     <div
       className={`globe-editorial-wrap ${compact ? 'compact' : ''} ${minimalChrome ? 'is-minimal' : ''}`}
       aria-label="Interactive 3D Golden-Boundary Earth of Asia"
     >
-      {/* 3-Mode Multiverse Morph Switcher */}
-      <div className={minimalChrome ? 'll-ghost-mode-bar' : 'multiverse-mode-bar'} role="tablist" aria-label="3D Multiverse projection mode">
-        {[
-          { id: 'globe' as MultiverseMode, label: '3D Globe', icon: Globe2, meta: '50m borders' },
-          { id: 'subregions' as MultiverseMode, label: '5 Sub-Regions', icon: Layers, meta: 'Spatial plates' },
-          { id: 'clusters' as MultiverseMode, label: '4 EMB Clusters', icon: Orbit, meta: 'Governance rings' },
-        ].map((item) => {
-          const Icon = item.icon
-          const active = multiverseMode === item.id
-          return (
-            <button
-              key={item.id}
-              type="button"
-              role="tab"
-              aria-selected={active}
-              className={minimalChrome ? `ll-ghost-tab ${active ? 'active' : ''}` : `multiverse-mode-btn ${active ? 'active' : ''}`}
-              onClick={() => handleModeSwitch(item.id)}
-            >
-              {!minimalChrome && <Icon size={13} aria-hidden="true" />}
-              <span>{item.label}</span>
-              {!minimalChrome && <span className="multiverse-mode-meta">{item.meta}</span>}
-            </button>
-          )
-        })}
-        {minimalChrome && (
-          <button
-            type="button"
-            className="ll-ghost-tab ll-pause-tab"
-            aria-pressed={paused}
-            aria-label={paused ? 'Resume globe auto-rotation' : 'Pause globe auto-rotation'}
-            onClick={() => setPaused((v) => !v)}
-          >
-            {paused ? <Play size={11} aria-hidden="true" /> : <Pause size={11} aria-hidden="true" />}
-            <span>{paused ? 'Rotate' : 'Pause'}</span>
-          </button>
-        )}
+      {/* Simplified Controls: ONLY 3D Rotating Globe + Pause/Rotate + Jump to 2D Vector Atlas */}
+      <div className={minimalChrome ? 'll-ghost-mode-bar' : 'multiverse-mode-bar'} role="group" aria-label="Globe and map controls">
+        <a
+          href="#asia-map"
+          className={minimalChrome ? 'll-ghost-tab active' : 'multiverse-mode-btn active'}
+        >
+          <span>{t('globe_label')}</span>
+        </a>
+        <a
+          href="#asia-map"
+          className={minimalChrome ? 'll-ghost-tab' : 'multiverse-mode-btn'}
+        >
+          <span>{t('hero_vector')}</span>
+        </a>
+        <button
+          type="button"
+          className={minimalChrome ? 'll-ghost-tab ll-pause-tab' : 'multiverse-mode-btn'}
+          aria-pressed={paused}
+          aria-label={paused ? 'Resume globe auto-rotation' : 'Pause globe auto-rotation'}
+          onClick={() => setPaused((v) => !v)}
+        >
+          {paused ? <Play size={11} aria-hidden="true" /> : <Pause size={11} aria-hidden="true" />}
+          <span>{paused ? t('globe_rotate') : t('globe_pause')}</span>
+        </button>
       </div>
 
       <div className="globe-canvas-area">
@@ -1098,42 +1078,11 @@ export function AsiaGlobe3D({
             compact={compact}
             activeModel={activeModel}
             selectedIso={selectedIso}
-            multiverseMode={multiverseMode}
+            multiverseMode="globe"
             paused={paused}
             onHoverIso={setHoveredIso}
             onSelectCountry={(c, viaTap) => focusCountry(c, false, viaTap)}
           />
-        )}
-
-        {/* Contextual Spatial Overlay Legend for Plates & Clusters */}
-        {multiverseMode === 'subregions' && (
-          <div className="multiverse-overlay-tags" aria-hidden="true">
-            {SUBREGIONS.map((sr) => (
-              <span
-                key={sr}
-                className="multiverse-tag-chip"
-                style={{ borderColor: SUBREGION_PLATE_META[sr].color }}
-              >
-                <i style={{ background: SUBREGION_PLATE_META[sr].color }} />
-                {sr} · {subCounts[sr]}
-              </span>
-            ))}
-          </div>
-        )}
-
-        {multiverseMode === 'clusters' && (
-          <div className="multiverse-overlay-tags" aria-hidden="true">
-            {EMB_MODELS.map((m) => (
-              <span
-                key={m}
-                className="multiverse-tag-chip"
-                style={{ borderColor: CLUSTER_RING_META[m].color }}
-              >
-                <i style={{ background: CLUSTER_RING_META[m].color }} />
-                {MODEL_PALETTE[m].short} · {govCounts[m]}
-              </span>
-            ))}
-          </div>
         )}
 
         {!minimalChrome && (
@@ -1149,29 +1098,8 @@ export function AsiaGlobe3D({
           >
             <span className="globe-orbit-hint" style={{ position: 'static' }}>
               <RotateCw size={11} aria-hidden="true" />
-              {webglOk
-                ? multiverseMode === 'globe'
-                  ? 'Drag to orbit · 50m gold borders'
-                  : multiverseMode === 'subregions'
-                    ? '5 extruded plates · 48 nodes'
-                    : '4 EMB rings · 48 nodes'
-                : 'Natural Earth 50m'}
+              {webglOk ? 'Drag to orbit · 50m gold borders' : 'Natural Earth 50m'}
             </span>
-            <button
-              type="button"
-              className="micro-chip"
-              aria-pressed={paused}
-              aria-label={paused ? 'Resume globe auto-rotation' : 'Pause globe auto-rotation'}
-              onClick={() => setPaused((v) => !v)}
-              style={{
-                background: 'rgba(7, 11, 20, 0.78)',
-                borderColor: paused ? 'var(--atlas-gold)' : 'rgba(201, 164, 92, 0.35)',
-                color: paused ? 'var(--atlas-gold-bright)' : 'var(--atlas-ivory)',
-              }}
-            >
-              {paused ? <Play size={11} aria-hidden="true" /> : <Pause size={11} aria-hidden="true" />}
-              <span>{paused ? 'Auto-Rotate' : 'Pause'}</span>
-            </button>
           </div>
         )}
       </div>
@@ -1186,13 +1114,13 @@ export function AsiaGlobe3D({
           />
           <div style={{ minWidth: 0, flex: 1 }}>
             <div style={{ fontFamily: 'var(--font-serif)', fontWeight: 600, fontSize: minimalChrome ? '1.08rem' : '1.22rem', lineHeight: 1.1 }}>
-              {activeCountry.name}{' '}
+              {activeCountryLoc.name}{' '}
               <span style={{ color: 'var(--atlas-gold)', fontWeight: 400, fontSize: '0.88rem', fontStyle: 'italic' }}>
                 {activeCountry.native_name}
               </span>
             </div>
             <div style={{ fontSize: '0.72rem', color: 'rgba(246,243,235,0.68)', marginTop: 2 }}>
-              {activeCountry.emb.name} · {formatPrimarySeats(activeCountry)} · Age {formatVotingAge(activeCountry)}
+              {activeCountryLoc.emb_name} · {formatPrimarySeats(activeCountry)} · {t('age_label')} {formatVotingAge(activeCountry)}
             </div>
           </div>
           <button
@@ -1201,7 +1129,7 @@ export function AsiaGlobe3D({
             onClick={() => focusCountry(activeCountry, true)}
             disabled={flyingTo !== null}
           >
-            {flyingTo ? 'Entering…' : 'Enter'} <ArrowRight size={13} aria-hidden="true" />
+            {flyingTo ? '…' : t('enter_btn')} <ArrowRight size={13} aria-hidden="true" />
           </button>
         </div>
       )}

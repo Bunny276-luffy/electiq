@@ -2,14 +2,16 @@ import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import { ALL_COUNTRIES, EMB_MODELS, formatPrimarySeats, SUBREGIONS } from '../data/electoralData'
-import { getModelColor, MODEL_PALETTE } from '../data/asiaGeoData'
+import { getModelColor } from '../data/asiaGeoData'
 import { useTheme } from '../context/ThemeContext'
+import { useI18n } from '../i18n/I18nContext'
 import type { CountryRecord } from '../types/electiq'
 
 type GroupMode = 'model' | 'subregion'
 
 export function FlagFlipCluster() {
   const { mode } = useTheme()
+  const { t, tCountry, formatModel, formatSubregion } = useI18n()
   const [groupBy, setGroupBy] = useState<GroupMode>('model')
   const [hovered, setHovered] = useState<CountryRecord | null>(null)
 
@@ -17,8 +19,8 @@ export function FlagFlipCluster() {
     if (groupBy === 'model') {
       return EMB_MODELS.map((m) => ({
         key: m,
-        label: MODEL_PALETTE[m].short,
-        sublabel: m,
+        label: formatModel(m, true),
+        sublabel: formatModel(m, false),
         color: getModelColor(m, mode),
         countries: ALL_COUNTRIES.filter((c) => c.emb.emb_model === m),
       }))
@@ -27,12 +29,12 @@ export function FlagFlipCluster() {
     const subDark = ['#6FD1B8', '#8FB7E8', '#EBC87F', '#CFAEE0', '#E0BF78']
     return SUBREGIONS.map((sr, i) => ({
       key: sr,
-      label: sr,
-      sublabel: 'UN M49 Sub-Region',
+      label: formatSubregion(sr),
+      sublabel: sr,
       color: mode === 'dark' ? subDark[i] : subLight[i],
       countries: ALL_COUNTRIES.filter((c) => c.subregion === sr),
     }))
-  }, [groupBy, mode])
+  }, [groupBy, mode, formatModel, formatSubregion])
 
   return (
     <section aria-labelledby="flip-cluster-heading">
@@ -183,14 +185,14 @@ export function FlagFlipCluster() {
           <>
             <img src={hovered.images.flag.url} alt="" style={{ width: 34, height: 22, objectFit: 'cover', borderRadius: 3 }} />
             <div style={{ flex: 1, minWidth: 200 }}>
-              <strong style={{ fontFamily: 'var(--font-serif)', fontSize: '1.22rem' }}>{hovered.name}</strong>{' '}
+              <strong style={{ fontFamily: 'var(--font-serif)', fontSize: '1.22rem' }}>{tCountry(hovered).name}</strong>{' '}
               <span style={{ color: 'var(--text-muted)', fontSize: '0.84rem', fontStyle: 'italic' }}>{hovered.native_name}</span>
               <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
-                {hovered.emb.name} · {hovered.subregion} · {formatPrimarySeats(hovered)}
+                {tCountry(hovered).emb_name} · {formatSubregion(hovered.subregion)} · {formatPrimarySeats(hovered)}
               </div>
             </div>
             <Link to={`/country/${hovered.iso2}`} className="btn btn-primary btn-sm">
-              Open Exhibition →
+              {t('open_btn')} →
             </Link>
           </>
         ) : (

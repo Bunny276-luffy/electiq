@@ -82,6 +82,38 @@ export interface SpecialtyAsset {
   http_status: number
 }
 
+export interface MediaVaultAsset {
+  id: string
+  role: 'civic_seat' | 'judicial_or_chamber' | 'cultural_monument'
+  title: string
+  url: string
+  commons_page: string
+  width: number
+  height: number
+  author: string
+  license: string
+}
+
+export interface EmbDossier {
+  official_native_name: string
+  legal_instrument: {
+    citation: string
+    summary: string
+    source_url: string
+  }
+  operational_mandate: {
+    elections_conducted: string
+    voter_registry_model: string
+    leadership_and_tenure: string
+    dispute_adjudication: string
+  }
+  constitutional_timeline: Array<{
+    year: string
+    title: string
+    detail: string
+  }>
+}
+
 export interface CountryRecord {
   iso2: string
   iso3: string
@@ -130,6 +162,8 @@ export interface CountryRecord {
     landmark: ImageAsset
   }
   specialty?: SpecialtyAsset
+  media_vault?: MediaVaultAsset[]
+  emb_dossier?: EmbDossier
   theme: CountryTheme
   sources: SourceCitation[]
   data_notes: string[]

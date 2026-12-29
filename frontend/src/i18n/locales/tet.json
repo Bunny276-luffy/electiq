@@ -1,0 +1,2860 @@
+{
+  "locale": "tet",
+  "ui": {
+    "nav_atlas": "Atlas",
+    "nav_knowledge": "Aprende & Kuis",
+    "nav_search": "Buka",
+    "nav_countries": "Nasaun",
+    "hero_kicker": "ELECTIQ // SOVEREIGN 48",
+    "hero_sub": "Nasaun 48 iha Ázia. Atlas síviku ida de'it.",
+    "hero_enter": "Tama ba Espozisaun",
+    "hero_vector": "Mapa 2D",
+    "globe_label": "Globu 3D",
+    "globe_pause": "Pausa",
+    "globe_rotate": "Dulas",
+    "legend_all": "Hotu",
+    "scroll_explore": "Ba kraik",
+    "replay_intro": "Haree fali",
+    "view_civic": "Parlamentu →",
+    "native_toggle_label": "Escrita Ofisiál",
+    "locale_toggle_label": "Lian",
+    "act02_eyebrow": "PARTE 02 · DOKUMENTU LEGAL NO KOMISAUN",
+    "act03_eyebrow": "PARTE 03 · TERITÓRIU NO PARLAMENTU",
+    "act04_eyebrow": "PARTE 04 · DIREITU VOTU",
+    "act04_title": "Husi Lista Eleitór ba Kadeira Ofisiál",
+    "act04_title_consult": "Husi Lista Eleitór ba Kadeira Ofisiál",
+    "tab_charter": "01 · Baze Konstitusionál",
+    "tab_powers": "02 · Podér no Lista",
+    "tab_timeline": "03 · Istória",
+    "field_legal_citation": "Instrumentu Legal Prinsipál",
+    "field_elections_conducted": "Eleisaun sira",
+    "field_voter_registry": "Modelu Rejistu",
+    "field_leadership": "Lideransa no Nomeasaun",
+    "field_dispute": "Rezolve Disputa",
+    "field_admin_territory": "Divizaun Administrativa",
+    "field_simple_majority": "Maioria Simples (50%+1)",
+    "field_two_thirds": "Dois Tersos",
+    "field_full_chamber": "Kámara Kompletu",
+    "source_reference": "Referénsia Fonte",
+    "official_portal_btn": "Loke Portál Ofisiál",
+    "world_heritage": "Patrimóniu Kultura",
+    "official_authority": "Autoridade Nasionál Ofisiál",
+    "archival_plates_title": "Arkivu Arkitektura",
+    "archival_plates_sub": "Arkivu Arkitektura",
+    "close_lightbox": "Taka",
+    "role_civic_seat": "Autoridade Nasionál Ofisiál",
+    "role_judicial_or_chamber": "Kámara Kraik",
+    "role_cultural_monument": "Patrimóniu Kultura",
+    "lower_chamber": "Kámara Kraik",
+    "upper_chamber": "Kámara Leten",
+    "est": "HARI",
+    "age_label": "Age",
+    "open_btn": "Open",
+    "enter_btn": "Enter",
+    "non_electoral_badge": "Konsultivu / Munisipál",
+    "non_electoral_note": "Konsultivu / Munisipál",
+    "models": {
+      "Independent Commission": "Komisaun Independente",
+      "Governmental / Ministry": "Governu / Ministériu",
+      "Mixed Supervisory": "Supervizaun Mista",
+      "Consultative / Municipal Framework": "Konsultivu / Munisipál"
+    },
+    "models_short": {
+      "Independent Commission": "Komisaun Independente",
+      "Governmental / Ministry": "Governu",
+      "Mixed Supervisory": "Supervizaun Mista",
+      "Consultative / Municipal Framework": "Konsultivu"
+    },
+    "across_5_subregions": "Nasaun (48)",
+    "continue_atlas": "Atlas →",
+    "all_48_states": "Hotu 48 Nasaun",
+    "footer_tagline": "Atlas",
+    "footer_about": "Nasaun 48 iha Ázia. Atlas síviku ida de'it.",
+    "footer_verify": "Autoridade Nasionál Ofisiál",
+    "footer_nav_atlas": "Atlas Entrance (48 Nations)",
+    "footer_nav_knowledge": "Aprende & Kuis (48)",
+    "gallery_eyebrow": "Plate III · Civic Architecture & Heritage",
+    "gallery_title": "Nasaun (48)",
+    "gallery_sub": "Swipe or scrub across every sovereign Asian state's verified parliament or heritage landmark.",
+    "gallery_cluster_cta": "Explore 48-Flag Cluster",
+    "map_eyebrow": "Explore the Map",
+    "map_title": "Mapa 2D (48)",
+    "map_sub": "Hover or tap any country (or small-state pin below) to see who runs elections and open its visual story.",
+    "map_small_states": "Small States:",
+    "dir_eyebrow": "Complete Collection",
+    "dir_title": "Hotu 48 Nasaun",
+    "dir_all_models": "All Models",
+    "dir_search_ph": "Search country, EMB, capital...",
+    "dir_empty": "No sovereign Asian state matches your current filters.",
+    "dir_reset": "Reset filters",
+    "heritage_prefix": "Patrimóniu Kultura",
+    "ribbon_aria": "Dual continuous strips of all 48 Asian flags and cultural heritage monuments",
+    "search_ph": "Buka (48)…",
+    "search_empty": "No country matches",
+    "search_quiz_cta": "48-Flag Cluster & Quiz",
+    "knowledge_kicker": "Aprende & Kuis · 48",
+    "knowledge_title": "Aprende & Kuis",
+    "knowledge_sub": "Nasaun 48 iha Ázia. Atlas síviku ida de'it.",
+    "tab_cluster": "48 Countries",
+    "tab_quiz": "Quick Quiz",
+    "tab_handbook": "Ask & Search",
+    "sr_South Asia": "Nasaun I",
+    "sr_East Asia": "Nasaun II",
+    "sr_Southeast Asia": "Nasaun III",
+    "sr_Central Asia": "Nasaun IV",
+    "sr_West Asia": "Nasaun V",
+    "verified_label": "2026-12",
+    "sources_heading": "Referénsia Fonte"
+  },
+  "countries": {
+    "AE": {
+      "name": "Emiratu Arabi Naklibur Sira",
+      "capital": "Abu Dhabi",
+      "emb_name": "Emiratu Arabi Naklibur Sira — Konsultivu / Munisipál",
+      "emb_native": "اللجنة الوطنية للانتخابات",
+      "chamber_name": "Majlis Watani Itihadi (Federal National Council)",
+      "legal_citation": "Konstituisaun (Emiratu Arabi Naklibur Sira), Artigu sira 68–92",
+      "legal_summary": "Emiratu Arabi Naklibur Sira — Konsultivu / Munisipál mak Konsultivu / Munisipál ho sede iha Abu Dhabi. Baze legal: Konstituisaun (Emiratu Arabi Naklibur Sira), Artigu sira 68–92.",
+      "elections_conducted": "Organiza eleisaun ba Majlis Watani Itihadi (Federal National Council) (Unicameral, Single Non-Transferable Vote (SNTV)).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan 25 tuir lei eleitorál.",
+      "leadership_and_tenure": "Konstituisaun (Emiratu Arabi Naklibur Sira), Artigu sira 68–92 · Abu Dhabi",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Emiratu Arabi Naklibur Sira.",
+      "chamber_sub": "Konsultivu / Munisipál",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Baze Konstitusionál",
+          "detail": "Emiratu Arabi Naklibur Sira — Konsultivu / Munisipál (Abu Dhabi)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumentu Legal Prinsipál",
+          "detail": "Konstituisaun (Emiratu Arabi Naklibur Sira), Artigu sira 68–92"
+        },
+        {
+          "year": "2023",
+          "title": "Eleisaun sira",
+          "detail": "2023-10-07"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2019-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "Konsultivu / Munisipál",
+          "body": "Lista ofisiál eleitór tinan 25 tuir lei eleitorál."
+        },
+        {
+          "kicker": "Lideransa no Nomeasaun",
+          "title": "Konstituisaun (Emiratu Arabi Naklibur Sira), Artigu sira 68–92",
+          "body": "Abu Dhabi"
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Unicameral",
+          "body": "7 Emirates"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Emiratu Arabi Naklibur Sira — Konsultivu / Munisipál",
+          "body": "Abu Dhabi (2019-11-01)"
+        }
+      ]
+    },
+    "AF": {
+      "name": "Afeganistaun",
+      "capital": "Kabul",
+      "emb_name": "Afeganistaun — Konsultivu / Munisipál",
+      "emb_native": "د افغانستان د ټاکنو خپلواک کمیسیون",
+      "chamber_name": "Wolesi Jirga (House of the People)",
+      "legal_citation": "2004 Konstituisaun (suspende (2021))",
+      "legal_summary": "Afeganistaun — Konsultivu / Munisipál mak Konsultivu / Munisipál ho sede iha Kabul. Baze legal: 2004 Konstituisaun (suspende (2021)).",
+      "elections_conducted": "Organiza eleisaun ba Wolesi Jirga (House of the People) (Bicameral, Not applicable).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan N/A tuir lei eleitorál.",
+      "leadership_and_tenure": "2004 Konstituisaun (suspende (2021)) · Kabul",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Afeganistaun.",
+      "chamber_sub": "Konsultivu / Munisipál",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · Baze Konstitusionál",
+          "detail": "Afeganistaun — Konsultivu / Munisipál (Kabul)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumentu Legal Prinsipál",
+          "detail": "2004 Konstituisaun (suspende (2021))"
+        },
+        {
+          "year": "2018",
+          "title": "Eleisaun sira",
+          "detail": "2018-10-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "Konsultivu / Munisipál",
+          "body": "Lista ofisiál eleitór tinan N/A tuir lei eleitorál."
+        },
+        {
+          "kicker": "Lideransa no Nomeasaun",
+          "title": "2004 Konstituisaun (suspende (2021))",
+          "body": "Kabul"
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Bicameral",
+          "body": "34 Provinces"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Afeganistaun — Konsultivu / Munisipál",
+          "body": "Kabul (2018-10-01)"
+        }
+      ]
+    },
+    "AM": {
+      "name": "Arménia",
+      "capital": "Yerevan",
+      "emb_name": "Arménia — Komisaun Independente",
+      "emb_native": "Հայաստանի Հանրապետության կենտրոնական ընտրական հանձնաժողով",
+      "chamber_name": "Azgayin Zhoghov (National Assembly)",
+      "legal_citation": "Konstituisaun (Arménia) (2015), Artigu 194",
+      "legal_summary": "Arménia — Komisaun Independente mak Komisaun Independente ho sede iha Yerevan. Baze legal: Konstituisaun (Arménia) (2015), Artigu 194.",
+      "elections_conducted": "Organiza eleisaun ba Azgayin Zhoghov (National Assembly) (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál.",
+      "leadership_and_tenure": "Konstituisaun (Arménia) (2015), Artigu 194 · Yerevan",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Arménia.",
+      "chamber_sub": "105 · West Asia",
+      "timeline": [
+        {
+          "year": "1995",
+          "title": "01 · Baze Konstitusionál",
+          "detail": "Arménia — Komisaun Independente (Yerevan)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumentu Legal Prinsipál",
+          "detail": "Konstituisaun (Arménia) (2015), Artigu 194"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "18",
+          "body": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál."
+        },
+        {
+          "kicker": "Eleisaun sira",
+          "title": "List Proportional Representation",
+          "body": "Organiza eleisaun ba Azgayin Zhoghov (National Assembly) (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Unicameral",
+          "body": "11 (10 Marzer & Yerevan Capital)"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Arménia — Komisaun Independente",
+          "body": "Yerevan (2026-06-07)"
+        }
+      ]
+    },
+    "AZ": {
+      "name": "Azerbaijaun",
+      "capital": "Baku",
+      "emb_name": "Azerbaijaun — Komisaun Independente",
+      "emb_native": "Azərbaycan Respublikasının Mərkəzi Seçki Komissiyası",
+      "chamber_name": "Milli Majlis (National Assembly)",
+      "legal_citation": "Konstituisaun (Azerbaijaun)",
+      "legal_summary": "Azerbaijaun — Komisaun Independente mak Komisaun Independente ho sede iha Baku. Baze legal: Konstituisaun (Azerbaijaun).",
+      "elections_conducted": "Organiza eleisaun ba Milli Majlis (National Assembly) (Unicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál.",
+      "leadership_and_tenure": "Konstituisaun (Azerbaijaun) · Baku",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Azerbaijaun.",
+      "chamber_sub": "125 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · Baze Konstitusionál",
+          "detail": "Azerbaijaun — Komisaun Independente (Baku)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumentu Legal Prinsipál",
+          "detail": "Konstituisaun (Azerbaijaun)"
+        },
+        {
+          "year": "2024",
+          "title": "Eleisaun sira",
+          "detail": "2024-09-01"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "18",
+          "body": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál."
+        },
+        {
+          "kicker": "Eleisaun sira",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Organiza eleisaun ba Milli Majlis (National Assembly) (Unicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Unicameral",
+          "body": "66 Districts, 12 Cities & 1 Autonomous Republic (Nakhchivan)"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Azerbaijaun — Komisaun Independente",
+          "body": "Baku (2005-01-01)"
+        }
+      ]
+    },
+    "BD": {
+      "name": "Bangladexe",
+      "capital": "Dhaka",
+      "emb_name": "Bangladexe — Komisaun Independente",
+      "emb_native": "বাংলাদেশ নির্বাচন কমিশন",
+      "chamber_name": "Jatiya Sangsad (Parliament)",
+      "legal_citation": "Konstituisaun (Bangladexe), Artigu sira 118–126",
+      "legal_summary": "Bangladexe — Komisaun Independente mak Komisaun Independente ho sede iha Dhaka. Baze legal: Konstituisaun (Bangladexe), Artigu sira 118–126.",
+      "elections_conducted": "Organiza eleisaun ba Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál.",
+      "leadership_and_tenure": "Konstituisaun (Bangladexe), Artigu sira 118–126 · Dhaka",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Bangladexe.",
+      "chamber_sub": "350 · South Asia",
+      "timeline": [
+        {
+          "year": "1972",
+          "title": "01 · Baze Konstitusionál",
+          "detail": "Bangladexe — Komisaun Independente (Dhaka)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumentu Legal Prinsipál",
+          "detail": "Konstituisaun (Bangladexe), Artigu sira 118–126"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "18",
+          "body": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál."
+        },
+        {
+          "kicker": "Eleisaun sira",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Organiza eleisaun ba Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Unicameral",
+          "body": "8 Divisions (64 Districts)"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Bangladexe — Komisaun Independente",
+          "body": "Dhaka (2026-02-12)"
+        }
+      ]
+    },
+    "BH": {
+      "name": "Barein",
+      "capital": "Manama",
+      "emb_name": "Barein — Governu / Ministériu",
+      "emb_native": "اللجنة العليا للإشراف على سلامة الانتخاب",
+      "chamber_name": "Majlis Al-Nuwab (Council of Representatives)",
+      "legal_citation": "2002 Konstituisaun (Barein)",
+      "legal_summary": "Barein — Governu / Ministériu mak Governu / Ministériu ho sede iha Manama. Baze legal: 2002 Konstituisaun (Barein).",
+      "elections_conducted": "Organiza eleisaun ba Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan 20 tuir lei eleitorál.",
+      "leadership_and_tenure": "2002 Konstituisaun (Barein) · Manama",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Barein.",
+      "chamber_sub": "40 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · Baze Konstitusionál",
+          "detail": "Barein — Governu / Ministériu (Manama)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumentu Legal Prinsipál",
+          "detail": "2002 Konstituisaun (Barein)"
+        },
+        {
+          "year": "2022",
+          "title": "Eleisaun sira",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2022-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "20",
+          "body": "Lista ofisiál eleitór tinan 20 tuir lei eleitorál."
+        },
+        {
+          "kicker": "Eleisaun sira",
+          "title": "Two-Round Majority",
+          "body": "Organiza eleisaun ba Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority)."
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Bicameral",
+          "body": "4 Governorates"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Barein — Governu / Ministériu",
+          "body": "Manama (2022-11-01)"
+        }
+      ]
+    },
+    "BN": {
+      "name": "Brunei",
+      "capital": "Bandar Seri Begawan",
+      "emb_name": "Brunei — Konsultivu / Munisipál",
+      "emb_native": "Majlis Mesyuarat Negeri",
+      "chamber_name": "Majlis Mesyuarat Negara (Legislative Council)",
+      "legal_citation": "1959 Konstituisaun (suspende (1962))",
+      "legal_summary": "Brunei — Konsultivu / Munisipál mak Konsultivu / Munisipál ho sede iha Bandar Seri Begawan. Baze legal: 1959 Konstituisaun (suspende (1962)).",
+      "elections_conducted": "Organiza eleisaun ba Majlis Mesyuarat Negara (Legislative Council) (Unicameral, Consultative (Appointed Council)).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan N/A tuir lei eleitorál.",
+      "leadership_and_tenure": "1959 Konstituisaun (suspende (1962)) · Bandar Seri Begawan",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Brunei.",
+      "chamber_sub": "Konsultivu / Munisipál",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Instrumentu Legal Prinsipál",
+          "detail": "1959 Konstituisaun (suspende (1962))"
+        },
+        {
+          "year": "2023",
+          "title": "Eleisaun sira",
+          "detail": "2023-01-20"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2023-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "Konsultivu / Munisipál",
+          "body": "Lista ofisiál eleitór tinan N/A tuir lei eleitorál."
+        },
+        {
+          "kicker": "Lideransa no Nomeasaun",
+          "title": "1959 Konstituisaun (suspende (1962))",
+          "body": "Bandar Seri Begawan"
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Unicameral",
+          "body": "4 Districts (Daerah)"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Brunei — Konsultivu / Munisipál",
+          "body": "Bandar Seri Begawan (2023-05-01)"
+        }
+      ]
+    },
+    "BT": {
+      "name": "Butaun",
+      "capital": "Thimphu",
+      "emb_name": "Butaun — Komisaun Independente",
+      "emb_native": "རྒྱལ་ཡོངས་འོས་བསྡུའི་ལྷན་ཚོགས།",
+      "chamber_name": "Tshogdu (National Assembly)",
+      "legal_citation": "Konstituisaun (Reinu Butaun), Artigu 24",
+      "legal_summary": "Butaun — Komisaun Independente mak Komisaun Independente ho sede iha Thimphu. Baze legal: Konstituisaun (Reinu Butaun), Artigu 24.",
+      "elections_conducted": "Organiza eleisaun ba Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál.",
+      "leadership_and_tenure": "Konstituisaun (Reinu Butaun), Artigu 24 · Thimphu",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Butaun.",
+      "chamber_sub": "47 · South Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Baze Konstitusionál",
+          "detail": "Butaun — Komisaun Independente (Thimphu)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumentu Legal Prinsipál",
+          "detail": "Konstituisaun (Reinu Butaun), Artigu 24"
+        },
+        {
+          "year": "2024",
+          "title": "Eleisaun sira",
+          "detail": "2024-01-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "18",
+          "body": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál."
+        },
+        {
+          "kicker": "Eleisaun sira",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Organiza eleisaun ba Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Bicameral",
+          "body": "20 Dzongkhags (Districts)"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Butaun — Komisaun Independente",
+          "body": "Thimphu (2018-10-01)"
+        }
+      ]
+    },
+    "CN": {
+      "name": "Xina",
+      "capital": "Beijing",
+      "emb_name": "Xina — Governu / Ministériu",
+      "emb_native": "全国人民代表大会常务委员会",
+      "chamber_name": "Quanguo Renmin Daibiao Dahui (National People's Congress)",
+      "legal_citation": "Konstituisaun (Repúblika Populár Xina) (1982)",
+      "legal_summary": "Xina — Governu / Ministériu mak Governu / Ministériu ho sede iha Beijing. Baze legal: Konstituisaun (Repúblika Populár Xina) (1982).",
+      "elections_conducted": "Organiza eleisaun ba Quanguo Renmin Daibiao Dahui (National People's Congress) (Unicameral, Indirect Tiered Congress).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál.",
+      "leadership_and_tenure": "Konstituisaun (Repúblika Populár Xina) (1982) · Beijing",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Xina.",
+      "chamber_sub": "2,977 · East Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · Baze Konstitusionál",
+          "detail": "Xina — Governu / Ministériu (Beijing)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumentu Legal Prinsipál",
+          "detail": "Konstituisaun (Repúblika Populár Xina) (1982)"
+        },
+        {
+          "year": "2023",
+          "title": "Eleisaun sira",
+          "detail": "2023-03-05"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "18",
+          "body": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál."
+        },
+        {
+          "kicker": "Eleisaun sira",
+          "title": "Indirect Tiered Congress",
+          "body": "Organiza eleisaun ba Quanguo Renmin Daibiao Dahui (National People's Congress) (Unicameral, Indirect Tiered Congress)."
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Unicameral",
+          "body": "34 (23 Provinces, 5 Autonomous Regions, 4 Municipalities & 2 SARs)"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Xina — Governu / Ministériu",
+          "body": "Beijing (2020-01-01)"
+        }
+      ]
+    },
+    "CY": {
+      "name": "Xipre",
+      "capital": "Nicosia",
+      "emb_name": "Xipre — Governu / Ministériu",
+      "emb_native": "Κεντρική Υπηρεσία Εκλογών",
+      "chamber_name": "Vouli Antiprosopon (House of Representatives)",
+      "legal_citation": "Konstituisaun (Repúblika Xipre) (1960), Artigu 62",
+      "legal_summary": "Xipre — Governu / Ministériu mak Governu / Ministériu ho sede iha Nicosia. Baze legal: Konstituisaun (Repúblika Xipre) (1960), Artigu 62.",
+      "elections_conducted": "Organiza eleisaun ba Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál.",
+      "leadership_and_tenure": "Konstituisaun (Repúblika Xipre) (1960), Artigu 62 · Nicosia",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Xipre.",
+      "chamber_sub": "56 · West Asia",
+      "timeline": [
+        {
+          "year": "1960",
+          "title": "01 · Baze Konstitusionál",
+          "detail": "Xipre — Governu / Ministériu (Nicosia)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumentu Legal Prinsipál",
+          "detail": "Konstituisaun (Repúblika Xipre) (1960), Artigu 62"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "18",
+          "body": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál."
+        },
+        {
+          "kicker": "Eleisaun sira",
+          "title": "List Proportional Representation",
+          "body": "Organiza eleisaun ba Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Xipre — Governu / Ministériu",
+          "body": "Nicosia (2021-06-01)"
+        }
+      ]
+    },
+    "GE": {
+      "name": "Jeórjia",
+      "capital": "Tbilisi",
+      "emb_name": "Jeórjia — Komisaun Independente",
+      "emb_native": "საქართველოს ცენტრალური საარჩევნო კომისია",
+      "chamber_name": "Sakartvelos Parlamenti (Parliament)",
+      "legal_citation": "Konstituisaun (Jeórjia)",
+      "legal_summary": "Jeórjia — Komisaun Independente mak Komisaun Independente ho sede iha Tbilisi. Baze legal: Konstituisaun (Jeórjia).",
+      "elections_conducted": "Organiza eleisaun ba Sakartvelos Parlamenti (Parliament) (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál.",
+      "leadership_and_tenure": "Konstituisaun (Jeórjia) · Tbilisi",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Jeórjia.",
+      "chamber_sub": "150 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · Baze Konstitusionál",
+          "detail": "Jeórjia — Komisaun Independente (Tbilisi)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumentu Legal Prinsipál",
+          "detail": "Konstituisaun (Jeórjia)"
+        },
+        {
+          "year": "2024",
+          "title": "Eleisaun sira",
+          "detail": "2024-10-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "18",
+          "body": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál."
+        },
+        {
+          "kicker": "Eleisaun sira",
+          "title": "List Proportional Representation",
+          "body": "Organiza eleisaun ba Sakartvelos Parlamenti (Parliament) (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Unicameral",
+          "body": "12 (9 Regions, 2 Autonomous Republics & Tbilisi Capital)"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Jeórjia — Komisaun Independente",
+          "body": "Tbilisi (2005-01-01)"
+        }
+      ]
+    },
+    "ID": {
+      "name": "Indonézia",
+      "capital": "Jakarta",
+      "emb_name": "Indonézia — Komisaun Independente",
+      "emb_native": "Komisi Pemilihan Umum Republik Indonesia",
+      "chamber_name": "Dewan Perwakilan Rakyat (House of Representatives)",
+      "legal_citation": "1945 Konstituisaun (Artigu 22E)",
+      "legal_summary": "Indonézia — Komisaun Independente mak Komisaun Independente ho sede iha Jakarta. Baze legal: 1945 Konstituisaun (Artigu 22E).",
+      "elections_conducted": "Organiza eleisaun ba Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan 17 tuir lei eleitorál.",
+      "leadership_and_tenure": "1945 Konstituisaun (Artigu 22E) · Jakarta",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Indonézia.",
+      "chamber_sub": "580 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · Baze Konstitusionál",
+          "detail": "Indonézia — Komisaun Independente (Jakarta)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumentu Legal Prinsipál",
+          "detail": "1945 Konstituisaun (Artigu 22E)"
+        },
+        {
+          "year": "2024",
+          "title": "Eleisaun sira",
+          "detail": "2024-02-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "17",
+          "body": "Lista ofisiál eleitór tinan 17 tuir lei eleitorál."
+        },
+        {
+          "kicker": "Eleisaun sira",
+          "title": "List Proportional Representation",
+          "body": "Organiza eleisaun ba Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Unicameral",
+          "body": "38 Provinces (including Special Regions)"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Indonézia — Komisaun Independente",
+          "body": "Jakarta (2024-02-01)"
+        }
+      ]
+    },
+    "IL": {
+      "name": "Izraél",
+      "capital": "Jerusalem",
+      "emb_name": "Izraél — Supervizaun Mista",
+      "emb_native": "ועדת הבחירות המרכזית",
+      "chamber_name": "Knesset (Parliament)",
+      "legal_citation": "Lei Bázika: Knesset (1958)",
+      "legal_summary": "Izraél — Supervizaun Mista mak Supervizaun Mista ho sede iha Jerusalem. Baze legal: Lei Bázika: Knesset (1958).",
+      "elections_conducted": "Organiza eleisaun ba Knesset (Parliament) (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál.",
+      "leadership_and_tenure": "Lei Bázika: Knesset (1958) · Jerusalem",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Izraél.",
+      "chamber_sub": "120 · West Asia",
+      "timeline": [
+        {
+          "year": "1949",
+          "title": "01 · Baze Konstitusionál",
+          "detail": "Izraél — Supervizaun Mista (Jerusalem)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumentu Legal Prinsipál",
+          "detail": "Lei Bázika: Knesset (1958)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "18",
+          "body": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál."
+        },
+        {
+          "kicker": "Eleisaun sira",
+          "title": "List Proportional Representation",
+          "body": "Organiza eleisaun ba Knesset (Parliament) (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Izraél — Supervizaun Mista",
+          "body": "Jerusalem (2005-01-01)"
+        }
+      ]
+    },
+    "IN": {
+      "name": "Índia",
+      "capital": "New Delhi",
+      "emb_name": "Índia — Komisaun Independente",
+      "emb_native": "भारत निर्वाचन आयोग",
+      "chamber_name": "Lok Sabha (House of the People)",
+      "legal_citation": "Konstituisaun (Índia), Artigu 324",
+      "legal_summary": "Índia — Komisaun Independente mak Komisaun Independente ho sede iha New Delhi. Baze legal: Konstituisaun (Índia), Artigu 324.",
+      "elections_conducted": "Organiza eleisaun ba Lok Sabha (House of the People) (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál.",
+      "leadership_and_tenure": "Konstituisaun (Índia), Artigu 324 · New Delhi",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Índia.",
+      "chamber_sub": "543 · South Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · Baze Konstitusionál",
+          "detail": "Konstituisaun (Índia), Artigu 324 · 1950"
+        },
+        {
+          "year": "1951",
+          "title": "Instrumentu Legal Prinsipál",
+          "detail": "Índia — Komisaun Independente · 1951"
+        },
+        {
+          "year": "2013",
+          "title": "EVM + VVPAT",
+          "detail": "EVM + VVPAT · 2013"
+        },
+        {
+          "year": "2023",
+          "title": "Lideransa no Nomeasaun",
+          "detail": "Índia — Komisaun Independente · 2023"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "18",
+          "body": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál."
+        },
+        {
+          "kicker": "Eleisaun sira",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Organiza eleisaun ba Lok Sabha (House of the People) (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Bicameral",
+          "body": "36 (28 States & 8 Union Territories)"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Índia — Komisaun Independente",
+          "body": "New Delhi (2022-08-01)"
+        }
+      ]
+    },
+    "IQ": {
+      "name": "Irake",
+      "capital": "Baghdad",
+      "emb_name": "Irake — Komisaun Independente",
+      "emb_native": "المفوضية العليا المستقلة للانتخابات",
+      "chamber_name": "Council of Representatives of Iraq",
+      "legal_citation": "2005 Konstituisaun (Irake), Artigu 102",
+      "legal_summary": "Irake — Komisaun Independente mak Komisaun Independente ho sede iha Baghdad. Baze legal: 2005 Konstituisaun (Irake), Artigu 102.",
+      "elections_conducted": "Organiza eleisaun ba Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál.",
+      "leadership_and_tenure": "2005 Konstituisaun (Irake), Artigu 102 · Baghdad",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Irake.",
+      "chamber_sub": "329 · West Asia",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · Baze Konstitusionál",
+          "detail": "Irake — Komisaun Independente (Baghdad)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumentu Legal Prinsipál",
+          "detail": "2005 Konstituisaun (Irake), Artigu 102"
+        },
+        {
+          "year": "2025",
+          "title": "Eleisaun sira",
+          "detail": "2025-11-11"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2022-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "18",
+          "body": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál."
+        },
+        {
+          "kicker": "Eleisaun sira",
+          "title": "Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)",
+          "body": "Organiza eleisaun ba Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7))."
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Unicameral",
+          "body": "19 Governorates (including 4 in Kurdistan Region)"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Irake — Komisaun Independente",
+          "body": "Baghdad (2022-01-01)"
+        }
+      ]
+    },
+    "IR": {
+      "name": "Iraun",
+      "capital": "Tehran",
+      "emb_name": "Iraun — Supervizaun Mista",
+      "emb_native": "شورای نگهبان و ستاد انتخابات کشور",
+      "chamber_name": "Majles Shoraye Eslami (Islamic Parliament of Iran)",
+      "legal_citation": "Konstituisaun (Repúblika Islámika Iraun), Artigu 99",
+      "legal_summary": "Iraun — Supervizaun Mista mak Supervizaun Mista ho sede iha Tehran. Baze legal: Konstituisaun (Repúblika Islámika Iraun), Artigu 99.",
+      "elections_conducted": "Organiza eleisaun ba Majles Shoraye Eslami (Islamic Parliament of Iran) (Unicameral, Two-Round Majority).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál.",
+      "leadership_and_tenure": "Konstituisaun (Repúblika Islámika Iraun), Artigu 99 · Tehran",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Iraun.",
+      "chamber_sub": "290 · South Asia",
+      "timeline": [
+        {
+          "year": "1979",
+          "title": "01 · Baze Konstitusionál",
+          "detail": "Iraun — Supervizaun Mista (Tehran)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumentu Legal Prinsipál",
+          "detail": "Konstituisaun (Repúblika Islámika Iraun), Artigu 99"
+        },
+        {
+          "year": "2024",
+          "title": "Eleisaun sira",
+          "detail": "2024-05-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2022-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "18",
+          "body": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál."
+        },
+        {
+          "kicker": "Eleisaun sira",
+          "title": "Two-Round Majority",
+          "body": "Organiza eleisaun ba Majles Shoraye Eslami (Islamic Parliament of Iran) (Unicameral, Two-Round Majority)."
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Unicameral",
+          "body": "31 Provinces"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Iraun — Supervizaun Mista",
+          "body": "Tehran (2022-05-01)"
+        }
+      ]
+    },
+    "JO": {
+      "name": "Jordánia",
+      "capital": "Amman",
+      "emb_name": "Jordánia — Komisaun Independente",
+      "emb_native": "الهيئة المستقلة للانتخاب",
+      "chamber_name": "Majlis Al-Nuwaab (House of Representatives)",
+      "legal_citation": "Konstituisaun (Jordánia) (2011 Alterasaun), Artigu 67",
+      "legal_summary": "Jordánia — Komisaun Independente mak Komisaun Independente ho sede iha Amman. Baze legal: Konstituisaun (Jordánia) (2011 Alterasaun), Artigu 67.",
+      "elections_conducted": "Organiza eleisaun ba Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál.",
+      "leadership_and_tenure": "Konstituisaun (Jordánia) (2011 Alterasaun), Artigu 67 · Amman",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Jordánia.",
+      "chamber_sub": "138 · West Asia",
+      "timeline": [
+        {
+          "year": "2012",
+          "title": "01 · Baze Konstitusionál",
+          "detail": "Jordánia — Komisaun Independente (Amman)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumentu Legal Prinsipál",
+          "detail": "Konstituisaun (Jordánia) (2011 Alterasaun), Artigu 67"
+        },
+        {
+          "year": "2024",
+          "title": "Eleisaun sira",
+          "detail": "2024-09-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2024-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "18",
+          "body": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál."
+        },
+        {
+          "kicker": "Eleisaun sira",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Organiza eleisaun ba Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot)."
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Bicameral",
+          "body": "12 Governorates"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Jordánia — Komisaun Independente",
+          "body": "Amman (2024-10-01)"
+        }
+      ]
+    },
+    "JP": {
+      "name": "Japaun",
+      "capital": "Tokio",
+      "emb_name": "Japaun — Governu / Ministériu",
+      "emb_native": "中央選挙管理会",
+      "chamber_name": "Shugiin (House of Representatives)",
+      "legal_citation": "Konstituisaun (Japaun) (1947), Artigu sira 43–47",
+      "legal_summary": "Japaun — Governu / Ministériu mak Governu / Ministériu ho sede iha Tokio. Baze legal: Konstituisaun (Japaun) (1947), Artigu sira 43–47.",
+      "elections_conducted": "Organiza eleisaun ba Shugiin (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál.",
+      "leadership_and_tenure": "Konstituisaun (Japaun) (1947), Artigu sira 43–47 · Tokio",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Japaun.",
+      "chamber_sub": "465 · East Asia",
+      "timeline": [
+        {
+          "year": "1952",
+          "title": "01 · Baze Konstitusionál",
+          "detail": "Japaun — Governu / Ministériu (Tokio)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumentu Legal Prinsipál",
+          "detail": "Konstituisaun (Japaun) (1947), Artigu sira 43–47"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "18",
+          "body": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál."
+        },
+        {
+          "kicker": "Eleisaun sira",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Organiza eleisaun ba Shugiin (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot)."
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Bicameral",
+          "body": "47 Prefectures"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Japaun — Governu / Ministériu",
+          "body": "Tokio (2022-07-01)"
+        }
+      ]
+    },
+    "KG": {
+      "name": "Kirgizistaun",
+      "capital": "Bishkek",
+      "emb_name": "Kirgizistaun — Komisaun Independente",
+      "emb_native": "Кыргыз Республикасынын Борбордук шайлоо комиссиясы",
+      "chamber_name": "Jogorku Kenesh (Supreme Council)",
+      "legal_citation": "Konstituisaun (Kirgizistaun) (2021), Artigu sira 2 & 107",
+      "legal_summary": "Kirgizistaun — Komisaun Independente mak Komisaun Independente ho sede iha Bishkek. Baze legal: Konstituisaun (Kirgizistaun) (2021), Artigu sira 2 & 107.",
+      "elections_conducted": "Organiza eleisaun ba Jogorku Kenesh (Supreme Council) (Unicameral, Single Non-Transferable Vote (SNTV)).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál.",
+      "leadership_and_tenure": "Konstituisaun (Kirgizistaun) (2021), Artigu sira 2 & 107 · Bishkek",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Kirgizistaun.",
+      "chamber_sub": "90 · Central Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · Baze Konstitusionál",
+          "detail": "Kirgizistaun — Komisaun Independente (Bishkek)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumentu Legal Prinsipál",
+          "detail": "Konstituisaun (Kirgizistaun) (2021), Artigu sira 2 & 107"
+        },
+        {
+          "year": "2025",
+          "title": "Eleisaun sira",
+          "detail": "2025-11-30"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2021-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "18",
+          "body": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál."
+        },
+        {
+          "kicker": "Eleisaun sira",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Organiza eleisaun ba Jogorku Kenesh (Supreme Council) (Unicameral, Single Non-Transferable Vote (SNTV))."
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Unicameral",
+          "body": "9 (7 Regions & 2 Cities: Bishkek, Osh)"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Kirgizistaun — Komisaun Independente",
+          "body": "Bishkek (2021-11-01)"
+        }
+      ]
+    },
+    "KH": {
+      "name": "Kamboja",
+      "capital": "Phnom Penh",
+      "emb_name": "Kamboja — Komisaun Independente",
+      "emb_native": "គណៈកម្មាធិការជាតិរៀបចំការបោះឆ្នោត",
+      "chamber_name": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly)",
+      "legal_citation": "Konstituisaun (Kamboja) (Artigu 150 Foun)",
+      "legal_summary": "Kamboja — Komisaun Independente mak Komisaun Independente ho sede iha Phnom Penh. Baze legal: Konstituisaun (Kamboja) (Artigu 150 Foun).",
+      "elections_conducted": "Organiza eleisaun ba Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál.",
+      "leadership_and_tenure": "Konstituisaun (Kamboja) (Artigu 150 Foun) · Phnom Penh",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Kamboja.",
+      "chamber_sub": "125 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1997",
+          "title": "01 · Baze Konstitusionál",
+          "detail": "Kamboja — Komisaun Independente (Phnom Penh)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumentu Legal Prinsipál",
+          "detail": "Konstituisaun (Kamboja) (Artigu 150 Foun)"
+        },
+        {
+          "year": "2023",
+          "title": "Eleisaun sira",
+          "detail": "2023-07-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2019-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "18",
+          "body": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál."
+        },
+        {
+          "kicker": "Eleisaun sira",
+          "title": "List Proportional Representation",
+          "body": "Organiza eleisaun ba Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Bicameral",
+          "body": "25 (24 Provinces & Phnom Penh Municipality)"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Kamboja — Komisaun Independente",
+          "body": "Phnom Penh (2019-12-01)"
+        }
+      ]
+    },
+    "KP": {
+      "name": "Koreia Norte",
+      "capital": "Pyongyang",
+      "emb_name": "Koreia Norte — Governu / Ministériu",
+      "emb_native": "조선민주주의인민공화국 중앙선거지도위원회",
+      "chamber_name": "Choe Go In Min Hoe Ui (Supreme People's Assembly)",
+      "legal_citation": "Konstituisaun Sosialista (Koreia Norte)",
+      "legal_summary": "Koreia Norte — Governu / Ministériu mak Governu / Ministériu ho sede iha Pyongyang. Baze legal: Konstituisaun Sosialista (Koreia Norte).",
+      "elections_conducted": "Organiza eleisaun ba Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided)).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan 17 tuir lei eleitorál.",
+      "leadership_and_tenure": "Konstituisaun Sosialista (Koreia Norte) · Pyongyang",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Koreia Norte.",
+      "chamber_sub": "687 · East Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Instrumentu Legal Prinsipál",
+          "detail": "Konstituisaun Sosialista (Koreia Norte)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "17",
+          "body": "Lista ofisiál eleitór tinan 17 tuir lei eleitorál."
+        },
+        {
+          "kicker": "Eleisaun sira",
+          "title": "Single-Candidate Constituency (State-Guided)",
+          "body": "Organiza eleisaun ba Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided))."
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Unicameral",
+          "body": "9 Provinces & 4 Special Cities"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Koreia Norte — Governu / Ministériu",
+          "body": "Pyongyang (2005-01-01)"
+        }
+      ]
+    },
+    "KR": {
+      "name": "Koreia Súl",
+      "capital": "Seoul",
+      "emb_name": "Koreia Súl — Komisaun Independente",
+      "emb_native": "중앙선거관리위원회",
+      "chamber_name": "Kuk Hoe (National Assembly)",
+      "legal_citation": "Konstituisaun Repúblika Korea, Artigu sira 114–116",
+      "legal_summary": "Koreia Súl — Komisaun Independente mak Komisaun Independente ho sede iha Seoul. Baze legal: Konstituisaun Repúblika Korea, Artigu sira 114–116.",
+      "elections_conducted": "Organiza eleisaun ba Kuk Hoe (National Assembly) (Unicameral, Semi-Mixed-Member Proportional).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál.",
+      "leadership_and_tenure": "Konstituisaun Repúblika Korea, Artigu sira 114–116 · Seoul",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Koreia Súl.",
+      "chamber_sub": "300 · East Asia",
+      "timeline": [
+        {
+          "year": "1963",
+          "title": "01 · Baze Konstitusionál",
+          "detail": "Koreia Súl — Komisaun Independente (Seoul)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumentu Legal Prinsipál",
+          "detail": "Konstituisaun Repúblika Korea, Artigu sira 114–116"
+        },
+        {
+          "year": "2024",
+          "title": "Eleisaun sira",
+          "detail": "2024-04-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "18",
+          "body": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál."
+        },
+        {
+          "kicker": "Eleisaun sira",
+          "title": "Semi-Mixed-Member Proportional",
+          "body": "Organiza eleisaun ba Kuk Hoe (National Assembly) (Unicameral, Semi-Mixed-Member Proportional)."
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Unicameral",
+          "body": "17 (9 Provinces, 6 Metropolitan Cities, 1 Special City & 1 Self-Governing City)"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Koreia Súl — Komisaun Independente",
+          "body": "Seoul (2005-01-01)"
+        }
+      ]
+    },
+    "KW": {
+      "name": "Kuwait",
+      "capital": "Kuwait City",
+      "emb_name": "Kuwait — Governu / Ministériu",
+      "emb_native": "إدارة شؤون الانتخابات",
+      "chamber_name": "Majles Al-Ommah (National Assembly)",
+      "legal_citation": "1962 Konstituisaun (Kuwait) (suspende (2024))",
+      "legal_summary": "Kuwait — Governu / Ministériu mak Governu / Ministériu ho sede iha Kuwait City. Baze legal: 1962 Konstituisaun (Kuwait) (suspende (2024)).",
+      "elections_conducted": "Organiza eleisaun ba Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV)).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan 21 tuir lei eleitorál.",
+      "leadership_and_tenure": "1962 Konstituisaun (Kuwait) (suspende (2024)) · Kuwait City",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Kuwait.",
+      "chamber_sub": "65 · West Asia",
+      "timeline": [
+        {
+          "year": "1962",
+          "title": "01 · Baze Konstitusionál",
+          "detail": "Kuwait — Governu / Ministériu (Kuwait City)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumentu Legal Prinsipál",
+          "detail": "1962 Konstituisaun (Kuwait) (suspende (2024))"
+        },
+        {
+          "year": "2024",
+          "title": "Eleisaun sira",
+          "detail": "2024-04-04"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "21",
+          "body": "Lista ofisiál eleitór tinan 21 tuir lei eleitorál."
+        },
+        {
+          "kicker": "Eleisaun sira",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Organiza eleisaun ba Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV))."
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Unicameral",
+          "body": "6 Governorates"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Kuwait — Governu / Ministériu",
+          "body": "Kuwait City (2024-02-01)"
+        }
+      ]
+    },
+    "KZ": {
+      "name": "Kazakistaun",
+      "capital": "Astana",
+      "emb_name": "Kazakistaun — Komisaun Independente",
+      "emb_native": "Қазақстан Республикасы Орталық сайлау комиссиясы",
+      "chamber_name": "Kurultai",
+      "legal_citation": "2026 revizaun Konstituisaun (Kazakistaun)",
+      "legal_summary": "Kazakistaun — Komisaun Independente mak Komisaun Independente ho sede iha Astana. Baze legal: 2026 revizaun Konstituisaun (Kazakistaun).",
+      "elections_conducted": "Organiza eleisaun ba Kurultai (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál.",
+      "leadership_and_tenure": "2026 revizaun Konstituisaun (Kazakistaun) · Astana",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Kazakistaun.",
+      "chamber_sub": "145 · Central Asia",
+      "timeline": [
+        {
+          "year": "1993",
+          "title": "Eleisaun sira",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "1995",
+          "title": "01 · Baze Konstitusionál",
+          "detail": "Kazakistaun — Komisaun Independente (Astana)"
+        },
+        {
+          "year": "2023",
+          "title": "Eleisaun sira",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2026-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "18",
+          "body": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál."
+        },
+        {
+          "kicker": "Eleisaun sira",
+          "title": "List Proportional Representation",
+          "body": "Organiza eleisaun ba Kurultai (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Unicameral",
+          "body": "20 (17 Regions & 3 Cities: Astana, Almaty, Shymkent)"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Kazakistaun — Komisaun Independente",
+          "body": "Astana (2026-07-01)"
+        }
+      ]
+    },
+    "LA": {
+      "name": "Laos",
+      "capital": "Vientiane",
+      "emb_name": "Laos — Governu / Ministériu",
+      "emb_native": "ຄະນະກຳມະການເລືອກຕັ້ງລະດັບຊາດ",
+      "chamber_name": "Sapha Heng Xat (National Assembly)",
+      "legal_citation": "Konstituisaun (Laos)",
+      "legal_summary": "Laos — Governu / Ministériu mak Governu / Ministériu ho sede iha Vientiane. Baze legal: Konstituisaun (Laos).",
+      "elections_conducted": "Organiza eleisaun ba Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál.",
+      "leadership_and_tenure": "Konstituisaun (Laos) · Vientiane",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Laos.",
+      "chamber_sub": "175 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Instrumentu Legal Prinsipál",
+          "detail": "Konstituisaun (Laos)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "18",
+          "body": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál."
+        },
+        {
+          "kicker": "Eleisaun sira",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Organiza eleisaun ba Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Unicameral",
+          "body": "18 (17 Provinces & Vientiane Prefecture)"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Laos — Governu / Ministériu",
+          "body": "Vientiane (2026-02-22)"
+        }
+      ]
+    },
+    "LB": {
+      "name": "Líbanu",
+      "capital": "Beirute",
+      "emb_name": "Líbanu — Supervizaun Mista",
+      "emb_native": "هيئة الإشراف على الانتخابات",
+      "chamber_name": "Majlis Al-Nuwwab (National Assembly)",
+      "legal_citation": "Konstituisaun (Líbanu)",
+      "legal_summary": "Líbanu — Supervizaun Mista mak Supervizaun Mista ho sede iha Beirute. Baze legal: Konstituisaun (Líbanu).",
+      "elections_conducted": "Organiza eleisaun ba Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan 21 tuir lei eleitorál.",
+      "leadership_and_tenure": "Konstituisaun (Líbanu) · Beirute",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Líbanu.",
+      "chamber_sub": "128 · West Asia",
+      "timeline": [
+        {
+          "year": "2017",
+          "title": "01 · Baze Konstitusionál",
+          "detail": "Líbanu — Supervizaun Mista (Beirute)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumentu Legal Prinsipál",
+          "detail": "Konstituisaun (Líbanu)"
+        },
+        {
+          "year": "2022",
+          "title": "Eleisaun sira",
+          "detail": "2022-05-15"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "21",
+          "body": "Lista ofisiál eleitór tinan 21 tuir lei eleitorál."
+        },
+        {
+          "kicker": "Eleisaun sira",
+          "title": "List Proportional Representation",
+          "body": "Organiza eleisaun ba Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Unicameral",
+          "body": "9 Governorates"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Líbanu — Supervizaun Mista",
+          "body": "Beirute (2020-01-01)"
+        }
+      ]
+    },
+    "LK": {
+      "name": "Srilanka",
+      "capital": "Sri Jayawardenepura Kotte",
+      "emb_name": "Srilanka — Komisaun Independente",
+      "emb_native": "මැතිවරණ කොමිෂන් සභාව",
+      "chamber_name": "Parliament",
+      "legal_citation": "Konstituisaun (Srilanka), Kapítulu XIV A (19th & 21st Alterasaun)",
+      "legal_summary": "Srilanka — Komisaun Independente mak Komisaun Independente ho sede iha Sri Jayawardenepura Kotte. Baze legal: Konstituisaun (Srilanka), Kapítulu XIV A (19th & 21st Alterasaun).",
+      "elections_conducted": "Organiza eleisaun ba Parliament (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál.",
+      "leadership_and_tenure": "Konstituisaun (Srilanka), Kapítulu XIV A (19th & 21st Alterasaun) · Sri Jayawardenepura Kotte",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Srilanka.",
+      "chamber_sub": "225 · South Asia",
+      "timeline": [
+        {
+          "year": "2015",
+          "title": "01 · Baze Konstitusionál",
+          "detail": "Srilanka — Komisaun Independente (Sri Jayawardenepura Kotte)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumentu Legal Prinsipál",
+          "detail": "Konstituisaun (Srilanka), Kapítulu XIV A (19th & 21st Alterasaun)"
+        },
+        {
+          "year": "2024",
+          "title": "Eleisaun sira",
+          "detail": "2024-11-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "18",
+          "body": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál."
+        },
+        {
+          "kicker": "Eleisaun sira",
+          "title": "List Proportional Representation",
+          "body": "Organiza eleisaun ba Parliament (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Unicameral",
+          "body": "9 Provinces (25 Districts)"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Srilanka — Komisaun Independente",
+          "body": "Sri Jayawardenepura Kotte (2005-01-01)"
+        }
+      ]
+    },
+    "MM": {
+      "name": "Birmánia",
+      "capital": "Naypyidaw",
+      "emb_name": "Birmánia — Governu / Ministériu",
+      "emb_native": "ပြည်ထောင်စု ရွေးကောက်ပွဲ ကော်မရှင်",
+      "chamber_name": "Pyithu Hluttaw (House of Representatives)",
+      "legal_citation": "2008 Konstituisaun (Artigu sira 398–403)",
+      "legal_summary": "Birmánia — Governu / Ministériu mak Governu / Ministériu ho sede iha Naypyidaw. Baze legal: 2008 Konstituisaun (Artigu sira 398–403).",
+      "elections_conducted": "Organiza eleisaun ba Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál.",
+      "leadership_and_tenure": "2008 Konstituisaun (Artigu sira 398–403) · Naypyidaw",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Birmánia.",
+      "chamber_sub": "440 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2010",
+          "title": "01 · Baze Konstitusionál",
+          "detail": "Birmánia — Governu / Ministériu (Naypyidaw)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumentu Legal Prinsipál",
+          "detail": "2008 Konstituisaun (Artigu sira 398–403)"
+        },
+        {
+          "year": "2020",
+          "title": "Eleisaun sira",
+          "detail": "2020-11-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2022-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "18",
+          "body": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál."
+        },
+        {
+          "kicker": "Eleisaun sira",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Organiza eleisaun ba Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Bicameral",
+          "body": "15 (7 Regions, 7 States & Naypyidaw Union Territory)"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Birmánia — Governu / Ministériu",
+          "body": "Naypyidaw (2022-03-01)"
+        }
+      ]
+    },
+    "MN": {
+      "name": "Mongólia",
+      "capital": "Ulaanbaatar",
+      "emb_name": "Mongólia — Komisaun Independente",
+      "emb_native": "Монгол Улсын Сонгуулийн Ерөнхий Хороо",
+      "chamber_name": "Ulsiin Ih Hural (State Great Hural)",
+      "legal_citation": "Konstituisaun (Mongólia) (1992)",
+      "legal_summary": "Mongólia — Komisaun Independente mak Komisaun Independente ho sede iha Ulaanbaatar. Baze legal: Konstituisaun (Mongólia) (1992).",
+      "elections_conducted": "Organiza eleisaun ba Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál.",
+      "leadership_and_tenure": "Konstituisaun (Mongólia) (1992) · Ulaanbaatar",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Mongólia.",
+      "chamber_sub": "126 · East Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Baze Konstitusionál",
+          "detail": "Mongólia — Komisaun Independente (Ulaanbaatar)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumentu Legal Prinsipál",
+          "detail": "Konstituisaun (Mongólia) (1992)"
+        },
+        {
+          "year": "2024",
+          "title": "Eleisaun sira",
+          "detail": "2024-06-28"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2024-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "18",
+          "body": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál."
+        },
+        {
+          "kicker": "Eleisaun sira",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Organiza eleisaun ba Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot)."
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Unicameral",
+          "body": "22 (21 Aimags & Ulaanbaatar Capital City)"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Mongólia — Komisaun Independente",
+          "body": "Ulaanbaatar (2024-06-01)"
+        }
+      ]
+    },
+    "MV": {
+      "name": "Maldivas",
+      "capital": "Malé",
+      "emb_name": "Maldivas — Komisaun Independente",
+      "emb_native": "އިލެކްޝަންސް ކޮމިޝަން",
+      "chamber_name": "Majlis (People's Majlis)",
+      "legal_citation": "Konstituisaun (Repúblika Maldivas) (2008), Artigu sira 167–178",
+      "legal_summary": "Maldivas — Komisaun Independente mak Komisaun Independente ho sede iha Malé. Baze legal: Konstituisaun (Repúblika Maldivas) (2008), Artigu sira 167–178.",
+      "elections_conducted": "Organiza eleisaun ba Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál.",
+      "leadership_and_tenure": "Konstituisaun (Repúblika Maldivas) (2008), Artigu sira 167–178 · Malé",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Maldivas.",
+      "chamber_sub": "93 · South Asia",
+      "timeline": [
+        {
+          "year": "2008",
+          "title": "01 · Baze Konstitusionál",
+          "detail": "Maldivas — Komisaun Independente (Malé)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumentu Legal Prinsipál",
+          "detail": "Konstituisaun (Repúblika Maldivas) (2008), Artigu sira 167–178"
+        },
+        {
+          "year": "2024",
+          "title": "Eleisaun sira",
+          "detail": "2024-04-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "18",
+          "body": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál."
+        },
+        {
+          "kicker": "Eleisaun sira",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Organiza eleisaun ba Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Unicameral",
+          "body": "20 Atolls & 5 Cities"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Maldivas — Komisaun Independente",
+          "body": "Malé (2024-04-01)"
+        }
+      ]
+    },
+    "MY": {
+      "name": "Malázia",
+      "capital": "Kuala Lumpur",
+      "emb_name": "Malázia — Komisaun Independente",
+      "emb_native": "Suruhanjaya Pilihan Raya Malaysia",
+      "chamber_name": "Dewan Rakyat (House of Representatives)",
+      "legal_citation": "Konstituisaun Federál (Malázia), Artigu sira 113–120",
+      "legal_summary": "Malázia — Komisaun Independente mak Komisaun Independente ho sede iha Kuala Lumpur. Baze legal: Konstituisaun Federál (Malázia), Artigu sira 113–120.",
+      "elections_conducted": "Organiza eleisaun ba Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál.",
+      "leadership_and_tenure": "Konstituisaun Federál (Malázia), Artigu sira 113–120 · Kuala Lumpur",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Malázia.",
+      "chamber_sub": "223 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1957",
+          "title": "01 · Baze Konstitusionál",
+          "detail": "Malázia — Komisaun Independente (Kuala Lumpur)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumentu Legal Prinsipál",
+          "detail": "Konstituisaun Federál (Malázia), Artigu sira 113–120"
+        },
+        {
+          "year": "2022",
+          "title": "Eleisaun sira",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2022-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "18",
+          "body": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál."
+        },
+        {
+          "kicker": "Eleisaun sira",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Organiza eleisaun ba Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Bicameral",
+          "body": "16 (13 States & 3 Federal Territories)"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Malázia — Komisaun Independente",
+          "body": "Kuala Lumpur (2022-12-01)"
+        }
+      ]
+    },
+    "NP": {
+      "name": "Nepál",
+      "capital": "Kathmandu",
+      "emb_name": "Nepál — Komisaun Independente",
+      "emb_native": "निर्वाचन आयोग, नेपाल",
+      "chamber_name": "Pratinidhi Sabha (House of Representatives)",
+      "legal_citation": "Konstituisaun (Nepál) (2015), Parte 24 (Artigu sira 245–247)",
+      "legal_summary": "Nepál — Komisaun Independente mak Komisaun Independente ho sede iha Kathmandu. Baze legal: Konstituisaun (Nepál) (2015), Parte 24 (Artigu sira 245–247).",
+      "elections_conducted": "Organiza eleisaun ba Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál.",
+      "leadership_and_tenure": "Konstituisaun (Nepál) (2015), Parte 24 (Artigu sira 245–247) · Kathmandu",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Nepál.",
+      "chamber_sub": "275 · South Asia",
+      "timeline": [
+        {
+          "year": "1951",
+          "title": "01 · Baze Konstitusionál",
+          "detail": "Nepál — Komisaun Independente (Kathmandu)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumentu Legal Prinsipál",
+          "detail": "Konstituisaun (Nepál) (2015), Parte 24 (Artigu sira 245–247)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "18",
+          "body": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál."
+        },
+        {
+          "kicker": "Eleisaun sira",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Organiza eleisaun ba Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR))."
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Bicameral",
+          "body": "7 Provinces (77 Districts)"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Nepál — Komisaun Independente",
+          "body": "Kathmandu (2026-01-25)"
+        }
+      ]
+    },
+    "OM": {
+      "name": "Omán",
+      "capital": "Muscat",
+      "emb_name": "Omán — Governu / Ministériu",
+      "emb_native": "اللجنة الرئيسية للانتخابات",
+      "chamber_name": "Majles A'Shura (Shura Council)",
+      "legal_citation": "Estatutu Báziku (Estadu) (2021 Dekretu Reál)",
+      "legal_summary": "Omán — Governu / Ministériu mak Governu / Ministériu ho sede iha Muscat. Baze legal: Estatutu Báziku (Estadu) (2021 Dekretu Reál).",
+      "elections_conducted": "Organiza eleisaun ba Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan 21 tuir lei eleitorál.",
+      "leadership_and_tenure": "Estatutu Báziku (Estadu) (2021 Dekretu Reál) · Muscat",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Omán.",
+      "chamber_sub": "90 · West Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · Baze Konstitusionál",
+          "detail": "Omán — Governu / Ministériu (Muscat)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumentu Legal Prinsipál",
+          "detail": "Estatutu Báziku (Estadu) (2021 Dekretu Reál)"
+        },
+        {
+          "year": "2023",
+          "title": "Eleisaun sira",
+          "detail": "2023-10-29"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2023-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "21",
+          "body": "Lista ofisiál eleitór tinan 21 tuir lei eleitorál."
+        },
+        {
+          "kicker": "Eleisaun sira",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Organiza eleisaun ba Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV))."
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Bicameral",
+          "body": "11 Governorates"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Omán — Governu / Ministériu",
+          "body": "Muscat (2023-11-01)"
+        }
+      ]
+    },
+    "PH": {
+      "name": "Filipina",
+      "capital": "Manila",
+      "emb_name": "Filipina — Komisaun Independente",
+      "emb_native": "Komisyon sa Halalan",
+      "chamber_name": "Kapulungan Ng Mga Kinatawan (House of Representatives)",
+      "legal_citation": "1987 Konstituisaun Filipina, Artigu IX-C",
+      "legal_summary": "Filipina — Komisaun Independente mak Komisaun Independente ho sede iha Manila. Baze legal: 1987 Konstituisaun Filipina, Artigu IX-C.",
+      "elections_conducted": "Organiza eleisaun ba Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál.",
+      "leadership_and_tenure": "1987 Konstituisaun Filipina, Artigu IX-C · Manila",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Filipina.",
+      "chamber_sub": "317 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1940",
+          "title": "01 · Baze Konstitusionál",
+          "detail": "Filipina — Komisaun Independente (Manila)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumentu Legal Prinsipál",
+          "detail": "1987 Konstituisaun Filipina, Artigu IX-C"
+        },
+        {
+          "year": "2025",
+          "title": "Eleisaun sira",
+          "detail": "2025-05-12"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2025-05-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "18",
+          "body": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál."
+        },
+        {
+          "kicker": "Eleisaun sira",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Organiza eleisaun ba Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot)."
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Bicameral",
+          "body": "18 Regions (82 Provinces)"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Filipina — Komisaun Independente",
+          "body": "Manila (2025-05-12)"
+        }
+      ]
+    },
+    "PK": {
+      "name": "Pakistaun",
+      "capital": "Islamabad",
+      "emb_name": "Pakistaun — Komisaun Independente",
+      "emb_native": "الیکشن کمیشن آف پاکستان",
+      "chamber_name": "National Assembly",
+      "legal_citation": "Konstituisaun (Pakistaun), Parte VIII (Artigu sira 213–226)",
+      "legal_summary": "Pakistaun — Komisaun Independente mak Komisaun Independente ho sede iha Islamabad. Baze legal: Konstituisaun (Pakistaun), Parte VIII (Artigu sira 213–226).",
+      "elections_conducted": "Organiza eleisaun ba National Assembly (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál.",
+      "leadership_and_tenure": "Konstituisaun (Pakistaun), Parte VIII (Artigu sira 213–226) · Islamabad",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Pakistaun.",
+      "chamber_sub": "266 · South Asia",
+      "timeline": [
+        {
+          "year": "1956",
+          "title": "01 · Baze Konstitusionál",
+          "detail": "Pakistaun — Komisaun Independente (Islamabad)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumentu Legal Prinsipál",
+          "detail": "Konstituisaun (Pakistaun), Parte VIII (Artigu sira 213–226)"
+        },
+        {
+          "year": "2024",
+          "title": "Eleisaun sira",
+          "detail": "2024-02-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "18",
+          "body": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál."
+        },
+        {
+          "kicker": "Eleisaun sira",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Organiza eleisaun ba National Assembly (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Bicameral",
+          "body": "4 Provinces & 1 Federal Territory (ICT)"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Pakistaun — Komisaun Independente",
+          "body": "Islamabad (2024-04-01)"
+        }
+      ]
+    },
+    "PS": {
+      "name": "Palestina",
+      "capital": "East Jerusalem",
+      "emb_name": "Palestina — Komisaun Independente",
+      "emb_native": "لجنة الانتخابات المركزية الفلسطينية",
+      "chamber_name": "Palestina",
+      "legal_citation": "Lei Bázika Palestina",
+      "legal_summary": "Palestina — Komisaun Independente mak Komisaun Independente ho sede iha East Jerusalem. Baze legal: Lei Bázika Palestina.",
+      "elections_conducted": "Organiza eleisaun ba Palestina (not_applicable, Not applicable).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan — tuir lei eleitorál.",
+      "leadership_and_tenure": "Lei Bázika Palestina · East Jerusalem",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Palestina.",
+      "chamber_sub": "0 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · Baze Konstitusionál",
+          "detail": "Palestina — Komisaun Independente (East Jerusalem)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumentu Legal Prinsipál",
+          "detail": "Lei Bázika Palestina"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2026-12-27)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "—",
+          "body": "Lista ofisiál eleitór tinan — tuir lei eleitorál."
+        },
+        {
+          "kicker": "Eleisaun sira",
+          "title": "Not applicable",
+          "body": "Organiza eleisaun ba Palestina (not_applicable, Not applicable)."
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "not_applicable",
+          "body": "16 Governorates (11 West Bank, 5 Gaza Strip)"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Palestina — Komisaun Independente",
+          "body": "East Jerusalem (2026-12-27)"
+        }
+      ]
+    },
+    "QA": {
+      "name": "Katár",
+      "capital": "Doha",
+      "emb_name": "Katár — Konsultivu / Munisipál",
+      "emb_native": "اللجنة الإشرافية على انتخابات مجلس الشورى",
+      "chamber_name": "Majlis Al-Shura (Shura Council)",
+      "legal_citation": "Konstituisaun (Katár) (alteradu · 2024 referendu)",
+      "legal_summary": "Katár — Konsultivu / Munisipál mak Konsultivu / Munisipál ho sede iha Doha. Baze legal: Konstituisaun (Katár) (alteradu · 2024 referendu).",
+      "elections_conducted": "Organiza eleisaun ba Majlis Al-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál.",
+      "leadership_and_tenure": "Konstituisaun (Katár) (alteradu · 2024 referendu) · Doha",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Katár.",
+      "chamber_sub": "Konsultivu / Munisipál",
+      "timeline": [
+        {
+          "year": "2021",
+          "title": "01 · Baze Konstitusionál",
+          "detail": "Katár — Konsultivu / Munisipál (Doha)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumentu Legal Prinsipál",
+          "detail": "Konstituisaun (Katár) (alteradu · 2024 referendu)"
+        },
+        {
+          "year": "2025",
+          "title": "Eleisaun sira",
+          "detail": "2025-10-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2025-11-13)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "Konsultivu / Munisipál",
+          "body": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál."
+        },
+        {
+          "kicker": "Lideransa no Nomeasaun",
+          "title": "Konstituisaun (Katár) (alteradu · 2024 referendu)",
+          "body": "Doha"
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Unicameral",
+          "body": "8 Municipalities"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Katár — Konsultivu / Munisipál",
+          "body": "Doha (2025-11-13)"
+        }
+      ]
+    },
+    "SA": {
+      "name": "Arábia Saudita",
+      "capital": "Riyadh",
+      "emb_name": "Arábia Saudita — Konsultivu / Munisipál",
+      "emb_native": "اللجنة العامة للانتخابات البلدية",
+      "chamber_name": "Majlis Ash-Shura (Shura Council)",
+      "legal_citation": "Lei Bázika (Governasaun) (1992)",
+      "legal_summary": "Arábia Saudita — Konsultivu / Munisipál mak Konsultivu / Munisipál ho sede iha Riyadh. Baze legal: Lei Bázika (Governasaun) (1992).",
+      "elections_conducted": "Organiza eleisaun ba Majlis Ash-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan N/A tuir lei eleitorál.",
+      "leadership_and_tenure": "Lei Bázika (Governasaun) (1992) · Riyadh",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Arábia Saudita.",
+      "chamber_sub": "Konsultivu / Munisipál",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "Eleisaun sira",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2005",
+          "title": "Eleisaun sira",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2015",
+          "title": "Eleisaun sira",
+          "detail": "2024-09-02"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "Konsultivu / Munisipál",
+          "body": "Lista ofisiál eleitór tinan N/A tuir lei eleitorál."
+        },
+        {
+          "kicker": "Lideransa no Nomeasaun",
+          "title": "Lei Bázika (Governasaun) (1992)",
+          "body": "Riyadh"
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Unicameral",
+          "body": "13 Administrative Regions"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Arábia Saudita — Konsultivu / Munisipál",
+          "body": "Riyadh (2020-10-01)"
+        }
+      ]
+    },
+    "SG": {
+      "name": "Singapura",
+      "capital": "Singapura",
+      "emb_name": "Singapura — Governu / Ministériu",
+      "emb_native": "Jabatan Pilihan Raya Singapura",
+      "chamber_name": "Parliament",
+      "legal_citation": "Konstituisaun (Singapura), Parte VI",
+      "legal_summary": "Singapura — Governu / Ministériu mak Governu / Ministériu ho sede iha Singapura. Baze legal: Konstituisaun (Singapura), Parte VI.",
+      "elections_conducted": "Organiza eleisaun ba Parliament (Unicameral, Multi-Member GRC & SMC (FPTP)).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan 21 tuir lei eleitorál.",
+      "leadership_and_tenure": "Konstituisaun (Singapura), Parte VI · Singapura",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Singapura.",
+      "chamber_sub": "108 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · Baze Konstitusionál",
+          "detail": "Singapura — Governu / Ministériu (Singapura)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumentu Legal Prinsipál",
+          "detail": "Konstituisaun (Singapura), Parte VI"
+        },
+        {
+          "year": "2025",
+          "title": "Eleisaun sira",
+          "detail": "2025-05-03"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2025-05-03)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "21",
+          "body": "Lista ofisiál eleitór tinan 21 tuir lei eleitorál."
+        },
+        {
+          "kicker": "Eleisaun sira",
+          "title": "Multi-Member GRC & SMC (FPTP)",
+          "body": "Organiza eleisaun ba Parliament (Unicameral, Multi-Member GRC & SMC (FPTP))."
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Unicameral",
+          "body": "City-State (5 CDC Districts; dynamic SMCs & GRCs)"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Singapura — Governu / Ministériu",
+          "body": "Singapura (2025-05-03)"
+        }
+      ]
+    },
+    "SY": {
+      "name": "Síria",
+      "capital": "Damascus",
+      "emb_name": "Síria — Konsultivu / Munisipál",
+      "emb_native": "اللجنة القضائية العليا للانتخابات",
+      "chamber_name": "Majlis ash-Sha'ab (People's Assembly)",
+      "legal_citation": "2025 Deklarasaun Konstitusionál Tranzitória (2024)",
+      "legal_summary": "Síria — Konsultivu / Munisipál mak Konsultivu / Munisipál ho sede iha Damascus. Baze legal: 2025 Deklarasaun Konstitusionál Tranzitória (2024).",
+      "elections_conducted": "Organiza eleisaun ba Majlis ash-Sha'ab (People's Assembly) (Unicameral, Transitional (2025 Constitutional Declaration)).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál.",
+      "leadership_and_tenure": "2025 Deklarasaun Konstitusionál Tranzitória (2024) · Damascus",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Síria.",
+      "chamber_sub": "Konsultivu / Munisipál",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "Eleisaun sira",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2024",
+          "title": "Eleisaun sira",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2025",
+          "title": "Eleisaun sira",
+          "detail": "2025-10-05"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "Konsultivu / Munisipál",
+          "body": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál."
+        },
+        {
+          "kicker": "Lideransa no Nomeasaun",
+          "title": "2025 Deklarasaun Konstitusionál Tranzitória (2024)",
+          "body": "Damascus"
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Unicameral",
+          "body": "14 Governorates"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Síria — Konsultivu / Munisipál",
+          "body": "Damascus (2025-12-18)"
+        }
+      ]
+    },
+    "TH": {
+      "name": "Tailándia",
+      "capital": "Bangkok",
+      "emb_name": "Tailándia — Komisaun Independente",
+      "emb_native": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "chamber_name": "Saphaphuthan Ratsadon (House of Representatives)",
+      "legal_citation": "2017 Konstituisaun (Tailándia), Kapítulu XII (Seksaun sira 222–227)",
+      "legal_summary": "Tailándia — Komisaun Independente mak Komisaun Independente ho sede iha Bangkok. Baze legal: 2017 Konstituisaun (Tailándia), Kapítulu XII (Seksaun sira 222–227).",
+      "elections_conducted": "Organiza eleisaun ba Saphaphuthan Ratsadon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál.",
+      "leadership_and_tenure": "2017 Konstituisaun (Tailándia), Kapítulu XII (Seksaun sira 222–227) · Bangkok",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Tailándia.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · Baze Konstitusionál",
+          "detail": "Tailándia — Komisaun Independente (Bangkok)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumentu Legal Prinsipál",
+          "detail": "2017 Konstituisaun (Tailándia), Kapítulu XII (Seksaun sira 222–227)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "18",
+          "body": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál."
+        },
+        {
+          "kicker": "Eleisaun sira",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Organiza eleisaun ba Saphaphuthan Ratsadon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR))."
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Bicameral",
+          "body": "77 (76 Provinces & Bangkok Special Administrative Area)"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Tailándia — Komisaun Independente",
+          "body": "Bangkok (2024-07-26)"
+        }
+      ]
+    },
+    "TJ": {
+      "name": "Tajikistaun",
+      "capital": "Dushanbe",
+      "emb_name": "Tajikistaun — Governu / Ministériu",
+      "emb_native": "Комиссияи марказии интихобот ва раъйпурсӣ",
+      "chamber_name": "Majlisi namoyandogon (House of Representatives)",
+      "legal_citation": "Konstituisaun (Tajikistaun)",
+      "legal_summary": "Tajikistaun — Governu / Ministériu mak Governu / Ministériu ho sede iha Dushanbe. Baze legal: Konstituisaun (Tajikistaun).",
+      "elections_conducted": "Organiza eleisaun ba Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál.",
+      "leadership_and_tenure": "Konstituisaun (Tajikistaun) · Dushanbe",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Tajikistaun.",
+      "chamber_sub": "63 · Central Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · Baze Konstitusionál",
+          "detail": "Tajikistaun — Governu / Ministériu (Dushanbe)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumentu Legal Prinsipál",
+          "detail": "Konstituisaun (Tajikistaun)"
+        },
+        {
+          "year": "2025",
+          "title": "Eleisaun sira",
+          "detail": "2025-03-02"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2021-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "18",
+          "body": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál."
+        },
+        {
+          "kicker": "Eleisaun sira",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Organiza eleisaun ba Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR))."
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Bicameral",
+          "body": "5 (2 Regions, GBAO Autonomous Region, Districts of Republican Subordination & Dushanbe)"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Tajikistaun — Governu / Ministériu",
+          "body": "Dushanbe (2021-12-01)"
+        }
+      ]
+    },
+    "TL": {
+      "name": "Timor-Leste",
+      "capital": "Dili",
+      "emb_name": "Komisaun Nasionál ba Eleisaun Timor-Leste",
+      "emb_native": "Comissão Nacional de Eleições",
+      "chamber_name": "Parlamentu Nasionál",
+      "legal_citation": "Konstituisaun (Timor-Leste), Seksaun 65",
+      "legal_summary": "Komisaun Nasionál ba Eleisaun Timor-Leste mak Komisaun Independente ho sede iha Dili. Baze legal: Konstituisaun (Timor-Leste), Seksaun 65.",
+      "elections_conducted": "Organiza eleisaun ba Parlamentu Nasionál (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan 17 tuir lei eleitorál.",
+      "leadership_and_tenure": "Konstituisaun (Timor-Leste), Seksaun 65 · Dili",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Timor-Leste.",
+      "chamber_sub": "65 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Baze Konstitusionál",
+          "detail": "Komisaun Nasionál ba Eleisaun Timor-Leste (Dili)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumentu Legal Prinsipál",
+          "detail": "Konstituisaun (Timor-Leste), Seksaun 65"
+        },
+        {
+          "year": "2023",
+          "title": "Eleisaun sira",
+          "detail": "2023-05-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2007-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "17",
+          "body": "Lista ofisiál eleitór tinan 17 tuir lei eleitorál."
+        },
+        {
+          "kicker": "Eleisaun sira",
+          "title": "List Proportional Representation",
+          "body": "Organiza eleisaun ba Parlamentu Nasionál (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Unicameral",
+          "body": "14 (13 Municipalities & Oecusse Special Region)"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Komisaun Nasionál ba Eleisaun Timor-Leste",
+          "body": "Dili (2007-06-01)"
+        }
+      ]
+    },
+    "TM": {
+      "name": "Turkomenistaun",
+      "capital": "Ashgabat",
+      "emb_name": "Turkomenistaun — Governu / Ministériu",
+      "emb_native": "Türkmenistanda saýlawlary we sala salşyklary geçirmek boýunça merkezi topar",
+      "chamber_name": "Mejlis (Assembly)",
+      "legal_citation": "Konstituisaun (Turkomenistaun)",
+      "legal_summary": "Turkomenistaun — Governu / Ministériu mak Governu / Ministériu ho sede iha Ashgabat. Baze legal: Konstituisaun (Turkomenistaun).",
+      "elections_conducted": "Organiza eleisaun ba Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál.",
+      "leadership_and_tenure": "Konstituisaun (Turkomenistaun) · Ashgabat",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Turkomenistaun.",
+      "chamber_sub": "125 · Central Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Baze Konstitusionál",
+          "detail": "Turkomenistaun — Governu / Ministériu (Ashgabat)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumentu Legal Prinsipál",
+          "detail": "Konstituisaun (Turkomenistaun)"
+        },
+        {
+          "year": "2023",
+          "title": "Eleisaun sira",
+          "detail": "2023-03-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "18",
+          "body": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál."
+        },
+        {
+          "kicker": "Eleisaun sira",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Organiza eleisaun ba Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Unicameral",
+          "body": "6 (5 Welayats & Ashgabat Capital City)"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Turkomenistaun — Governu / Ministériu",
+          "body": "Ashgabat (2005-01-01)"
+        }
+      ]
+    },
+    "TR": {
+      "name": "Turkia",
+      "capital": "Ankara",
+      "emb_name": "Turkia — Komisaun Independente",
+      "emb_native": "Yüksek Seçim Kurulu",
+      "chamber_name": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye)",
+      "legal_citation": "Konstituisaun (Repúblika Turkia) (1982), Artigu 79",
+      "legal_summary": "Turkia — Komisaun Independente mak Komisaun Independente ho sede iha Ankara. Baze legal: Konstituisaun (Repúblika Turkia) (1982), Artigu 79.",
+      "elections_conducted": "Organiza eleisaun ba Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál.",
+      "leadership_and_tenure": "Konstituisaun (Repúblika Turkia) (1982), Artigu 79 · Ankara",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Turkia.",
+      "chamber_sub": "600 · West Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · Baze Konstitusionál",
+          "detail": "Turkia — Komisaun Independente (Ankara)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumentu Legal Prinsipál",
+          "detail": "Konstituisaun (Repúblika Turkia) (1982), Artigu 79"
+        },
+        {
+          "year": "2023",
+          "title": "Eleisaun sira",
+          "detail": "2023-05-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2018-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "18",
+          "body": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál."
+        },
+        {
+          "kicker": "Eleisaun sira",
+          "title": "List Proportional Representation",
+          "body": "Organiza eleisaun ba Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Unicameral",
+          "body": "81 Provinces"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Turkia — Komisaun Independente",
+          "body": "Ankara (2018-06-01)"
+        }
+      ]
+    },
+    "UZ": {
+      "name": "Uzbekistaun",
+      "capital": "Tashkent",
+      "emb_name": "Uzbekistaun — Komisaun Independente",
+      "emb_native": "Oʻzbekiston Respublikasi Markaziy saylov komissiyasi",
+      "chamber_name": "Qonunchilik palatasi (Legislative Chamber)",
+      "legal_citation": "Konstituisaun (Uzbekistaun) (2023 revizaun)",
+      "legal_summary": "Uzbekistaun — Komisaun Independente mak Komisaun Independente ho sede iha Tashkent. Baze legal: Konstituisaun (Uzbekistaun) (2023 revizaun).",
+      "elections_conducted": "Organiza eleisaun ba Qonunchilik palatasi (Legislative Chamber) (Bicameral, Parallel / Mixed Dual-Ballot).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál.",
+      "leadership_and_tenure": "Konstituisaun (Uzbekistaun) (2023 revizaun) · Tashkent",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Uzbekistaun.",
+      "chamber_sub": "150 · Central Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · Baze Konstitusionál",
+          "detail": "Uzbekistaun — Komisaun Independente (Tashkent)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumentu Legal Prinsipál",
+          "detail": "Konstituisaun (Uzbekistaun) (2023 revizaun)"
+        },
+        {
+          "year": "2024",
+          "title": "Eleisaun sira",
+          "detail": "2024-10-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2024-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "18",
+          "body": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál."
+        },
+        {
+          "kicker": "Eleisaun sira",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Organiza eleisaun ba Qonunchilik palatasi (Legislative Chamber) (Bicameral, Parallel / Mixed Dual-Ballot)."
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Bicameral",
+          "body": "14 (12 Regions, Karakalpakstan Autonomous Republic & Tashkent City)"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Uzbekistaun — Komisaun Independente",
+          "body": "Tashkent (2024-11-01)"
+        }
+      ]
+    },
+    "VN": {
+      "name": "Vietname",
+      "capital": "Hanoi",
+      "emb_name": "Vietname — Governu / Ministériu",
+      "emb_native": "Hội đồng Bầu cử Quốc gia",
+      "chamber_name": "Quoc-Hoi (National Assembly)",
+      "legal_citation": "2013 Konstituisaun (Vietname), Artigu 117",
+      "legal_summary": "Vietname — Governu / Ministériu mak Governu / Ministériu ho sede iha Hanoi. Baze legal: 2013 Konstituisaun (Vietname), Artigu 117.",
+      "elections_conducted": "Organiza eleisaun ba Quoc-Hoi (National Assembly) (Unicameral, Two-Round Majority).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál.",
+      "leadership_and_tenure": "2013 Konstituisaun (Vietname), Artigu 117 · Hanoi",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Vietname.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1946",
+          "title": "Eleisaun sira",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2013",
+          "title": "Eleisaun sira",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2025",
+          "title": "Eleisaun sira",
+          "detail": "2026-03-15"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "18",
+          "body": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál."
+        },
+        {
+          "kicker": "Eleisaun sira",
+          "title": "Two-Round Majority",
+          "body": "Organiza eleisaun ba Quoc-Hoi (National Assembly) (Unicameral, Two-Round Majority)."
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Unicameral",
+          "body": "34 (28 Provinces & 6 Centrally Governed Cities)"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Vietname — Governu / Ministériu",
+          "body": "Hanoi (2021-03-01)"
+        }
+      ]
+    },
+    "YE": {
+      "name": "Iemen",
+      "capital": "Aden",
+      "emb_name": "Iemen — Komisaun Independente",
+      "emb_native": "اللجنة العليا للانتخابات والاستفتاء",
+      "chamber_name": "Majlis Annowab (House of Representatives)",
+      "legal_citation": "Konstituisaun (Iemen) (1991, alteradu 2001)",
+      "legal_summary": "Iemen — Komisaun Independente mak Komisaun Independente ho sede iha Aden. Baze legal: Konstituisaun (Iemen) (1991, alteradu 2001).",
+      "elections_conducted": "Organiza eleisaun ba Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál.",
+      "leadership_and_tenure": "Konstituisaun (Iemen) (1991, alteradu 2001) · Aden",
+      "dispute_adjudication": "Disputa eleitorál rezolve iha tribunál Iemen.",
+      "chamber_sub": "301 · West Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Baze Konstitusionál",
+          "detail": "Iemen — Komisaun Independente (Aden)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumentu Legal Prinsipál",
+          "detail": "Konstituisaun (Iemen) (1991, alteradu 2001)"
+        },
+        {
+          "year": "2003",
+          "title": "Eleisaun sira",
+          "detail": "2003-04-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Istória",
+          "detail": "IPU Parline / Wikidata (2019-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelu Rejistu",
+          "title": "18",
+          "body": "Lista ofisiál eleitór tinan 18 tuir lei eleitorál."
+        },
+        {
+          "kicker": "Eleisaun sira",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Organiza eleisaun ba Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Divizaun Administrativa",
+          "title": "Bicameral",
+          "body": "22 (21 Governorates & Amanat Al Asimah / Sana'a Municipality)"
+        },
+        {
+          "kicker": "Autoridade Nasionál Ofisiál",
+          "title": "Iemen — Komisaun Independente",
+          "body": "Aden (2019-03-01)"
+        }
+      ]
+    }
+  }
+}

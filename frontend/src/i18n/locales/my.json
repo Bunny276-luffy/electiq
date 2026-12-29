@@ -1,0 +1,2860 @@
+{
+  "locale": "my",
+  "ui": {
+    "nav_atlas": "မြေပုံ",
+    "nav_knowledge": "လေ့လာမှုနှင့် ပဟေဠိ",
+    "nav_search": "ရှာဖွေရန်",
+    "nav_countries": "နိုင်ငံများ",
+    "hero_kicker": "ELECTIQ // SOVEREIGN 48",
+    "hero_sub": "အာရှ ၄၈ နိုင်ငံ။ တစ်ခုတည်းသော ပြည်သူ့မြေပုံ။",
+    "hero_enter": "ပြပွဲသို့ ဝင်ရန်",
+    "hero_vector": "2D မြေပုံ",
+    "globe_label": "3D ကမ္ဘာလုံး",
+    "globe_pause": "ရပ်ရန်",
+    "globe_rotate": "လှည့်ရန်",
+    "legend_all": "အားလုံး",
+    "scroll_explore": "အောက်သို့ဆင်းရန်",
+    "replay_intro": "ပြန်ဖွင့်ရန်",
+    "view_civic": "လွှတ်တော် →",
+    "native_toggle_label": "တရားဝင် မူရင်းစာ",
+    "locale_toggle_label": "ဘာသာစကား",
+    "act02_eyebrow": "အခန်း ၀၂ · ဖွဲ့စည်းပုံမှတ်တမ်း",
+    "act03_eyebrow": "အခန်း ၀၃ · နယ်မြေနှင့် လွှတ်တော်အရွယ်အစား",
+    "act04_eyebrow": "အခန်း ၀၄ · နိုင်ငံသားမဲပေးခွင့်",
+    "act04_title": "မဲစာရင်းမှ အတည်ပြုနေရာအထိ",
+    "act04_title_consult": "မဲစာရင်းမှ အတည်ပြုနေရာအထိ",
+    "tab_charter": "၀၁ · ဖွဲ့စည်းပုံအခြေခံ",
+    "tab_powers": "၀၂ · အာဏာနှင့် မဲစာရင်း",
+    "tab_timeline": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+    "field_legal_citation": "အဓိက ဥပဒေစာတမ်း",
+    "field_elections_conducted": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+    "field_voter_registry": "မဲစာရင်းစနစ်",
+    "field_leadership": "ဦးဆောင်မှုနှင့် ခန့်အပ်မှု",
+    "field_dispute": "အငြင်းပွားမှု ဖြေရှင်းခြင်း",
+    "field_admin_territory": "အုပ်ချုပ်ရေးနယ်မြေ",
+    "field_simple_majority": "သာမန်အများစု (50%+1)",
+    "field_two_thirds": "သုံးပုံနှစ်ပုံ",
+    "field_full_chamber": "လွှတ်တော်တစ်ခုလုံး",
+    "source_reference": "ကိုးကားရင်းမြစ်",
+    "official_portal_btn": "တရားဝင် ဝဘ်ဆိုက်",
+    "world_heritage": "ယဉ်ကျေးမှုအမွေအနှစ်",
+    "official_authority": "တရားဝင် အာဏာပိုင်",
+    "archival_plates_title": "မော်ကွန်းဓာတ်ပုံများ",
+    "archival_plates_sub": "မော်ကွန်းဓာတ်ပုံများ",
+    "close_lightbox": "ပိတ်ရန်",
+    "role_civic_seat": "တရားဝင် အာဏာပိုင်",
+    "role_judicial_or_chamber": "အောက်လွှတ်တော်",
+    "role_cultural_monument": "ယဉ်ကျေးမှုအမွေအနှစ်",
+    "lower_chamber": "အောက်လွှတ်တော်",
+    "upper_chamber": "အထက်လွှတ်တော်",
+    "est": "တည်ထောင်",
+    "age_label": "Age",
+    "open_btn": "Open",
+    "enter_btn": "Enter",
+    "non_electoral_badge": "အကြံပေး / စည်ပင်မူဘောင်",
+    "non_electoral_note": "အကြံပေး / စည်ပင်မူဘောင်",
+    "models": {
+      "Independent Commission": "လွတ်လပ်သော ကော်မရှင်",
+      "Governmental / Ministry": "အစိုးရ / ဝန်ကြီးဌာန",
+      "Mixed Supervisory": "ရောနှောကြီးကြပ်မှု",
+      "Consultative / Municipal Framework": "အကြံပေး / စည်ပင်မူဘောင်"
+    },
+    "models_short": {
+      "Independent Commission": "လွတ်လပ်သော ကော်မရှင်",
+      "Governmental / Ministry": "အစိုးရ",
+      "Mixed Supervisory": "ရောနှောကြီးကြပ်မှု",
+      "Consultative / Municipal Framework": "အကြံပေး"
+    },
+    "across_5_subregions": "ဒေသခွဲ ၅ ခုလုံးတွင်",
+    "continue_atlas": "အက်တလက်စ် ဆက်လက်ကြည့်ရှုရန်",
+    "all_48_states": "အချုပ်အခြာအာဏာပိုင် ၄၈ နိုင်ငံ",
+    "footer_tagline": "အသက်ဝင်နေသော အက်တလက်စ်",
+    "footer_about": "အာရှတိုက်ရှိ အချုပ်အခြာအာဏာပိုင် ၄၈ နိုင်ငံလုံးပါဝင်သော ဒစ်ဂျစ်တယ်ပြတိုက်နှင့် ဖွဲ့စည်းပုံအက်တလက်စ်။",
+    "footer_verify": "မဲပေးမှုလုပ်ငန်းစဉ်များကို တရားဝင်ရွေးကောက်ပွဲကော်မရှင်များတွင် အမြဲအတည်ပြုပါ။",
+    "footer_nav_atlas": "Atlas Entrance (48 Nations)",
+    "footer_nav_knowledge": "လေ့လာမှုနှင့် ပဟေဠိ (48)",
+    "gallery_eyebrow": "Plate III · Civic Architecture & Heritage",
+    "gallery_title": "လွှတ်တော်နှင့် အထိမ်းအမှတ် ၄၈ ခု",
+    "gallery_sub": "Swipe or scrub across every sovereign Asian state's verified parliament or heritage landmark.",
+    "gallery_cluster_cta": "Explore 48-Flag Cluster",
+    "map_eyebrow": "Explore the Map",
+    "map_title": "အာရှ ၄၈ နိုင်ငံ၏ 2D မြေပုံ",
+    "map_sub": "Hover or tap any country (or small-state pin below) to see who runs elections and open its visual story.",
+    "map_small_states": "Small States:",
+    "dir_eyebrow": "Complete Collection",
+    "dir_title": "အာရှ ၄၈ နိုင်ငံလုံး",
+    "dir_all_models": "All Models",
+    "dir_search_ph": "Search country, EMB, capital...",
+    "dir_empty": "No sovereign Asian state matches your current filters.",
+    "dir_reset": "Reset filters",
+    "heritage_prefix": "ယဉ်ကျေးမှုအမွေအနှစ်",
+    "ribbon_aria": "Dual continuous strips of all 48 Asian flags and cultural heritage monuments",
+    "search_ph": "၄၈ နိုင်ငံ သို့မဟုတ် ကော်မရှင် ရှာဖွေရန်…",
+    "search_empty": "No country matches",
+    "search_quiz_cta": "48-Flag Cluster & Quiz",
+    "knowledge_kicker": "လေ့လာမှုနှင့် ပဟေဠိ · 48",
+    "knowledge_title": "လေ့လာမှုနှင့် ပဟေဠိ",
+    "knowledge_sub": "အာရှတိုက်ရှိ အချုပ်အခြာအာဏာပိုင် ၄၈ နိုင်ငံလုံးပါဝင်သော ဒစ်ဂျစ်တယ်ပြတိုက်နှင့် ဖွဲ့စည်းပုံအက်တလက်စ်။",
+    "tab_cluster": "48 Countries",
+    "tab_quiz": "Quick Quiz",
+    "tab_handbook": "Ask & Search",
+    "sr_South Asia": "တောင်အာရှ",
+    "sr_East Asia": "အရှေ့အာရှ",
+    "sr_Southeast Asia": "အရှေ့တောင်အာရှ",
+    "sr_Central Asia": "အလယ်အာရှ",
+    "sr_West Asia": "အနောက်အာရှ",
+    "verified_label": "ဒီဇင်ဘာ ၂၀၂၆ အတည်ပြုပြီး",
+    "sources_heading": "အဓိကအရင်းအမြစ်များ"
+  },
+  "countries": {
+    "AE": {
+      "name": "အာရပ်စော်ဘွားများပြည်ထောင်စု",
+      "capital": "အဘူဒါဘီမြို့",
+      "emb_name": "အာရပ်စော်ဘွားများပြည်ထောင်စု — အကြံပေး / စည်ပင်မူဘောင်",
+      "emb_native": "اللجنة الوطنية للانتخابات",
+      "chamber_name": "Majlis Watani Itihadi (Federal National Council)",
+      "legal_citation": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (အာရပ်စော်ဘွားများပြည်ထောင်စု), ပုဒ်မများ 68–92",
+      "legal_summary": "အာရပ်စော်ဘွားများပြည်ထောင်စု — အကြံပေး / စည်ပင်မူဘောင် သည် အဘူဒါဘီမြို့ တွင် အခြေစိုက်သော အကြံပေး / စည်ပင်မူဘောင် ဖြစ်သည်။ ဥပဒေအခြေခံ: ဖွဲ့စည်းပုံအခြေခံဥပဒေ (အာရပ်စော်ဘွားများပြည်ထောင်စု), ပုဒ်မများ 68–92။",
+      "elections_conducted": "Majlis Watani Itihadi (Federal National Council) (Unicameral, Single Non-Transferable Vote (SNTV)) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ 25 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (အာရပ်စော်ဘွားများပြည်ထောင်စု), ပုဒ်မများ 68–92 · အဘူဒါဘီမြို့",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို အာရပ်စော်ဘွားများပြည်ထောင်စု ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "အကြံပေး / စည်ပင်မူဘောင်",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "၀၁ · ဖွဲ့စည်းပုံအခြေခံ",
+          "detail": "အာရပ်စော်ဘွားများပြည်ထောင်စု — အကြံပေး / စည်ပင်မူဘောင် (အဘူဒါဘီမြို့)"
+        },
+        {
+          "year": "Charter",
+          "title": "အဓိက ဥပဒေစာတမ်း",
+          "detail": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (အာရပ်စော်ဘွားများပြည်ထောင်စု), ပုဒ်မများ 68–92"
+        },
+        {
+          "year": "2023",
+          "title": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "detail": "2023-10-07"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2019-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "အကြံပေး / စည်ပင်မူဘောင်",
+          "body": "နိုင်ငံတော်ဥပဒေအရ 25 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ဦးဆောင်မှုနှင့် ခန့်အပ်မှု",
+          "title": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (အာရပ်စော်ဘွားများပြည်ထောင်စု), ပုဒ်မများ 68–92",
+          "body": "အဘူဒါဘီမြို့"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Unicameral",
+          "body": "7 Emirates"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "အာရပ်စော်ဘွားများပြည်ထောင်စု — အကြံပေး / စည်ပင်မူဘောင်",
+          "body": "အဘူဒါဘီမြို့ (2019-11-01)"
+        }
+      ]
+    },
+    "AF": {
+      "name": "အာဖဂန်နစ္စတန်နိုင်ငံ",
+      "capital": "ကဘူးလ်မြို့",
+      "emb_name": "အာဖဂန်နစ္စတန်နိုင်ငံ — အကြံပေး / စည်ပင်မူဘောင်",
+      "emb_native": "د افغانستان د ټاکنو خپلواک کمیسیون",
+      "chamber_name": "Wolesi Jirga (House of the People)",
+      "legal_citation": "2004 ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ရပ်ဆိုင်းထား (2021))",
+      "legal_summary": "အာဖဂန်နစ္စတန်နိုင်ငံ — အကြံပေး / စည်ပင်မူဘောင် သည် ကဘူးလ်မြို့ တွင် အခြေစိုက်သော အကြံပေး / စည်ပင်မူဘောင် ဖြစ်သည်။ ဥပဒေအခြေခံ: 2004 ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ရပ်ဆိုင်းထား (2021))။",
+      "elections_conducted": "Wolesi Jirga (House of the People) (Bicameral, Not applicable) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ N/A ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "2004 ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ရပ်ဆိုင်းထား (2021)) · ကဘူးလ်မြို့",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို အာဖဂန်နစ္စတန်နိုင်ငံ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "အကြံပေး / စည်ပင်မူဘောင်",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "၀၁ · ဖွဲ့စည်းပုံအခြေခံ",
+          "detail": "အာဖဂန်နစ္စတန်နိုင်ငံ — အကြံပေး / စည်ပင်မူဘောင် (ကဘူးလ်မြို့)"
+        },
+        {
+          "year": "Charter",
+          "title": "အဓိက ဥပဒေစာတမ်း",
+          "detail": "2004 ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ရပ်ဆိုင်းထား (2021))"
+        },
+        {
+          "year": "2018",
+          "title": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "detail": "2018-10-21"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "အကြံပေး / စည်ပင်မူဘောင်",
+          "body": "နိုင်ငံတော်ဥပဒေအရ N/A ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ဦးဆောင်မှုနှင့် ခန့်အပ်မှု",
+          "title": "2004 ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ရပ်ဆိုင်းထား (2021))",
+          "body": "ကဘူးလ်မြို့"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Bicameral",
+          "body": "34 Provinces"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "အာဖဂန်နစ္စတန်နိုင်ငံ — အကြံပေး / စည်ပင်မူဘောင်",
+          "body": "ကဘူးလ်မြို့ (2018-10-01)"
+        }
+      ]
+    },
+    "AM": {
+      "name": "အာမေးနီးယားနိုင်ငံ",
+      "capital": "ယေရေဗန်",
+      "emb_name": "အာမေးနီးယားနိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+      "emb_native": "Հայաստանի Հանրապետության կենտրոնական ընտրական հանձնաժողով",
+      "chamber_name": "Azgayin Zhoghov (National Assembly)",
+      "legal_citation": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (အာမေးနီးယားနိုင်ငံ) (2015), ပုဒ်မ 194",
+      "legal_summary": "အာမေးနီးယားနိုင်ငံ — လွတ်လပ်သော ကော်မရှင် သည် ယေရေဗန် တွင် အခြေစိုက်သော လွတ်လပ်သော ကော်မရှင် ဖြစ်သည်။ ဥပဒေအခြေခံ: ဖွဲ့စည်းပုံအခြေခံဥပဒေ (အာမေးနီးယားနိုင်ငံ) (2015), ပုဒ်မ 194။",
+      "elections_conducted": "Azgayin Zhoghov (National Assembly) (Unicameral, List Proportional Representation) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (အာမေးနီးယားနိုင်ငံ) (2015), ပုဒ်မ 194 · ယေရေဗန်",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို အာမေးနီးယားနိုင်ငံ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "105 · West Asia",
+      "timeline": [
+        {
+          "year": "1995",
+          "title": "၀၁ · ဖွဲ့စည်းပုံအခြေခံ",
+          "detail": "အာမေးနီးယားနိုင်ငံ — လွတ်လပ်သော ကော်မရှင် (ယေရေဗန်)"
+        },
+        {
+          "year": "Charter",
+          "title": "အဓိက ဥပဒေစာတမ်း",
+          "detail": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (အာမေးနီးယားနိုင်ငံ) (2015), ပုဒ်မ 194"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "18",
+          "body": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "title": "List Proportional Representation",
+          "body": "Azgayin Zhoghov (National Assembly) (Unicameral, List Proportional Representation) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Unicameral",
+          "body": "11 (10 Marzer & Yerevan Capital)"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "အာမေးနီးယားနိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+          "body": "ယေရေဗန် (2026-06-07)"
+        }
+      ]
+    },
+    "AZ": {
+      "name": "အဇာဘိုင်ဂျန်နိုင်ငံ",
+      "capital": "ဗားကူးမြို့",
+      "emb_name": "အဇာဘိုင်ဂျန်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+      "emb_native": "Azərbaycan Respublikasının Mərkəzi Seçki Komissiyası",
+      "chamber_name": "Milli Majlis (National Assembly)",
+      "legal_citation": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (အဇာဘိုင်ဂျန်နိုင်ငံ)",
+      "legal_summary": "အဇာဘိုင်ဂျန်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင် သည် ဗားကူးမြို့ တွင် အခြေစိုက်သော လွတ်လပ်သော ကော်မရှင် ဖြစ်သည်။ ဥပဒေအခြေခံ: ဖွဲ့စည်းပုံအခြေခံဥပဒေ (အဇာဘိုင်ဂျန်နိုင်ငံ)။",
+      "elections_conducted": "Milli Majlis (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (အဇာဘိုင်ဂျန်နိုင်ငံ) · ဗားကူးမြို့",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို အဇာဘိုင်ဂျန်နိုင်ငံ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "125 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "၀၁ · ဖွဲ့စည်းပုံအခြေခံ",
+          "detail": "အဇာဘိုင်ဂျန်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင် (ဗားကူးမြို့)"
+        },
+        {
+          "year": "Charter",
+          "title": "အဓိက ဥပဒေစာတမ်း",
+          "detail": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (အဇာဘိုင်ဂျန်နိုင်ငံ)"
+        },
+        {
+          "year": "2024",
+          "title": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "detail": "2024-09-01"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "18",
+          "body": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Milli Majlis (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Unicameral",
+          "body": "66 Districts, 12 Cities & 1 Autonomous Republic (Nakhchivan)"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "အဇာဘိုင်ဂျန်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+          "body": "ဗားကူးမြို့ (2005-01-01)"
+        }
+      ]
+    },
+    "BD": {
+      "name": "banglaဘင်္ဂလားဒေ့ရှ်နိုင်ငံ",
+      "capital": "ဒါကာမြို့",
+      "emb_name": "banglaဘင်္ဂလားဒေ့ရှ်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+      "emb_native": "বাংলাদেশ নির্বাচন কমিশন",
+      "chamber_name": "Jatiya Sangsad (Parliament)",
+      "legal_citation": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (banglaဘင်္ဂလားဒေ့ရှ်နိုင်ငံ), ပုဒ်မများ 118–126",
+      "legal_summary": "banglaဘင်္ဂလားဒေ့ရှ်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင် သည် ဒါကာမြို့ တွင် အခြေစိုက်သော လွတ်လပ်သော ကော်မရှင် ဖြစ်သည်။ ဥပဒေအခြေခံ: ဖွဲ့စည်းပုံအခြေခံဥပဒေ (banglaဘင်္ဂလားဒေ့ရှ်နိုင်ငံ), ပုဒ်မများ 118–126။",
+      "elections_conducted": "Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP)) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (banglaဘင်္ဂလားဒေ့ရှ်နိုင်ငံ), ပုဒ်မများ 118–126 · ဒါကာမြို့",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို banglaဘင်္ဂလားဒေ့ရှ်နိုင်ငံ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "350 · South Asia",
+      "timeline": [
+        {
+          "year": "1972",
+          "title": "၀၁ · ဖွဲ့စည်းပုံအခြေခံ",
+          "detail": "banglaဘင်္ဂလားဒေ့ရှ်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင် (ဒါကာမြို့)"
+        },
+        {
+          "year": "Charter",
+          "title": "အဓိက ဥပဒေစာတမ်း",
+          "detail": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (banglaဘင်္ဂလားဒေ့ရှ်နိုင်ငံ), ပုဒ်မများ 118–126"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "18",
+          "body": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP)) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Unicameral",
+          "body": "8 Divisions (64 Districts)"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "banglaဘင်္ဂလားဒေ့ရှ်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+          "body": "ဒါကာမြို့ (2026-02-12)"
+        }
+      ]
+    },
+    "BH": {
+      "name": "ဘာရိန်းနိုင်ငံ",
+      "capital": "မာနာမာမြို့",
+      "emb_name": "ဘာရိန်းနိုင်ငံ — အစိုးရ / ဝန်ကြီးဌာန",
+      "emb_native": "اللجنة العليا للإشراف على سلامة الانتخاب",
+      "chamber_name": "Majlis Al-Nuwab (Council of Representatives)",
+      "legal_citation": "2002 ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ဘာရိန်းနိုင်ငံ)",
+      "legal_summary": "ဘာရိန်းနိုင်ငံ — အစိုးရ / ဝန်ကြီးဌာန သည် မာနာမာမြို့ တွင် အခြေစိုက်သော အစိုးရ / ဝန်ကြီးဌာန ဖြစ်သည်။ ဥပဒေအခြေခံ: 2002 ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ဘာရိန်းနိုင်ငံ)။",
+      "elections_conducted": "Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ 20 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "2002 ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ဘာရိန်းနိုင်ငံ) · မာနာမာမြို့",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို ဘာရိန်းနိုင်ငံ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "40 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "၀၁ · ဖွဲ့စည်းပုံအခြေခံ",
+          "detail": "ဘာရိန်းနိုင်ငံ — အစိုးရ / ဝန်ကြီးဌာန (မာနာမာမြို့)"
+        },
+        {
+          "year": "Charter",
+          "title": "အဓိက ဥပဒေစာတမ်း",
+          "detail": "2002 ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ဘာရိန်းနိုင်ငံ)"
+        },
+        {
+          "year": "2022",
+          "title": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2022-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "20",
+          "body": "နိုင်ငံတော်ဥပဒေအရ 20 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "title": "Two-Round Majority",
+          "body": "Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Bicameral",
+          "body": "4 Governorates"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "ဘာရိန်းနိုင်ငံ — အစိုးရ / ဝန်ကြီးဌာန",
+          "body": "မာနာမာမြို့ (2022-11-01)"
+        }
+      ]
+    },
+    "BN": {
+      "name": "ဘရူနိုင်းနိုင်ငံ",
+      "capital": "ဘန်ဒါဆရီဘဂါဝမ်မြို့",
+      "emb_name": "ဘရူနိုင်းနိုင်ငံ — အကြံပေး / စည်ပင်မူဘောင်",
+      "emb_native": "Majlis Mesyuarat Negeri",
+      "chamber_name": "Majlis Mesyuarat Negara (Legislative Council)",
+      "legal_citation": "1959 ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ရပ်ဆိုင်းထား (1962))",
+      "legal_summary": "ဘရူနိုင်းနိုင်ငံ — အကြံပေး / စည်ပင်မူဘောင် သည် ဘန်ဒါဆရီဘဂါဝမ်မြို့ တွင် အခြေစိုက်သော အကြံပေး / စည်ပင်မူဘောင် ဖြစ်သည်။ ဥပဒေအခြေခံ: 1959 ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ရပ်ဆိုင်းထား (1962))။",
+      "elections_conducted": "Majlis Mesyuarat Negara (Legislative Council) (Unicameral, Consultative (Appointed Council)) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ N/A ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "1959 ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ရပ်ဆိုင်းထား (1962)) · ဘန်ဒါဆရီဘဂါဝမ်မြို့",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို ဘရူနိုင်းနိုင်ငံ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "အကြံပေး / စည်ပင်မူဘောင်",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "အဓိက ဥပဒေစာတမ်း",
+          "detail": "1959 ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ရပ်ဆိုင်းထား (1962))"
+        },
+        {
+          "year": "2023",
+          "title": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "detail": "2023-01-20"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2023-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "အကြံပေး / စည်ပင်မူဘောင်",
+          "body": "နိုင်ငံတော်ဥပဒေအရ N/A ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ဦးဆောင်မှုနှင့် ခန့်အပ်မှု",
+          "title": "1959 ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ရပ်ဆိုင်းထား (1962))",
+          "body": "ဘန်ဒါဆရီဘဂါဝမ်မြို့"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Unicameral",
+          "body": "4 Districts (Daerah)"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "ဘရူနိုင်းနိုင်ငံ — အကြံပေး / စည်ပင်မူဘောင်",
+          "body": "ဘန်ဒါဆရီဘဂါဝမ်မြို့ (2023-05-01)"
+        }
+      ]
+    },
+    "BT": {
+      "name": "ဘူတန်နိုင်ငံ",
+      "capital": "သင်းဖူမြို့",
+      "emb_name": "ဘူတန်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+      "emb_native": "རྒྱལ་ཡོངས་འོས་བསྡུའི་ལྷན་ཚོགས།",
+      "chamber_name": "Tshogdu (National Assembly)",
+      "legal_citation": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (နိုင်ငံတော် ဘူတန်နိုင်ငံ), ပုဒ်မ 24",
+      "legal_summary": "ဘူတန်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင် သည် သင်းဖူမြို့ တွင် အခြေစိုက်သော လွတ်လပ်သော ကော်မရှင် ဖြစ်သည်။ ဥပဒေအခြေခံ: ဖွဲ့စည်းပုံအခြေခံဥပဒေ (နိုင်ငံတော် ဘူတန်နိုင်ငံ), ပုဒ်မ 24။",
+      "elections_conducted": "Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP)) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (နိုင်ငံတော် ဘူတန်နိုင်ငံ), ပုဒ်မ 24 · သင်းဖူမြို့",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို ဘူတန်နိုင်ငံ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "47 · South Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "၀၁ · ဖွဲ့စည်းပုံအခြေခံ",
+          "detail": "ဘူတန်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင် (သင်းဖူမြို့)"
+        },
+        {
+          "year": "Charter",
+          "title": "အဓိက ဥပဒေစာတမ်း",
+          "detail": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (နိုင်ငံတော် ဘူတန်နိုင်ငံ), ပုဒ်မ 24"
+        },
+        {
+          "year": "2024",
+          "title": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "detail": "2024-01-09"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "18",
+          "body": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP)) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Bicameral",
+          "body": "20 Dzongkhags (Districts)"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "ဘူတန်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+          "body": "သင်းဖူမြို့ (2018-10-01)"
+        }
+      ]
+    },
+    "CN": {
+      "name": "တရုတ်ပြည်သူ့သမ္မတနိုင်ငံ",
+      "capital": "ပေကျင်းမြို့",
+      "emb_name": "တရုတ်ပြည်သူ့သမ္မတနိုင်ငံ — အစိုးရ / ဝန်ကြီးဌာန",
+      "emb_native": "全国人民代表大会常务委员会",
+      "chamber_name": "အမျိုးသားပြည်သူ့ကွန်ဂရက်",
+      "legal_citation": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ပြည်သူ့သမ္မတနိုင်ငံ တရုတ်ပြည်သူ့သမ္မတနိုင်ငံ) (1982)",
+      "legal_summary": "တရုတ်ပြည်သူ့သမ္မတနိုင်ငံ — အစိုးရ / ဝန်ကြီးဌာန သည် ပေကျင်းမြို့ တွင် အခြေစိုက်သော အစိုးရ / ဝန်ကြီးဌာန ဖြစ်သည်။ ဥပဒေအခြေခံ: ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ပြည်သူ့သမ္မတနိုင်ငံ တရုတ်ပြည်သူ့သမ္မတနိုင်ငံ) (1982)။",
+      "elections_conducted": "အမျိုးသားပြည်သူ့ကွန်ဂရက် (Unicameral, Indirect Tiered Congress) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ပြည်သူ့သမ္မတနိုင်ငံ တရုတ်ပြည်သူ့သမ္မတနိုင်ငံ) (1982) · ပေကျင်းမြို့",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို တရုတ်ပြည်သူ့သမ္မတနိုင်ငံ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "2,977 · East Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "၀၁ · ဖွဲ့စည်းပုံအခြေခံ",
+          "detail": "တရုတ်ပြည်သူ့သမ္မတနိုင်ငံ — အစိုးရ / ဝန်ကြီးဌာန (ပေကျင်းမြို့)"
+        },
+        {
+          "year": "Charter",
+          "title": "အဓိက ဥပဒေစာတမ်း",
+          "detail": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ပြည်သူ့သမ္မတနိုင်ငံ တရုတ်ပြည်သူ့သမ္မတနိုင်ငံ) (1982)"
+        },
+        {
+          "year": "2023",
+          "title": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "detail": "2023-03-05"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "18",
+          "body": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "title": "Indirect Tiered Congress",
+          "body": "အမျိုးသားပြည်သူ့ကွန်ဂရက် (Unicameral, Indirect Tiered Congress) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Unicameral",
+          "body": "34 (23 Provinces, 5 Autonomous Regions, 4 Municipalities & 2 SARs)"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "တရုတ်ပြည်သူ့သမ္မတနိုင်ငံ — အစိုးရ / ဝန်ကြီးဌာန",
+          "body": "ပေကျင်းမြို့ (2020-01-01)"
+        }
+      ]
+    },
+    "CY": {
+      "name": "ဆိုက်ပရပ်စ်နိုင်ငံ",
+      "capital": "Nicosia",
+      "emb_name": "ဆိုက်ပရပ်စ်နိုင်ငံ — အစိုးရ / ဝန်ကြီးဌာန",
+      "emb_native": "Κεντρική Υπηρεσία Εκλογών",
+      "chamber_name": "Vouli Antiprosopon (House of Representatives)",
+      "legal_citation": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (သမ္မတနိုင်ငံ ဆိုက်ပရပ်စ်နိုင်ငံ) (1960), ပုဒ်မ 62",
+      "legal_summary": "ဆိုက်ပရပ်စ်နိုင်ငံ — အစိုးရ / ဝန်ကြီးဌာန သည် Nicosia တွင် အခြေစိုက်သော အစိုးရ / ဝန်ကြီးဌာန ဖြစ်သည်။ ဥပဒေအခြေခံ: ဖွဲ့စည်းပုံအခြေခံဥပဒေ (သမ္မတနိုင်ငံ ဆိုက်ပရပ်စ်နိုင်ငံ) (1960), ပုဒ်မ 62။",
+      "elections_conducted": "Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (သမ္မတနိုင်ငံ ဆိုက်ပရပ်စ်နိုင်ငံ) (1960), ပုဒ်မ 62 · Nicosia",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို ဆိုက်ပရပ်စ်နိုင်ငံ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "56 · West Asia",
+      "timeline": [
+        {
+          "year": "1960",
+          "title": "၀၁ · ဖွဲ့စည်းပုံအခြေခံ",
+          "detail": "ဆိုက်ပရပ်စ်နိုင်ငံ — အစိုးရ / ဝန်ကြီးဌာန (Nicosia)"
+        },
+        {
+          "year": "Charter",
+          "title": "အဓိက ဥပဒေစာတမ်း",
+          "detail": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (သမ္မတနိုင်ငံ ဆိုက်ပရပ်စ်နိုင်ငံ) (1960), ပုဒ်မ 62"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "18",
+          "body": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "title": "List Proportional Representation",
+          "body": "Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "ဆိုက်ပရပ်စ်နိုင်ငံ — အစိုးရ / ဝန်ကြီးဌာန",
+          "body": "Nicosia (2021-06-01)"
+        }
+      ]
+    },
+    "GE": {
+      "name": "ဂျော်ဂျီယာနိုင်ငံ",
+      "capital": "Tbilisi",
+      "emb_name": "ဂျော်ဂျီယာနိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+      "emb_native": "საქართველოს ცენტრალური საარჩევნო კომისია",
+      "chamber_name": "Sakartvelos Parlamenti (Parliament)",
+      "legal_citation": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ဂျော်ဂျီယာနိုင်ငံ)",
+      "legal_summary": "ဂျော်ဂျီယာနိုင်ငံ — လွတ်လပ်သော ကော်မရှင် သည် Tbilisi တွင် အခြေစိုက်သော လွတ်လပ်သော ကော်မရှင် ဖြစ်သည်။ ဥပဒေအခြေခံ: ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ဂျော်ဂျီယာနိုင်ငံ)။",
+      "elections_conducted": "Sakartvelos Parlamenti (Parliament) (Unicameral, List Proportional Representation) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ဂျော်ဂျီယာနိုင်ငံ) · Tbilisi",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို ဂျော်ဂျီယာနိုင်ငံ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "150 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "၀၁ · ဖွဲ့စည်းပုံအခြေခံ",
+          "detail": "ဂျော်ဂျီယာနိုင်ငံ — လွတ်လပ်သော ကော်မရှင် (Tbilisi)"
+        },
+        {
+          "year": "Charter",
+          "title": "အဓိက ဥပဒေစာတမ်း",
+          "detail": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ဂျော်ဂျီယာနိုင်ငံ)"
+        },
+        {
+          "year": "2024",
+          "title": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "detail": "2024-10-26"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "18",
+          "body": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "title": "List Proportional Representation",
+          "body": "Sakartvelos Parlamenti (Parliament) (Unicameral, List Proportional Representation) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Unicameral",
+          "body": "12 (9 Regions, 2 Autonomous Republics & Tbilisi Capital)"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "ဂျော်ဂျီယာနိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+          "body": "Tbilisi (2005-01-01)"
+        }
+      ]
+    },
+    "ID": {
+      "name": "အင်ဒိုနီးရှားနိုင်ငံ",
+      "capital": "ဂျကာတာမြို့",
+      "emb_name": "အင်ဒိုနီးရှားနိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+      "emb_native": "Komisi Pemilihan Umum Republik Indonesia",
+      "chamber_name": "Dewan Perwakilan Rakyat (House of Representatives)",
+      "legal_citation": "1945 ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ပုဒ်မ 22E)",
+      "legal_summary": "အင်ဒိုနီးရှားနိုင်ငံ — လွတ်လပ်သော ကော်မရှင် သည် ဂျကာတာမြို့ တွင် အခြေစိုက်သော လွတ်လပ်သော ကော်မရှင် ဖြစ်သည်။ ဥပဒေအခြေခံ: 1945 ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ပုဒ်မ 22E)။",
+      "elections_conducted": "Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ 17 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "1945 ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ပုဒ်မ 22E) · ဂျကာတာမြို့",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို အင်ဒိုနီးရှားနိုင်ငံ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "580 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "၀၁ · ဖွဲ့စည်းပုံအခြေခံ",
+          "detail": "အင်ဒိုနီးရှားနိုင်ငံ — လွတ်လပ်သော ကော်မရှင် (ဂျကာတာမြို့)"
+        },
+        {
+          "year": "Charter",
+          "title": "အဓိက ဥပဒေစာတမ်း",
+          "detail": "1945 ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ပုဒ်မ 22E)"
+        },
+        {
+          "year": "2024",
+          "title": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "detail": "2024-02-14"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "17",
+          "body": "နိုင်ငံတော်ဥပဒေအရ 17 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "title": "List Proportional Representation",
+          "body": "Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Unicameral",
+          "body": "38 Provinces (including Special Regions)"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "အင်ဒိုနီးရှားနိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+          "body": "ဂျကာတာမြို့ (2024-02-01)"
+        }
+      ]
+    },
+    "IL": {
+      "name": "အစ္စရေးနိုင်ငံ",
+      "capital": "ဂျေရုဆလင်မြို့",
+      "emb_name": "အစ္စရေးနိုင်ငံ — ရောနှောကြီးကြပ်မှု",
+      "emb_native": "ועדת הבחירות המרכזית",
+      "chamber_name": "Knesset (Parliament)",
+      "legal_citation": "အခြေခံဥပဒေ: နက်ဆက် (1958)",
+      "legal_summary": "အစ္စရေးနိုင်ငံ — ရောနှောကြီးကြပ်မှု သည် ဂျေရုဆလင်မြို့ တွင် အခြေစိုက်သော ရောနှောကြီးကြပ်မှု ဖြစ်သည်။ ဥပဒေအခြေခံ: အခြေခံဥပဒေ: နက်ဆက် (1958)။",
+      "elections_conducted": "Knesset (Parliament) (Unicameral, List Proportional Representation) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "အခြေခံဥပဒေ: နက်ဆက် (1958) · ဂျေရုဆလင်မြို့",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို အစ္စရေးနိုင်ငံ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "120 · West Asia",
+      "timeline": [
+        {
+          "year": "1949",
+          "title": "၀၁ · ဖွဲ့စည်းပုံအခြေခံ",
+          "detail": "အစ္စရေးနိုင်ငံ — ရောနှောကြီးကြပ်မှု (ဂျေရုဆလင်မြို့)"
+        },
+        {
+          "year": "Charter",
+          "title": "အဓိက ဥပဒေစာတမ်း",
+          "detail": "အခြေခံဥပဒေ: နက်ဆက် (1958)"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "18",
+          "body": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "title": "List Proportional Representation",
+          "body": "Knesset (Parliament) (Unicameral, List Proportional Representation) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "အစ္စရေးနိုင်ငံ — ရောနှောကြီးကြပ်မှု",
+          "body": "ဂျေရုဆလင်မြို့ (2005-01-01)"
+        }
+      ]
+    },
+    "IN": {
+      "name": "အိန္ဒိယနိုင်ငံ",
+      "capital": "နယူးဒေလီမြို့",
+      "emb_name": "အိန္ဒိယနိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+      "emb_native": "भारत निर्वाचन आयोग",
+      "chamber_name": "Lok Sabha (House of the People)",
+      "legal_citation": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (အိန္ဒိယနိုင်ငံ), ပုဒ်မ 324",
+      "legal_summary": "အိန္ဒိယနိုင်ငံ — လွတ်လပ်သော ကော်မရှင် သည် နယူးဒေလီမြို့ တွင် အခြေစိုက်သော လွတ်လပ်သော ကော်မရှင် ဖြစ်သည်။ ဥပဒေအခြေခံ: ဖွဲ့စည်းပုံအခြေခံဥပဒေ (အိန္ဒိယနိုင်ငံ), ပုဒ်မ 324။",
+      "elections_conducted": "Lok Sabha (House of the People) (Bicameral, First-Past-the-Post (FPTP)) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (အိန္ဒိယနိုင်ငံ), ပုဒ်မ 324 · နယူးဒေလီမြို့",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို အိန္ဒိယနိုင်ငံ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "543 · South Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "၀၁ · ဖွဲ့စည်းပုံအခြေခံ",
+          "detail": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (အိန္ဒိယနိုင်ငံ), ပုဒ်မ 324 · 1950"
+        },
+        {
+          "year": "1951",
+          "title": "အဓိက ဥပဒေစာတမ်း",
+          "detail": "အိန္ဒိယနိုင်ငံ — လွတ်လပ်သော ကော်မရှင် · 1951"
+        },
+        {
+          "year": "2013",
+          "title": "EVM + VVPAT",
+          "detail": "EVM + VVPAT · 2013"
+        },
+        {
+          "year": "2023",
+          "title": "ဦးဆောင်မှုနှင့် ခန့်အပ်မှု",
+          "detail": "အိန္ဒိယနိုင်ငံ — လွတ်လပ်သော ကော်မရှင် · 2023"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "18",
+          "body": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Lok Sabha (House of the People) (Bicameral, First-Past-the-Post (FPTP)) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Bicameral",
+          "body": "36 (28 States & 8 Union Territories)"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "အိန္ဒိယနိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+          "body": "နယူးဒေလီမြို့ (2022-08-01)"
+        }
+      ]
+    },
+    "IQ": {
+      "name": "အီရတ်နိုင်ငံ",
+      "capital": "ဘဂ္ဂဒက်မြို့",
+      "emb_name": "အီရတ်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+      "emb_native": "المفوضية العليا المستقلة للانتخابات",
+      "chamber_name": "Council of Representatives of Iraq",
+      "legal_citation": "2005 ဖွဲ့စည်းပုံအခြေခံဥပဒေ (အီရတ်နိုင်ငံ), ပုဒ်မ 102",
+      "legal_summary": "အီရတ်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင် သည် ဘဂ္ဂဒက်မြို့ တွင် အခြေစိုက်သော လွတ်လပ်သော ကော်မရှင် ဖြစ်သည်။ ဥပဒေအခြေခံ: 2005 ဖွဲ့စည်းပုံအခြေခံဥပဒေ (အီရတ်နိုင်ငံ), ပုဒ်မ 102။",
+      "elections_conducted": "Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "2005 ဖွဲ့စည်းပုံအခြေခံဥပဒေ (အီရတ်နိုင်ငံ), ပုဒ်မ 102 · ဘဂ္ဂဒက်မြို့",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို အီရတ်နိုင်ငံ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "329 · West Asia",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "၀၁ · ဖွဲ့စည်းပုံအခြေခံ",
+          "detail": "အီရတ်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင် (ဘဂ္ဂဒက်မြို့)"
+        },
+        {
+          "year": "Charter",
+          "title": "အဓိက ဥပဒေစာတမ်း",
+          "detail": "2005 ဖွဲ့စည်းပုံအခြေခံဥပဒေ (အီရတ်နိုင်ငံ), ပုဒ်မ 102"
+        },
+        {
+          "year": "2025",
+          "title": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "detail": "2025-11-11"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2022-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "18",
+          "body": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "title": "Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)",
+          "body": "Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Unicameral",
+          "body": "19 Governorates (including 4 in Kurdistan Region)"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "အီရတ်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+          "body": "ဘဂ္ဂဒက်မြို့ (2022-01-01)"
+        }
+      ]
+    },
+    "IR": {
+      "name": "အီရန်နိုင်ငံ",
+      "capital": "တီဟီရန်မြို့",
+      "emb_name": "အုပ်ထိန်းရေး ကောင်စီ",
+      "emb_native": "شورای نگهبان و ستاد انتخابات کشور",
+      "chamber_name": "အစ္စလာမ်မစ် အကြံပေးလွှတ်တော်",
+      "legal_citation": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (အစ္စလာမ့်သမ္မတနိုင်ငံ အီရန်နိုင်ငံ), ပုဒ်မ 99",
+      "legal_summary": "အုပ်ထိန်းရေး ကောင်စီ သည် တီဟီရန်မြို့ တွင် အခြေစိုက်သော ရောနှောကြီးကြပ်မှု ဖြစ်သည်။ ဥပဒေအခြေခံ: ဖွဲ့စည်းပုံအခြေခံဥပဒေ (အစ္စလာမ့်သမ္မတနိုင်ငံ အီရန်နိုင်ငံ), ပုဒ်မ 99။",
+      "elections_conducted": "အစ္စလာမ်မစ် အကြံပေးလွှတ်တော် (Unicameral, Two-Round Majority) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (အစ္စလာမ့်သမ္မတနိုင်ငံ အီရန်နိုင်ငံ), ပုဒ်မ 99 · တီဟီရန်မြို့",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို အီရန်နိုင်ငံ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "290 · South Asia",
+      "timeline": [
+        {
+          "year": "1979",
+          "title": "၀၁ · ဖွဲ့စည်းပုံအခြေခံ",
+          "detail": "အုပ်ထိန်းရေး ကောင်စီ (တီဟီရန်မြို့)"
+        },
+        {
+          "year": "Charter",
+          "title": "အဓိက ဥပဒေစာတမ်း",
+          "detail": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (အစ္စလာမ့်သမ္မတနိုင်ငံ အီရန်နိုင်ငံ), ပုဒ်မ 99"
+        },
+        {
+          "year": "2024",
+          "title": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "detail": "2024-05-10"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2022-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "18",
+          "body": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "title": "Two-Round Majority",
+          "body": "အစ္စလာမ်မစ် အကြံပေးလွှတ်တော် (Unicameral, Two-Round Majority) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Unicameral",
+          "body": "31 Provinces"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "အုပ်ထိန်းရေး ကောင်စီ",
+          "body": "တီဟီရန်မြို့ (2022-05-01)"
+        }
+      ]
+    },
+    "JO": {
+      "name": "ဂျော်ဒန်နိုင်ငံ",
+      "capital": "အမ်မန်မြို့",
+      "emb_name": "ဂျော်ဒန်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+      "emb_native": "الهيئة المستقلة للانتخاب",
+      "chamber_name": "Majlis Al-Nuwaab (House of Representatives)",
+      "legal_citation": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ဂျော်ဒန်နိုင်ငံ) (2011 ပြင်ဆင်ချက်များ), ပုဒ်မ 67",
+      "legal_summary": "ဂျော်ဒန်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင် သည် အမ်မန်မြို့ တွင် အခြေစိုက်သော လွတ်လပ်သော ကော်မရှင် ဖြစ်သည်။ ဥပဒေအခြေခံ: ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ဂျော်ဒန်နိုင်ငံ) (2011 ပြင်ဆင်ချက်များ), ပုဒ်မ 67။",
+      "elections_conducted": "Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ဂျော်ဒန်နိုင်ငံ) (2011 ပြင်ဆင်ချက်များ), ပုဒ်မ 67 · အမ်မန်မြို့",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို ဂျော်ဒန်နိုင်ငံ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "138 · West Asia",
+      "timeline": [
+        {
+          "year": "2012",
+          "title": "၀၁ · ဖွဲ့စည်းပုံအခြေခံ",
+          "detail": "ဂျော်ဒန်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင် (အမ်မန်မြို့)"
+        },
+        {
+          "year": "Charter",
+          "title": "အဓိက ဥပဒေစာတမ်း",
+          "detail": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ဂျော်ဒန်နိုင်ငံ) (2011 ပြင်ဆင်ချက်များ), ပုဒ်မ 67"
+        },
+        {
+          "year": "2024",
+          "title": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "detail": "2024-09-10"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2024-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "18",
+          "body": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Bicameral",
+          "body": "12 Governorates"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "ဂျော်ဒန်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+          "body": "အမ်မန်မြို့ (2024-10-01)"
+        }
+      ]
+    },
+    "JP": {
+      "name": "ဂျပန်နိုင်ငံ",
+      "capital": "တိုကျိုမြို့",
+      "emb_name": "ဂျပန်နိုင်ငံ — အစိုးရ / ဝန်ကြီးဌာန",
+      "emb_native": "中央選挙管理会",
+      "chamber_name": "Shugiin (House of Representatives)",
+      "legal_citation": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ဂျပန်နိုင်ငံ) (1947), ပုဒ်မများ 43–47",
+      "legal_summary": "ဂျပန်နိုင်ငံ — အစိုးရ / ဝန်ကြီးဌာန သည် တိုကျိုမြို့ တွင် အခြေစိုက်သော အစိုးရ / ဝန်ကြီးဌာန ဖြစ်သည်။ ဥပဒေအခြေခံ: ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ဂျပန်နိုင်ငံ) (1947), ပုဒ်မများ 43–47။",
+      "elections_conducted": "Shugiin (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ဂျပန်နိုင်ငံ) (1947), ပုဒ်မများ 43–47 · တိုကျိုမြို့",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို ဂျပန်နိုင်ငံ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "465 · East Asia",
+      "timeline": [
+        {
+          "year": "1952",
+          "title": "၀၁ · ဖွဲ့စည်းပုံအခြေခံ",
+          "detail": "ဂျပန်နိုင်ငံ — အစိုးရ / ဝန်ကြီးဌာန (တိုကျိုမြို့)"
+        },
+        {
+          "year": "Charter",
+          "title": "အဓိက ဥပဒေစာတမ်း",
+          "detail": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ဂျပန်နိုင်ငံ) (1947), ပုဒ်မများ 43–47"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "18",
+          "body": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Shugiin (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Bicameral",
+          "body": "47 Prefectures"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "ဂျပန်နိုင်ငံ — အစိုးရ / ဝန်ကြီးဌာန",
+          "body": "တိုကျိုမြို့ (2022-07-01)"
+        }
+      ]
+    },
+    "KG": {
+      "name": "ကာဂျစ္စတန်နိုင်ငံ",
+      "capital": "ဘီရှကက်မြို့",
+      "emb_name": "ကာဂျစ္စတန်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+      "emb_native": "Кыргыз Республикасынын Борбордук шайлоо комиссиясы",
+      "chamber_name": "Jogorku Kenesh (Supreme Council)",
+      "legal_citation": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ကာဂျစ္စတန်နိုင်ငံ) (2021), ပုဒ်မများ 2 & 107",
+      "legal_summary": "ကာဂျစ္စတန်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင် သည် ဘီရှကက်မြို့ တွင် အခြေစိုက်သော လွတ်လပ်သော ကော်မရှင် ဖြစ်သည်။ ဥပဒေအခြေခံ: ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ကာဂျစ္စတန်နိုင်ငံ) (2021), ပုဒ်မများ 2 & 107။",
+      "elections_conducted": "Jogorku Kenesh (Supreme Council) (Unicameral, Single Non-Transferable Vote (SNTV)) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ကာဂျစ္စတန်နိုင်ငံ) (2021), ပုဒ်မများ 2 & 107 · ဘီရှကက်မြို့",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို ကာဂျစ္စတန်နိုင်ငံ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "90 · Central Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "၀၁ · ဖွဲ့စည်းပုံအခြေခံ",
+          "detail": "ကာဂျစ္စတန်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင် (ဘီရှကက်မြို့)"
+        },
+        {
+          "year": "Charter",
+          "title": "အဓိက ဥပဒေစာတမ်း",
+          "detail": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ကာဂျစ္စတန်နိုင်ငံ) (2021), ပုဒ်မများ 2 & 107"
+        },
+        {
+          "year": "2025",
+          "title": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "detail": "2025-11-30"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2021-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "18",
+          "body": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Jogorku Kenesh (Supreme Council) (Unicameral, Single Non-Transferable Vote (SNTV)) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Unicameral",
+          "body": "9 (7 Regions & 2 Cities: Bishkek, Osh)"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "ကာဂျစ္စတန်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+          "body": "ဘီရှကက်မြို့ (2021-11-01)"
+        }
+      ]
+    },
+    "KH": {
+      "name": "ကမ္ဘောဒီးယားနိုင်ငံ",
+      "capital": "ဖနွမ်းပင်မြို့",
+      "emb_name": "ကမ္ဘောဒီးယားနိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+      "emb_native": "គណៈកម្មាធិការជាតិរៀបចំការបោះឆ្នោត",
+      "chamber_name": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly)",
+      "legal_citation": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ကမ္ဘောဒီးယားနိုင်ငံ) (ပုဒ်မ 150 အသစ်)",
+      "legal_summary": "ကမ္ဘောဒီးယားနိုင်ငံ — လွတ်လပ်သော ကော်မရှင် သည် ဖနွမ်းပင်မြို့ တွင် အခြေစိုက်သော လွတ်လပ်သော ကော်မရှင် ဖြစ်သည်။ ဥပဒေအခြေခံ: ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ကမ္ဘောဒီးယားနိုင်ငံ) (ပုဒ်မ 150 အသစ်)။",
+      "elections_conducted": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ကမ္ဘောဒီးယားနိုင်ငံ) (ပုဒ်မ 150 အသစ်) · ဖနွမ်းပင်မြို့",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို ကမ္ဘောဒီးယားနိုင်ငံ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "125 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1997",
+          "title": "၀၁ · ဖွဲ့စည်းပုံအခြေခံ",
+          "detail": "ကမ္ဘောဒီးယားနိုင်ငံ — လွတ်လပ်သော ကော်မရှင် (ဖနွမ်းပင်မြို့)"
+        },
+        {
+          "year": "Charter",
+          "title": "အဓိက ဥပဒေစာတမ်း",
+          "detail": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ကမ္ဘောဒီးယားနိုင်ငံ) (ပုဒ်မ 150 အသစ်)"
+        },
+        {
+          "year": "2023",
+          "title": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "detail": "2023-07-23"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2019-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "18",
+          "body": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "title": "List Proportional Representation",
+          "body": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Bicameral",
+          "body": "25 (24 Provinces & Phnom Penh Municipality)"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "ကမ္ဘောဒီးယားနိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+          "body": "ဖနွမ်းပင်မြို့ (2019-12-01)"
+        }
+      ]
+    },
+    "KP": {
+      "name": "ကိုရီးယား ဒီမိုကရက်တစ် ပြည်သူ့သမ္မတနိုင်ငံ",
+      "capital": "ပြုံယမ်းမြို့",
+      "emb_name": "ကိုရီးယား ဒီမိုကရက်တစ် ပြည်သူ့သမ္မတနိုင်ငံ — အစိုးရ / ဝန်ကြီးဌာန",
+      "emb_native": "조선민주주의인민공화국 중앙선거지도위원회",
+      "chamber_name": "Choe Go In Min Hoe Ui (Supreme People's Assembly)",
+      "legal_citation": "ဆိုရှယ်လစ်ဖွဲ့စည်းပုံ (ကိုရီးယား ဒီမိုကရက်တစ် ပြည်သူ့သမ္မတနိုင်ငံ)",
+      "legal_summary": "ကိုရီးယား ဒီမိုကရက်တစ် ပြည်သူ့သမ္မတနိုင်ငံ — အစိုးရ / ဝန်ကြီးဌာန သည် ပြုံယမ်းမြို့ တွင် အခြေစိုက်သော အစိုးရ / ဝန်ကြီးဌာန ဖြစ်သည်။ ဥပဒေအခြေခံ: ဆိုရှယ်လစ်ဖွဲ့စည်းပုံ (ကိုရီးယား ဒီမိုကရက်တစ် ပြည်သူ့သမ္မတနိုင်ငံ)။",
+      "elections_conducted": "Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided)) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ 17 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "ဆိုရှယ်လစ်ဖွဲ့စည်းပုံ (ကိုရီးယား ဒီမိုကရက်တစ် ပြည်သူ့သမ္မတနိုင်ငံ) · ပြုံယမ်းမြို့",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို ကိုရီးယား ဒီမိုကရက်တစ် ပြည်သူ့သမ္မတနိုင်ငံ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "687 · East Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "အဓိက ဥပဒေစာတမ်း",
+          "detail": "ဆိုရှယ်လစ်ဖွဲ့စည်းပုံ (ကိုရီးယား ဒီမိုကရက်တစ် ပြည်သူ့သမ္မတနိုင်ငံ)"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "17",
+          "body": "နိုင်ငံတော်ဥပဒေအရ 17 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "title": "Single-Candidate Constituency (State-Guided)",
+          "body": "Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided)) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Unicameral",
+          "body": "9 Provinces & 4 Special Cities"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "ကိုရီးယား ဒီမိုကရက်တစ် ပြည်သူ့သမ္မတနိုင်ငံ — အစိုးရ / ဝန်ကြီးဌာန",
+          "body": "ပြုံယမ်းမြို့ (2005-01-01)"
+        }
+      ]
+    },
+    "KR": {
+      "name": "ကိုရီးယားသမ္မတနိုင်ငံ",
+      "capital": "ဆိုးလ်မြို့",
+      "emb_name": "ကိုရီးယားသမ္မတနိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+      "emb_native": "중앙선거관리위원회",
+      "chamber_name": "အမျိုးသားလွှတ်တော် (တောင်ကိုရီးယား)",
+      "legal_citation": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ သမ္မတနိုင်ငံ Korea, ပုဒ်မများ 114–116",
+      "legal_summary": "ကိုရီးယားသမ္မတနိုင်ငံ — လွတ်လပ်သော ကော်မရှင် သည် ဆိုးလ်မြို့ တွင် အခြေစိုက်သော လွတ်လပ်သော ကော်မရှင် ဖြစ်သည်။ ဥပဒေအခြေခံ: ဖွဲ့စည်းပုံအခြေခံဥပဒေ သမ္မတနိုင်ငံ Korea, ပုဒ်မများ 114–116။",
+      "elections_conducted": "အမျိုးသားလွှတ်တော် (တောင်ကိုရီးယား) (Unicameral, Semi-Mixed-Member Proportional) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ သမ္မတနိုင်ငံ Korea, ပုဒ်မများ 114–116 · ဆိုးလ်မြို့",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို ကိုရီးယားသမ္မတနိုင်ငံ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "300 · East Asia",
+      "timeline": [
+        {
+          "year": "1963",
+          "title": "၀၁ · ဖွဲ့စည်းပုံအခြေခံ",
+          "detail": "ကိုရီးယားသမ္မတနိုင်ငံ — လွတ်လပ်သော ကော်မရှင် (ဆိုးလ်မြို့)"
+        },
+        {
+          "year": "Charter",
+          "title": "အဓိက ဥပဒေစာတမ်း",
+          "detail": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ သမ္မတနိုင်ငံ Korea, ပုဒ်မများ 114–116"
+        },
+        {
+          "year": "2024",
+          "title": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "detail": "2024-04-10"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "18",
+          "body": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "title": "Semi-Mixed-Member Proportional",
+          "body": "အမျိုးသားလွှတ်တော် (တောင်ကိုရီးယား) (Unicameral, Semi-Mixed-Member Proportional) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Unicameral",
+          "body": "17 (9 Provinces, 6 Metropolitan Cities, 1 Special City & 1 Self-Governing City)"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "ကိုရီးယားသမ္မတနိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+          "body": "ဆိုးလ်မြို့ (2005-01-01)"
+        }
+      ]
+    },
+    "KW": {
+      "name": "ကူဝိတ်နိုင်ငံ",
+      "capital": "ကူဝိတ်မြို့",
+      "emb_name": "ကူဝိတ်နိုင်ငံ — အစိုးရ / ဝန်ကြီးဌာန",
+      "emb_native": "إدارة شؤون الانتخابات",
+      "chamber_name": "Majles Al-Ommah (National Assembly)",
+      "legal_citation": "1962 ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ကူဝိတ်နိုင်ငံ) (ရပ်ဆိုင်းထား (2024))",
+      "legal_summary": "ကူဝိတ်နိုင်ငံ — အစိုးရ / ဝန်ကြီးဌာန သည် ကူဝိတ်မြို့ တွင် အခြေစိုက်သော အစိုးရ / ဝန်ကြီးဌာန ဖြစ်သည်။ ဥပဒေအခြေခံ: 1962 ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ကူဝိတ်နိုင်ငံ) (ရပ်ဆိုင်းထား (2024))။",
+      "elections_conducted": "Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV)) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ 21 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "1962 ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ကူဝိတ်နိုင်ငံ) (ရပ်ဆိုင်းထား (2024)) · ကူဝိတ်မြို့",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို ကူဝိတ်နိုင်ငံ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "65 · West Asia",
+      "timeline": [
+        {
+          "year": "1962",
+          "title": "၀၁ · ဖွဲ့စည်းပုံအခြေခံ",
+          "detail": "ကူဝိတ်နိုင်ငံ — အစိုးရ / ဝန်ကြီးဌာန (ကူဝိတ်မြို့)"
+        },
+        {
+          "year": "Charter",
+          "title": "အဓိက ဥပဒေစာတမ်း",
+          "detail": "1962 ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ကူဝိတ်နိုင်ငံ) (ရပ်ဆိုင်းထား (2024))"
+        },
+        {
+          "year": "2024",
+          "title": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "detail": "2024-04-04"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "21",
+          "body": "နိုင်ငံတော်ဥပဒေအရ 21 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV)) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Unicameral",
+          "body": "6 Governorates"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "ကူဝိတ်နိုင်ငံ — အစိုးရ / ဝန်ကြီးဌာန",
+          "body": "ကူဝိတ်မြို့ (2024-02-01)"
+        }
+      ]
+    },
+    "KZ": {
+      "name": "ကာဇက်စတန်နိုင်ငံ",
+      "capital": "နျူ-ဆူလ်တန်မြို့",
+      "emb_name": "ကာဇက်စတန်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+      "emb_native": "Қазақстан Республикасы Орталық сайлау комиссиясы",
+      "chamber_name": "Kurultai",
+      "legal_citation": "2026 ပြင်ဆင်ထား ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ကာဇက်စတန်နိုင်ငံ)",
+      "legal_summary": "ကာဇက်စတန်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင် သည် နျူ-ဆူလ်တန်မြို့ တွင် အခြေစိုက်သော လွတ်လပ်သော ကော်မရှင် ဖြစ်သည်။ ဥပဒေအခြေခံ: 2026 ပြင်ဆင်ထား ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ကာဇက်စတန်နိုင်ငံ)။",
+      "elections_conducted": "Kurultai (Unicameral, List Proportional Representation) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "2026 ပြင်ဆင်ထား ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ကာဇက်စတန်နိုင်ငံ) · နျူ-ဆူလ်တန်မြို့",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို ကာဇက်စတန်နိုင်ငံ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "145 · Central Asia",
+      "timeline": [
+        {
+          "year": "1993",
+          "title": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "1995",
+          "title": "၀၁ · ဖွဲ့စည်းပုံအခြေခံ",
+          "detail": "ကာဇက်စတန်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင် (နျူ-ဆူလ်တန်မြို့)"
+        },
+        {
+          "year": "2023",
+          "title": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2026-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "18",
+          "body": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "title": "List Proportional Representation",
+          "body": "Kurultai (Unicameral, List Proportional Representation) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Unicameral",
+          "body": "20 (17 Regions & 3 Cities: Astana, Almaty, Shymkent)"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "ကာဇက်စတန်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+          "body": "နျူ-ဆူလ်တန်မြို့ (2026-07-01)"
+        }
+      ]
+    },
+    "LA": {
+      "name": "လာအိုနိုင်ငံ",
+      "capital": "ဗီယင်ကျန်းမြို့",
+      "emb_name": "လာအိုနိုင်ငံ — အစိုးရ / ဝန်ကြီးဌာန",
+      "emb_native": "ຄະນະກຳມະການເລືອກຕັ້ງລະດັບຊາດ",
+      "chamber_name": "Sapha Heng Xat (National Assembly)",
+      "legal_citation": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (လာအိုနိုင်ငံ)",
+      "legal_summary": "လာအိုနိုင်ငံ — အစိုးရ / ဝန်ကြီးဌာန သည် ဗီယင်ကျန်းမြို့ တွင် အခြေစိုက်သော အစိုးရ / ဝန်ကြီးဌာန ဖြစ်သည်။ ဥပဒေအခြေခံ: ဖွဲ့စည်းပုံအခြေခံဥပဒေ (လာအိုနိုင်ငံ)။",
+      "elections_conducted": "Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (လာအိုနိုင်ငံ) · ဗီယင်ကျန်းမြို့",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို လာအိုနိုင်ငံ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "175 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "အဓိက ဥပဒေစာတမ်း",
+          "detail": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (လာအိုနိုင်ငံ)"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "18",
+          "body": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Unicameral",
+          "body": "18 (17 Provinces & Vientiane Prefecture)"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "လာအိုနိုင်ငံ — အစိုးရ / ဝန်ကြီးဌာန",
+          "body": "ဗီယင်ကျန်းမြို့ (2026-02-22)"
+        }
+      ]
+    },
+    "LB": {
+      "name": "လက်ဘနွန်နိုင်ငံ",
+      "capital": "ဘေရွတ်မြို့",
+      "emb_name": "လက်ဘနွန်နိုင်ငံ — ရောနှောကြီးကြပ်မှု",
+      "emb_native": "هيئة الإشراف على الانتخابات",
+      "chamber_name": "Majlis Al-Nuwwab (National Assembly)",
+      "legal_citation": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (လက်ဘနွန်နိုင်ငံ)",
+      "legal_summary": "လက်ဘနွန်နိုင်ငံ — ရောနှောကြီးကြပ်မှု သည် ဘေရွတ်မြို့ တွင် အခြေစိုက်သော ရောနှောကြီးကြပ်မှု ဖြစ်သည်။ ဥပဒေအခြေခံ: ဖွဲ့စည်းပုံအခြေခံဥပဒေ (လက်ဘနွန်နိုင်ငံ)။",
+      "elections_conducted": "Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ 21 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (လက်ဘနွန်နိုင်ငံ) · ဘေရွတ်မြို့",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို လက်ဘနွန်နိုင်ငံ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "128 · West Asia",
+      "timeline": [
+        {
+          "year": "2017",
+          "title": "၀၁ · ဖွဲ့စည်းပုံအခြေခံ",
+          "detail": "လက်ဘနွန်နိုင်ငံ — ရောနှောကြီးကြပ်မှု (ဘေရွတ်မြို့)"
+        },
+        {
+          "year": "Charter",
+          "title": "အဓိက ဥပဒေစာတမ်း",
+          "detail": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (လက်ဘနွန်နိုင်ငံ)"
+        },
+        {
+          "year": "2022",
+          "title": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "detail": "2022-05-15"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "21",
+          "body": "နိုင်ငံတော်ဥပဒေအရ 21 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "title": "List Proportional Representation",
+          "body": "Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Unicameral",
+          "body": "9 Governorates"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "လက်ဘနွန်နိုင်ငံ — ရောနှောကြီးကြပ်မှု",
+          "body": "ဘေရွတ်မြို့ (2020-01-01)"
+        }
+      ]
+    },
+    "LK": {
+      "name": "သီရိလင်္ကာနိုင်ငံ",
+      "capital": "ကိုလံဘိုမြို့",
+      "emb_name": "သီရိလင်္ကာနိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+      "emb_native": "මැතිවරණ කොමිෂන් සභාව",
+      "chamber_name": "Parliament",
+      "legal_citation": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (သီရိလင်္ကာနိုင်ငံ), အခန်း XIV A (19th & 21st ပြင်ဆင်ချက်များ)",
+      "legal_summary": "သီရိလင်္ကာနိုင်ငံ — လွတ်လပ်သော ကော်မရှင် သည် ကိုလံဘိုမြို့ တွင် အခြေစိုက်သော လွတ်လပ်သော ကော်မရှင် ဖြစ်သည်။ ဥပဒေအခြေခံ: ဖွဲ့စည်းပုံအခြေခံဥပဒေ (သီရိလင်္ကာနိုင်ငံ), အခန်း XIV A (19th & 21st ပြင်ဆင်ချက်များ)။",
+      "elections_conducted": "Parliament (Unicameral, List Proportional Representation) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (သီရိလင်္ကာနိုင်ငံ), အခန်း XIV A (19th & 21st ပြင်ဆင်ချက်များ) · ကိုလံဘိုမြို့",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို သီရိလင်္ကာနိုင်ငံ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "225 · South Asia",
+      "timeline": [
+        {
+          "year": "2015",
+          "title": "၀၁ · ဖွဲ့စည်းပုံအခြေခံ",
+          "detail": "သီရိလင်္ကာနိုင်ငံ — လွတ်လပ်သော ကော်မရှင် (ကိုလံဘိုမြို့)"
+        },
+        {
+          "year": "Charter",
+          "title": "အဓိက ဥပဒေစာတမ်း",
+          "detail": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (သီရိလင်္ကာနိုင်ငံ), အခန်း XIV A (19th & 21st ပြင်ဆင်ချက်များ)"
+        },
+        {
+          "year": "2024",
+          "title": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "detail": "2024-11-14"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "18",
+          "body": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "title": "List Proportional Representation",
+          "body": "Parliament (Unicameral, List Proportional Representation) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Unicameral",
+          "body": "9 Provinces (25 Districts)"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "သီရိလင်္ကာနိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+          "body": "ကိုလံဘိုမြို့ (2005-01-01)"
+        }
+      ]
+    },
+    "MM": {
+      "name": "မြန်မာ",
+      "capital": "နေပြည်တော်မြို့",
+      "emb_name": "မြန်မာ — အစိုးရ / ဝန်ကြီးဌာန",
+      "emb_native": "ပြည်ထောင်စု ရွေးကောက်ပွဲ ကော်မရှင်",
+      "chamber_name": "ပြည်ထောင်စု လွှတ်တော်",
+      "legal_citation": "2008 ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ပုဒ်မများ 398–403)",
+      "legal_summary": "မြန်မာ — အစိုးရ / ဝန်ကြီးဌာန သည် နေပြည်တော်မြို့ တွင် အခြေစိုက်သော အစိုးရ / ဝန်ကြီးဌာန ဖြစ်သည်။ ဥပဒေအခြေခံ: 2008 ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ပုဒ်မများ 398–403)။",
+      "elections_conducted": "ပြည်ထောင်စု လွှတ်တော် (Bicameral, First-Past-the-Post (FPTP)) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "2008 ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ပုဒ်မများ 398–403) · နေပြည်တော်မြို့",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို မြန်မာ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "440 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2010",
+          "title": "၀၁ · ဖွဲ့စည်းပုံအခြေခံ",
+          "detail": "မြန်မာ — အစိုးရ / ဝန်ကြီးဌာန (နေပြည်တော်မြို့)"
+        },
+        {
+          "year": "Charter",
+          "title": "အဓိက ဥပဒေစာတမ်း",
+          "detail": "2008 ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ပုဒ်မများ 398–403)"
+        },
+        {
+          "year": "2020",
+          "title": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "detail": "2020-11-08"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2022-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "18",
+          "body": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "ပြည်ထောင်စု လွှတ်တော် (Bicameral, First-Past-the-Post (FPTP)) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Bicameral",
+          "body": "15 (7 Regions, 7 States & Naypyidaw Union Territory)"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "မြန်မာ — အစိုးရ / ဝန်ကြီးဌာန",
+          "body": "နေပြည်တော်မြို့ (2022-03-01)"
+        }
+      ]
+    },
+    "MN": {
+      "name": "မွန်ဂိုးလီးယားနိုင်ငံ",
+      "capital": "ဦလန်ဘာတာမြို့",
+      "emb_name": "မွန်ဂိုးလီးယားနိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+      "emb_native": "Монгол Улсын Сонгуулийн Ерөнхий Хороо",
+      "chamber_name": "Ulsiin Ih Hural (State Great Hural)",
+      "legal_citation": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (မွန်ဂိုးလီးယားနိုင်ငံ) (1992)",
+      "legal_summary": "မွန်ဂိုးလီးယားနိုင်ငံ — လွတ်လပ်သော ကော်မရှင် သည် ဦလန်ဘာတာမြို့ တွင် အခြေစိုက်သော လွတ်လပ်သော ကော်မရှင် ဖြစ်သည်။ ဥပဒေအခြေခံ: ဖွဲ့စည်းပုံအခြေခံဥပဒေ (မွန်ဂိုးလီးယားနိုင်ငံ) (1992)။",
+      "elections_conducted": "Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (မွန်ဂိုးလီးယားနိုင်ငံ) (1992) · ဦလန်ဘာတာမြို့",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို မွန်ဂိုးလီးယားနိုင်ငံ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "126 · East Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "၀၁ · ဖွဲ့စည်းပုံအခြေခံ",
+          "detail": "မွန်ဂိုးလီးယားနိုင်ငံ — လွတ်လပ်သော ကော်မရှင် (ဦလန်ဘာတာမြို့)"
+        },
+        {
+          "year": "Charter",
+          "title": "အဓိက ဥပဒေစာတမ်း",
+          "detail": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (မွန်ဂိုးလီးယားနိုင်ငံ) (1992)"
+        },
+        {
+          "year": "2024",
+          "title": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "detail": "2024-06-28"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2024-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "18",
+          "body": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Unicameral",
+          "body": "22 (21 Aimags & Ulaanbaatar Capital City)"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "မွန်ဂိုးလီးယားနိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+          "body": "ဦလန်ဘာတာမြို့ (2024-06-01)"
+        }
+      ]
+    },
+    "MV": {
+      "name": "မော်လဒိုက်နိုင်ငံ",
+      "capital": "မာလေမြို့",
+      "emb_name": "မော်လဒိုက်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+      "emb_native": "އިލެކްޝަންސް ކޮމިޝަން",
+      "chamber_name": "Majlis (People's Majlis)",
+      "legal_citation": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (သမ္မတနိုင်ငံ မော်လဒိုက်နိုင်ငံ) (2008), ပုဒ်မများ 167–178",
+      "legal_summary": "မော်လဒိုက်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင် သည် မာလေမြို့ တွင် အခြေစိုက်သော လွတ်လပ်သော ကော်မရှင် ဖြစ်သည်။ ဥပဒေအခြေခံ: ဖွဲ့စည်းပုံအခြေခံဥပဒေ (သမ္မတနိုင်ငံ မော်လဒိုက်နိုင်ငံ) (2008), ပုဒ်မများ 167–178။",
+      "elections_conducted": "Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (သမ္မတနိုင်ငံ မော်လဒိုက်နိုင်ငံ) (2008), ပုဒ်မများ 167–178 · မာလေမြို့",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို မော်လဒိုက်နိုင်ငံ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "93 · South Asia",
+      "timeline": [
+        {
+          "year": "2008",
+          "title": "၀၁ · ဖွဲ့စည်းပုံအခြေခံ",
+          "detail": "မော်လဒိုက်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင် (မာလေမြို့)"
+        },
+        {
+          "year": "Charter",
+          "title": "အဓိက ဥပဒေစာတမ်း",
+          "detail": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (သမ္မတနိုင်ငံ မော်လဒိုက်နိုင်ငံ) (2008), ပုဒ်မများ 167–178"
+        },
+        {
+          "year": "2024",
+          "title": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "detail": "2024-04-21"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "18",
+          "body": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Unicameral",
+          "body": "20 Atolls & 5 Cities"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "မော်လဒိုက်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+          "body": "မာလေမြို့ (2024-04-01)"
+        }
+      ]
+    },
+    "MY": {
+      "name": "မလေးရှားနိုင်ငံ",
+      "capital": "ကွာလာလမ်ပူမြို့",
+      "emb_name": "မလေးရှားနိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+      "emb_native": "Suruhanjaya Pilihan Raya Malaysia",
+      "chamber_name": "Dewan Rakyat (House of Representatives)",
+      "legal_citation": "ဖက်ဒရယ်ဖွဲ့စည်းပုံ (မလေးရှားနိုင်ငံ), ပုဒ်မများ 113–120",
+      "legal_summary": "မလေးရှားနိုင်ငံ — လွတ်လပ်သော ကော်မရှင် သည် ကွာလာလမ်ပူမြို့ တွင် အခြေစိုက်သော လွတ်လပ်သော ကော်မရှင် ဖြစ်သည်။ ဥပဒေအခြေခံ: ဖက်ဒရယ်ဖွဲ့စည်းပုံ (မလေးရှားနိုင်ငံ), ပုဒ်မများ 113–120။",
+      "elections_conducted": "Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "ဖက်ဒရယ်ဖွဲ့စည်းပုံ (မလေးရှားနိုင်ငံ), ပုဒ်မများ 113–120 · ကွာလာလမ်ပူမြို့",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို မလေးရှားနိုင်ငံ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "223 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1957",
+          "title": "၀၁ · ဖွဲ့စည်းပုံအခြေခံ",
+          "detail": "မလေးရှားနိုင်ငံ — လွတ်လပ်သော ကော်မရှင် (ကွာလာလမ်ပူမြို့)"
+        },
+        {
+          "year": "Charter",
+          "title": "အဓိက ဥပဒေစာတမ်း",
+          "detail": "ဖက်ဒရယ်ဖွဲ့စည်းပုံ (မလေးရှားနိုင်ငံ), ပုဒ်မများ 113–120"
+        },
+        {
+          "year": "2022",
+          "title": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2022-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "18",
+          "body": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Bicameral",
+          "body": "16 (13 States & 3 Federal Territories)"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "မလေးရှားနိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+          "body": "ကွာလာလမ်ပူမြို့ (2022-12-01)"
+        }
+      ]
+    },
+    "NP": {
+      "name": "နီပေါနိုင်ငံ",
+      "capital": "ခတ္တမန္ဒုမြို့",
+      "emb_name": "နီပေါနိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+      "emb_native": "निर्वाचन आयोग, नेपाल",
+      "chamber_name": "Pratinidhi Sabha (House of Representatives)",
+      "legal_citation": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (နီပေါနိုင်ငံ) (2015), အပိုင်း 24 (ပုဒ်မများ 245–247)",
+      "legal_summary": "နီပေါနိုင်ငံ — လွတ်လပ်သော ကော်မရှင် သည် ခတ္တမန္ဒုမြို့ တွင် အခြေစိုက်သော လွတ်လပ်သော ကော်မရှင် ဖြစ်သည်။ ဥပဒေအခြေခံ: ဖွဲ့စည်းပုံအခြေခံဥပဒေ (နီပေါနိုင်ငံ) (2015), အပိုင်း 24 (ပုဒ်မများ 245–247)။",
+      "elections_conducted": "Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (နီပေါနိုင်ငံ) (2015), အပိုင်း 24 (ပုဒ်မများ 245–247) · ခတ္တမန္ဒုမြို့",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို နီပေါနိုင်ငံ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "275 · South Asia",
+      "timeline": [
+        {
+          "year": "1951",
+          "title": "၀၁ · ဖွဲ့စည်းပုံအခြေခံ",
+          "detail": "နီပေါနိုင်ငံ — လွတ်လပ်သော ကော်မရှင် (ခတ္တမန္ဒုမြို့)"
+        },
+        {
+          "year": "Charter",
+          "title": "အဓိက ဥပဒေစာတမ်း",
+          "detail": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (နီပေါနိုင်ငံ) (2015), အပိုင်း 24 (ပုဒ်မများ 245–247)"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "18",
+          "body": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Bicameral",
+          "body": "7 Provinces (77 Districts)"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "နီပေါနိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+          "body": "ခတ္တမန္ဒုမြို့ (2026-01-25)"
+        }
+      ]
+    },
+    "OM": {
+      "name": "အိုမန်နိုင်ငံ",
+      "capital": "Muscat",
+      "emb_name": "အိုမန်နိုင်ငံ — အစိုးရ / ဝန်ကြီးဌာန",
+      "emb_native": "اللجنة الرئيسية للانتخابات",
+      "chamber_name": "Majles A'Shura (Shura Council)",
+      "legal_citation": "အခြေခံစည်းမျဉ်း (ပြည်နယ်) (2021 ဘုရင့်အမိန့်)",
+      "legal_summary": "အိုမန်နိုင်ငံ — အစိုးရ / ဝန်ကြီးဌာန သည် Muscat တွင် အခြေစိုက်သော အစိုးရ / ဝန်ကြီးဌာန ဖြစ်သည်။ ဥပဒေအခြေခံ: အခြေခံစည်းမျဉ်း (ပြည်နယ်) (2021 ဘုရင့်အမိန့်)။",
+      "elections_conducted": "Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ 21 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "အခြေခံစည်းမျဉ်း (ပြည်နယ်) (2021 ဘုရင့်အမိန့်) · Muscat",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို အိုမန်နိုင်ငံ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "90 · West Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "၀၁ · ဖွဲ့စည်းပုံအခြေခံ",
+          "detail": "အိုမန်နိုင်ငံ — အစိုးရ / ဝန်ကြီးဌာန (Muscat)"
+        },
+        {
+          "year": "Charter",
+          "title": "အဓိက ဥပဒေစာတမ်း",
+          "detail": "အခြေခံစည်းမျဉ်း (ပြည်နယ်) (2021 ဘုရင့်အမိန့်)"
+        },
+        {
+          "year": "2023",
+          "title": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "detail": "2023-10-29"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2023-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "21",
+          "body": "နိုင်ငံတော်ဥပဒေအရ 21 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Bicameral",
+          "body": "11 Governorates"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "အိုမန်နိုင်ငံ — အစိုးရ / ဝန်ကြီးဌာန",
+          "body": "Muscat (2023-11-01)"
+        }
+      ]
+    },
+    "PH": {
+      "name": "ဖိလစ်ပိုင်နိုင်ငံ",
+      "capital": "မနီလာမြို့",
+      "emb_name": "ဖိလစ်ပိုင်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+      "emb_native": "Komisyon sa Halalan",
+      "chamber_name": "Kapulungan Ng Mga Kinatawan (House of Representatives)",
+      "legal_citation": "1987 ဖွဲ့စည်းပုံအခြေခံဥပဒေ ဖိလစ်ပိုင်နိုင်ငံ, ပုဒ်မ IX-C",
+      "legal_summary": "ဖိလစ်ပိုင်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင် သည် မနီလာမြို့ တွင် အခြေစိုက်သော လွတ်လပ်သော ကော်မရှင် ဖြစ်သည်။ ဥပဒေအခြေခံ: 1987 ဖွဲ့စည်းပုံအခြေခံဥပဒေ ဖိလစ်ပိုင်နိုင်ငံ, ပုဒ်မ IX-C။",
+      "elections_conducted": "Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "1987 ဖွဲ့စည်းပုံအခြေခံဥပဒေ ဖိလစ်ပိုင်နိုင်ငံ, ပုဒ်မ IX-C · မနီလာမြို့",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို ဖိလစ်ပိုင်နိုင်ငံ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "317 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1940",
+          "title": "၀၁ · ဖွဲ့စည်းပုံအခြေခံ",
+          "detail": "ဖိလစ်ပိုင်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင် (မနီလာမြို့)"
+        },
+        {
+          "year": "Charter",
+          "title": "အဓိက ဥပဒေစာတမ်း",
+          "detail": "1987 ဖွဲ့စည်းပုံအခြေခံဥပဒေ ဖိလစ်ပိုင်နိုင်ငံ, ပုဒ်မ IX-C"
+        },
+        {
+          "year": "2025",
+          "title": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "detail": "2025-05-12"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2025-05-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "18",
+          "body": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Bicameral",
+          "body": "18 Regions (82 Provinces)"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "ဖိလစ်ပိုင်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+          "body": "မနီလာမြို့ (2025-05-12)"
+        }
+      ]
+    },
+    "PK": {
+      "name": "ပါကစ္စတန်နိုင်ငံ",
+      "capital": "အစ္စ​လာမ်​မာ​ဗတ်​မြို့",
+      "emb_name": "ပါကစ္စတန်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+      "emb_native": "الیکشن کمیشن آف پاکستان",
+      "chamber_name": "National Assembly",
+      "legal_citation": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ပါကစ္စတန်နိုင်ငံ), အပိုင်း VIII (ပုဒ်မများ 213–226)",
+      "legal_summary": "ပါကစ္စတန်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင် သည် အစ္စ​လာမ်​မာ​ဗတ်​မြို့ တွင် အခြေစိုက်သော လွတ်လပ်သော ကော်မရှင် ဖြစ်သည်။ ဥပဒေအခြေခံ: ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ပါကစ္စတန်နိုင်ငံ), အပိုင်း VIII (ပုဒ်မများ 213–226)။",
+      "elections_conducted": "National Assembly (Bicameral, First-Past-the-Post (FPTP)) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ပါကစ္စတန်နိုင်ငံ), အပိုင်း VIII (ပုဒ်မများ 213–226) · အစ္စ​လာမ်​မာ​ဗတ်​မြို့",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို ပါကစ္စတန်နိုင်ငံ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "266 · South Asia",
+      "timeline": [
+        {
+          "year": "1956",
+          "title": "၀၁ · ဖွဲ့စည်းပုံအခြေခံ",
+          "detail": "ပါကစ္စတန်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင် (အစ္စ​လာမ်​မာ​ဗတ်​မြို့)"
+        },
+        {
+          "year": "Charter",
+          "title": "အဓိက ဥပဒေစာတမ်း",
+          "detail": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ပါကစ္စတန်နိုင်ငံ), အပိုင်း VIII (ပုဒ်မများ 213–226)"
+        },
+        {
+          "year": "2024",
+          "title": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "detail": "2024-02-08"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "18",
+          "body": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "National Assembly (Bicameral, First-Past-the-Post (FPTP)) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Bicameral",
+          "body": "4 Provinces & 1 Federal Territory (ICT)"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "ပါကစ္စတန်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+          "body": "အစ္စ​လာမ်​မာ​ဗတ်​မြို့ (2024-04-01)"
+        }
+      ]
+    },
+    "PS": {
+      "name": "ပါလက်စတိုင်းနိုင်ငံ",
+      "capital": "East Jerusalem",
+      "emb_name": "ပါလက်စတိုင်းနိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+      "emb_native": "لجنة الانتخابات المركزية الفلسطينية",
+      "chamber_name": "ပါလက်စတိုင်းနိုင်ငံ",
+      "legal_citation": "ပါလက်စတိုင်းအခြေခံဥပဒေ",
+      "legal_summary": "ပါလက်စတိုင်းနိုင်ငံ — လွတ်လပ်သော ကော်မရှင် သည် East Jerusalem တွင် အခြေစိုက်သော လွတ်လပ်သော ကော်မရှင် ဖြစ်သည်။ ဥပဒေအခြေခံ: ပါလက်စတိုင်းအခြေခံဥပဒေ။",
+      "elections_conducted": "ပါလက်စတိုင်းနိုင်ငံ (not_applicable, Not applicable) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ — ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "ပါလက်စတိုင်းအခြေခံဥပဒေ · East Jerusalem",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို ပါလက်စတိုင်းနိုင်ငံ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "0 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "၀၁ · ဖွဲ့စည်းပုံအခြေခံ",
+          "detail": "ပါလက်စတိုင်းနိုင်ငံ — လွတ်လပ်သော ကော်မရှင် (East Jerusalem)"
+        },
+        {
+          "year": "Charter",
+          "title": "အဓိက ဥပဒေစာတမ်း",
+          "detail": "ပါလက်စတိုင်းအခြေခံဥပဒေ"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2026-12-27)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "—",
+          "body": "နိုင်ငံတော်ဥပဒေအရ — ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "title": "Not applicable",
+          "body": "ပါလက်စတိုင်းနိုင်ငံ (not_applicable, Not applicable) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "not_applicable",
+          "body": "16 Governorates (11 West Bank, 5 Gaza Strip)"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "ပါလက်စတိုင်းနိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+          "body": "East Jerusalem (2026-12-27)"
+        }
+      ]
+    },
+    "QA": {
+      "name": "ကာတာနိုင်ငံ",
+      "capital": "ဒိုဟာမြို့",
+      "emb_name": "ကာတာနိုင်ငံ — အကြံပေး / စည်ပင်မူဘောင်",
+      "emb_native": "اللجنة الإشرافية على انتخابات مجلس الشورى",
+      "chamber_name": "Majlis Al-Shura (Shura Council)",
+      "legal_citation": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ကာတာနိုင်ငံ) (ပြင်ဆင်ထား · 2024 ဆန္ဒခံယူပွဲ)",
+      "legal_summary": "ကာတာနိုင်ငံ — အကြံပေး / စည်ပင်မူဘောင် သည် ဒိုဟာမြို့ တွင် အခြေစိုက်သော အကြံပေး / စည်ပင်မူဘောင် ဖြစ်သည်။ ဥပဒေအခြေခံ: ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ကာတာနိုင်ငံ) (ပြင်ဆင်ထား · 2024 ဆန္ဒခံယူပွဲ)။",
+      "elections_conducted": "Majlis Al-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ကာတာနိုင်ငံ) (ပြင်ဆင်ထား · 2024 ဆန္ဒခံယူပွဲ) · ဒိုဟာမြို့",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို ကာတာနိုင်ငံ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "အကြံပေး / စည်ပင်မူဘောင်",
+      "timeline": [
+        {
+          "year": "2021",
+          "title": "၀၁ · ဖွဲ့စည်းပုံအခြေခံ",
+          "detail": "ကာတာနိုင်ငံ — အကြံပေး / စည်ပင်မူဘောင် (ဒိုဟာမြို့)"
+        },
+        {
+          "year": "Charter",
+          "title": "အဓိက ဥပဒေစာတမ်း",
+          "detail": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ကာတာနိုင်ငံ) (ပြင်ဆင်ထား · 2024 ဆန္ဒခံယူပွဲ)"
+        },
+        {
+          "year": "2025",
+          "title": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "detail": "2025-10-09"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2025-11-13)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "အကြံပေး / စည်ပင်မူဘောင်",
+          "body": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ဦးဆောင်မှုနှင့် ခန့်အပ်မှု",
+          "title": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ကာတာနိုင်ငံ) (ပြင်ဆင်ထား · 2024 ဆန္ဒခံယူပွဲ)",
+          "body": "ဒိုဟာမြို့"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Unicameral",
+          "body": "8 Municipalities"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "ကာတာနိုင်ငံ — အကြံပေး / စည်ပင်မူဘောင်",
+          "body": "ဒိုဟာမြို့ (2025-11-13)"
+        }
+      ]
+    },
+    "SA": {
+      "name": "ဆော်ဒီအာရေဗျနိုင်ငံ",
+      "capital": "ရီယာ့ဒ်မြို့",
+      "emb_name": "ဆော်ဒီအာရေဗျနိုင်ငံ — အကြံပေး / စည်ပင်မူဘောင်",
+      "emb_native": "اللجنة العامة للانتخابات البلدية",
+      "chamber_name": "Majlis Ash-Shura (Shura Council)",
+      "legal_citation": "အခြေခံဥပဒေ (အုပ်ချုပ်ရေး) (1992)",
+      "legal_summary": "ဆော်ဒီအာရေဗျနိုင်ငံ — အကြံပေး / စည်ပင်မူဘောင် သည် ရီယာ့ဒ်မြို့ တွင် အခြေစိုက်သော အကြံပေး / စည်ပင်မူဘောင် ဖြစ်သည်။ ဥပဒေအခြေခံ: အခြေခံဥပဒေ (အုပ်ချုပ်ရေး) (1992)။",
+      "elections_conducted": "Majlis Ash-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ N/A ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "အခြေခံဥပဒေ (အုပ်ချုပ်ရေး) (1992) · ရီယာ့ဒ်မြို့",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို ဆော်ဒီအာရေဗျနိုင်ငံ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "အကြံပေး / စည်ပင်မူဘောင်",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2005",
+          "title": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2015",
+          "title": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "detail": "2024-09-02"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "အကြံပေး / စည်ပင်မူဘောင်",
+          "body": "နိုင်ငံတော်ဥပဒေအရ N/A ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ဦးဆောင်မှုနှင့် ခန့်အပ်မှု",
+          "title": "အခြေခံဥပဒေ (အုပ်ချုပ်ရေး) (1992)",
+          "body": "ရီယာ့ဒ်မြို့"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Unicameral",
+          "body": "13 Administrative Regions"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "ဆော်ဒီအာရေဗျနိုင်ငံ — အကြံပေး / စည်ပင်မူဘောင်",
+          "body": "ရီယာ့ဒ်မြို့ (2020-10-01)"
+        }
+      ]
+    },
+    "SG": {
+      "name": "စင်ကာပူနိုင်ငံ",
+      "capital": "စင်ကာပူနိုင်ငံ",
+      "emb_name": "စင်ကာပူနိုင်ငံ — အစိုးရ / ဝန်ကြီးဌာန",
+      "emb_native": "Jabatan Pilihan Raya Singapura",
+      "chamber_name": "စင်ကာပူနိုင်ငံ၏ ပါလီမန်",
+      "legal_citation": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (စင်ကာပူနိုင်ငံ), အပိုင်း VI",
+      "legal_summary": "စင်ကာပူနိုင်ငံ — အစိုးရ / ဝန်ကြီးဌာန သည် စင်ကာပူနိုင်ငံ တွင် အခြေစိုက်သော အစိုးရ / ဝန်ကြီးဌာန ဖြစ်သည်။ ဥပဒေအခြေခံ: ဖွဲ့စည်းပုံအခြေခံဥပဒေ (စင်ကာပူနိုင်ငံ), အပိုင်း VI။",
+      "elections_conducted": "စင်ကာပူနိုင်ငံ၏ ပါလီမန် (Unicameral, Multi-Member GRC & SMC (FPTP)) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ 21 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (စင်ကာပူနိုင်ငံ), အပိုင်း VI · စင်ကာပူနိုင်ငံ",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို စင်ကာပူနိုင်ငံ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "108 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "၀၁ · ဖွဲ့စည်းပုံအခြေခံ",
+          "detail": "စင်ကာပူနိုင်ငံ — အစိုးရ / ဝန်ကြီးဌာန (စင်ကာပူနိုင်ငံ)"
+        },
+        {
+          "year": "Charter",
+          "title": "အဓိက ဥပဒေစာတမ်း",
+          "detail": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (စင်ကာပူနိုင်ငံ), အပိုင်း VI"
+        },
+        {
+          "year": "2025",
+          "title": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "detail": "2025-05-03"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2025-05-03)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "21",
+          "body": "နိုင်ငံတော်ဥပဒေအရ 21 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "title": "Multi-Member GRC & SMC (FPTP)",
+          "body": "စင်ကာပူနိုင်ငံ၏ ပါလီမန် (Unicameral, Multi-Member GRC & SMC (FPTP)) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Unicameral",
+          "body": "City-State (5 CDC Districts; dynamic SMCs & GRCs)"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "စင်ကာပူနိုင်ငံ — အစိုးရ / ဝန်ကြီးဌာန",
+          "body": "စင်ကာပူနိုင်ငံ (2025-05-03)"
+        }
+      ]
+    },
+    "SY": {
+      "name": "ဆီးရီးယားနိုင်ငံ",
+      "capital": "ဒမားစကပ်မြို့",
+      "emb_name": "ဆီးရီးယားနိုင်ငံ — အကြံပေး / စည်ပင်မူဘောင်",
+      "emb_native": "اللجنة القضائية العليا للانتخابات",
+      "chamber_name": "Majlis ash-Sha'ab (People's Assembly)",
+      "legal_citation": "2025 ကြားဖြတ်ဖွဲ့စည်းပုံကြေညာချက် (2024)",
+      "legal_summary": "ဆီးရီးယားနိုင်ငံ — အကြံပေး / စည်ပင်မူဘောင် သည် ဒမားစကပ်မြို့ တွင် အခြေစိုက်သော အကြံပေး / စည်ပင်မူဘောင် ဖြစ်သည်။ ဥပဒေအခြေခံ: 2025 ကြားဖြတ်ဖွဲ့စည်းပုံကြေညာချက် (2024)။",
+      "elections_conducted": "Majlis ash-Sha'ab (People's Assembly) (Unicameral, Transitional (2025 Constitutional Declaration)) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "2025 ကြားဖြတ်ဖွဲ့စည်းပုံကြေညာချက် (2024) · ဒမားစကပ်မြို့",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို ဆီးရီးယားနိုင်ငံ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "အကြံပေး / စည်ပင်မူဘောင်",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2024",
+          "title": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2025",
+          "title": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "detail": "2025-10-05"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "အကြံပေး / စည်ပင်မူဘောင်",
+          "body": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ဦးဆောင်မှုနှင့် ခန့်အပ်မှု",
+          "title": "2025 ကြားဖြတ်ဖွဲ့စည်းပုံကြေညာချက် (2024)",
+          "body": "ဒမားစကပ်မြို့"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Unicameral",
+          "body": "14 Governorates"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "ဆီးရီးယားနိုင်ငံ — အကြံပေး / စည်ပင်မူဘောင်",
+          "body": "ဒမားစကပ်မြို့ (2025-12-18)"
+        }
+      ]
+    },
+    "TH": {
+      "name": "ထိုင်းနိုင်ငံ",
+      "capital": "ဘန်ကောက်မြို့",
+      "emb_name": "ထိုင်းနိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+      "emb_native": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "chamber_name": "ထိုင်းနိုင်ငံ၏ လွှတ်တော်",
+      "legal_citation": "2017 ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ထိုင်းနိုင်ငံ), အခန်း XII (ပုဒ်မခွဲများ 222–227)",
+      "legal_summary": "ထိုင်းနိုင်ငံ — လွတ်လပ်သော ကော်မရှင် သည် ဘန်ကောက်မြို့ တွင် အခြေစိုက်သော လွတ်လပ်သော ကော်မရှင် ဖြစ်သည်။ ဥပဒေအခြေခံ: 2017 ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ထိုင်းနိုင်ငံ), အခန်း XII (ပုဒ်မခွဲများ 222–227)။",
+      "elections_conducted": "ထိုင်းနိုင်ငံ၏ လွှတ်တော် (Bicameral, Parallel Mixed (FPTP + List PR)) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "2017 ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ထိုင်းနိုင်ငံ), အခန်း XII (ပုဒ်မခွဲများ 222–227) · ဘန်ကောက်မြို့",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို ထိုင်းနိုင်ငံ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "၀၁ · ဖွဲ့စည်းပုံအခြေခံ",
+          "detail": "ထိုင်းနိုင်ငံ — လွတ်လပ်သော ကော်မရှင် (ဘန်ကောက်မြို့)"
+        },
+        {
+          "year": "Charter",
+          "title": "အဓိက ဥပဒေစာတမ်း",
+          "detail": "2017 ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ထိုင်းနိုင်ငံ), အခန်း XII (ပုဒ်မခွဲများ 222–227)"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "18",
+          "body": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "ထိုင်းနိုင်ငံ၏ လွှတ်တော် (Bicameral, Parallel Mixed (FPTP + List PR)) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Bicameral",
+          "body": "77 (76 Provinces & Bangkok Special Administrative Area)"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "ထိုင်းနိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+          "body": "ဘန်ကောက်မြို့ (2024-07-26)"
+        }
+      ]
+    },
+    "TJ": {
+      "name": "တာဂျစ်ကစ္စတန်နိုင်ငံ",
+      "capital": "ဒူရှန်ဘဲမြို့",
+      "emb_name": "တာဂျစ်ကစ္စတန်နိုင်ငံ — အစိုးရ / ဝန်ကြီးဌာန",
+      "emb_native": "Комиссияи марказии интихобот ва раъйпурсӣ",
+      "chamber_name": "Majlisi namoyandogon (House of Representatives)",
+      "legal_citation": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (တာဂျစ်ကစ္စတန်နိုင်ငံ)",
+      "legal_summary": "တာဂျစ်ကစ္စတန်နိုင်ငံ — အစိုးရ / ဝန်ကြီးဌာန သည် ဒူရှန်ဘဲမြို့ တွင် အခြေစိုက်သော အစိုးရ / ဝန်ကြီးဌာန ဖြစ်သည်။ ဥပဒေအခြေခံ: ဖွဲ့စည်းပုံအခြေခံဥပဒေ (တာဂျစ်ကစ္စတန်နိုင်ငံ)။",
+      "elections_conducted": "Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (တာဂျစ်ကစ္စတန်နိုင်ငံ) · ဒူရှန်ဘဲမြို့",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို တာဂျစ်ကစ္စတန်နိုင်ငံ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "63 · Central Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "၀၁ · ဖွဲ့စည်းပုံအခြေခံ",
+          "detail": "တာဂျစ်ကစ္စတန်နိုင်ငံ — အစိုးရ / ဝန်ကြီးဌာန (ဒူရှန်ဘဲမြို့)"
+        },
+        {
+          "year": "Charter",
+          "title": "အဓိက ဥပဒေစာတမ်း",
+          "detail": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (တာဂျစ်ကစ္စတန်နိုင်ငံ)"
+        },
+        {
+          "year": "2025",
+          "title": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "detail": "2025-03-02"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2021-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "18",
+          "body": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Bicameral",
+          "body": "5 (2 Regions, GBAO Autonomous Region, Districts of Republican Subordination & Dushanbe)"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "တာဂျစ်ကစ္စတန်နိုင်ငံ — အစိုးရ / ဝန်ကြီးဌာန",
+          "body": "ဒူရှန်ဘဲမြို့ (2021-12-01)"
+        }
+      ]
+    },
+    "TL": {
+      "name": "အရှေ့တီမောနိုင်ငံ",
+      "capital": "ဒီလီမြို့",
+      "emb_name": "အရှေ့တီမောနိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+      "emb_native": "Comissão Nacional de Eleições",
+      "chamber_name": "National Parliament",
+      "legal_citation": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (အရှေ့တီမောနိုင်ငံ), ပုဒ်မခွဲ 65",
+      "legal_summary": "အရှေ့တီမောနိုင်ငံ — လွတ်လပ်သော ကော်မရှင် သည် ဒီလီမြို့ တွင် အခြေစိုက်သော လွတ်လပ်သော ကော်မရှင် ဖြစ်သည်။ ဥပဒေအခြေခံ: ဖွဲ့စည်းပုံအခြေခံဥပဒေ (အရှေ့တီမောနိုင်ငံ), ပုဒ်မခွဲ 65။",
+      "elections_conducted": "National Parliament (Unicameral, List Proportional Representation) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ 17 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (အရှေ့တီမောနိုင်ငံ), ပုဒ်မခွဲ 65 · ဒီလီမြို့",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို အရှေ့တီမောနိုင်ငံ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "65 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "၀၁ · ဖွဲ့စည်းပုံအခြေခံ",
+          "detail": "အရှေ့တီမောနိုင်ငံ — လွတ်လပ်သော ကော်မရှင် (ဒီလီမြို့)"
+        },
+        {
+          "year": "Charter",
+          "title": "အဓိက ဥပဒေစာတမ်း",
+          "detail": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (အရှေ့တီမောနိုင်ငံ), ပုဒ်မခွဲ 65"
+        },
+        {
+          "year": "2023",
+          "title": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "detail": "2023-05-21"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2007-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "17",
+          "body": "နိုင်ငံတော်ဥပဒေအရ 17 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "title": "List Proportional Representation",
+          "body": "National Parliament (Unicameral, List Proportional Representation) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Unicameral",
+          "body": "14 (13 Municipalities & Oecusse Special Region)"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "အရှေ့တီမောနိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+          "body": "ဒီလီမြို့ (2007-06-01)"
+        }
+      ]
+    },
+    "TM": {
+      "name": "တာ့ခ်မင်နစ္စတန်နိုင်ငံ",
+      "capital": "အက်ရှ်ဂါဘတ်မြို့",
+      "emb_name": "တာ့ခ်မင်နစ္စတန်နိုင်ငံ — အစိုးရ / ဝန်ကြီးဌာန",
+      "emb_native": "Türkmenistanda saýlawlary we sala salşyklary geçirmek boýunça merkezi topar",
+      "chamber_name": "Mejlis (Assembly)",
+      "legal_citation": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (တာ့ခ်မင်နစ္စတန်နိုင်ငံ)",
+      "legal_summary": "တာ့ခ်မင်နစ္စတန်နိုင်ငံ — အစိုးရ / ဝန်ကြီးဌာန သည် အက်ရှ်ဂါဘတ်မြို့ တွင် အခြေစိုက်သော အစိုးရ / ဝန်ကြီးဌာန ဖြစ်သည်။ ဥပဒေအခြေခံ: ဖွဲ့စည်းပုံအခြေခံဥပဒေ (တာ့ခ်မင်နစ္စတန်နိုင်ငံ)။",
+      "elections_conducted": "Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP)) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (တာ့ခ်မင်နစ္စတန်နိုင်ငံ) · အက်ရှ်ဂါဘတ်မြို့",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို တာ့ခ်မင်နစ္စတန်နိုင်ငံ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "125 · Central Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "၀၁ · ဖွဲ့စည်းပုံအခြေခံ",
+          "detail": "တာ့ခ်မင်နစ္စတန်နိုင်ငံ — အစိုးရ / ဝန်ကြီးဌာန (အက်ရှ်ဂါဘတ်မြို့)"
+        },
+        {
+          "year": "Charter",
+          "title": "အဓိက ဥပဒေစာတမ်း",
+          "detail": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (တာ့ခ်မင်နစ္စတန်နိုင်ငံ)"
+        },
+        {
+          "year": "2023",
+          "title": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "detail": "2023-03-26"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "18",
+          "body": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP)) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Unicameral",
+          "body": "6 (5 Welayats & Ashgabat Capital City)"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "တာ့ခ်မင်နစ္စတန်နိုင်ငံ — အစိုးရ / ဝန်ကြီးဌာန",
+          "body": "အက်ရှ်ဂါဘတ်မြို့ (2005-01-01)"
+        }
+      ]
+    },
+    "TR": {
+      "name": "တူရကီနိုင်ငံ",
+      "capital": "အန်ကာရာမြို့",
+      "emb_name": "တူရကီနိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+      "emb_native": "Yüksek Seçim Kurulu",
+      "chamber_name": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye)",
+      "legal_citation": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (သမ္မတနိုင်ငံ တူရကီနိုင်ငံ) (1982), ပုဒ်မ 79",
+      "legal_summary": "တူရကီနိုင်ငံ — လွတ်လပ်သော ကော်မရှင် သည် အန်ကာရာမြို့ တွင် အခြေစိုက်သော လွတ်လပ်သော ကော်မရှင် ဖြစ်သည်။ ဥပဒေအခြေခံ: ဖွဲ့စည်းပုံအခြေခံဥပဒေ (သမ္မတနိုင်ငံ တူရကီနိုင်ငံ) (1982), ပုဒ်မ 79။",
+      "elections_conducted": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral, List Proportional Representation) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (သမ္မတနိုင်ငံ တူရကီနိုင်ငံ) (1982), ပုဒ်မ 79 · အန်ကာရာမြို့",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို တူရကီနိုင်ငံ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "600 · West Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "၀၁ · ဖွဲ့စည်းပုံအခြေခံ",
+          "detail": "တူရကီနိုင်ငံ — လွတ်လပ်သော ကော်မရှင် (အန်ကာရာမြို့)"
+        },
+        {
+          "year": "Charter",
+          "title": "အဓိက ဥပဒေစာတမ်း",
+          "detail": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (သမ္မတနိုင်ငံ တူရကီနိုင်ငံ) (1982), ပုဒ်မ 79"
+        },
+        {
+          "year": "2023",
+          "title": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "detail": "2023-05-14"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2018-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "18",
+          "body": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "title": "List Proportional Representation",
+          "body": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral, List Proportional Representation) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Unicameral",
+          "body": "81 Provinces"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "တူရကီနိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+          "body": "အန်ကာရာမြို့ (2018-06-01)"
+        }
+      ]
+    },
+    "UZ": {
+      "name": "ဥဇဘက်ကစ္စတန်နိုင်ငံ",
+      "capital": "တာ့ရှ်ကန့်မြို့",
+      "emb_name": "ဥဇဘက်ကစ္စတန်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+      "emb_native": "Oʻzbekiston Respublikasi Markaziy saylov komissiyasi",
+      "chamber_name": "Qonunchilik palatasi (Legislative Chamber)",
+      "legal_citation": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ဥဇဘက်ကစ္စတန်နိုင်ငံ) (2023 ပြင်ဆင်ထား)",
+      "legal_summary": "ဥဇဘက်ကစ္စတန်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင် သည် တာ့ရှ်ကန့်မြို့ တွင် အခြေစိုက်သော လွတ်လပ်သော ကော်မရှင် ဖြစ်သည်။ ဥပဒေအခြေခံ: ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ဥဇဘက်ကစ္စတန်နိုင်ငံ) (2023 ပြင်ဆင်ထား)။",
+      "elections_conducted": "Qonunchilik palatasi (Legislative Chamber) (Bicameral, Parallel / Mixed Dual-Ballot) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ဥဇဘက်ကစ္စတန်နိုင်ငံ) (2023 ပြင်ဆင်ထား) · တာ့ရှ်ကန့်မြို့",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို ဥဇဘက်ကစ္စတန်နိုင်ငံ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "150 · Central Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "၀၁ · ဖွဲ့စည်းပုံအခြေခံ",
+          "detail": "ဥဇဘက်ကစ္စတန်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင် (တာ့ရှ်ကန့်မြို့)"
+        },
+        {
+          "year": "Charter",
+          "title": "အဓိက ဥပဒေစာတမ်း",
+          "detail": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ဥဇဘက်ကစ္စတန်နိုင်ငံ) (2023 ပြင်ဆင်ထား)"
+        },
+        {
+          "year": "2024",
+          "title": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "detail": "2024-10-27"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2024-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "18",
+          "body": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Qonunchilik palatasi (Legislative Chamber) (Bicameral, Parallel / Mixed Dual-Ballot) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Bicameral",
+          "body": "14 (12 Regions, Karakalpakstan Autonomous Republic & Tashkent City)"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "ဥဇဘက်ကစ္စတန်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+          "body": "တာ့ရှ်ကန့်မြို့ (2024-11-01)"
+        }
+      ]
+    },
+    "VN": {
+      "name": "ဗီယက်နမ်နိုင်ငံ",
+      "capital": "ဟနွိုင်းမြို့",
+      "emb_name": "ဗီယက်နမ်နိုင်ငံ — အစိုးရ / ဝန်ကြီးဌာန",
+      "emb_native": "Hội đồng Bầu cử Quốc gia",
+      "chamber_name": "Quoc-Hoi (National Assembly)",
+      "legal_citation": "2013 ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ဗီယက်နမ်နိုင်ငံ), ပုဒ်မ 117",
+      "legal_summary": "ဗီယက်နမ်နိုင်ငံ — အစိုးရ / ဝန်ကြီးဌာန သည် ဟနွိုင်းမြို့ တွင် အခြေစိုက်သော အစိုးရ / ဝန်ကြီးဌာန ဖြစ်သည်။ ဥပဒေအခြေခံ: 2013 ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ဗီယက်နမ်နိုင်ငံ), ပုဒ်မ 117။",
+      "elections_conducted": "Quoc-Hoi (National Assembly) (Unicameral, Two-Round Majority) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "2013 ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ဗီယက်နမ်နိုင်ငံ), ပုဒ်မ 117 · ဟနွိုင်းမြို့",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို ဗီယက်နမ်နိုင်ငံ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1946",
+          "title": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2013",
+          "title": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2025",
+          "title": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "detail": "2026-03-15"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "18",
+          "body": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "title": "Two-Round Majority",
+          "body": "Quoc-Hoi (National Assembly) (Unicameral, Two-Round Majority) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Unicameral",
+          "body": "34 (28 Provinces & 6 Centrally Governed Cities)"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "ဗီယက်နမ်နိုင်ငံ — အစိုးရ / ဝန်ကြီးဌာန",
+          "body": "ဟနွိုင်းမြို့ (2021-03-01)"
+        }
+      ]
+    },
+    "YE": {
+      "name": "ယီမင်နိုင်ငံ",
+      "capital": "Aden",
+      "emb_name": "ယီမင်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+      "emb_native": "اللجنة العليا للانتخابات والاستفتاء",
+      "chamber_name": "Majlis Annowab (House of Representatives)",
+      "legal_citation": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ယီမင်နိုင်ငံ) (1991, ပြင်ဆင်ထား 2001)",
+      "legal_summary": "ယီမင်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင် သည် Aden တွင် အခြေစိုက်သော လွတ်လပ်သော ကော်မရှင် ဖြစ်သည်။ ဥပဒေအခြေခံ: ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ယီမင်နိုင်ငံ) (1991, ပြင်ဆင်ထား 2001)။",
+      "elections_conducted": "Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။",
+      "voter_registry_model": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။",
+      "leadership_and_tenure": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ယီမင်နိုင်ငံ) (1991, ပြင်ဆင်ထား 2001) · Aden",
+      "dispute_adjudication": "ရွေးကောက်ပွဲအငြင်းပွားမှုများကို ယီမင်နိုင်ငံ ၏ တရားရုံးများက စစ်ဆေးဆုံးဖြတ်သည်။",
+      "chamber_sub": "301 · West Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "၀၁ · ဖွဲ့စည်းပုံအခြေခံ",
+          "detail": "ယီမင်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင် (Aden)"
+        },
+        {
+          "year": "Charter",
+          "title": "အဓိက ဥပဒေစာတမ်း",
+          "detail": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ (ယီမင်နိုင်ငံ) (1991, ပြင်ဆင်ထား 2001)"
+        },
+        {
+          "year": "2003",
+          "title": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "detail": "2003-04-27"
+        },
+        {
+          "year": "2026",
+          "title": "၀၃ · သမိုင်းမှတ်တိုင်များ",
+          "detail": "IPU Parline / Wikidata (2019-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "မဲစာရင်းစနစ်",
+          "title": "18",
+          "body": "နိုင်ငံတော်ဥပဒေအရ 18 ပြည့်ပြီးသူများ၏ တရားဝင်မဲစာရင်း။"
+        },
+        {
+          "kicker": "ကျင်းပသည့် ရွေးကောက်ပွဲများ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) ရွေးကောက်ပွဲများကို စီမံဆောင်ရွက်သည်။"
+        },
+        {
+          "kicker": "အုပ်ချုပ်ရေးနယ်မြေ",
+          "title": "Bicameral",
+          "body": "22 (21 Governorates & Amanat Al Asimah / Sana'a Municipality)"
+        },
+        {
+          "kicker": "တရားဝင် အာဏာပိုင်",
+          "title": "ယီမင်နိုင်ငံ — လွတ်လပ်သော ကော်မရှင်",
+          "body": "Aden (2019-03-01)"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,2860 @@
+{
+  "locale": "ab",
+  "ui": {
+    "nav_atlas": "Атлас",
+    "nav_knowledge": "Аҵареи атести",
+    "nav_search": "Аԥшаара",
+    "nav_countries": "Атәылақәа",
+    "hero_kicker": "ELECTIQ // SOVEREIGN 48",
+    "hero_sub": "Азиа 48 тәыла. Еицырзеиԥшу атлас.",
+    "hero_enter": "Ацәыргақәҵахь инеитәуп",
+    "hero_vector": "2D ахсаала",
+    "globe_label": "3D аглобус",
+    "globe_pause": "Аангылара",
+    "globe_rotate": "Аиаара",
+    "legend_all": "Зегьы",
+    "scroll_explore": "Алада",
+    "replay_intro": "Иҭагалатәуп",
+    "view_civic": "Апарламент →",
+    "native_toggle_label": "Аофициалтә нбан",
+    "locale_toggle_label": "Абызшәа",
+    "act02_eyebrow": "АХӘҬА 02 · АЗИНТӘ ДОКУМЕНТИ АКОМИССИЕИ",
+    "act03_eyebrow": "АХӘҬА 03 · АҬЫԤИ АПАРЛАМЕНТИ",
+    "act04_eyebrow": "АХӘҬА 04 · АБЖЬЫҬАРА АЗИН",
+    "act04_title": "Абжьыҭаҩцәа рсиа аҟынтә амандатахь",
+    "act04_title_consult": "Абжьыҭаҩцәа рсиа аҟынтә амандатахь",
+    "tab_charter": "01 · Аконституциатә шьаҭа",
+    "tab_powers": "02 · Азинқәеи асиеи",
+    "tab_timeline": "03 · Аҭоурыхтә ҟазшьақәа",
+    "field_legal_citation": "Азинтә документ хада",
+    "field_elections_conducted": "Алхрақәа",
+    "field_voter_registry": "Арегистрациа амодель",
+    "field_leadership": "Анапхгареи аҟаҵареи",
+    "field_dispute": "Аимак аӡбара",
+    "field_admin_territory": "Административтә шара",
+    "field_simple_majority": "Еиҳара мариа (50%+1)",
+    "field_two_thirds": "Ҩ-хәҭак х-хәҭак рҟынтә",
+    "field_full_chamber": "Апалата зегьы",
+    "source_reference": "Ахыҵхырҭа",
+    "official_portal_btn": "Аофициалтә портал",
+    "world_heritage": "Акультуратә ҭынха",
+    "official_authority": "Аофициалтә усбарҭа",
+    "archival_plates_title": "Архивтә фотоқәа",
+    "archival_plates_sub": "Архивтә фотоқәа",
+    "close_lightbox": "Аркра",
+    "role_civic_seat": "Аофициалтә усбарҭа",
+    "role_judicial_or_chamber": "Аладатәи апалата",
+    "role_cultural_monument": "Акультуратә ҭынха",
+    "lower_chamber": "Аладатәи апалата",
+    "upper_chamber": "Аҩадатәи апалата",
+    "est": "ИҬАГ.",
+    "age_label": "Age",
+    "open_btn": "Open",
+    "enter_btn": "Enter",
+    "non_electoral_badge": "Абжьагаратә / Аҭыԥантәи",
+    "non_electoral_note": "Абжьагаратә / Аҭыԥантәи",
+    "models": {
+      "Independent Commission": "Ихьыԥшым акомиссиа",
+      "Governmental / Ministry": "Аиҳабыра / Аминистрра",
+      "Mixed Supervisory": "Еилаҵоу ахылаԥшра",
+      "Consultative / Municipal Framework": "Абжьагаратә / Аҭыԥантәи"
+    },
+    "models_short": {
+      "Independent Commission": "Ихьыԥшым акомиссиа",
+      "Governmental / Ministry": "Аиҳабыра",
+      "Mixed Supervisory": "Еилаҵоу ахылаԥшра",
+      "Consultative / Municipal Framework": "Абжьагаратә"
+    },
+    "across_5_subregions": "Атәылақәа (48)",
+    "continue_atlas": "Атлас →",
+    "all_48_states": "Зегьы 48 Атәылақәа",
+    "footer_tagline": "Атлас",
+    "footer_about": "Азиа 48 тәыла. Еицырзеиԥшу атлас.",
+    "footer_verify": "Аофициалтә усбарҭа",
+    "footer_nav_atlas": "Atlas Entrance (48 Nations)",
+    "footer_nav_knowledge": "Аҵареи атести (48)",
+    "gallery_eyebrow": "Plate III · Civic Architecture & Heritage",
+    "gallery_title": "Атәылақәа (48)",
+    "gallery_sub": "Swipe or scrub across every sovereign Asian state's verified parliament or heritage landmark.",
+    "gallery_cluster_cta": "Explore 48-Flag Cluster",
+    "map_eyebrow": "Explore the Map",
+    "map_title": "2D ахсаала (48)",
+    "map_sub": "Hover or tap any country (or small-state pin below) to see who runs elections and open its visual story.",
+    "map_small_states": "Small States:",
+    "dir_eyebrow": "Complete Collection",
+    "dir_title": "Зегьы 48 Атәылақәа",
+    "dir_all_models": "All Models",
+    "dir_search_ph": "Search country, EMB, capital...",
+    "dir_empty": "No sovereign Asian state matches your current filters.",
+    "dir_reset": "Reset filters",
+    "heritage_prefix": "Акультуратә ҭынха",
+    "ribbon_aria": "Dual continuous strips of all 48 Asian flags and cultural heritage monuments",
+    "search_ph": "Аԥшаара (48)…",
+    "search_empty": "No country matches",
+    "search_quiz_cta": "48-Flag Cluster & Quiz",
+    "knowledge_kicker": "Аҵареи атести · 48",
+    "knowledge_title": "Аҵареи атести",
+    "knowledge_sub": "Азиа 48 тәыла. Еицырзеиԥшу атлас.",
+    "tab_cluster": "48 Countries",
+    "tab_quiz": "Quick Quiz",
+    "tab_handbook": "Ask & Search",
+    "sr_South Asia": "Атәылақәа I",
+    "sr_East Asia": "Атәылақәа II",
+    "sr_Southeast Asia": "Атәылақәа III",
+    "sr_Central Asia": "Атәылақәа IV",
+    "sr_West Asia": "Атәылақәа V",
+    "verified_label": "2026-12",
+    "sources_heading": "Ахыҵхырҭа"
+  },
+  "countries": {
+    "AE": {
+      "name": "Еиду Арабтә Емиратқәа",
+      "capital": "Abu Dhabi",
+      "emb_name": "Еиду Арабтә Емиратқәа — Абжьагаратә / Аҭыԥантәи",
+      "emb_native": "اللجنة الوطنية للانتخابات",
+      "chamber_name": "Majlis Watani Itihadi (Federal National Council)",
+      "legal_citation": "Аконституциа (Еиду Арабтә Емиратқәа), Ахәҭақәа 68–92",
+      "legal_summary": "Еиду Арабтә Емиратқәа — Абжьагаратә / Аҭыԥантәи — Abu Dhabi аҟны иҟоу Абжьагаратә / Аҭыԥантәи ауп. Азинтә шьаҭа: Аконституциа (Еиду Арабтә Емиратқәа), Ахәҭақәа 68–92.",
+      "elections_conducted": "Majlis Watani Itihadi (Federal National Council) (Unicameral, Single Non-Transferable Vote (SNTV)) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны 25 шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "Аконституциа (Еиду Арабтә Емиратқәа), Ахәҭақәа 68–92 · Abu Dhabi",
+      "dispute_adjudication": "Алхратә еимакқәа Еиду Арабтә Емиратқәа аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "Абжьагаратә / Аҭыԥантәи",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Аконституциатә шьаҭа",
+          "detail": "Еиду Арабтә Емиратқәа — Абжьагаратә / Аҭыԥантәи (Abu Dhabi)"
+        },
+        {
+          "year": "Charter",
+          "title": "Азинтә документ хада",
+          "detail": "Аконституциа (Еиду Арабтә Емиратқәа), Ахәҭақәа 68–92"
+        },
+        {
+          "year": "2023",
+          "title": "Алхрақәа",
+          "detail": "2023-10-07"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2019-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "Абжьагаратә / Аҭыԥантәи",
+          "body": "Амилаҭтә закәан инақәыршәаны 25 шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Анапхгареи аҟаҵареи",
+          "title": "Аконституциа (Еиду Арабтә Емиратқәа), Ахәҭақәа 68–92",
+          "body": "Abu Dhabi"
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Unicameral",
+          "body": "7 Emirates"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Еиду Арабтә Емиратқәа — Абжьагаратә / Аҭыԥантәи",
+          "body": "Abu Dhabi (2019-11-01)"
+        }
+      ]
+    },
+    "AF": {
+      "name": "Афӷанисҭан",
+      "capital": "Kabul",
+      "emb_name": "Афӷанисҭан — Абжьагаратә / Аҭыԥантәи",
+      "emb_native": "د افغانستان د ټاکنو خپلواک کمیسیون",
+      "chamber_name": "Wolesi Jirga (House of the People)",
+      "legal_citation": "2004 Аконституциа (иаангылоу (2021))",
+      "legal_summary": "Афӷанисҭан — Абжьагаратә / Аҭыԥантәи — Kabul аҟны иҟоу Абжьагаратә / Аҭыԥантәи ауп. Азинтә шьаҭа: 2004 Аконституциа (иаангылоу (2021)).",
+      "elections_conducted": "Wolesi Jirga (House of the People) (Bicameral, Not applicable) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны N/A шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "2004 Аконституциа (иаангылоу (2021)) · Kabul",
+      "dispute_adjudication": "Алхратә еимакқәа Афӷанисҭан аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "Абжьагаратә / Аҭыԥантәи",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · Аконституциатә шьаҭа",
+          "detail": "Афӷанисҭан — Абжьагаратә / Аҭыԥантәи (Kabul)"
+        },
+        {
+          "year": "Charter",
+          "title": "Азинтә документ хада",
+          "detail": "2004 Аконституциа (иаангылоу (2021))"
+        },
+        {
+          "year": "2018",
+          "title": "Алхрақәа",
+          "detail": "2018-10-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "Абжьагаратә / Аҭыԥантәи",
+          "body": "Амилаҭтә закәан инақәыршәаны N/A шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Анапхгареи аҟаҵареи",
+          "title": "2004 Аконституциа (иаангылоу (2021))",
+          "body": "Kabul"
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Bicameral",
+          "body": "34 Provinces"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Афӷанисҭан — Абжьагаратә / Аҭыԥантәи",
+          "body": "Kabul (2018-10-01)"
+        }
+      ]
+    },
+    "AM": {
+      "name": "Ермантәыла",
+      "capital": "Ереван",
+      "emb_name": "Ермантәыла — Ихьыԥшым акомиссиа",
+      "emb_native": "Հայաստանի Հանրապետության կենտրոնական ընտրական հանձնաժողով",
+      "chamber_name": "Azgayin Zhoghov (National Assembly)",
+      "legal_citation": "Аконституциа (Ермантәыла) (2015), Ахәҭа 194",
+      "legal_summary": "Ермантәыла — Ихьыԥшым акомиссиа — Ереван аҟны иҟоу Ихьыԥшым акомиссиа ауп. Азинтә шьаҭа: Аконституциа (Ермантәыла) (2015), Ахәҭа 194.",
+      "elections_conducted": "Azgayin Zhoghov (National Assembly) (Unicameral, List Proportional Representation) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "Аконституциа (Ермантәыла) (2015), Ахәҭа 194 · Ереван",
+      "dispute_adjudication": "Алхратә еимакқәа Ермантәыла аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "105 · West Asia",
+      "timeline": [
+        {
+          "year": "1995",
+          "title": "01 · Аконституциатә шьаҭа",
+          "detail": "Ермантәыла — Ихьыԥшым акомиссиа (Ереван)"
+        },
+        {
+          "year": "Charter",
+          "title": "Азинтә документ хада",
+          "detail": "Аконституциа (Ермантәыла) (2015), Ахәҭа 194"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "18",
+          "body": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Алхрақәа",
+          "title": "List Proportional Representation",
+          "body": "Azgayin Zhoghov (National Assembly) (Unicameral, List Proportional Representation) алхрақәа мҩаԥнагоит."
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Unicameral",
+          "body": "11 (10 Marzer & Yerevan Capital)"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Ермантәыла — Ихьыԥшым акомиссиа",
+          "body": "Ереван (2026-06-07)"
+        }
+      ]
+    },
+    "AZ": {
+      "name": "Азербаиџьан",
+      "capital": "Бақәа",
+      "emb_name": "Азербаиџьан — Ихьыԥшым акомиссиа",
+      "emb_native": "Azərbaycan Respublikasının Mərkəzi Seçki Komissiyası",
+      "chamber_name": "Milli Majlis (National Assembly)",
+      "legal_citation": "Аконституциа (Азербаиџьан)",
+      "legal_summary": "Азербаиџьан — Ихьыԥшым акомиссиа — Бақәа аҟны иҟоу Ихьыԥшым акомиссиа ауп. Азинтә шьаҭа: Аконституциа (Азербаиџьан).",
+      "elections_conducted": "Milli Majlis (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "Аконституциа (Азербаиџьан) · Бақәа",
+      "dispute_adjudication": "Алхратә еимакқәа Азербаиџьан аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "125 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · Аконституциатә шьаҭа",
+          "detail": "Азербаиџьан — Ихьыԥшым акомиссиа (Бақәа)"
+        },
+        {
+          "year": "Charter",
+          "title": "Азинтә документ хада",
+          "detail": "Аконституциа (Азербаиџьан)"
+        },
+        {
+          "year": "2024",
+          "title": "Алхрақәа",
+          "detail": "2024-09-01"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "18",
+          "body": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Алхрақәа",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Milli Majlis (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) алхрақәа мҩаԥнагоит."
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Unicameral",
+          "body": "66 Districts, 12 Cities & 1 Autonomous Republic (Nakhchivan)"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Азербаиџьан — Ихьыԥшым акомиссиа",
+          "body": "Бақәа (2005-01-01)"
+        }
+      ]
+    },
+    "BD": {
+      "name": "Бангладеш",
+      "capital": "Dhaka",
+      "emb_name": "Бангладеш — Ихьыԥшым акомиссиа",
+      "emb_native": "বাংলাদেশ নির্বাচন কমিশন",
+      "chamber_name": "Jatiya Sangsad (Parliament)",
+      "legal_citation": "Аконституциа (Бангладеш), Ахәҭақәа 118–126",
+      "legal_summary": "Бангладеш — Ихьыԥшым акомиссиа — Dhaka аҟны иҟоу Ихьыԥшым акомиссиа ауп. Азинтә шьаҭа: Аконституциа (Бангладеш), Ахәҭақәа 118–126.",
+      "elections_conducted": "Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP)) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "Аконституциа (Бангладеш), Ахәҭақәа 118–126 · Dhaka",
+      "dispute_adjudication": "Алхратә еимакқәа Бангладеш аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "350 · South Asia",
+      "timeline": [
+        {
+          "year": "1972",
+          "title": "01 · Аконституциатә шьаҭа",
+          "detail": "Бангладеш — Ихьыԥшым акомиссиа (Dhaka)"
+        },
+        {
+          "year": "Charter",
+          "title": "Азинтә документ хада",
+          "detail": "Аконституциа (Бангладеш), Ахәҭақәа 118–126"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "18",
+          "body": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Алхрақәа",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP)) алхрақәа мҩаԥнагоит."
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Unicameral",
+          "body": "8 Divisions (64 Districts)"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Бангладеш — Ихьыԥшым акомиссиа",
+          "body": "Dhaka (2026-02-12)"
+        }
+      ]
+    },
+    "BH": {
+      "name": "Баҳреин",
+      "capital": "Manama",
+      "emb_name": "Баҳреин — Аиҳабыра / Аминистрра",
+      "emb_native": "اللجنة العليا للإشراف على سلامة الانتخاب",
+      "chamber_name": "Majlis Al-Nuwab (Council of Representatives)",
+      "legal_citation": "2002 Аконституциа (Баҳреин)",
+      "legal_summary": "Баҳреин — Аиҳабыра / Аминистрра — Manama аҟны иҟоу Аиҳабыра / Аминистрра ауп. Азинтә шьаҭа: 2002 Аконституциа (Баҳреин).",
+      "elections_conducted": "Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны 20 шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "2002 Аконституциа (Баҳреин) · Manama",
+      "dispute_adjudication": "Алхратә еимакқәа Баҳреин аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "40 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · Аконституциатә шьаҭа",
+          "detail": "Баҳреин — Аиҳабыра / Аминистрра (Manama)"
+        },
+        {
+          "year": "Charter",
+          "title": "Азинтә документ хада",
+          "detail": "2002 Аконституциа (Баҳреин)"
+        },
+        {
+          "year": "2022",
+          "title": "Алхрақәа",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2022-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "20",
+          "body": "Амилаҭтә закәан инақәыршәаны 20 шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Алхрақәа",
+          "title": "Two-Round Majority",
+          "body": "Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority) алхрақәа мҩаԥнагоит."
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Bicameral",
+          "body": "4 Governorates"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Баҳреин — Аиҳабыра / Аминистрра",
+          "body": "Manama (2022-11-01)"
+        }
+      ]
+    },
+    "BN": {
+      "name": "Брунеи",
+      "capital": "Bandar Seri Begawan",
+      "emb_name": "Брунеи — Абжьагаратә / Аҭыԥантәи",
+      "emb_native": "Majlis Mesyuarat Negeri",
+      "chamber_name": "Majlis Mesyuarat Negara (Legislative Council)",
+      "legal_citation": "1959 Аконституциа (иаангылоу (1962))",
+      "legal_summary": "Брунеи — Абжьагаратә / Аҭыԥантәи — Bandar Seri Begawan аҟны иҟоу Абжьагаратә / Аҭыԥантәи ауп. Азинтә шьаҭа: 1959 Аконституциа (иаангылоу (1962)).",
+      "elections_conducted": "Majlis Mesyuarat Negara (Legislative Council) (Unicameral, Consultative (Appointed Council)) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны N/A шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "1959 Аконституциа (иаангылоу (1962)) · Bandar Seri Begawan",
+      "dispute_adjudication": "Алхратә еимакқәа Брунеи аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "Абжьагаратә / Аҭыԥантәи",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Азинтә документ хада",
+          "detail": "1959 Аконституциа (иаангылоу (1962))"
+        },
+        {
+          "year": "2023",
+          "title": "Алхрақәа",
+          "detail": "2023-01-20"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2023-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "Абжьагаратә / Аҭыԥантәи",
+          "body": "Амилаҭтә закәан инақәыршәаны N/A шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Анапхгареи аҟаҵареи",
+          "title": "1959 Аконституциа (иаангылоу (1962))",
+          "body": "Bandar Seri Begawan"
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Unicameral",
+          "body": "4 Districts (Daerah)"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Брунеи — Абжьагаратә / Аҭыԥантәи",
+          "body": "Bandar Seri Begawan (2023-05-01)"
+        }
+      ]
+    },
+    "BT": {
+      "name": "Бутан",
+      "capital": "Thimphu",
+      "emb_name": "Бутан — Ихьыԥшым акомиссиа",
+      "emb_native": "རྒྱལ་ཡོངས་འོས་བསྡུའི་ལྷན་ཚོགས།",
+      "chamber_name": "Tshogdu (National Assembly)",
+      "legal_citation": "Аконституциа (Аҳра Бутан), Ахәҭа 24",
+      "legal_summary": "Бутан — Ихьыԥшым акомиссиа — Thimphu аҟны иҟоу Ихьыԥшым акомиссиа ауп. Азинтә шьаҭа: Аконституциа (Аҳра Бутан), Ахәҭа 24.",
+      "elections_conducted": "Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP)) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "Аконституциа (Аҳра Бутан), Ахәҭа 24 · Thimphu",
+      "dispute_adjudication": "Алхратә еимакқәа Бутан аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "47 · South Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Аконституциатә шьаҭа",
+          "detail": "Бутан — Ихьыԥшым акомиссиа (Thimphu)"
+        },
+        {
+          "year": "Charter",
+          "title": "Азинтә документ хада",
+          "detail": "Аконституциа (Аҳра Бутан), Ахәҭа 24"
+        },
+        {
+          "year": "2024",
+          "title": "Алхрақәа",
+          "detail": "2024-01-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "18",
+          "body": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Алхрақәа",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP)) алхрақәа мҩаԥнагоит."
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Bicameral",
+          "body": "20 Dzongkhags (Districts)"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Бутан — Ихьыԥшым акомиссиа",
+          "body": "Thimphu (2018-10-01)"
+        }
+      ]
+    },
+    "CN": {
+      "name": "Китаи",
+      "capital": "Беиӡин",
+      "emb_name": "Китаи — Аиҳабыра / Аминистрра",
+      "emb_native": "全国人民代表大会常务委员会",
+      "chamber_name": "Quanguo Renmin Daibiao Dahui (National People's Congress)",
+      "legal_citation": "Аконституциа (Жәлартә республика Китаи) (1982)",
+      "legal_summary": "Китаи — Аиҳабыра / Аминистрра — Беиӡин аҟны иҟоу Аиҳабыра / Аминистрра ауп. Азинтә шьаҭа: Аконституциа (Жәлартә республика Китаи) (1982).",
+      "elections_conducted": "Quanguo Renmin Daibiao Dahui (National People's Congress) (Unicameral, Indirect Tiered Congress) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "Аконституциа (Жәлартә республика Китаи) (1982) · Беиӡин",
+      "dispute_adjudication": "Алхратә еимакқәа Китаи аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "2,977 · East Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · Аконституциатә шьаҭа",
+          "detail": "Китаи — Аиҳабыра / Аминистрра (Беиӡин)"
+        },
+        {
+          "year": "Charter",
+          "title": "Азинтә документ хада",
+          "detail": "Аконституциа (Жәлартә республика Китаи) (1982)"
+        },
+        {
+          "year": "2023",
+          "title": "Алхрақәа",
+          "detail": "2023-03-05"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "18",
+          "body": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Алхрақәа",
+          "title": "Indirect Tiered Congress",
+          "body": "Quanguo Renmin Daibiao Dahui (National People's Congress) (Unicameral, Indirect Tiered Congress) алхрақәа мҩаԥнагоит."
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Unicameral",
+          "body": "34 (23 Provinces, 5 Autonomous Regions, 4 Municipalities & 2 SARs)"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Китаи — Аиҳабыра / Аминистрра",
+          "body": "Беиӡин (2020-01-01)"
+        }
+      ]
+    },
+    "CY": {
+      "name": "Кипр",
+      "capital": "Nicosia",
+      "emb_name": "Кипр — Аиҳабыра / Аминистрра",
+      "emb_native": "Κεντρική Υπηρεσία Εκλογών",
+      "chamber_name": "Vouli Antiprosopon (House of Representatives)",
+      "legal_citation": "Аконституциа (Ареспублика Кипр) (1960), Ахәҭа 62",
+      "legal_summary": "Кипр — Аиҳабыра / Аминистрра — Nicosia аҟны иҟоу Аиҳабыра / Аминистрра ауп. Азинтә шьаҭа: Аконституциа (Ареспублика Кипр) (1960), Ахәҭа 62.",
+      "elections_conducted": "Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "Аконституциа (Ареспублика Кипр) (1960), Ахәҭа 62 · Nicosia",
+      "dispute_adjudication": "Алхратә еимакқәа Кипр аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "56 · West Asia",
+      "timeline": [
+        {
+          "year": "1960",
+          "title": "01 · Аконституциатә шьаҭа",
+          "detail": "Кипр — Аиҳабыра / Аминистрра (Nicosia)"
+        },
+        {
+          "year": "Charter",
+          "title": "Азинтә документ хада",
+          "detail": "Аконституциа (Ареспублика Кипр) (1960), Ахәҭа 62"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "18",
+          "body": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Алхрақәа",
+          "title": "List Proportional Representation",
+          "body": "Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation) алхрақәа мҩаԥнагоит."
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Кипр — Аиҳабыра / Аминистрра",
+          "body": "Nicosia (2021-06-01)"
+        }
+      ]
+    },
+    "GE": {
+      "name": "Қырҭтәыла",
+      "capital": "Қарҭ",
+      "emb_name": "Қырҭтәыла — Ихьыԥшым акомиссиа",
+      "emb_native": "საქართველოს ცენტრალური საარჩევნო კომისია",
+      "chamber_name": "Sakartvelos Parlamenti (Parliament)",
+      "legal_citation": "Аконституциа (Қырҭтәыла)",
+      "legal_summary": "Қырҭтәыла — Ихьыԥшым акомиссиа — Қарҭ аҟны иҟоу Ихьыԥшым акомиссиа ауп. Азинтә шьаҭа: Аконституциа (Қырҭтәыла).",
+      "elections_conducted": "Sakartvelos Parlamenti (Parliament) (Unicameral, List Proportional Representation) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "Аконституциа (Қырҭтәыла) · Қарҭ",
+      "dispute_adjudication": "Алхратә еимакқәа Қырҭтәыла аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "150 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · Аконституциатә шьаҭа",
+          "detail": "Қырҭтәыла — Ихьыԥшым акомиссиа (Қарҭ)"
+        },
+        {
+          "year": "Charter",
+          "title": "Азинтә документ хада",
+          "detail": "Аконституциа (Қырҭтәыла)"
+        },
+        {
+          "year": "2024",
+          "title": "Алхрақәа",
+          "detail": "2024-10-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "18",
+          "body": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Алхрақәа",
+          "title": "List Proportional Representation",
+          "body": "Sakartvelos Parlamenti (Parliament) (Unicameral, List Proportional Representation) алхрақәа мҩаԥнагоит."
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Unicameral",
+          "body": "12 (9 Regions, 2 Autonomous Republics & Tbilisi Capital)"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Қырҭтәыла — Ихьыԥшым акомиссиа",
+          "body": "Қарҭ (2005-01-01)"
+        }
+      ]
+    },
+    "ID": {
+      "name": "Индонезиа",
+      "capital": "Jakarta",
+      "emb_name": "Индонезиа — Ихьыԥшым акомиссиа",
+      "emb_native": "Komisi Pemilihan Umum Republik Indonesia",
+      "chamber_name": "Dewan Perwakilan Rakyat (House of Representatives)",
+      "legal_citation": "1945 Аконституциа (Ахәҭа 22E)",
+      "legal_summary": "Индонезиа — Ихьыԥшым акомиссиа — Jakarta аҟны иҟоу Ихьыԥшым акомиссиа ауп. Азинтә шьаҭа: 1945 Аконституциа (Ахәҭа 22E).",
+      "elections_conducted": "Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны 17 шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "1945 Аконституциа (Ахәҭа 22E) · Jakarta",
+      "dispute_adjudication": "Алхратә еимакқәа Индонезиа аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "580 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · Аконституциатә шьаҭа",
+          "detail": "Индонезиа — Ихьыԥшым акомиссиа (Jakarta)"
+        },
+        {
+          "year": "Charter",
+          "title": "Азинтә документ хада",
+          "detail": "1945 Аконституциа (Ахәҭа 22E)"
+        },
+        {
+          "year": "2024",
+          "title": "Алхрақәа",
+          "detail": "2024-02-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "17",
+          "body": "Амилаҭтә закәан инақәыршәаны 17 шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Алхрақәа",
+          "title": "List Proportional Representation",
+          "body": "Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation) алхрақәа мҩаԥнагоит."
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Unicameral",
+          "body": "38 Provinces (including Special Regions)"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Индонезиа — Ихьыԥшым акомиссиа",
+          "body": "Jakarta (2024-02-01)"
+        }
+      ]
+    },
+    "IL": {
+      "name": "Ауриатәыла",
+      "capital": "Jerusalem",
+      "emb_name": "Ауриатәыла — Еилаҵоу ахылаԥшра",
+      "emb_native": "ועדת הבחירות המרכזית",
+      "chamber_name": "Knesset (Parliament)",
+      "legal_citation": "Азакәан хада: Кнессет (1958)",
+      "legal_summary": "Ауриатәыла — Еилаҵоу ахылаԥшра — Jerusalem аҟны иҟоу Еилаҵоу ахылаԥшра ауп. Азинтә шьаҭа: Азакәан хада: Кнессет (1958).",
+      "elections_conducted": "Knesset (Parliament) (Unicameral, List Proportional Representation) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "Азакәан хада: Кнессет (1958) · Jerusalem",
+      "dispute_adjudication": "Алхратә еимакқәа Ауриатәыла аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "120 · West Asia",
+      "timeline": [
+        {
+          "year": "1949",
+          "title": "01 · Аконституциатә шьаҭа",
+          "detail": "Ауриатәыла — Еилаҵоу ахылаԥшра (Jerusalem)"
+        },
+        {
+          "year": "Charter",
+          "title": "Азинтә документ хада",
+          "detail": "Азакәан хада: Кнессет (1958)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "18",
+          "body": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Алхрақәа",
+          "title": "List Proportional Representation",
+          "body": "Knesset (Parliament) (Unicameral, List Proportional Representation) алхрақәа мҩаԥнагоит."
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Ауриатәыла — Еилаҵоу ахылаԥшра",
+          "body": "Jerusalem (2005-01-01)"
+        }
+      ]
+    },
+    "IN": {
+      "name": "Индиа",
+      "capital": "New Delhi",
+      "emb_name": "Индиа — Ихьыԥшым акомиссиа",
+      "emb_native": "भारत निर्वाचन आयोग",
+      "chamber_name": "Lok Sabha (House of the People)",
+      "legal_citation": "Аконституциа (Индиа), Ахәҭа 324",
+      "legal_summary": "Индиа — Ихьыԥшым акомиссиа — New Delhi аҟны иҟоу Ихьыԥшым акомиссиа ауп. Азинтә шьаҭа: Аконституциа (Индиа), Ахәҭа 324.",
+      "elections_conducted": "Lok Sabha (House of the People) (Bicameral, First-Past-the-Post (FPTP)) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "Аконституциа (Индиа), Ахәҭа 324 · New Delhi",
+      "dispute_adjudication": "Алхратә еимакқәа Индиа аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "543 · South Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · Аконституциатә шьаҭа",
+          "detail": "Аконституциа (Индиа), Ахәҭа 324 · 1950"
+        },
+        {
+          "year": "1951",
+          "title": "Азинтә документ хада",
+          "detail": "Индиа — Ихьыԥшым акомиссиа · 1951"
+        },
+        {
+          "year": "2013",
+          "title": "EVM + VVPAT",
+          "detail": "EVM + VVPAT · 2013"
+        },
+        {
+          "year": "2023",
+          "title": "Анапхгареи аҟаҵареи",
+          "detail": "Индиа — Ихьыԥшым акомиссиа · 2023"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "18",
+          "body": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Алхрақәа",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Lok Sabha (House of the People) (Bicameral, First-Past-the-Post (FPTP)) алхрақәа мҩаԥнагоит."
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Bicameral",
+          "body": "36 (28 States & 8 Union Territories)"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Индиа — Ихьыԥшым акомиссиа",
+          "body": "New Delhi (2022-08-01)"
+        }
+      ]
+    },
+    "IQ": {
+      "name": "Ирак",
+      "capital": "Baghdad",
+      "emb_name": "Ирак — Ихьыԥшым акомиссиа",
+      "emb_native": "المفوضية العليا المستقلة للانتخابات",
+      "chamber_name": "Council of Representatives of Iraq",
+      "legal_citation": "2005 Аконституциа (Ирак), Ахәҭа 102",
+      "legal_summary": "Ирак — Ихьыԥшым акомиссиа — Baghdad аҟны иҟоу Ихьыԥшым акомиссиа ауп. Азинтә шьаҭа: 2005 Аконституциа (Ирак), Ахәҭа 102.",
+      "elections_conducted": "Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "2005 Аконституциа (Ирак), Ахәҭа 102 · Baghdad",
+      "dispute_adjudication": "Алхратә еимакқәа Ирак аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "329 · West Asia",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · Аконституциатә шьаҭа",
+          "detail": "Ирак — Ихьыԥшым акомиссиа (Baghdad)"
+        },
+        {
+          "year": "Charter",
+          "title": "Азинтә документ хада",
+          "detail": "2005 Аконституциа (Ирак), Ахәҭа 102"
+        },
+        {
+          "year": "2025",
+          "title": "Алхрақәа",
+          "detail": "2025-11-11"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2022-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "18",
+          "body": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Алхрақәа",
+          "title": "Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)",
+          "body": "Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) алхрақәа мҩаԥнагоит."
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Unicameral",
+          "body": "19 Governorates (including 4 in Kurdistan Region)"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Ирак — Ихьыԥшым акомиссиа",
+          "body": "Baghdad (2022-01-01)"
+        }
+      ]
+    },
+    "IR": {
+      "name": "Џьамтәыла",
+      "capital": "Tehran",
+      "emb_name": "Џьамтәыла — Еилаҵоу ахылаԥшра",
+      "emb_native": "شورای نگهبان و ستاد انتخابات کشور",
+      "chamber_name": "Majles Shoraye Eslami (Islamic Parliament of Iran)",
+      "legal_citation": "Аконституциа (Исламтә республика Џьамтәыла), Ахәҭа 99",
+      "legal_summary": "Џьамтәыла — Еилаҵоу ахылаԥшра — Tehran аҟны иҟоу Еилаҵоу ахылаԥшра ауп. Азинтә шьаҭа: Аконституциа (Исламтә республика Џьамтәыла), Ахәҭа 99.",
+      "elections_conducted": "Majles Shoraye Eslami (Islamic Parliament of Iran) (Unicameral, Two-Round Majority) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "Аконституциа (Исламтә республика Џьамтәыла), Ахәҭа 99 · Tehran",
+      "dispute_adjudication": "Алхратә еимакқәа Џьамтәыла аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "290 · South Asia",
+      "timeline": [
+        {
+          "year": "1979",
+          "title": "01 · Аконституциатә шьаҭа",
+          "detail": "Џьамтәыла — Еилаҵоу ахылаԥшра (Tehran)"
+        },
+        {
+          "year": "Charter",
+          "title": "Азинтә документ хада",
+          "detail": "Аконституциа (Исламтә республика Џьамтәыла), Ахәҭа 99"
+        },
+        {
+          "year": "2024",
+          "title": "Алхрақәа",
+          "detail": "2024-05-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2022-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "18",
+          "body": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Алхрақәа",
+          "title": "Two-Round Majority",
+          "body": "Majles Shoraye Eslami (Islamic Parliament of Iran) (Unicameral, Two-Round Majority) алхрақәа мҩаԥнагоит."
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Unicameral",
+          "body": "31 Provinces"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Џьамтәыла — Еилаҵоу ахылаԥшра",
+          "body": "Tehran (2022-05-01)"
+        }
+      ]
+    },
+    "JO": {
+      "name": "Иорданиа",
+      "capital": "Amman",
+      "emb_name": "Иорданиа — Ихьыԥшым акомиссиа",
+      "emb_native": "الهيئة المستقلة للانتخاب",
+      "chamber_name": "Majlis Al-Nuwaab (House of Representatives)",
+      "legal_citation": "Аконституциа (Иорданиа) (2011 Ариашарақәа), Ахәҭа 67",
+      "legal_summary": "Иорданиа — Ихьыԥшым акомиссиа — Amman аҟны иҟоу Ихьыԥшым акомиссиа ауп. Азинтә шьаҭа: Аконституциа (Иорданиа) (2011 Ариашарақәа), Ахәҭа 67.",
+      "elections_conducted": "Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "Аконституциа (Иорданиа) (2011 Ариашарақәа), Ахәҭа 67 · Amman",
+      "dispute_adjudication": "Алхратә еимакқәа Иорданиа аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "138 · West Asia",
+      "timeline": [
+        {
+          "year": "2012",
+          "title": "01 · Аконституциатә шьаҭа",
+          "detail": "Иорданиа — Ихьыԥшым акомиссиа (Amman)"
+        },
+        {
+          "year": "Charter",
+          "title": "Азинтә документ хада",
+          "detail": "Аконституциа (Иорданиа) (2011 Ариашарақәа), Ахәҭа 67"
+        },
+        {
+          "year": "2024",
+          "title": "Алхрақәа",
+          "detail": "2024-09-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2024-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "18",
+          "body": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Алхрақәа",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) алхрақәа мҩаԥнагоит."
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Bicameral",
+          "body": "12 Governorates"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Иорданиа — Ихьыԥшым акомиссиа",
+          "body": "Amman (2024-10-01)"
+        }
+      ]
+    },
+    "JP": {
+      "name": "Иапониа",
+      "capital": "Токио",
+      "emb_name": "Иапониа — Аиҳабыра / Аминистрра",
+      "emb_native": "中央選挙管理会",
+      "chamber_name": "Shugiin (House of Representatives)",
+      "legal_citation": "Аконституциа (Иапониа) (1947), Ахәҭақәа 43–47",
+      "legal_summary": "Иапониа — Аиҳабыра / Аминистрра — Токио аҟны иҟоу Аиҳабыра / Аминистрра ауп. Азинтә шьаҭа: Аконституциа (Иапониа) (1947), Ахәҭақәа 43–47.",
+      "elections_conducted": "Shugiin (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "Аконституциа (Иапониа) (1947), Ахәҭақәа 43–47 · Токио",
+      "dispute_adjudication": "Алхратә еимакқәа Иапониа аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "465 · East Asia",
+      "timeline": [
+        {
+          "year": "1952",
+          "title": "01 · Аконституциатә шьаҭа",
+          "detail": "Иапониа — Аиҳабыра / Аминистрра (Токио)"
+        },
+        {
+          "year": "Charter",
+          "title": "Азинтә документ хада",
+          "detail": "Аконституциа (Иапониа) (1947), Ахәҭақәа 43–47"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "18",
+          "body": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Алхрақәа",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Shugiin (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) алхрақәа мҩаԥнагоит."
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Bicameral",
+          "body": "47 Prefectures"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Иапониа — Аиҳабыра / Аминистрра",
+          "body": "Токио (2022-07-01)"
+        }
+      ]
+    },
+    "KG": {
+      "name": "Кыргызсҭан",
+      "capital": "Bishkek",
+      "emb_name": "Кыргызсҭан — Ихьыԥшым акомиссиа",
+      "emb_native": "Кыргыз Республикасынын Борбордук шайлоо комиссиясы",
+      "chamber_name": "Jogorku Kenesh (Supreme Council)",
+      "legal_citation": "Аконституциа (Кыргызсҭан) (2021), Ахәҭақәа 2 & 107",
+      "legal_summary": "Кыргызсҭан — Ихьыԥшым акомиссиа — Bishkek аҟны иҟоу Ихьыԥшым акомиссиа ауп. Азинтә шьаҭа: Аконституциа (Кыргызсҭан) (2021), Ахәҭақәа 2 & 107.",
+      "elections_conducted": "Jogorku Kenesh (Supreme Council) (Unicameral, Single Non-Transferable Vote (SNTV)) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "Аконституциа (Кыргызсҭан) (2021), Ахәҭақәа 2 & 107 · Bishkek",
+      "dispute_adjudication": "Алхратә еимакқәа Кыргызсҭан аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "90 · Central Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · Аконституциатә шьаҭа",
+          "detail": "Кыргызсҭан — Ихьыԥшым акомиссиа (Bishkek)"
+        },
+        {
+          "year": "Charter",
+          "title": "Азинтә документ хада",
+          "detail": "Аконституциа (Кыргызсҭан) (2021), Ахәҭақәа 2 & 107"
+        },
+        {
+          "year": "2025",
+          "title": "Алхрақәа",
+          "detail": "2025-11-30"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2021-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "18",
+          "body": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Алхрақәа",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Jogorku Kenesh (Supreme Council) (Unicameral, Single Non-Transferable Vote (SNTV)) алхрақәа мҩаԥнагоит."
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Unicameral",
+          "body": "9 (7 Regions & 2 Cities: Bishkek, Osh)"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Кыргызсҭан — Ихьыԥшым акомиссиа",
+          "body": "Bishkek (2021-11-01)"
+        }
+      ]
+    },
+    "KH": {
+      "name": "Камбоџа",
+      "capital": "Phnom Penh",
+      "emb_name": "Камбоџа — Ихьыԥшым акомиссиа",
+      "emb_native": "គណៈកម្មាធិការជាតិរៀបចំការបោះឆ្នោត",
+      "chamber_name": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly)",
+      "legal_citation": "Аконституциа (Камбоџа) (Ахәҭа 150 Иҿыцу)",
+      "legal_summary": "Камбоџа — Ихьыԥшым акомиссиа — Phnom Penh аҟны иҟоу Ихьыԥшым акомиссиа ауп. Азинтә шьаҭа: Аконституциа (Камбоџа) (Ахәҭа 150 Иҿыцу).",
+      "elections_conducted": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "Аконституциа (Камбоџа) (Ахәҭа 150 Иҿыцу) · Phnom Penh",
+      "dispute_adjudication": "Алхратә еимакқәа Камбоџа аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "125 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1997",
+          "title": "01 · Аконституциатә шьаҭа",
+          "detail": "Камбоџа — Ихьыԥшым акомиссиа (Phnom Penh)"
+        },
+        {
+          "year": "Charter",
+          "title": "Азинтә документ хада",
+          "detail": "Аконституциа (Камбоџа) (Ахәҭа 150 Иҿыцу)"
+        },
+        {
+          "year": "2023",
+          "title": "Алхрақәа",
+          "detail": "2023-07-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2019-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "18",
+          "body": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Алхрақәа",
+          "title": "List Proportional Representation",
+          "body": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation) алхрақәа мҩаԥнагоит."
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Bicameral",
+          "body": "25 (24 Provinces & Phnom Penh Municipality)"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Камбоџа — Ихьыԥшым акомиссиа",
+          "body": "Phnom Penh (2019-12-01)"
+        }
+      ]
+    },
+    "KP": {
+      "name": "Аҩадатәи Кореиа",
+      "capital": "Pyongyang",
+      "emb_name": "Аҩадатәи Кореиа — Аиҳабыра / Аминистрра",
+      "emb_native": "조선민주주의인민공화국 중앙선거지도위원회",
+      "chamber_name": "Choe Go In Min Hoe Ui (Supreme People's Assembly)",
+      "legal_citation": "Асоциалисттә конституциа (Аҩадатәи Кореиа)",
+      "legal_summary": "Аҩадатәи Кореиа — Аиҳабыра / Аминистрра — Pyongyang аҟны иҟоу Аиҳабыра / Аминистрра ауп. Азинтә шьаҭа: Асоциалисттә конституциа (Аҩадатәи Кореиа).",
+      "elections_conducted": "Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided)) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны 17 шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "Асоциалисттә конституциа (Аҩадатәи Кореиа) · Pyongyang",
+      "dispute_adjudication": "Алхратә еимакқәа Аҩадатәи Кореиа аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "687 · East Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Азинтә документ хада",
+          "detail": "Асоциалисттә конституциа (Аҩадатәи Кореиа)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "17",
+          "body": "Амилаҭтә закәан инақәыршәаны 17 шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Алхрақәа",
+          "title": "Single-Candidate Constituency (State-Guided)",
+          "body": "Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided)) алхрақәа мҩаԥнагоит."
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Unicameral",
+          "body": "9 Provinces & 4 Special Cities"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Аҩадатәи Кореиа — Аиҳабыра / Аминистрра",
+          "body": "Pyongyang (2005-01-01)"
+        }
+      ]
+    },
+    "KR": {
+      "name": "Аладатәи Кореиа",
+      "capital": "Сеул",
+      "emb_name": "Аладатәи Кореиа — Ихьыԥшым акомиссиа",
+      "emb_native": "중앙선거관리위원회",
+      "chamber_name": "Kuk Hoe (National Assembly)",
+      "legal_citation": "Аконституциа Ареспублика Korea, Ахәҭақәа 114–116",
+      "legal_summary": "Аладатәи Кореиа — Ихьыԥшым акомиссиа — Сеул аҟны иҟоу Ихьыԥшым акомиссиа ауп. Азинтә шьаҭа: Аконституциа Ареспублика Korea, Ахәҭақәа 114–116.",
+      "elections_conducted": "Kuk Hoe (National Assembly) (Unicameral, Semi-Mixed-Member Proportional) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "Аконституциа Ареспублика Korea, Ахәҭақәа 114–116 · Сеул",
+      "dispute_adjudication": "Алхратә еимакқәа Аладатәи Кореиа аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "300 · East Asia",
+      "timeline": [
+        {
+          "year": "1963",
+          "title": "01 · Аконституциатә шьаҭа",
+          "detail": "Аладатәи Кореиа — Ихьыԥшым акомиссиа (Сеул)"
+        },
+        {
+          "year": "Charter",
+          "title": "Азинтә документ хада",
+          "detail": "Аконституциа Ареспублика Korea, Ахәҭақәа 114–116"
+        },
+        {
+          "year": "2024",
+          "title": "Алхрақәа",
+          "detail": "2024-04-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "18",
+          "body": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Алхрақәа",
+          "title": "Semi-Mixed-Member Proportional",
+          "body": "Kuk Hoe (National Assembly) (Unicameral, Semi-Mixed-Member Proportional) алхрақәа мҩаԥнагоит."
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Unicameral",
+          "body": "17 (9 Provinces, 6 Metropolitan Cities, 1 Special City & 1 Self-Governing City)"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Аладатәи Кореиа — Ихьыԥшым акомиссиа",
+          "body": "Сеул (2005-01-01)"
+        }
+      ]
+    },
+    "KW": {
+      "name": "Кувеит",
+      "capital": "Kuwait City",
+      "emb_name": "Кувеит — Аиҳабыра / Аминистрра",
+      "emb_native": "إدارة شؤون الانتخابات",
+      "chamber_name": "Majles Al-Ommah (National Assembly)",
+      "legal_citation": "1962 Аконституциа (Кувеит) (иаангылоу (2024))",
+      "legal_summary": "Кувеит — Аиҳабыра / Аминистрра — Kuwait City аҟны иҟоу Аиҳабыра / Аминистрра ауп. Азинтә шьаҭа: 1962 Аконституциа (Кувеит) (иаангылоу (2024)).",
+      "elections_conducted": "Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV)) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны 21 шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "1962 Аконституциа (Кувеит) (иаангылоу (2024)) · Kuwait City",
+      "dispute_adjudication": "Алхратә еимакқәа Кувеит аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "65 · West Asia",
+      "timeline": [
+        {
+          "year": "1962",
+          "title": "01 · Аконституциатә шьаҭа",
+          "detail": "Кувеит — Аиҳабыра / Аминистрра (Kuwait City)"
+        },
+        {
+          "year": "Charter",
+          "title": "Азинтә документ хада",
+          "detail": "1962 Аконституциа (Кувеит) (иаангылоу (2024))"
+        },
+        {
+          "year": "2024",
+          "title": "Алхрақәа",
+          "detail": "2024-04-04"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "21",
+          "body": "Амилаҭтә закәан инақәыршәаны 21 шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Алхрақәа",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV)) алхрақәа мҩаԥнагоит."
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Unicameral",
+          "body": "6 Governorates"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Кувеит — Аиҳабыра / Аминистрра",
+          "body": "Kuwait City (2024-02-01)"
+        }
+      ]
+    },
+    "KZ": {
+      "name": "Ҟазахсҭан",
+      "capital": "Астана",
+      "emb_name": "Ҟазахсҭан — Ихьыԥшым акомиссиа",
+      "emb_native": "Қазақстан Республикасы Орталық сайлау комиссиясы",
+      "chamber_name": "Kurultai",
+      "legal_citation": "2026 ириашоу Аконституциа (Ҟазахсҭан)",
+      "legal_summary": "Ҟазахсҭан — Ихьыԥшым акомиссиа — Астана аҟны иҟоу Ихьыԥшым акомиссиа ауп. Азинтә шьаҭа: 2026 ириашоу Аконституциа (Ҟазахсҭан).",
+      "elections_conducted": "Kurultai (Unicameral, List Proportional Representation) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "2026 ириашоу Аконституциа (Ҟазахсҭан) · Астана",
+      "dispute_adjudication": "Алхратә еимакқәа Ҟазахсҭан аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "145 · Central Asia",
+      "timeline": [
+        {
+          "year": "1993",
+          "title": "Алхрақәа",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "1995",
+          "title": "01 · Аконституциатә шьаҭа",
+          "detail": "Ҟазахсҭан — Ихьыԥшым акомиссиа (Астана)"
+        },
+        {
+          "year": "2023",
+          "title": "Алхрақәа",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2026-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "18",
+          "body": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Алхрақәа",
+          "title": "List Proportional Representation",
+          "body": "Kurultai (Unicameral, List Proportional Representation) алхрақәа мҩаԥнагоит."
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Unicameral",
+          "body": "20 (17 Regions & 3 Cities: Astana, Almaty, Shymkent)"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Ҟазахсҭан — Ихьыԥшым акомиссиа",
+          "body": "Астана (2026-07-01)"
+        }
+      ]
+    },
+    "LA": {
+      "name": "Лаос",
+      "capital": "Vientiane",
+      "emb_name": "Лаос — Аиҳабыра / Аминистрра",
+      "emb_native": "ຄະນະກຳມະການເລືອກຕັ້ງລະດັບຊາດ",
+      "chamber_name": "Sapha Heng Xat (National Assembly)",
+      "legal_citation": "Аконституциа (Лаос)",
+      "legal_summary": "Лаос — Аиҳабыра / Аминистрра — Vientiane аҟны иҟоу Аиҳабыра / Аминистрра ауп. Азинтә шьаҭа: Аконституциа (Лаос).",
+      "elections_conducted": "Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "Аконституциа (Лаос) · Vientiane",
+      "dispute_adjudication": "Алхратә еимакқәа Лаос аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "175 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Азинтә документ хада",
+          "detail": "Аконституциа (Лаос)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "18",
+          "body": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Алхрақәа",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) алхрақәа мҩаԥнагоит."
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Unicameral",
+          "body": "18 (17 Provinces & Vientiane Prefecture)"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Лаос — Аиҳабыра / Аминистрра",
+          "body": "Vientiane (2026-02-22)"
+        }
+      ]
+    },
+    "LB": {
+      "name": "Ливан",
+      "capital": "Беирут",
+      "emb_name": "Ливан — Еилаҵоу ахылаԥшра",
+      "emb_native": "هيئة الإشراف على الانتخابات",
+      "chamber_name": "Majlis Al-Nuwwab (National Assembly)",
+      "legal_citation": "Аконституциа (Ливан)",
+      "legal_summary": "Ливан — Еилаҵоу ахылаԥшра — Беирут аҟны иҟоу Еилаҵоу ахылаԥшра ауп. Азинтә шьаҭа: Аконституциа (Ливан).",
+      "elections_conducted": "Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны 21 шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "Аконституциа (Ливан) · Беирут",
+      "dispute_adjudication": "Алхратә еимакқәа Ливан аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "128 · West Asia",
+      "timeline": [
+        {
+          "year": "2017",
+          "title": "01 · Аконституциатә шьаҭа",
+          "detail": "Ливан — Еилаҵоу ахылаԥшра (Беирут)"
+        },
+        {
+          "year": "Charter",
+          "title": "Азинтә документ хада",
+          "detail": "Аконституциа (Ливан)"
+        },
+        {
+          "year": "2022",
+          "title": "Алхрақәа",
+          "detail": "2022-05-15"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "21",
+          "body": "Амилаҭтә закәан инақәыршәаны 21 шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Алхрақәа",
+          "title": "List Proportional Representation",
+          "body": "Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation) алхрақәа мҩаԥнагоит."
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Unicameral",
+          "body": "9 Governorates"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Ливан — Еилаҵоу ахылаԥшра",
+          "body": "Беирут (2020-01-01)"
+        }
+      ]
+    },
+    "LK": {
+      "name": "Шри-Ланка",
+      "capital": "Sri Jayawardenepura Kotte",
+      "emb_name": "Шри-Ланка — Ихьыԥшым акомиссиа",
+      "emb_native": "මැතිවරණ කොමිෂන් සභාව",
+      "chamber_name": "Parliament",
+      "legal_citation": "Аконституциа (Шри-Ланка), Ахы XIV A (19th & 21st Ариашарақәа)",
+      "legal_summary": "Шри-Ланка — Ихьыԥшым акомиссиа — Sri Jayawardenepura Kotte аҟны иҟоу Ихьыԥшым акомиссиа ауп. Азинтә шьаҭа: Аконституциа (Шри-Ланка), Ахы XIV A (19th & 21st Ариашарақәа).",
+      "elections_conducted": "Parliament (Unicameral, List Proportional Representation) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "Аконституциа (Шри-Ланка), Ахы XIV A (19th & 21st Ариашарақәа) · Sri Jayawardenepura Kotte",
+      "dispute_adjudication": "Алхратә еимакқәа Шри-Ланка аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "225 · South Asia",
+      "timeline": [
+        {
+          "year": "2015",
+          "title": "01 · Аконституциатә шьаҭа",
+          "detail": "Шри-Ланка — Ихьыԥшым акомиссиа (Sri Jayawardenepura Kotte)"
+        },
+        {
+          "year": "Charter",
+          "title": "Азинтә документ хада",
+          "detail": "Аконституциа (Шри-Ланка), Ахы XIV A (19th & 21st Ариашарақәа)"
+        },
+        {
+          "year": "2024",
+          "title": "Алхрақәа",
+          "detail": "2024-11-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "18",
+          "body": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Алхрақәа",
+          "title": "List Proportional Representation",
+          "body": "Parliament (Unicameral, List Proportional Representation) алхрақәа мҩаԥнагоит."
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Unicameral",
+          "body": "9 Provinces (25 Districts)"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Шри-Ланка — Ихьыԥшым акомиссиа",
+          "body": "Sri Jayawardenepura Kotte (2005-01-01)"
+        }
+      ]
+    },
+    "MM": {
+      "name": "Мианма",
+      "capital": "Неипидо",
+      "emb_name": "Мианма — Аиҳабыра / Аминистрра",
+      "emb_native": "ပြည်ထောင်စု ရွေးကောက်ပွဲ ကော်မရှင်",
+      "chamber_name": "Pyithu Hluttaw (House of Representatives)",
+      "legal_citation": "2008 Аконституциа (Ахәҭақәа 398–403)",
+      "legal_summary": "Мианма — Аиҳабыра / Аминистрра — Неипидо аҟны иҟоу Аиҳабыра / Аминистрра ауп. Азинтә шьаҭа: 2008 Аконституциа (Ахәҭақәа 398–403).",
+      "elections_conducted": "Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "2008 Аконституциа (Ахәҭақәа 398–403) · Неипидо",
+      "dispute_adjudication": "Алхратә еимакқәа Мианма аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "440 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2010",
+          "title": "01 · Аконституциатә шьаҭа",
+          "detail": "Мианма — Аиҳабыра / Аминистрра (Неипидо)"
+        },
+        {
+          "year": "Charter",
+          "title": "Азинтә документ хада",
+          "detail": "2008 Аконституциа (Ахәҭақәа 398–403)"
+        },
+        {
+          "year": "2020",
+          "title": "Алхрақәа",
+          "detail": "2020-11-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2022-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "18",
+          "body": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Алхрақәа",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) алхрақәа мҩаԥнагоит."
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Bicameral",
+          "body": "15 (7 Regions, 7 States & Naypyidaw Union Territory)"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Мианма — Аиҳабыра / Аминистрра",
+          "body": "Неипидо (2022-03-01)"
+        }
+      ]
+    },
+    "MN": {
+      "name": "Монголиа",
+      "capital": "Ulaanbaatar",
+      "emb_name": "Монголиа — Ихьыԥшым акомиссиа",
+      "emb_native": "Монгол Улсын Сонгуулийн Ерөнхий Хороо",
+      "chamber_name": "Ulsiin Ih Hural (State Great Hural)",
+      "legal_citation": "Аконституциа (Монголиа) (1992)",
+      "legal_summary": "Монголиа — Ихьыԥшым акомиссиа — Ulaanbaatar аҟны иҟоу Ихьыԥшым акомиссиа ауп. Азинтә шьаҭа: Аконституциа (Монголиа) (1992).",
+      "elections_conducted": "Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "Аконституциа (Монголиа) (1992) · Ulaanbaatar",
+      "dispute_adjudication": "Алхратә еимакқәа Монголиа аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "126 · East Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Аконституциатә шьаҭа",
+          "detail": "Монголиа — Ихьыԥшым акомиссиа (Ulaanbaatar)"
+        },
+        {
+          "year": "Charter",
+          "title": "Азинтә документ хада",
+          "detail": "Аконституциа (Монголиа) (1992)"
+        },
+        {
+          "year": "2024",
+          "title": "Алхрақәа",
+          "detail": "2024-06-28"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2024-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "18",
+          "body": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Алхрақәа",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot) алхрақәа мҩаԥнагоит."
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Unicameral",
+          "body": "22 (21 Aimags & Ulaanbaatar Capital City)"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Монголиа — Ихьыԥшым акомиссиа",
+          "body": "Ulaanbaatar (2024-06-01)"
+        }
+      ]
+    },
+    "MV": {
+      "name": "Мальдив",
+      "capital": "Malé",
+      "emb_name": "Мальдив — Ихьыԥшым акомиссиа",
+      "emb_native": "އިލެކްޝަންސް ކޮމިޝަން",
+      "chamber_name": "Majlis (People's Majlis)",
+      "legal_citation": "Аконституциа (Ареспублика Мальдив) (2008), Ахәҭақәа 167–178",
+      "legal_summary": "Мальдив — Ихьыԥшым акомиссиа — Malé аҟны иҟоу Ихьыԥшым акомиссиа ауп. Азинтә шьаҭа: Аконституциа (Ареспублика Мальдив) (2008), Ахәҭақәа 167–178.",
+      "elections_conducted": "Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "Аконституциа (Ареспублика Мальдив) (2008), Ахәҭақәа 167–178 · Malé",
+      "dispute_adjudication": "Алхратә еимакқәа Мальдив аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "93 · South Asia",
+      "timeline": [
+        {
+          "year": "2008",
+          "title": "01 · Аконституциатә шьаҭа",
+          "detail": "Мальдив — Ихьыԥшым акомиссиа (Malé)"
+        },
+        {
+          "year": "Charter",
+          "title": "Азинтә документ хада",
+          "detail": "Аконституциа (Ареспублика Мальдив) (2008), Ахәҭақәа 167–178"
+        },
+        {
+          "year": "2024",
+          "title": "Алхрақәа",
+          "detail": "2024-04-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "18",
+          "body": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Алхрақәа",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)) алхрақәа мҩаԥнагоит."
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Unicameral",
+          "body": "20 Atolls & 5 Cities"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Мальдив — Ихьыԥшым акомиссиа",
+          "body": "Malé (2024-04-01)"
+        }
+      ]
+    },
+    "MY": {
+      "name": "Малаизиа",
+      "capital": "Kuala Lumpur",
+      "emb_name": "Малаизиа — Ихьыԥшым акомиссиа",
+      "emb_native": "Suruhanjaya Pilihan Raya Malaysia",
+      "chamber_name": "Dewan Rakyat (House of Representatives)",
+      "legal_citation": "Афедералтә конституциа (Малаизиа), Ахәҭақәа 113–120",
+      "legal_summary": "Малаизиа — Ихьыԥшым акомиссиа — Kuala Lumpur аҟны иҟоу Ихьыԥшым акомиссиа ауп. Азинтә шьаҭа: Афедералтә конституциа (Малаизиа), Ахәҭақәа 113–120.",
+      "elections_conducted": "Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "Афедералтә конституциа (Малаизиа), Ахәҭақәа 113–120 · Kuala Lumpur",
+      "dispute_adjudication": "Алхратә еимакқәа Малаизиа аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "223 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1957",
+          "title": "01 · Аконституциатә шьаҭа",
+          "detail": "Малаизиа — Ихьыԥшым акомиссиа (Kuala Lumpur)"
+        },
+        {
+          "year": "Charter",
+          "title": "Азинтә документ хада",
+          "detail": "Афедералтә конституциа (Малаизиа), Ахәҭақәа 113–120"
+        },
+        {
+          "year": "2022",
+          "title": "Алхрақәа",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2022-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "18",
+          "body": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Алхрақәа",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) алхрақәа мҩаԥнагоит."
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Bicameral",
+          "body": "16 (13 States & 3 Federal Territories)"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Малаизиа — Ихьыԥшым акомиссиа",
+          "body": "Kuala Lumpur (2022-12-01)"
+        }
+      ]
+    },
+    "NP": {
+      "name": "Непал",
+      "capital": "Kathmandu",
+      "emb_name": "Непал — Ихьыԥшым акомиссиа",
+      "emb_native": "निर्वाचन आयोग, नेपाल",
+      "chamber_name": "Pratinidhi Sabha (House of Representatives)",
+      "legal_citation": "Аконституциа (Непал) (2015), Ахәҭа 24 (Ахәҭақәа 245–247)",
+      "legal_summary": "Непал — Ихьыԥшым акомиссиа — Kathmandu аҟны иҟоу Ихьыԥшым акомиссиа ауп. Азинтә шьаҭа: Аконституциа (Непал) (2015), Ахәҭа 24 (Ахәҭақәа 245–247).",
+      "elections_conducted": "Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "Аконституциа (Непал) (2015), Ахәҭа 24 (Ахәҭақәа 245–247) · Kathmandu",
+      "dispute_adjudication": "Алхратә еимакқәа Непал аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "275 · South Asia",
+      "timeline": [
+        {
+          "year": "1951",
+          "title": "01 · Аконституциатә шьаҭа",
+          "detail": "Непал — Ихьыԥшым акомиссиа (Kathmandu)"
+        },
+        {
+          "year": "Charter",
+          "title": "Азинтә документ хада",
+          "detail": "Аконституциа (Непал) (2015), Ахәҭа 24 (Ахәҭақәа 245–247)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "18",
+          "body": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Алхрақәа",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) алхрақәа мҩаԥнагоит."
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Bicameral",
+          "body": "7 Provinces (77 Districts)"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Непал — Ихьыԥшым акомиссиа",
+          "body": "Kathmandu (2026-01-25)"
+        }
+      ]
+    },
+    "OM": {
+      "name": "Оман",
+      "capital": "Muscat",
+      "emb_name": "Оман — Аиҳабыра / Аминистрра",
+      "emb_native": "اللجنة الرئيسية للانتخابات",
+      "chamber_name": "Majles A'Shura (Shura Council)",
+      "legal_citation": "Аустав хада (Аҳәынҭқарра) (2021 Аҳтә усԥҟа)",
+      "legal_summary": "Оман — Аиҳабыра / Аминистрра — Muscat аҟны иҟоу Аиҳабыра / Аминистрра ауп. Азинтә шьаҭа: Аустав хада (Аҳәынҭқарра) (2021 Аҳтә усԥҟа).",
+      "elections_conducted": "Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны 21 шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "Аустав хада (Аҳәынҭқарра) (2021 Аҳтә усԥҟа) · Muscat",
+      "dispute_adjudication": "Алхратә еимакқәа Оман аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "90 · West Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · Аконституциатә шьаҭа",
+          "detail": "Оман — Аиҳабыра / Аминистрра (Muscat)"
+        },
+        {
+          "year": "Charter",
+          "title": "Азинтә документ хада",
+          "detail": "Аустав хада (Аҳәынҭқарра) (2021 Аҳтә усԥҟа)"
+        },
+        {
+          "year": "2023",
+          "title": "Алхрақәа",
+          "detail": "2023-10-29"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2023-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "21",
+          "body": "Амилаҭтә закәан инақәыршәаны 21 шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Алхрақәа",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)) алхрақәа мҩаԥнагоит."
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Bicameral",
+          "body": "11 Governorates"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Оман — Аиҳабыра / Аминистрра",
+          "body": "Muscat (2023-11-01)"
+        }
+      ]
+    },
+    "PH": {
+      "name": "Филиппин",
+      "capital": "Manila",
+      "emb_name": "Филиппин — Ихьыԥшым акомиссиа",
+      "emb_native": "Komisyon sa Halalan",
+      "chamber_name": "Kapulungan Ng Mga Kinatawan (House of Representatives)",
+      "legal_citation": "1987 Аконституциа Филиппин, Ахәҭа IX-C",
+      "legal_summary": "Филиппин — Ихьыԥшым акомиссиа — Manila аҟны иҟоу Ихьыԥшым акомиссиа ауп. Азинтә шьаҭа: 1987 Аконституциа Филиппин, Ахәҭа IX-C.",
+      "elections_conducted": "Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "1987 Аконституциа Филиппин, Ахәҭа IX-C · Manila",
+      "dispute_adjudication": "Алхратә еимакқәа Филиппин аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "317 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1940",
+          "title": "01 · Аконституциатә шьаҭа",
+          "detail": "Филиппин — Ихьыԥшым акомиссиа (Manila)"
+        },
+        {
+          "year": "Charter",
+          "title": "Азинтә документ хада",
+          "detail": "1987 Аконституциа Филиппин, Ахәҭа IX-C"
+        },
+        {
+          "year": "2025",
+          "title": "Алхрақәа",
+          "detail": "2025-05-12"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2025-05-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "18",
+          "body": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Алхрақәа",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) алхрақәа мҩаԥнагоит."
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Bicameral",
+          "body": "18 Regions (82 Provinces)"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Филиппин — Ихьыԥшым акомиссиа",
+          "body": "Manila (2025-05-12)"
+        }
+      ]
+    },
+    "PK": {
+      "name": "Пакисҭан",
+      "capital": "Islamabad",
+      "emb_name": "Пакисҭан — Ихьыԥшым акомиссиа",
+      "emb_native": "الیکشن کمیشن آف پاکستان",
+      "chamber_name": "National Assembly",
+      "legal_citation": "Аконституциа (Пакисҭан), Ахәҭа VIII (Ахәҭақәа 213–226)",
+      "legal_summary": "Пакисҭан — Ихьыԥшым акомиссиа — Islamabad аҟны иҟоу Ихьыԥшым акомиссиа ауп. Азинтә шьаҭа: Аконституциа (Пакисҭан), Ахәҭа VIII (Ахәҭақәа 213–226).",
+      "elections_conducted": "National Assembly (Bicameral, First-Past-the-Post (FPTP)) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "Аконституциа (Пакисҭан), Ахәҭа VIII (Ахәҭақәа 213–226) · Islamabad",
+      "dispute_adjudication": "Алхратә еимакқәа Пакисҭан аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "266 · South Asia",
+      "timeline": [
+        {
+          "year": "1956",
+          "title": "01 · Аконституциатә шьаҭа",
+          "detail": "Пакисҭан — Ихьыԥшым акомиссиа (Islamabad)"
+        },
+        {
+          "year": "Charter",
+          "title": "Азинтә документ хада",
+          "detail": "Аконституциа (Пакисҭан), Ахәҭа VIII (Ахәҭақәа 213–226)"
+        },
+        {
+          "year": "2024",
+          "title": "Алхрақәа",
+          "detail": "2024-02-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "18",
+          "body": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Алхрақәа",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "National Assembly (Bicameral, First-Past-the-Post (FPTP)) алхрақәа мҩаԥнагоит."
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Bicameral",
+          "body": "4 Provinces & 1 Federal Territory (ICT)"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Пакисҭан — Ихьыԥшым акомиссиа",
+          "body": "Islamabad (2024-04-01)"
+        }
+      ]
+    },
+    "PS": {
+      "name": "Palestine",
+      "capital": "East Jerusalem",
+      "emb_name": "Palestine — Ихьыԥшым акомиссиа",
+      "emb_native": "لجنة الانتخابات المركزية الفلسطينية",
+      "chamber_name": "Palestine",
+      "legal_citation": "Палестина Азакәан хада",
+      "legal_summary": "Palestine — Ихьыԥшым акомиссиа — East Jerusalem аҟны иҟоу Ихьыԥшым акомиссиа ауп. Азинтә шьаҭа: Палестина Азакәан хада.",
+      "elections_conducted": "Palestine (not_applicable, Not applicable) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны — шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "Палестина Азакәан хада · East Jerusalem",
+      "dispute_adjudication": "Алхратә еимакқәа Palestine аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "0 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · Аконституциатә шьаҭа",
+          "detail": "Palestine — Ихьыԥшым акомиссиа (East Jerusalem)"
+        },
+        {
+          "year": "Charter",
+          "title": "Азинтә документ хада",
+          "detail": "Палестина Азакәан хада"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2026-12-27)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "—",
+          "body": "Амилаҭтә закәан инақәыршәаны — шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Алхрақәа",
+          "title": "Not applicable",
+          "body": "Palestine (not_applicable, Not applicable) алхрақәа мҩаԥнагоит."
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "not_applicable",
+          "body": "16 Governorates (11 West Bank, 5 Gaza Strip)"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Palestine — Ихьыԥшым акомиссиа",
+          "body": "East Jerusalem (2026-12-27)"
+        }
+      ]
+    },
+    "QA": {
+      "name": "Ҟатар",
+      "capital": "Doha",
+      "emb_name": "Ҟатар — Абжьагаратә / Аҭыԥантәи",
+      "emb_native": "اللجنة الإشرافية على انتخابات مجلس الشورى",
+      "chamber_name": "Majlis Al-Shura (Shura Council)",
+      "legal_citation": "Аконституциа (Ҟатар) (ириашоу · 2024 ареферендум)",
+      "legal_summary": "Ҟатар — Абжьагаратә / Аҭыԥантәи — Doha аҟны иҟоу Абжьагаратә / Аҭыԥантәи ауп. Азинтә шьаҭа: Аконституциа (Ҟатар) (ириашоу · 2024 ареферендум).",
+      "elections_conducted": "Majlis Al-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "Аконституциа (Ҟатар) (ириашоу · 2024 ареферендум) · Doha",
+      "dispute_adjudication": "Алхратә еимакқәа Ҟатар аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "Абжьагаратә / Аҭыԥантәи",
+      "timeline": [
+        {
+          "year": "2021",
+          "title": "01 · Аконституциатә шьаҭа",
+          "detail": "Ҟатар — Абжьагаратә / Аҭыԥантәи (Doha)"
+        },
+        {
+          "year": "Charter",
+          "title": "Азинтә документ хада",
+          "detail": "Аконституциа (Ҟатар) (ириашоу · 2024 ареферендум)"
+        },
+        {
+          "year": "2025",
+          "title": "Алхрақәа",
+          "detail": "2025-10-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2025-11-13)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "Абжьагаратә / Аҭыԥантәи",
+          "body": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Анапхгареи аҟаҵареи",
+          "title": "Аконституциа (Ҟатар) (ириашоу · 2024 ареферендум)",
+          "body": "Doha"
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Unicameral",
+          "body": "8 Municipalities"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Ҟатар — Абжьагаратә / Аҭыԥантәи",
+          "body": "Doha (2025-11-13)"
+        }
+      ]
+    },
+    "SA": {
+      "name": "Саудтәи Арабсҭан",
+      "capital": "Riyadh",
+      "emb_name": "Саудтәи Арабсҭан — Абжьагаратә / Аҭыԥантәи",
+      "emb_native": "اللجنة العامة للانتخابات البلدية",
+      "chamber_name": "Majlis Ash-Shura (Shura Council)",
+      "legal_citation": "Азакәан хада (Анапхгара) (1992)",
+      "legal_summary": "Саудтәи Арабсҭан — Абжьагаратә / Аҭыԥантәи — Riyadh аҟны иҟоу Абжьагаратә / Аҭыԥантәи ауп. Азинтә шьаҭа: Азакәан хада (Анапхгара) (1992).",
+      "elections_conducted": "Majlis Ash-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны N/A шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "Азакәан хада (Анапхгара) (1992) · Riyadh",
+      "dispute_adjudication": "Алхратә еимакқәа Саудтәи Арабсҭан аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "Абжьагаратә / Аҭыԥантәи",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "Алхрақәа",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2005",
+          "title": "Алхрақәа",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2015",
+          "title": "Алхрақәа",
+          "detail": "2024-09-02"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "Абжьагаратә / Аҭыԥантәи",
+          "body": "Амилаҭтә закәан инақәыршәаны N/A шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Анапхгареи аҟаҵареи",
+          "title": "Азакәан хада (Анапхгара) (1992)",
+          "body": "Riyadh"
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Unicameral",
+          "body": "13 Administrative Regions"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Саудтәи Арабсҭан — Абжьагаратә / Аҭыԥантәи",
+          "body": "Riyadh (2020-10-01)"
+        }
+      ]
+    },
+    "SG": {
+      "name": "Сингапур",
+      "capital": "Сингапур",
+      "emb_name": "Сингапур — Аиҳабыра / Аминистрра",
+      "emb_native": "Jabatan Pilihan Raya Singapura",
+      "chamber_name": "Parliament",
+      "legal_citation": "Аконституциа (Сингапур), Ахәҭа VI",
+      "legal_summary": "Сингапур — Аиҳабыра / Аминистрра — Сингапур аҟны иҟоу Аиҳабыра / Аминистрра ауп. Азинтә шьаҭа: Аконституциа (Сингапур), Ахәҭа VI.",
+      "elections_conducted": "Parliament (Unicameral, Multi-Member GRC & SMC (FPTP)) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны 21 шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "Аконституциа (Сингапур), Ахәҭа VI · Сингапур",
+      "dispute_adjudication": "Алхратә еимакқәа Сингапур аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "108 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · Аконституциатә шьаҭа",
+          "detail": "Сингапур — Аиҳабыра / Аминистрра (Сингапур)"
+        },
+        {
+          "year": "Charter",
+          "title": "Азинтә документ хада",
+          "detail": "Аконституциа (Сингапур), Ахәҭа VI"
+        },
+        {
+          "year": "2025",
+          "title": "Алхрақәа",
+          "detail": "2025-05-03"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2025-05-03)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "21",
+          "body": "Амилаҭтә закәан инақәыршәаны 21 шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Алхрақәа",
+          "title": "Multi-Member GRC & SMC (FPTP)",
+          "body": "Parliament (Unicameral, Multi-Member GRC & SMC (FPTP)) алхрақәа мҩаԥнагоит."
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Unicameral",
+          "body": "City-State (5 CDC Districts; dynamic SMCs & GRCs)"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Сингапур — Аиҳабыра / Аминистрра",
+          "body": "Сингапур (2025-05-03)"
+        }
+      ]
+    },
+    "SY": {
+      "name": "Шьамтәыла",
+      "capital": "Damascus",
+      "emb_name": "Шьамтәыла — Абжьагаратә / Аҭыԥантәи",
+      "emb_native": "اللجنة القضائية العليا للانتخابات",
+      "chamber_name": "Majlis ash-Sha'ab (People's Assembly)",
+      "legal_citation": "2025 Аамҭалатәи аконституциа (2024)",
+      "legal_summary": "Шьамтәыла — Абжьагаратә / Аҭыԥантәи — Damascus аҟны иҟоу Абжьагаратә / Аҭыԥантәи ауп. Азинтә шьаҭа: 2025 Аамҭалатәи аконституциа (2024).",
+      "elections_conducted": "Majlis ash-Sha'ab (People's Assembly) (Unicameral, Transitional (2025 Constitutional Declaration)) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "2025 Аамҭалатәи аконституциа (2024) · Damascus",
+      "dispute_adjudication": "Алхратә еимакқәа Шьамтәыла аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "Абжьагаратә / Аҭыԥантәи",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "Алхрақәа",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2024",
+          "title": "Алхрақәа",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2025",
+          "title": "Алхрақәа",
+          "detail": "2025-10-05"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "Абжьагаратә / Аҭыԥантәи",
+          "body": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Анапхгареи аҟаҵареи",
+          "title": "2025 Аамҭалатәи аконституциа (2024)",
+          "body": "Damascus"
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Unicameral",
+          "body": "14 Governorates"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Шьамтәыла — Абжьагаратә / Аҭыԥантәи",
+          "body": "Damascus (2025-12-18)"
+        }
+      ]
+    },
+    "TH": {
+      "name": "Таиланд",
+      "capital": "Bangkok",
+      "emb_name": "Таиланд — Ихьыԥшым акомиссиа",
+      "emb_native": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "chamber_name": "Saphaphuthan Ratsadon (House of Representatives)",
+      "legal_citation": "2017 Аконституциа (Таиланд), Ахы XII (Асекциақәа 222–227)",
+      "legal_summary": "Таиланд — Ихьыԥшым акомиссиа — Bangkok аҟны иҟоу Ихьыԥшым акомиссиа ауп. Азинтә шьаҭа: 2017 Аконституциа (Таиланд), Ахы XII (Асекциақәа 222–227).",
+      "elections_conducted": "Saphaphuthan Ratsadon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "2017 Аконституциа (Таиланд), Ахы XII (Асекциақәа 222–227) · Bangkok",
+      "dispute_adjudication": "Алхратә еимакқәа Таиланд аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · Аконституциатә шьаҭа",
+          "detail": "Таиланд — Ихьыԥшым акомиссиа (Bangkok)"
+        },
+        {
+          "year": "Charter",
+          "title": "Азинтә документ хада",
+          "detail": "2017 Аконституциа (Таиланд), Ахы XII (Асекциақәа 222–227)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "18",
+          "body": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Алхрақәа",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Saphaphuthan Ratsadon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) алхрақәа мҩаԥнагоит."
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Bicameral",
+          "body": "77 (76 Provinces & Bangkok Special Administrative Area)"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Таиланд — Ихьыԥшым акомиссиа",
+          "body": "Bangkok (2024-07-26)"
+        }
+      ]
+    },
+    "TJ": {
+      "name": "Ҭаџьыкисҭан",
+      "capital": "Душанбе",
+      "emb_name": "Ҭаџьыкисҭан — Аиҳабыра / Аминистрра",
+      "emb_native": "Комиссияи марказии интихобот ва раъйпурсӣ",
+      "chamber_name": "Majlisi namoyandogon (House of Representatives)",
+      "legal_citation": "Аконституциа (Ҭаџьыкисҭан)",
+      "legal_summary": "Ҭаџьыкисҭан — Аиҳабыра / Аминистрра — Душанбе аҟны иҟоу Аиҳабыра / Аминистрра ауп. Азинтә шьаҭа: Аконституциа (Ҭаџьыкисҭан).",
+      "elections_conducted": "Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "Аконституциа (Ҭаџьыкисҭан) · Душанбе",
+      "dispute_adjudication": "Алхратә еимакқәа Ҭаџьыкисҭан аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "63 · Central Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · Аконституциатә шьаҭа",
+          "detail": "Ҭаџьыкисҭан — Аиҳабыра / Аминистрра (Душанбе)"
+        },
+        {
+          "year": "Charter",
+          "title": "Азинтә документ хада",
+          "detail": "Аконституциа (Ҭаџьыкисҭан)"
+        },
+        {
+          "year": "2025",
+          "title": "Алхрақәа",
+          "detail": "2025-03-02"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2021-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "18",
+          "body": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Алхрақәа",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) алхрақәа мҩаԥнагоит."
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Bicameral",
+          "body": "5 (2 Regions, GBAO Autonomous Region, Districts of Republican Subordination & Dushanbe)"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Ҭаџьыкисҭан — Аиҳабыра / Аминистрра",
+          "body": "Душанбе (2021-12-01)"
+        }
+      ]
+    },
+    "TL": {
+      "name": "Мрагыларатәи Тимор",
+      "capital": "Dili",
+      "emb_name": "Мрагыларатәи Тимор — Ихьыԥшым акомиссиа",
+      "emb_native": "Comissão Nacional de Eleições",
+      "chamber_name": "National Parliament",
+      "legal_citation": "Аконституциа (Мрагыларатәи Тимор), Асекциа 65",
+      "legal_summary": "Мрагыларатәи Тимор — Ихьыԥшым акомиссиа — Dili аҟны иҟоу Ихьыԥшым акомиссиа ауп. Азинтә шьаҭа: Аконституциа (Мрагыларатәи Тимор), Асекциа 65.",
+      "elections_conducted": "National Parliament (Unicameral, List Proportional Representation) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны 17 шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "Аконституциа (Мрагыларатәи Тимор), Асекциа 65 · Dili",
+      "dispute_adjudication": "Алхратә еимакқәа Мрагыларатәи Тимор аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "65 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Аконституциатә шьаҭа",
+          "detail": "Мрагыларатәи Тимор — Ихьыԥшым акомиссиа (Dili)"
+        },
+        {
+          "year": "Charter",
+          "title": "Азинтә документ хада",
+          "detail": "Аконституциа (Мрагыларатәи Тимор), Асекциа 65"
+        },
+        {
+          "year": "2023",
+          "title": "Алхрақәа",
+          "detail": "2023-05-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2007-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "17",
+          "body": "Амилаҭтә закәан инақәыршәаны 17 шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Алхрақәа",
+          "title": "List Proportional Representation",
+          "body": "National Parliament (Unicameral, List Proportional Representation) алхрақәа мҩаԥнагоит."
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Unicameral",
+          "body": "14 (13 Municipalities & Oecusse Special Region)"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Мрагыларатәи Тимор — Ихьыԥшым акомиссиа",
+          "body": "Dili (2007-06-01)"
+        }
+      ]
+    },
+    "TM": {
+      "name": "Туркменисҭан",
+      "capital": "Ashgabat",
+      "emb_name": "Туркменисҭан — Аиҳабыра / Аминистрра",
+      "emb_native": "Türkmenistanda saýlawlary we sala salşyklary geçirmek boýunça merkezi topar",
+      "chamber_name": "Mejlis (Assembly)",
+      "legal_citation": "Аконституциа (Туркменисҭан)",
+      "legal_summary": "Туркменисҭан — Аиҳабыра / Аминистрра — Ashgabat аҟны иҟоу Аиҳабыра / Аминистрра ауп. Азинтә шьаҭа: Аконституциа (Туркменисҭан).",
+      "elections_conducted": "Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP)) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "Аконституциа (Туркменисҭан) · Ashgabat",
+      "dispute_adjudication": "Алхратә еимакқәа Туркменисҭан аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "125 · Central Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Аконституциатә шьаҭа",
+          "detail": "Туркменисҭан — Аиҳабыра / Аминистрра (Ashgabat)"
+        },
+        {
+          "year": "Charter",
+          "title": "Азинтә документ хада",
+          "detail": "Аконституциа (Туркменисҭан)"
+        },
+        {
+          "year": "2023",
+          "title": "Алхрақәа",
+          "detail": "2023-03-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "18",
+          "body": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Алхрақәа",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP)) алхрақәа мҩаԥнагоит."
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Unicameral",
+          "body": "6 (5 Welayats & Ashgabat Capital City)"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Туркменисҭан — Аиҳабыра / Аминистрра",
+          "body": "Ashgabat (2005-01-01)"
+        }
+      ]
+    },
+    "TR": {
+      "name": "Ҭырқәтәыла",
+      "capital": "Анкара",
+      "emb_name": "Ҭырқәтәыла — Ихьыԥшым акомиссиа",
+      "emb_native": "Yüksek Seçim Kurulu",
+      "chamber_name": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye)",
+      "legal_citation": "Аконституциа (Ареспублика Ҭырқәтәыла) (1982), Ахәҭа 79",
+      "legal_summary": "Ҭырқәтәыла — Ихьыԥшым акомиссиа — Анкара аҟны иҟоу Ихьыԥшым акомиссиа ауп. Азинтә шьаҭа: Аконституциа (Ареспублика Ҭырқәтәыла) (1982), Ахәҭа 79.",
+      "elections_conducted": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral, List Proportional Representation) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "Аконституциа (Ареспублика Ҭырқәтәыла) (1982), Ахәҭа 79 · Анкара",
+      "dispute_adjudication": "Алхратә еимакқәа Ҭырқәтәыла аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "600 · West Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · Аконституциатә шьаҭа",
+          "detail": "Ҭырқәтәыла — Ихьыԥшым акомиссиа (Анкара)"
+        },
+        {
+          "year": "Charter",
+          "title": "Азинтә документ хада",
+          "detail": "Аконституциа (Ареспублика Ҭырқәтәыла) (1982), Ахәҭа 79"
+        },
+        {
+          "year": "2023",
+          "title": "Алхрақәа",
+          "detail": "2023-05-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2018-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "18",
+          "body": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Алхрақәа",
+          "title": "List Proportional Representation",
+          "body": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral, List Proportional Representation) алхрақәа мҩаԥнагоит."
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Unicameral",
+          "body": "81 Provinces"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Ҭырқәтәыла — Ихьыԥшым акомиссиа",
+          "body": "Анкара (2018-06-01)"
+        }
+      ]
+    },
+    "UZ": {
+      "name": "Узбекисҭан",
+      "capital": "Ташкент",
+      "emb_name": "Узбекисҭан — Ихьыԥшым акомиссиа",
+      "emb_native": "Oʻzbekiston Respublikasi Markaziy saylov komissiyasi",
+      "chamber_name": "Qonunchilik palatasi (Legislative Chamber)",
+      "legal_citation": "Аконституциа (Узбекисҭан) (2023 ириашоу)",
+      "legal_summary": "Узбекисҭан — Ихьыԥшым акомиссиа — Ташкент аҟны иҟоу Ихьыԥшым акомиссиа ауп. Азинтә шьаҭа: Аконституциа (Узбекисҭан) (2023 ириашоу).",
+      "elections_conducted": "Qonunchilik palatasi (Legislative Chamber) (Bicameral, Parallel / Mixed Dual-Ballot) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "Аконституциа (Узбекисҭан) (2023 ириашоу) · Ташкент",
+      "dispute_adjudication": "Алхратә еимакқәа Узбекисҭан аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "150 · Central Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · Аконституциатә шьаҭа",
+          "detail": "Узбекисҭан — Ихьыԥшым акомиссиа (Ташкент)"
+        },
+        {
+          "year": "Charter",
+          "title": "Азинтә документ хада",
+          "detail": "Аконституциа (Узбекисҭан) (2023 ириашоу)"
+        },
+        {
+          "year": "2024",
+          "title": "Алхрақәа",
+          "detail": "2024-10-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2024-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "18",
+          "body": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Алхрақәа",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Qonunchilik palatasi (Legislative Chamber) (Bicameral, Parallel / Mixed Dual-Ballot) алхрақәа мҩаԥнагоит."
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Bicameral",
+          "body": "14 (12 Regions, Karakalpakstan Autonomous Republic & Tashkent City)"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Узбекисҭан — Ихьыԥшым акомиссиа",
+          "body": "Ташкент (2024-11-01)"
+        }
+      ]
+    },
+    "VN": {
+      "name": "Виетнам",
+      "capital": "Hanoi",
+      "emb_name": "Виетнам — Аиҳабыра / Аминистрра",
+      "emb_native": "Hội đồng Bầu cử Quốc gia",
+      "chamber_name": "Quoc-Hoi (National Assembly)",
+      "legal_citation": "2013 Аконституциа (Виетнам), Ахәҭа 117",
+      "legal_summary": "Виетнам — Аиҳабыра / Аминистрра — Hanoi аҟны иҟоу Аиҳабыра / Аминистрра ауп. Азинтә шьаҭа: 2013 Аконституциа (Виетнам), Ахәҭа 117.",
+      "elections_conducted": "Quoc-Hoi (National Assembly) (Unicameral, Two-Round Majority) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "2013 Аконституциа (Виетнам), Ахәҭа 117 · Hanoi",
+      "dispute_adjudication": "Алхратә еимакқәа Виетнам аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1946",
+          "title": "Алхрақәа",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2013",
+          "title": "Алхрақәа",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2025",
+          "title": "Алхрақәа",
+          "detail": "2026-03-15"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "18",
+          "body": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Алхрақәа",
+          "title": "Two-Round Majority",
+          "body": "Quoc-Hoi (National Assembly) (Unicameral, Two-Round Majority) алхрақәа мҩаԥнагоит."
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Unicameral",
+          "body": "34 (28 Provinces & 6 Centrally Governed Cities)"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Виетнам — Аиҳабыра / Аминистрра",
+          "body": "Hanoi (2021-03-01)"
+        }
+      ]
+    },
+    "YE": {
+      "name": "Иемен",
+      "capital": "Aden",
+      "emb_name": "Иемен — Ихьыԥшым акомиссиа",
+      "emb_native": "اللجنة العليا للانتخابات والاستفتاء",
+      "chamber_name": "Majlis Annowab (House of Representatives)",
+      "legal_citation": "Аконституциа (Иемен) (1991, ириашоу 2001)",
+      "legal_summary": "Иемен — Ихьыԥшым акомиссиа — Aden аҟны иҟоу Ихьыԥшым акомиссиа ауп. Азинтә шьаҭа: Аконституциа (Иемен) (1991, ириашоу 2001).",
+      "elections_conducted": "Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) алхрақәа мҩаԥнагоит.",
+      "voter_registry_model": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа.",
+      "leadership_and_tenure": "Аконституциа (Иемен) (1991, ириашоу 2001) · Aden",
+      "dispute_adjudication": "Алхратә еимакқәа Иемен аӡбарҭақәа рҟны иӡбоуп.",
+      "chamber_sub": "301 · West Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Аконституциатә шьаҭа",
+          "detail": "Иемен — Ихьыԥшым акомиссиа (Aden)"
+        },
+        {
+          "year": "Charter",
+          "title": "Азинтә документ хада",
+          "detail": "Аконституциа (Иемен) (1991, ириашоу 2001)"
+        },
+        {
+          "year": "2003",
+          "title": "Алхрақәа",
+          "detail": "2003-04-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Аҭоурыхтә ҟазшьақәа",
+          "detail": "IPU Parline / Wikidata (2019-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Арегистрациа амодель",
+          "title": "18",
+          "body": "Амилаҭтә закәан инақәыршәаны 18 шықәса зхыҵуа рсиа."
+        },
+        {
+          "kicker": "Алхрақәа",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) алхрақәа мҩаԥнагоит."
+        },
+        {
+          "kicker": "Административтә шара",
+          "title": "Bicameral",
+          "body": "22 (21 Governorates & Amanat Al Asimah / Sana'a Municipality)"
+        },
+        {
+          "kicker": "Аофициалтә усбарҭа",
+          "title": "Иемен — Ихьыԥшым акомиссиа",
+          "body": "Aden (2019-03-01)"
+        }
+      ]
+    }
+  }
+}

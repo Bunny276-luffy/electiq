@@ -1,0 +1,2860 @@
+{
+  "locale": "bal",
+  "ui": {
+    "nav_atlas": "ایٹلس",
+    "nav_knowledge": "دربرگ ءُ کوئز",
+    "nav_search": "شوھاز",
+    "nav_countries": "ملک",
+    "hero_kicker": "ELECTIQ // SOVEREIGN 48",
+    "hero_sub": "ایشیا ءِ 48 ملک۔ یک شھری ایٹلسے۔",
+    "hero_enter": "نمائش بچار",
+    "hero_vector": "2D نقشہ",
+    "globe_label": "3D گلوب",
+    "globe_pause": "بدار",
+    "globe_rotate": "ترّین",
+    "legend_all": "کُلّ",
+    "scroll_explore": "جھل برو",
+    "replay_intro": "پدا بچار",
+    "view_civic": "پارلیمنٹ ←",
+    "native_toggle_label": "سرکاری اصل نبشتانک",
+    "locale_toggle_label": "زبان",
+    "act02_eyebrow": "بھرزگ 02 · کانودی کاگد ءُ الیکشن کمیشن",
+    "act03_eyebrow": "بھرزگ 03 · دمگ ءُ پارلیمانی کساس",
+    "act04_eyebrow": "بھرزگ 04 · شھری ووٹ ھکّ",
+    "act04_title": "ووٹر لسٹ چہ سیٹ ءَ",
+    "act04_title_consult": "ووٹر لسٹ چہ سیٹ ءَ",
+    "tab_charter": "01 · آئینی بنیات",
+    "tab_powers": "02 · کمیشن ءِ واک ءُ لسٹ",
+    "tab_timeline": "03 · راجدپتری نشان",
+    "field_legal_citation": "بنیاتی کانودی کاگد",
+    "field_elections_conducted": "برجم بوتگیں الیکشن",
+    "field_voter_registry": "ووٹر رجسٹریشن",
+    "field_leadership": "سروکی ءُ نامینگ",
+    "field_dispute": "جیڑہ ءِ گیشّینگ",
+    "field_admin_territory": "انتزامی بھر",
+    "field_simple_majority": "سادھیں گیشی (50%+1)",
+    "field_two_thirds": "دو سیمی سیم",
+    "field_full_chamber": "پُرّیں ایوان",
+    "source_reference": "بنچکی حوالہ",
+    "official_portal_btn": "سرکاری پورٹل",
+    "world_heritage": "دودی میراث",
+    "official_authority": "سرکاری ادارہ",
+    "archival_plates_title": "آرکائیو اکس",
+    "archival_plates_sub": "آرکائیو اکس",
+    "close_lightbox": "بند کن",
+    "role_civic_seat": "سرکاری ادارہ",
+    "role_judicial_or_chamber": "جھلی ایوان",
+    "role_cultural_monument": "دودی میراث",
+    "lower_chamber": "جھلی ایوان",
+    "upper_chamber": "بُرزیں ایوان",
+    "est": "ٹاک",
+    "age_label": "Age",
+    "open_btn": "Open",
+    "enter_btn": "Enter",
+    "non_electoral_badge": "مشورتی / بلدیاتی",
+    "non_electoral_note": "مشورتی / بلدیاتی",
+    "models": {
+      "Independent Commission": "آزاتیں کمیشن",
+      "Governmental / Ministry": "سرکاری / وزارت",
+      "Mixed Supervisory": "ھواریں چارگ",
+      "Consultative / Municipal Framework": "مشورتی / بلدیاتی"
+    },
+    "models_short": {
+      "Independent Commission": "آزاتیں کمیشن",
+      "Governmental / Ministry": "سرکاری",
+      "Mixed Supervisory": "ھواریں چارگ",
+      "Consultative / Municipal Framework": "مشورتی"
+    },
+    "across_5_subregions": "ملک (48)",
+    "continue_atlas": "ایٹلس →",
+    "all_48_states": "کُلّ 48 ملک",
+    "footer_tagline": "ایٹلس",
+    "footer_about": "ایشیا ءِ 48 ملک۔ یک شھری ایٹلسے۔",
+    "footer_verify": "سرکاری ادارہ",
+    "footer_nav_atlas": "Atlas Entrance (48 Nations)",
+    "footer_nav_knowledge": "دربرگ ءُ کوئز (48)",
+    "gallery_eyebrow": "Plate III · Civic Architecture & Heritage",
+    "gallery_title": "ملک (48)",
+    "gallery_sub": "Swipe or scrub across every sovereign Asian state's verified parliament or heritage landmark.",
+    "gallery_cluster_cta": "Explore 48-Flag Cluster",
+    "map_eyebrow": "Explore the Map",
+    "map_title": "2D نقشہ (48)",
+    "map_sub": "Hover or tap any country (or small-state pin below) to see who runs elections and open its visual story.",
+    "map_small_states": "Small States:",
+    "dir_eyebrow": "Complete Collection",
+    "dir_title": "کُلّ 48 ملک",
+    "dir_all_models": "All Models",
+    "dir_search_ph": "Search country, EMB, capital...",
+    "dir_empty": "No sovereign Asian state matches your current filters.",
+    "dir_reset": "Reset filters",
+    "heritage_prefix": "دودی میراث",
+    "ribbon_aria": "Dual continuous strips of all 48 Asian flags and cultural heritage monuments",
+    "search_ph": "شوھاز (48)…",
+    "search_empty": "No country matches",
+    "search_quiz_cta": "48-Flag Cluster & Quiz",
+    "knowledge_kicker": "دربرگ ءُ کوئز · 48",
+    "knowledge_title": "دربرگ ءُ کوئز",
+    "knowledge_sub": "ایشیا ءِ 48 ملک۔ یک شھری ایٹلسے۔",
+    "tab_cluster": "48 Countries",
+    "tab_quiz": "Quick Quiz",
+    "tab_handbook": "Ask & Search",
+    "sr_South Asia": "ملک I",
+    "sr_East Asia": "ملک II",
+    "sr_Southeast Asia": "ملک III",
+    "sr_Central Asia": "ملک IV",
+    "sr_West Asia": "ملک V",
+    "verified_label": "2026-12",
+    "sources_heading": "بنچکی حوالہ"
+  },
+  "countries": {
+    "AE": {
+      "name": "United Arab Emirates",
+      "capital": "Abu Dhabi",
+      "emb_name": "United Arab Emirates — مشورتی / بلدیاتی",
+      "emb_native": "اللجنة الوطنية للانتخابات",
+      "chamber_name": "Majlis Watani Itihadi (Federal National Council)",
+      "legal_citation": "آئین (United Arab Emirates), مادگ 68–92",
+      "legal_summary": "United Arab Emirates — مشورتی / بلدیاتی یک مشورتی / بلدیاتی ات کہ آئی بنجا Abu Dhabi انت۔ کانودی بنیات: آئین (United Arab Emirates), مادگ 68–92۔",
+      "elections_conducted": "Majlis Watani Itihadi (Federal National Council) (Unicameral، Single Non-Transferable Vote (SNTV)) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ 25 عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (United Arab Emirates), مادگ 68–92 · Abu Dhabi",
+      "dispute_adjudication": "الیکشنی جیڑہ United Arab Emirates ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "مشورتی / بلدیاتی",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · آئینی بنیات",
+          "detail": "United Arab Emirates — مشورتی / بلدیاتی (Abu Dhabi)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیاتی کانودی کاگد",
+          "detail": "آئین (United Arab Emirates), مادگ 68–92"
+        },
+        {
+          "year": "2023",
+          "title": "برجم بوتگیں الیکشن",
+          "detail": "2023-10-07"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2019-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "مشورتی / بلدیاتی",
+          "body": "ملکی کانود رد ءَ 25 عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "سروکی ءُ نامینگ",
+          "title": "آئین (United Arab Emirates), مادگ 68–92",
+          "body": "Abu Dhabi"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Unicameral",
+          "body": "7 Emirates"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "United Arab Emirates — مشورتی / بلدیاتی",
+          "body": "Abu Dhabi (2019-11-01)"
+        }
+      ]
+    },
+    "AF": {
+      "name": "Afghanistan",
+      "capital": "Kabul",
+      "emb_name": "Afghanistan — مشورتی / بلدیاتی",
+      "emb_native": "د افغانستان د ټاکنو خپلواک کمیسیون",
+      "chamber_name": "Wolesi Jirga (House of the People)",
+      "legal_citation": "2004 آئین (بند (2021))",
+      "legal_summary": "Afghanistan — مشورتی / بلدیاتی یک مشورتی / بلدیاتی ات کہ آئی بنجا Kabul انت۔ کانودی بنیات: 2004 آئین (بند (2021))۔",
+      "elections_conducted": "Wolesi Jirga (House of the People) (Bicameral، Not applicable) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ N/A عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "2004 آئین (بند (2021)) · Kabul",
+      "dispute_adjudication": "الیکشنی جیڑہ Afghanistan ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "مشورتی / بلدیاتی",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · آئینی بنیات",
+          "detail": "Afghanistan — مشورتی / بلدیاتی (Kabul)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیاتی کانودی کاگد",
+          "detail": "2004 آئین (بند (2021))"
+        },
+        {
+          "year": "2018",
+          "title": "برجم بوتگیں الیکشن",
+          "detail": "2018-10-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "مشورتی / بلدیاتی",
+          "body": "ملکی کانود رد ءَ N/A عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "سروکی ءُ نامینگ",
+          "title": "2004 آئین (بند (2021))",
+          "body": "Kabul"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Bicameral",
+          "body": "34 Provinces"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "Afghanistan — مشورتی / بلدیاتی",
+          "body": "Kabul (2018-10-01)"
+        }
+      ]
+    },
+    "AM": {
+      "name": "Armenia",
+      "capital": "Yerevan",
+      "emb_name": "Armenia — آزاتیں کمیشن",
+      "emb_native": "Հայաստանի Հանրապետության կենտրոնական ընտրական հանձնաժողով",
+      "chamber_name": "Azgayin Zhoghov (National Assembly)",
+      "legal_citation": "آئین (Armenia) (2015), مادگ 194",
+      "legal_summary": "Armenia — آزاتیں کمیشن یک آزاتیں کمیشن ات کہ آئی بنجا Yerevan انت۔ کانودی بنیات: آئین (Armenia) (2015), مادگ 194۔",
+      "elections_conducted": "Azgayin Zhoghov (National Assembly) (Unicameral، List Proportional Representation) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (Armenia) (2015), مادگ 194 · Yerevan",
+      "dispute_adjudication": "الیکشنی جیڑہ Armenia ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "105 · West Asia",
+      "timeline": [
+        {
+          "year": "1995",
+          "title": "01 · آئینی بنیات",
+          "detail": "Armenia — آزاتیں کمیشن (Yerevan)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیاتی کانودی کاگد",
+          "detail": "آئین (Armenia) (2015), مادگ 194"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "برجم بوتگیں الیکشن",
+          "title": "List Proportional Representation",
+          "body": "Azgayin Zhoghov (National Assembly) (Unicameral، List Proportional Representation) الیکشن برجم داریت۔"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Unicameral",
+          "body": "11 (10 Marzer & Yerevan Capital)"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "Armenia — آزاتیں کمیشن",
+          "body": "Yerevan (2026-06-07)"
+        }
+      ]
+    },
+    "AZ": {
+      "name": "Azerbaijan",
+      "capital": "Baku",
+      "emb_name": "Azerbaijan — آزاتیں کمیشن",
+      "emb_native": "Azərbaycan Respublikasının Mərkəzi Seçki Komissiyası",
+      "chamber_name": "Milli Majlis (National Assembly)",
+      "legal_citation": "آئین (Azerbaijan)",
+      "legal_summary": "Azerbaijan — آزاتیں کمیشن یک آزاتیں کمیشن ات کہ آئی بنجا Baku انت۔ کانودی بنیات: آئین (Azerbaijan)۔",
+      "elections_conducted": "Milli Majlis (National Assembly) (Unicameral، First-Past-the-Post (FPTP)) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (Azerbaijan) · Baku",
+      "dispute_adjudication": "الیکشنی جیڑہ Azerbaijan ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "125 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · آئینی بنیات",
+          "detail": "Azerbaijan — آزاتیں کمیشن (Baku)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیاتی کانودی کاگد",
+          "detail": "آئین (Azerbaijan)"
+        },
+        {
+          "year": "2024",
+          "title": "برجم بوتگیں الیکشن",
+          "detail": "2024-09-01"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "برجم بوتگیں الیکشن",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Milli Majlis (National Assembly) (Unicameral، First-Past-the-Post (FPTP)) الیکشن برجم داریت۔"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Unicameral",
+          "body": "66 Districts, 12 Cities & 1 Autonomous Republic (Nakhchivan)"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "Azerbaijan — آزاتیں کمیشن",
+          "body": "Baku (2005-01-01)"
+        }
+      ]
+    },
+    "BD": {
+      "name": "Bangladesh",
+      "capital": "Dhaka",
+      "emb_name": "Bangladesh — آزاتیں کمیشن",
+      "emb_native": "বাংলাদেশ নির্বাচন কমিশন",
+      "chamber_name": "Jatiya Sangsad (Parliament)",
+      "legal_citation": "آئین (Bangladesh), مادگ 118–126",
+      "legal_summary": "Bangladesh — آزاتیں کمیشن یک آزاتیں کمیشن ات کہ آئی بنجا Dhaka انت۔ کانودی بنیات: آئین (Bangladesh), مادگ 118–126۔",
+      "elections_conducted": "Jatiya Sangsad (Parliament) (Unicameral، First-Past-the-Post (FPTP)) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (Bangladesh), مادگ 118–126 · Dhaka",
+      "dispute_adjudication": "الیکشنی جیڑہ Bangladesh ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "350 · South Asia",
+      "timeline": [
+        {
+          "year": "1972",
+          "title": "01 · آئینی بنیات",
+          "detail": "Bangladesh — آزاتیں کمیشن (Dhaka)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیاتی کانودی کاگد",
+          "detail": "آئین (Bangladesh), مادگ 118–126"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "برجم بوتگیں الیکشن",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Jatiya Sangsad (Parliament) (Unicameral، First-Past-the-Post (FPTP)) الیکشن برجم داریت۔"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Unicameral",
+          "body": "8 Divisions (64 Districts)"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "Bangladesh — آزاتیں کمیشن",
+          "body": "Dhaka (2026-02-12)"
+        }
+      ]
+    },
+    "BH": {
+      "name": "Bahrain",
+      "capital": "Manama",
+      "emb_name": "Bahrain — سرکاری / وزارت",
+      "emb_native": "اللجنة العليا للإشراف على سلامة الانتخاب",
+      "chamber_name": "Majlis Al-Nuwab (Council of Representatives)",
+      "legal_citation": "2002 آئین (Bahrain)",
+      "legal_summary": "Bahrain — سرکاری / وزارت یک سرکاری / وزارت ات کہ آئی بنجا Manama انت۔ کانودی بنیات: 2002 آئین (Bahrain)۔",
+      "elections_conducted": "Majlis Al-Nuwab (Council of Representatives) (Bicameral، Two-Round Majority) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ 20 عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "2002 آئین (Bahrain) · Manama",
+      "dispute_adjudication": "الیکشنی جیڑہ Bahrain ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "40 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · آئینی بنیات",
+          "detail": "Bahrain — سرکاری / وزارت (Manama)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیاتی کانودی کاگد",
+          "detail": "2002 آئین (Bahrain)"
+        },
+        {
+          "year": "2022",
+          "title": "برجم بوتگیں الیکشن",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2022-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "20",
+          "body": "ملکی کانود رد ءَ 20 عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "برجم بوتگیں الیکشن",
+          "title": "Two-Round Majority",
+          "body": "Majlis Al-Nuwab (Council of Representatives) (Bicameral، Two-Round Majority) الیکشن برجم داریت۔"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Bicameral",
+          "body": "4 Governorates"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "Bahrain — سرکاری / وزارت",
+          "body": "Manama (2022-11-01)"
+        }
+      ]
+    },
+    "BN": {
+      "name": "Brunei",
+      "capital": "Bandar Seri Begawan",
+      "emb_name": "Brunei — مشورتی / بلدیاتی",
+      "emb_native": "Majlis Mesyuarat Negeri",
+      "chamber_name": "Majlis Mesyuarat Negara (Legislative Council)",
+      "legal_citation": "1959 آئین (بند (1962))",
+      "legal_summary": "Brunei — مشورتی / بلدیاتی یک مشورتی / بلدیاتی ات کہ آئی بنجا Bandar Seri Begawan انت۔ کانودی بنیات: 1959 آئین (بند (1962))۔",
+      "elections_conducted": "Majlis Mesyuarat Negara (Legislative Council) (Unicameral، Consultative (Appointed Council)) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ N/A عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "1959 آئین (بند (1962)) · Bandar Seri Begawan",
+      "dispute_adjudication": "الیکشنی جیڑہ Brunei ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "مشورتی / بلدیاتی",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "بنیاتی کانودی کاگد",
+          "detail": "1959 آئین (بند (1962))"
+        },
+        {
+          "year": "2023",
+          "title": "برجم بوتگیں الیکشن",
+          "detail": "2023-01-20"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2023-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "مشورتی / بلدیاتی",
+          "body": "ملکی کانود رد ءَ N/A عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "سروکی ءُ نامینگ",
+          "title": "1959 آئین (بند (1962))",
+          "body": "Bandar Seri Begawan"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Unicameral",
+          "body": "4 Districts (Daerah)"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "Brunei — مشورتی / بلدیاتی",
+          "body": "Bandar Seri Begawan (2023-05-01)"
+        }
+      ]
+    },
+    "BT": {
+      "name": "Bhutan",
+      "capital": "Thimphu",
+      "emb_name": "Bhutan — آزاتیں کمیشن",
+      "emb_native": "རྒྱལ་ཡོངས་འོས་བསྡུའི་ལྷན་ཚོགས།",
+      "chamber_name": "Tshogdu (National Assembly)",
+      "legal_citation": "آئین (بادشاہی Bhutan), مادگ 24",
+      "legal_summary": "Bhutan — آزاتیں کمیشن یک آزاتیں کمیشن ات کہ آئی بنجا Thimphu انت۔ کانودی بنیات: آئین (بادشاہی Bhutan), مادگ 24۔",
+      "elections_conducted": "Tshogdu (National Assembly) (Bicameral، First-Past-the-Post (FPTP)) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (بادشاہی Bhutan), مادگ 24 · Thimphu",
+      "dispute_adjudication": "الیکشنی جیڑہ Bhutan ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "47 · South Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · آئینی بنیات",
+          "detail": "Bhutan — آزاتیں کمیشن (Thimphu)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیاتی کانودی کاگد",
+          "detail": "آئین (بادشاہی Bhutan), مادگ 24"
+        },
+        {
+          "year": "2024",
+          "title": "برجم بوتگیں الیکشن",
+          "detail": "2024-01-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "برجم بوتگیں الیکشن",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Tshogdu (National Assembly) (Bicameral، First-Past-the-Post (FPTP)) الیکشن برجم داریت۔"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Bicameral",
+          "body": "20 Dzongkhags (Districts)"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "Bhutan — آزاتیں کمیشن",
+          "body": "Thimphu (2018-10-01)"
+        }
+      ]
+    },
+    "CN": {
+      "name": "China",
+      "capital": "Beijing",
+      "emb_name": "China — سرکاری / وزارت",
+      "emb_native": "全国人民代表大会常务委员会",
+      "chamber_name": "Quanguo Renmin Daibiao Dahui (National People's Congress)",
+      "legal_citation": "آئین (عوام جمھوریہ China) (1982)",
+      "legal_summary": "China — سرکاری / وزارت یک سرکاری / وزارت ات کہ آئی بنجا Beijing انت۔ کانودی بنیات: آئین (عوام جمھوریہ China) (1982)۔",
+      "elections_conducted": "Quanguo Renmin Daibiao Dahui (National People's Congress) (Unicameral، Indirect Tiered Congress) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (عوام جمھوریہ China) (1982) · Beijing",
+      "dispute_adjudication": "الیکشنی جیڑہ China ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "2,977 · East Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · آئینی بنیات",
+          "detail": "China — سرکاری / وزارت (Beijing)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیاتی کانودی کاگد",
+          "detail": "آئین (عوام جمھوریہ China) (1982)"
+        },
+        {
+          "year": "2023",
+          "title": "برجم بوتگیں الیکشن",
+          "detail": "2023-03-05"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "برجم بوتگیں الیکشن",
+          "title": "Indirect Tiered Congress",
+          "body": "Quanguo Renmin Daibiao Dahui (National People's Congress) (Unicameral، Indirect Tiered Congress) الیکشن برجم داریت۔"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Unicameral",
+          "body": "34 (23 Provinces, 5 Autonomous Regions, 4 Municipalities & 2 SARs)"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "China — سرکاری / وزارت",
+          "body": "Beijing (2020-01-01)"
+        }
+      ]
+    },
+    "CY": {
+      "name": "Cyprus",
+      "capital": "Nicosia",
+      "emb_name": "Cyprus — سرکاری / وزارت",
+      "emb_native": "Κεντρική Υπηρεσία Εκλογών",
+      "chamber_name": "Vouli Antiprosopon (House of Representatives)",
+      "legal_citation": "آئین (جمھوریہ Cyprus) (1960), مادگ 62",
+      "legal_summary": "Cyprus — سرکاری / وزارت یک سرکاری / وزارت ات کہ آئی بنجا Nicosia انت۔ کانودی بنیات: آئین (جمھوریہ Cyprus) (1960), مادگ 62۔",
+      "elections_conducted": "Vouli Antiprosopon (House of Representatives) (Unicameral، List Proportional Representation) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (جمھوریہ Cyprus) (1960), مادگ 62 · Nicosia",
+      "dispute_adjudication": "الیکشنی جیڑہ Cyprus ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "56 · West Asia",
+      "timeline": [
+        {
+          "year": "1960",
+          "title": "01 · آئینی بنیات",
+          "detail": "Cyprus — سرکاری / وزارت (Nicosia)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیاتی کانودی کاگد",
+          "detail": "آئین (جمھوریہ Cyprus) (1960), مادگ 62"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "برجم بوتگیں الیکشن",
+          "title": "List Proportional Representation",
+          "body": "Vouli Antiprosopon (House of Representatives) (Unicameral، List Proportional Representation) الیکشن برجم داریت۔"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "Cyprus — سرکاری / وزارت",
+          "body": "Nicosia (2021-06-01)"
+        }
+      ]
+    },
+    "GE": {
+      "name": "Georgia",
+      "capital": "Tbilisi",
+      "emb_name": "Georgia — آزاتیں کمیشن",
+      "emb_native": "საქართველოს ცენტრალური საარჩევნო კომისია",
+      "chamber_name": "Sakartvelos Parlamenti (Parliament)",
+      "legal_citation": "آئین (Georgia)",
+      "legal_summary": "Georgia — آزاتیں کمیشن یک آزاتیں کمیشن ات کہ آئی بنجا Tbilisi انت۔ کانودی بنیات: آئین (Georgia)۔",
+      "elections_conducted": "Sakartvelos Parlamenti (Parliament) (Unicameral، List Proportional Representation) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (Georgia) · Tbilisi",
+      "dispute_adjudication": "الیکشنی جیڑہ Georgia ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "150 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · آئینی بنیات",
+          "detail": "Georgia — آزاتیں کمیشن (Tbilisi)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیاتی کانودی کاگد",
+          "detail": "آئین (Georgia)"
+        },
+        {
+          "year": "2024",
+          "title": "برجم بوتگیں الیکشن",
+          "detail": "2024-10-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "برجم بوتگیں الیکشن",
+          "title": "List Proportional Representation",
+          "body": "Sakartvelos Parlamenti (Parliament) (Unicameral، List Proportional Representation) الیکشن برجم داریت۔"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Unicameral",
+          "body": "12 (9 Regions, 2 Autonomous Republics & Tbilisi Capital)"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "Georgia — آزاتیں کمیشن",
+          "body": "Tbilisi (2005-01-01)"
+        }
+      ]
+    },
+    "ID": {
+      "name": "Indonesia",
+      "capital": "Jakarta",
+      "emb_name": "Indonesia — آزاتیں کمیشن",
+      "emb_native": "Komisi Pemilihan Umum Republik Indonesia",
+      "chamber_name": "Dewan Perwakilan Rakyat (House of Representatives)",
+      "legal_citation": "1945 آئین (مادگ 22E)",
+      "legal_summary": "Indonesia — آزاتیں کمیشن یک آزاتیں کمیشن ات کہ آئی بنجا Jakarta انت۔ کانودی بنیات: 1945 آئین (مادگ 22E)۔",
+      "elections_conducted": "Dewan Perwakilan Rakyat (House of Representatives) (Unicameral، List Proportional Representation) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ 17 عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "1945 آئین (مادگ 22E) · Jakarta",
+      "dispute_adjudication": "الیکشنی جیڑہ Indonesia ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "580 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · آئینی بنیات",
+          "detail": "Indonesia — آزاتیں کمیشن (Jakarta)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیاتی کانودی کاگد",
+          "detail": "1945 آئین (مادگ 22E)"
+        },
+        {
+          "year": "2024",
+          "title": "برجم بوتگیں الیکشن",
+          "detail": "2024-02-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "17",
+          "body": "ملکی کانود رد ءَ 17 عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "برجم بوتگیں الیکشن",
+          "title": "List Proportional Representation",
+          "body": "Dewan Perwakilan Rakyat (House of Representatives) (Unicameral، List Proportional Representation) الیکشن برجم داریت۔"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Unicameral",
+          "body": "38 Provinces (including Special Regions)"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "Indonesia — آزاتیں کمیشن",
+          "body": "Jakarta (2024-02-01)"
+        }
+      ]
+    },
+    "IL": {
+      "name": "Israel",
+      "capital": "Jerusalem",
+      "emb_name": "Israel — ھواریں چارگ",
+      "emb_native": "ועדת הבחירות המרכזית",
+      "chamber_name": "Knesset (Parliament)",
+      "legal_citation": "بنیاتی کانود: کنیسٹ (1958)",
+      "legal_summary": "Israel — ھواریں چارگ یک ھواریں چارگ ات کہ آئی بنجا Jerusalem انت۔ کانودی بنیات: بنیاتی کانود: کنیسٹ (1958)۔",
+      "elections_conducted": "Knesset (Parliament) (Unicameral، List Proportional Representation) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "بنیاتی کانود: کنیسٹ (1958) · Jerusalem",
+      "dispute_adjudication": "الیکشنی جیڑہ Israel ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "120 · West Asia",
+      "timeline": [
+        {
+          "year": "1949",
+          "title": "01 · آئینی بنیات",
+          "detail": "Israel — ھواریں چارگ (Jerusalem)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیاتی کانودی کاگد",
+          "detail": "بنیاتی کانود: کنیسٹ (1958)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "برجم بوتگیں الیکشن",
+          "title": "List Proportional Representation",
+          "body": "Knesset (Parliament) (Unicameral، List Proportional Representation) الیکشن برجم داریت۔"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "Israel — ھواریں چارگ",
+          "body": "Jerusalem (2005-01-01)"
+        }
+      ]
+    },
+    "IN": {
+      "name": "India",
+      "capital": "New Delhi",
+      "emb_name": "India — آزاتیں کمیشن",
+      "emb_native": "भारत निर्वाचन आयोग",
+      "chamber_name": "Lok Sabha (House of the People)",
+      "legal_citation": "آئین (India), مادگ 324",
+      "legal_summary": "India — آزاتیں کمیشن یک آزاتیں کمیشن ات کہ آئی بنجا New Delhi انت۔ کانودی بنیات: آئین (India), مادگ 324۔",
+      "elections_conducted": "Lok Sabha (House of the People) (Bicameral، First-Past-the-Post (FPTP)) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (India), مادگ 324 · New Delhi",
+      "dispute_adjudication": "الیکشنی جیڑہ India ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "543 · South Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · آئینی بنیات",
+          "detail": "آئین (India), مادگ 324 · 1950"
+        },
+        {
+          "year": "1951",
+          "title": "بنیاتی کانودی کاگد",
+          "detail": "India — آزاتیں کمیشن · 1951"
+        },
+        {
+          "year": "2013",
+          "title": "EVM + VVPAT",
+          "detail": "EVM + VVPAT · 2013"
+        },
+        {
+          "year": "2023",
+          "title": "سروکی ءُ نامینگ",
+          "detail": "India — آزاتیں کمیشن · 2023"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "برجم بوتگیں الیکشن",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Lok Sabha (House of the People) (Bicameral، First-Past-the-Post (FPTP)) الیکشن برجم داریت۔"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Bicameral",
+          "body": "36 (28 States & 8 Union Territories)"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "India — آزاتیں کمیشن",
+          "body": "New Delhi (2022-08-01)"
+        }
+      ]
+    },
+    "IQ": {
+      "name": "Iraq",
+      "capital": "Baghdad",
+      "emb_name": "Iraq — آزاتیں کمیشن",
+      "emb_native": "المفوضية العليا المستقلة للانتخابات",
+      "chamber_name": "Council of Representatives of Iraq",
+      "legal_citation": "2005 آئین (Iraq), مادگ 102",
+      "legal_summary": "Iraq — آزاتیں کمیشن یک آزاتیں کمیشن ات کہ آئی بنجا Baghdad انت۔ کانودی بنیات: 2005 آئین (Iraq), مادگ 102۔",
+      "elections_conducted": "Council of Representatives of Iraq (Unicameral، Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "2005 آئین (Iraq), مادگ 102 · Baghdad",
+      "dispute_adjudication": "الیکشنی جیڑہ Iraq ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "329 · West Asia",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · آئینی بنیات",
+          "detail": "Iraq — آزاتیں کمیشن (Baghdad)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیاتی کانودی کاگد",
+          "detail": "2005 آئین (Iraq), مادگ 102"
+        },
+        {
+          "year": "2025",
+          "title": "برجم بوتگیں الیکشن",
+          "detail": "2025-11-11"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2022-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "برجم بوتگیں الیکشن",
+          "title": "Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)",
+          "body": "Council of Representatives of Iraq (Unicameral، Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) الیکشن برجم داریت۔"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Unicameral",
+          "body": "19 Governorates (including 4 in Kurdistan Region)"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "Iraq — آزاتیں کمیشن",
+          "body": "Baghdad (2022-01-01)"
+        }
+      ]
+    },
+    "IR": {
+      "name": "Iran",
+      "capital": "Tehran",
+      "emb_name": "Iran — ھواریں چارگ",
+      "emb_native": "شورای نگهبان و ستاد انتخابات کشور",
+      "chamber_name": "Majles Shoraye Eslami (Islamic Parliament of Iran)",
+      "legal_citation": "آئین (اسلامی جمھوریہ Iran), مادگ 99",
+      "legal_summary": "Iran — ھواریں چارگ یک ھواریں چارگ ات کہ آئی بنجا Tehran انت۔ کانودی بنیات: آئین (اسلامی جمھوریہ Iran), مادگ 99۔",
+      "elections_conducted": "Majles Shoraye Eslami (Islamic Parliament of Iran) (Unicameral، Two-Round Majority) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (اسلامی جمھوریہ Iran), مادگ 99 · Tehran",
+      "dispute_adjudication": "الیکشنی جیڑہ Iran ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "290 · South Asia",
+      "timeline": [
+        {
+          "year": "1979",
+          "title": "01 · آئینی بنیات",
+          "detail": "Iran — ھواریں چارگ (Tehran)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیاتی کانودی کاگد",
+          "detail": "آئین (اسلامی جمھوریہ Iran), مادگ 99"
+        },
+        {
+          "year": "2024",
+          "title": "برجم بوتگیں الیکشن",
+          "detail": "2024-05-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2022-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "برجم بوتگیں الیکشن",
+          "title": "Two-Round Majority",
+          "body": "Majles Shoraye Eslami (Islamic Parliament of Iran) (Unicameral، Two-Round Majority) الیکشن برجم داریت۔"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Unicameral",
+          "body": "31 Provinces"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "Iran — ھواریں چارگ",
+          "body": "Tehran (2022-05-01)"
+        }
+      ]
+    },
+    "JO": {
+      "name": "Jordan",
+      "capital": "Amman",
+      "emb_name": "Jordan — آزاتیں کمیشن",
+      "emb_native": "الهيئة المستقلة للانتخاب",
+      "chamber_name": "Majlis Al-Nuwaab (House of Representatives)",
+      "legal_citation": "آئین (Jordan) (2011 ترمیم), مادگ 67",
+      "legal_summary": "Jordan — آزاتیں کمیشن یک آزاتیں کمیشن ات کہ آئی بنجا Amman انت۔ کانودی بنیات: آئین (Jordan) (2011 ترمیم), مادگ 67۔",
+      "elections_conducted": "Majlis Al-Nuwaab (House of Representatives) (Bicameral، Parallel / Mixed Dual-Ballot) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (Jordan) (2011 ترمیم), مادگ 67 · Amman",
+      "dispute_adjudication": "الیکشنی جیڑہ Jordan ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "138 · West Asia",
+      "timeline": [
+        {
+          "year": "2012",
+          "title": "01 · آئینی بنیات",
+          "detail": "Jordan — آزاتیں کمیشن (Amman)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیاتی کانودی کاگد",
+          "detail": "آئین (Jordan) (2011 ترمیم), مادگ 67"
+        },
+        {
+          "year": "2024",
+          "title": "برجم بوتگیں الیکشن",
+          "detail": "2024-09-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2024-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "برجم بوتگیں الیکشن",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Majlis Al-Nuwaab (House of Representatives) (Bicameral، Parallel / Mixed Dual-Ballot) الیکشن برجم داریت۔"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Bicameral",
+          "body": "12 Governorates"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "Jordan — آزاتیں کمیشن",
+          "body": "Amman (2024-10-01)"
+        }
+      ]
+    },
+    "JP": {
+      "name": "Japan",
+      "capital": "Tokyo",
+      "emb_name": "Japan — سرکاری / وزارت",
+      "emb_native": "中央選挙管理会",
+      "chamber_name": "Shugiin (House of Representatives)",
+      "legal_citation": "آئین (Japan) (1947), مادگ 43–47",
+      "legal_summary": "Japan — سرکاری / وزارت یک سرکاری / وزارت ات کہ آئی بنجا Tokyo انت۔ کانودی بنیات: آئین (Japan) (1947), مادگ 43–47۔",
+      "elections_conducted": "Shugiin (House of Representatives) (Bicameral، Parallel / Mixed Dual-Ballot) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (Japan) (1947), مادگ 43–47 · Tokyo",
+      "dispute_adjudication": "الیکشنی جیڑہ Japan ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "465 · East Asia",
+      "timeline": [
+        {
+          "year": "1952",
+          "title": "01 · آئینی بنیات",
+          "detail": "Japan — سرکاری / وزارت (Tokyo)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیاتی کانودی کاگد",
+          "detail": "آئین (Japan) (1947), مادگ 43–47"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "برجم بوتگیں الیکشن",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Shugiin (House of Representatives) (Bicameral، Parallel / Mixed Dual-Ballot) الیکشن برجم داریت۔"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Bicameral",
+          "body": "47 Prefectures"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "Japan — سرکاری / وزارت",
+          "body": "Tokyo (2022-07-01)"
+        }
+      ]
+    },
+    "KG": {
+      "name": "Kyrgyzstan",
+      "capital": "Bishkek",
+      "emb_name": "Kyrgyzstan — آزاتیں کمیشن",
+      "emb_native": "Кыргыз Республикасынын Борбордук шайлоо комиссиясы",
+      "chamber_name": "Jogorku Kenesh (Supreme Council)",
+      "legal_citation": "آئین (Kyrgyzstan) (2021), مادگ 2 & 107",
+      "legal_summary": "Kyrgyzstan — آزاتیں کمیشن یک آزاتیں کمیشن ات کہ آئی بنجا Bishkek انت۔ کانودی بنیات: آئین (Kyrgyzstan) (2021), مادگ 2 & 107۔",
+      "elections_conducted": "Jogorku Kenesh (Supreme Council) (Unicameral، Single Non-Transferable Vote (SNTV)) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (Kyrgyzstan) (2021), مادگ 2 & 107 · Bishkek",
+      "dispute_adjudication": "الیکشنی جیڑہ Kyrgyzstan ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "90 · Central Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · آئینی بنیات",
+          "detail": "Kyrgyzstan — آزاتیں کمیشن (Bishkek)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیاتی کانودی کاگد",
+          "detail": "آئین (Kyrgyzstan) (2021), مادگ 2 & 107"
+        },
+        {
+          "year": "2025",
+          "title": "برجم بوتگیں الیکشن",
+          "detail": "2025-11-30"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2021-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "برجم بوتگیں الیکشن",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Jogorku Kenesh (Supreme Council) (Unicameral، Single Non-Transferable Vote (SNTV)) الیکشن برجم داریت۔"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Unicameral",
+          "body": "9 (7 Regions & 2 Cities: Bishkek, Osh)"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "Kyrgyzstan — آزاتیں کمیشن",
+          "body": "Bishkek (2021-11-01)"
+        }
+      ]
+    },
+    "KH": {
+      "name": "Cambodia",
+      "capital": "Phnom Penh",
+      "emb_name": "Cambodia — آزاتیں کمیشن",
+      "emb_native": "គណៈកម្មាធិការជាតិរៀបចំការបោះឆ្នោត",
+      "chamber_name": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly)",
+      "legal_citation": "آئین (Cambodia) (مادگ 150 نوک)",
+      "legal_summary": "Cambodia — آزاتیں کمیشن یک آزاتیں کمیشن ات کہ آئی بنجا Phnom Penh انت۔ کانودی بنیات: آئین (Cambodia) (مادگ 150 نوک)۔",
+      "elections_conducted": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral، List Proportional Representation) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (Cambodia) (مادگ 150 نوک) · Phnom Penh",
+      "dispute_adjudication": "الیکشنی جیڑہ Cambodia ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "125 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1997",
+          "title": "01 · آئینی بنیات",
+          "detail": "Cambodia — آزاتیں کمیشن (Phnom Penh)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیاتی کانودی کاگد",
+          "detail": "آئین (Cambodia) (مادگ 150 نوک)"
+        },
+        {
+          "year": "2023",
+          "title": "برجم بوتگیں الیکشن",
+          "detail": "2023-07-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2019-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "برجم بوتگیں الیکشن",
+          "title": "List Proportional Representation",
+          "body": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral، List Proportional Representation) الیکشن برجم داریت۔"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Bicameral",
+          "body": "25 (24 Provinces & Phnom Penh Municipality)"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "Cambodia — آزاتیں کمیشن",
+          "body": "Phnom Penh (2019-12-01)"
+        }
+      ]
+    },
+    "KP": {
+      "name": "North Korea",
+      "capital": "Pyongyang",
+      "emb_name": "North Korea — سرکاری / وزارت",
+      "emb_native": "조선민주주의인민공화국 중앙선거지도위원회",
+      "chamber_name": "Choe Go In Min Hoe Ui (Supreme People's Assembly)",
+      "legal_citation": "سوشلسٹ آئین (North Korea)",
+      "legal_summary": "North Korea — سرکاری / وزارت یک سرکاری / وزارت ات کہ آئی بنجا Pyongyang انت۔ کانودی بنیات: سوشلسٹ آئین (North Korea)۔",
+      "elections_conducted": "Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral، Single-Candidate Constituency (State-Guided)) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ 17 عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "سوشلسٹ آئین (North Korea) · Pyongyang",
+      "dispute_adjudication": "الیکشنی جیڑہ North Korea ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "687 · East Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "بنیاتی کانودی کاگد",
+          "detail": "سوشلسٹ آئین (North Korea)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "17",
+          "body": "ملکی کانود رد ءَ 17 عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "برجم بوتگیں الیکشن",
+          "title": "Single-Candidate Constituency (State-Guided)",
+          "body": "Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral، Single-Candidate Constituency (State-Guided)) الیکشن برجم داریت۔"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Unicameral",
+          "body": "9 Provinces & 4 Special Cities"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "North Korea — سرکاری / وزارت",
+          "body": "Pyongyang (2005-01-01)"
+        }
+      ]
+    },
+    "KR": {
+      "name": "South Korea",
+      "capital": "Seoul",
+      "emb_name": "South Korea — آزاتیں کمیشن",
+      "emb_native": "중앙선거관리위원회",
+      "chamber_name": "Kuk Hoe (National Assembly)",
+      "legal_citation": "آئین جمھوریہ Korea, مادگ 114–116",
+      "legal_summary": "South Korea — آزاتیں کمیشن یک آزاتیں کمیشن ات کہ آئی بنجا Seoul انت۔ کانودی بنیات: آئین جمھوریہ Korea, مادگ 114–116۔",
+      "elections_conducted": "Kuk Hoe (National Assembly) (Unicameral، Semi-Mixed-Member Proportional) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین جمھوریہ Korea, مادگ 114–116 · Seoul",
+      "dispute_adjudication": "الیکشنی جیڑہ South Korea ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "300 · East Asia",
+      "timeline": [
+        {
+          "year": "1963",
+          "title": "01 · آئینی بنیات",
+          "detail": "South Korea — آزاتیں کمیشن (Seoul)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیاتی کانودی کاگد",
+          "detail": "آئین جمھوریہ Korea, مادگ 114–116"
+        },
+        {
+          "year": "2024",
+          "title": "برجم بوتگیں الیکشن",
+          "detail": "2024-04-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "برجم بوتگیں الیکشن",
+          "title": "Semi-Mixed-Member Proportional",
+          "body": "Kuk Hoe (National Assembly) (Unicameral، Semi-Mixed-Member Proportional) الیکشن برجم داریت۔"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Unicameral",
+          "body": "17 (9 Provinces, 6 Metropolitan Cities, 1 Special City & 1 Self-Governing City)"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "South Korea — آزاتیں کمیشن",
+          "body": "Seoul (2005-01-01)"
+        }
+      ]
+    },
+    "KW": {
+      "name": "Kuwait",
+      "capital": "Kuwait City",
+      "emb_name": "Kuwait — سرکاری / وزارت",
+      "emb_native": "إدارة شؤون الانتخابات",
+      "chamber_name": "Majles Al-Ommah (National Assembly)",
+      "legal_citation": "1962 آئین (Kuwait) (بند (2024))",
+      "legal_summary": "Kuwait — سرکاری / وزارت یک سرکاری / وزارت ات کہ آئی بنجا Kuwait City انت۔ کانودی بنیات: 1962 آئین (Kuwait) (بند (2024))۔",
+      "elections_conducted": "Majles Al-Ommah (National Assembly) (Unicameral، Single Non-Transferable Vote (SNTV)) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ 21 عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "1962 آئین (Kuwait) (بند (2024)) · Kuwait City",
+      "dispute_adjudication": "الیکشنی جیڑہ Kuwait ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "65 · West Asia",
+      "timeline": [
+        {
+          "year": "1962",
+          "title": "01 · آئینی بنیات",
+          "detail": "Kuwait — سرکاری / وزارت (Kuwait City)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیاتی کانودی کاگد",
+          "detail": "1962 آئین (Kuwait) (بند (2024))"
+        },
+        {
+          "year": "2024",
+          "title": "برجم بوتگیں الیکشن",
+          "detail": "2024-04-04"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "21",
+          "body": "ملکی کانود رد ءَ 21 عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "برجم بوتگیں الیکشن",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Majles Al-Ommah (National Assembly) (Unicameral، Single Non-Transferable Vote (SNTV)) الیکشن برجم داریت۔"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Unicameral",
+          "body": "6 Governorates"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "Kuwait — سرکاری / وزارت",
+          "body": "Kuwait City (2024-02-01)"
+        }
+      ]
+    },
+    "KZ": {
+      "name": "Kazakhstan",
+      "capital": "Astana",
+      "emb_name": "Kazakhstan — آزاتیں کمیشن",
+      "emb_native": "Қазақстан Республикасы Орталық сайлау комиссиясы",
+      "chamber_name": "Kurultai",
+      "legal_citation": "2026 بدل آئین (Kazakhstan)",
+      "legal_summary": "Kazakhstan — آزاتیں کمیشن یک آزاتیں کمیشن ات کہ آئی بنجا Astana انت۔ کانودی بنیات: 2026 بدل آئین (Kazakhstan)۔",
+      "elections_conducted": "Kurultai (Unicameral، List Proportional Representation) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "2026 بدل آئین (Kazakhstan) · Astana",
+      "dispute_adjudication": "الیکشنی جیڑہ Kazakhstan ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "145 · Central Asia",
+      "timeline": [
+        {
+          "year": "1993",
+          "title": "برجم بوتگیں الیکشن",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "1995",
+          "title": "01 · آئینی بنیات",
+          "detail": "Kazakhstan — آزاتیں کمیشن (Astana)"
+        },
+        {
+          "year": "2023",
+          "title": "برجم بوتگیں الیکشن",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2026-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "برجم بوتگیں الیکشن",
+          "title": "List Proportional Representation",
+          "body": "Kurultai (Unicameral، List Proportional Representation) الیکشن برجم داریت۔"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Unicameral",
+          "body": "20 (17 Regions & 3 Cities: Astana, Almaty, Shymkent)"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "Kazakhstan — آزاتیں کمیشن",
+          "body": "Astana (2026-07-01)"
+        }
+      ]
+    },
+    "LA": {
+      "name": "Laos",
+      "capital": "Vientiane",
+      "emb_name": "Laos — سرکاری / وزارت",
+      "emb_native": "ຄະນະກຳມະການເລືອກຕັ້ງລະດັບຊາດ",
+      "chamber_name": "Sapha Heng Xat (National Assembly)",
+      "legal_citation": "آئین (Laos)",
+      "legal_summary": "Laos — سرکاری / وزارت یک سرکاری / وزارت ات کہ آئی بنجا Vientiane انت۔ کانودی بنیات: آئین (Laos)۔",
+      "elections_conducted": "Sapha Heng Xat (National Assembly) (Unicameral، First-Past-the-Post (FPTP)) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (Laos) · Vientiane",
+      "dispute_adjudication": "الیکشنی جیڑہ Laos ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "175 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "بنیاتی کانودی کاگد",
+          "detail": "آئین (Laos)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "برجم بوتگیں الیکشن",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Sapha Heng Xat (National Assembly) (Unicameral، First-Past-the-Post (FPTP)) الیکشن برجم داریت۔"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Unicameral",
+          "body": "18 (17 Provinces & Vientiane Prefecture)"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "Laos — سرکاری / وزارت",
+          "body": "Vientiane (2026-02-22)"
+        }
+      ]
+    },
+    "LB": {
+      "name": "Lebanon",
+      "capital": "Beirut",
+      "emb_name": "Lebanon — ھواریں چارگ",
+      "emb_native": "هيئة الإشراف على الانتخابات",
+      "chamber_name": "Majlis Al-Nuwwab (National Assembly)",
+      "legal_citation": "آئین (Lebanon)",
+      "legal_summary": "Lebanon — ھواریں چارگ یک ھواریں چارگ ات کہ آئی بنجا Beirut انت۔ کانودی بنیات: آئین (Lebanon)۔",
+      "elections_conducted": "Majlis Al-Nuwwab (National Assembly) (Unicameral، List Proportional Representation) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ 21 عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (Lebanon) · Beirut",
+      "dispute_adjudication": "الیکشنی جیڑہ Lebanon ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "128 · West Asia",
+      "timeline": [
+        {
+          "year": "2017",
+          "title": "01 · آئینی بنیات",
+          "detail": "Lebanon — ھواریں چارگ (Beirut)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیاتی کانودی کاگد",
+          "detail": "آئین (Lebanon)"
+        },
+        {
+          "year": "2022",
+          "title": "برجم بوتگیں الیکشن",
+          "detail": "2022-05-15"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "21",
+          "body": "ملکی کانود رد ءَ 21 عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "برجم بوتگیں الیکشن",
+          "title": "List Proportional Representation",
+          "body": "Majlis Al-Nuwwab (National Assembly) (Unicameral، List Proportional Representation) الیکشن برجم داریت۔"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Unicameral",
+          "body": "9 Governorates"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "Lebanon — ھواریں چارگ",
+          "body": "Beirut (2020-01-01)"
+        }
+      ]
+    },
+    "LK": {
+      "name": "Sri Lanka",
+      "capital": "Sri Jayawardenepura Kotte",
+      "emb_name": "Sri Lanka — آزاتیں کمیشن",
+      "emb_native": "මැතිවරණ කොමිෂන් සභාව",
+      "chamber_name": "Parliament",
+      "legal_citation": "آئین (Sri Lanka), بھرزگ XIV A (19th & 21st ترمیم)",
+      "legal_summary": "Sri Lanka — آزاتیں کمیشن یک آزاتیں کمیشن ات کہ آئی بنجا Sri Jayawardenepura Kotte انت۔ کانودی بنیات: آئین (Sri Lanka), بھرزگ XIV A (19th & 21st ترمیم)۔",
+      "elections_conducted": "Parliament (Unicameral، List Proportional Representation) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (Sri Lanka), بھرزگ XIV A (19th & 21st ترمیم) · Sri Jayawardenepura Kotte",
+      "dispute_adjudication": "الیکشنی جیڑہ Sri Lanka ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "225 · South Asia",
+      "timeline": [
+        {
+          "year": "2015",
+          "title": "01 · آئینی بنیات",
+          "detail": "Sri Lanka — آزاتیں کمیشن (Sri Jayawardenepura Kotte)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیاتی کانودی کاگد",
+          "detail": "آئین (Sri Lanka), بھرزگ XIV A (19th & 21st ترمیم)"
+        },
+        {
+          "year": "2024",
+          "title": "برجم بوتگیں الیکشن",
+          "detail": "2024-11-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "برجم بوتگیں الیکشن",
+          "title": "List Proportional Representation",
+          "body": "Parliament (Unicameral، List Proportional Representation) الیکشن برجم داریت۔"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Unicameral",
+          "body": "9 Provinces (25 Districts)"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "Sri Lanka — آزاتیں کمیشن",
+          "body": "Sri Jayawardenepura Kotte (2005-01-01)"
+        }
+      ]
+    },
+    "MM": {
+      "name": "Myanmar",
+      "capital": "Naypyidaw",
+      "emb_name": "Myanmar — سرکاری / وزارت",
+      "emb_native": "ပြည်ထောင်စု ရွေးကောက်ပွဲ ကော်မရှင်",
+      "chamber_name": "Pyithu Hluttaw (House of Representatives)",
+      "legal_citation": "2008 آئین (مادگ 398–403)",
+      "legal_summary": "Myanmar — سرکاری / وزارت یک سرکاری / وزارت ات کہ آئی بنجا Naypyidaw انت۔ کانودی بنیات: 2008 آئین (مادگ 398–403)۔",
+      "elections_conducted": "Pyithu Hluttaw (House of Representatives) (Bicameral، First-Past-the-Post (FPTP)) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "2008 آئین (مادگ 398–403) · Naypyidaw",
+      "dispute_adjudication": "الیکشنی جیڑہ Myanmar ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "440 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2010",
+          "title": "01 · آئینی بنیات",
+          "detail": "Myanmar — سرکاری / وزارت (Naypyidaw)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیاتی کانودی کاگد",
+          "detail": "2008 آئین (مادگ 398–403)"
+        },
+        {
+          "year": "2020",
+          "title": "برجم بوتگیں الیکشن",
+          "detail": "2020-11-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2022-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "برجم بوتگیں الیکشن",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Pyithu Hluttaw (House of Representatives) (Bicameral، First-Past-the-Post (FPTP)) الیکشن برجم داریت۔"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Bicameral",
+          "body": "15 (7 Regions, 7 States & Naypyidaw Union Territory)"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "Myanmar — سرکاری / وزارت",
+          "body": "Naypyidaw (2022-03-01)"
+        }
+      ]
+    },
+    "MN": {
+      "name": "Mongolia",
+      "capital": "Ulaanbaatar",
+      "emb_name": "Mongolia — آزاتیں کمیشن",
+      "emb_native": "Монгол Улсын Сонгуулийн Ерөнхий Хороо",
+      "chamber_name": "Ulsiin Ih Hural (State Great Hural)",
+      "legal_citation": "آئین (Mongolia) (1992)",
+      "legal_summary": "Mongolia — آزاتیں کمیشن یک آزاتیں کمیشن ات کہ آئی بنجا Ulaanbaatar انت۔ کانودی بنیات: آئین (Mongolia) (1992)۔",
+      "elections_conducted": "Ulsiin Ih Hural (State Great Hural) (Unicameral، Parallel / Mixed Dual-Ballot) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (Mongolia) (1992) · Ulaanbaatar",
+      "dispute_adjudication": "الیکشنی جیڑہ Mongolia ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "126 · East Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · آئینی بنیات",
+          "detail": "Mongolia — آزاتیں کمیشن (Ulaanbaatar)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیاتی کانودی کاگد",
+          "detail": "آئین (Mongolia) (1992)"
+        },
+        {
+          "year": "2024",
+          "title": "برجم بوتگیں الیکشن",
+          "detail": "2024-06-28"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2024-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "برجم بوتگیں الیکشن",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Ulsiin Ih Hural (State Great Hural) (Unicameral، Parallel / Mixed Dual-Ballot) الیکشن برجم داریت۔"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Unicameral",
+          "body": "22 (21 Aimags & Ulaanbaatar Capital City)"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "Mongolia — آزاتیں کمیشن",
+          "body": "Ulaanbaatar (2024-06-01)"
+        }
+      ]
+    },
+    "MV": {
+      "name": "Maldives",
+      "capital": "Malé",
+      "emb_name": "Maldives — آزاتیں کمیشن",
+      "emb_native": "އިލެކްޝަންސް ކޮމިޝަން",
+      "chamber_name": "Majlis (People's Majlis)",
+      "legal_citation": "آئین (جمھوریہ Maldives) (2008), مادگ 167–178",
+      "legal_summary": "Maldives — آزاتیں کمیشن یک آزاتیں کمیشن ات کہ آئی بنجا Malé انت۔ کانودی بنیات: آئین (جمھوریہ Maldives) (2008), مادگ 167–178۔",
+      "elections_conducted": "Majlis (People's Majlis) (Unicameral، First-Past-the-Post (FPTP)) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (جمھوریہ Maldives) (2008), مادگ 167–178 · Malé",
+      "dispute_adjudication": "الیکشنی جیڑہ Maldives ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "93 · South Asia",
+      "timeline": [
+        {
+          "year": "2008",
+          "title": "01 · آئینی بنیات",
+          "detail": "Maldives — آزاتیں کمیشن (Malé)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیاتی کانودی کاگد",
+          "detail": "آئین (جمھوریہ Maldives) (2008), مادگ 167–178"
+        },
+        {
+          "year": "2024",
+          "title": "برجم بوتگیں الیکشن",
+          "detail": "2024-04-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "برجم بوتگیں الیکشن",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Majlis (People's Majlis) (Unicameral، First-Past-the-Post (FPTP)) الیکشن برجم داریت۔"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Unicameral",
+          "body": "20 Atolls & 5 Cities"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "Maldives — آزاتیں کمیشن",
+          "body": "Malé (2024-04-01)"
+        }
+      ]
+    },
+    "MY": {
+      "name": "Malaysia",
+      "capital": "Kuala Lumpur",
+      "emb_name": "Malaysia — آزاتیں کمیشن",
+      "emb_native": "Suruhanjaya Pilihan Raya Malaysia",
+      "chamber_name": "Dewan Rakyat (House of Representatives)",
+      "legal_citation": "وفاقی آئین (Malaysia), مادگ 113–120",
+      "legal_summary": "Malaysia — آزاتیں کمیشن یک آزاتیں کمیشن ات کہ آئی بنجا Kuala Lumpur انت۔ کانودی بنیات: وفاقی آئین (Malaysia), مادگ 113–120۔",
+      "elections_conducted": "Dewan Rakyat (House of Representatives) (Bicameral، First-Past-the-Post (FPTP)) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "وفاقی آئین (Malaysia), مادگ 113–120 · Kuala Lumpur",
+      "dispute_adjudication": "الیکشنی جیڑہ Malaysia ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "223 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1957",
+          "title": "01 · آئینی بنیات",
+          "detail": "Malaysia — آزاتیں کمیشن (Kuala Lumpur)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیاتی کانودی کاگد",
+          "detail": "وفاقی آئین (Malaysia), مادگ 113–120"
+        },
+        {
+          "year": "2022",
+          "title": "برجم بوتگیں الیکشن",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2022-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "برجم بوتگیں الیکشن",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Dewan Rakyat (House of Representatives) (Bicameral، First-Past-the-Post (FPTP)) الیکشن برجم داریت۔"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Bicameral",
+          "body": "16 (13 States & 3 Federal Territories)"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "Malaysia — آزاتیں کمیشن",
+          "body": "Kuala Lumpur (2022-12-01)"
+        }
+      ]
+    },
+    "NP": {
+      "name": "Nepal",
+      "capital": "Kathmandu",
+      "emb_name": "Nepal — آزاتیں کمیشن",
+      "emb_native": "निर्वाचन आयोग, नेपाल",
+      "chamber_name": "Pratinidhi Sabha (House of Representatives)",
+      "legal_citation": "آئین (Nepal) (2015), بھر 24 (مادگ 245–247)",
+      "legal_summary": "Nepal — آزاتیں کمیشن یک آزاتیں کمیشن ات کہ آئی بنجا Kathmandu انت۔ کانودی بنیات: آئین (Nepal) (2015), بھر 24 (مادگ 245–247)۔",
+      "elections_conducted": "Pratinidhi Sabha (House of Representatives) (Bicameral، Parallel Mixed (FPTP + List PR)) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (Nepal) (2015), بھر 24 (مادگ 245–247) · Kathmandu",
+      "dispute_adjudication": "الیکشنی جیڑہ Nepal ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "275 · South Asia",
+      "timeline": [
+        {
+          "year": "1951",
+          "title": "01 · آئینی بنیات",
+          "detail": "Nepal — آزاتیں کمیشن (Kathmandu)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیاتی کانودی کاگد",
+          "detail": "آئین (Nepal) (2015), بھر 24 (مادگ 245–247)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "برجم بوتگیں الیکشن",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Pratinidhi Sabha (House of Representatives) (Bicameral، Parallel Mixed (FPTP + List PR)) الیکشن برجم داریت۔"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Bicameral",
+          "body": "7 Provinces (77 Districts)"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "Nepal — آزاتیں کمیشن",
+          "body": "Kathmandu (2026-01-25)"
+        }
+      ]
+    },
+    "OM": {
+      "name": "Oman",
+      "capital": "Muscat",
+      "emb_name": "Oman — سرکاری / وزارت",
+      "emb_native": "اللجنة الرئيسية للانتخابات",
+      "chamber_name": "Majles A'Shura (Shura Council)",
+      "legal_citation": "بنیاتی رھبند (ریاست) (2021 شاہی فرمان)",
+      "legal_summary": "Oman — سرکاری / وزارت یک سرکاری / وزارت ات کہ آئی بنجا Muscat انت۔ کانودی بنیات: بنیاتی رھبند (ریاست) (2021 شاہی فرمان)۔",
+      "elections_conducted": "Majles A'Shura (Shura Council) (Bicameral، Single Non-Transferable Vote (SNTV)) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ 21 عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "بنیاتی رھبند (ریاست) (2021 شاہی فرمان) · Muscat",
+      "dispute_adjudication": "الیکشنی جیڑہ Oman ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "90 · West Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · آئینی بنیات",
+          "detail": "Oman — سرکاری / وزارت (Muscat)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیاتی کانودی کاگد",
+          "detail": "بنیاتی رھبند (ریاست) (2021 شاہی فرمان)"
+        },
+        {
+          "year": "2023",
+          "title": "برجم بوتگیں الیکشن",
+          "detail": "2023-10-29"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2023-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "21",
+          "body": "ملکی کانود رد ءَ 21 عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "برجم بوتگیں الیکشن",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Majles A'Shura (Shura Council) (Bicameral، Single Non-Transferable Vote (SNTV)) الیکشن برجم داریت۔"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Bicameral",
+          "body": "11 Governorates"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "Oman — سرکاری / وزارت",
+          "body": "Muscat (2023-11-01)"
+        }
+      ]
+    },
+    "PH": {
+      "name": "Philippines",
+      "capital": "Manila",
+      "emb_name": "Philippines — آزاتیں کمیشن",
+      "emb_native": "Komisyon sa Halalan",
+      "chamber_name": "Kapulungan Ng Mga Kinatawan (House of Representatives)",
+      "legal_citation": "1987 آئین Philippines, مادگ IX-C",
+      "legal_summary": "Philippines — آزاتیں کمیشن یک آزاتیں کمیشن ات کہ آئی بنجا Manila انت۔ کانودی بنیات: 1987 آئین Philippines, مادگ IX-C۔",
+      "elections_conducted": "Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral، Parallel / Mixed Dual-Ballot) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "1987 آئین Philippines, مادگ IX-C · Manila",
+      "dispute_adjudication": "الیکشنی جیڑہ Philippines ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "317 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1940",
+          "title": "01 · آئینی بنیات",
+          "detail": "Philippines — آزاتیں کمیشن (Manila)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیاتی کانودی کاگد",
+          "detail": "1987 آئین Philippines, مادگ IX-C"
+        },
+        {
+          "year": "2025",
+          "title": "برجم بوتگیں الیکشن",
+          "detail": "2025-05-12"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2025-05-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "برجم بوتگیں الیکشن",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral، Parallel / Mixed Dual-Ballot) الیکشن برجم داریت۔"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Bicameral",
+          "body": "18 Regions (82 Provinces)"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "Philippines — آزاتیں کمیشن",
+          "body": "Manila (2025-05-12)"
+        }
+      ]
+    },
+    "PK": {
+      "name": "Pakistan",
+      "capital": "Islamabad",
+      "emb_name": "الیکشن کمیشن آف پاکستان",
+      "emb_native": "الیکشن کمیشن آف پاکستان",
+      "chamber_name": "National Assembly",
+      "legal_citation": "آئین (Pakistan), بھر VIII (مادگ 213–226)",
+      "legal_summary": "الیکشن کمیشن آف پاکستان یک آزاتیں کمیشن ات کہ آئی بنجا Islamabad انت۔ کانودی بنیات: آئین (Pakistan), بھر VIII (مادگ 213–226)۔",
+      "elections_conducted": "National Assembly (Bicameral، First-Past-the-Post (FPTP)) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (Pakistan), بھر VIII (مادگ 213–226) · Islamabad",
+      "dispute_adjudication": "الیکشنی جیڑہ Pakistan ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "266 · South Asia",
+      "timeline": [
+        {
+          "year": "1956",
+          "title": "01 · آئینی بنیات",
+          "detail": "الیکشن کمیشن آف پاکستان (Islamabad)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیاتی کانودی کاگد",
+          "detail": "آئین (Pakistan), بھر VIII (مادگ 213–226)"
+        },
+        {
+          "year": "2024",
+          "title": "برجم بوتگیں الیکشن",
+          "detail": "2024-02-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "برجم بوتگیں الیکشن",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "National Assembly (Bicameral، First-Past-the-Post (FPTP)) الیکشن برجم داریت۔"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Bicameral",
+          "body": "4 Provinces & 1 Federal Territory (ICT)"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "الیکشن کمیشن آف پاکستان",
+          "body": "Islamabad (2024-04-01)"
+        }
+      ]
+    },
+    "PS": {
+      "name": "Palestine",
+      "capital": "East Jerusalem",
+      "emb_name": "Palestine — آزاتیں کمیشن",
+      "emb_native": "لجنة الانتخابات المركزية الفلسطينية",
+      "chamber_name": "Palestine",
+      "legal_citation": "فلسطینی بنیاتی کانود",
+      "legal_summary": "Palestine — آزاتیں کمیشن یک آزاتیں کمیشن ات کہ آئی بنجا East Jerusalem انت۔ کانودی بنیات: فلسطینی بنیاتی کانود۔",
+      "elections_conducted": "Palestine (not_applicable، Not applicable) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ — عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "فلسطینی بنیاتی کانود · East Jerusalem",
+      "dispute_adjudication": "الیکشنی جیڑہ Palestine ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "0 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · آئینی بنیات",
+          "detail": "Palestine — آزاتیں کمیشن (East Jerusalem)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیاتی کانودی کاگد",
+          "detail": "فلسطینی بنیاتی کانود"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2026-12-27)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "—",
+          "body": "ملکی کانود رد ءَ — عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "برجم بوتگیں الیکشن",
+          "title": "Not applicable",
+          "body": "Palestine (not_applicable، Not applicable) الیکشن برجم داریت۔"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "not_applicable",
+          "body": "16 Governorates (11 West Bank, 5 Gaza Strip)"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "Palestine — آزاتیں کمیشن",
+          "body": "East Jerusalem (2026-12-27)"
+        }
+      ]
+    },
+    "QA": {
+      "name": "Qatar",
+      "capital": "Doha",
+      "emb_name": "Qatar — مشورتی / بلدیاتی",
+      "emb_native": "اللجنة الإشرافية على انتخابات مجلس الشورى",
+      "chamber_name": "Majlis Al-Shura (Shura Council)",
+      "legal_citation": "آئین (Qatar) (ترمیم · 2024 ریفرنڈم)",
+      "legal_summary": "Qatar — مشورتی / بلدیاتی یک مشورتی / بلدیاتی ات کہ آئی بنجا Doha انت۔ کانودی بنیات: آئین (Qatar) (ترمیم · 2024 ریفرنڈم)۔",
+      "elections_conducted": "Majlis Al-Shura (Shura Council) (Unicameral، Consultative (Appointed Council)) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (Qatar) (ترمیم · 2024 ریفرنڈم) · Doha",
+      "dispute_adjudication": "الیکشنی جیڑہ Qatar ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "مشورتی / بلدیاتی",
+      "timeline": [
+        {
+          "year": "2021",
+          "title": "01 · آئینی بنیات",
+          "detail": "Qatar — مشورتی / بلدیاتی (Doha)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیاتی کانودی کاگد",
+          "detail": "آئین (Qatar) (ترمیم · 2024 ریفرنڈم)"
+        },
+        {
+          "year": "2025",
+          "title": "برجم بوتگیں الیکشن",
+          "detail": "2025-10-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2025-11-13)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "مشورتی / بلدیاتی",
+          "body": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "سروکی ءُ نامینگ",
+          "title": "آئین (Qatar) (ترمیم · 2024 ریفرنڈم)",
+          "body": "Doha"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Unicameral",
+          "body": "8 Municipalities"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "Qatar — مشورتی / بلدیاتی",
+          "body": "Doha (2025-11-13)"
+        }
+      ]
+    },
+    "SA": {
+      "name": "Saudi Arabia",
+      "capital": "Riyadh",
+      "emb_name": "Saudi Arabia — مشورتی / بلدیاتی",
+      "emb_native": "اللجنة العامة للانتخابات البلدية",
+      "chamber_name": "Majlis Ash-Shura (Shura Council)",
+      "legal_citation": "بنیاتی کانود (حکمرانی) (1992)",
+      "legal_summary": "Saudi Arabia — مشورتی / بلدیاتی یک مشورتی / بلدیاتی ات کہ آئی بنجا Riyadh انت۔ کانودی بنیات: بنیاتی کانود (حکمرانی) (1992)۔",
+      "elections_conducted": "Majlis Ash-Shura (Shura Council) (Unicameral، Consultative (Appointed Council)) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ N/A عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "بنیاتی کانود (حکمرانی) (1992) · Riyadh",
+      "dispute_adjudication": "الیکشنی جیڑہ Saudi Arabia ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "مشورتی / بلدیاتی",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "برجم بوتگیں الیکشن",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2005",
+          "title": "برجم بوتگیں الیکشن",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2015",
+          "title": "برجم بوتگیں الیکشن",
+          "detail": "2024-09-02"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "مشورتی / بلدیاتی",
+          "body": "ملکی کانود رد ءَ N/A عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "سروکی ءُ نامینگ",
+          "title": "بنیاتی کانود (حکمرانی) (1992)",
+          "body": "Riyadh"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Unicameral",
+          "body": "13 Administrative Regions"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "Saudi Arabia — مشورتی / بلدیاتی",
+          "body": "Riyadh (2020-10-01)"
+        }
+      ]
+    },
+    "SG": {
+      "name": "Singapore",
+      "capital": "Singapore",
+      "emb_name": "Singapore — سرکاری / وزارت",
+      "emb_native": "Jabatan Pilihan Raya Singapura",
+      "chamber_name": "Parliament",
+      "legal_citation": "آئین (Singapore), بھر VI",
+      "legal_summary": "Singapore — سرکاری / وزارت یک سرکاری / وزارت ات کہ آئی بنجا Singapore انت۔ کانودی بنیات: آئین (Singapore), بھر VI۔",
+      "elections_conducted": "Parliament (Unicameral، Multi-Member GRC & SMC (FPTP)) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ 21 عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (Singapore), بھر VI · Singapore",
+      "dispute_adjudication": "الیکشنی جیڑہ Singapore ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "108 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · آئینی بنیات",
+          "detail": "Singapore — سرکاری / وزارت (Singapore)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیاتی کانودی کاگد",
+          "detail": "آئین (Singapore), بھر VI"
+        },
+        {
+          "year": "2025",
+          "title": "برجم بوتگیں الیکشن",
+          "detail": "2025-05-03"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2025-05-03)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "21",
+          "body": "ملکی کانود رد ءَ 21 عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "برجم بوتگیں الیکشن",
+          "title": "Multi-Member GRC & SMC (FPTP)",
+          "body": "Parliament (Unicameral، Multi-Member GRC & SMC (FPTP)) الیکشن برجم داریت۔"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Unicameral",
+          "body": "City-State (5 CDC Districts; dynamic SMCs & GRCs)"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "Singapore — سرکاری / وزارت",
+          "body": "Singapore (2025-05-03)"
+        }
+      ]
+    },
+    "SY": {
+      "name": "Syria",
+      "capital": "Damascus",
+      "emb_name": "Syria — مشورتی / بلدیاتی",
+      "emb_native": "اللجنة القضائية العليا للانتخابات",
+      "chamber_name": "Majlis ash-Sha'ab (People's Assembly)",
+      "legal_citation": "2025 عبوری آئینی اعلان (2024)",
+      "legal_summary": "Syria — مشورتی / بلدیاتی یک مشورتی / بلدیاتی ات کہ آئی بنجا Damascus انت۔ کانودی بنیات: 2025 عبوری آئینی اعلان (2024)۔",
+      "elections_conducted": "Majlis ash-Sha'ab (People's Assembly) (Unicameral، Transitional (2025 Constitutional Declaration)) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "2025 عبوری آئینی اعلان (2024) · Damascus",
+      "dispute_adjudication": "الیکشنی جیڑہ Syria ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "مشورتی / بلدیاتی",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "برجم بوتگیں الیکشن",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2024",
+          "title": "برجم بوتگیں الیکشن",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2025",
+          "title": "برجم بوتگیں الیکشن",
+          "detail": "2025-10-05"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "مشورتی / بلدیاتی",
+          "body": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "سروکی ءُ نامینگ",
+          "title": "2025 عبوری آئینی اعلان (2024)",
+          "body": "Damascus"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Unicameral",
+          "body": "14 Governorates"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "Syria — مشورتی / بلدیاتی",
+          "body": "Damascus (2025-12-18)"
+        }
+      ]
+    },
+    "TH": {
+      "name": "Thailand",
+      "capital": "Bangkok",
+      "emb_name": "Thailand — آزاتیں کمیشن",
+      "emb_native": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "chamber_name": "Saphaphuthan Ratsadon (House of Representatives)",
+      "legal_citation": "2017 آئین (Thailand), بھرزگ XII (بھر 222–227)",
+      "legal_summary": "Thailand — آزاتیں کمیشن یک آزاتیں کمیشن ات کہ آئی بنجا Bangkok انت۔ کانودی بنیات: 2017 آئین (Thailand), بھرزگ XII (بھر 222–227)۔",
+      "elections_conducted": "Saphaphuthan Ratsadon (House of Representatives) (Bicameral، Parallel Mixed (FPTP + List PR)) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "2017 آئین (Thailand), بھرزگ XII (بھر 222–227) · Bangkok",
+      "dispute_adjudication": "الیکشنی جیڑہ Thailand ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · آئینی بنیات",
+          "detail": "Thailand — آزاتیں کمیشن (Bangkok)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیاتی کانودی کاگد",
+          "detail": "2017 آئین (Thailand), بھرزگ XII (بھر 222–227)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "برجم بوتگیں الیکشن",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Saphaphuthan Ratsadon (House of Representatives) (Bicameral، Parallel Mixed (FPTP + List PR)) الیکشن برجم داریت۔"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Bicameral",
+          "body": "77 (76 Provinces & Bangkok Special Administrative Area)"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "Thailand — آزاتیں کمیشن",
+          "body": "Bangkok (2024-07-26)"
+        }
+      ]
+    },
+    "TJ": {
+      "name": "Tajikistan",
+      "capital": "Dushanbe",
+      "emb_name": "Tajikistan — سرکاری / وزارت",
+      "emb_native": "Комиссияи марказии интихобот ва раъйпурсӣ",
+      "chamber_name": "Majlisi namoyandogon (House of Representatives)",
+      "legal_citation": "آئین (Tajikistan)",
+      "legal_summary": "Tajikistan — سرکاری / وزارت یک سرکاری / وزارت ات کہ آئی بنجا Dushanbe انت۔ کانودی بنیات: آئین (Tajikistan)۔",
+      "elections_conducted": "Majlisi namoyandogon (House of Representatives) (Bicameral، Parallel Mixed (FPTP + List PR)) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (Tajikistan) · Dushanbe",
+      "dispute_adjudication": "الیکشنی جیڑہ Tajikistan ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "63 · Central Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · آئینی بنیات",
+          "detail": "Tajikistan — سرکاری / وزارت (Dushanbe)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیاتی کانودی کاگد",
+          "detail": "آئین (Tajikistan)"
+        },
+        {
+          "year": "2025",
+          "title": "برجم بوتگیں الیکشن",
+          "detail": "2025-03-02"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2021-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "برجم بوتگیں الیکشن",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Majlisi namoyandogon (House of Representatives) (Bicameral، Parallel Mixed (FPTP + List PR)) الیکشن برجم داریت۔"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Bicameral",
+          "body": "5 (2 Regions, GBAO Autonomous Region, Districts of Republican Subordination & Dushanbe)"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "Tajikistan — سرکاری / وزارت",
+          "body": "Dushanbe (2021-12-01)"
+        }
+      ]
+    },
+    "TL": {
+      "name": "Timor-Leste",
+      "capital": "Dili",
+      "emb_name": "Timor-Leste — آزاتیں کمیشن",
+      "emb_native": "Comissão Nacional de Eleições",
+      "chamber_name": "National Parliament",
+      "legal_citation": "آئین (Timor-Leste), بھر 65",
+      "legal_summary": "Timor-Leste — آزاتیں کمیشن یک آزاتیں کمیشن ات کہ آئی بنجا Dili انت۔ کانودی بنیات: آئین (Timor-Leste), بھر 65۔",
+      "elections_conducted": "National Parliament (Unicameral، List Proportional Representation) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ 17 عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (Timor-Leste), بھر 65 · Dili",
+      "dispute_adjudication": "الیکشنی جیڑہ Timor-Leste ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "65 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · آئینی بنیات",
+          "detail": "Timor-Leste — آزاتیں کمیشن (Dili)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیاتی کانودی کاگد",
+          "detail": "آئین (Timor-Leste), بھر 65"
+        },
+        {
+          "year": "2023",
+          "title": "برجم بوتگیں الیکشن",
+          "detail": "2023-05-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2007-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "17",
+          "body": "ملکی کانود رد ءَ 17 عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "برجم بوتگیں الیکشن",
+          "title": "List Proportional Representation",
+          "body": "National Parliament (Unicameral، List Proportional Representation) الیکشن برجم داریت۔"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Unicameral",
+          "body": "14 (13 Municipalities & Oecusse Special Region)"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "Timor-Leste — آزاتیں کمیشن",
+          "body": "Dili (2007-06-01)"
+        }
+      ]
+    },
+    "TM": {
+      "name": "Turkmenistan",
+      "capital": "Ashgabat",
+      "emb_name": "Turkmenistan — سرکاری / وزارت",
+      "emb_native": "Türkmenistanda saýlawlary we sala salşyklary geçirmek boýunça merkezi topar",
+      "chamber_name": "Mejlis (Assembly)",
+      "legal_citation": "آئین (Turkmenistan)",
+      "legal_summary": "Turkmenistan — سرکاری / وزارت یک سرکاری / وزارت ات کہ آئی بنجا Ashgabat انت۔ کانودی بنیات: آئین (Turkmenistan)۔",
+      "elections_conducted": "Mejlis (Assembly) (Unicameral، First-Past-the-Post (FPTP)) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (Turkmenistan) · Ashgabat",
+      "dispute_adjudication": "الیکشنی جیڑہ Turkmenistan ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "125 · Central Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · آئینی بنیات",
+          "detail": "Turkmenistan — سرکاری / وزارت (Ashgabat)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیاتی کانودی کاگد",
+          "detail": "آئین (Turkmenistan)"
+        },
+        {
+          "year": "2023",
+          "title": "برجم بوتگیں الیکشن",
+          "detail": "2023-03-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "برجم بوتگیں الیکشن",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Mejlis (Assembly) (Unicameral، First-Past-the-Post (FPTP)) الیکشن برجم داریت۔"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Unicameral",
+          "body": "6 (5 Welayats & Ashgabat Capital City)"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "Turkmenistan — سرکاری / وزارت",
+          "body": "Ashgabat (2005-01-01)"
+        }
+      ]
+    },
+    "TR": {
+      "name": "Turkey",
+      "capital": "Ankara",
+      "emb_name": "Turkey — آزاتیں کمیشن",
+      "emb_native": "Yüksek Seçim Kurulu",
+      "chamber_name": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye)",
+      "legal_citation": "آئین (جمھوریہ Turkey) (1982), مادگ 79",
+      "legal_summary": "Turkey — آزاتیں کمیشن یک آزاتیں کمیشن ات کہ آئی بنجا Ankara انت۔ کانودی بنیات: آئین (جمھوریہ Turkey) (1982), مادگ 79۔",
+      "elections_conducted": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral، List Proportional Representation) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (جمھوریہ Turkey) (1982), مادگ 79 · Ankara",
+      "dispute_adjudication": "الیکشنی جیڑہ Turkey ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "600 · West Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · آئینی بنیات",
+          "detail": "Turkey — آزاتیں کمیشن (Ankara)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیاتی کانودی کاگد",
+          "detail": "آئین (جمھوریہ Turkey) (1982), مادگ 79"
+        },
+        {
+          "year": "2023",
+          "title": "برجم بوتگیں الیکشن",
+          "detail": "2023-05-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2018-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "برجم بوتگیں الیکشن",
+          "title": "List Proportional Representation",
+          "body": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral، List Proportional Representation) الیکشن برجم داریت۔"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Unicameral",
+          "body": "81 Provinces"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "Turkey — آزاتیں کمیشن",
+          "body": "Ankara (2018-06-01)"
+        }
+      ]
+    },
+    "UZ": {
+      "name": "Uzbekistan",
+      "capital": "Tashkent",
+      "emb_name": "Uzbekistan — آزاتیں کمیشن",
+      "emb_native": "Oʻzbekiston Respublikasi Markaziy saylov komissiyasi",
+      "chamber_name": "Qonunchilik palatasi (Legislative Chamber)",
+      "legal_citation": "آئین (Uzbekistan) (2023 بدل)",
+      "legal_summary": "Uzbekistan — آزاتیں کمیشن یک آزاتیں کمیشن ات کہ آئی بنجا Tashkent انت۔ کانودی بنیات: آئین (Uzbekistan) (2023 بدل)۔",
+      "elections_conducted": "Qonunchilik palatasi (Legislative Chamber) (Bicameral، Parallel / Mixed Dual-Ballot) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (Uzbekistan) (2023 بدل) · Tashkent",
+      "dispute_adjudication": "الیکشنی جیڑہ Uzbekistan ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "150 · Central Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · آئینی بنیات",
+          "detail": "Uzbekistan — آزاتیں کمیشن (Tashkent)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیاتی کانودی کاگد",
+          "detail": "آئین (Uzbekistan) (2023 بدل)"
+        },
+        {
+          "year": "2024",
+          "title": "برجم بوتگیں الیکشن",
+          "detail": "2024-10-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2024-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "برجم بوتگیں الیکشن",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Qonunchilik palatasi (Legislative Chamber) (Bicameral، Parallel / Mixed Dual-Ballot) الیکشن برجم داریت۔"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Bicameral",
+          "body": "14 (12 Regions, Karakalpakstan Autonomous Republic & Tashkent City)"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "Uzbekistan — آزاتیں کمیشن",
+          "body": "Tashkent (2024-11-01)"
+        }
+      ]
+    },
+    "VN": {
+      "name": "Vietnam",
+      "capital": "Hanoi",
+      "emb_name": "Vietnam — سرکاری / وزارت",
+      "emb_native": "Hội đồng Bầu cử Quốc gia",
+      "chamber_name": "Quoc-Hoi (National Assembly)",
+      "legal_citation": "2013 آئین (Vietnam), مادگ 117",
+      "legal_summary": "Vietnam — سرکاری / وزارت یک سرکاری / وزارت ات کہ آئی بنجا Hanoi انت۔ کانودی بنیات: 2013 آئین (Vietnam), مادگ 117۔",
+      "elections_conducted": "Quoc-Hoi (National Assembly) (Unicameral، Two-Round Majority) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "2013 آئین (Vietnam), مادگ 117 · Hanoi",
+      "dispute_adjudication": "الیکشنی جیڑہ Vietnam ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1946",
+          "title": "برجم بوتگیں الیکشن",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2013",
+          "title": "برجم بوتگیں الیکشن",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2025",
+          "title": "برجم بوتگیں الیکشن",
+          "detail": "2026-03-15"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "برجم بوتگیں الیکشن",
+          "title": "Two-Round Majority",
+          "body": "Quoc-Hoi (National Assembly) (Unicameral، Two-Round Majority) الیکشن برجم داریت۔"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Unicameral",
+          "body": "34 (28 Provinces & 6 Centrally Governed Cities)"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "Vietnam — سرکاری / وزارت",
+          "body": "Hanoi (2021-03-01)"
+        }
+      ]
+    },
+    "YE": {
+      "name": "Yemen",
+      "capital": "Aden",
+      "emb_name": "Yemen — آزاتیں کمیشن",
+      "emb_native": "اللجنة العليا للانتخابات والاستفتاء",
+      "chamber_name": "Majlis Annowab (House of Representatives)",
+      "legal_citation": "آئین (Yemen) (1991, ترمیم 2001)",
+      "legal_summary": "Yemen — آزاتیں کمیشن یک آزاتیں کمیشن ات کہ آئی بنجا Aden انت۔ کانودی بنیات: آئین (Yemen) (1991, ترمیم 2001)۔",
+      "elections_conducted": "Majlis Annowab (House of Representatives) (Bicameral، First-Past-the-Post (FPTP)) الیکشن برجم داریت۔",
+      "voter_registry_model": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (Yemen) (1991, ترمیم 2001) · Aden",
+      "dispute_adjudication": "الیکشنی جیڑہ Yemen ءِ آمیدگسانی توک ءَ گیشّینگ بنت۔",
+      "chamber_sub": "301 · West Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · آئینی بنیات",
+          "detail": "Yemen — آزاتیں کمیشن (Aden)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیاتی کانودی کاگد",
+          "detail": "آئین (Yemen) (1991, ترمیم 2001)"
+        },
+        {
+          "year": "2003",
+          "title": "برجم بوتگیں الیکشن",
+          "detail": "2003-04-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · راجدپتری نشان",
+          "detail": "IPU Parline / Wikidata (2019-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "ملکی کانود رد ءَ 18 عمر ءِ شھریانی ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "برجم بوتگیں الیکشن",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Majlis Annowab (House of Representatives) (Bicameral، First-Past-the-Post (FPTP)) الیکشن برجم داریت۔"
+        },
+        {
+          "kicker": "انتزامی بھر",
+          "title": "Bicameral",
+          "body": "22 (21 Governorates & Amanat Al Asimah / Sana'a Municipality)"
+        },
+        {
+          "kicker": "سرکاری ادارہ",
+          "title": "Yemen — آزاتیں کمیشن",
+          "body": "Aden (2019-03-01)"
+        }
+      ]
+    }
+  }
+}

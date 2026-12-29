@@ -1,0 +1,2860 @@
+{
+  "locale": "ks",
+  "ui": {
+    "nav_atlas": "ایٹلس",
+    "nav_knowledge": "ہیچھو تہ کوئز",
+    "nav_search": "ژھانڈو",
+    "nav_countries": "مُلک",
+    "hero_kicker": "ELECTIQ // SOVEREIGN 48",
+    "hero_sub": "ایشیاک 48 مُلک۔ اکھ شہری ایٹلس۔",
+    "hero_enter": "نمائش وُچھو",
+    "hero_vector": "2D نقشہ",
+    "globe_label": "3D گلوب",
+    "globe_pause": "رُکو",
+    "globe_rotate": "پھیرُو",
+    "legend_all": "ساری",
+    "scroll_explore": "بون کن وُچھو",
+    "replay_intro": "دوبارہ وُچھو",
+    "view_civic": "پارلیمنٹ ←",
+    "native_toggle_label": "سرکاری اصلی رسم الخط",
+    "locale_toggle_label": "زبان",
+    "act02_eyebrow": "باب 02 · آئینی دستاویز تہ الیکشن کمیشن",
+    "act03_eyebrow": "باب 03 · علاقہ تہ پارلیمانی حجم",
+    "act04_eyebrow": "باب 04 · شہری ووٹ حق",
+    "act04_title": "ووٹر لسٹ پیٹھہ تصدیق شدہ سیٹ تام",
+    "act04_title_consult": "ووٹر لسٹ پیٹھہ تصدیق شدہ سیٹ تام",
+    "tab_charter": "01 · آئینی بنیاد",
+    "tab_powers": "02 · کمیشنک اختیار تہ لسٹ",
+    "tab_timeline": "03 · تاریخی سنگِ میل",
+    "field_legal_citation": "بنیادی قانونی دستاویز",
+    "field_elections_conducted": "کرنہ آمت انتخابات",
+    "field_voter_registry": "ووٹر رجسٹریشن",
+    "field_leadership": "قیادت تہ تقرری",
+    "field_dispute": "تنازع فیصلہ",
+    "field_admin_territory": "انتظامی تقسیم",
+    "field_simple_majority": "سادہ اکثریت (50%+1)",
+    "field_two_thirds": "دو تہائی حد",
+    "field_full_chamber": "مکمل ایوان",
+    "source_reference": "ذریعہ حوالہ",
+    "official_portal_btn": "سرکاری پورٹل کھولو",
+    "world_heritage": "ثقافتی ورثہ",
+    "official_authority": "سرکاری قومی ادارہ",
+    "archival_plates_title": "آرکائیو تصویریں",
+    "archival_plates_sub": "آرکائیو تصویریں",
+    "close_lightbox": "بند کرو",
+    "role_civic_seat": "سرکاری قومی ادارہ",
+    "role_judicial_or_chamber": "لوک ایوان",
+    "role_cultural_monument": "ثقافتی ورثہ",
+    "lower_chamber": "لوک ایوان",
+    "upper_chamber": "بالا ایوان",
+    "est": "قیام",
+    "age_label": "Age",
+    "open_btn": "Open",
+    "enter_btn": "Enter",
+    "non_electoral_badge": "مشاورتی / بلدیاتی",
+    "non_electoral_note": "مشاورتی / بلدیاتی",
+    "models": {
+      "Independent Commission": "خودمختار کمیشن",
+      "Governmental / Ministry": "سرکاری / وزارت",
+      "Mixed Supervisory": "مخلوط نگرانی",
+      "Consultative / Municipal Framework": "مشاورتی / بلدیاتی"
+    },
+    "models_short": {
+      "Independent Commission": "خودمختار کمیشن",
+      "Governmental / Ministry": "سرکاری",
+      "Mixed Supervisory": "مخلوط نگرانی",
+      "Consultative / Municipal Framework": "مشاورتی"
+    },
+    "across_5_subregions": "مُلک (48)",
+    "continue_atlas": "ایٹلس →",
+    "all_48_states": "ساری 48 مُلک",
+    "footer_tagline": "ایٹلس",
+    "footer_about": "ایشیاک 48 مُلک۔ اکھ شہری ایٹلس۔",
+    "footer_verify": "سرکاری قومی ادارہ",
+    "footer_nav_atlas": "Atlas Entrance (48 Nations)",
+    "footer_nav_knowledge": "ہیچھو تہ کوئز (48)",
+    "gallery_eyebrow": "Plate III · Civic Architecture & Heritage",
+    "gallery_title": "مُلک (48)",
+    "gallery_sub": "Swipe or scrub across every sovereign Asian state's verified parliament or heritage landmark.",
+    "gallery_cluster_cta": "Explore 48-Flag Cluster",
+    "map_eyebrow": "Explore the Map",
+    "map_title": "2D نقشہ (48)",
+    "map_sub": "Hover or tap any country (or small-state pin below) to see who runs elections and open its visual story.",
+    "map_small_states": "Small States:",
+    "dir_eyebrow": "Complete Collection",
+    "dir_title": "ساری 48 مُلک",
+    "dir_all_models": "All Models",
+    "dir_search_ph": "Search country, EMB, capital...",
+    "dir_empty": "No sovereign Asian state matches your current filters.",
+    "dir_reset": "Reset filters",
+    "heritage_prefix": "ثقافتی ورثہ",
+    "ribbon_aria": "Dual continuous strips of all 48 Asian flags and cultural heritage monuments",
+    "search_ph": "ژھانڈو (48)…",
+    "search_empty": "No country matches",
+    "search_quiz_cta": "48-Flag Cluster & Quiz",
+    "knowledge_kicker": "ہیچھو تہ کوئز · 48",
+    "knowledge_title": "ہیچھو تہ کوئز",
+    "knowledge_sub": "ایشیاک 48 مُلک۔ اکھ شہری ایٹلس۔",
+    "tab_cluster": "48 Countries",
+    "tab_quiz": "Quick Quiz",
+    "tab_handbook": "Ask & Search",
+    "sr_South Asia": "مُلک I",
+    "sr_East Asia": "مُلک II",
+    "sr_Southeast Asia": "مُلک III",
+    "sr_Central Asia": "مُلک IV",
+    "sr_West Asia": "مُلک V",
+    "verified_label": "2026-12",
+    "sources_heading": "ذریعہ حوالہ"
+  },
+  "countries": {
+    "AE": {
+      "name": "مُتحدہ عرب امارات",
+      "capital": "ابوٗظہبی",
+      "emb_name": "مُتحدہ عرب امارات — مشاورتی / بلدیاتی",
+      "emb_native": "اللجنة الوطنية للانتخابات",
+      "chamber_name": "Majlis Watani Itihadi (Federal National Council)",
+      "legal_citation": "آئین (مُتحدہ عرب امارات), آرٹیکل 68–92",
+      "legal_summary": "مُتحدہ عرب امارات — مشاورتی / بلدیاتی چھ ابوٗظہبی منز قائم مشاورتی / بلدیاتی۔ قانونی بنیاد: آئین (مُتحدہ عرب امارات), آرٹیکل 68–92۔",
+      "elections_conducted": "Majlis Watani Itihadi (Federal National Council) (Unicameral، Single Non-Transferable Vote (SNTV)) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت 25 عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (مُتحدہ عرب امارات), آرٹیکل 68–92 · ابوٗظہبی",
+      "dispute_adjudication": "انتخابی تنازعہ مُتحدہ عرب امارات عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "مشاورتی / بلدیاتی",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · آئینی بنیاد",
+          "detail": "مُتحدہ عرب امارات — مشاورتی / بلدیاتی (ابوٗظہبی)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (مُتحدہ عرب امارات), آرٹیکل 68–92"
+        },
+        {
+          "year": "2023",
+          "title": "کرنہ آمت انتخابات",
+          "detail": "2023-10-07"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2019-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "مشاورتی / بلدیاتی",
+          "body": "قومی قانون تحت 25 عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "قیادت تہ تقرری",
+          "title": "آئین (مُتحدہ عرب امارات), آرٹیکل 68–92",
+          "body": "ابوٗظہبی"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "7 Emirates"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "مُتحدہ عرب امارات — مشاورتی / بلدیاتی",
+          "body": "ابوٗظہبی (2019-11-01)"
+        }
+      ]
+    },
+    "AF": {
+      "name": "اَفغٲنِستان",
+      "capital": "کابُل",
+      "emb_name": "اَفغٲنِستان — مشاورتی / بلدیاتی",
+      "emb_native": "د افغانستان د ټاکنو خپلواک کمیسیون",
+      "chamber_name": "Wolesi Jirga (House of the People)",
+      "legal_citation": "2004 آئین (معطل (2021))",
+      "legal_summary": "اَفغٲنِستان — مشاورتی / بلدیاتی چھ کابُل منز قائم مشاورتی / بلدیاتی۔ قانونی بنیاد: 2004 آئین (معطل (2021))۔",
+      "elections_conducted": "Wolesi Jirga (House of the People) (Bicameral، Not applicable) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت N/A عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "2004 آئین (معطل (2021)) · کابُل",
+      "dispute_adjudication": "انتخابی تنازعہ اَفغٲنِستان عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "مشاورتی / بلدیاتی",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · آئینی بنیاد",
+          "detail": "اَفغٲنِستان — مشاورتی / بلدیاتی (کابُل)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "2004 آئین (معطل (2021))"
+        },
+        {
+          "year": "2018",
+          "title": "کرنہ آمت انتخابات",
+          "detail": "2018-10-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "مشاورتی / بلدیاتی",
+          "body": "قومی قانون تحت N/A عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "قیادت تہ تقرری",
+          "title": "2004 آئین (معطل (2021))",
+          "body": "کابُل"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Bicameral",
+          "body": "34 Provinces"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "اَفغٲنِستان — مشاورتی / بلدیاتی",
+          "body": "کابُل (2018-10-01)"
+        }
+      ]
+    },
+    "AM": {
+      "name": "آرمینیا",
+      "capital": "یریوان",
+      "emb_name": "آرمینیا — خودمختار کمیشن",
+      "emb_native": "Հայաստանի Հանրապետության կենտրոնական ընտրական հանձնաժողով",
+      "chamber_name": "Azgayin Zhoghov (National Assembly)",
+      "legal_citation": "آئین (آرمینیا) (2015), آرٹیکل 194",
+      "legal_summary": "آرمینیا — خودمختار کمیشن چھ یریوان منز قائم خودمختار کمیشن۔ قانونی بنیاد: آئین (آرمینیا) (2015), آرٹیکل 194۔",
+      "elections_conducted": "Azgayin Zhoghov (National Assembly) (Unicameral، List Proportional Representation) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (آرمینیا) (2015), آرٹیکل 194 · یریوان",
+      "dispute_adjudication": "انتخابی تنازعہ آرمینیا عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "105 · West Asia",
+      "timeline": [
+        {
+          "year": "1995",
+          "title": "01 · آئینی بنیاد",
+          "detail": "آرمینیا — خودمختار کمیشن (یریوان)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (آرمینیا) (2015), آرٹیکل 194"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "کرنہ آمت انتخابات",
+          "title": "List Proportional Representation",
+          "body": "Azgayin Zhoghov (National Assembly) (Unicameral، List Proportional Representation) انتخابات کران چھ۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "11 (10 Marzer & Yerevan Capital)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "آرمینیا — خودمختار کمیشن",
+          "body": "یریوان (2026-06-07)"
+        }
+      ]
+    },
+    "AZ": {
+      "name": "آذرِبایجان",
+      "capital": "Baku",
+      "emb_name": "آذرِبایجان — خودمختار کمیشن",
+      "emb_native": "Azərbaycan Respublikasının Mərkəzi Seçki Komissiyası",
+      "chamber_name": "Milli Majlis (National Assembly)",
+      "legal_citation": "آئین (آذرِبایجان)",
+      "legal_summary": "آذرِبایجان — خودمختار کمیشن چھ Baku منز قائم خودمختار کمیشن۔ قانونی بنیاد: آئین (آذرِبایجان)۔",
+      "elections_conducted": "Milli Majlis (National Assembly) (Unicameral، First-Past-the-Post (FPTP)) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (آذرِبایجان) · Baku",
+      "dispute_adjudication": "انتخابی تنازعہ آذرِبایجان عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "125 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · آئینی بنیاد",
+          "detail": "آذرِبایجان — خودمختار کمیشن (Baku)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (آذرِبایجان)"
+        },
+        {
+          "year": "2024",
+          "title": "کرنہ آمت انتخابات",
+          "detail": "2024-09-01"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "کرنہ آمت انتخابات",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Milli Majlis (National Assembly) (Unicameral، First-Past-the-Post (FPTP)) انتخابات کران چھ۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "66 Districts, 12 Cities & 1 Autonomous Republic (Nakhchivan)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "آذرِبایجان — خودمختار کمیشن",
+          "body": "Baku (2005-01-01)"
+        }
+      ]
+    },
+    "BD": {
+      "name": "بَنٛگلہ دیٖش",
+      "capital": "ڈھاکہ",
+      "emb_name": "بَنٛگلہ دیٖش — خودمختار کمیشن",
+      "emb_native": "বাংলাদেশ নির্বাচন কমিশন",
+      "chamber_name": "Jatiya Sangsad (Parliament)",
+      "legal_citation": "آئین (بَنٛگلہ دیٖش), آرٹیکل 118–126",
+      "legal_summary": "بَنٛگلہ دیٖش — خودمختار کمیشن چھ ڈھاکہ منز قائم خودمختار کمیشن۔ قانونی بنیاد: آئین (بَنٛگلہ دیٖش), آرٹیکل 118–126۔",
+      "elections_conducted": "Jatiya Sangsad (Parliament) (Unicameral، First-Past-the-Post (FPTP)) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (بَنٛگلہ دیٖش), آرٹیکل 118–126 · ڈھاکہ",
+      "dispute_adjudication": "انتخابی تنازعہ بَنٛگلہ دیٖش عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "350 · South Asia",
+      "timeline": [
+        {
+          "year": "1972",
+          "title": "01 · آئینی بنیاد",
+          "detail": "بَنٛگلہ دیٖش — خودمختار کمیشن (ڈھاکہ)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (بَنٛگلہ دیٖش), آرٹیکل 118–126"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "کرنہ آمت انتخابات",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Jatiya Sangsad (Parliament) (Unicameral، First-Past-the-Post (FPTP)) انتخابات کران چھ۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "8 Divisions (64 Districts)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "بَنٛگلہ دیٖش — خودمختار کمیشن",
+          "body": "ڈھاکہ (2026-02-12)"
+        }
+      ]
+    },
+    "BH": {
+      "name": "بحرین",
+      "capital": "Manama",
+      "emb_name": "بحرین — سرکاری / وزارت",
+      "emb_native": "اللجنة العليا للإشراف على سلامة الانتخاب",
+      "chamber_name": "Majlis Al-Nuwab (Council of Representatives)",
+      "legal_citation": "2002 آئین (بحرین)",
+      "legal_summary": "بحرین — سرکاری / وزارت چھ Manama منز قائم سرکاری / وزارت۔ قانونی بنیاد: 2002 آئین (بحرین)۔",
+      "elections_conducted": "Majlis Al-Nuwab (Council of Representatives) (Bicameral، Two-Round Majority) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت 20 عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "2002 آئین (بحرین) · Manama",
+      "dispute_adjudication": "انتخابی تنازعہ بحرین عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "40 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · آئینی بنیاد",
+          "detail": "بحرین — سرکاری / وزارت (Manama)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "2002 آئین (بحرین)"
+        },
+        {
+          "year": "2022",
+          "title": "کرنہ آمت انتخابات",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2022-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "20",
+          "body": "قومی قانون تحت 20 عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "کرنہ آمت انتخابات",
+          "title": "Two-Round Majority",
+          "body": "Majlis Al-Nuwab (Council of Representatives) (Bicameral، Two-Round Majority) انتخابات کران چھ۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Bicameral",
+          "body": "4 Governorates"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "بحرین — سرکاری / وزارت",
+          "body": "Manama (2022-11-01)"
+        }
+      ]
+    },
+    "BN": {
+      "name": "برٛونى",
+      "capital": "Bandar Seri Begawan",
+      "emb_name": "برٛونى — مشاورتی / بلدیاتی",
+      "emb_native": "Majlis Mesyuarat Negeri",
+      "chamber_name": "Majlis Mesyuarat Negara (Legislative Council)",
+      "legal_citation": "1959 آئین (معطل (1962))",
+      "legal_summary": "برٛونى — مشاورتی / بلدیاتی چھ Bandar Seri Begawan منز قائم مشاورتی / بلدیاتی۔ قانونی بنیاد: 1959 آئین (معطل (1962))۔",
+      "elections_conducted": "Majlis Mesyuarat Negara (Legislative Council) (Unicameral، Consultative (Appointed Council)) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت N/A عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "1959 آئین (معطل (1962)) · Bandar Seri Begawan",
+      "dispute_adjudication": "انتخابی تنازعہ برٛونى عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "مشاورتی / بلدیاتی",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "1959 آئین (معطل (1962))"
+        },
+        {
+          "year": "2023",
+          "title": "کرنہ آمت انتخابات",
+          "detail": "2023-01-20"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2023-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "مشاورتی / بلدیاتی",
+          "body": "قومی قانون تحت N/A عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "قیادت تہ تقرری",
+          "title": "1959 آئین (معطل (1962))",
+          "body": "Bandar Seri Begawan"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "4 Districts (Daerah)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "برٛونى — مشاورتی / بلدیاتی",
+          "body": "Bandar Seri Begawan (2023-05-01)"
+        }
+      ]
+    },
+    "BT": {
+      "name": "بھوٗٹان",
+      "capital": "Thimphu",
+      "emb_name": "بھوٗٹان — خودمختار کمیشن",
+      "emb_native": "རྒྱལ་ཡོངས་འོས་བསྡུའི་ལྷན་ཚོགས།",
+      "chamber_name": "Tshogdu (National Assembly)",
+      "legal_citation": "آئین (ریاست بھوٗٹان), آرٹیکل 24",
+      "legal_summary": "بھوٗٹان — خودمختار کمیشن چھ Thimphu منز قائم خودمختار کمیشن۔ قانونی بنیاد: آئین (ریاست بھوٗٹان), آرٹیکل 24۔",
+      "elections_conducted": "Tshogdu (National Assembly) (Bicameral، First-Past-the-Post (FPTP)) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (ریاست بھوٗٹان), آرٹیکل 24 · Thimphu",
+      "dispute_adjudication": "انتخابی تنازعہ بھوٗٹان عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "47 · South Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · آئینی بنیاد",
+          "detail": "بھوٗٹان — خودمختار کمیشن (Thimphu)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (ریاست بھوٗٹان), آرٹیکل 24"
+        },
+        {
+          "year": "2024",
+          "title": "کرنہ آمت انتخابات",
+          "detail": "2024-01-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "کرنہ آمت انتخابات",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Tshogdu (National Assembly) (Bicameral، First-Past-the-Post (FPTP)) انتخابات کران چھ۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Bicameral",
+          "body": "20 Dzongkhags (Districts)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "بھوٗٹان — خودمختار کمیشن",
+          "body": "Thimphu (2018-10-01)"
+        }
+      ]
+    },
+    "CN": {
+      "name": "چیٖن",
+      "capital": "بیٖجنٛگ",
+      "emb_name": "چیٖن — سرکاری / وزارت",
+      "emb_native": "全国人民代表大会常务委员会",
+      "chamber_name": "Quanguo Renmin Daibiao Dahui (National People's Congress)",
+      "legal_citation": "آئین (عوامی جمہوریہ چیٖن) (1982)",
+      "legal_summary": "چیٖن — سرکاری / وزارت چھ بیٖجنٛگ منز قائم سرکاری / وزارت۔ قانونی بنیاد: آئین (عوامی جمہوریہ چیٖن) (1982)۔",
+      "elections_conducted": "Quanguo Renmin Daibiao Dahui (National People's Congress) (Unicameral، Indirect Tiered Congress) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (عوامی جمہوریہ چیٖن) (1982) · بیٖجنٛگ",
+      "dispute_adjudication": "انتخابی تنازعہ چیٖن عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "2,977 · East Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · آئینی بنیاد",
+          "detail": "چیٖن — سرکاری / وزارت (بیٖجنٛگ)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (عوامی جمہوریہ چیٖن) (1982)"
+        },
+        {
+          "year": "2023",
+          "title": "کرنہ آمت انتخابات",
+          "detail": "2023-03-05"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "کرنہ آمت انتخابات",
+          "title": "Indirect Tiered Congress",
+          "body": "Quanguo Renmin Daibiao Dahui (National People's Congress) (Unicameral، Indirect Tiered Congress) انتخابات کران چھ۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "34 (23 Provinces, 5 Autonomous Regions, 4 Municipalities & 2 SARs)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "چیٖن — سرکاری / وزارت",
+          "body": "بیٖجنٛگ (2020-01-01)"
+        }
+      ]
+    },
+    "CY": {
+      "name": "قبرص",
+      "capital": "نِکوسِیا",
+      "emb_name": "قبرص — سرکاری / وزارت",
+      "emb_native": "Κεντρική Υπηρεσία Εκλογών",
+      "chamber_name": "Vouli Antiprosopon (House of Representatives)",
+      "legal_citation": "آئین (جمہوریہ قبرص) (1960), آرٹیکل 62",
+      "legal_summary": "قبرص — سرکاری / وزارت چھ نِکوسِیا منز قائم سرکاری / وزارت۔ قانونی بنیاد: آئین (جمہوریہ قبرص) (1960), آرٹیکل 62۔",
+      "elections_conducted": "Vouli Antiprosopon (House of Representatives) (Unicameral، List Proportional Representation) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (جمہوریہ قبرص) (1960), آرٹیکل 62 · نِکوسِیا",
+      "dispute_adjudication": "انتخابی تنازعہ قبرص عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "56 · West Asia",
+      "timeline": [
+        {
+          "year": "1960",
+          "title": "01 · آئینی بنیاد",
+          "detail": "قبرص — سرکاری / وزارت (نِکوسِیا)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (جمہوریہ قبرص) (1960), آرٹیکل 62"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "کرنہ آمت انتخابات",
+          "title": "List Proportional Representation",
+          "body": "Vouli Antiprosopon (House of Representatives) (Unicameral، List Proportional Representation) انتخابات کران چھ۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "قبرص — سرکاری / وزارت",
+          "body": "نِکوسِیا (2021-06-01)"
+        }
+      ]
+    },
+    "GE": {
+      "name": "جورجِیٛا",
+      "capital": "ٹِبلیسی",
+      "emb_name": "جورجِیٛا — خودمختار کمیشن",
+      "emb_native": "საქართველოს ცენტრალური საარჩევნო კომისია",
+      "chamber_name": "Sakartvelos Parlamenti (Parliament)",
+      "legal_citation": "آئین (جورجِیٛا)",
+      "legal_summary": "جورجِیٛا — خودمختار کمیشن چھ ٹِبلیسی منز قائم خودمختار کمیشن۔ قانونی بنیاد: آئین (جورجِیٛا)۔",
+      "elections_conducted": "Sakartvelos Parlamenti (Parliament) (Unicameral، List Proportional Representation) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (جورجِیٛا) · ٹِبلیسی",
+      "dispute_adjudication": "انتخابی تنازعہ جورجِیٛا عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "150 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · آئینی بنیاد",
+          "detail": "جورجِیٛا — خودمختار کمیشن (ٹِبلیسی)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (جورجِیٛا)"
+        },
+        {
+          "year": "2024",
+          "title": "کرنہ آمت انتخابات",
+          "detail": "2024-10-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "کرنہ آمت انتخابات",
+          "title": "List Proportional Representation",
+          "body": "Sakartvelos Parlamenti (Parliament) (Unicameral، List Proportional Representation) انتخابات کران چھ۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "12 (9 Regions, 2 Autonomous Republics & Tbilisi Capital)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "جورجِیٛا — خودمختار کمیشن",
+          "body": "ٹِبلیسی (2005-01-01)"
+        }
+      ]
+    },
+    "ID": {
+      "name": "اِنٛڈونیشِیا",
+      "capital": "جَکارتا",
+      "emb_name": "اِنٛڈونیشِیا — خودمختار کمیشن",
+      "emb_native": "Komisi Pemilihan Umum Republik Indonesia",
+      "chamber_name": "Dewan Perwakilan Rakyat (House of Representatives)",
+      "legal_citation": "1945 آئین (آرٹیکل 22E)",
+      "legal_summary": "اِنٛڈونیشِیا — خودمختار کمیشن چھ جَکارتا منز قائم خودمختار کمیشن۔ قانونی بنیاد: 1945 آئین (آرٹیکل 22E)۔",
+      "elections_conducted": "Dewan Perwakilan Rakyat (House of Representatives) (Unicameral، List Proportional Representation) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت 17 عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "1945 آئین (آرٹیکل 22E) · جَکارتا",
+      "dispute_adjudication": "انتخابی تنازعہ اِنٛڈونیشِیا عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "580 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · آئینی بنیاد",
+          "detail": "اِنٛڈونیشِیا — خودمختار کمیشن (جَکارتا)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "1945 آئین (آرٹیکل 22E)"
+        },
+        {
+          "year": "2024",
+          "title": "کرنہ آمت انتخابات",
+          "detail": "2024-02-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "17",
+          "body": "قومی قانون تحت 17 عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "کرنہ آمت انتخابات",
+          "title": "List Proportional Representation",
+          "body": "Dewan Perwakilan Rakyat (House of Representatives) (Unicameral، List Proportional Representation) انتخابات کران چھ۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "38 Provinces (including Special Regions)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "اِنٛڈونیشِیا — خودمختار کمیشن",
+          "body": "جَکارتا (2024-02-01)"
+        }
+      ]
+    },
+    "IL": {
+      "name": "اِسرٲیل",
+      "capital": "یروشلم",
+      "emb_name": "اِسرٲیل — مخلوط نگرانی",
+      "emb_native": "ועדת הבחירות המרכזית",
+      "chamber_name": "Knesset (Parliament)",
+      "legal_citation": "بنیادی قانون: کنیسٹ (1958)",
+      "legal_summary": "اِسرٲیل — مخلوط نگرانی چھ یروشلم منز قائم مخلوط نگرانی۔ قانونی بنیاد: بنیادی قانون: کنیسٹ (1958)۔",
+      "elections_conducted": "Knesset (Parliament) (Unicameral، List Proportional Representation) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "بنیادی قانون: کنیسٹ (1958) · یروشلم",
+      "dispute_adjudication": "انتخابی تنازعہ اِسرٲیل عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "120 · West Asia",
+      "timeline": [
+        {
+          "year": "1949",
+          "title": "01 · آئینی بنیاد",
+          "detail": "اِسرٲیل — مخلوط نگرانی (یروشلم)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "بنیادی قانون: کنیسٹ (1958)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "کرنہ آمت انتخابات",
+          "title": "List Proportional Representation",
+          "body": "Knesset (Parliament) (Unicameral، List Proportional Representation) انتخابات کران چھ۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "اِسرٲیل — مخلوط نگرانی",
+          "body": "یروشلم (2005-01-01)"
+        }
+      ]
+    },
+    "IN": {
+      "name": "ہِندوستان",
+      "capital": "نٔو دِل",
+      "emb_name": "الیکشن کمیشن آف انڈیا",
+      "emb_native": "भारत निर्वाचन आयोग",
+      "chamber_name": "Lok Sabha (House of the People)",
+      "legal_citation": "آئین (ہِندوستان), آرٹیکل 324",
+      "legal_summary": "الیکشن کمیشن آف انڈیا چھ نٔو دِل منز قائم خودمختار کمیشن۔ قانونی بنیاد: آئین (ہِندوستان), آرٹیکل 324۔",
+      "elections_conducted": "Lok Sabha (House of the People) (Bicameral، First-Past-the-Post (FPTP)) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (ہِندوستان), آرٹیکل 324 · نٔو دِل",
+      "dispute_adjudication": "انتخابی تنازعہ ہِندوستان عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "543 · South Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · آئینی بنیاد",
+          "detail": "آئین (ہِندوستان), آرٹیکل 324 · 1950"
+        },
+        {
+          "year": "1951",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "الیکشن کمیشن آف انڈیا · 1951"
+        },
+        {
+          "year": "2013",
+          "title": "EVM + VVPAT",
+          "detail": "EVM + VVPAT · 2013"
+        },
+        {
+          "year": "2023",
+          "title": "قیادت تہ تقرری",
+          "detail": "الیکشن کمیشن آف انڈیا · 2023"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "کرنہ آمت انتخابات",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Lok Sabha (House of the People) (Bicameral، First-Past-the-Post (FPTP)) انتخابات کران چھ۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Bicameral",
+          "body": "36 (28 States & 8 Union Territories)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "الیکشن کمیشن آف انڈیا",
+          "body": "نٔو دِل (2022-08-01)"
+        }
+      ]
+    },
+    "IQ": {
+      "name": "عِراق",
+      "capital": "بَغداد",
+      "emb_name": "عِراق — خودمختار کمیشن",
+      "emb_native": "المفوضية العليا المستقلة للانتخابات",
+      "chamber_name": "Council of Representatives of Iraq",
+      "legal_citation": "2005 آئین (عِراق), آرٹیکل 102",
+      "legal_summary": "عِراق — خودمختار کمیشن چھ بَغداد منز قائم خودمختار کمیشن۔ قانونی بنیاد: 2005 آئین (عِراق), آرٹیکل 102۔",
+      "elections_conducted": "Council of Representatives of Iraq (Unicameral، Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "2005 آئین (عِراق), آرٹیکل 102 · بَغداد",
+      "dispute_adjudication": "انتخابی تنازعہ عِراق عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "329 · West Asia",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · آئینی بنیاد",
+          "detail": "عِراق — خودمختار کمیشن (بَغداد)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "2005 آئین (عِراق), آرٹیکل 102"
+        },
+        {
+          "year": "2025",
+          "title": "کرنہ آمت انتخابات",
+          "detail": "2025-11-11"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2022-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "کرنہ آمت انتخابات",
+          "title": "Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)",
+          "body": "Council of Representatives of Iraq (Unicameral، Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) انتخابات کران چھ۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "19 Governorates (including 4 in Kurdistan Region)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "عِراق — خودمختار کمیشن",
+          "body": "بَغداد (2022-01-01)"
+        }
+      ]
+    },
+    "IR": {
+      "name": "ایٖران",
+      "capital": "تہران",
+      "emb_name": "ایٖران — مخلوط نگرانی",
+      "emb_native": "شورای نگهبان و ستاد انتخابات کشور",
+      "chamber_name": "Majles Shoraye Eslami (Islamic Parliament of Iran)",
+      "legal_citation": "آئین (اسلامی جمہوریہ ایٖران), آرٹیکل 99",
+      "legal_summary": "ایٖران — مخلوط نگرانی چھ تہران منز قائم مخلوط نگرانی۔ قانونی بنیاد: آئین (اسلامی جمہوریہ ایٖران), آرٹیکل 99۔",
+      "elections_conducted": "Majles Shoraye Eslami (Islamic Parliament of Iran) (Unicameral، Two-Round Majority) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (اسلامی جمہوریہ ایٖران), آرٹیکل 99 · تہران",
+      "dispute_adjudication": "انتخابی تنازعہ ایٖران عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "290 · South Asia",
+      "timeline": [
+        {
+          "year": "1979",
+          "title": "01 · آئینی بنیاد",
+          "detail": "ایٖران — مخلوط نگرانی (تہران)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (اسلامی جمہوریہ ایٖران), آرٹیکل 99"
+        },
+        {
+          "year": "2024",
+          "title": "کرنہ آمت انتخابات",
+          "detail": "2024-05-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2022-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "کرنہ آمت انتخابات",
+          "title": "Two-Round Majority",
+          "body": "Majles Shoraye Eslami (Islamic Parliament of Iran) (Unicameral، Two-Round Majority) انتخابات کران چھ۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "31 Provinces"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "ایٖران — مخلوط نگرانی",
+          "body": "تہران (2022-05-01)"
+        }
+      ]
+    },
+    "JO": {
+      "name": "جورڈن",
+      "capital": "Amman",
+      "emb_name": "جورڈن — خودمختار کمیشن",
+      "emb_native": "الهيئة المستقلة للانتخاب",
+      "chamber_name": "Majlis Al-Nuwaab (House of Representatives)",
+      "legal_citation": "آئین (جورڈن) (2011 ترمیمات), آرٹیکل 67",
+      "legal_summary": "جورڈن — خودمختار کمیشن چھ Amman منز قائم خودمختار کمیشن۔ قانونی بنیاد: آئین (جورڈن) (2011 ترمیمات), آرٹیکل 67۔",
+      "elections_conducted": "Majlis Al-Nuwaab (House of Representatives) (Bicameral، Parallel / Mixed Dual-Ballot) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (جورڈن) (2011 ترمیمات), آرٹیکل 67 · Amman",
+      "dispute_adjudication": "انتخابی تنازعہ جورڈن عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "138 · West Asia",
+      "timeline": [
+        {
+          "year": "2012",
+          "title": "01 · آئینی بنیاد",
+          "detail": "جورڈن — خودمختار کمیشن (Amman)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (جورڈن) (2011 ترمیمات), آرٹیکل 67"
+        },
+        {
+          "year": "2024",
+          "title": "کرنہ آمت انتخابات",
+          "detail": "2024-09-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2024-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "کرنہ آمت انتخابات",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Majlis Al-Nuwaab (House of Representatives) (Bicameral، Parallel / Mixed Dual-Ballot) انتخابات کران چھ۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Bicameral",
+          "body": "12 Governorates"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "جورڈن — خودمختار کمیشن",
+          "body": "Amman (2024-10-01)"
+        }
+      ]
+    },
+    "JP": {
+      "name": "جاپان",
+      "capital": "ٹوکیو",
+      "emb_name": "جاپان — سرکاری / وزارت",
+      "emb_native": "中央選挙管理会",
+      "chamber_name": "Shugiin (House of Representatives)",
+      "legal_citation": "آئین (جاپان) (1947), آرٹیکل 43–47",
+      "legal_summary": "جاپان — سرکاری / وزارت چھ ٹوکیو منز قائم سرکاری / وزارت۔ قانونی بنیاد: آئین (جاپان) (1947), آرٹیکل 43–47۔",
+      "elections_conducted": "Shugiin (House of Representatives) (Bicameral، Parallel / Mixed Dual-Ballot) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (جاپان) (1947), آرٹیکل 43–47 · ٹوکیو",
+      "dispute_adjudication": "انتخابی تنازعہ جاپان عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "465 · East Asia",
+      "timeline": [
+        {
+          "year": "1952",
+          "title": "01 · آئینی بنیاد",
+          "detail": "جاپان — سرکاری / وزارت (ٹوکیو)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (جاپان) (1947), آرٹیکل 43–47"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "کرنہ آمت انتخابات",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Shugiin (House of Representatives) (Bicameral، Parallel / Mixed Dual-Ballot) انتخابات کران چھ۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Bicameral",
+          "body": "47 Prefectures"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "جاپان — سرکاری / وزارت",
+          "body": "ٹوکیو (2022-07-01)"
+        }
+      ]
+    },
+    "KG": {
+      "name": "کِرغِزستان",
+      "capital": "Bishkek",
+      "emb_name": "کِرغِزستان — خودمختار کمیشن",
+      "emb_native": "Кыргыз Республикасынын Борбордук шайлоо комиссиясы",
+      "chamber_name": "Jogorku Kenesh (Supreme Council)",
+      "legal_citation": "آئین (کِرغِزستان) (2021), آرٹیکل 2 & 107",
+      "legal_summary": "کِرغِزستان — خودمختار کمیشن چھ Bishkek منز قائم خودمختار کمیشن۔ قانونی بنیاد: آئین (کِرغِزستان) (2021), آرٹیکل 2 & 107۔",
+      "elections_conducted": "Jogorku Kenesh (Supreme Council) (Unicameral، Single Non-Transferable Vote (SNTV)) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (کِرغِزستان) (2021), آرٹیکل 2 & 107 · Bishkek",
+      "dispute_adjudication": "انتخابی تنازعہ کِرغِزستان عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "90 · Central Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · آئینی بنیاد",
+          "detail": "کِرغِزستان — خودمختار کمیشن (Bishkek)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (کِرغِزستان) (2021), آرٹیکل 2 & 107"
+        },
+        {
+          "year": "2025",
+          "title": "کرنہ آمت انتخابات",
+          "detail": "2025-11-30"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2021-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "کرنہ آمت انتخابات",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Jogorku Kenesh (Supreme Council) (Unicameral، Single Non-Transferable Vote (SNTV)) انتخابات کران چھ۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "9 (7 Regions & 2 Cities: Bishkek, Osh)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "کِرغِزستان — خودمختار کمیشن",
+          "body": "Bishkek (2021-11-01)"
+        }
+      ]
+    },
+    "KH": {
+      "name": "کمبوڈیا",
+      "capital": "Phnom Penh",
+      "emb_name": "کمبوڈیا — خودمختار کمیشن",
+      "emb_native": "គណៈកម្មាធិការជាតិរៀបចំការបោះឆ្នោត",
+      "chamber_name": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly)",
+      "legal_citation": "آئین (کمبوڈیا) (آرٹیکل 150 نیا)",
+      "legal_summary": "کمبوڈیا — خودمختار کمیشن چھ Phnom Penh منز قائم خودمختار کمیشن۔ قانونی بنیاد: آئین (کمبوڈیا) (آرٹیکل 150 نیا)۔",
+      "elections_conducted": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral، List Proportional Representation) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (کمبوڈیا) (آرٹیکل 150 نیا) · Phnom Penh",
+      "dispute_adjudication": "انتخابی تنازعہ کمبوڈیا عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "125 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1997",
+          "title": "01 · آئینی بنیاد",
+          "detail": "کمبوڈیا — خودمختار کمیشن (Phnom Penh)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (کمبوڈیا) (آرٹیکل 150 نیا)"
+        },
+        {
+          "year": "2023",
+          "title": "کرنہ آمت انتخابات",
+          "detail": "2023-07-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2019-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "کرنہ آمت انتخابات",
+          "title": "List Proportional Representation",
+          "body": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral، List Proportional Representation) انتخابات کران چھ۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Bicameral",
+          "body": "25 (24 Provinces & Phnom Penh Municipality)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "کمبوڈیا — خودمختار کمیشن",
+          "body": "Phnom Penh (2019-12-01)"
+        }
+      ]
+    },
+    "KP": {
+      "name": "شُمألؠ کوریا",
+      "capital": "Pyongyang",
+      "emb_name": "شُمألؠ کوریا — سرکاری / وزارت",
+      "emb_native": "조선민주주의인민공화국 중앙선거지도위원회",
+      "chamber_name": "Choe Go In Min Hoe Ui (Supreme People's Assembly)",
+      "legal_citation": "سوشلسٹ آئین (شُمألؠ کوریا)",
+      "legal_summary": "شُمألؠ کوریا — سرکاری / وزارت چھ Pyongyang منز قائم سرکاری / وزارت۔ قانونی بنیاد: سوشلسٹ آئین (شُمألؠ کوریا)۔",
+      "elections_conducted": "Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral، Single-Candidate Constituency (State-Guided)) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت 17 عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "سوشلسٹ آئین (شُمألؠ کوریا) · Pyongyang",
+      "dispute_adjudication": "انتخابی تنازعہ شُمألؠ کوریا عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "687 · East Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "سوشلسٹ آئین (شُمألؠ کوریا)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "17",
+          "body": "قومی قانون تحت 17 عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "کرنہ آمت انتخابات",
+          "title": "Single-Candidate Constituency (State-Guided)",
+          "body": "Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral، Single-Candidate Constituency (State-Guided)) انتخابات کران چھ۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "9 Provinces & 4 Special Cities"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "شُمألؠ کوریا — سرکاری / وزارت",
+          "body": "Pyongyang (2005-01-01)"
+        }
+      ]
+    },
+    "KR": {
+      "name": "جۆنوٗبی کۄرِیا",
+      "capital": "سیٛول",
+      "emb_name": "جۆنوٗبی کۄرِیا — خودمختار کمیشن",
+      "emb_native": "중앙선거관리위원회",
+      "chamber_name": "قومی ایٚسمبلی",
+      "legal_citation": "آئین جمہوریہ Korea, آرٹیکل 114–116",
+      "legal_summary": "جۆنوٗبی کۄرِیا — خودمختار کمیشن چھ سیٛول منز قائم خودمختار کمیشن۔ قانونی بنیاد: آئین جمہوریہ Korea, آرٹیکل 114–116۔",
+      "elections_conducted": "قومی ایٚسمبلی (Unicameral، Semi-Mixed-Member Proportional) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین جمہوریہ Korea, آرٹیکل 114–116 · سیٛول",
+      "dispute_adjudication": "انتخابی تنازعہ جۆنوٗبی کۄرِیا عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "300 · East Asia",
+      "timeline": [
+        {
+          "year": "1963",
+          "title": "01 · آئینی بنیاد",
+          "detail": "جۆنوٗبی کۄرِیا — خودمختار کمیشن (سیٛول)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین جمہوریہ Korea, آرٹیکل 114–116"
+        },
+        {
+          "year": "2024",
+          "title": "کرنہ آمت انتخابات",
+          "detail": "2024-04-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "کرنہ آمت انتخابات",
+          "title": "Semi-Mixed-Member Proportional",
+          "body": "قومی ایٚسمبلی (Unicameral، Semi-Mixed-Member Proportional) انتخابات کران چھ۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "17 (9 Provinces, 6 Metropolitan Cities, 1 Special City & 1 Self-Governing City)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "جۆنوٗبی کۄرِیا — خودمختار کمیشن",
+          "body": "سیٛول (2005-01-01)"
+        }
+      ]
+    },
+    "KW": {
+      "name": "کُویت",
+      "capital": "Kuwait City",
+      "emb_name": "کُویت — سرکاری / وزارت",
+      "emb_native": "إدارة شؤون الانتخابات",
+      "chamber_name": "Majles Al-Ommah (National Assembly)",
+      "legal_citation": "1962 آئین (کُویت) (معطل (2024))",
+      "legal_summary": "کُویت — سرکاری / وزارت چھ Kuwait City منز قائم سرکاری / وزارت۔ قانونی بنیاد: 1962 آئین (کُویت) (معطل (2024))۔",
+      "elections_conducted": "Majles Al-Ommah (National Assembly) (Unicameral، Single Non-Transferable Vote (SNTV)) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت 21 عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "1962 آئین (کُویت) (معطل (2024)) · Kuwait City",
+      "dispute_adjudication": "انتخابی تنازعہ کُویت عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "65 · West Asia",
+      "timeline": [
+        {
+          "year": "1962",
+          "title": "01 · آئینی بنیاد",
+          "detail": "کُویت — سرکاری / وزارت (Kuwait City)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "1962 آئین (کُویت) (معطل (2024))"
+        },
+        {
+          "year": "2024",
+          "title": "کرنہ آمت انتخابات",
+          "detail": "2024-04-04"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "21",
+          "body": "قومی قانون تحت 21 عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "کرنہ آمت انتخابات",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Majles Al-Ommah (National Assembly) (Unicameral، Single Non-Transferable Vote (SNTV)) انتخابات کران چھ۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "6 Governorates"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "کُویت — سرکاری / وزارت",
+          "body": "Kuwait City (2024-02-01)"
+        }
+      ]
+    },
+    "KZ": {
+      "name": "قازقستان",
+      "capital": "Astana",
+      "emb_name": "قازقستان — خودمختار کمیشن",
+      "emb_native": "Қазақстан Республикасы Орталық сайлау комиссиясы",
+      "chamber_name": "Kurultai",
+      "legal_citation": "2026 ترمیم شدہ آئین (قازقستان)",
+      "legal_summary": "قازقستان — خودمختار کمیشن چھ Astana منز قائم خودمختار کمیشن۔ قانونی بنیاد: 2026 ترمیم شدہ آئین (قازقستان)۔",
+      "elections_conducted": "Kurultai (Unicameral، List Proportional Representation) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "2026 ترمیم شدہ آئین (قازقستان) · Astana",
+      "dispute_adjudication": "انتخابی تنازعہ قازقستان عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "145 · Central Asia",
+      "timeline": [
+        {
+          "year": "1993",
+          "title": "کرنہ آمت انتخابات",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "1995",
+          "title": "01 · آئینی بنیاد",
+          "detail": "قازقستان — خودمختار کمیشن (Astana)"
+        },
+        {
+          "year": "2023",
+          "title": "کرنہ آمت انتخابات",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2026-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "کرنہ آمت انتخابات",
+          "title": "List Proportional Representation",
+          "body": "Kurultai (Unicameral، List Proportional Representation) انتخابات کران چھ۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "20 (17 Regions & 3 Cities: Astana, Almaty, Shymkent)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "قازقستان — خودمختار کمیشن",
+          "body": "Astana (2026-07-01)"
+        }
+      ]
+    },
+    "LA": {
+      "name": "لاووس",
+      "capital": "Vientiane",
+      "emb_name": "لاووس — سرکاری / وزارت",
+      "emb_native": "ຄະນະກຳມະການເລືອກຕັ້ງລະດັບຊາດ",
+      "chamber_name": "Sapha Heng Xat (National Assembly)",
+      "legal_citation": "آئین (لاووس)",
+      "legal_summary": "لاووس — سرکاری / وزارت چھ Vientiane منز قائم سرکاری / وزارت۔ قانونی بنیاد: آئین (لاووس)۔",
+      "elections_conducted": "Sapha Heng Xat (National Assembly) (Unicameral، First-Past-the-Post (FPTP)) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (لاووس) · Vientiane",
+      "dispute_adjudication": "انتخابی تنازعہ لاووس عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "175 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (لاووس)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "کرنہ آمت انتخابات",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Sapha Heng Xat (National Assembly) (Unicameral، First-Past-the-Post (FPTP)) انتخابات کران چھ۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "18 (17 Provinces & Vientiane Prefecture)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "لاووس — سرکاری / وزارت",
+          "body": "Vientiane (2026-02-22)"
+        }
+      ]
+    },
+    "LB": {
+      "name": "لؠبنان",
+      "capital": "بیروت",
+      "emb_name": "لؠبنان — مخلوط نگرانی",
+      "emb_native": "هيئة الإشراف على الانتخابات",
+      "chamber_name": "Majlis Al-Nuwwab (National Assembly)",
+      "legal_citation": "آئین (لؠبنان)",
+      "legal_summary": "لؠبنان — مخلوط نگرانی چھ بیروت منز قائم مخلوط نگرانی۔ قانونی بنیاد: آئین (لؠبنان)۔",
+      "elections_conducted": "Majlis Al-Nuwwab (National Assembly) (Unicameral، List Proportional Representation) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت 21 عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (لؠبنان) · بیروت",
+      "dispute_adjudication": "انتخابی تنازعہ لؠبنان عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "128 · West Asia",
+      "timeline": [
+        {
+          "year": "2017",
+          "title": "01 · آئینی بنیاد",
+          "detail": "لؠبنان — مخلوط نگرانی (بیروت)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (لؠبنان)"
+        },
+        {
+          "year": "2022",
+          "title": "کرنہ آمت انتخابات",
+          "detail": "2022-05-15"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "21",
+          "body": "قومی قانون تحت 21 عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "کرنہ آمت انتخابات",
+          "title": "List Proportional Representation",
+          "body": "Majlis Al-Nuwwab (National Assembly) (Unicameral، List Proportional Representation) انتخابات کران چھ۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "9 Governorates"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "لؠبنان — مخلوط نگرانی",
+          "body": "بیروت (2020-01-01)"
+        }
+      ]
+    },
+    "LK": {
+      "name": "سِری لنٛکا",
+      "capital": "کولمبو",
+      "emb_name": "سِری لنٛکا — خودمختار کمیشن",
+      "emb_native": "මැතිවරණ කොමිෂන් සභාව",
+      "chamber_name": "Parliament",
+      "legal_citation": "آئین (سِری لنٛکا), باب XIV A (19th & 21st ترمیمات)",
+      "legal_summary": "سِری لنٛکا — خودمختار کمیشن چھ کولمبو منز قائم خودمختار کمیشن۔ قانونی بنیاد: آئین (سِری لنٛکا), باب XIV A (19th & 21st ترمیمات)۔",
+      "elections_conducted": "Parliament (Unicameral، List Proportional Representation) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (سِری لنٛکا), باب XIV A (19th & 21st ترمیمات) · کولمبو",
+      "dispute_adjudication": "انتخابی تنازعہ سِری لنٛکا عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "225 · South Asia",
+      "timeline": [
+        {
+          "year": "2015",
+          "title": "01 · آئینی بنیاد",
+          "detail": "سِری لنٛکا — خودمختار کمیشن (کولمبو)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (سِری لنٛکا), باب XIV A (19th & 21st ترمیمات)"
+        },
+        {
+          "year": "2024",
+          "title": "کرنہ آمت انتخابات",
+          "detail": "2024-11-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "کرنہ آمت انتخابات",
+          "title": "List Proportional Representation",
+          "body": "Parliament (Unicameral، List Proportional Representation) انتخابات کران چھ۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "9 Provinces (25 Districts)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "سِری لنٛکا — خودمختار کمیشن",
+          "body": "کولمبو (2005-01-01)"
+        }
+      ]
+    },
+    "MM": {
+      "name": "مَیانمار",
+      "capital": "Naypyidaw",
+      "emb_name": "مَیانمار — سرکاری / وزارت",
+      "emb_native": "ပြည်ထောင်စု ရွေးကောက်ပွဲ ကော်မရှင်",
+      "chamber_name": "Pyithu Hluttaw (House of Representatives)",
+      "legal_citation": "2008 آئین (آرٹیکل 398–403)",
+      "legal_summary": "مَیانمار — سرکاری / وزارت چھ Naypyidaw منز قائم سرکاری / وزارت۔ قانونی بنیاد: 2008 آئین (آرٹیکل 398–403)۔",
+      "elections_conducted": "Pyithu Hluttaw (House of Representatives) (Bicameral، First-Past-the-Post (FPTP)) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "2008 آئین (آرٹیکل 398–403) · Naypyidaw",
+      "dispute_adjudication": "انتخابی تنازعہ مَیانمار عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "440 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2010",
+          "title": "01 · آئینی بنیاد",
+          "detail": "مَیانمار — سرکاری / وزارت (Naypyidaw)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "2008 آئین (آرٹیکل 398–403)"
+        },
+        {
+          "year": "2020",
+          "title": "کرنہ آمت انتخابات",
+          "detail": "2020-11-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2022-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "کرنہ آمت انتخابات",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Pyithu Hluttaw (House of Representatives) (Bicameral، First-Past-the-Post (FPTP)) انتخابات کران چھ۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Bicameral",
+          "body": "15 (7 Regions, 7 States & Naypyidaw Union Territory)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "مَیانمار — سرکاری / وزارت",
+          "body": "Naypyidaw (2022-03-01)"
+        }
+      ]
+    },
+    "MN": {
+      "name": "منگولیا",
+      "capital": "اُلان باتور",
+      "emb_name": "منگولیا — خودمختار کمیشن",
+      "emb_native": "Монгол Улсын Сонгуулийн Ерөнхий Хороо",
+      "chamber_name": "Ulsiin Ih Hural (State Great Hural)",
+      "legal_citation": "آئین (منگولیا) (1992)",
+      "legal_summary": "منگولیا — خودمختار کمیشن چھ اُلان باتور منز قائم خودمختار کمیشن۔ قانونی بنیاد: آئین (منگولیا) (1992)۔",
+      "elections_conducted": "Ulsiin Ih Hural (State Great Hural) (Unicameral، Parallel / Mixed Dual-Ballot) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (منگولیا) (1992) · اُلان باتور",
+      "dispute_adjudication": "انتخابی تنازعہ منگولیا عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "126 · East Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · آئینی بنیاد",
+          "detail": "منگولیا — خودمختار کمیشن (اُلان باتور)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (منگولیا) (1992)"
+        },
+        {
+          "year": "2024",
+          "title": "کرنہ آمت انتخابات",
+          "detail": "2024-06-28"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2024-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "کرنہ آمت انتخابات",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Ulsiin Ih Hural (State Great Hural) (Unicameral، Parallel / Mixed Dual-Ballot) انتخابات کران چھ۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "22 (21 Aimags & Ulaanbaatar Capital City)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "منگولیا — خودمختار کمیشن",
+          "body": "اُلان باتور (2024-06-01)"
+        }
+      ]
+    },
+    "MV": {
+      "name": "مالدیٖو",
+      "capital": "Malé",
+      "emb_name": "مالدیٖو — خودمختار کمیشن",
+      "emb_native": "އިލެކްޝަންސް ކޮމިޝަން",
+      "chamber_name": "Majlis (People's Majlis)",
+      "legal_citation": "آئین (جمہوریہ مالدیٖو) (2008), آرٹیکل 167–178",
+      "legal_summary": "مالدیٖو — خودمختار کمیشن چھ Malé منز قائم خودمختار کمیشن۔ قانونی بنیاد: آئین (جمہوریہ مالدیٖو) (2008), آرٹیکل 167–178۔",
+      "elections_conducted": "Majlis (People's Majlis) (Unicameral، First-Past-the-Post (FPTP)) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (جمہوریہ مالدیٖو) (2008), آرٹیکل 167–178 · Malé",
+      "dispute_adjudication": "انتخابی تنازعہ مالدیٖو عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "93 · South Asia",
+      "timeline": [
+        {
+          "year": "2008",
+          "title": "01 · آئینی بنیاد",
+          "detail": "مالدیٖو — خودمختار کمیشن (Malé)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (جمہوریہ مالدیٖو) (2008), آرٹیکل 167–178"
+        },
+        {
+          "year": "2024",
+          "title": "کرنہ آمت انتخابات",
+          "detail": "2024-04-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "کرنہ آمت انتخابات",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Majlis (People's Majlis) (Unicameral، First-Past-the-Post (FPTP)) انتخابات کران چھ۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "20 Atolls & 5 Cities"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "مالدیٖو — خودمختار کمیشن",
+          "body": "Malé (2024-04-01)"
+        }
+      ]
+    },
+    "MY": {
+      "name": "ملیشیا",
+      "capital": "کوالا لمپور",
+      "emb_name": "ملیشیا — خودمختار کمیشن",
+      "emb_native": "Suruhanjaya Pilihan Raya Malaysia",
+      "chamber_name": "Dewan Rakyat (House of Representatives)",
+      "legal_citation": "وفاقی آئین (ملیشیا), آرٹیکل 113–120",
+      "legal_summary": "ملیشیا — خودمختار کمیشن چھ کوالا لمپور منز قائم خودمختار کمیشن۔ قانونی بنیاد: وفاقی آئین (ملیشیا), آرٹیکل 113–120۔",
+      "elections_conducted": "Dewan Rakyat (House of Representatives) (Bicameral، First-Past-the-Post (FPTP)) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "وفاقی آئین (ملیشیا), آرٹیکل 113–120 · کوالا لمپور",
+      "dispute_adjudication": "انتخابی تنازعہ ملیشیا عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "223 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1957",
+          "title": "01 · آئینی بنیاد",
+          "detail": "ملیشیا — خودمختار کمیشن (کوالا لمپور)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "وفاقی آئین (ملیشیا), آرٹیکل 113–120"
+        },
+        {
+          "year": "2022",
+          "title": "کرنہ آمت انتخابات",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2022-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "کرنہ آمت انتخابات",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Dewan Rakyat (House of Representatives) (Bicameral، First-Past-the-Post (FPTP)) انتخابات کران چھ۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Bicameral",
+          "body": "16 (13 States & 3 Federal Territories)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "ملیشیا — خودمختار کمیشن",
+          "body": "کوالا لمپور (2022-12-01)"
+        }
+      ]
+    },
+    "NP": {
+      "name": "نؠپال",
+      "capital": "کاٹھمنڈوٗ",
+      "emb_name": "نؠپال — خودمختار کمیشن",
+      "emb_native": "निर्वाचन आयोग, नेपाल",
+      "chamber_name": "Pratinidhi Sabha (House of Representatives)",
+      "legal_citation": "آئین (نؠپال) (2015), حصہ 24 (آرٹیکل 245–247)",
+      "legal_summary": "نؠپال — خودمختار کمیشن چھ کاٹھمنڈوٗ منز قائم خودمختار کمیشن۔ قانونی بنیاد: آئین (نؠپال) (2015), حصہ 24 (آرٹیکل 245–247)۔",
+      "elections_conducted": "Pratinidhi Sabha (House of Representatives) (Bicameral، Parallel Mixed (FPTP + List PR)) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (نؠپال) (2015), حصہ 24 (آرٹیکل 245–247) · کاٹھمنڈوٗ",
+      "dispute_adjudication": "انتخابی تنازعہ نؠپال عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "275 · South Asia",
+      "timeline": [
+        {
+          "year": "1951",
+          "title": "01 · آئینی بنیاد",
+          "detail": "نؠپال — خودمختار کمیشن (کاٹھمنڈوٗ)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (نؠپال) (2015), حصہ 24 (آرٹیکل 245–247)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "کرنہ آمت انتخابات",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Pratinidhi Sabha (House of Representatives) (Bicameral، Parallel Mixed (FPTP + List PR)) انتخابات کران چھ۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Bicameral",
+          "body": "7 Provinces (77 Districts)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "نؠپال — خودمختار کمیشن",
+          "body": "کاٹھمنڈوٗ (2026-01-25)"
+        }
+      ]
+    },
+    "OM": {
+      "name": "عُمان",
+      "capital": "Muscat",
+      "emb_name": "عُمان — سرکاری / وزارت",
+      "emb_native": "اللجنة الرئيسية للانتخابات",
+      "chamber_name": "Majles A'Shura (Shura Council)",
+      "legal_citation": "بنیادی نظام (ریاست) (2021 شاہی فرمان)",
+      "legal_summary": "عُمان — سرکاری / وزارت چھ Muscat منز قائم سرکاری / وزارت۔ قانونی بنیاد: بنیادی نظام (ریاست) (2021 شاہی فرمان)۔",
+      "elections_conducted": "Majles A'Shura (Shura Council) (Bicameral، Single Non-Transferable Vote (SNTV)) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت 21 عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "بنیادی نظام (ریاست) (2021 شاہی فرمان) · Muscat",
+      "dispute_adjudication": "انتخابی تنازعہ عُمان عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "90 · West Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · آئینی بنیاد",
+          "detail": "عُمان — سرکاری / وزارت (Muscat)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "بنیادی نظام (ریاست) (2021 شاہی فرمان)"
+        },
+        {
+          "year": "2023",
+          "title": "کرنہ آمت انتخابات",
+          "detail": "2023-10-29"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2023-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "21",
+          "body": "قومی قانون تحت 21 عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "کرنہ آمت انتخابات",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Majles A'Shura (Shura Council) (Bicameral، Single Non-Transferable Vote (SNTV)) انتخابات کران چھ۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Bicameral",
+          "body": "11 Governorates"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "عُمان — سرکاری / وزارت",
+          "body": "Muscat (2023-11-01)"
+        }
+      ]
+    },
+    "PH": {
+      "name": "فِلِپیٖن",
+      "capital": "Manila",
+      "emb_name": "فِلِپیٖن — خودمختار کمیشن",
+      "emb_native": "Komisyon sa Halalan",
+      "chamber_name": "Kapulungan Ng Mga Kinatawan (House of Representatives)",
+      "legal_citation": "1987 آئین فِلِپیٖن, آرٹیکل IX-C",
+      "legal_summary": "فِلِپیٖن — خودمختار کمیشن چھ Manila منز قائم خودمختار کمیشن۔ قانونی بنیاد: 1987 آئین فِلِپیٖن, آرٹیکل IX-C۔",
+      "elections_conducted": "Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral، Parallel / Mixed Dual-Ballot) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "1987 آئین فِلِپیٖن, آرٹیکل IX-C · Manila",
+      "dispute_adjudication": "انتخابی تنازعہ فِلِپیٖن عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "317 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1940",
+          "title": "01 · آئینی بنیاد",
+          "detail": "فِلِپیٖن — خودمختار کمیشن (Manila)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "1987 آئین فِلِپیٖن, آرٹیکل IX-C"
+        },
+        {
+          "year": "2025",
+          "title": "کرنہ آمت انتخابات",
+          "detail": "2025-05-12"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2025-05-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "کرنہ آمت انتخابات",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral، Parallel / Mixed Dual-Ballot) انتخابات کران چھ۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Bicameral",
+          "body": "18 Regions (82 Provinces)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "فِلِپیٖن — خودمختار کمیشن",
+          "body": "Manila (2025-05-12)"
+        }
+      ]
+    },
+    "PK": {
+      "name": "پٲکِستان",
+      "capital": "اِسلام آباد",
+      "emb_name": "پٲکِستان — خودمختار کمیشن",
+      "emb_native": "الیکشن کمیشن آف پاکستان",
+      "chamber_name": "National Assembly",
+      "legal_citation": "آئین (پٲکِستان), حصہ VIII (آرٹیکل 213–226)",
+      "legal_summary": "پٲکِستان — خودمختار کمیشن چھ اِسلام آباد منز قائم خودمختار کمیشن۔ قانونی بنیاد: آئین (پٲکِستان), حصہ VIII (آرٹیکل 213–226)۔",
+      "elections_conducted": "National Assembly (Bicameral، First-Past-the-Post (FPTP)) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (پٲکِستان), حصہ VIII (آرٹیکل 213–226) · اِسلام آباد",
+      "dispute_adjudication": "انتخابی تنازعہ پٲکِستان عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "266 · South Asia",
+      "timeline": [
+        {
+          "year": "1956",
+          "title": "01 · آئینی بنیاد",
+          "detail": "پٲکِستان — خودمختار کمیشن (اِسلام آباد)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (پٲکِستان), حصہ VIII (آرٹیکل 213–226)"
+        },
+        {
+          "year": "2024",
+          "title": "کرنہ آمت انتخابات",
+          "detail": "2024-02-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "کرنہ آمت انتخابات",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "National Assembly (Bicameral، First-Past-the-Post (FPTP)) انتخابات کران چھ۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Bicameral",
+          "body": "4 Provinces & 1 Federal Territory (ICT)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "پٲکِستان — خودمختار کمیشن",
+          "body": "اِسلام آباد (2024-04-01)"
+        }
+      ]
+    },
+    "PS": {
+      "name": "ریاستِ فلسطیٖن",
+      "capital": "رملہ",
+      "emb_name": "ریاستِ فلسطیٖن — خودمختار کمیشن",
+      "emb_native": "لجنة الانتخابات المركزية الفلسطينية",
+      "chamber_name": "ریاستِ فلسطیٖن",
+      "legal_citation": "فلسطینی بنیادی قانون",
+      "legal_summary": "ریاستِ فلسطیٖن — خودمختار کمیشن چھ رملہ منز قائم خودمختار کمیشن۔ قانونی بنیاد: فلسطینی بنیادی قانون۔",
+      "elections_conducted": "ریاستِ فلسطیٖن (not_applicable، Not applicable) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت — عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "فلسطینی بنیادی قانون · رملہ",
+      "dispute_adjudication": "انتخابی تنازعہ ریاستِ فلسطیٖن عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "0 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · آئینی بنیاد",
+          "detail": "ریاستِ فلسطیٖن — خودمختار کمیشن (رملہ)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "فلسطینی بنیادی قانون"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2026-12-27)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "—",
+          "body": "قومی قانون تحت — عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "کرنہ آمت انتخابات",
+          "title": "Not applicable",
+          "body": "ریاستِ فلسطیٖن (not_applicable، Not applicable) انتخابات کران چھ۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "not_applicable",
+          "body": "16 Governorates (11 West Bank, 5 Gaza Strip)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "ریاستِ فلسطیٖن — خودمختار کمیشن",
+          "body": "رملہ (2026-12-27)"
+        }
+      ]
+    },
+    "QA": {
+      "name": "قَطَر",
+      "capital": "دوحہ",
+      "emb_name": "قَطَر — مشاورتی / بلدیاتی",
+      "emb_native": "اللجنة الإشرافية على انتخابات مجلس الشورى",
+      "chamber_name": "Majlis Al-Shura (Shura Council)",
+      "legal_citation": "آئین (قَطَر) (ترمیم شدہ · 2024 ریفرنڈم)",
+      "legal_summary": "قَطَر — مشاورتی / بلدیاتی چھ دوحہ منز قائم مشاورتی / بلدیاتی۔ قانونی بنیاد: آئین (قَطَر) (ترمیم شدہ · 2024 ریفرنڈم)۔",
+      "elections_conducted": "Majlis Al-Shura (Shura Council) (Unicameral، Consultative (Appointed Council)) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (قَطَر) (ترمیم شدہ · 2024 ریفرنڈم) · دوحہ",
+      "dispute_adjudication": "انتخابی تنازعہ قَطَر عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "مشاورتی / بلدیاتی",
+      "timeline": [
+        {
+          "year": "2021",
+          "title": "01 · آئینی بنیاد",
+          "detail": "قَطَر — مشاورتی / بلدیاتی (دوحہ)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (قَطَر) (ترمیم شدہ · 2024 ریفرنڈم)"
+        },
+        {
+          "year": "2025",
+          "title": "کرنہ آمت انتخابات",
+          "detail": "2025-10-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2025-11-13)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "مشاورتی / بلدیاتی",
+          "body": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "قیادت تہ تقرری",
+          "title": "آئین (قَطَر) (ترمیم شدہ · 2024 ریفرنڈم)",
+          "body": "دوحہ"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "8 Municipalities"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "قَطَر — مشاورتی / بلدیاتی",
+          "body": "دوحہ (2025-11-13)"
+        }
+      ]
+    },
+    "SA": {
+      "name": "سوٗدی عرب",
+      "capital": "ریاض",
+      "emb_name": "سوٗدی عرب — مشاورتی / بلدیاتی",
+      "emb_native": "اللجنة العامة للانتخابات البلدية",
+      "chamber_name": "Majlis Ash-Shura (Shura Council)",
+      "legal_citation": "بنیادی قانون (حکمرانی) (1992)",
+      "legal_summary": "سوٗدی عرب — مشاورتی / بلدیاتی چھ ریاض منز قائم مشاورتی / بلدیاتی۔ قانونی بنیاد: بنیادی قانون (حکمرانی) (1992)۔",
+      "elections_conducted": "Majlis Ash-Shura (Shura Council) (Unicameral، Consultative (Appointed Council)) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت N/A عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "بنیادی قانون (حکمرانی) (1992) · ریاض",
+      "dispute_adjudication": "انتخابی تنازعہ سوٗدی عرب عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "مشاورتی / بلدیاتی",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "کرنہ آمت انتخابات",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2005",
+          "title": "کرنہ آمت انتخابات",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2015",
+          "title": "کرنہ آمت انتخابات",
+          "detail": "2024-09-02"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "مشاورتی / بلدیاتی",
+          "body": "قومی قانون تحت N/A عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "قیادت تہ تقرری",
+          "title": "بنیادی قانون (حکمرانی) (1992)",
+          "body": "ریاض"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "13 Administrative Regions"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "سوٗدی عرب — مشاورتی / بلدیاتی",
+          "body": "ریاض (2020-10-01)"
+        }
+      ]
+    },
+    "SG": {
+      "name": "سِنٛگاپور",
+      "capital": "سِنٛگاپور",
+      "emb_name": "سِنٛگاپور — سرکاری / وزارت",
+      "emb_native": "Jabatan Pilihan Raya Singapura",
+      "chamber_name": "Parliament",
+      "legal_citation": "آئین (سِنٛگاپور), حصہ VI",
+      "legal_summary": "سِنٛگاپور — سرکاری / وزارت چھ سِنٛگاپور منز قائم سرکاری / وزارت۔ قانونی بنیاد: آئین (سِنٛگاپور), حصہ VI۔",
+      "elections_conducted": "Parliament (Unicameral، Multi-Member GRC & SMC (FPTP)) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت 21 عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (سِنٛگاپور), حصہ VI · سِنٛگاپور",
+      "dispute_adjudication": "انتخابی تنازعہ سِنٛگاپور عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "108 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · آئینی بنیاد",
+          "detail": "سِنٛگاپور — سرکاری / وزارت (سِنٛگاپور)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (سِنٛگاپور), حصہ VI"
+        },
+        {
+          "year": "2025",
+          "title": "کرنہ آمت انتخابات",
+          "detail": "2025-05-03"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2025-05-03)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "21",
+          "body": "قومی قانون تحت 21 عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "کرنہ آمت انتخابات",
+          "title": "Multi-Member GRC & SMC (FPTP)",
+          "body": "Parliament (Unicameral، Multi-Member GRC & SMC (FPTP)) انتخابات کران چھ۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "City-State (5 CDC Districts; dynamic SMCs & GRCs)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "سِنٛگاپور — سرکاری / وزارت",
+          "body": "سِنٛگاپور (2025-05-03)"
+        }
+      ]
+    },
+    "SY": {
+      "name": "شام",
+      "capital": "دمشق",
+      "emb_name": "شام — مشاورتی / بلدیاتی",
+      "emb_native": "اللجنة القضائية العليا للانتخابات",
+      "chamber_name": "Majlis ash-Sha'ab (People's Assembly)",
+      "legal_citation": "2025 عبوری آئینی اعلان (2024)",
+      "legal_summary": "شام — مشاورتی / بلدیاتی چھ دمشق منز قائم مشاورتی / بلدیاتی۔ قانونی بنیاد: 2025 عبوری آئینی اعلان (2024)۔",
+      "elections_conducted": "Majlis ash-Sha'ab (People's Assembly) (Unicameral، Transitional (2025 Constitutional Declaration)) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "2025 عبوری آئینی اعلان (2024) · دمشق",
+      "dispute_adjudication": "انتخابی تنازعہ شام عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "مشاورتی / بلدیاتی",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "کرنہ آمت انتخابات",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2024",
+          "title": "کرنہ آمت انتخابات",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2025",
+          "title": "کرنہ آمت انتخابات",
+          "detail": "2025-10-05"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "مشاورتی / بلدیاتی",
+          "body": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "قیادت تہ تقرری",
+          "title": "2025 عبوری آئینی اعلان (2024)",
+          "body": "دمشق"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "14 Governorates"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "شام — مشاورتی / بلدیاتی",
+          "body": "دمشق (2025-12-18)"
+        }
+      ]
+    },
+    "TH": {
+      "name": "تھایلینٛڈ",
+      "capital": "بینٛگ کوک",
+      "emb_name": "تھایلینٛڈ — خودمختار کمیشن",
+      "emb_native": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "chamber_name": "Saphaphuthan Ratsadon (House of Representatives)",
+      "legal_citation": "2017 آئین (تھایلینٛڈ), باب XII (دفعات 222–227)",
+      "legal_summary": "تھایلینٛڈ — خودمختار کمیشن چھ بینٛگ کوک منز قائم خودمختار کمیشن۔ قانونی بنیاد: 2017 آئین (تھایلینٛڈ), باب XII (دفعات 222–227)۔",
+      "elections_conducted": "Saphaphuthan Ratsadon (House of Representatives) (Bicameral، Parallel Mixed (FPTP + List PR)) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "2017 آئین (تھایلینٛڈ), باب XII (دفعات 222–227) · بینٛگ کوک",
+      "dispute_adjudication": "انتخابی تنازعہ تھایلینٛڈ عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · آئینی بنیاد",
+          "detail": "تھایلینٛڈ — خودمختار کمیشن (بینٛگ کوک)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "2017 آئین (تھایلینٛڈ), باب XII (دفعات 222–227)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "کرنہ آمت انتخابات",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Saphaphuthan Ratsadon (House of Representatives) (Bicameral، Parallel Mixed (FPTP + List PR)) انتخابات کران چھ۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Bicameral",
+          "body": "77 (76 Provinces & Bangkok Special Administrative Area)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "تھایلینٛڈ — خودمختار کمیشن",
+          "body": "بینٛگ کوک (2024-07-26)"
+        }
+      ]
+    },
+    "TJ": {
+      "name": "تاجیکِستان",
+      "capital": "Dushanbe",
+      "emb_name": "تاجیکِستان — سرکاری / وزارت",
+      "emb_native": "Комиссияи марказии интихобот ва раъйпурсӣ",
+      "chamber_name": "Majlisi namoyandogon (House of Representatives)",
+      "legal_citation": "آئین (تاجیکِستان)",
+      "legal_summary": "تاجیکِستان — سرکاری / وزارت چھ Dushanbe منز قائم سرکاری / وزارت۔ قانونی بنیاد: آئین (تاجیکِستان)۔",
+      "elections_conducted": "Majlisi namoyandogon (House of Representatives) (Bicameral، Parallel Mixed (FPTP + List PR)) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (تاجیکِستان) · Dushanbe",
+      "dispute_adjudication": "انتخابی تنازعہ تاجیکِستان عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "63 · Central Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · آئینی بنیاد",
+          "detail": "تاجیکِستان — سرکاری / وزارت (Dushanbe)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (تاجیکِستان)"
+        },
+        {
+          "year": "2025",
+          "title": "کرنہ آمت انتخابات",
+          "detail": "2025-03-02"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2021-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "کرنہ آمت انتخابات",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Majlisi namoyandogon (House of Representatives) (Bicameral، Parallel Mixed (FPTP + List PR)) انتخابات کران چھ۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Bicameral",
+          "body": "5 (2 Regions, GBAO Autonomous Region, Districts of Republican Subordination & Dushanbe)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "تاجیکِستان — سرکاری / وزارت",
+          "body": "Dushanbe (2021-12-01)"
+        }
+      ]
+    },
+    "TL": {
+      "name": "پوٗر تِمور",
+      "capital": "Dili",
+      "emb_name": "پوٗر تِمور — خودمختار کمیشن",
+      "emb_native": "Comissão Nacional de Eleições",
+      "chamber_name": "National Parliament",
+      "legal_citation": "آئین (پوٗر تِمور), دفعہ 65",
+      "legal_summary": "پوٗر تِمور — خودمختار کمیشن چھ Dili منز قائم خودمختار کمیشن۔ قانونی بنیاد: آئین (پوٗر تِمور), دفعہ 65۔",
+      "elections_conducted": "National Parliament (Unicameral، List Proportional Representation) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت 17 عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (پوٗر تِمور), دفعہ 65 · Dili",
+      "dispute_adjudication": "انتخابی تنازعہ پوٗر تِمور عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "65 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · آئینی بنیاد",
+          "detail": "پوٗر تِمور — خودمختار کمیشن (Dili)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (پوٗر تِمور), دفعہ 65"
+        },
+        {
+          "year": "2023",
+          "title": "کرنہ آمت انتخابات",
+          "detail": "2023-05-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2007-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "17",
+          "body": "قومی قانون تحت 17 عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "کرنہ آمت انتخابات",
+          "title": "List Proportional Representation",
+          "body": "National Parliament (Unicameral، List Proportional Representation) انتخابات کران چھ۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "14 (13 Municipalities & Oecusse Special Region)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "پوٗر تِمور — خودمختار کمیشن",
+          "body": "Dili (2007-06-01)"
+        }
+      ]
+    },
+    "TM": {
+      "name": "تُرٛکمانستان",
+      "capital": "Ashgabat",
+      "emb_name": "تُرٛکمانستان — سرکاری / وزارت",
+      "emb_native": "Türkmenistanda saýlawlary we sala salşyklary geçirmek boýunça merkezi topar",
+      "chamber_name": "Mejlis (Assembly)",
+      "legal_citation": "آئین (تُرٛکمانستان)",
+      "legal_summary": "تُرٛکمانستان — سرکاری / وزارت چھ Ashgabat منز قائم سرکاری / وزارت۔ قانونی بنیاد: آئین (تُرٛکمانستان)۔",
+      "elections_conducted": "Mejlis (Assembly) (Unicameral، First-Past-the-Post (FPTP)) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (تُرٛکمانستان) · Ashgabat",
+      "dispute_adjudication": "انتخابی تنازعہ تُرٛکمانستان عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "125 · Central Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · آئینی بنیاد",
+          "detail": "تُرٛکمانستان — سرکاری / وزارت (Ashgabat)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (تُرٛکمانستان)"
+        },
+        {
+          "year": "2023",
+          "title": "کرنہ آمت انتخابات",
+          "detail": "2023-03-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "کرنہ آمت انتخابات",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Mejlis (Assembly) (Unicameral، First-Past-the-Post (FPTP)) انتخابات کران چھ۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "6 (5 Welayats & Ashgabat Capital City)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "تُرٛکمانستان — سرکاری / وزارت",
+          "body": "Ashgabat (2005-01-01)"
+        }
+      ]
+    },
+    "TR": {
+      "name": "تُرکی",
+      "capital": "انکارا",
+      "emb_name": "تُرکی — خودمختار کمیشن",
+      "emb_native": "Yüksek Seçim Kurulu",
+      "chamber_name": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye)",
+      "legal_citation": "آئین (جمہوریہ تُرکی) (1982), آرٹیکل 79",
+      "legal_summary": "تُرکی — خودمختار کمیشن چھ انکارا منز قائم خودمختار کمیشن۔ قانونی بنیاد: آئین (جمہوریہ تُرکی) (1982), آرٹیکل 79۔",
+      "elections_conducted": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral، List Proportional Representation) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (جمہوریہ تُرکی) (1982), آرٹیکل 79 · انکارا",
+      "dispute_adjudication": "انتخابی تنازعہ تُرکی عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "600 · West Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · آئینی بنیاد",
+          "detail": "تُرکی — خودمختار کمیشن (انکارا)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (جمہوریہ تُرکی) (1982), آرٹیکل 79"
+        },
+        {
+          "year": "2023",
+          "title": "کرنہ آمت انتخابات",
+          "detail": "2023-05-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2018-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "کرنہ آمت انتخابات",
+          "title": "List Proportional Representation",
+          "body": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral، List Proportional Representation) انتخابات کران چھ۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "81 Provinces"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "تُرکی — خودمختار کمیشن",
+          "body": "انکارا (2018-06-01)"
+        }
+      ]
+    },
+    "UZ": {
+      "name": "اُزبیکِستان",
+      "capital": "Tashkent",
+      "emb_name": "اُزبیکِستان — خودمختار کمیشن",
+      "emb_native": "Oʻzbekiston Respublikasi Markaziy saylov komissiyasi",
+      "chamber_name": "Qonunchilik palatasi (Legislative Chamber)",
+      "legal_citation": "آئین (اُزبیکِستان) (2023 ترمیم شدہ)",
+      "legal_summary": "اُزبیکِستان — خودمختار کمیشن چھ Tashkent منز قائم خودمختار کمیشن۔ قانونی بنیاد: آئین (اُزبیکِستان) (2023 ترمیم شدہ)۔",
+      "elections_conducted": "Qonunchilik palatasi (Legislative Chamber) (Bicameral، Parallel / Mixed Dual-Ballot) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (اُزبیکِستان) (2023 ترمیم شدہ) · Tashkent",
+      "dispute_adjudication": "انتخابی تنازعہ اُزبیکِستان عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "150 · Central Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · آئینی بنیاد",
+          "detail": "اُزبیکِستان — خودمختار کمیشن (Tashkent)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (اُزبیکِستان) (2023 ترمیم شدہ)"
+        },
+        {
+          "year": "2024",
+          "title": "کرنہ آمت انتخابات",
+          "detail": "2024-10-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2024-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "کرنہ آمت انتخابات",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Qonunchilik palatasi (Legislative Chamber) (Bicameral، Parallel / Mixed Dual-Ballot) انتخابات کران چھ۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Bicameral",
+          "body": "14 (12 Regions, Karakalpakstan Autonomous Republic & Tashkent City)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "اُزبیکِستان — خودمختار کمیشن",
+          "body": "Tashkent (2024-11-01)"
+        }
+      ]
+    },
+    "VN": {
+      "name": "ویتنام",
+      "capital": "Hanoi",
+      "emb_name": "ویتنام — سرکاری / وزارت",
+      "emb_native": "Hội đồng Bầu cử Quốc gia",
+      "chamber_name": "Quoc-Hoi (National Assembly)",
+      "legal_citation": "2013 آئین (ویتنام), آرٹیکل 117",
+      "legal_summary": "ویتنام — سرکاری / وزارت چھ Hanoi منز قائم سرکاری / وزارت۔ قانونی بنیاد: 2013 آئین (ویتنام), آرٹیکل 117۔",
+      "elections_conducted": "Quoc-Hoi (National Assembly) (Unicameral، Two-Round Majority) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "2013 آئین (ویتنام), آرٹیکل 117 · Hanoi",
+      "dispute_adjudication": "انتخابی تنازعہ ویتنام عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1946",
+          "title": "کرنہ آمت انتخابات",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2013",
+          "title": "کرنہ آمت انتخابات",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2025",
+          "title": "کرنہ آمت انتخابات",
+          "detail": "2026-03-15"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "کرنہ آمت انتخابات",
+          "title": "Two-Round Majority",
+          "body": "Quoc-Hoi (National Assembly) (Unicameral، Two-Round Majority) انتخابات کران چھ۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "34 (28 Provinces & 6 Centrally Governed Cities)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "ویتنام — سرکاری / وزارت",
+          "body": "Hanoi (2021-03-01)"
+        }
+      ]
+    },
+    "YE": {
+      "name": "یَمَن",
+      "capital": "صنعاء",
+      "emb_name": "یَمَن — خودمختار کمیشن",
+      "emb_native": "اللجنة العليا للانتخابات والاستفتاء",
+      "chamber_name": "Majlis Annowab (House of Representatives)",
+      "legal_citation": "آئین (یَمَن) (1991, ترمیم شدہ 2001)",
+      "legal_summary": "یَمَن — خودمختار کمیشن چھ صنعاء منز قائم خودمختار کمیشن۔ قانونی بنیاد: آئین (یَمَن) (1991, ترمیم شدہ 2001)۔",
+      "elections_conducted": "Majlis Annowab (House of Representatives) (Bicameral، First-Past-the-Post (FPTP)) انتخابات کران چھ۔",
+      "voter_registry_model": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (یَمَن) (1991, ترمیم شدہ 2001) · صنعاء",
+      "dispute_adjudication": "انتخابی تنازعہ یَمَن عدالتن منز طے گژھان چھ۔",
+      "chamber_sub": "301 · West Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · آئینی بنیاد",
+          "detail": "یَمَن — خودمختار کمیشن (صنعاء)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (یَمَن) (1991, ترمیم شدہ 2001)"
+        },
+        {
+          "year": "2003",
+          "title": "کرنہ آمت انتخابات",
+          "detail": "2003-04-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگِ میل",
+          "detail": "IPU Parline / Wikidata (2019-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن",
+          "title": "18",
+          "body": "قومی قانون تحت 18 عمر شہری سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "کرنہ آمت انتخابات",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Majlis Annowab (House of Representatives) (Bicameral، First-Past-the-Post (FPTP)) انتخابات کران چھ۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Bicameral",
+          "body": "22 (21 Governorates & Amanat Al Asimah / Sana'a Municipality)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "یَمَن — خودمختار کمیشن",
+          "body": "صنعاء (2019-03-01)"
+        }
+      ]
+    }
+  }
+}

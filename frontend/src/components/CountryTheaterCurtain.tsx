@@ -93,7 +93,8 @@ export function CountryTheaterCurtain({
             alt={titleLabel}
             className="cinema-portal-img"
             loading="eager"
-            decoding="sync"
+            decoding="async"
+            {...({ fetchpriority: 'high' } as Record<string, string>)}
             initial={{ scale: 1.0 }}
             animate={{ scale: isParting ? 1.28 : 1.07 }}
             transition={{ duration: isParting ? 0.9 : 1.3, ease: [0.22, 1, 0.36, 1] }}

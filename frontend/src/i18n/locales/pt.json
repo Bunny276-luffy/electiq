@@ -1,0 +1,2860 @@
+{
+  "locale": "pt",
+  "ui": {
+    "nav_atlas": "Atlas",
+    "nav_knowledge": "Aprender e Quiz",
+    "nav_search": "Pesquisar",
+    "nav_countries": "Países",
+    "hero_kicker": "ELECTIQ // SOVEREIGN 48",
+    "hero_sub": "48 nações asiáticas. Um atlas cívico espacial.",
+    "hero_enter": "Entrar na Exposição",
+    "hero_vector": "Atlas Vetorial 2D",
+    "globe_label": "Globo 3D Giratório",
+    "globe_pause": "Pausar",
+    "globe_rotate": "Girar",
+    "legend_all": "Todos",
+    "scroll_explore": "Role para explorar",
+    "replay_intro": "Rever introdução",
+    "view_civic": "Ver Parlamento →",
+    "native_toggle_label": "Escrita Oficial Nativa",
+    "locale_toggle_label": "Idioma",
+    "act02_eyebrow": "ATO 02 · DOSSIÊ LEGAL E ÓRGÃO ELEITORAL",
+    "act03_eyebrow": "ATO 03 · TERRITÓRIO E ESCALA LEGISLATIVA",
+    "act04_eyebrow": "ATO 04 · SUFRÁGIO CIDADÃO",
+    "act04_title": "Do Caderno Eleitoral ao Assento Certificado",
+    "act04_title_consult": "Do Caderno Eleitoral ao Assento Certificado",
+    "tab_charter": "01 · Base Constitucional",
+    "tab_powers": "02 · Poderes e Caderno Eleitoral",
+    "tab_timeline": "03 · Marcos Históricos",
+    "field_legal_citation": "Instrumento Legal Principal",
+    "field_elections_conducted": "Eleições Realizadas",
+    "field_voter_registry": "Modelo de Recenseamento",
+    "field_leadership": "Liderança e Nomeação",
+    "field_dispute": "Resolução de Litígios",
+    "field_admin_territory": "Território Administrativo",
+    "field_simple_majority": "Maioria Simples (50%+1)",
+    "field_two_thirds": "Limiar de Dois Terços",
+    "field_full_chamber": "Câmara Completa",
+    "source_reference": "Referência da Fonte",
+    "official_portal_btn": "Abrir Portal Oficial",
+    "world_heritage": "Patrimônio Cultural",
+    "official_authority": "Autoridade Nacional Oficial",
+    "archival_plates_title": "Placas Cívicas e Patrimoniais",
+    "archival_plates_sub": "Placas Cívicas e Patrimoniais",
+    "close_lightbox": "Fechar",
+    "role_civic_seat": "Autoridade Nacional Oficial",
+    "role_judicial_or_chamber": "Câmara Baixa",
+    "role_cultural_monument": "Patrimônio Cultural",
+    "lower_chamber": "Câmara Baixa",
+    "upper_chamber": "Câmara Alta",
+    "est": "FUNDADA",
+    "age_label": "Age",
+    "open_btn": "Open",
+    "enter_btn": "Enter",
+    "non_electoral_badge": "Consultivo / Municipal",
+    "non_electoral_note": "Consultivo / Municipal",
+    "models": {
+      "Independent Commission": "Comissão Independente",
+      "Governmental / Ministry": "Governamental / Ministério",
+      "Mixed Supervisory": "Supervisão Mista",
+      "Consultative / Municipal Framework": "Consultivo / Municipal"
+    },
+    "models_short": {
+      "Independent Commission": "Comissão Independente",
+      "Governmental / Ministry": "Governamental",
+      "Mixed Supervisory": "Supervisão Mista",
+      "Consultative / Municipal Framework": "Consultivo"
+    },
+    "across_5_subregions": "NAS 5 SUB-REGIÕES",
+    "continue_atlas": "Continuar o Atlas",
+    "all_48_states": "Todos os 48 Estados Soberanos",
+    "footer_tagline": "O Atlas Vivo",
+    "footer_about": "Museu digital e atlas constitucional abrangendo todos os 48 estados soberanos da Ásia.",
+    "footer_verify": "Verifique sempre os procedimentos eleitorais junto das autoridades oficiais.",
+    "footer_nav_atlas": "Atlas Entrance (48 Nations)",
+    "footer_nav_knowledge": "Aprender e Quiz (48)",
+    "gallery_eyebrow": "Plate III · Civic Architecture & Heritage",
+    "gallery_title": "Todas as 48 Câmaras e Monumentos",
+    "gallery_sub": "Swipe or scrub across every sovereign Asian state's verified parliament or heritage landmark.",
+    "gallery_cluster_cta": "Explore 48-Flag Cluster",
+    "map_eyebrow": "Explore the Map",
+    "map_title": "Mapa 2D Interativo de 48 Países Asiáticos",
+    "map_sub": "Hover or tap any country (or small-state pin below) to see who runs elections and open its visual story.",
+    "map_small_states": "Small States:",
+    "dir_eyebrow": "Complete Collection",
+    "dir_title": "Todos os 48 Estados Soberanos da Ásia",
+    "dir_all_models": "All Models",
+    "dir_search_ph": "Search country, EMB, capital...",
+    "dir_empty": "No sovereign Asian state matches your current filters.",
+    "dir_reset": "Reset filters",
+    "heritage_prefix": "Patrimônio",
+    "ribbon_aria": "Dual continuous strips of all 48 Asian flags and cultural heritage monuments",
+    "search_ph": "Pesquisar 48 países ou comissões…",
+    "search_empty": "No country matches",
+    "search_quiz_cta": "48-Flag Cluster & Quiz",
+    "knowledge_kicker": "Aprender e Quiz · 48",
+    "knowledge_title": "Aprender e Quiz",
+    "knowledge_sub": "Museu digital e atlas constitucional abrangendo todos os 48 estados soberanos da Ásia.",
+    "tab_cluster": "48 Countries",
+    "tab_quiz": "Quick Quiz",
+    "tab_handbook": "Ask & Search",
+    "sr_South Asia": "Ásia Meridional",
+    "sr_East Asia": "Ásia Oriental",
+    "sr_Southeast Asia": "Sudeste Asiático",
+    "sr_Central Asia": "Ásia Central",
+    "sr_West Asia": "Ásia Ocidental",
+    "verified_label": "Verificado Dez 2026",
+    "sources_heading": "Fontes Principais e Notas"
+  },
+  "countries": {
+    "AE": {
+      "name": "Emirados Árabes Unidos",
+      "capital": "Abu Dhabi",
+      "emb_name": "Emirados Árabes Unidos — Consultivo / Municipal",
+      "emb_native": "اللجنة الوطنية للانتخابات",
+      "chamber_name": "Majlis Watani Itihadi (Federal National Council)",
+      "legal_citation": "Constituição (Emirados Árabes Unidos), Artigos 68–92",
+      "legal_summary": "Emirados Árabes Unidos — Consultivo / Municipal atua como Consultivo / Municipal com sede em Abu Dhabi. Fundamento legal: Constituição (Emirados Árabes Unidos), Artigos 68–92.",
+      "elections_conducted": "Administra procedimentos eleitorais para Majlis Watani Itihadi (Federal National Council) (Unicameral, Single Non-Transferable Vote (SNTV)).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com 25 anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "Constituição (Emirados Árabes Unidos), Artigos 68–92 · Abu Dhabi",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Emirados Árabes Unidos.",
+      "chamber_sub": "Consultivo / Municipal",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Base Constitucional",
+          "detail": "Emirados Árabes Unidos — Consultivo / Municipal (Abu Dhabi)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumento Legal Principal",
+          "detail": "Constituição (Emirados Árabes Unidos), Artigos 68–92"
+        },
+        {
+          "year": "2023",
+          "title": "Eleições Realizadas",
+          "detail": "2023-10-07"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2019-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "Consultivo / Municipal",
+          "body": "Caderno eleitoral oficial de cidadãos com 25 anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Liderança e Nomeação",
+          "title": "Constituição (Emirados Árabes Unidos), Artigos 68–92",
+          "body": "Abu Dhabi"
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Unicameral",
+          "body": "7 Emirates"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Emirados Árabes Unidos — Consultivo / Municipal",
+          "body": "Abu Dhabi (2019-11-01)"
+        }
+      ]
+    },
+    "AF": {
+      "name": "Afeganistão",
+      "capital": "Cabul",
+      "emb_name": "Afeganistão — Consultivo / Municipal",
+      "emb_native": "د افغانستان د ټاکنو خپلواک کمیسیون",
+      "chamber_name": "Wolesi Jirga (House of the People)",
+      "legal_citation": "2004 Constituição (suspensa (2021))",
+      "legal_summary": "Afeganistão — Consultivo / Municipal atua como Consultivo / Municipal com sede em Cabul. Fundamento legal: 2004 Constituição (suspensa (2021)).",
+      "elections_conducted": "Administra procedimentos eleitorais para Wolesi Jirga (House of the People) (Bicameral, Not applicable).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com N/A anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "2004 Constituição (suspensa (2021)) · Cabul",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Afeganistão.",
+      "chamber_sub": "Consultivo / Municipal",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · Base Constitucional",
+          "detail": "Afeganistão — Consultivo / Municipal (Cabul)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumento Legal Principal",
+          "detail": "2004 Constituição (suspensa (2021))"
+        },
+        {
+          "year": "2018",
+          "title": "Eleições Realizadas",
+          "detail": "2018-10-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "Consultivo / Municipal",
+          "body": "Caderno eleitoral oficial de cidadãos com N/A anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Liderança e Nomeação",
+          "title": "2004 Constituição (suspensa (2021))",
+          "body": "Cabul"
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Bicameral",
+          "body": "34 Provinces"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Afeganistão — Consultivo / Municipal",
+          "body": "Cabul (2018-10-01)"
+        }
+      ]
+    },
+    "AM": {
+      "name": "Arménia",
+      "capital": "Erevã",
+      "emb_name": "Arménia — Comissão Independente",
+      "emb_native": "Հայաստանի Հանրապետության կենտրոնական ընտրական հանձնաժողով",
+      "chamber_name": "Assembleia Nacional da Arménia",
+      "legal_citation": "Constituição (Arménia) (2015), Artigo 194",
+      "legal_summary": "Arménia — Comissão Independente atua como Comissão Independente com sede em Erevã. Fundamento legal: Constituição (Arménia) (2015), Artigo 194.",
+      "elections_conducted": "Administra procedimentos eleitorais para Assembleia Nacional da Arménia (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "Constituição (Arménia) (2015), Artigo 194 · Erevã",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Arménia.",
+      "chamber_sub": "105 · West Asia",
+      "timeline": [
+        {
+          "year": "1995",
+          "title": "01 · Base Constitucional",
+          "detail": "Arménia — Comissão Independente (Erevã)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumento Legal Principal",
+          "detail": "Constituição (Arménia) (2015), Artigo 194"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "18",
+          "body": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Eleições Realizadas",
+          "title": "List Proportional Representation",
+          "body": "Administra procedimentos eleitorais para Assembleia Nacional da Arménia (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Unicameral",
+          "body": "11 (10 Marzer & Yerevan Capital)"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Arménia — Comissão Independente",
+          "body": "Erevã (2026-06-07)"
+        }
+      ]
+    },
+    "AZ": {
+      "name": "Azerbaijão",
+      "capital": "Baku",
+      "emb_name": "Azerbaijão — Comissão Independente",
+      "emb_native": "Azərbaycan Respublikasının Mərkəzi Seçki Komissiyası",
+      "chamber_name": "Assembleia Nacional do Azerbaijão",
+      "legal_citation": "Constituição (Azerbaijão)",
+      "legal_summary": "Azerbaijão — Comissão Independente atua como Comissão Independente com sede em Baku. Fundamento legal: Constituição (Azerbaijão).",
+      "elections_conducted": "Administra procedimentos eleitorais para Assembleia Nacional do Azerbaijão (Unicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "Constituição (Azerbaijão) · Baku",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Azerbaijão.",
+      "chamber_sub": "125 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · Base Constitucional",
+          "detail": "Azerbaijão — Comissão Independente (Baku)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumento Legal Principal",
+          "detail": "Constituição (Azerbaijão)"
+        },
+        {
+          "year": "2024",
+          "title": "Eleições Realizadas",
+          "detail": "2024-09-01"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "18",
+          "body": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Eleições Realizadas",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Administra procedimentos eleitorais para Assembleia Nacional do Azerbaijão (Unicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Unicameral",
+          "body": "66 Districts, 12 Cities & 1 Autonomous Republic (Nakhchivan)"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Azerbaijão — Comissão Independente",
+          "body": "Baku (2005-01-01)"
+        }
+      ]
+    },
+    "BD": {
+      "name": "Bangladesh",
+      "capital": "Daca",
+      "emb_name": "Bangladesh — Comissão Independente",
+      "emb_native": "বাংলাদেশ নির্বাচন কমিশন",
+      "chamber_name": "Jatiya Sangsad (Parliament)",
+      "legal_citation": "Constituição (Bangladesh), Artigos 118–126",
+      "legal_summary": "Bangladesh — Comissão Independente atua como Comissão Independente com sede em Daca. Fundamento legal: Constituição (Bangladesh), Artigos 118–126.",
+      "elections_conducted": "Administra procedimentos eleitorais para Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "Constituição (Bangladesh), Artigos 118–126 · Daca",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Bangladesh.",
+      "chamber_sub": "350 · South Asia",
+      "timeline": [
+        {
+          "year": "1972",
+          "title": "01 · Base Constitucional",
+          "detail": "Bangladesh — Comissão Independente (Daca)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumento Legal Principal",
+          "detail": "Constituição (Bangladesh), Artigos 118–126"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "18",
+          "body": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Eleições Realizadas",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Administra procedimentos eleitorais para Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Unicameral",
+          "body": "8 Divisions (64 Districts)"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Bangladesh — Comissão Independente",
+          "body": "Daca (2026-02-12)"
+        }
+      ]
+    },
+    "BH": {
+      "name": "Bahrein",
+      "capital": "Manama",
+      "emb_name": "Bahrein — Governamental / Ministério",
+      "emb_native": "اللجنة العليا للإشراف على سلامة الانتخاب",
+      "chamber_name": "Parlamento do Barein",
+      "legal_citation": "2002 Constituição (Bahrein)",
+      "legal_summary": "Bahrein — Governamental / Ministério atua como Governamental / Ministério com sede em Manama. Fundamento legal: 2002 Constituição (Bahrein).",
+      "elections_conducted": "Administra procedimentos eleitorais para Parlamento do Barein (Bicameral, Two-Round Majority).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com 20 anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "2002 Constituição (Bahrein) · Manama",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Bahrein.",
+      "chamber_sub": "40 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · Base Constitucional",
+          "detail": "Bahrein — Governamental / Ministério (Manama)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumento Legal Principal",
+          "detail": "2002 Constituição (Bahrein)"
+        },
+        {
+          "year": "2022",
+          "title": "Eleições Realizadas",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2022-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "20",
+          "body": "Caderno eleitoral oficial de cidadãos com 20 anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Eleições Realizadas",
+          "title": "Two-Round Majority",
+          "body": "Administra procedimentos eleitorais para Parlamento do Barein (Bicameral, Two-Round Majority)."
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Bicameral",
+          "body": "4 Governorates"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Bahrein — Governamental / Ministério",
+          "body": "Manama (2022-11-01)"
+        }
+      ]
+    },
+    "BN": {
+      "name": "Brunei",
+      "capital": "Bandar Seri Begawan",
+      "emb_name": "Brunei — Consultivo / Municipal",
+      "emb_native": "Majlis Mesyuarat Negeri",
+      "chamber_name": "Majlis Mesyuarat Negara (Legislative Council)",
+      "legal_citation": "1959 Constituição (suspensa (1962))",
+      "legal_summary": "Brunei — Consultivo / Municipal atua como Consultivo / Municipal com sede em Bandar Seri Begawan. Fundamento legal: 1959 Constituição (suspensa (1962)).",
+      "elections_conducted": "Administra procedimentos eleitorais para Majlis Mesyuarat Negara (Legislative Council) (Unicameral, Consultative (Appointed Council)).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com N/A anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "1959 Constituição (suspensa (1962)) · Bandar Seri Begawan",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Brunei.",
+      "chamber_sub": "Consultivo / Municipal",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Instrumento Legal Principal",
+          "detail": "1959 Constituição (suspensa (1962))"
+        },
+        {
+          "year": "2023",
+          "title": "Eleições Realizadas",
+          "detail": "2023-01-20"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2023-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "Consultivo / Municipal",
+          "body": "Caderno eleitoral oficial de cidadãos com N/A anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Liderança e Nomeação",
+          "title": "1959 Constituição (suspensa (1962))",
+          "body": "Bandar Seri Begawan"
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Unicameral",
+          "body": "4 Districts (Daerah)"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Brunei — Consultivo / Municipal",
+          "body": "Bandar Seri Begawan (2023-05-01)"
+        }
+      ]
+    },
+    "BT": {
+      "name": "Butão",
+      "capital": "Thimbu",
+      "emb_name": "Butão — Comissão Independente",
+      "emb_native": "རྒྱལ་ཡོངས་འོས་བསྡུའི་ལྷན་ཚོགས།",
+      "chamber_name": "Parlamento do Butão",
+      "legal_citation": "Constituição (Reino Butão), Artigo 24",
+      "legal_summary": "Butão — Comissão Independente atua como Comissão Independente com sede em Thimbu. Fundamento legal: Constituição (Reino Butão), Artigo 24.",
+      "elections_conducted": "Administra procedimentos eleitorais para Parlamento do Butão (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "Constituição (Reino Butão), Artigo 24 · Thimbu",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Butão.",
+      "chamber_sub": "47 · South Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Base Constitucional",
+          "detail": "Butão — Comissão Independente (Thimbu)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumento Legal Principal",
+          "detail": "Constituição (Reino Butão), Artigo 24"
+        },
+        {
+          "year": "2024",
+          "title": "Eleições Realizadas",
+          "detail": "2024-01-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "18",
+          "body": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Eleições Realizadas",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Administra procedimentos eleitorais para Parlamento do Butão (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Bicameral",
+          "body": "20 Dzongkhags (Districts)"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Butão — Comissão Independente",
+          "body": "Thimbu (2018-10-01)"
+        }
+      ]
+    },
+    "CN": {
+      "name": "China",
+      "capital": "Pequim",
+      "emb_name": "China — Governamental / Ministério",
+      "emb_native": "全国人民代表大会常务委员会",
+      "chamber_name": "Assembleia Popular Nacional",
+      "legal_citation": "Constituição (República Popular China) (1982)",
+      "legal_summary": "China — Governamental / Ministério atua como Governamental / Ministério com sede em Pequim. Fundamento legal: Constituição (República Popular China) (1982).",
+      "elections_conducted": "Administra procedimentos eleitorais para Assembleia Popular Nacional (Unicameral, Indirect Tiered Congress).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "Constituição (República Popular China) (1982) · Pequim",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de China.",
+      "chamber_sub": "2,977 · East Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · Base Constitucional",
+          "detail": "China — Governamental / Ministério (Pequim)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumento Legal Principal",
+          "detail": "Constituição (República Popular China) (1982)"
+        },
+        {
+          "year": "2023",
+          "title": "Eleições Realizadas",
+          "detail": "2023-03-05"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "18",
+          "body": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Eleições Realizadas",
+          "title": "Indirect Tiered Congress",
+          "body": "Administra procedimentos eleitorais para Assembleia Popular Nacional (Unicameral, Indirect Tiered Congress)."
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Unicameral",
+          "body": "34 (23 Provinces, 5 Autonomous Regions, 4 Municipalities & 2 SARs)"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "China — Governamental / Ministério",
+          "body": "Pequim (2020-01-01)"
+        }
+      ]
+    },
+    "CY": {
+      "name": "Chipre",
+      "capital": "Nicósia",
+      "emb_name": "Chipre — Governamental / Ministério",
+      "emb_native": "Κεντρική Υπηρεσία Εκλογών",
+      "chamber_name": "Câmara dos Representantes do Chipre",
+      "legal_citation": "Constituição (República Chipre) (1960), Artigo 62",
+      "legal_summary": "Chipre — Governamental / Ministério atua como Governamental / Ministério com sede em Nicósia. Fundamento legal: Constituição (República Chipre) (1960), Artigo 62.",
+      "elections_conducted": "Administra procedimentos eleitorais para Câmara dos Representantes do Chipre (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "Constituição (República Chipre) (1960), Artigo 62 · Nicósia",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Chipre.",
+      "chamber_sub": "56 · West Asia",
+      "timeline": [
+        {
+          "year": "1960",
+          "title": "01 · Base Constitucional",
+          "detail": "Chipre — Governamental / Ministério (Nicósia)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumento Legal Principal",
+          "detail": "Constituição (República Chipre) (1960), Artigo 62"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "18",
+          "body": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Eleições Realizadas",
+          "title": "List Proportional Representation",
+          "body": "Administra procedimentos eleitorais para Câmara dos Representantes do Chipre (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Chipre — Governamental / Ministério",
+          "body": "Nicósia (2021-06-01)"
+        }
+      ]
+    },
+    "GE": {
+      "name": "Geórgia",
+      "capital": "Tiblíssi",
+      "emb_name": "Geórgia — Comissão Independente",
+      "emb_native": "საქართველოს ცენტრალური საარჩევნო კომისია",
+      "chamber_name": "parlamento da Geórgia",
+      "legal_citation": "Constituição (Geórgia)",
+      "legal_summary": "Geórgia — Comissão Independente atua como Comissão Independente com sede em Tiblíssi. Fundamento legal: Constituição (Geórgia).",
+      "elections_conducted": "Administra procedimentos eleitorais para parlamento da Geórgia (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "Constituição (Geórgia) · Tiblíssi",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Geórgia.",
+      "chamber_sub": "150 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · Base Constitucional",
+          "detail": "Geórgia — Comissão Independente (Tiblíssi)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumento Legal Principal",
+          "detail": "Constituição (Geórgia)"
+        },
+        {
+          "year": "2024",
+          "title": "Eleições Realizadas",
+          "detail": "2024-10-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "18",
+          "body": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Eleições Realizadas",
+          "title": "List Proportional Representation",
+          "body": "Administra procedimentos eleitorais para parlamento da Geórgia (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Unicameral",
+          "body": "12 (9 Regions, 2 Autonomous Republics & Tbilisi Capital)"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Geórgia — Comissão Independente",
+          "body": "Tiblíssi (2005-01-01)"
+        }
+      ]
+    },
+    "ID": {
+      "name": "Indonésia",
+      "capital": "Jacarta",
+      "emb_name": "Indonésia — Comissão Independente",
+      "emb_native": "Komisi Pemilihan Umum Republik Indonesia",
+      "chamber_name": "Assembleia Consultativa Popular",
+      "legal_citation": "1945 Constituição (Artigo 22E)",
+      "legal_summary": "Indonésia — Comissão Independente atua como Comissão Independente com sede em Jacarta. Fundamento legal: 1945 Constituição (Artigo 22E).",
+      "elections_conducted": "Administra procedimentos eleitorais para Assembleia Consultativa Popular (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com 17 anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "1945 Constituição (Artigo 22E) · Jacarta",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Indonésia.",
+      "chamber_sub": "580 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · Base Constitucional",
+          "detail": "Indonésia — Comissão Independente (Jacarta)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumento Legal Principal",
+          "detail": "1945 Constituição (Artigo 22E)"
+        },
+        {
+          "year": "2024",
+          "title": "Eleições Realizadas",
+          "detail": "2024-02-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "17",
+          "body": "Caderno eleitoral oficial de cidadãos com 17 anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Eleições Realizadas",
+          "title": "List Proportional Representation",
+          "body": "Administra procedimentos eleitorais para Assembleia Consultativa Popular (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Unicameral",
+          "body": "38 Provinces (including Special Regions)"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Indonésia — Comissão Independente",
+          "body": "Jacarta (2024-02-01)"
+        }
+      ]
+    },
+    "IL": {
+      "name": "Israel",
+      "capital": "Jerusalém",
+      "emb_name": "Israel — Supervisão Mista",
+      "emb_native": "ועדת הבחירות המרכזית",
+      "chamber_name": "Knesset",
+      "legal_citation": "Lei Básica: Knesset (1958)",
+      "legal_summary": "Israel — Supervisão Mista atua como Supervisão Mista com sede em Jerusalém. Fundamento legal: Lei Básica: Knesset (1958).",
+      "elections_conducted": "Administra procedimentos eleitorais para Knesset (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "Lei Básica: Knesset (1958) · Jerusalém",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Israel.",
+      "chamber_sub": "120 · West Asia",
+      "timeline": [
+        {
+          "year": "1949",
+          "title": "01 · Base Constitucional",
+          "detail": "Israel — Supervisão Mista (Jerusalém)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumento Legal Principal",
+          "detail": "Lei Básica: Knesset (1958)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "18",
+          "body": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Eleições Realizadas",
+          "title": "List Proportional Representation",
+          "body": "Administra procedimentos eleitorais para Knesset (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Israel — Supervisão Mista",
+          "body": "Jerusalém (2005-01-01)"
+        }
+      ]
+    },
+    "IN": {
+      "name": "Índia",
+      "capital": "Nova Deli",
+      "emb_name": "Índia — Comissão Independente",
+      "emb_native": "भारत निर्वाचन आयोग",
+      "chamber_name": "Parlamento da Índia",
+      "legal_citation": "Constituição (Índia), Artigo 324",
+      "legal_summary": "Índia — Comissão Independente atua como Comissão Independente com sede em Nova Deli. Fundamento legal: Constituição (Índia), Artigo 324.",
+      "elections_conducted": "Administra procedimentos eleitorais para Parlamento da Índia (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "Constituição (Índia), Artigo 324 · Nova Deli",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Índia.",
+      "chamber_sub": "543 · South Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · Base Constitucional",
+          "detail": "Constituição (Índia), Artigo 324 · 1950"
+        },
+        {
+          "year": "1951",
+          "title": "Instrumento Legal Principal",
+          "detail": "Índia — Comissão Independente · 1951"
+        },
+        {
+          "year": "2013",
+          "title": "EVM + VVPAT",
+          "detail": "EVM + VVPAT · 2013"
+        },
+        {
+          "year": "2023",
+          "title": "Liderança e Nomeação",
+          "detail": "Índia — Comissão Independente · 2023"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "18",
+          "body": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Eleições Realizadas",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Administra procedimentos eleitorais para Parlamento da Índia (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Bicameral",
+          "body": "36 (28 States & 8 Union Territories)"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Índia — Comissão Independente",
+          "body": "Nova Deli (2022-08-01)"
+        }
+      ]
+    },
+    "IQ": {
+      "name": "Iraque",
+      "capital": "Bagdá",
+      "emb_name": "Iraque — Comissão Independente",
+      "emb_native": "المفوضية العليا المستقلة للانتخابات",
+      "chamber_name": "Council of Representatives of Iraq",
+      "legal_citation": "2005 Constituição (Iraque), Artigo 102",
+      "legal_summary": "Iraque — Comissão Independente atua como Comissão Independente com sede em Bagdá. Fundamento legal: 2005 Constituição (Iraque), Artigo 102.",
+      "elections_conducted": "Administra procedimentos eleitorais para Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "2005 Constituição (Iraque), Artigo 102 · Bagdá",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Iraque.",
+      "chamber_sub": "329 · West Asia",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · Base Constitucional",
+          "detail": "Iraque — Comissão Independente (Bagdá)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumento Legal Principal",
+          "detail": "2005 Constituição (Iraque), Artigo 102"
+        },
+        {
+          "year": "2025",
+          "title": "Eleições Realizadas",
+          "detail": "2025-11-11"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2022-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "18",
+          "body": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Eleições Realizadas",
+          "title": "Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)",
+          "body": "Administra procedimentos eleitorais para Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7))."
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Unicameral",
+          "body": "19 Governorates (including 4 in Kurdistan Region)"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Iraque — Comissão Independente",
+          "body": "Bagdá (2022-01-01)"
+        }
+      ]
+    },
+    "IR": {
+      "name": "Irão",
+      "capital": "Teerão",
+      "emb_name": "Conselho dos Guardiães",
+      "emb_native": "شورای نگهبان و ستاد انتخابات کشور",
+      "chamber_name": "parlamento do Irão",
+      "legal_citation": "Constituição (República Islâmica Irão), Artigo 99",
+      "legal_summary": "Conselho dos Guardiães atua como Supervisão Mista com sede em Teerão. Fundamento legal: Constituição (República Islâmica Irão), Artigo 99.",
+      "elections_conducted": "Administra procedimentos eleitorais para parlamento do Irão (Unicameral, Two-Round Majority).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "Constituição (República Islâmica Irão), Artigo 99 · Teerão",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Irão.",
+      "chamber_sub": "290 · South Asia",
+      "timeline": [
+        {
+          "year": "1979",
+          "title": "01 · Base Constitucional",
+          "detail": "Conselho dos Guardiães (Teerão)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumento Legal Principal",
+          "detail": "Constituição (República Islâmica Irão), Artigo 99"
+        },
+        {
+          "year": "2024",
+          "title": "Eleições Realizadas",
+          "detail": "2024-05-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2022-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "18",
+          "body": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Eleições Realizadas",
+          "title": "Two-Round Majority",
+          "body": "Administra procedimentos eleitorais para parlamento do Irão (Unicameral, Two-Round Majority)."
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Unicameral",
+          "body": "31 Provinces"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Conselho dos Guardiães",
+          "body": "Teerão (2022-05-01)"
+        }
+      ]
+    },
+    "JO": {
+      "name": "Jordânia",
+      "capital": "Amã",
+      "emb_name": "Jordânia — Comissão Independente",
+      "emb_native": "الهيئة المستقلة للانتخاب",
+      "chamber_name": "Parlamento da Jordânia",
+      "legal_citation": "Constituição (Jordânia) (2011 Emendas), Artigo 67",
+      "legal_summary": "Jordânia — Comissão Independente atua como Comissão Independente com sede em Amã. Fundamento legal: Constituição (Jordânia) (2011 Emendas), Artigo 67.",
+      "elections_conducted": "Administra procedimentos eleitorais para Parlamento da Jordânia (Bicameral, Parallel / Mixed Dual-Ballot).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "Constituição (Jordânia) (2011 Emendas), Artigo 67 · Amã",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Jordânia.",
+      "chamber_sub": "138 · West Asia",
+      "timeline": [
+        {
+          "year": "2012",
+          "title": "01 · Base Constitucional",
+          "detail": "Jordânia — Comissão Independente (Amã)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumento Legal Principal",
+          "detail": "Constituição (Jordânia) (2011 Emendas), Artigo 67"
+        },
+        {
+          "year": "2024",
+          "title": "Eleições Realizadas",
+          "detail": "2024-09-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2024-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "18",
+          "body": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Eleições Realizadas",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Administra procedimentos eleitorais para Parlamento da Jordânia (Bicameral, Parallel / Mixed Dual-Ballot)."
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Bicameral",
+          "body": "12 Governorates"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Jordânia — Comissão Independente",
+          "body": "Amã (2024-10-01)"
+        }
+      ]
+    },
+    "JP": {
+      "name": "Japão",
+      "capital": "Tóquio",
+      "emb_name": "Japão — Governamental / Ministério",
+      "emb_native": "中央選挙管理会",
+      "chamber_name": "Dieta do Japão",
+      "legal_citation": "Constituição (Japão) (1947), Artigos 43–47",
+      "legal_summary": "Japão — Governamental / Ministério atua como Governamental / Ministério com sede em Tóquio. Fundamento legal: Constituição (Japão) (1947), Artigos 43–47.",
+      "elections_conducted": "Administra procedimentos eleitorais para Dieta do Japão (Bicameral, Parallel / Mixed Dual-Ballot).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "Constituição (Japão) (1947), Artigos 43–47 · Tóquio",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Japão.",
+      "chamber_sub": "465 · East Asia",
+      "timeline": [
+        {
+          "year": "1952",
+          "title": "01 · Base Constitucional",
+          "detail": "Japão — Governamental / Ministério (Tóquio)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumento Legal Principal",
+          "detail": "Constituição (Japão) (1947), Artigos 43–47"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "18",
+          "body": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Eleições Realizadas",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Administra procedimentos eleitorais para Dieta do Japão (Bicameral, Parallel / Mixed Dual-Ballot)."
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Bicameral",
+          "body": "47 Prefectures"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Japão — Governamental / Ministério",
+          "body": "Tóquio (2022-07-01)"
+        }
+      ]
+    },
+    "KG": {
+      "name": "Quirguistão",
+      "capital": "Bisqueque",
+      "emb_name": "Quirguistão — Comissão Independente",
+      "emb_native": "Кыргыз Республикасынын Борбордук шайлоо комиссиясы",
+      "chamber_name": "Conselho Supremo",
+      "legal_citation": "Constituição (Quirguistão) (2021), Artigos 2 & 107",
+      "legal_summary": "Quirguistão — Comissão Independente atua como Comissão Independente com sede em Bisqueque. Fundamento legal: Constituição (Quirguistão) (2021), Artigos 2 & 107.",
+      "elections_conducted": "Administra procedimentos eleitorais para Conselho Supremo (Unicameral, Single Non-Transferable Vote (SNTV)).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "Constituição (Quirguistão) (2021), Artigos 2 & 107 · Bisqueque",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Quirguistão.",
+      "chamber_sub": "90 · Central Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · Base Constitucional",
+          "detail": "Quirguistão — Comissão Independente (Bisqueque)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumento Legal Principal",
+          "detail": "Constituição (Quirguistão) (2021), Artigos 2 & 107"
+        },
+        {
+          "year": "2025",
+          "title": "Eleições Realizadas",
+          "detail": "2025-11-30"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2021-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "18",
+          "body": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Eleições Realizadas",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Administra procedimentos eleitorais para Conselho Supremo (Unicameral, Single Non-Transferable Vote (SNTV))."
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Unicameral",
+          "body": "9 (7 Regions & 2 Cities: Bishkek, Osh)"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Quirguistão — Comissão Independente",
+          "body": "Bisqueque (2021-11-01)"
+        }
+      ]
+    },
+    "KH": {
+      "name": "Camboja",
+      "capital": "Phnom Penh",
+      "emb_name": "Camboja — Comissão Independente",
+      "emb_native": "គណៈកម្មាធិការជាតិរៀបចំការបោះឆ្នោត",
+      "chamber_name": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly)",
+      "legal_citation": "Constituição (Camboja) (Artigo 150 Nova)",
+      "legal_summary": "Camboja — Comissão Independente atua como Comissão Independente com sede em Phnom Penh. Fundamento legal: Constituição (Camboja) (Artigo 150 Nova).",
+      "elections_conducted": "Administra procedimentos eleitorais para Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "Constituição (Camboja) (Artigo 150 Nova) · Phnom Penh",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Camboja.",
+      "chamber_sub": "125 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1997",
+          "title": "01 · Base Constitucional",
+          "detail": "Camboja — Comissão Independente (Phnom Penh)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumento Legal Principal",
+          "detail": "Constituição (Camboja) (Artigo 150 Nova)"
+        },
+        {
+          "year": "2023",
+          "title": "Eleições Realizadas",
+          "detail": "2023-07-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2019-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "18",
+          "body": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Eleições Realizadas",
+          "title": "List Proportional Representation",
+          "body": "Administra procedimentos eleitorais para Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Bicameral",
+          "body": "25 (24 Provinces & Phnom Penh Municipality)"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Camboja — Comissão Independente",
+          "body": "Phnom Penh (2019-12-01)"
+        }
+      ]
+    },
+    "KP": {
+      "name": "Coreia do Norte",
+      "capital": "Pyongyang",
+      "emb_name": "Coreia do Norte — Governamental / Ministério",
+      "emb_native": "조선민주주의인민공화국 중앙선거지도위원회",
+      "chamber_name": "Assembleia Popular Suprema da Coreia do Norte",
+      "legal_citation": "Constituição Socialista (Coreia do Norte)",
+      "legal_summary": "Coreia do Norte — Governamental / Ministério atua como Governamental / Ministério com sede em Pyongyang. Fundamento legal: Constituição Socialista (Coreia do Norte).",
+      "elections_conducted": "Administra procedimentos eleitorais para Assembleia Popular Suprema da Coreia do Norte (Unicameral, Single-Candidate Constituency (State-Guided)).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com 17 anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "Constituição Socialista (Coreia do Norte) · Pyongyang",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Coreia do Norte.",
+      "chamber_sub": "687 · East Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Instrumento Legal Principal",
+          "detail": "Constituição Socialista (Coreia do Norte)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "17",
+          "body": "Caderno eleitoral oficial de cidadãos com 17 anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Eleições Realizadas",
+          "title": "Single-Candidate Constituency (State-Guided)",
+          "body": "Administra procedimentos eleitorais para Assembleia Popular Suprema da Coreia do Norte (Unicameral, Single-Candidate Constituency (State-Guided))."
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Unicameral",
+          "body": "9 Provinces & 4 Special Cities"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Coreia do Norte — Governamental / Ministério",
+          "body": "Pyongyang (2005-01-01)"
+        }
+      ]
+    },
+    "KR": {
+      "name": "Coreia do Sul",
+      "capital": "Seul",
+      "emb_name": "Coreia do Sul — Comissão Independente",
+      "emb_native": "중앙선거관리위원회",
+      "chamber_name": "Assembleia Nacional da Coreia do Sul",
+      "legal_citation": "Constituição República Korea, Artigos 114–116",
+      "legal_summary": "Coreia do Sul — Comissão Independente atua como Comissão Independente com sede em Seul. Fundamento legal: Constituição República Korea, Artigos 114–116.",
+      "elections_conducted": "Administra procedimentos eleitorais para Assembleia Nacional da Coreia do Sul (Unicameral, Semi-Mixed-Member Proportional).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "Constituição República Korea, Artigos 114–116 · Seul",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Coreia do Sul.",
+      "chamber_sub": "300 · East Asia",
+      "timeline": [
+        {
+          "year": "1963",
+          "title": "01 · Base Constitucional",
+          "detail": "Coreia do Sul — Comissão Independente (Seul)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumento Legal Principal",
+          "detail": "Constituição República Korea, Artigos 114–116"
+        },
+        {
+          "year": "2024",
+          "title": "Eleições Realizadas",
+          "detail": "2024-04-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "18",
+          "body": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Eleições Realizadas",
+          "title": "Semi-Mixed-Member Proportional",
+          "body": "Administra procedimentos eleitorais para Assembleia Nacional da Coreia do Sul (Unicameral, Semi-Mixed-Member Proportional)."
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Unicameral",
+          "body": "17 (9 Provinces, 6 Metropolitan Cities, 1 Special City & 1 Self-Governing City)"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Coreia do Sul — Comissão Independente",
+          "body": "Seul (2005-01-01)"
+        }
+      ]
+    },
+    "KW": {
+      "name": "Kuwait",
+      "capital": "Kuwait",
+      "emb_name": "Kuwait — Governamental / Ministério",
+      "emb_native": "إدارة شؤون الانتخابات",
+      "chamber_name": "Assembleia Nacional do Kuwait",
+      "legal_citation": "1962 Constituição (Kuwait) (suspensa (2024))",
+      "legal_summary": "Kuwait — Governamental / Ministério atua como Governamental / Ministério com sede em Kuwait. Fundamento legal: 1962 Constituição (Kuwait) (suspensa (2024)).",
+      "elections_conducted": "Administra procedimentos eleitorais para Assembleia Nacional do Kuwait (Unicameral, Single Non-Transferable Vote (SNTV)).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com 21 anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "1962 Constituição (Kuwait) (suspensa (2024)) · Kuwait",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Kuwait.",
+      "chamber_sub": "65 · West Asia",
+      "timeline": [
+        {
+          "year": "1962",
+          "title": "01 · Base Constitucional",
+          "detail": "Kuwait — Governamental / Ministério (Kuwait)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumento Legal Principal",
+          "detail": "1962 Constituição (Kuwait) (suspensa (2024))"
+        },
+        {
+          "year": "2024",
+          "title": "Eleições Realizadas",
+          "detail": "2024-04-04"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "21",
+          "body": "Caderno eleitoral oficial de cidadãos com 21 anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Eleições Realizadas",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Administra procedimentos eleitorais para Assembleia Nacional do Kuwait (Unicameral, Single Non-Transferable Vote (SNTV))."
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Unicameral",
+          "body": "6 Governorates"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Kuwait — Governamental / Ministério",
+          "body": "Kuwait (2024-02-01)"
+        }
+      ]
+    },
+    "KZ": {
+      "name": "Cazaquistão",
+      "capital": "Astana",
+      "emb_name": "Cazaquistão — Comissão Independente",
+      "emb_native": "Қазақстан Республикасы Орталық сайлау комиссиясы",
+      "chamber_name": "Parlamento do Cazaquistão",
+      "legal_citation": "2026 revista Constituição (Cazaquistão)",
+      "legal_summary": "Cazaquistão — Comissão Independente atua como Comissão Independente com sede em Astana. Fundamento legal: 2026 revista Constituição (Cazaquistão).",
+      "elections_conducted": "Administra procedimentos eleitorais para Parlamento do Cazaquistão (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "2026 revista Constituição (Cazaquistão) · Astana",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Cazaquistão.",
+      "chamber_sub": "145 · Central Asia",
+      "timeline": [
+        {
+          "year": "1993",
+          "title": "Eleições Realizadas",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "1995",
+          "title": "01 · Base Constitucional",
+          "detail": "Cazaquistão — Comissão Independente (Astana)"
+        },
+        {
+          "year": "2023",
+          "title": "Eleições Realizadas",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2026-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "18",
+          "body": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Eleições Realizadas",
+          "title": "List Proportional Representation",
+          "body": "Administra procedimentos eleitorais para Parlamento do Cazaquistão (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Unicameral",
+          "body": "20 (17 Regions & 3 Cities: Astana, Almaty, Shymkent)"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Cazaquistão — Comissão Independente",
+          "body": "Astana (2026-07-01)"
+        }
+      ]
+    },
+    "LA": {
+      "name": "Laos",
+      "capital": "Vienciana",
+      "emb_name": "Laos — Governamental / Ministério",
+      "emb_native": "ຄະນະກຳມະການເລືອກຕັ້ງລະດັບຊາດ",
+      "chamber_name": "Sapha Heng Xat (National Assembly)",
+      "legal_citation": "Constituição (Laos)",
+      "legal_summary": "Laos — Governamental / Ministério atua como Governamental / Ministério com sede em Vienciana. Fundamento legal: Constituição (Laos).",
+      "elections_conducted": "Administra procedimentos eleitorais para Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "Constituição (Laos) · Vienciana",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Laos.",
+      "chamber_sub": "175 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Instrumento Legal Principal",
+          "detail": "Constituição (Laos)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "18",
+          "body": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Eleições Realizadas",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Administra procedimentos eleitorais para Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Unicameral",
+          "body": "18 (17 Provinces & Vientiane Prefecture)"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Laos — Governamental / Ministério",
+          "body": "Vienciana (2026-02-22)"
+        }
+      ]
+    },
+    "LB": {
+      "name": "Líbano",
+      "capital": "Beirute",
+      "emb_name": "Líbano — Supervisão Mista",
+      "emb_native": "هيئة الإشراف على الانتخابات",
+      "chamber_name": "Parlamento do Líbano",
+      "legal_citation": "Constituição (Líbano)",
+      "legal_summary": "Líbano — Supervisão Mista atua como Supervisão Mista com sede em Beirute. Fundamento legal: Constituição (Líbano).",
+      "elections_conducted": "Administra procedimentos eleitorais para Parlamento do Líbano (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com 21 anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "Constituição (Líbano) · Beirute",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Líbano.",
+      "chamber_sub": "128 · West Asia",
+      "timeline": [
+        {
+          "year": "2017",
+          "title": "01 · Base Constitucional",
+          "detail": "Líbano — Supervisão Mista (Beirute)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumento Legal Principal",
+          "detail": "Constituição (Líbano)"
+        },
+        {
+          "year": "2022",
+          "title": "Eleições Realizadas",
+          "detail": "2022-05-15"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "21",
+          "body": "Caderno eleitoral oficial de cidadãos com 21 anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Eleições Realizadas",
+          "title": "List Proportional Representation",
+          "body": "Administra procedimentos eleitorais para Parlamento do Líbano (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Unicameral",
+          "body": "9 Governorates"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Líbano — Supervisão Mista",
+          "body": "Beirute (2020-01-01)"
+        }
+      ]
+    },
+    "LK": {
+      "name": "Sri Lanka",
+      "capital": "Colombo",
+      "emb_name": "Sri Lanka — Comissão Independente",
+      "emb_native": "මැතිවරණ කොමිෂන් සභාව",
+      "chamber_name": "Parlamento do Sri Lanka",
+      "legal_citation": "Constituição (Sri Lanka), Capítulo XIV A (19th & 21st Emendas)",
+      "legal_summary": "Sri Lanka — Comissão Independente atua como Comissão Independente com sede em Colombo. Fundamento legal: Constituição (Sri Lanka), Capítulo XIV A (19th & 21st Emendas).",
+      "elections_conducted": "Administra procedimentos eleitorais para Parlamento do Sri Lanka (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "Constituição (Sri Lanka), Capítulo XIV A (19th & 21st Emendas) · Colombo",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Sri Lanka.",
+      "chamber_sub": "225 · South Asia",
+      "timeline": [
+        {
+          "year": "2015",
+          "title": "01 · Base Constitucional",
+          "detail": "Sri Lanka — Comissão Independente (Colombo)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumento Legal Principal",
+          "detail": "Constituição (Sri Lanka), Capítulo XIV A (19th & 21st Emendas)"
+        },
+        {
+          "year": "2024",
+          "title": "Eleições Realizadas",
+          "detail": "2024-11-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "18",
+          "body": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Eleições Realizadas",
+          "title": "List Proportional Representation",
+          "body": "Administra procedimentos eleitorais para Parlamento do Sri Lanka (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Unicameral",
+          "body": "9 Provinces (25 Districts)"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Sri Lanka — Comissão Independente",
+          "body": "Colombo (2005-01-01)"
+        }
+      ]
+    },
+    "MM": {
+      "name": "Myanmar",
+      "capital": "Naypyidaw",
+      "emb_name": "Myanmar — Governamental / Ministério",
+      "emb_native": "ပြည်ထောင်စု ရွေးကောက်ပွဲ ကော်မရှင်",
+      "chamber_name": "Assembleia da União",
+      "legal_citation": "2008 Constituição (Artigos 398–403)",
+      "legal_summary": "Myanmar — Governamental / Ministério atua como Governamental / Ministério com sede em Naypyidaw. Fundamento legal: 2008 Constituição (Artigos 398–403).",
+      "elections_conducted": "Administra procedimentos eleitorais para Assembleia da União (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "2008 Constituição (Artigos 398–403) · Naypyidaw",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Myanmar.",
+      "chamber_sub": "440 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2010",
+          "title": "01 · Base Constitucional",
+          "detail": "Myanmar — Governamental / Ministério (Naypyidaw)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumento Legal Principal",
+          "detail": "2008 Constituição (Artigos 398–403)"
+        },
+        {
+          "year": "2020",
+          "title": "Eleições Realizadas",
+          "detail": "2020-11-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2022-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "18",
+          "body": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Eleições Realizadas",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Administra procedimentos eleitorais para Assembleia da União (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Bicameral",
+          "body": "15 (7 Regions, 7 States & Naypyidaw Union Territory)"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Myanmar — Governamental / Ministério",
+          "body": "Naypyidaw (2022-03-01)"
+        }
+      ]
+    },
+    "MN": {
+      "name": "Mongólia",
+      "capital": "Ulã Bator",
+      "emb_name": "Mongólia — Comissão Independente",
+      "emb_native": "Монгол Улсын Сонгуулийн Ерөнхий Хороо",
+      "chamber_name": "Grande Assembleia Estatal",
+      "legal_citation": "Constituição (Mongólia) (1992)",
+      "legal_summary": "Mongólia — Comissão Independente atua como Comissão Independente com sede em Ulã Bator. Fundamento legal: Constituição (Mongólia) (1992).",
+      "elections_conducted": "Administra procedimentos eleitorais para Grande Assembleia Estatal (Unicameral, Parallel / Mixed Dual-Ballot).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "Constituição (Mongólia) (1992) · Ulã Bator",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Mongólia.",
+      "chamber_sub": "126 · East Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Base Constitucional",
+          "detail": "Mongólia — Comissão Independente (Ulã Bator)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumento Legal Principal",
+          "detail": "Constituição (Mongólia) (1992)"
+        },
+        {
+          "year": "2024",
+          "title": "Eleições Realizadas",
+          "detail": "2024-06-28"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2024-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "18",
+          "body": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Eleições Realizadas",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Administra procedimentos eleitorais para Grande Assembleia Estatal (Unicameral, Parallel / Mixed Dual-Ballot)."
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Unicameral",
+          "body": "22 (21 Aimags & Ulaanbaatar Capital City)"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Mongólia — Comissão Independente",
+          "body": "Ulã Bator (2024-06-01)"
+        }
+      ]
+    },
+    "MV": {
+      "name": "Maldivas",
+      "capital": "Malé",
+      "emb_name": "Maldivas — Comissão Independente",
+      "emb_native": "އިލެކްޝަންސް ކޮމިޝަން",
+      "chamber_name": "Majlis (People's Majlis)",
+      "legal_citation": "Constituição (República Maldivas) (2008), Artigos 167–178",
+      "legal_summary": "Maldivas — Comissão Independente atua como Comissão Independente com sede em Malé. Fundamento legal: Constituição (República Maldivas) (2008), Artigos 167–178.",
+      "elections_conducted": "Administra procedimentos eleitorais para Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "Constituição (República Maldivas) (2008), Artigos 167–178 · Malé",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Maldivas.",
+      "chamber_sub": "93 · South Asia",
+      "timeline": [
+        {
+          "year": "2008",
+          "title": "01 · Base Constitucional",
+          "detail": "Maldivas — Comissão Independente (Malé)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumento Legal Principal",
+          "detail": "Constituição (República Maldivas) (2008), Artigos 167–178"
+        },
+        {
+          "year": "2024",
+          "title": "Eleições Realizadas",
+          "detail": "2024-04-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "18",
+          "body": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Eleições Realizadas",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Administra procedimentos eleitorais para Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Unicameral",
+          "body": "20 Atolls & 5 Cities"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Maldivas — Comissão Independente",
+          "body": "Malé (2024-04-01)"
+        }
+      ]
+    },
+    "MY": {
+      "name": "Malásia",
+      "capital": "Kuala Lumpur",
+      "emb_name": "Malásia — Comissão Independente",
+      "emb_native": "Suruhanjaya Pilihan Raya Malaysia",
+      "chamber_name": "Parlamento da Malásia",
+      "legal_citation": "Constituição Federal (Malásia), Artigos 113–120",
+      "legal_summary": "Malásia — Comissão Independente atua como Comissão Independente com sede em Kuala Lumpur. Fundamento legal: Constituição Federal (Malásia), Artigos 113–120.",
+      "elections_conducted": "Administra procedimentos eleitorais para Parlamento da Malásia (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "Constituição Federal (Malásia), Artigos 113–120 · Kuala Lumpur",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Malásia.",
+      "chamber_sub": "223 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1957",
+          "title": "01 · Base Constitucional",
+          "detail": "Malásia — Comissão Independente (Kuala Lumpur)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumento Legal Principal",
+          "detail": "Constituição Federal (Malásia), Artigos 113–120"
+        },
+        {
+          "year": "2022",
+          "title": "Eleições Realizadas",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2022-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "18",
+          "body": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Eleições Realizadas",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Administra procedimentos eleitorais para Parlamento da Malásia (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Bicameral",
+          "body": "16 (13 States & 3 Federal Territories)"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Malásia — Comissão Independente",
+          "body": "Kuala Lumpur (2022-12-01)"
+        }
+      ]
+    },
+    "NP": {
+      "name": "Nepal",
+      "capital": "Catmandu",
+      "emb_name": "Nepal — Comissão Independente",
+      "emb_native": "निर्वाचन आयोग, नेपाल",
+      "chamber_name": "Pratinidhi Sabha (House of Representatives)",
+      "legal_citation": "Constituição (Nepal) (2015), Parte 24 (Artigos 245–247)",
+      "legal_summary": "Nepal — Comissão Independente atua como Comissão Independente com sede em Catmandu. Fundamento legal: Constituição (Nepal) (2015), Parte 24 (Artigos 245–247).",
+      "elections_conducted": "Administra procedimentos eleitorais para Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "Constituição (Nepal) (2015), Parte 24 (Artigos 245–247) · Catmandu",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Nepal.",
+      "chamber_sub": "275 · South Asia",
+      "timeline": [
+        {
+          "year": "1951",
+          "title": "01 · Base Constitucional",
+          "detail": "Nepal — Comissão Independente (Catmandu)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumento Legal Principal",
+          "detail": "Constituição (Nepal) (2015), Parte 24 (Artigos 245–247)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "18",
+          "body": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Eleições Realizadas",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Administra procedimentos eleitorais para Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR))."
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Bicameral",
+          "body": "7 Provinces (77 Districts)"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Nepal — Comissão Independente",
+          "body": "Catmandu (2026-01-25)"
+        }
+      ]
+    },
+    "OM": {
+      "name": "Omã",
+      "capital": "Mascate",
+      "emb_name": "Omã — Governamental / Ministério",
+      "emb_native": "اللجنة الرئيسية للانتخابات",
+      "chamber_name": "Majles A'Shura (Shura Council)",
+      "legal_citation": "Estatuto Básico (Estado) (2021 Decreto Real)",
+      "legal_summary": "Omã — Governamental / Ministério atua como Governamental / Ministério com sede em Mascate. Fundamento legal: Estatuto Básico (Estado) (2021 Decreto Real).",
+      "elections_conducted": "Administra procedimentos eleitorais para Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com 21 anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "Estatuto Básico (Estado) (2021 Decreto Real) · Mascate",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Omã.",
+      "chamber_sub": "90 · West Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · Base Constitucional",
+          "detail": "Omã — Governamental / Ministério (Mascate)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumento Legal Principal",
+          "detail": "Estatuto Básico (Estado) (2021 Decreto Real)"
+        },
+        {
+          "year": "2023",
+          "title": "Eleições Realizadas",
+          "detail": "2023-10-29"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2023-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "21",
+          "body": "Caderno eleitoral oficial de cidadãos com 21 anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Eleições Realizadas",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Administra procedimentos eleitorais para Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV))."
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Bicameral",
+          "body": "11 Governorates"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Omã — Governamental / Ministério",
+          "body": "Mascate (2023-11-01)"
+        }
+      ]
+    },
+    "PH": {
+      "name": "Filipinas",
+      "capital": "Manila",
+      "emb_name": "Filipinas — Comissão Independente",
+      "emb_native": "Komisyon sa Halalan",
+      "chamber_name": "Congresso das Filipinas",
+      "legal_citation": "1987 Constituição Filipinas, Artigo IX-C",
+      "legal_summary": "Filipinas — Comissão Independente atua como Comissão Independente com sede em Manila. Fundamento legal: 1987 Constituição Filipinas, Artigo IX-C.",
+      "elections_conducted": "Administra procedimentos eleitorais para Congresso das Filipinas (Bicameral, Parallel / Mixed Dual-Ballot).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "1987 Constituição Filipinas, Artigo IX-C · Manila",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Filipinas.",
+      "chamber_sub": "317 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1940",
+          "title": "01 · Base Constitucional",
+          "detail": "Filipinas — Comissão Independente (Manila)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumento Legal Principal",
+          "detail": "1987 Constituição Filipinas, Artigo IX-C"
+        },
+        {
+          "year": "2025",
+          "title": "Eleições Realizadas",
+          "detail": "2025-05-12"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2025-05-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "18",
+          "body": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Eleições Realizadas",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Administra procedimentos eleitorais para Congresso das Filipinas (Bicameral, Parallel / Mixed Dual-Ballot)."
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Bicameral",
+          "body": "18 Regions (82 Provinces)"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Filipinas — Comissão Independente",
+          "body": "Manila (2025-05-12)"
+        }
+      ]
+    },
+    "PK": {
+      "name": "Paquistão",
+      "capital": "Islamabade",
+      "emb_name": "Paquistão — Comissão Independente",
+      "emb_native": "الیکشن کمیشن آف پاکستان",
+      "chamber_name": "Parlamento do Paquistão",
+      "legal_citation": "Constituição (Paquistão), Parte VIII (Artigos 213–226)",
+      "legal_summary": "Paquistão — Comissão Independente atua como Comissão Independente com sede em Islamabade. Fundamento legal: Constituição (Paquistão), Parte VIII (Artigos 213–226).",
+      "elections_conducted": "Administra procedimentos eleitorais para Parlamento do Paquistão (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "Constituição (Paquistão), Parte VIII (Artigos 213–226) · Islamabade",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Paquistão.",
+      "chamber_sub": "266 · South Asia",
+      "timeline": [
+        {
+          "year": "1956",
+          "title": "01 · Base Constitucional",
+          "detail": "Paquistão — Comissão Independente (Islamabade)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumento Legal Principal",
+          "detail": "Constituição (Paquistão), Parte VIII (Artigos 213–226)"
+        },
+        {
+          "year": "2024",
+          "title": "Eleições Realizadas",
+          "detail": "2024-02-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "18",
+          "body": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Eleições Realizadas",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Administra procedimentos eleitorais para Parlamento do Paquistão (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Bicameral",
+          "body": "4 Provinces & 1 Federal Territory (ICT)"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Paquistão — Comissão Independente",
+          "body": "Islamabade (2024-04-01)"
+        }
+      ]
+    },
+    "PS": {
+      "name": "Estado da Palestina",
+      "capital": "Ramallah",
+      "emb_name": "Estado da Palestina — Comissão Independente",
+      "emb_native": "لجنة الانتخابات المركزية الفلسطينية",
+      "chamber_name": "Conselho Legislativo da Palestina",
+      "legal_citation": "Lei Básica da Palestina",
+      "legal_summary": "Estado da Palestina — Comissão Independente atua como Comissão Independente com sede em Ramallah. Fundamento legal: Lei Básica da Palestina.",
+      "elections_conducted": "Administra procedimentos eleitorais para Conselho Legislativo da Palestina (not_applicable, Not applicable).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com — anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "Lei Básica da Palestina · Ramallah",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Estado da Palestina.",
+      "chamber_sub": "0 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · Base Constitucional",
+          "detail": "Estado da Palestina — Comissão Independente (Ramallah)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumento Legal Principal",
+          "detail": "Lei Básica da Palestina"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2026-12-27)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "—",
+          "body": "Caderno eleitoral oficial de cidadãos com — anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Eleições Realizadas",
+          "title": "Not applicable",
+          "body": "Administra procedimentos eleitorais para Conselho Legislativo da Palestina (not_applicable, Not applicable)."
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "not_applicable",
+          "body": "16 Governorates (11 West Bank, 5 Gaza Strip)"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Estado da Palestina — Comissão Independente",
+          "body": "Ramallah (2026-12-27)"
+        }
+      ]
+    },
+    "QA": {
+      "name": "Catar",
+      "capital": "Doha",
+      "emb_name": "Catar — Consultivo / Municipal",
+      "emb_native": "اللجنة الإشرافية على انتخابات مجلس الشورى",
+      "chamber_name": "Majlis Al-Shura (Shura Council)",
+      "legal_citation": "Constituição (Catar) (alterada · 2024 referendo)",
+      "legal_summary": "Catar — Consultivo / Municipal atua como Consultivo / Municipal com sede em Doha. Fundamento legal: Constituição (Catar) (alterada · 2024 referendo).",
+      "elections_conducted": "Administra procedimentos eleitorais para Majlis Al-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "Constituição (Catar) (alterada · 2024 referendo) · Doha",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Catar.",
+      "chamber_sub": "Consultivo / Municipal",
+      "timeline": [
+        {
+          "year": "2021",
+          "title": "01 · Base Constitucional",
+          "detail": "Catar — Consultivo / Municipal (Doha)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumento Legal Principal",
+          "detail": "Constituição (Catar) (alterada · 2024 referendo)"
+        },
+        {
+          "year": "2025",
+          "title": "Eleições Realizadas",
+          "detail": "2025-10-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2025-11-13)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "Consultivo / Municipal",
+          "body": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Liderança e Nomeação",
+          "title": "Constituição (Catar) (alterada · 2024 referendo)",
+          "body": "Doha"
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Unicameral",
+          "body": "8 Municipalities"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Catar — Consultivo / Municipal",
+          "body": "Doha (2025-11-13)"
+        }
+      ]
+    },
+    "SA": {
+      "name": "Arábia Saudita",
+      "capital": "Riade",
+      "emb_name": "Arábia Saudita — Consultivo / Municipal",
+      "emb_native": "اللجنة العامة للانتخابات البلدية",
+      "chamber_name": "Assembleia Consultativa da Arábia Saudita",
+      "legal_citation": "Lei Básica (Governação) (1992)",
+      "legal_summary": "Arábia Saudita — Consultivo / Municipal atua como Consultivo / Municipal com sede em Riade. Fundamento legal: Lei Básica (Governação) (1992).",
+      "elections_conducted": "Administra procedimentos eleitorais para Assembleia Consultativa da Arábia Saudita (Unicameral, Consultative (Appointed Council)).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com N/A anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "Lei Básica (Governação) (1992) · Riade",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Arábia Saudita.",
+      "chamber_sub": "Consultivo / Municipal",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "Eleições Realizadas",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2005",
+          "title": "Eleições Realizadas",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2015",
+          "title": "Eleições Realizadas",
+          "detail": "2024-09-02"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "Consultivo / Municipal",
+          "body": "Caderno eleitoral oficial de cidadãos com N/A anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Liderança e Nomeação",
+          "title": "Lei Básica (Governação) (1992)",
+          "body": "Riade"
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Unicameral",
+          "body": "13 Administrative Regions"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Arábia Saudita — Consultivo / Municipal",
+          "body": "Riade (2020-10-01)"
+        }
+      ]
+    },
+    "SG": {
+      "name": "Singapura",
+      "capital": "Singapura",
+      "emb_name": "Singapura — Governamental / Ministério",
+      "emb_native": "Jabatan Pilihan Raya Singapura",
+      "chamber_name": "Parlamento de Singapura",
+      "legal_citation": "Constituição (Singapura), Parte VI",
+      "legal_summary": "Singapura — Governamental / Ministério atua como Governamental / Ministério com sede em Singapura. Fundamento legal: Constituição (Singapura), Parte VI.",
+      "elections_conducted": "Administra procedimentos eleitorais para Parlamento de Singapura (Unicameral, Multi-Member GRC & SMC (FPTP)).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com 21 anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "Constituição (Singapura), Parte VI · Singapura",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Singapura.",
+      "chamber_sub": "108 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · Base Constitucional",
+          "detail": "Singapura — Governamental / Ministério (Singapura)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumento Legal Principal",
+          "detail": "Constituição (Singapura), Parte VI"
+        },
+        {
+          "year": "2025",
+          "title": "Eleições Realizadas",
+          "detail": "2025-05-03"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2025-05-03)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "21",
+          "body": "Caderno eleitoral oficial de cidadãos com 21 anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Eleições Realizadas",
+          "title": "Multi-Member GRC & SMC (FPTP)",
+          "body": "Administra procedimentos eleitorais para Parlamento de Singapura (Unicameral, Multi-Member GRC & SMC (FPTP))."
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Unicameral",
+          "body": "City-State (5 CDC Districts; dynamic SMCs & GRCs)"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Singapura — Governamental / Ministério",
+          "body": "Singapura (2025-05-03)"
+        }
+      ]
+    },
+    "SY": {
+      "name": "Síria",
+      "capital": "Damasco",
+      "emb_name": "Síria — Consultivo / Municipal",
+      "emb_native": "اللجنة القضائية العليا للانتخابات",
+      "chamber_name": "Conselho Popular da Síria",
+      "legal_citation": "2025 Declaração Constitucional Transitória (2024)",
+      "legal_summary": "Síria — Consultivo / Municipal atua como Consultivo / Municipal com sede em Damasco. Fundamento legal: 2025 Declaração Constitucional Transitória (2024).",
+      "elections_conducted": "Administra procedimentos eleitorais para Conselho Popular da Síria (Unicameral, Transitional (2025 Constitutional Declaration)).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "2025 Declaração Constitucional Transitória (2024) · Damasco",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Síria.",
+      "chamber_sub": "Consultivo / Municipal",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "Eleições Realizadas",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2024",
+          "title": "Eleições Realizadas",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2025",
+          "title": "Eleições Realizadas",
+          "detail": "2025-10-05"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "Consultivo / Municipal",
+          "body": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Liderança e Nomeação",
+          "title": "2025 Declaração Constitucional Transitória (2024)",
+          "body": "Damasco"
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Unicameral",
+          "body": "14 Governorates"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Síria — Consultivo / Municipal",
+          "body": "Damasco (2025-12-18)"
+        }
+      ]
+    },
+    "TH": {
+      "name": "Tailândia",
+      "capital": "Banguecoque",
+      "emb_name": "Tailândia — Comissão Independente",
+      "emb_native": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "chamber_name": "Assembleia Nacional da Tailândia",
+      "legal_citation": "2017 Constituição (Tailândia), Capítulo XII (Secções 222–227)",
+      "legal_summary": "Tailândia — Comissão Independente atua como Comissão Independente com sede em Banguecoque. Fundamento legal: 2017 Constituição (Tailândia), Capítulo XII (Secções 222–227).",
+      "elections_conducted": "Administra procedimentos eleitorais para Assembleia Nacional da Tailândia (Bicameral, Parallel Mixed (FPTP + List PR)).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "2017 Constituição (Tailândia), Capítulo XII (Secções 222–227) · Banguecoque",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Tailândia.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · Base Constitucional",
+          "detail": "Tailândia — Comissão Independente (Banguecoque)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumento Legal Principal",
+          "detail": "2017 Constituição (Tailândia), Capítulo XII (Secções 222–227)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "18",
+          "body": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Eleições Realizadas",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Administra procedimentos eleitorais para Assembleia Nacional da Tailândia (Bicameral, Parallel Mixed (FPTP + List PR))."
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Bicameral",
+          "body": "77 (76 Provinces & Bangkok Special Administrative Area)"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Tailândia — Comissão Independente",
+          "body": "Banguecoque (2024-07-26)"
+        }
+      ]
+    },
+    "TJ": {
+      "name": "Tajiquistão",
+      "capital": "Duchambe",
+      "emb_name": "Tajiquistão — Governamental / Ministério",
+      "emb_native": "Комиссияи марказии интихобот ва раъйпурсӣ",
+      "chamber_name": "Assembleia Suprema do Tajiquistão",
+      "legal_citation": "Constituição (Tajiquistão)",
+      "legal_summary": "Tajiquistão — Governamental / Ministério atua como Governamental / Ministério com sede em Duchambe. Fundamento legal: Constituição (Tajiquistão).",
+      "elections_conducted": "Administra procedimentos eleitorais para Assembleia Suprema do Tajiquistão (Bicameral, Parallel Mixed (FPTP + List PR)).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "Constituição (Tajiquistão) · Duchambe",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Tajiquistão.",
+      "chamber_sub": "63 · Central Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · Base Constitucional",
+          "detail": "Tajiquistão — Governamental / Ministério (Duchambe)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumento Legal Principal",
+          "detail": "Constituição (Tajiquistão)"
+        },
+        {
+          "year": "2025",
+          "title": "Eleições Realizadas",
+          "detail": "2025-03-02"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2021-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "18",
+          "body": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Eleições Realizadas",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Administra procedimentos eleitorais para Assembleia Suprema do Tajiquistão (Bicameral, Parallel Mixed (FPTP + List PR))."
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Bicameral",
+          "body": "5 (2 Regions, GBAO Autonomous Region, Districts of Republican Subordination & Dushanbe)"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Tajiquistão — Governamental / Ministério",
+          "body": "Duchambe (2021-12-01)"
+        }
+      ]
+    },
+    "TL": {
+      "name": "Timor-Leste",
+      "capital": "Díli",
+      "emb_name": "Comissão Nacional de Eleições de Timor-Leste",
+      "emb_native": "Comissão Nacional de Eleições",
+      "chamber_name": "Parlamento Nacional",
+      "legal_citation": "Constituição (Timor-Leste), Secção 65",
+      "legal_summary": "Comissão Nacional de Eleições de Timor-Leste atua como Comissão Independente com sede em Díli. Fundamento legal: Constituição (Timor-Leste), Secção 65.",
+      "elections_conducted": "Administra procedimentos eleitorais para Parlamento Nacional (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com 17 anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "Constituição (Timor-Leste), Secção 65 · Díli",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Timor-Leste.",
+      "chamber_sub": "65 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Base Constitucional",
+          "detail": "Comissão Nacional de Eleições de Timor-Leste (Díli)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumento Legal Principal",
+          "detail": "Constituição (Timor-Leste), Secção 65"
+        },
+        {
+          "year": "2023",
+          "title": "Eleições Realizadas",
+          "detail": "2023-05-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2007-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "17",
+          "body": "Caderno eleitoral oficial de cidadãos com 17 anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Eleições Realizadas",
+          "title": "List Proportional Representation",
+          "body": "Administra procedimentos eleitorais para Parlamento Nacional (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Unicameral",
+          "body": "14 (13 Municipalities & Oecusse Special Region)"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Comissão Nacional de Eleições de Timor-Leste",
+          "body": "Díli (2007-06-01)"
+        }
+      ]
+    },
+    "TM": {
+      "name": "Turquemenistão",
+      "capital": "Asgabate",
+      "emb_name": "Turquemenistão — Governamental / Ministério",
+      "emb_native": "Türkmenistanda saýlawlary we sala salşyklary geçirmek boýunça merkezi topar",
+      "chamber_name": "Conselho Nacional do Turquemenistão",
+      "legal_citation": "Constituição (Turquemenistão)",
+      "legal_summary": "Turquemenistão — Governamental / Ministério atua como Governamental / Ministério com sede em Asgabate. Fundamento legal: Constituição (Turquemenistão).",
+      "elections_conducted": "Administra procedimentos eleitorais para Conselho Nacional do Turquemenistão (Unicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "Constituição (Turquemenistão) · Asgabate",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Turquemenistão.",
+      "chamber_sub": "125 · Central Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Base Constitucional",
+          "detail": "Turquemenistão — Governamental / Ministério (Asgabate)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumento Legal Principal",
+          "detail": "Constituição (Turquemenistão)"
+        },
+        {
+          "year": "2023",
+          "title": "Eleições Realizadas",
+          "detail": "2023-03-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "18",
+          "body": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Eleições Realizadas",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Administra procedimentos eleitorais para Conselho Nacional do Turquemenistão (Unicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Unicameral",
+          "body": "6 (5 Welayats & Ashgabat Capital City)"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Turquemenistão — Governamental / Ministério",
+          "body": "Asgabate (2005-01-01)"
+        }
+      ]
+    },
+    "TR": {
+      "name": "Turquia",
+      "capital": "Ancara",
+      "emb_name": "Turquia — Comissão Independente",
+      "emb_native": "Yüksek Seçim Kurulu",
+      "chamber_name": "Grande Assembleia Nacional da Turquia",
+      "legal_citation": "Constituição (República Turquia) (1982), Artigo 79",
+      "legal_summary": "Turquia — Comissão Independente atua como Comissão Independente com sede em Ancara. Fundamento legal: Constituição (República Turquia) (1982), Artigo 79.",
+      "elections_conducted": "Administra procedimentos eleitorais para Grande Assembleia Nacional da Turquia (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "Constituição (República Turquia) (1982), Artigo 79 · Ancara",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Turquia.",
+      "chamber_sub": "600 · West Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · Base Constitucional",
+          "detail": "Turquia — Comissão Independente (Ancara)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumento Legal Principal",
+          "detail": "Constituição (República Turquia) (1982), Artigo 79"
+        },
+        {
+          "year": "2023",
+          "title": "Eleições Realizadas",
+          "detail": "2023-05-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2018-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "18",
+          "body": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Eleições Realizadas",
+          "title": "List Proportional Representation",
+          "body": "Administra procedimentos eleitorais para Grande Assembleia Nacional da Turquia (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Unicameral",
+          "body": "81 Provinces"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Turquia — Comissão Independente",
+          "body": "Ancara (2018-06-01)"
+        }
+      ]
+    },
+    "UZ": {
+      "name": "Usbequistão",
+      "capital": "Tasquente",
+      "emb_name": "Usbequistão — Comissão Independente",
+      "emb_native": "Oʻzbekiston Respublikasi Markaziy saylov komissiyasi",
+      "chamber_name": "Oliy Majlis",
+      "legal_citation": "Constituição (Usbequistão) (2023 revista)",
+      "legal_summary": "Usbequistão — Comissão Independente atua como Comissão Independente com sede em Tasquente. Fundamento legal: Constituição (Usbequistão) (2023 revista).",
+      "elections_conducted": "Administra procedimentos eleitorais para Oliy Majlis (Bicameral, Parallel / Mixed Dual-Ballot).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "Constituição (Usbequistão) (2023 revista) · Tasquente",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Usbequistão.",
+      "chamber_sub": "150 · Central Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · Base Constitucional",
+          "detail": "Usbequistão — Comissão Independente (Tasquente)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumento Legal Principal",
+          "detail": "Constituição (Usbequistão) (2023 revista)"
+        },
+        {
+          "year": "2024",
+          "title": "Eleições Realizadas",
+          "detail": "2024-10-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2024-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "18",
+          "body": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Eleições Realizadas",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Administra procedimentos eleitorais para Oliy Majlis (Bicameral, Parallel / Mixed Dual-Ballot)."
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Bicameral",
+          "body": "14 (12 Regions, Karakalpakstan Autonomous Republic & Tashkent City)"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Usbequistão — Comissão Independente",
+          "body": "Tasquente (2024-11-01)"
+        }
+      ]
+    },
+    "VN": {
+      "name": "Vietname",
+      "capital": "Hanói",
+      "emb_name": "Vietname — Governamental / Ministério",
+      "emb_native": "Hội đồng Bầu cử Quốc gia",
+      "chamber_name": "Assembleia Nacional do Vietnã",
+      "legal_citation": "2013 Constituição (Vietname), Artigo 117",
+      "legal_summary": "Vietname — Governamental / Ministério atua como Governamental / Ministério com sede em Hanói. Fundamento legal: 2013 Constituição (Vietname), Artigo 117.",
+      "elections_conducted": "Administra procedimentos eleitorais para Assembleia Nacional do Vietnã (Unicameral, Two-Round Majority).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "2013 Constituição (Vietname), Artigo 117 · Hanói",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Vietname.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1946",
+          "title": "Eleições Realizadas",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2013",
+          "title": "Eleições Realizadas",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2025",
+          "title": "Eleições Realizadas",
+          "detail": "2026-03-15"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "18",
+          "body": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Eleições Realizadas",
+          "title": "Two-Round Majority",
+          "body": "Administra procedimentos eleitorais para Assembleia Nacional do Vietnã (Unicameral, Two-Round Majority)."
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Unicameral",
+          "body": "34 (28 Provinces & 6 Centrally Governed Cities)"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Vietname — Governamental / Ministério",
+          "body": "Hanói (2021-03-01)"
+        }
+      ]
+    },
+    "YE": {
+      "name": "Iémen",
+      "capital": "Sana",
+      "emb_name": "Iémen — Comissão Independente",
+      "emb_native": "اللجنة العليا للانتخابات والاستفتاء",
+      "chamber_name": "Majlis Annowab (House of Representatives)",
+      "legal_citation": "Constituição (Iémen) (1991, alterada 2001)",
+      "legal_summary": "Iémen — Comissão Independente atua como Comissão Independente com sede em Sana. Fundamento legal: Constituição (Iémen) (1991, alterada 2001).",
+      "elections_conducted": "Administra procedimentos eleitorais para Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional.",
+      "leadership_and_tenure": "Constituição (Iémen) (1991, alterada 2001) · Sana",
+      "dispute_adjudication": "Contenciosos eleitorais são julgados por tribunais competentes sob o quadro constitucional de Iémen.",
+      "chamber_sub": "301 · West Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Base Constitucional",
+          "detail": "Iémen — Comissão Independente (Sana)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumento Legal Principal",
+          "detail": "Constituição (Iémen) (1991, alterada 2001)"
+        },
+        {
+          "year": "2003",
+          "title": "Eleições Realizadas",
+          "detail": "2003-04-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Marcos Históricos",
+          "detail": "IPU Parline / Wikidata (2019-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo de Recenseamento",
+          "title": "18",
+          "body": "Caderno eleitoral oficial de cidadãos com 18 anos sob a lei eleitoral nacional."
+        },
+        {
+          "kicker": "Eleições Realizadas",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Administra procedimentos eleitorais para Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Território Administrativo",
+          "title": "Bicameral",
+          "body": "22 (21 Governorates & Amanat Al Asimah / Sana'a Municipality)"
+        },
+        {
+          "kicker": "Autoridade Nacional Oficial",
+          "title": "Iémen — Comissão Independente",
+          "body": "Sana (2019-03-01)"
+        }
+      ]
+    }
+  }
+}

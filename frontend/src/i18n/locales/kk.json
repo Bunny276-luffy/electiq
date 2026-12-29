@@ -1,0 +1,2860 @@
+{
+  "locale": "kk",
+  "ui": {
+    "nav_atlas": "Атлас",
+    "nav_knowledge": "Оқу және тест",
+    "nav_search": "Іздеу",
+    "nav_countries": "Елдер",
+    "hero_kicker": "ELECTIQ // SOVEREIGN 48",
+    "hero_sub": "Азияның 48 елі. Бірыңғай кеңістіктік азаматтық атлас.",
+    "hero_enter": "Көрмеге кіру",
+    "hero_vector": "2D векторлық карта",
+    "globe_label": "3D айналатын глобус",
+    "globe_pause": "Кідірту",
+    "globe_rotate": "Айналдыру",
+    "legend_all": "Барлығы",
+    "scroll_explore": "Төмен қарай жылжытыңыз",
+    "replay_intro": "Қайта қосу",
+    "view_civic": "Парламент ғимараты →",
+    "native_toggle_label": "Ресми ұлттық жазу",
+    "locale_toggle_label": "Тіл",
+    "act02_eyebrow": "02-БӨЛІМ · ҚҰҚЫҚТЫҚ ДЕРЕКНАМА ЖӘНЕ ОРГАН",
+    "act03_eyebrow": "03-БӨЛІМ · АУМАҚ ЖӘНЕ ПАРЛАМЕНТ КӨЛЕМІ",
+    "act04_eyebrow": "04-БӨЛІМ · АЗАМАТТАРДЫҢ САЙЛАУ ҚҰҚЫҒЫ",
+    "act04_title": "Сайлаушылар тізімінен ресми мандатқа дейін",
+    "act04_title_consult": "Сайлаушылар тізімінен ресми мандатқа дейін",
+    "tab_charter": "01 · Конституциялық негіз",
+    "tab_powers": "02 · Өкілеттік және тізім",
+    "tab_timeline": "03 · Тарихи белестер",
+    "field_legal_citation": "Негізгі құқықтық акт",
+    "field_elections_conducted": "Өткізілетін сайлаулар",
+    "field_voter_registry": "Сайлаушыларды тіркеу моделі",
+    "field_leadership": "Басшылық және тағайындау",
+    "field_dispute": "Дауларды шешу",
+    "field_admin_territory": "Әкімшілік бөлініс",
+    "field_simple_majority": "Жай көпшілік (50%+1)",
+    "field_two_thirds": "Үштен екі шегі",
+    "field_full_chamber": "Толық палата",
+    "source_reference": "Дереккөз",
+    "official_portal_btn": "Ресми порталды ашу",
+    "world_heritage": "Мәдени мұра",
+    "official_authority": "Ресми ұлттық орган",
+    "archival_plates_title": "Сәулет және мұра мұрағаты",
+    "archival_plates_sub": "Сәулет және мұра мұрағаты",
+    "close_lightbox": "Жабу",
+    "role_civic_seat": "Ресми ұлттық орган",
+    "role_judicial_or_chamber": "Төменгі палата",
+    "role_cultural_monument": "Мәдени мұра",
+    "lower_chamber": "Төменгі палата",
+    "upper_chamber": "Жоғарғы палата",
+    "est": "ҚҰРЫЛҒАН",
+    "age_label": "Age",
+    "open_btn": "Open",
+    "enter_btn": "Enter",
+    "non_electoral_badge": "Консультативтік / Муниципалдық",
+    "non_electoral_note": "Консультативтік / Муниципалдық",
+    "models": {
+      "Independent Commission": "Тәуелсіз комиссия",
+      "Governmental / Ministry": "Үкіметтік / Министрлік",
+      "Mixed Supervisory": "Аралас қадағалау",
+      "Consultative / Municipal Framework": "Консультативтік / Муниципалдық"
+    },
+    "models_short": {
+      "Independent Commission": "Тәуелсіз комиссия",
+      "Governmental / Ministry": "Үкіметтік",
+      "Mixed Supervisory": "Аралас қадағалау",
+      "Consultative / Municipal Framework": "Консультативтік"
+    },
+    "across_5_subregions": "БАРЛЫҚ 5 КІШІ ӨҢІРДЕ",
+    "continue_atlas": "Атласты жалғастыру",
+    "all_48_states": "Барлық 48 егемен мемлекет",
+    "footer_tagline": "Тірі Атлас",
+    "footer_about": "Азияның барлық 48 егемен мемлекетін қамтитын цифрлық музей мен конституциялық атлас.",
+    "footer_verify": "Дауыс беру тәртібін әрқашан ресми сайлау органдарынан нақтылаңыз.",
+    "footer_nav_atlas": "Atlas Entrance (48 Nations)",
+    "footer_nav_knowledge": "Оқу және тест (48)",
+    "gallery_eyebrow": "Plate III · Civic Architecture & Heritage",
+    "gallery_title": "Барлық 48 палата мен ескерткіш",
+    "gallery_sub": "Swipe or scrub across every sovereign Asian state's verified parliament or heritage landmark.",
+    "gallery_cluster_cta": "Explore 48-Flag Cluster",
+    "map_eyebrow": "Explore the Map",
+    "map_title": "Азияның 48 елінің интерактивті 2D картасы",
+    "map_sub": "Hover or tap any country (or small-state pin below) to see who runs elections and open its visual story.",
+    "map_small_states": "Small States:",
+    "dir_eyebrow": "Complete Collection",
+    "dir_title": "Азияның барлық 48 егемен елі",
+    "dir_all_models": "All Models",
+    "dir_search_ph": "Search country, EMB, capital...",
+    "dir_empty": "No sovereign Asian state matches your current filters.",
+    "dir_reset": "Reset filters",
+    "heritage_prefix": "Мұра",
+    "ribbon_aria": "Dual continuous strips of all 48 Asian flags and cultural heritage monuments",
+    "search_ph": "48 ел немесе комиссия іздеу…",
+    "search_empty": "No country matches",
+    "search_quiz_cta": "48-Flag Cluster & Quiz",
+    "knowledge_kicker": "Оқу және тест · 48",
+    "knowledge_title": "Оқу және тест",
+    "knowledge_sub": "Азияның барлық 48 егемен мемлекетін қамтитын цифрлық музей мен конституциялық атлас.",
+    "tab_cluster": "48 Countries",
+    "tab_quiz": "Quick Quiz",
+    "tab_handbook": "Ask & Search",
+    "sr_South Asia": "Оңтүстік Азия",
+    "sr_East Asia": "Шығыс Азия",
+    "sr_Southeast Asia": "Оңтүстік-Шығыс Азия",
+    "sr_Central Asia": "Орталық Азия",
+    "sr_West Asia": "Батыс Азия",
+    "verified_label": "2026 ж. желтоқсанда расталды",
+    "sources_heading": "Негізгі дереккөздер"
+  },
+  "countries": {
+    "AE": {
+      "name": "Біріккен Араб Әмірліктері",
+      "capital": "Абу-Даби",
+      "emb_name": "Біріккен Араб Әмірліктері — Консультативтік / Муниципалдық",
+      "emb_native": "اللجنة الوطنية للانتخابات",
+      "chamber_name": "Majlis Watani Itihadi (Federal National Council)",
+      "legal_citation": "Конституция (Біріккен Араб Әмірліктері), Баптар 68–92",
+      "legal_summary": "Біріккен Араб Әмірліктері — Консультативтік / Муниципалдық — орталығы Абу-Даби қаласындағы Консультативтік / Муниципалдық. Құқықтық негіз: Конституция (Біріккен Араб Әмірліктері), Баптар 68–92.",
+      "elections_conducted": "Majlis Watani Itihadi (Federal National Council) (Unicameral, Single Non-Transferable Vote (SNTV)) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес 25 жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "Конституция (Біріккен Араб Әмірліктері), Баптар 68–92 · Абу-Даби",
+      "dispute_adjudication": "Сайлау даулары Біріккен Араб Әмірліктері конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "Консультативтік / Муниципалдық",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Конституциялық негіз",
+          "detail": "Біріккен Араб Әмірліктері — Консультативтік / Муниципалдық (Абу-Даби)"
+        },
+        {
+          "year": "Charter",
+          "title": "Негізгі құқықтық акт",
+          "detail": "Конституция (Біріккен Араб Әмірліктері), Баптар 68–92"
+        },
+        {
+          "year": "2023",
+          "title": "Өткізілетін сайлаулар",
+          "detail": "2023-10-07"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2019-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "Консультативтік / Муниципалдық",
+          "body": "Ұлттық заңға сәйкес 25 жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Басшылық және тағайындау",
+          "title": "Конституция (Біріккен Араб Әмірліктері), Баптар 68–92",
+          "body": "Абу-Даби"
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Unicameral",
+          "body": "7 Emirates"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Біріккен Араб Әмірліктері — Консультативтік / Муниципалдық",
+          "body": "Абу-Даби (2019-11-01)"
+        }
+      ]
+    },
+    "AF": {
+      "name": "Ауғанстан",
+      "capital": "Кабул",
+      "emb_name": "Ауғанстан — Консультативтік / Муниципалдық",
+      "emb_native": "د افغانستان د ټاکنو خپلواک کمیسیون",
+      "chamber_name": "Wolesi Jirga (House of the People)",
+      "legal_citation": "2004 Конституция (тоқтатылған (2021))",
+      "legal_summary": "Ауғанстан — Консультативтік / Муниципалдық — орталығы Кабул қаласындағы Консультативтік / Муниципалдық. Құқықтық негіз: 2004 Конституция (тоқтатылған (2021)).",
+      "elections_conducted": "Wolesi Jirga (House of the People) (Bicameral, Not applicable) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес N/A жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "2004 Конституция (тоқтатылған (2021)) · Кабул",
+      "dispute_adjudication": "Сайлау даулары Ауғанстан конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "Консультативтік / Муниципалдық",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · Конституциялық негіз",
+          "detail": "Ауғанстан — Консультативтік / Муниципалдық (Кабул)"
+        },
+        {
+          "year": "Charter",
+          "title": "Негізгі құқықтық акт",
+          "detail": "2004 Конституция (тоқтатылған (2021))"
+        },
+        {
+          "year": "2018",
+          "title": "Өткізілетін сайлаулар",
+          "detail": "2018-10-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "Консультативтік / Муниципалдық",
+          "body": "Ұлттық заңға сәйкес N/A жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Басшылық және тағайындау",
+          "title": "2004 Конституция (тоқтатылған (2021))",
+          "body": "Кабул"
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Bicameral",
+          "body": "34 Provinces"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Ауғанстан — Консультативтік / Муниципалдық",
+          "body": "Кабул (2018-10-01)"
+        }
+      ]
+    },
+    "AM": {
+      "name": "Армения",
+      "capital": "Ереван",
+      "emb_name": "Армения — Тәуелсіз комиссия",
+      "emb_native": "Հայաստանի Հանրապետության կենտրոնական ընտրական հանձնաժողով",
+      "chamber_name": "Армения Ұлттық жиналысы",
+      "legal_citation": "Конституция (Армения) (2015), Бап 194",
+      "legal_summary": "Армения — Тәуелсіз комиссия — орталығы Ереван қаласындағы Тәуелсіз комиссия. Құқықтық негіз: Конституция (Армения) (2015), Бап 194.",
+      "elections_conducted": "Армения Ұлттық жиналысы (Unicameral, List Proportional Representation) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "Конституция (Армения) (2015), Бап 194 · Ереван",
+      "dispute_adjudication": "Сайлау даулары Армения конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "105 · West Asia",
+      "timeline": [
+        {
+          "year": "1995",
+          "title": "01 · Конституциялық негіз",
+          "detail": "Армения — Тәуелсіз комиссия (Ереван)"
+        },
+        {
+          "year": "Charter",
+          "title": "Негізгі құқықтық акт",
+          "detail": "Конституция (Армения) (2015), Бап 194"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "18",
+          "body": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Өткізілетін сайлаулар",
+          "title": "List Proportional Representation",
+          "body": "Армения Ұлттық жиналысы (Unicameral, List Proportional Representation) сайлауларын ұйымдастырады."
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Unicameral",
+          "body": "11 (10 Marzer & Yerevan Capital)"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Армения — Тәуелсіз комиссия",
+          "body": "Ереван (2026-06-07)"
+        }
+      ]
+    },
+    "AZ": {
+      "name": "Әзірбайжан",
+      "capital": "Баку",
+      "emb_name": "Әзірбайжан — Тәуелсіз комиссия",
+      "emb_native": "Azərbaycan Respublikasının Mərkəzi Seçki Komissiyası",
+      "chamber_name": "Milli Majlis (National Assembly)",
+      "legal_citation": "Конституция (Әзірбайжан)",
+      "legal_summary": "Әзірбайжан — Тәуелсіз комиссия — орталығы Баку қаласындағы Тәуелсіз комиссия. Құқықтық негіз: Конституция (Әзірбайжан).",
+      "elections_conducted": "Milli Majlis (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "Конституция (Әзірбайжан) · Баку",
+      "dispute_adjudication": "Сайлау даулары Әзірбайжан конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "125 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · Конституциялық негіз",
+          "detail": "Әзірбайжан — Тәуелсіз комиссия (Баку)"
+        },
+        {
+          "year": "Charter",
+          "title": "Негізгі құқықтық акт",
+          "detail": "Конституция (Әзірбайжан)"
+        },
+        {
+          "year": "2024",
+          "title": "Өткізілетін сайлаулар",
+          "detail": "2024-09-01"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "18",
+          "body": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Өткізілетін сайлаулар",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Milli Majlis (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) сайлауларын ұйымдастырады."
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Unicameral",
+          "body": "66 Districts, 12 Cities & 1 Autonomous Republic (Nakhchivan)"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Әзірбайжан — Тәуелсіз комиссия",
+          "body": "Баку (2005-01-01)"
+        }
+      ]
+    },
+    "BD": {
+      "name": "Бангладеш",
+      "capital": "Дакка",
+      "emb_name": "Бангладеш — Тәуелсіз комиссия",
+      "emb_native": "বাংলাদেশ নির্বাচন কমিশন",
+      "chamber_name": "Jatiya Sangsad (Parliament)",
+      "legal_citation": "Конституция (Бангладеш), Баптар 118–126",
+      "legal_summary": "Бангладеш — Тәуелсіз комиссия — орталығы Дакка қаласындағы Тәуелсіз комиссия. Құқықтық негіз: Конституция (Бангладеш), Баптар 118–126.",
+      "elections_conducted": "Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP)) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "Конституция (Бангладеш), Баптар 118–126 · Дакка",
+      "dispute_adjudication": "Сайлау даулары Бангладеш конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "350 · South Asia",
+      "timeline": [
+        {
+          "year": "1972",
+          "title": "01 · Конституциялық негіз",
+          "detail": "Бангладеш — Тәуелсіз комиссия (Дакка)"
+        },
+        {
+          "year": "Charter",
+          "title": "Негізгі құқықтық акт",
+          "detail": "Конституция (Бангладеш), Баптар 118–126"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "18",
+          "body": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Өткізілетін сайлаулар",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP)) сайлауларын ұйымдастырады."
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Unicameral",
+          "body": "8 Divisions (64 Districts)"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Бангладеш — Тәуелсіз комиссия",
+          "body": "Дакка (2026-02-12)"
+        }
+      ]
+    },
+    "BH": {
+      "name": "Бахрейн",
+      "capital": "Манама",
+      "emb_name": "Бахрейн — Үкіметтік / Министрлік",
+      "emb_native": "اللجنة العليا للإشراف على سلامة الانتخاب",
+      "chamber_name": "Majlis Al-Nuwab (Council of Representatives)",
+      "legal_citation": "2002 Конституция (Бахрейн)",
+      "legal_summary": "Бахрейн — Үкіметтік / Министрлік — орталығы Манама қаласындағы Үкіметтік / Министрлік. Құқықтық негіз: 2002 Конституция (Бахрейн).",
+      "elections_conducted": "Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес 20 жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "2002 Конституция (Бахрейн) · Манама",
+      "dispute_adjudication": "Сайлау даулары Бахрейн конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "40 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · Конституциялық негіз",
+          "detail": "Бахрейн — Үкіметтік / Министрлік (Манама)"
+        },
+        {
+          "year": "Charter",
+          "title": "Негізгі құқықтық акт",
+          "detail": "2002 Конституция (Бахрейн)"
+        },
+        {
+          "year": "2022",
+          "title": "Өткізілетін сайлаулар",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2022-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "20",
+          "body": "Ұлттық заңға сәйкес 20 жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Өткізілетін сайлаулар",
+          "title": "Two-Round Majority",
+          "body": "Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority) сайлауларын ұйымдастырады."
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Bicameral",
+          "body": "4 Governorates"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Бахрейн — Үкіметтік / Министрлік",
+          "body": "Манама (2022-11-01)"
+        }
+      ]
+    },
+    "BN": {
+      "name": "Бруней",
+      "capital": "Бандар-Сери-Бегаван",
+      "emb_name": "Бруней — Консультативтік / Муниципалдық",
+      "emb_native": "Majlis Mesyuarat Negeri",
+      "chamber_name": "Majlis Mesyuarat Negara (Legislative Council)",
+      "legal_citation": "1959 Конституция (тоқтатылған (1962))",
+      "legal_summary": "Бруней — Консультативтік / Муниципалдық — орталығы Бандар-Сери-Бегаван қаласындағы Консультативтік / Муниципалдық. Құқықтық негіз: 1959 Конституция (тоқтатылған (1962)).",
+      "elections_conducted": "Majlis Mesyuarat Negara (Legislative Council) (Unicameral, Consultative (Appointed Council)) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес N/A жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "1959 Конституция (тоқтатылған (1962)) · Бандар-Сери-Бегаван",
+      "dispute_adjudication": "Сайлау даулары Бруней конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "Консультативтік / Муниципалдық",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Негізгі құқықтық акт",
+          "detail": "1959 Конституция (тоқтатылған (1962))"
+        },
+        {
+          "year": "2023",
+          "title": "Өткізілетін сайлаулар",
+          "detail": "2023-01-20"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2023-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "Консультативтік / Муниципалдық",
+          "body": "Ұлттық заңға сәйкес N/A жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Басшылық және тағайындау",
+          "title": "1959 Конституция (тоқтатылған (1962))",
+          "body": "Бандар-Сери-Бегаван"
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Unicameral",
+          "body": "4 Districts (Daerah)"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Бруней — Консультативтік / Муниципалдық",
+          "body": "Бандар-Сери-Бегаван (2023-05-01)"
+        }
+      ]
+    },
+    "BT": {
+      "name": "Бутан Патшалығы",
+      "capital": "Тхимпху",
+      "emb_name": "Бутан сайлау комиссиясы",
+      "emb_native": "རྒྱལ་ཡོངས་འོས་བསྡུའི་ལྷན་ཚོགས།",
+      "chamber_name": "Tshogdu (National Assembly)",
+      "legal_citation": "Конституция (Корольдік Бутан Патшалығы), Бап 24",
+      "legal_summary": "Бутан сайлау комиссиясы — орталығы Тхимпху қаласындағы Тәуелсіз комиссия. Құқықтық негіз: Конституция (Корольдік Бутан Патшалығы), Бап 24.",
+      "elections_conducted": "Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP)) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "Конституция (Корольдік Бутан Патшалығы), Бап 24 · Тхимпху",
+      "dispute_adjudication": "Сайлау даулары Бутан Патшалығы конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "47 · South Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Конституциялық негіз",
+          "detail": "Бутан сайлау комиссиясы (Тхимпху)"
+        },
+        {
+          "year": "Charter",
+          "title": "Негізгі құқықтық акт",
+          "detail": "Конституция (Корольдік Бутан Патшалығы), Бап 24"
+        },
+        {
+          "year": "2024",
+          "title": "Өткізілетін сайлаулар",
+          "detail": "2024-01-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "18",
+          "body": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Өткізілетін сайлаулар",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP)) сайлауларын ұйымдастырады."
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Bicameral",
+          "body": "20 Dzongkhags (Districts)"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Бутан сайлау комиссиясы",
+          "body": "Тхимпху (2018-10-01)"
+        }
+      ]
+    },
+    "CN": {
+      "name": "Қытай Халық Республикасы",
+      "capital": "Бейжің",
+      "emb_name": "Қытай Халық Республикасы — Үкіметтік / Министрлік",
+      "emb_native": "全国人民代表大会常务委员会",
+      "chamber_name": "Бүкілқытайлық халық өкілдерінің жиналысы",
+      "legal_citation": "Конституция (Халық Республикасы Қытай Халық Республикасы) (1982)",
+      "legal_summary": "Қытай Халық Республикасы — Үкіметтік / Министрлік — орталығы Бейжің қаласындағы Үкіметтік / Министрлік. Құқықтық негіз: Конституция (Халық Республикасы Қытай Халық Республикасы) (1982).",
+      "elections_conducted": "Бүкілқытайлық халық өкілдерінің жиналысы (Unicameral, Indirect Tiered Congress) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "Конституция (Халық Республикасы Қытай Халық Республикасы) (1982) · Бейжің",
+      "dispute_adjudication": "Сайлау даулары Қытай Халық Республикасы конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "2,977 · East Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · Конституциялық негіз",
+          "detail": "Қытай Халық Республикасы — Үкіметтік / Министрлік (Бейжің)"
+        },
+        {
+          "year": "Charter",
+          "title": "Негізгі құқықтық акт",
+          "detail": "Конституция (Халық Республикасы Қытай Халық Республикасы) (1982)"
+        },
+        {
+          "year": "2023",
+          "title": "Өткізілетін сайлаулар",
+          "detail": "2023-03-05"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "18",
+          "body": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Өткізілетін сайлаулар",
+          "title": "Indirect Tiered Congress",
+          "body": "Бүкілқытайлық халық өкілдерінің жиналысы (Unicameral, Indirect Tiered Congress) сайлауларын ұйымдастырады."
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Unicameral",
+          "body": "34 (23 Provinces, 5 Autonomous Regions, 4 Municipalities & 2 SARs)"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Қытай Халық Республикасы — Үкіметтік / Министрлік",
+          "body": "Бейжің (2020-01-01)"
+        }
+      ]
+    },
+    "CY": {
+      "name": "Кипр",
+      "capital": "Никосия",
+      "emb_name": "Кипр — Үкіметтік / Министрлік",
+      "emb_native": "Κεντρική Υπηρεσία Εκλογών",
+      "chamber_name": "Vouli Antiprosopon (House of Representatives)",
+      "legal_citation": "Конституция (Республика Кипр) (1960), Бап 62",
+      "legal_summary": "Кипр — Үкіметтік / Министрлік — орталығы Никосия қаласындағы Үкіметтік / Министрлік. Құқықтық негіз: Конституция (Республика Кипр) (1960), Бап 62.",
+      "elections_conducted": "Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "Конституция (Республика Кипр) (1960), Бап 62 · Никосия",
+      "dispute_adjudication": "Сайлау даулары Кипр конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "56 · West Asia",
+      "timeline": [
+        {
+          "year": "1960",
+          "title": "01 · Конституциялық негіз",
+          "detail": "Кипр — Үкіметтік / Министрлік (Никосия)"
+        },
+        {
+          "year": "Charter",
+          "title": "Негізгі құқықтық акт",
+          "detail": "Конституция (Республика Кипр) (1960), Бап 62"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "18",
+          "body": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Өткізілетін сайлаулар",
+          "title": "List Proportional Representation",
+          "body": "Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation) сайлауларын ұйымдастырады."
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Кипр — Үкіметтік / Министрлік",
+          "body": "Никосия (2021-06-01)"
+        }
+      ]
+    },
+    "GE": {
+      "name": "Грузия",
+      "capital": "Тбилиси",
+      "emb_name": "Грузия — Тәуелсіз комиссия",
+      "emb_native": "საქართველოს ცენტრალური საარჩევნო კომისია",
+      "chamber_name": "Sakartvelos Parlamenti (Parliament)",
+      "legal_citation": "Конституция (Грузия)",
+      "legal_summary": "Грузия — Тәуелсіз комиссия — орталығы Тбилиси қаласындағы Тәуелсіз комиссия. Құқықтық негіз: Конституция (Грузия).",
+      "elections_conducted": "Sakartvelos Parlamenti (Parliament) (Unicameral, List Proportional Representation) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "Конституция (Грузия) · Тбилиси",
+      "dispute_adjudication": "Сайлау даулары Грузия конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "150 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · Конституциялық негіз",
+          "detail": "Грузия — Тәуелсіз комиссия (Тбилиси)"
+        },
+        {
+          "year": "Charter",
+          "title": "Негізгі құқықтық акт",
+          "detail": "Конституция (Грузия)"
+        },
+        {
+          "year": "2024",
+          "title": "Өткізілетін сайлаулар",
+          "detail": "2024-10-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "18",
+          "body": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Өткізілетін сайлаулар",
+          "title": "List Proportional Representation",
+          "body": "Sakartvelos Parlamenti (Parliament) (Unicameral, List Proportional Representation) сайлауларын ұйымдастырады."
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Unicameral",
+          "body": "12 (9 Regions, 2 Autonomous Republics & Tbilisi Capital)"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Грузия — Тәуелсіз комиссия",
+          "body": "Тбилиси (2005-01-01)"
+        }
+      ]
+    },
+    "ID": {
+      "name": "Индонезия",
+      "capital": "Джакарта",
+      "emb_name": "Индонезия — Тәуелсіз комиссия",
+      "emb_native": "Komisi Pemilihan Umum Republik Indonesia",
+      "chamber_name": "Dewan Perwakilan Rakyat (House of Representatives)",
+      "legal_citation": "1945 Конституция (Бап 22E)",
+      "legal_summary": "Индонезия — Тәуелсіз комиссия — орталығы Джакарта қаласындағы Тәуелсіз комиссия. Құқықтық негіз: 1945 Конституция (Бап 22E).",
+      "elections_conducted": "Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес 17 жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "1945 Конституция (Бап 22E) · Джакарта",
+      "dispute_adjudication": "Сайлау даулары Индонезия конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "580 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · Конституциялық негіз",
+          "detail": "Индонезия — Тәуелсіз комиссия (Джакарта)"
+        },
+        {
+          "year": "Charter",
+          "title": "Негізгі құқықтық акт",
+          "detail": "1945 Конституция (Бап 22E)"
+        },
+        {
+          "year": "2024",
+          "title": "Өткізілетін сайлаулар",
+          "detail": "2024-02-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "17",
+          "body": "Ұлттық заңға сәйкес 17 жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Өткізілетін сайлаулар",
+          "title": "List Proportional Representation",
+          "body": "Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation) сайлауларын ұйымдастырады."
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Unicameral",
+          "body": "38 Provinces (including Special Regions)"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Индонезия — Тәуелсіз комиссия",
+          "body": "Джакарта (2024-02-01)"
+        }
+      ]
+    },
+    "IL": {
+      "name": "Израиль",
+      "capital": "Әл-Құдыс",
+      "emb_name": "Израиль — Аралас қадағалау",
+      "emb_native": "ועדת הבחירות המרכזית",
+      "chamber_name": "Кнессет",
+      "legal_citation": "Негізгі заң: Кнессет (1958)",
+      "legal_summary": "Израиль — Аралас қадағалау — орталығы Әл-Құдыс қаласындағы Аралас қадағалау. Құқықтық негіз: Негізгі заң: Кнессет (1958).",
+      "elections_conducted": "Кнессет (Unicameral, List Proportional Representation) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "Негізгі заң: Кнессет (1958) · Әл-Құдыс",
+      "dispute_adjudication": "Сайлау даулары Израиль конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "120 · West Asia",
+      "timeline": [
+        {
+          "year": "1949",
+          "title": "01 · Конституциялық негіз",
+          "detail": "Израиль — Аралас қадағалау (Әл-Құдыс)"
+        },
+        {
+          "year": "Charter",
+          "title": "Негізгі құқықтық акт",
+          "detail": "Негізгі заң: Кнессет (1958)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "18",
+          "body": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Өткізілетін сайлаулар",
+          "title": "List Proportional Representation",
+          "body": "Кнессет (Unicameral, List Proportional Representation) сайлауларын ұйымдастырады."
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Израиль — Аралас қадағалау",
+          "body": "Әл-Құдыс (2005-01-01)"
+        }
+      ]
+    },
+    "IN": {
+      "name": "Үндістан",
+      "capital": "Жаңа Дели",
+      "emb_name": "Үндістан сайлау комиссиясы",
+      "emb_native": "भारत निर्वाचन आयोग",
+      "chamber_name": "Lok Sabha (House of the People)",
+      "legal_citation": "Конституция (Үндістан), Бап 324",
+      "legal_summary": "Үндістан сайлау комиссиясы — орталығы Жаңа Дели қаласындағы Тәуелсіз комиссия. Құқықтық негіз: Конституция (Үндістан), Бап 324.",
+      "elections_conducted": "Lok Sabha (House of the People) (Bicameral, First-Past-the-Post (FPTP)) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "Конституция (Үндістан), Бап 324 · Жаңа Дели",
+      "dispute_adjudication": "Сайлау даулары Үндістан конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "543 · South Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · Конституциялық негіз",
+          "detail": "Конституция (Үндістан), Бап 324 · 1950"
+        },
+        {
+          "year": "1951",
+          "title": "Негізгі құқықтық акт",
+          "detail": "Үндістан сайлау комиссиясы · 1951"
+        },
+        {
+          "year": "2013",
+          "title": "EVM + VVPAT",
+          "detail": "EVM + VVPAT · 2013"
+        },
+        {
+          "year": "2023",
+          "title": "Басшылық және тағайындау",
+          "detail": "Үндістан сайлау комиссиясы · 2023"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "18",
+          "body": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Өткізілетін сайлаулар",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Lok Sabha (House of the People) (Bicameral, First-Past-the-Post (FPTP)) сайлауларын ұйымдастырады."
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Bicameral",
+          "body": "36 (28 States & 8 Union Territories)"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Үндістан сайлау комиссиясы",
+          "body": "Жаңа Дели (2022-08-01)"
+        }
+      ]
+    },
+    "IQ": {
+      "name": "Ирак",
+      "capital": "Бағдат",
+      "emb_name": "Ирак — Тәуелсіз комиссия",
+      "emb_native": "المفوضية العليا المستقلة للانتخابات",
+      "chamber_name": "Council of Representatives of Iraq",
+      "legal_citation": "2005 Конституция (Ирак), Бап 102",
+      "legal_summary": "Ирак — Тәуелсіз комиссия — орталығы Бағдат қаласындағы Тәуелсіз комиссия. Құқықтық негіз: 2005 Конституция (Ирак), Бап 102.",
+      "elections_conducted": "Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "2005 Конституция (Ирак), Бап 102 · Бағдат",
+      "dispute_adjudication": "Сайлау даулары Ирак конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "329 · West Asia",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · Конституциялық негіз",
+          "detail": "Ирак — Тәуелсіз комиссия (Бағдат)"
+        },
+        {
+          "year": "Charter",
+          "title": "Негізгі құқықтық акт",
+          "detail": "2005 Конституция (Ирак), Бап 102"
+        },
+        {
+          "year": "2025",
+          "title": "Өткізілетін сайлаулар",
+          "detail": "2025-11-11"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2022-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "18",
+          "body": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Өткізілетін сайлаулар",
+          "title": "Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)",
+          "body": "Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) сайлауларын ұйымдастырады."
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Unicameral",
+          "body": "19 Governorates (including 4 in Kurdistan Region)"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Ирак — Тәуелсіз комиссия",
+          "body": "Бағдат (2022-01-01)"
+        }
+      ]
+    },
+    "IR": {
+      "name": "Иран",
+      "capital": "Тегеран",
+      "emb_name": "Иран — Аралас қадағалау",
+      "emb_native": "شورای نگهبان و ستاد انتخابات کشور",
+      "chamber_name": "Исламдық ақылдастық кеңес",
+      "legal_citation": "Конституция (Ислам Республикасы Иран), Бап 99",
+      "legal_summary": "Иран — Аралас қадағалау — орталығы Тегеран қаласындағы Аралас қадағалау. Құқықтық негіз: Конституция (Ислам Республикасы Иран), Бап 99.",
+      "elections_conducted": "Исламдық ақылдастық кеңес (Unicameral, Two-Round Majority) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "Конституция (Ислам Республикасы Иран), Бап 99 · Тегеран",
+      "dispute_adjudication": "Сайлау даулары Иран конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "290 · South Asia",
+      "timeline": [
+        {
+          "year": "1979",
+          "title": "01 · Конституциялық негіз",
+          "detail": "Иран — Аралас қадағалау (Тегеран)"
+        },
+        {
+          "year": "Charter",
+          "title": "Негізгі құқықтық акт",
+          "detail": "Конституция (Ислам Республикасы Иран), Бап 99"
+        },
+        {
+          "year": "2024",
+          "title": "Өткізілетін сайлаулар",
+          "detail": "2024-05-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2022-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "18",
+          "body": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Өткізілетін сайлаулар",
+          "title": "Two-Round Majority",
+          "body": "Исламдық ақылдастық кеңес (Unicameral, Two-Round Majority) сайлауларын ұйымдастырады."
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Unicameral",
+          "body": "31 Provinces"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Иран — Аралас қадағалау",
+          "body": "Тегеран (2022-05-01)"
+        }
+      ]
+    },
+    "JO": {
+      "name": "Үрдін",
+      "capital": "Амман",
+      "emb_name": "Үрдін — Тәуелсіз комиссия",
+      "emb_native": "الهيئة المستقلة للانتخاب",
+      "chamber_name": "Majlis Al-Nuwaab (House of Representatives)",
+      "legal_citation": "Конституция (Үрдін) (2011 Түзетулер), Бап 67",
+      "legal_summary": "Үрдін — Тәуелсіз комиссия — орталығы Амман қаласындағы Тәуелсіз комиссия. Құқықтық негіз: Конституция (Үрдін) (2011 Түзетулер), Бап 67.",
+      "elections_conducted": "Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "Конституция (Үрдін) (2011 Түзетулер), Бап 67 · Амман",
+      "dispute_adjudication": "Сайлау даулары Үрдін конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "138 · West Asia",
+      "timeline": [
+        {
+          "year": "2012",
+          "title": "01 · Конституциялық негіз",
+          "detail": "Үрдін — Тәуелсіз комиссия (Амман)"
+        },
+        {
+          "year": "Charter",
+          "title": "Негізгі құқықтық акт",
+          "detail": "Конституция (Үрдін) (2011 Түзетулер), Бап 67"
+        },
+        {
+          "year": "2024",
+          "title": "Өткізілетін сайлаулар",
+          "detail": "2024-09-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2024-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "18",
+          "body": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Өткізілетін сайлаулар",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) сайлауларын ұйымдастырады."
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Bicameral",
+          "body": "12 Governorates"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Үрдін — Тәуелсіз комиссия",
+          "body": "Амман (2024-10-01)"
+        }
+      ]
+    },
+    "JP": {
+      "name": "Жапония",
+      "capital": "Токио",
+      "emb_name": "Жапония — Үкіметтік / Министрлік",
+      "emb_native": "中央選挙管理会",
+      "chamber_name": "Shugiin (House of Representatives)",
+      "legal_citation": "Конституция (Жапония) (1947), Баптар 43–47",
+      "legal_summary": "Жапония — Үкіметтік / Министрлік — орталығы Токио қаласындағы Үкіметтік / Министрлік. Құқықтық негіз: Конституция (Жапония) (1947), Баптар 43–47.",
+      "elections_conducted": "Shugiin (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "Конституция (Жапония) (1947), Баптар 43–47 · Токио",
+      "dispute_adjudication": "Сайлау даулары Жапония конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "465 · East Asia",
+      "timeline": [
+        {
+          "year": "1952",
+          "title": "01 · Конституциялық негіз",
+          "detail": "Жапония — Үкіметтік / Министрлік (Токио)"
+        },
+        {
+          "year": "Charter",
+          "title": "Негізгі құқықтық акт",
+          "detail": "Конституция (Жапония) (1947), Баптар 43–47"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "18",
+          "body": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Өткізілетін сайлаулар",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Shugiin (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) сайлауларын ұйымдастырады."
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Bicameral",
+          "body": "47 Prefectures"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Жапония — Үкіметтік / Министрлік",
+          "body": "Токио (2022-07-01)"
+        }
+      ]
+    },
+    "KG": {
+      "name": "Қырғызстан",
+      "capital": "Бішкек",
+      "emb_name": "Қырғызстан — Тәуелсіз комиссия",
+      "emb_native": "Кыргыз Республикасынын Борбордук шайлоо комиссиясы",
+      "chamber_name": "Жоғарғы Кеңес (Қырғызстан)",
+      "legal_citation": "Конституция (Қырғызстан) (2021), Баптар 2 & 107",
+      "legal_summary": "Қырғызстан — Тәуелсіз комиссия — орталығы Бішкек қаласындағы Тәуелсіз комиссия. Құқықтық негіз: Конституция (Қырғызстан) (2021), Баптар 2 & 107.",
+      "elections_conducted": "Жоғарғы Кеңес (Қырғызстан) (Unicameral, Single Non-Transferable Vote (SNTV)) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "Конституция (Қырғызстан) (2021), Баптар 2 & 107 · Бішкек",
+      "dispute_adjudication": "Сайлау даулары Қырғызстан конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "90 · Central Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · Конституциялық негіз",
+          "detail": "Қырғызстан — Тәуелсіз комиссия (Бішкек)"
+        },
+        {
+          "year": "Charter",
+          "title": "Негізгі құқықтық акт",
+          "detail": "Конституция (Қырғызстан) (2021), Баптар 2 & 107"
+        },
+        {
+          "year": "2025",
+          "title": "Өткізілетін сайлаулар",
+          "detail": "2025-11-30"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2021-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "18",
+          "body": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Өткізілетін сайлаулар",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Жоғарғы Кеңес (Қырғызстан) (Unicameral, Single Non-Transferable Vote (SNTV)) сайлауларын ұйымдастырады."
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Unicameral",
+          "body": "9 (7 Regions & 2 Cities: Bishkek, Osh)"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Қырғызстан — Тәуелсіз комиссия",
+          "body": "Бішкек (2021-11-01)"
+        }
+      ]
+    },
+    "KH": {
+      "name": "Камбоджа",
+      "capital": "Пномпень",
+      "emb_name": "Камбоджа — Тәуелсіз комиссия",
+      "emb_native": "គណៈកម្មាធិការជាតិរៀបចំការបោះឆ្នោត",
+      "chamber_name": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly)",
+      "legal_citation": "Конституция (Камбоджа) (Бап 150 Жаңа)",
+      "legal_summary": "Камбоджа — Тәуелсіз комиссия — орталығы Пномпень қаласындағы Тәуелсіз комиссия. Құқықтық негіз: Конституция (Камбоджа) (Бап 150 Жаңа).",
+      "elections_conducted": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "Конституция (Камбоджа) (Бап 150 Жаңа) · Пномпень",
+      "dispute_adjudication": "Сайлау даулары Камбоджа конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "125 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1997",
+          "title": "01 · Конституциялық негіз",
+          "detail": "Камбоджа — Тәуелсіз комиссия (Пномпень)"
+        },
+        {
+          "year": "Charter",
+          "title": "Негізгі құқықтық акт",
+          "detail": "Конституция (Камбоджа) (Бап 150 Жаңа)"
+        },
+        {
+          "year": "2023",
+          "title": "Өткізілетін сайлаулар",
+          "detail": "2023-07-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2019-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "18",
+          "body": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Өткізілетін сайлаулар",
+          "title": "List Proportional Representation",
+          "body": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation) сайлауларын ұйымдастырады."
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Bicameral",
+          "body": "25 (24 Provinces & Phnom Penh Municipality)"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Камбоджа — Тәуелсіз комиссия",
+          "body": "Пномпень (2019-12-01)"
+        }
+      ]
+    },
+    "KP": {
+      "name": "Корей Халық Демократиялық Республикасы",
+      "capital": "Пхеньян",
+      "emb_name": "Корей Халық Демократиялық Республикасы — Үкіметтік / Министрлік",
+      "emb_native": "조선민주주의인민공화국 중앙선거지도위원회",
+      "chamber_name": "Choe Go In Min Hoe Ui (Supreme People's Assembly)",
+      "legal_citation": "Социалистік конституция (Корей Халық Демократиялық Республикасы)",
+      "legal_summary": "Корей Халық Демократиялық Республикасы — Үкіметтік / Министрлік — орталығы Пхеньян қаласындағы Үкіметтік / Министрлік. Құқықтық негіз: Социалистік конституция (Корей Халық Демократиялық Республикасы).",
+      "elections_conducted": "Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided)) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес 17 жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "Социалистік конституция (Корей Халық Демократиялық Республикасы) · Пхеньян",
+      "dispute_adjudication": "Сайлау даулары Корей Халық Демократиялық Республикасы конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "687 · East Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Негізгі құқықтық акт",
+          "detail": "Социалистік конституция (Корей Халық Демократиялық Республикасы)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "17",
+          "body": "Ұлттық заңға сәйкес 17 жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Өткізілетін сайлаулар",
+          "title": "Single-Candidate Constituency (State-Guided)",
+          "body": "Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided)) сайлауларын ұйымдастырады."
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Unicameral",
+          "body": "9 Provinces & 4 Special Cities"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Корей Халық Демократиялық Республикасы — Үкіметтік / Министрлік",
+          "body": "Пхеньян (2005-01-01)"
+        }
+      ]
+    },
+    "KR": {
+      "name": "Корея Республикасы",
+      "capital": "Сеул",
+      "emb_name": "Корея Республикасы — Тәуелсіз комиссия",
+      "emb_native": "중앙선거관리위원회",
+      "chamber_name": "Корея Республикасы Парламенті",
+      "legal_citation": "Конституция Республика Korea, Баптар 114–116",
+      "legal_summary": "Корея Республикасы — Тәуелсіз комиссия — орталығы Сеул қаласындағы Тәуелсіз комиссия. Құқықтық негіз: Конституция Республика Korea, Баптар 114–116.",
+      "elections_conducted": "Корея Республикасы Парламенті (Unicameral, Semi-Mixed-Member Proportional) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "Конституция Республика Korea, Баптар 114–116 · Сеул",
+      "dispute_adjudication": "Сайлау даулары Корея Республикасы конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "300 · East Asia",
+      "timeline": [
+        {
+          "year": "1963",
+          "title": "01 · Конституциялық негіз",
+          "detail": "Корея Республикасы — Тәуелсіз комиссия (Сеул)"
+        },
+        {
+          "year": "Charter",
+          "title": "Негізгі құқықтық акт",
+          "detail": "Конституция Республика Korea, Баптар 114–116"
+        },
+        {
+          "year": "2024",
+          "title": "Өткізілетін сайлаулар",
+          "detail": "2024-04-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "18",
+          "body": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Өткізілетін сайлаулар",
+          "title": "Semi-Mixed-Member Proportional",
+          "body": "Корея Республикасы Парламенті (Unicameral, Semi-Mixed-Member Proportional) сайлауларын ұйымдастырады."
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Unicameral",
+          "body": "17 (9 Provinces, 6 Metropolitan Cities, 1 Special City & 1 Self-Governing City)"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Корея Республикасы — Тәуелсіз комиссия",
+          "body": "Сеул (2005-01-01)"
+        }
+      ]
+    },
+    "KW": {
+      "name": "Кувейт",
+      "capital": "Эль-Кувейт",
+      "emb_name": "Кувейт — Үкіметтік / Министрлік",
+      "emb_native": "إدارة شؤون الانتخابات",
+      "chamber_name": "Majles Al-Ommah (National Assembly)",
+      "legal_citation": "1962 Конституция (Кувейт) (тоқтатылған (2024))",
+      "legal_summary": "Кувейт — Үкіметтік / Министрлік — орталығы Эль-Кувейт қаласындағы Үкіметтік / Министрлік. Құқықтық негіз: 1962 Конституция (Кувейт) (тоқтатылған (2024)).",
+      "elections_conducted": "Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV)) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес 21 жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "1962 Конституция (Кувейт) (тоқтатылған (2024)) · Эль-Кувейт",
+      "dispute_adjudication": "Сайлау даулары Кувейт конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "65 · West Asia",
+      "timeline": [
+        {
+          "year": "1962",
+          "title": "01 · Конституциялық негіз",
+          "detail": "Кувейт — Үкіметтік / Министрлік (Эль-Кувейт)"
+        },
+        {
+          "year": "Charter",
+          "title": "Негізгі құқықтық акт",
+          "detail": "1962 Конституция (Кувейт) (тоқтатылған (2024))"
+        },
+        {
+          "year": "2024",
+          "title": "Өткізілетін сайлаулар",
+          "detail": "2024-04-04"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "21",
+          "body": "Ұлттық заңға сәйкес 21 жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Өткізілетін сайлаулар",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV)) сайлауларын ұйымдастырады."
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Unicameral",
+          "body": "6 Governorates"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Кувейт — Үкіметтік / Министрлік",
+          "body": "Эль-Кувейт (2024-02-01)"
+        }
+      ]
+    },
+    "KZ": {
+      "name": "Қазақстан",
+      "capital": "Астана",
+      "emb_name": "Қазақстан Республикасы Орталық сайлау комиссиясы",
+      "emb_native": "Қазақстан Республикасы Орталық сайлау комиссиясы",
+      "chamber_name": "Қазақстан Республикасының Парламенті",
+      "legal_citation": "2026 қайта қаралған Конституция (Қазақстан)",
+      "legal_summary": "Қазақстан Республикасы Орталық сайлау комиссиясы — орталығы Астана қаласындағы Тәуелсіз комиссия. Құқықтық негіз: 2026 қайта қаралған Конституция (Қазақстан).",
+      "elections_conducted": "Қазақстан Республикасының Парламенті (Unicameral, List Proportional Representation) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "2026 қайта қаралған Конституция (Қазақстан) · Астана",
+      "dispute_adjudication": "Сайлау даулары Қазақстан конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "145 · Central Asia",
+      "timeline": [
+        {
+          "year": "1993",
+          "title": "Өткізілетін сайлаулар",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "1995",
+          "title": "01 · Конституциялық негіз",
+          "detail": "Қазақстан Республикасы Орталық сайлау комиссиясы (Астана)"
+        },
+        {
+          "year": "2023",
+          "title": "Өткізілетін сайлаулар",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2026-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "18",
+          "body": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Өткізілетін сайлаулар",
+          "title": "List Proportional Representation",
+          "body": "Қазақстан Республикасының Парламенті (Unicameral, List Proportional Representation) сайлауларын ұйымдастырады."
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Unicameral",
+          "body": "20 (17 Regions & 3 Cities: Astana, Almaty, Shymkent)"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Қазақстан Республикасы Орталық сайлау комиссиясы",
+          "body": "Астана (2026-07-01)"
+        }
+      ]
+    },
+    "LA": {
+      "name": "Лаос",
+      "capital": "Вьентьян",
+      "emb_name": "Лаос — Үкіметтік / Министрлік",
+      "emb_native": "ຄະນະກຳມະການເລືອກຕັ້ງລະດັບຊາດ",
+      "chamber_name": "Sapha Heng Xat (National Assembly)",
+      "legal_citation": "Конституция (Лаос)",
+      "legal_summary": "Лаос — Үкіметтік / Министрлік — орталығы Вьентьян қаласындағы Үкіметтік / Министрлік. Құқықтық негіз: Конституция (Лаос).",
+      "elections_conducted": "Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "Конституция (Лаос) · Вьентьян",
+      "dispute_adjudication": "Сайлау даулары Лаос конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "175 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Негізгі құқықтық акт",
+          "detail": "Конституция (Лаос)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "18",
+          "body": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Өткізілетін сайлаулар",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) сайлауларын ұйымдастырады."
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Unicameral",
+          "body": "18 (17 Provinces & Vientiane Prefecture)"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Лаос — Үкіметтік / Министрлік",
+          "body": "Вьентьян (2026-02-22)"
+        }
+      ]
+    },
+    "LB": {
+      "name": "Ливан",
+      "capital": "Бейрут",
+      "emb_name": "Ливан — Аралас қадағалау",
+      "emb_native": "هيئة الإشراف على الانتخابات",
+      "chamber_name": "Majlis Al-Nuwwab (National Assembly)",
+      "legal_citation": "Конституция (Ливан)",
+      "legal_summary": "Ливан — Аралас қадағалау — орталығы Бейрут қаласындағы Аралас қадағалау. Құқықтық негіз: Конституция (Ливан).",
+      "elections_conducted": "Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес 21 жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "Конституция (Ливан) · Бейрут",
+      "dispute_adjudication": "Сайлау даулары Ливан конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "128 · West Asia",
+      "timeline": [
+        {
+          "year": "2017",
+          "title": "01 · Конституциялық негіз",
+          "detail": "Ливан — Аралас қадағалау (Бейрут)"
+        },
+        {
+          "year": "Charter",
+          "title": "Негізгі құқықтық акт",
+          "detail": "Конституция (Ливан)"
+        },
+        {
+          "year": "2022",
+          "title": "Өткізілетін сайлаулар",
+          "detail": "2022-05-15"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "21",
+          "body": "Ұлттық заңға сәйкес 21 жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Өткізілетін сайлаулар",
+          "title": "List Proportional Representation",
+          "body": "Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation) сайлауларын ұйымдастырады."
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Unicameral",
+          "body": "9 Governorates"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Ливан — Аралас қадағалау",
+          "body": "Бейрут (2020-01-01)"
+        }
+      ]
+    },
+    "LK": {
+      "name": "Шри-Ланка",
+      "capital": "Коломбо",
+      "emb_name": "Шри-Ланка — Тәуелсіз комиссия",
+      "emb_native": "මැතිවරණ කොමිෂන් සභාව",
+      "chamber_name": "Parliament",
+      "legal_citation": "Конституция (Шри-Ланка), Тарау XIV A (19th & 21st Түзетулер)",
+      "legal_summary": "Шри-Ланка — Тәуелсіз комиссия — орталығы Коломбо қаласындағы Тәуелсіз комиссия. Құқықтық негіз: Конституция (Шри-Ланка), Тарау XIV A (19th & 21st Түзетулер).",
+      "elections_conducted": "Parliament (Unicameral, List Proportional Representation) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "Конституция (Шри-Ланка), Тарау XIV A (19th & 21st Түзетулер) · Коломбо",
+      "dispute_adjudication": "Сайлау даулары Шри-Ланка конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "225 · South Asia",
+      "timeline": [
+        {
+          "year": "2015",
+          "title": "01 · Конституциялық негіз",
+          "detail": "Шри-Ланка — Тәуелсіз комиссия (Коломбо)"
+        },
+        {
+          "year": "Charter",
+          "title": "Негізгі құқықтық акт",
+          "detail": "Конституция (Шри-Ланка), Тарау XIV A (19th & 21st Түзетулер)"
+        },
+        {
+          "year": "2024",
+          "title": "Өткізілетін сайлаулар",
+          "detail": "2024-11-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "18",
+          "body": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Өткізілетін сайлаулар",
+          "title": "List Proportional Representation",
+          "body": "Parliament (Unicameral, List Proportional Representation) сайлауларын ұйымдастырады."
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Unicameral",
+          "body": "9 Provinces (25 Districts)"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Шри-Ланка — Тәуелсіз комиссия",
+          "body": "Коломбо (2005-01-01)"
+        }
+      ]
+    },
+    "MM": {
+      "name": "Мианма",
+      "capital": "Нейпьидо",
+      "emb_name": "Мианма — Үкіметтік / Министрлік",
+      "emb_native": "ပြည်ထောင်စု ရွေးကောက်ပွဲ ကော်မရှင်",
+      "chamber_name": "Pyithu Hluttaw (House of Representatives)",
+      "legal_citation": "2008 Конституция (Баптар 398–403)",
+      "legal_summary": "Мианма — Үкіметтік / Министрлік — орталығы Нейпьидо қаласындағы Үкіметтік / Министрлік. Құқықтық негіз: 2008 Конституция (Баптар 398–403).",
+      "elections_conducted": "Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "2008 Конституция (Баптар 398–403) · Нейпьидо",
+      "dispute_adjudication": "Сайлау даулары Мианма конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "440 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2010",
+          "title": "01 · Конституциялық негіз",
+          "detail": "Мианма — Үкіметтік / Министрлік (Нейпьидо)"
+        },
+        {
+          "year": "Charter",
+          "title": "Негізгі құқықтық акт",
+          "detail": "2008 Конституция (Баптар 398–403)"
+        },
+        {
+          "year": "2020",
+          "title": "Өткізілетін сайлаулар",
+          "detail": "2020-11-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2022-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "18",
+          "body": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Өткізілетін сайлаулар",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) сайлауларын ұйымдастырады."
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Bicameral",
+          "body": "15 (7 Regions, 7 States & Naypyidaw Union Territory)"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Мианма — Үкіметтік / Министрлік",
+          "body": "Нейпьидо (2022-03-01)"
+        }
+      ]
+    },
+    "MN": {
+      "name": "Моңғолия",
+      "capital": "Ұланбатыр",
+      "emb_name": "Моңғолия — Тәуелсіз комиссия",
+      "emb_native": "Монгол Улсын Сонгуулийн Ерөнхий Хороо",
+      "chamber_name": "Ulsiin Ih Hural (State Great Hural)",
+      "legal_citation": "Конституция (Моңғолия) (1992)",
+      "legal_summary": "Моңғолия — Тәуелсіз комиссия — орталығы Ұланбатыр қаласындағы Тәуелсіз комиссия. Құқықтық негіз: Конституция (Моңғолия) (1992).",
+      "elections_conducted": "Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "Конституция (Моңғолия) (1992) · Ұланбатыр",
+      "dispute_adjudication": "Сайлау даулары Моңғолия конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "126 · East Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Конституциялық негіз",
+          "detail": "Моңғолия — Тәуелсіз комиссия (Ұланбатыр)"
+        },
+        {
+          "year": "Charter",
+          "title": "Негізгі құқықтық акт",
+          "detail": "Конституция (Моңғолия) (1992)"
+        },
+        {
+          "year": "2024",
+          "title": "Өткізілетін сайлаулар",
+          "detail": "2024-06-28"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2024-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "18",
+          "body": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Өткізілетін сайлаулар",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot) сайлауларын ұйымдастырады."
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Unicameral",
+          "body": "22 (21 Aimags & Ulaanbaatar Capital City)"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Моңғолия — Тәуелсіз комиссия",
+          "body": "Ұланбатыр (2024-06-01)"
+        }
+      ]
+    },
+    "MV": {
+      "name": "Мальдив Республикасы",
+      "capital": "Мале",
+      "emb_name": "Мальдив Республикасы — Тәуелсіз комиссия",
+      "emb_native": "އިލެކްޝަންސް ކޮމިޝަން",
+      "chamber_name": "Majlis (People's Majlis)",
+      "legal_citation": "Конституция (Республика Мальдив Республикасы) (2008), Баптар 167–178",
+      "legal_summary": "Мальдив Республикасы — Тәуелсіз комиссия — орталығы Мале қаласындағы Тәуелсіз комиссия. Құқықтық негіз: Конституция (Республика Мальдив Республикасы) (2008), Баптар 167–178.",
+      "elections_conducted": "Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "Конституция (Республика Мальдив Республикасы) (2008), Баптар 167–178 · Мале",
+      "dispute_adjudication": "Сайлау даулары Мальдив Республикасы конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "93 · South Asia",
+      "timeline": [
+        {
+          "year": "2008",
+          "title": "01 · Конституциялық негіз",
+          "detail": "Мальдив Республикасы — Тәуелсіз комиссия (Мале)"
+        },
+        {
+          "year": "Charter",
+          "title": "Негізгі құқықтық акт",
+          "detail": "Конституция (Республика Мальдив Республикасы) (2008), Баптар 167–178"
+        },
+        {
+          "year": "2024",
+          "title": "Өткізілетін сайлаулар",
+          "detail": "2024-04-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "18",
+          "body": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Өткізілетін сайлаулар",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)) сайлауларын ұйымдастырады."
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Unicameral",
+          "body": "20 Atolls & 5 Cities"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Мальдив Республикасы — Тәуелсіз комиссия",
+          "body": "Мале (2024-04-01)"
+        }
+      ]
+    },
+    "MY": {
+      "name": "Малайзия",
+      "capital": "Куала Лумпур",
+      "emb_name": "Малайзия — Тәуелсіз комиссия",
+      "emb_native": "Suruhanjaya Pilihan Raya Malaysia",
+      "chamber_name": "Dewan Rakyat (House of Representatives)",
+      "legal_citation": "Федералдық конституция (Малайзия), Баптар 113–120",
+      "legal_summary": "Малайзия — Тәуелсіз комиссия — орталығы Куала Лумпур қаласындағы Тәуелсіз комиссия. Құқықтық негіз: Федералдық конституция (Малайзия), Баптар 113–120.",
+      "elections_conducted": "Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "Федералдық конституция (Малайзия), Баптар 113–120 · Куала Лумпур",
+      "dispute_adjudication": "Сайлау даулары Малайзия конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "223 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1957",
+          "title": "01 · Конституциялық негіз",
+          "detail": "Малайзия — Тәуелсіз комиссия (Куала Лумпур)"
+        },
+        {
+          "year": "Charter",
+          "title": "Негізгі құқықтық акт",
+          "detail": "Федералдық конституция (Малайзия), Баптар 113–120"
+        },
+        {
+          "year": "2022",
+          "title": "Өткізілетін сайлаулар",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2022-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "18",
+          "body": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Өткізілетін сайлаулар",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) сайлауларын ұйымдастырады."
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Bicameral",
+          "body": "16 (13 States & 3 Federal Territories)"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Малайзия — Тәуелсіз комиссия",
+          "body": "Куала Лумпур (2022-12-01)"
+        }
+      ]
+    },
+    "NP": {
+      "name": "Непал",
+      "capital": "Катманду",
+      "emb_name": "Непал — Тәуелсіз комиссия",
+      "emb_native": "निर्वाचन आयोग, नेपाल",
+      "chamber_name": "Pratinidhi Sabha (House of Representatives)",
+      "legal_citation": "Конституция (Непал) (2015), Бөлім 24 (Баптар 245–247)",
+      "legal_summary": "Непал — Тәуелсіз комиссия — орталығы Катманду қаласындағы Тәуелсіз комиссия. Құқықтық негіз: Конституция (Непал) (2015), Бөлім 24 (Баптар 245–247).",
+      "elections_conducted": "Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "Конституция (Непал) (2015), Бөлім 24 (Баптар 245–247) · Катманду",
+      "dispute_adjudication": "Сайлау даулары Непал конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "275 · South Asia",
+      "timeline": [
+        {
+          "year": "1951",
+          "title": "01 · Конституциялық негіз",
+          "detail": "Непал — Тәуелсіз комиссия (Катманду)"
+        },
+        {
+          "year": "Charter",
+          "title": "Негізгі құқықтық акт",
+          "detail": "Конституция (Непал) (2015), Бөлім 24 (Баптар 245–247)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "18",
+          "body": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Өткізілетін сайлаулар",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) сайлауларын ұйымдастырады."
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Bicameral",
+          "body": "7 Provinces (77 Districts)"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Непал — Тәуелсіз комиссия",
+          "body": "Катманду (2026-01-25)"
+        }
+      ]
+    },
+    "OM": {
+      "name": "Оман",
+      "capital": "Маскат",
+      "emb_name": "Оман — Үкіметтік / Министрлік",
+      "emb_native": "اللجنة الرئيسية للانتخابات",
+      "chamber_name": "Majles A'Shura (Shura Council)",
+      "legal_citation": "Негізгі жарғы (Мемлекет) (2021 Король жарлығы)",
+      "legal_summary": "Оман — Үкіметтік / Министрлік — орталығы Маскат қаласындағы Үкіметтік / Министрлік. Құқықтық негіз: Негізгі жарғы (Мемлекет) (2021 Король жарлығы).",
+      "elections_conducted": "Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес 21 жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "Негізгі жарғы (Мемлекет) (2021 Король жарлығы) · Маскат",
+      "dispute_adjudication": "Сайлау даулары Оман конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "90 · West Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · Конституциялық негіз",
+          "detail": "Оман — Үкіметтік / Министрлік (Маскат)"
+        },
+        {
+          "year": "Charter",
+          "title": "Негізгі құқықтық акт",
+          "detail": "Негізгі жарғы (Мемлекет) (2021 Король жарлығы)"
+        },
+        {
+          "year": "2023",
+          "title": "Өткізілетін сайлаулар",
+          "detail": "2023-10-29"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2023-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "21",
+          "body": "Ұлттық заңға сәйкес 21 жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Өткізілетін сайлаулар",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)) сайлауларын ұйымдастырады."
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Bicameral",
+          "body": "11 Governorates"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Оман — Үкіметтік / Министрлік",
+          "body": "Маскат (2023-11-01)"
+        }
+      ]
+    },
+    "PH": {
+      "name": "Филиппиндер",
+      "capital": "Манила",
+      "emb_name": "Филиппиндер — Тәуелсіз комиссия",
+      "emb_native": "Komisyon sa Halalan",
+      "chamber_name": "Kapulungan Ng Mga Kinatawan (House of Representatives)",
+      "legal_citation": "1987 Конституция Филиппиндер, Бап IX-C",
+      "legal_summary": "Филиппиндер — Тәуелсіз комиссия — орталығы Манила қаласындағы Тәуелсіз комиссия. Құқықтық негіз: 1987 Конституция Филиппиндер, Бап IX-C.",
+      "elections_conducted": "Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "1987 Конституция Филиппиндер, Бап IX-C · Манила",
+      "dispute_adjudication": "Сайлау даулары Филиппиндер конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "317 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1940",
+          "title": "01 · Конституциялық негіз",
+          "detail": "Филиппиндер — Тәуелсіз комиссия (Манила)"
+        },
+        {
+          "year": "Charter",
+          "title": "Негізгі құқықтық акт",
+          "detail": "1987 Конституция Филиппиндер, Бап IX-C"
+        },
+        {
+          "year": "2025",
+          "title": "Өткізілетін сайлаулар",
+          "detail": "2025-05-12"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2025-05-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "18",
+          "body": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Өткізілетін сайлаулар",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) сайлауларын ұйымдастырады."
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Bicameral",
+          "body": "18 Regions (82 Provinces)"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Филиппиндер — Тәуелсіз комиссия",
+          "body": "Манила (2025-05-12)"
+        }
+      ]
+    },
+    "PK": {
+      "name": "Пәкістан",
+      "capital": "Исламабад",
+      "emb_name": "Пәкістан — Тәуелсіз комиссия",
+      "emb_native": "الیکشن کمیشن آف پاکستان",
+      "chamber_name": "National Assembly",
+      "legal_citation": "Конституция (Пәкістан), Бөлім VIII (Баптар 213–226)",
+      "legal_summary": "Пәкістан — Тәуелсіз комиссия — орталығы Исламабад қаласындағы Тәуелсіз комиссия. Құқықтық негіз: Конституция (Пәкістан), Бөлім VIII (Баптар 213–226).",
+      "elections_conducted": "National Assembly (Bicameral, First-Past-the-Post (FPTP)) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "Конституция (Пәкістан), Бөлім VIII (Баптар 213–226) · Исламабад",
+      "dispute_adjudication": "Сайлау даулары Пәкістан конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "266 · South Asia",
+      "timeline": [
+        {
+          "year": "1956",
+          "title": "01 · Конституциялық негіз",
+          "detail": "Пәкістан — Тәуелсіз комиссия (Исламабад)"
+        },
+        {
+          "year": "Charter",
+          "title": "Негізгі құқықтық акт",
+          "detail": "Конституция (Пәкістан), Бөлім VIII (Баптар 213–226)"
+        },
+        {
+          "year": "2024",
+          "title": "Өткізілетін сайлаулар",
+          "detail": "2024-02-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "18",
+          "body": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Өткізілетін сайлаулар",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "National Assembly (Bicameral, First-Past-the-Post (FPTP)) сайлауларын ұйымдастырады."
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Bicameral",
+          "body": "4 Provinces & 1 Federal Territory (ICT)"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Пәкістан — Тәуелсіз комиссия",
+          "body": "Исламабад (2024-04-01)"
+        }
+      ]
+    },
+    "PS": {
+      "name": "Палестина мемлекеті",
+      "capital": "Рамалла",
+      "emb_name": "Палестина мемлекеті — Тәуелсіз комиссия",
+      "emb_native": "لجنة الانتخابات المركزية الفلسطينية",
+      "chamber_name": "Палестина мемлекеті",
+      "legal_citation": "Палестинаның Негізгі заңы",
+      "legal_summary": "Палестина мемлекеті — Тәуелсіз комиссия — орталығы Рамалла қаласындағы Тәуелсіз комиссия. Құқықтық негіз: Палестинаның Негізгі заңы.",
+      "elections_conducted": "Палестина мемлекеті (not_applicable, Not applicable) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес — жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "Палестинаның Негізгі заңы · Рамалла",
+      "dispute_adjudication": "Сайлау даулары Палестина мемлекеті конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "0 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · Конституциялық негіз",
+          "detail": "Палестина мемлекеті — Тәуелсіз комиссия (Рамалла)"
+        },
+        {
+          "year": "Charter",
+          "title": "Негізгі құқықтық акт",
+          "detail": "Палестинаның Негізгі заңы"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2026-12-27)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "—",
+          "body": "Ұлттық заңға сәйкес — жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Өткізілетін сайлаулар",
+          "title": "Not applicable",
+          "body": "Палестина мемлекеті (not_applicable, Not applicable) сайлауларын ұйымдастырады."
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "not_applicable",
+          "body": "16 Governorates (11 West Bank, 5 Gaza Strip)"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Палестина мемлекеті — Тәуелсіз комиссия",
+          "body": "Рамалла (2026-12-27)"
+        }
+      ]
+    },
+    "QA": {
+      "name": "Катар",
+      "capital": "Доха",
+      "emb_name": "Катар — Консультативтік / Муниципалдық",
+      "emb_native": "اللجنة الإشرافية على انتخابات مجلس الشورى",
+      "chamber_name": "Majlis Al-Shura (Shura Council)",
+      "legal_citation": "Конституция (Катар) (өзгертілген · 2024 референдум)",
+      "legal_summary": "Катар — Консультативтік / Муниципалдық — орталығы Доха қаласындағы Консультативтік / Муниципалдық. Құқықтық негіз: Конституция (Катар) (өзгертілген · 2024 референдум).",
+      "elections_conducted": "Majlis Al-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "Конституция (Катар) (өзгертілген · 2024 референдум) · Доха",
+      "dispute_adjudication": "Сайлау даулары Катар конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "Консультативтік / Муниципалдық",
+      "timeline": [
+        {
+          "year": "2021",
+          "title": "01 · Конституциялық негіз",
+          "detail": "Катар — Консультативтік / Муниципалдық (Доха)"
+        },
+        {
+          "year": "Charter",
+          "title": "Негізгі құқықтық акт",
+          "detail": "Конституция (Катар) (өзгертілген · 2024 референдум)"
+        },
+        {
+          "year": "2025",
+          "title": "Өткізілетін сайлаулар",
+          "detail": "2025-10-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2025-11-13)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "Консультативтік / Муниципалдық",
+          "body": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Басшылық және тағайындау",
+          "title": "Конституция (Катар) (өзгертілген · 2024 референдум)",
+          "body": "Доха"
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Unicameral",
+          "body": "8 Municipalities"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Катар — Консультативтік / Муниципалдық",
+          "body": "Доха (2025-11-13)"
+        }
+      ]
+    },
+    "SA": {
+      "name": "Сауд Арабиясы",
+      "capital": "Эр-Рияд",
+      "emb_name": "Сауд Арабиясы — Консультативтік / Муниципалдық",
+      "emb_native": "اللجنة العامة للانتخابات البلدية",
+      "chamber_name": "Majlis Ash-Shura (Shura Council)",
+      "legal_citation": "Негізгі заң (Басқару) (1992)",
+      "legal_summary": "Сауд Арабиясы — Консультативтік / Муниципалдық — орталығы Эр-Рияд қаласындағы Консультативтік / Муниципалдық. Құқықтық негіз: Негізгі заң (Басқару) (1992).",
+      "elections_conducted": "Majlis Ash-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес N/A жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "Негізгі заң (Басқару) (1992) · Эр-Рияд",
+      "dispute_adjudication": "Сайлау даулары Сауд Арабиясы конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "Консультативтік / Муниципалдық",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "Өткізілетін сайлаулар",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2005",
+          "title": "Өткізілетін сайлаулар",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2015",
+          "title": "Өткізілетін сайлаулар",
+          "detail": "2024-09-02"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "Консультативтік / Муниципалдық",
+          "body": "Ұлттық заңға сәйкес N/A жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Басшылық және тағайындау",
+          "title": "Негізгі заң (Басқару) (1992)",
+          "body": "Эр-Рияд"
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Unicameral",
+          "body": "13 Administrative Regions"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Сауд Арабиясы — Консультативтік / Муниципалдық",
+          "body": "Эр-Рияд (2020-10-01)"
+        }
+      ]
+    },
+    "SG": {
+      "name": "Сингапур",
+      "capital": "Сингапур",
+      "emb_name": "Сингапур — Үкіметтік / Министрлік",
+      "emb_native": "Jabatan Pilihan Raya Singapura",
+      "chamber_name": "Parliament",
+      "legal_citation": "Конституция (Сингапур), Бөлім VI",
+      "legal_summary": "Сингапур — Үкіметтік / Министрлік — орталығы Сингапур қаласындағы Үкіметтік / Министрлік. Құқықтық негіз: Конституция (Сингапур), Бөлім VI.",
+      "elections_conducted": "Parliament (Unicameral, Multi-Member GRC & SMC (FPTP)) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес 21 жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "Конституция (Сингапур), Бөлім VI · Сингапур",
+      "dispute_adjudication": "Сайлау даулары Сингапур конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "108 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · Конституциялық негіз",
+          "detail": "Сингапур — Үкіметтік / Министрлік (Сингапур)"
+        },
+        {
+          "year": "Charter",
+          "title": "Негізгі құқықтық акт",
+          "detail": "Конституция (Сингапур), Бөлім VI"
+        },
+        {
+          "year": "2025",
+          "title": "Өткізілетін сайлаулар",
+          "detail": "2025-05-03"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2025-05-03)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "21",
+          "body": "Ұлттық заңға сәйкес 21 жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Өткізілетін сайлаулар",
+          "title": "Multi-Member GRC & SMC (FPTP)",
+          "body": "Parliament (Unicameral, Multi-Member GRC & SMC (FPTP)) сайлауларын ұйымдастырады."
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Unicameral",
+          "body": "City-State (5 CDC Districts; dynamic SMCs & GRCs)"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Сингапур — Үкіметтік / Министрлік",
+          "body": "Сингапур (2025-05-03)"
+        }
+      ]
+    },
+    "SY": {
+      "name": "Сирия",
+      "capital": "Дамаск",
+      "emb_name": "Сирия — Консультативтік / Муниципалдық",
+      "emb_native": "اللجنة القضائية العليا للانتخابات",
+      "chamber_name": "Majlis ash-Sha'ab (People's Assembly)",
+      "legal_citation": "2025 Өтпелі конституциялық декларация (2024)",
+      "legal_summary": "Сирия — Консультативтік / Муниципалдық — орталығы Дамаск қаласындағы Консультативтік / Муниципалдық. Құқықтық негіз: 2025 Өтпелі конституциялық декларация (2024).",
+      "elections_conducted": "Majlis ash-Sha'ab (People's Assembly) (Unicameral, Transitional (2025 Constitutional Declaration)) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "2025 Өтпелі конституциялық декларация (2024) · Дамаск",
+      "dispute_adjudication": "Сайлау даулары Сирия конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "Консультативтік / Муниципалдық",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "Өткізілетін сайлаулар",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2024",
+          "title": "Өткізілетін сайлаулар",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2025",
+          "title": "Өткізілетін сайлаулар",
+          "detail": "2025-10-05"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "Консультативтік / Муниципалдық",
+          "body": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Басшылық және тағайындау",
+          "title": "2025 Өтпелі конституциялық декларация (2024)",
+          "body": "Дамаск"
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Unicameral",
+          "body": "14 Governorates"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Сирия — Консультативтік / Муниципалдық",
+          "body": "Дамаск (2025-12-18)"
+        }
+      ]
+    },
+    "TH": {
+      "name": "Тайланд",
+      "capital": "Бангкок",
+      "emb_name": "Тайланд — Тәуелсіз комиссия",
+      "emb_native": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "chamber_name": "Saphaphuthan Ratsadon (House of Representatives)",
+      "legal_citation": "2017 Конституция (Тайланд), Тарау XII (Бөліктер 222–227)",
+      "legal_summary": "Тайланд — Тәуелсіз комиссия — орталығы Бангкок қаласындағы Тәуелсіз комиссия. Құқықтық негіз: 2017 Конституция (Тайланд), Тарау XII (Бөліктер 222–227).",
+      "elections_conducted": "Saphaphuthan Ratsadon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "2017 Конституция (Тайланд), Тарау XII (Бөліктер 222–227) · Бангкок",
+      "dispute_adjudication": "Сайлау даулары Тайланд конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · Конституциялық негіз",
+          "detail": "Тайланд — Тәуелсіз комиссия (Бангкок)"
+        },
+        {
+          "year": "Charter",
+          "title": "Негізгі құқықтық акт",
+          "detail": "2017 Конституция (Тайланд), Тарау XII (Бөліктер 222–227)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "18",
+          "body": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Өткізілетін сайлаулар",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Saphaphuthan Ratsadon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) сайлауларын ұйымдастырады."
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Bicameral",
+          "body": "77 (76 Provinces & Bangkok Special Administrative Area)"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Тайланд — Тәуелсіз комиссия",
+          "body": "Бангкок (2024-07-26)"
+        }
+      ]
+    },
+    "TJ": {
+      "name": "Тәжікстан",
+      "capital": "Душанбе",
+      "emb_name": "Тәжікстан — Үкіметтік / Министрлік",
+      "emb_native": "Комиссияи марказии интихобот ва раъйпурсӣ",
+      "chamber_name": "Тәжікстан Жоғарғы Жиналысы",
+      "legal_citation": "Конституция (Тәжікстан)",
+      "legal_summary": "Тәжікстан — Үкіметтік / Министрлік — орталығы Душанбе қаласындағы Үкіметтік / Министрлік. Құқықтық негіз: Конституция (Тәжікстан).",
+      "elections_conducted": "Тәжікстан Жоғарғы Жиналысы (Bicameral, Parallel Mixed (FPTP + List PR)) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "Конституция (Тәжікстан) · Душанбе",
+      "dispute_adjudication": "Сайлау даулары Тәжікстан конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "63 · Central Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · Конституциялық негіз",
+          "detail": "Тәжікстан — Үкіметтік / Министрлік (Душанбе)"
+        },
+        {
+          "year": "Charter",
+          "title": "Негізгі құқықтық акт",
+          "detail": "Конституция (Тәжікстан)"
+        },
+        {
+          "year": "2025",
+          "title": "Өткізілетін сайлаулар",
+          "detail": "2025-03-02"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2021-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "18",
+          "body": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Өткізілетін сайлаулар",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Тәжікстан Жоғарғы Жиналысы (Bicameral, Parallel Mixed (FPTP + List PR)) сайлауларын ұйымдастырады."
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Bicameral",
+          "body": "5 (2 Regions, GBAO Autonomous Region, Districts of Republican Subordination & Dushanbe)"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Тәжікстан — Үкіметтік / Министрлік",
+          "body": "Душанбе (2021-12-01)"
+        }
+      ]
+    },
+    "TL": {
+      "name": "Тимор-Лесте",
+      "capital": "Дили",
+      "emb_name": "Тимор-Лесте — Тәуелсіз комиссия",
+      "emb_native": "Comissão Nacional de Eleições",
+      "chamber_name": "National Parliament",
+      "legal_citation": "Конституция (Тимор-Лесте), Бөлік 65",
+      "legal_summary": "Тимор-Лесте — Тәуелсіз комиссия — орталығы Дили қаласындағы Тәуелсіз комиссия. Құқықтық негіз: Конституция (Тимор-Лесте), Бөлік 65.",
+      "elections_conducted": "National Parliament (Unicameral, List Proportional Representation) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес 17 жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "Конституция (Тимор-Лесте), Бөлік 65 · Дили",
+      "dispute_adjudication": "Сайлау даулары Тимор-Лесте конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "65 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Конституциялық негіз",
+          "detail": "Тимор-Лесте — Тәуелсіз комиссия (Дили)"
+        },
+        {
+          "year": "Charter",
+          "title": "Негізгі құқықтық акт",
+          "detail": "Конституция (Тимор-Лесте), Бөлік 65"
+        },
+        {
+          "year": "2023",
+          "title": "Өткізілетін сайлаулар",
+          "detail": "2023-05-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2007-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "17",
+          "body": "Ұлттық заңға сәйкес 17 жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Өткізілетін сайлаулар",
+          "title": "List Proportional Representation",
+          "body": "National Parliament (Unicameral, List Proportional Representation) сайлауларын ұйымдастырады."
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Unicameral",
+          "body": "14 (13 Municipalities & Oecusse Special Region)"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Тимор-Лесте — Тәуелсіз комиссия",
+          "body": "Дили (2007-06-01)"
+        }
+      ]
+    },
+    "TM": {
+      "name": "Түрікменстан",
+      "capital": "Ашхабад",
+      "emb_name": "Түрікменстан — Үкіметтік / Министрлік",
+      "emb_native": "Türkmenistanda saýlawlary we sala salşyklary geçirmek boýunça merkezi topar",
+      "chamber_name": "Mejlis (Assembly)",
+      "legal_citation": "Конституция (Түрікменстан)",
+      "legal_summary": "Түрікменстан — Үкіметтік / Министрлік — орталығы Ашхабад қаласындағы Үкіметтік / Министрлік. Құқықтық негіз: Конституция (Түрікменстан).",
+      "elections_conducted": "Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP)) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "Конституция (Түрікменстан) · Ашхабад",
+      "dispute_adjudication": "Сайлау даулары Түрікменстан конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "125 · Central Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Конституциялық негіз",
+          "detail": "Түрікменстан — Үкіметтік / Министрлік (Ашхабад)"
+        },
+        {
+          "year": "Charter",
+          "title": "Негізгі құқықтық акт",
+          "detail": "Конституция (Түрікменстан)"
+        },
+        {
+          "year": "2023",
+          "title": "Өткізілетін сайлаулар",
+          "detail": "2023-03-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "18",
+          "body": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Өткізілетін сайлаулар",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP)) сайлауларын ұйымдастырады."
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Unicameral",
+          "body": "6 (5 Welayats & Ashgabat Capital City)"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Түрікменстан — Үкіметтік / Министрлік",
+          "body": "Ашхабад (2005-01-01)"
+        }
+      ]
+    },
+    "TR": {
+      "name": "Түркия",
+      "capital": "Анқара",
+      "emb_name": "Түркия — Тәуелсіз комиссия",
+      "emb_native": "Yüksek Seçim Kurulu",
+      "chamber_name": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye)",
+      "legal_citation": "Конституция (Республика Түркия) (1982), Бап 79",
+      "legal_summary": "Түркия — Тәуелсіз комиссия — орталығы Анқара қаласындағы Тәуелсіз комиссия. Құқықтық негіз: Конституция (Республика Түркия) (1982), Бап 79.",
+      "elections_conducted": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral, List Proportional Representation) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "Конституция (Республика Түркия) (1982), Бап 79 · Анқара",
+      "dispute_adjudication": "Сайлау даулары Түркия конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "600 · West Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · Конституциялық негіз",
+          "detail": "Түркия — Тәуелсіз комиссия (Анқара)"
+        },
+        {
+          "year": "Charter",
+          "title": "Негізгі құқықтық акт",
+          "detail": "Конституция (Республика Түркия) (1982), Бап 79"
+        },
+        {
+          "year": "2023",
+          "title": "Өткізілетін сайлаулар",
+          "detail": "2023-05-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2018-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "18",
+          "body": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Өткізілетін сайлаулар",
+          "title": "List Proportional Representation",
+          "body": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral, List Proportional Representation) сайлауларын ұйымдастырады."
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Unicameral",
+          "body": "81 Provinces"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Түркия — Тәуелсіз комиссия",
+          "body": "Анқара (2018-06-01)"
+        }
+      ]
+    },
+    "UZ": {
+      "name": "Өзбекстан",
+      "capital": "Таскент",
+      "emb_name": "Өзбекстан — Тәуелсіз комиссия",
+      "emb_native": "Oʻzbekiston Respublikasi Markaziy saylov komissiyasi",
+      "chamber_name": "Олий Мәжіліс",
+      "legal_citation": "Конституция (Өзбекстан) (2023 қайта қаралған)",
+      "legal_summary": "Өзбекстан — Тәуелсіз комиссия — орталығы Таскент қаласындағы Тәуелсіз комиссия. Құқықтық негіз: Конституция (Өзбекстан) (2023 қайта қаралған).",
+      "elections_conducted": "Олий Мәжіліс (Bicameral, Parallel / Mixed Dual-Ballot) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "Конституция (Өзбекстан) (2023 қайта қаралған) · Таскент",
+      "dispute_adjudication": "Сайлау даулары Өзбекстан конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "150 · Central Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · Конституциялық негіз",
+          "detail": "Өзбекстан — Тәуелсіз комиссия (Таскент)"
+        },
+        {
+          "year": "Charter",
+          "title": "Негізгі құқықтық акт",
+          "detail": "Конституция (Өзбекстан) (2023 қайта қаралған)"
+        },
+        {
+          "year": "2024",
+          "title": "Өткізілетін сайлаулар",
+          "detail": "2024-10-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2024-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "18",
+          "body": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Өткізілетін сайлаулар",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Олий Мәжіліс (Bicameral, Parallel / Mixed Dual-Ballot) сайлауларын ұйымдастырады."
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Bicameral",
+          "body": "14 (12 Regions, Karakalpakstan Autonomous Republic & Tashkent City)"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Өзбекстан — Тәуелсіз комиссия",
+          "body": "Таскент (2024-11-01)"
+        }
+      ]
+    },
+    "VN": {
+      "name": "Вьетнам",
+      "capital": "Ханой",
+      "emb_name": "Вьетнам — Үкіметтік / Министрлік",
+      "emb_native": "Hội đồng Bầu cử Quốc gia",
+      "chamber_name": "Quoc-Hoi (National Assembly)",
+      "legal_citation": "2013 Конституция (Вьетнам), Бап 117",
+      "legal_summary": "Вьетнам — Үкіметтік / Министрлік — орталығы Ханой қаласындағы Үкіметтік / Министрлік. Құқықтық негіз: 2013 Конституция (Вьетнам), Бап 117.",
+      "elections_conducted": "Quoc-Hoi (National Assembly) (Unicameral, Two-Round Majority) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "2013 Конституция (Вьетнам), Бап 117 · Ханой",
+      "dispute_adjudication": "Сайлау даулары Вьетнам конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1946",
+          "title": "Өткізілетін сайлаулар",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2013",
+          "title": "Өткізілетін сайлаулар",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2025",
+          "title": "Өткізілетін сайлаулар",
+          "detail": "2026-03-15"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "18",
+          "body": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Өткізілетін сайлаулар",
+          "title": "Two-Round Majority",
+          "body": "Quoc-Hoi (National Assembly) (Unicameral, Two-Round Majority) сайлауларын ұйымдастырады."
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Unicameral",
+          "body": "34 (28 Provinces & 6 Centrally Governed Cities)"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Вьетнам — Үкіметтік / Министрлік",
+          "body": "Ханой (2021-03-01)"
+        }
+      ]
+    },
+    "YE": {
+      "name": "Йемен",
+      "capital": "Сана",
+      "emb_name": "Йемен — Тәуелсіз комиссия",
+      "emb_native": "اللجنة العليا للانتخابات والاستفتاء",
+      "chamber_name": "Majlis Annowab (House of Representatives)",
+      "legal_citation": "Конституция (Йемен) (1991, өзгертілген 2001)",
+      "legal_summary": "Йемен — Тәуелсіз комиссия — орталығы Сана қаласындағы Тәуелсіз комиссия. Құқықтық негіз: Конституция (Йемен) (1991, өзгертілген 2001).",
+      "elections_conducted": "Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) сайлауларын ұйымдастырады.",
+      "voter_registry_model": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі.",
+      "leadership_and_tenure": "Конституция (Йемен) (1991, өзгертілген 2001) · Сана",
+      "dispute_adjudication": "Сайлау даулары Йемен конституциялық шеңберіндегі соттарда қаралады.",
+      "chamber_sub": "301 · West Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Конституциялық негіз",
+          "detail": "Йемен — Тәуелсіз комиссия (Сана)"
+        },
+        {
+          "year": "Charter",
+          "title": "Негізгі құқықтық акт",
+          "detail": "Конституция (Йемен) (1991, өзгертілген 2001)"
+        },
+        {
+          "year": "2003",
+          "title": "Өткізілетін сайлаулар",
+          "detail": "2003-04-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Тарихи белестер",
+          "detail": "IPU Parline / Wikidata (2019-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Сайлаушыларды тіркеу моделі",
+          "title": "18",
+          "body": "Ұлттық заңға сәйкес 18 жастан асқан азаматтардың ресми тізімі."
+        },
+        {
+          "kicker": "Өткізілетін сайлаулар",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) сайлауларын ұйымдастырады."
+        },
+        {
+          "kicker": "Әкімшілік бөлініс",
+          "title": "Bicameral",
+          "body": "22 (21 Governorates & Amanat Al Asimah / Sana'a Municipality)"
+        },
+        {
+          "kicker": "Ресми ұлттық орган",
+          "title": "Йемен — Тәуелсіз комиссия",
+          "body": "Сана (2019-03-01)"
+        }
+      ]
+    }
+  }
+}

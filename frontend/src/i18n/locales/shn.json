@@ -1,0 +1,2860 @@
+{
+  "locale": "shn",
+  "ui": {
+    "nav_atlas": "ၽႅၼ်ႇလိၼ်",
+    "nav_knowledge": "ႁဵၼ်းႁူႉ လႄႈ ၶေႃႈထၢမ်",
+    "nav_search": "ႁႃ",
+    "nav_countries": "မိူင်း",
+    "hero_kicker": "ELECTIQ // SOVEREIGN 48",
+    "hero_sub": "48 မိူင်းဢေးသျႃး။ ၽႅၼ်ႇလိၼ်ၵူၼ်းမိူင်းဢၼ်လဵဝ်။",
+    "hero_enter": "ၶဝ်ႈတူၺ်း",
+    "hero_vector": "ၽႅၼ်ႇလိၼ် 2D",
+    "globe_label": "လုမ်ႈၾႃႉ 3D",
+    "globe_pause": "ၵိုတ်း",
+    "globe_rotate": "ပၼ်ႇ",
+    "legend_all": "တင်းမူတ်း",
+    "scroll_explore": "လိူၼ်ႈလူင်း",
+    "replay_intro": "တူၺ်းၶိုၼ်း",
+    "view_civic": "လုမ်းတႅၼ်းၽွင်း →",
+    "native_toggle_label": "လိၵ်ႈတၢင်းၵၢၼ်",
+    "locale_toggle_label": "ၽႃႇသႃႇၵႂၢမ်း",
+    "act02_eyebrow": "တွၼ်ႈ 02 · ၾိင်ႈမိူင်း လႄႈ ၵေႃႇမသျိၼ်ႇလိူၵ်ႈတင်ႈ",
+    "act03_eyebrow": "တွၼ်ႈ 03 · ၼႃႈလိၼ် လႄႈ သၽႃး",
+    "act04_eyebrow": "တွၼ်ႈ 04 · သုၼ်ႇပၼ်သဵင်",
+    "act04_title": "တီႈသဵၼ်ႈမၢႆထိုင်တီႈၼင်ႈ",
+    "act04_title_consult": "တီႈသဵၼ်ႈမၢႆထိုင်တီႈၼင်ႈ",
+    "tab_charter": "01 · ပိုၼ်ႉထၢၼ်ပိူင်မိူင်း",
+    "tab_powers": "02 · ဢႃႇၼႃႇ လႄႈ သဵၼ်ႈမၢႆ",
+    "tab_timeline": "03 · ပိုၼ်း",
+    "field_legal_citation": "ၾိင်ႈမိူင်းပိူင်လူင်",
+    "field_elections_conducted": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+    "field_voter_registry": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+    "field_leadership": "ၽူႈၼမ်း လႄႈ ၵၢၼ်တင်ႈ",
+    "field_dispute": "ၵၢၼ်ၵႄႈလိတ်ႈ",
+    "field_admin_territory": "ၵၢၼ်ၽွင်းငမ်း",
+    "field_simple_majority": "ၼမ်လိူဝ် (50%+1)",
+    "field_two_thirds": "သွင်ပုၼ်ႈသၢမ်",
+    "field_full_chamber": "တင်းသၽႃး",
+    "source_reference": "ငဝ်ႈငႃႇ",
+    "official_portal_btn": "ဝႅပ်ႉသၢႆႉတၢင်းၵၢၼ်",
+    "world_heritage": "ၶူဝ်းပူၺ်ႈ",
+    "official_authority": "ၸုမ်းတၢင်းၵၢၼ်",
+    "archival_plates_title": "ၶႅပ်းႁၢင်ႈၵဝ်ႇ",
+    "archival_plates_sub": "ၶႅပ်းႁၢင်ႈၵဝ်ႇ",
+    "close_lightbox": "ပိၵ်ႉ",
+    "role_civic_seat": "ၸုမ်းတၢင်းၵၢၼ်",
+    "role_judicial_or_chamber": "သၽႃးတႂ်ႈ",
+    "role_cultural_monument": "ၶူဝ်းပူၺ်ႈ",
+    "lower_chamber": "သၽႃးတႂ်ႈ",
+    "upper_chamber": "သၽႃးၼိူဝ်",
+    "est": "တင်ႈမိူဝ်ႈ",
+    "age_label": "Age",
+    "open_btn": "Open",
+    "enter_btn": "Enter",
+    "non_electoral_badge": "ၵၢၼ်ၵိူဝ်းၵုမ် / ဝဵင်း",
+    "non_electoral_note": "ၵၢၼ်ၵိူဝ်းၵုမ် / ဝဵင်း",
+    "models": {
+      "Independent Commission": "ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+      "Governmental / Ministry": "လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ်",
+      "Mixed Supervisory": "ၵၢၼ်ၵူတ်ႇထတ်းလေႃး",
+      "Consultative / Municipal Framework": "ၵၢၼ်ၵိူဝ်းၵုမ် / ဝဵင်း"
+    },
+    "models_short": {
+      "Independent Commission": "ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+      "Governmental / Ministry": "လူင်ပွင်ၸိုင်ႈ",
+      "Mixed Supervisory": "ၵၢၼ်ၵူတ်ႇထတ်းလေႃး",
+      "Consultative / Municipal Framework": "ၵၢၼ်ၵိူဝ်းၵုမ်"
+    },
+    "across_5_subregions": "မိူင်း (48)",
+    "continue_atlas": "ၽႅၼ်ႇလိၼ် →",
+    "all_48_states": "တင်းမူတ်း 48 မိူင်း",
+    "footer_tagline": "ၽႅၼ်ႇလိၼ်",
+    "footer_about": "48 မိူင်းဢေးသျႃး။ ၽႅၼ်ႇလိၼ်ၵူၼ်းမိူင်းဢၼ်လဵဝ်။",
+    "footer_verify": "ၸုမ်းတၢင်းၵၢၼ်",
+    "footer_nav_atlas": "Atlas Entrance (48 Nations)",
+    "footer_nav_knowledge": "ႁဵၼ်းႁူႉ လႄႈ ၶေႃႈထၢမ် (48)",
+    "gallery_eyebrow": "Plate III · Civic Architecture & Heritage",
+    "gallery_title": "မိူင်း (48)",
+    "gallery_sub": "Swipe or scrub across every sovereign Asian state's verified parliament or heritage landmark.",
+    "gallery_cluster_cta": "Explore 48-Flag Cluster",
+    "map_eyebrow": "Explore the Map",
+    "map_title": "ၽႅၼ်ႇလိၼ် 2D (48)",
+    "map_sub": "Hover or tap any country (or small-state pin below) to see who runs elections and open its visual story.",
+    "map_small_states": "Small States:",
+    "dir_eyebrow": "Complete Collection",
+    "dir_title": "တင်းမူတ်း 48 မိူင်း",
+    "dir_all_models": "All Models",
+    "dir_search_ph": "Search country, EMB, capital...",
+    "dir_empty": "No sovereign Asian state matches your current filters.",
+    "dir_reset": "Reset filters",
+    "heritage_prefix": "ၶူဝ်းပူၺ်ႈ",
+    "ribbon_aria": "Dual continuous strips of all 48 Asian flags and cultural heritage monuments",
+    "search_ph": "ႁႃ (48)…",
+    "search_empty": "No country matches",
+    "search_quiz_cta": "48-Flag Cluster & Quiz",
+    "knowledge_kicker": "ႁဵၼ်းႁူႉ လႄႈ ၶေႃႈထၢမ် · 48",
+    "knowledge_title": "ႁဵၼ်းႁူႉ လႄႈ ၶေႃႈထၢမ်",
+    "knowledge_sub": "48 မိူင်းဢေးသျႃး။ ၽႅၼ်ႇလိၼ်ၵူၼ်းမိူင်းဢၼ်လဵဝ်။",
+    "tab_cluster": "48 Countries",
+    "tab_quiz": "Quick Quiz",
+    "tab_handbook": "Ask & Search",
+    "sr_South Asia": "မိူင်း I",
+    "sr_East Asia": "မိူင်း II",
+    "sr_Southeast Asia": "မိူင်း III",
+    "sr_Central Asia": "မိူင်း IV",
+    "sr_West Asia": "မိူင်း V",
+    "verified_label": "2026-12",
+    "sources_heading": "ငဝ်ႈငႃႇ"
+  },
+  "countries": {
+    "AE": {
+      "name": "မိူင်းႁူမ်ႈတုမ် ၸဝ်ႈၾႃႉ ဢႃႇရၢပ်ႈ",
+      "capital": "Abu Dhabi",
+      "emb_name": "မိူင်းႁူမ်ႈတုမ် ၸဝ်ႈၾႃႉ ဢႃႇရၢပ်ႈ — ၵၢၼ်ၵိူဝ်းၵုမ် / ဝဵင်း",
+      "emb_native": "اللجنة الوطنية للانتخابات",
+      "chamber_name": "Majlis Watani Itihadi (Federal National Council)",
+      "legal_citation": "ပိူင်မိူင်း (မိူင်းႁူမ်ႈတုမ် ၸဝ်ႈၾႃႉ ဢႃႇရၢပ်ႈ), ပုဒ်ႈ 68–92",
+      "legal_summary": "မိူင်းႁူမ်ႈတုမ် ၸဝ်ႈၾႃႉ ဢႃႇရၢပ်ႈ — ၵၢၼ်ၵိူဝ်းၵုမ် / ဝဵင်း ပဵၼ် ၵၢၼ်ၵိူဝ်းၵုမ် / ဝဵင်း ဢၼ်မီးတီႈ Abu Dhabi။ ပိုၼ်ႉထၢၼ်: ပိူင်မိူင်း (မိူင်းႁူမ်ႈတုမ် ၸဝ်ႈၾႃႉ ဢႃႇရၢပ်ႈ), ပုဒ်ႈ 68–92။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Majlis Watani Itihadi (Federal National Council) (Unicameral, Single Non-Transferable Vote (SNTV))။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 25 ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "ပိူင်မိူင်း (မိူင်းႁူမ်ႈတုမ် ၸဝ်ႈၾႃႉ ဢႃႇရၢပ်ႈ), ပုဒ်ႈ 68–92 · Abu Dhabi",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် မိူင်းႁူမ်ႈတုမ် ၸဝ်ႈၾႃႉ ဢႃႇရၢပ်ႈ။",
+      "chamber_sub": "ၵၢၼ်ၵိူဝ်းၵုမ် / ဝဵင်း",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · ပိုၼ်ႉထၢၼ်ပိူင်မိူင်း",
+          "detail": "မိူင်းႁူမ်ႈတုမ် ၸဝ်ႈၾႃႉ ဢႃႇရၢပ်ႈ — ၵၢၼ်ၵိူဝ်းၵုမ် / ဝဵင်း (Abu Dhabi)"
+        },
+        {
+          "year": "Charter",
+          "title": "ၾိင်ႈမိူင်းပိူင်လူင်",
+          "detail": "ပိူင်မိူင်း (မိူင်းႁူမ်ႈတုမ် ၸဝ်ႈၾႃႉ ဢႃႇရၢပ်ႈ), ပုဒ်ႈ 68–92"
+        },
+        {
+          "year": "2023",
+          "title": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "detail": "2023-10-07"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2019-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "ၵၢၼ်ၵိူဝ်းၵုမ် / ဝဵင်း",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 25 ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၽူႈၼမ်း လႄႈ ၵၢၼ်တင်ႈ",
+          "title": "ပိူင်မိူင်း (မိူင်းႁူမ်ႈတုမ် ၸဝ်ႈၾႃႉ ဢႃႇရၢပ်ႈ), ပုဒ်ႈ 68–92",
+          "body": "Abu Dhabi"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Unicameral",
+          "body": "7 Emirates"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "မိူင်းႁူမ်ႈတုမ် ၸဝ်ႈၾႃႉ ဢႃႇရၢပ်ႈ — ၵၢၼ်ၵိူဝ်းၵုမ် / ဝဵင်း",
+          "body": "Abu Dhabi (2019-11-01)"
+        }
+      ]
+    },
+    "AF": {
+      "name": "မိူင်းဢႃႇၾၵၢၼ်ႇၼီႇသတၢၼ်ႇ",
+      "capital": "Kabul",
+      "emb_name": "မိူင်းဢႃႇၾၵၢၼ်ႇၼီႇသတၢၼ်ႇ — ၵၢၼ်ၵိူဝ်းၵုမ် / ဝဵင်း",
+      "emb_native": "د افغانستان د ټاکنو خپلواک کمیسیون",
+      "chamber_name": "Wolesi Jirga (House of the People)",
+      "legal_citation": "2004 ပိူင်မိူင်း (ၵိုတ်းဝႆႉ (2021))",
+      "legal_summary": "မိူင်းဢႃႇၾၵၢၼ်ႇၼီႇသတၢၼ်ႇ — ၵၢၼ်ၵိူဝ်းၵုမ် / ဝဵင်း ပဵၼ် ၵၢၼ်ၵိူဝ်းၵုမ် / ဝဵင်း ဢၼ်မီးတီႈ Kabul။ ပိုၼ်ႉထၢၼ်: 2004 ပိူင်မိူင်း (ၵိုတ်းဝႆႉ (2021))။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Wolesi Jirga (House of the People) (Bicameral, Not applicable)။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု N/A ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "2004 ပိူင်မိူင်း (ၵိုတ်းဝႆႉ (2021)) · Kabul",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် မိူင်းဢႃႇၾၵၢၼ်ႇၼီႇသတၢၼ်ႇ။",
+      "chamber_sub": "ၵၢၼ်ၵိူဝ်းၵုမ် / ဝဵင်း",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · ပိုၼ်ႉထၢၼ်ပိူင်မိူင်း",
+          "detail": "မိူင်းဢႃႇၾၵၢၼ်ႇၼီႇသတၢၼ်ႇ — ၵၢၼ်ၵိူဝ်းၵုမ် / ဝဵင်း (Kabul)"
+        },
+        {
+          "year": "Charter",
+          "title": "ၾိင်ႈမိူင်းပိူင်လူင်",
+          "detail": "2004 ပိူင်မိူင်း (ၵိုတ်းဝႆႉ (2021))"
+        },
+        {
+          "year": "2018",
+          "title": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "detail": "2018-10-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "ၵၢၼ်ၵိူဝ်းၵုမ် / ဝဵင်း",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု N/A ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၽူႈၼမ်း လႄႈ ၵၢၼ်တင်ႈ",
+          "title": "2004 ပိူင်မိူင်း (ၵိုတ်းဝႆႉ (2021))",
+          "body": "Kabul"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Bicameral",
+          "body": "34 Provinces"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "မိူင်းဢႃႇၾၵၢၼ်ႇၼီႇသတၢၼ်ႇ — ၵၢၼ်ၵိူဝ်းၵုမ် / ဝဵင်း",
+          "body": "Kabul (2018-10-01)"
+        }
+      ]
+    },
+    "AM": {
+      "name": "မိူင်းဢႃႇမေးၼီးယႃး",
+      "capital": "Yerevan",
+      "emb_name": "မိူင်းဢႃႇမေးၼီးယႃး — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+      "emb_native": "Հայաստանի Հանրապետության կենտրոնական ընտրական հանձնաժողով",
+      "chamber_name": "Azgayin Zhoghov (National Assembly)",
+      "legal_citation": "ပိူင်မိူင်း (မိူင်းဢႃႇမေးၼီးယႃး) (2015), ပုဒ်ႈ 194",
+      "legal_summary": "မိူင်းဢႃႇမေးၼီးယႃး — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ပဵၼ် ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ဢၼ်မီးတီႈ Yerevan။ ပိုၼ်ႉထၢၼ်: ပိူင်မိူင်း (မိူင်းဢႃႇမေးၼီးယႃး) (2015), ပုဒ်ႈ 194။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Azgayin Zhoghov (National Assembly) (Unicameral, List Proportional Representation)။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "ပိူင်မိူင်း (မိူင်းဢႃႇမေးၼီးယႃး) (2015), ပုဒ်ႈ 194 · Yerevan",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် မိူင်းဢႃႇမေးၼီးယႃး။",
+      "chamber_sub": "105 · West Asia",
+      "timeline": [
+        {
+          "year": "1995",
+          "title": "01 · ပိုၼ်ႉထၢၼ်ပိူင်မိူင်း",
+          "detail": "မိူင်းဢႃႇမေးၼီးယႃး — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း (Yerevan)"
+        },
+        {
+          "year": "Charter",
+          "title": "ၾိင်ႈမိူင်းပိူင်လူင်",
+          "detail": "ပိူင်မိူင်း (မိူင်းဢႃႇမေးၼီးယႃး) (2015), ပုဒ်ႈ 194"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "18",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "title": "List Proportional Representation",
+          "body": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Azgayin Zhoghov (National Assembly) (Unicameral, List Proportional Representation)။"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Unicameral",
+          "body": "11 (10 Marzer & Yerevan Capital)"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "မိူင်းဢႃႇမေးၼီးယႃး — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+          "body": "Yerevan (2026-06-07)"
+        }
+      ]
+    },
+    "AZ": {
+      "name": "မိူင်းဢႃႇၸႃႇပၢႆႇၸၼ်ႇ",
+      "capital": "Baku",
+      "emb_name": "မိူင်းဢႃႇၸႃႇပၢႆႇၸၼ်ႇ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+      "emb_native": "Azərbaycan Respublikasının Mərkəzi Seçki Komissiyası",
+      "chamber_name": "Milli Majlis (National Assembly)",
+      "legal_citation": "ပိူင်မိူင်း (မိူင်းဢႃႇၸႃႇပၢႆႇၸၼ်ႇ)",
+      "legal_summary": "မိူင်းဢႃႇၸႃႇပၢႆႇၸၼ်ႇ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ပဵၼ် ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ဢၼ်မီးတီႈ Baku။ ပိုၼ်ႉထၢၼ်: ပိူင်မိူင်း (မိူင်းဢႃႇၸႃႇပၢႆႇၸၼ်ႇ)။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Milli Majlis (National Assembly) (Unicameral, First-Past-the-Post (FPTP))။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "ပိူင်မိူင်း (မိူင်းဢႃႇၸႃႇပၢႆႇၸၼ်ႇ) · Baku",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် မိူင်းဢႃႇၸႃႇပၢႆႇၸၼ်ႇ။",
+      "chamber_sub": "125 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · ပိုၼ်ႉထၢၼ်ပိူင်မိူင်း",
+          "detail": "မိူင်းဢႃႇၸႃႇပၢႆႇၸၼ်ႇ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း (Baku)"
+        },
+        {
+          "year": "Charter",
+          "title": "ၾိင်ႈမိူင်းပိူင်လူင်",
+          "detail": "ပိူင်မိူင်း (မိူင်းဢႃႇၸႃႇပၢႆႇၸၼ်ႇ)"
+        },
+        {
+          "year": "2024",
+          "title": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "detail": "2024-09-01"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "18",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Milli Majlis (National Assembly) (Unicameral, First-Past-the-Post (FPTP))။"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Unicameral",
+          "body": "66 Districts, 12 Cities & 1 Autonomous Republic (Nakhchivan)"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "မိူင်းဢႃႇၸႃႇပၢႆႇၸၼ်ႇ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+          "body": "Baku (2005-01-01)"
+        }
+      ]
+    },
+    "BD": {
+      "name": "ပၢင်းၵလႃးတဵသျ်ႉ",
+      "capital": "Dhaka",
+      "emb_name": "ပၢင်းၵလႃးတဵသျ်ႉ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+      "emb_native": "বাংলাদেশ নির্বাচন কমিশন",
+      "chamber_name": "Jatiya Sangsad (Parliament)",
+      "legal_citation": "ပိူင်မိူင်း (ပၢင်းၵလႃးတဵသျ်ႉ), ပုဒ်ႈ 118–126",
+      "legal_summary": "ပၢင်းၵလႃးတဵသျ်ႉ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ပဵၼ် ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ဢၼ်မီးတီႈ Dhaka။ ပိုၼ်ႉထၢၼ်: ပိူင်မိူင်း (ပၢင်းၵလႃးတဵသျ်ႉ), ပုဒ်ႈ 118–126။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP))။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "ပိူင်မိူင်း (ပၢင်းၵလႃးတဵသျ်ႉ), ပုဒ်ႈ 118–126 · Dhaka",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် ပၢင်းၵလႃးတဵသျ်ႉ။",
+      "chamber_sub": "350 · South Asia",
+      "timeline": [
+        {
+          "year": "1972",
+          "title": "01 · ပိုၼ်ႉထၢၼ်ပိူင်မိူင်း",
+          "detail": "ပၢင်းၵလႃးတဵသျ်ႉ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း (Dhaka)"
+        },
+        {
+          "year": "Charter",
+          "title": "ၾိင်ႈမိူင်းပိူင်လူင်",
+          "detail": "ပိူင်မိူင်း (ပၢင်းၵလႃးတဵသျ်ႉ), ပုဒ်ႈ 118–126"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "18",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP))။"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Unicameral",
+          "body": "8 Divisions (64 Districts)"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "ပၢင်းၵလႃးတဵသျ်ႉ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+          "body": "Dhaka (2026-02-12)"
+        }
+      ]
+    },
+    "BH": {
+      "name": "မိူင်းပႃႇရဵၼ်း",
+      "capital": "Manama",
+      "emb_name": "မိူင်းပႃႇရဵၼ်း — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ်",
+      "emb_native": "اللجنة العليا للإشراف على سلامة الانتخاب",
+      "chamber_name": "Majlis Al-Nuwab (Council of Representatives)",
+      "legal_citation": "2002 ပိူင်မိူင်း (မိူင်းပႃႇရဵၼ်း)",
+      "legal_summary": "မိူင်းပႃႇရဵၼ်း — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ် ပဵၼ် လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ် ဢၼ်မီးတီႈ Manama။ ပိုၼ်ႉထၢၼ်: 2002 ပိူင်မိူင်း (မိူင်းပႃႇရဵၼ်း)။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority)။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 20 ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "2002 ပိူင်မိူင်း (မိူင်းပႃႇရဵၼ်း) · Manama",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် မိူင်းပႃႇရဵၼ်း။",
+      "chamber_sub": "40 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · ပိုၼ်ႉထၢၼ်ပိူင်မိူင်း",
+          "detail": "မိူင်းပႃႇရဵၼ်း — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ် (Manama)"
+        },
+        {
+          "year": "Charter",
+          "title": "ၾိင်ႈမိူင်းပိူင်လူင်",
+          "detail": "2002 ပိူင်မိူင်း (မိူင်းပႃႇရဵၼ်း)"
+        },
+        {
+          "year": "2022",
+          "title": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2022-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "20",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 20 ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "title": "Two-Round Majority",
+          "body": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority)။"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Bicameral",
+          "body": "4 Governorates"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "မိူင်းပႃႇရဵၼ်း — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ်",
+          "body": "Manama (2022-11-01)"
+        }
+      ]
+    },
+    "BN": {
+      "name": "မိူင်းပရူႇၼၢႆး",
+      "capital": "Bandar Seri Begawan",
+      "emb_name": "မိူင်းပရူႇၼၢႆး — ၵၢၼ်ၵိူဝ်းၵုမ် / ဝဵင်း",
+      "emb_native": "Majlis Mesyuarat Negeri",
+      "chamber_name": "Majlis Mesyuarat Negara (Legislative Council)",
+      "legal_citation": "1959 ပိူင်မိူင်း (ၵိုတ်းဝႆႉ (1962))",
+      "legal_summary": "မိူင်းပရူႇၼၢႆး — ၵၢၼ်ၵိူဝ်းၵုမ် / ဝဵင်း ပဵၼ် ၵၢၼ်ၵိူဝ်းၵုမ် / ဝဵင်း ဢၼ်မီးတီႈ Bandar Seri Begawan။ ပိုၼ်ႉထၢၼ်: 1959 ပိူင်မိူင်း (ၵိုတ်းဝႆႉ (1962))။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Majlis Mesyuarat Negara (Legislative Council) (Unicameral, Consultative (Appointed Council))။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု N/A ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "1959 ပိူင်မိူင်း (ၵိုတ်းဝႆႉ (1962)) · Bandar Seri Begawan",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် မိူင်းပရူႇၼၢႆး။",
+      "chamber_sub": "ၵၢၼ်ၵိူဝ်းၵုမ် / ဝဵင်း",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "ၾိင်ႈမိူင်းပိူင်လူင်",
+          "detail": "1959 ပိူင်မိူင်း (ၵိုတ်းဝႆႉ (1962))"
+        },
+        {
+          "year": "2023",
+          "title": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "detail": "2023-01-20"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2023-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "ၵၢၼ်ၵိူဝ်းၵုမ် / ဝဵင်း",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု N/A ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၽူႈၼမ်း လႄႈ ၵၢၼ်တင်ႈ",
+          "title": "1959 ပိူင်မိူင်း (ၵိုတ်းဝႆႉ (1962))",
+          "body": "Bandar Seri Begawan"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Unicameral",
+          "body": "4 Districts (Daerah)"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "မိူင်းပရူႇၼၢႆး — ၵၢၼ်ၵိူဝ်းၵုမ် / ဝဵင်း",
+          "body": "Bandar Seri Begawan (2023-05-01)"
+        }
+      ]
+    },
+    "BT": {
+      "name": "မိူင်းၽူႇတၢၼ်ႇ",
+      "capital": "Thimphu",
+      "emb_name": "မိူင်းၽူႇတၢၼ်ႇ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+      "emb_native": "རྒྱལ་ཡོངས་འོས་བསྡུའི་ལྷན་ཚོགས།",
+      "chamber_name": "Tshogdu (National Assembly)",
+      "legal_citation": "ပိူင်မိူင်း (မိူင်းၸဝ်ႈၾႃႉ မိူင်းၽူႇတၢၼ်ႇ), ပုဒ်ႈ 24",
+      "legal_summary": "မိူင်းၽူႇတၢၼ်ႇ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ပဵၼ် ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ဢၼ်မီးတီႈ Thimphu။ ပိုၼ်ႉထၢၼ်: ပိူင်မိူင်း (မိူင်းၸဝ်ႈၾႃႉ မိူင်းၽူႇတၢၼ်ႇ), ပုဒ်ႈ 24။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP))။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "ပိူင်မိူင်း (မိူင်းၸဝ်ႈၾႃႉ မိူင်းၽူႇတၢၼ်ႇ), ပုဒ်ႈ 24 · Thimphu",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် မိူင်းၽူႇတၢၼ်ႇ။",
+      "chamber_sub": "47 · South Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · ပိုၼ်ႉထၢၼ်ပိူင်မိူင်း",
+          "detail": "မိူင်းၽူႇတၢၼ်ႇ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း (Thimphu)"
+        },
+        {
+          "year": "Charter",
+          "title": "ၾိင်ႈမိူင်းပိူင်လူင်",
+          "detail": "ပိူင်မိူင်း (မိူင်းၸဝ်ႈၾႃႉ မိူင်းၽူႇတၢၼ်ႇ), ပုဒ်ႈ 24"
+        },
+        {
+          "year": "2024",
+          "title": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "detail": "2024-01-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "18",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP))။"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Bicameral",
+          "body": "20 Dzongkhags (Districts)"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "မိူင်းၽူႇတၢၼ်ႇ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+          "body": "Thimphu (2018-10-01)"
+        }
+      ]
+    },
+    "CN": {
+      "name": "မိူင်းၶႄႇ",
+      "capital": "Beijing",
+      "emb_name": "မိူင်းၶႄႇ — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ်",
+      "emb_native": "全国人民代表大会常务委员会",
+      "chamber_name": "Quanguo Renmin Daibiao Dahui (National People's Congress)",
+      "legal_citation": "ပိူင်မိူင်း (မိူင်းၵူၼ်းမိူင်း မိူင်းၶႄႇ) (1982)",
+      "legal_summary": "မိူင်းၶႄႇ — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ် ပဵၼ် လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ် ဢၼ်မီးတီႈ Beijing။ ပိုၼ်ႉထၢၼ်: ပိူင်မိူင်း (မိူင်းၵူၼ်းမိူင်း မိူင်းၶႄႇ) (1982)။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Quanguo Renmin Daibiao Dahui (National People's Congress) (Unicameral, Indirect Tiered Congress)။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "ပိူင်မိူင်း (မိူင်းၵူၼ်းမိူင်း မိူင်းၶႄႇ) (1982) · Beijing",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် မိူင်းၶႄႇ။",
+      "chamber_sub": "2,977 · East Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · ပိုၼ်ႉထၢၼ်ပိူင်မိူင်း",
+          "detail": "မိူင်းၶႄႇ — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ် (Beijing)"
+        },
+        {
+          "year": "Charter",
+          "title": "ၾိင်ႈမိူင်းပိူင်လူင်",
+          "detail": "ပိူင်မိူင်း (မိူင်းၵူၼ်းမိူင်း မိူင်းၶႄႇ) (1982)"
+        },
+        {
+          "year": "2023",
+          "title": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "detail": "2023-03-05"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "18",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "title": "Indirect Tiered Congress",
+          "body": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Quanguo Renmin Daibiao Dahui (National People's Congress) (Unicameral, Indirect Tiered Congress)။"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Unicameral",
+          "body": "34 (23 Provinces, 5 Autonomous Regions, 4 Municipalities & 2 SARs)"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "မိူင်းၶႄႇ — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ်",
+          "body": "Beijing (2020-01-01)"
+        }
+      ]
+    },
+    "CY": {
+      "name": "မိူင်းသၢႆႉပရႅတ်ႈ",
+      "capital": "Nicosia",
+      "emb_name": "မိူင်းသၢႆႉပရႅတ်ႈ — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ်",
+      "emb_native": "Κεντρική Υπηρεσία Εκλογών",
+      "chamber_name": "Vouli Antiprosopon (House of Representatives)",
+      "legal_citation": "ပိူင်မိူင်း (မိူင်းသမတ မိူင်းသၢႆႉပရႅတ်ႈ) (1960), ပုဒ်ႈ 62",
+      "legal_summary": "မိူင်းသၢႆႉပရႅတ်ႈ — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ် ပဵၼ် လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ် ဢၼ်မီးတီႈ Nicosia။ ပိုၼ်ႉထၢၼ်: ပိူင်မိူင်း (မိူင်းသမတ မိူင်းသၢႆႉပရႅတ်ႈ) (1960), ပုဒ်ႈ 62။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation)။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "ပိူင်မိူင်း (မိူင်းသမတ မိူင်းသၢႆႉပရႅတ်ႈ) (1960), ပုဒ်ႈ 62 · Nicosia",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် မိူင်းသၢႆႉပရႅတ်ႈ။",
+      "chamber_sub": "56 · West Asia",
+      "timeline": [
+        {
+          "year": "1960",
+          "title": "01 · ပိုၼ်ႉထၢၼ်ပိူင်မိူင်း",
+          "detail": "မိူင်းသၢႆႉပရႅတ်ႈ — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ် (Nicosia)"
+        },
+        {
+          "year": "Charter",
+          "title": "ၾိင်ႈမိူင်းပိူင်လူင်",
+          "detail": "ပိူင်မိူင်း (မိူင်းသမတ မိူင်းသၢႆႉပရႅတ်ႈ) (1960), ပုဒ်ႈ 62"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "18",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "title": "List Proportional Representation",
+          "body": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation)။"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "မိူင်းသၢႆႉပရႅတ်ႈ — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ်",
+          "body": "Nicosia (2021-06-01)"
+        }
+      ]
+    },
+    "GE": {
+      "name": "မိူင်းၵျေႃႇၵျႃႇ",
+      "capital": "Tbilisi",
+      "emb_name": "မိူင်းၵျေႃႇၵျႃႇ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+      "emb_native": "საქართველოს ცენტრალური საარჩევნო კომისია",
+      "chamber_name": "Sakartvelos Parlamenti (Parliament)",
+      "legal_citation": "ပိူင်မိူင်း (မိူင်းၵျေႃႇၵျႃႇ)",
+      "legal_summary": "မိူင်းၵျေႃႇၵျႃႇ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ပဵၼ် ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ဢၼ်မီးတီႈ Tbilisi။ ပိုၼ်ႉထၢၼ်: ပိူင်မိူင်း (မိူင်းၵျေႃႇၵျႃႇ)။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Sakartvelos Parlamenti (Parliament) (Unicameral, List Proportional Representation)။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "ပိူင်မိူင်း (မိူင်းၵျေႃႇၵျႃႇ) · Tbilisi",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် မိူင်းၵျေႃႇၵျႃႇ။",
+      "chamber_sub": "150 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · ပိုၼ်ႉထၢၼ်ပိူင်မိူင်း",
+          "detail": "မိူင်းၵျေႃႇၵျႃႇ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း (Tbilisi)"
+        },
+        {
+          "year": "Charter",
+          "title": "ၾိင်ႈမိူင်းပိူင်လူင်",
+          "detail": "ပိူင်မိူင်း (မိူင်းၵျေႃႇၵျႃႇ)"
+        },
+        {
+          "year": "2024",
+          "title": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "detail": "2024-10-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "18",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "title": "List Proportional Representation",
+          "body": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Sakartvelos Parlamenti (Parliament) (Unicameral, List Proportional Representation)။"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Unicameral",
+          "body": "12 (9 Regions, 2 Autonomous Republics & Tbilisi Capital)"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "မိူင်းၵျေႃႇၵျႃႇ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+          "body": "Tbilisi (2005-01-01)"
+        }
+      ]
+    },
+    "ID": {
+      "name": "မိူင်းဢိၼ်ႇတူဝ်ႇၼီးသျႃး",
+      "capital": "ၵျႃႇၵႃႇတႃႇ",
+      "emb_name": "မိူင်းဢိၼ်ႇတူဝ်ႇၼီးသျႃး — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+      "emb_native": "Komisi Pemilihan Umum Republik Indonesia",
+      "chamber_name": "Dewan Perwakilan Rakyat (House of Representatives)",
+      "legal_citation": "1945 ပိူင်မိူင်း (ပုဒ်ႈ 22E)",
+      "legal_summary": "မိူင်းဢိၼ်ႇတူဝ်ႇၼီးသျႃး — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ပဵၼ် ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ဢၼ်မီးတီႈ ၵျႃႇၵႃႇတႃႇ။ ပိုၼ်ႉထၢၼ်: 1945 ပိူင်မိူင်း (ပုဒ်ႈ 22E)။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation)။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 17 ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "1945 ပိူင်မိူင်း (ပုဒ်ႈ 22E) · ၵျႃႇၵႃႇတႃႇ",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် မိူင်းဢိၼ်ႇတူဝ်ႇၼီးသျႃး။",
+      "chamber_sub": "580 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · ပိုၼ်ႉထၢၼ်ပိူင်မိူင်း",
+          "detail": "မိူင်းဢိၼ်ႇတူဝ်ႇၼီးသျႃး — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း (ၵျႃႇၵႃႇတႃႇ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ၾိင်ႈမိူင်းပိူင်လူင်",
+          "detail": "1945 ပိူင်မိူင်း (ပုဒ်ႈ 22E)"
+        },
+        {
+          "year": "2024",
+          "title": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "detail": "2024-02-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "17",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 17 ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "title": "List Proportional Representation",
+          "body": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation)။"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Unicameral",
+          "body": "38 Provinces (including Special Regions)"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "မိူင်းဢိၼ်ႇတူဝ်ႇၼီးသျႃး — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+          "body": "ၵျႃႇၵႃႇတႃႇ (2024-02-01)"
+        }
+      ]
+    },
+    "IL": {
+      "name": "မိူင်းဢိတ်ႇသရေး",
+      "capital": "Jerusalem",
+      "emb_name": "မိူင်းဢိတ်ႇသရေး — ၵၢၼ်ၵူတ်ႇထတ်းလေႃး",
+      "emb_native": "ועדת הבחירות המרכזית",
+      "chamber_name": "Knesset (Parliament)",
+      "legal_citation": "ၾိင်ႈမိူင်းပိုၼ်ႉထၢၼ်: ၼႅတ်ႇသႅတ်ႇ (1958)",
+      "legal_summary": "မိူင်းဢိတ်ႇသရေး — ၵၢၼ်ၵူတ်ႇထတ်းလေႃး ပဵၼ် ၵၢၼ်ၵူတ်ႇထတ်းလေႃး ဢၼ်မီးတီႈ Jerusalem။ ပိုၼ်ႉထၢၼ်: ၾိင်ႈမိူင်းပိုၼ်ႉထၢၼ်: ၼႅတ်ႇသႅတ်ႇ (1958)။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Knesset (Parliament) (Unicameral, List Proportional Representation)။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "ၾိင်ႈမိူင်းပိုၼ်ႉထၢၼ်: ၼႅတ်ႇသႅတ်ႇ (1958) · Jerusalem",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် မိူင်းဢိတ်ႇသရေး။",
+      "chamber_sub": "120 · West Asia",
+      "timeline": [
+        {
+          "year": "1949",
+          "title": "01 · ပိုၼ်ႉထၢၼ်ပိူင်မိူင်း",
+          "detail": "မိူင်းဢိတ်ႇသရေး — ၵၢၼ်ၵူတ်ႇထတ်းလေႃး (Jerusalem)"
+        },
+        {
+          "year": "Charter",
+          "title": "ၾိင်ႈမိူင်းပိူင်လူင်",
+          "detail": "ၾိင်ႈမိူင်းပိုၼ်ႉထၢၼ်: ၼႅတ်ႇသႅတ်ႇ (1958)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "18",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "title": "List Proportional Representation",
+          "body": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Knesset (Parliament) (Unicameral, List Proportional Representation)။"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "မိူင်းဢိတ်ႇသရေး — ၵၢၼ်ၵူတ်ႇထတ်းလေႃး",
+          "body": "Jerusalem (2005-01-01)"
+        }
+      ]
+    },
+    "IN": {
+      "name": "ဢိၼ်ႇတိယ",
+      "capital": "New Delhi",
+      "emb_name": "ဢိၼ်ႇတိယ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+      "emb_native": "भारत निर्वाचन आयोग",
+      "chamber_name": "Lok Sabha (House of the People)",
+      "legal_citation": "ပိူင်မိူင်း (ဢိၼ်ႇတိယ), ပုဒ်ႈ 324",
+      "legal_summary": "ဢိၼ်ႇတိယ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ပဵၼ် ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ဢၼ်မီးတီႈ New Delhi။ ပိုၼ်ႉထၢၼ်: ပိူင်မိူင်း (ဢိၼ်ႇတိယ), ပုဒ်ႈ 324။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Lok Sabha (House of the People) (Bicameral, First-Past-the-Post (FPTP))။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "ပိူင်မိူင်း (ဢိၼ်ႇတိယ), ပုဒ်ႈ 324 · New Delhi",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် ဢိၼ်ႇတိယ။",
+      "chamber_sub": "543 · South Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · ပိုၼ်ႉထၢၼ်ပိူင်မိူင်း",
+          "detail": "ပိူင်မိူင်း (ဢိၼ်ႇတိယ), ပုဒ်ႈ 324 · 1950"
+        },
+        {
+          "year": "1951",
+          "title": "ၾိင်ႈမိူင်းပိူင်လူင်",
+          "detail": "ဢိၼ်ႇတိယ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း · 1951"
+        },
+        {
+          "year": "2013",
+          "title": "EVM + VVPAT",
+          "detail": "EVM + VVPAT · 2013"
+        },
+        {
+          "year": "2023",
+          "title": "ၽူႈၼမ်း လႄႈ ၵၢၼ်တင်ႈ",
+          "detail": "ဢိၼ်ႇတိယ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း · 2023"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "18",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Lok Sabha (House of the People) (Bicameral, First-Past-the-Post (FPTP))။"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Bicameral",
+          "body": "36 (28 States & 8 Union Territories)"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "ဢိၼ်ႇတိယ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+          "body": "New Delhi (2022-08-01)"
+        }
+      ]
+    },
+    "IQ": {
+      "name": "မိူင်းဢီႇရၢၵ်ႈ",
+      "capital": "Baghdad",
+      "emb_name": "မိူင်းဢီႇရၢၵ်ႈ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+      "emb_native": "المفوضية العليا المستقلة للانتخابات",
+      "chamber_name": "Council of Representatives of Iraq",
+      "legal_citation": "2005 ပိူင်မိူင်း (မိူင်းဢီႇရၢၵ်ႈ), ပုဒ်ႈ 102",
+      "legal_summary": "မိူင်းဢီႇရၢၵ်ႈ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ပဵၼ် ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ဢၼ်မီးတီႈ Baghdad။ ပိုၼ်ႉထၢၼ်: 2005 ပိူင်မိူင်း (မိူင်းဢီႇရၢၵ်ႈ), ပုဒ်ႈ 102။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7))။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "2005 ပိူင်မိူင်း (မိူင်းဢီႇရၢၵ်ႈ), ပုဒ်ႈ 102 · Baghdad",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် မိူင်းဢီႇရၢၵ်ႈ။",
+      "chamber_sub": "329 · West Asia",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · ပိုၼ်ႉထၢၼ်ပိူင်မိူင်း",
+          "detail": "မိူင်းဢီႇရၢၵ်ႈ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း (Baghdad)"
+        },
+        {
+          "year": "Charter",
+          "title": "ၾိင်ႈမိူင်းပိူင်လူင်",
+          "detail": "2005 ပိူင်မိူင်း (မိူင်းဢီႇရၢၵ်ႈ), ပုဒ်ႈ 102"
+        },
+        {
+          "year": "2025",
+          "title": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "detail": "2025-11-11"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2022-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "18",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "title": "Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)",
+          "body": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7))။"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Unicameral",
+          "body": "19 Governorates (including 4 in Kurdistan Region)"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "မိူင်းဢီႇရၢၵ်ႈ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+          "body": "Baghdad (2022-01-01)"
+        }
+      ]
+    },
+    "IR": {
+      "name": "မိူင်းဢီႇရၢၼ်း",
+      "capital": "Tehran",
+      "emb_name": "မိူင်းဢီႇရၢၼ်း — ၵၢၼ်ၵူတ်ႇထတ်းလေႃး",
+      "emb_native": "شورای نگهبان و ستاد انتخابات کشور",
+      "chamber_name": "Majles Shoraye Eslami (Islamic Parliament of Iran)",
+      "legal_citation": "ပိူင်မိူင်း (မိူင်းဢိသ်ႇလၢမ်ႇ မိူင်းဢီႇရၢၼ်း), ပုဒ်ႈ 99",
+      "legal_summary": "မိူင်းဢီႇရၢၼ်း — ၵၢၼ်ၵူတ်ႇထတ်းလေႃး ပဵၼ် ၵၢၼ်ၵူတ်ႇထတ်းလေႃး ဢၼ်မီးတီႈ Tehran။ ပိုၼ်ႉထၢၼ်: ပိူင်မိူင်း (မိူင်းဢိသ်ႇလၢမ်ႇ မိူင်းဢီႇရၢၼ်း), ပုဒ်ႈ 99။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Majles Shoraye Eslami (Islamic Parliament of Iran) (Unicameral, Two-Round Majority)။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "ပိူင်မိူင်း (မိူင်းဢိသ်ႇလၢမ်ႇ မိူင်းဢီႇရၢၼ်း), ပုဒ်ႈ 99 · Tehran",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် မိူင်းဢီႇရၢၼ်း။",
+      "chamber_sub": "290 · South Asia",
+      "timeline": [
+        {
+          "year": "1979",
+          "title": "01 · ပိုၼ်ႉထၢၼ်ပိူင်မိူင်း",
+          "detail": "မိူင်းဢီႇရၢၼ်း — ၵၢၼ်ၵူတ်ႇထတ်းလေႃး (Tehran)"
+        },
+        {
+          "year": "Charter",
+          "title": "ၾိင်ႈမိူင်းပိူင်လူင်",
+          "detail": "ပိူင်မိူင်း (မိူင်းဢိသ်ႇလၢမ်ႇ မိူင်းဢီႇရၢၼ်း), ပုဒ်ႈ 99"
+        },
+        {
+          "year": "2024",
+          "title": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "detail": "2024-05-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2022-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "18",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "title": "Two-Round Majority",
+          "body": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Majles Shoraye Eslami (Islamic Parliament of Iran) (Unicameral, Two-Round Majority)။"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Unicameral",
+          "body": "31 Provinces"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "မိူင်းဢီႇရၢၼ်း — ၵၢၼ်ၵူတ်ႇထတ်းလေႃး",
+          "body": "Tehran (2022-05-01)"
+        }
+      ]
+    },
+    "JO": {
+      "name": "မိူင်းၵျေႃႇတၼ်ႇ",
+      "capital": "Amman",
+      "emb_name": "မိူင်းၵျေႃႇတၼ်ႇ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+      "emb_native": "الهيئة المستقلة للانتخاب",
+      "chamber_name": "Majlis Al-Nuwaab (House of Representatives)",
+      "legal_citation": "ပိူင်မိူင်း (မိူင်းၵျေႃႇတၼ်ႇ) (2011 မႄးထတ်း), ပုဒ်ႈ 67",
+      "legal_summary": "မိူင်းၵျေႃႇတၼ်ႇ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ပဵၼ် ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ဢၼ်မီးတီႈ Amman။ ပိုၼ်ႉထၢၼ်: ပိူင်မိူင်း (မိူင်းၵျေႃႇတၼ်ႇ) (2011 မႄးထတ်း), ပုဒ်ႈ 67။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot)။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "ပိူင်မိူင်း (မိူင်းၵျေႃႇတၼ်ႇ) (2011 မႄးထတ်း), ပုဒ်ႈ 67 · Amman",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် မိူင်းၵျေႃႇတၼ်ႇ။",
+      "chamber_sub": "138 · West Asia",
+      "timeline": [
+        {
+          "year": "2012",
+          "title": "01 · ပိုၼ်ႉထၢၼ်ပိူင်မိူင်း",
+          "detail": "မိူင်းၵျေႃႇတၼ်ႇ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း (Amman)"
+        },
+        {
+          "year": "Charter",
+          "title": "ၾိင်ႈမိူင်းပိူင်လူင်",
+          "detail": "ပိူင်မိူင်း (မိူင်းၵျေႃႇတၼ်ႇ) (2011 မႄးထတ်း), ပုဒ်ႈ 67"
+        },
+        {
+          "year": "2024",
+          "title": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "detail": "2024-09-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2024-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "18",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot)။"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Bicameral",
+          "body": "12 Governorates"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "မိူင်းၵျေႃႇတၼ်ႇ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+          "body": "Amman (2024-10-01)"
+        }
+      ]
+    },
+    "JP": {
+      "name": "မိူင်းၵျႃႇပၢၼ်ႇ",
+      "capital": "Tokyo",
+      "emb_name": "မိူင်းၵျႃႇပၢၼ်ႇ — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ်",
+      "emb_native": "中央選挙管理会",
+      "chamber_name": "Shugiin (House of Representatives)",
+      "legal_citation": "ပိူင်မိူင်း (မိူင်းၵျႃႇပၢၼ်ႇ) (1947), ပုဒ်ႈ 43–47",
+      "legal_summary": "မိူင်းၵျႃႇပၢၼ်ႇ — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ် ပဵၼ် လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ် ဢၼ်မီးတီႈ Tokyo။ ပိုၼ်ႉထၢၼ်: ပိူင်မိူင်း (မိူင်းၵျႃႇပၢၼ်ႇ) (1947), ပုဒ်ႈ 43–47။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Shugiin (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot)။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "ပိူင်မိူင်း (မိူင်းၵျႃႇပၢၼ်ႇ) (1947), ပုဒ်ႈ 43–47 · Tokyo",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် မိူင်းၵျႃႇပၢၼ်ႇ။",
+      "chamber_sub": "465 · East Asia",
+      "timeline": [
+        {
+          "year": "1952",
+          "title": "01 · ပိုၼ်ႉထၢၼ်ပိူင်မိူင်း",
+          "detail": "မိူင်းၵျႃႇပၢၼ်ႇ — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ် (Tokyo)"
+        },
+        {
+          "year": "Charter",
+          "title": "ၾိင်ႈမိူင်းပိူင်လူင်",
+          "detail": "ပိူင်မိူင်း (မိူင်းၵျႃႇပၢၼ်ႇ) (1947), ပုဒ်ႈ 43–47"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "18",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Shugiin (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot)။"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Bicameral",
+          "body": "47 Prefectures"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "မိူင်းၵျႃႇပၢၼ်ႇ — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ်",
+          "body": "Tokyo (2022-07-01)"
+        }
+      ]
+    },
+    "KG": {
+      "name": "မိူင်းၵႃႇၵိတ်ႇသတၼ်ႇ",
+      "capital": "Bishkek",
+      "emb_name": "မိူင်းၵႃႇၵိတ်ႇသတၼ်ႇ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+      "emb_native": "Кыргыз Республикасынын Борбордук шайлоо комиссиясы",
+      "chamber_name": "Jogorku Kenesh (Supreme Council)",
+      "legal_citation": "ပိူင်မိူင်း (မိူင်းၵႃႇၵိတ်ႇသတၼ်ႇ) (2021), ပုဒ်ႈ 2 & 107",
+      "legal_summary": "မိူင်းၵႃႇၵိတ်ႇသတၼ်ႇ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ပဵၼ် ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ဢၼ်မီးတီႈ Bishkek။ ပိုၼ်ႉထၢၼ်: ပိူင်မိူင်း (မိူင်းၵႃႇၵိတ်ႇသတၼ်ႇ) (2021), ပုဒ်ႈ 2 & 107။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Jogorku Kenesh (Supreme Council) (Unicameral, Single Non-Transferable Vote (SNTV))။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "ပိူင်မိူင်း (မိူင်းၵႃႇၵိတ်ႇသတၼ်ႇ) (2021), ပုဒ်ႈ 2 & 107 · Bishkek",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် မိူင်းၵႃႇၵိတ်ႇသတၼ်ႇ။",
+      "chamber_sub": "90 · Central Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · ပိုၼ်ႉထၢၼ်ပိူင်မိူင်း",
+          "detail": "မိူင်းၵႃႇၵိတ်ႇသတၼ်ႇ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း (Bishkek)"
+        },
+        {
+          "year": "Charter",
+          "title": "ၾိင်ႈမိူင်းပိူင်လူင်",
+          "detail": "ပိူင်မိူင်း (မိူင်းၵႃႇၵိတ်ႇသတၼ်ႇ) (2021), ပုဒ်ႈ 2 & 107"
+        },
+        {
+          "year": "2025",
+          "title": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "detail": "2025-11-30"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2021-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "18",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Jogorku Kenesh (Supreme Council) (Unicameral, Single Non-Transferable Vote (SNTV))။"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Unicameral",
+          "body": "9 (7 Regions & 2 Cities: Bishkek, Osh)"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "မိူင်းၵႃႇၵိတ်ႇသတၼ်ႇ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+          "body": "Bishkek (2021-11-01)"
+        }
+      ]
+    },
+    "KH": {
+      "name": "မိူင်းၵမ်ႇပေႃးတီးယႃး",
+      "capital": "Phnom Penh",
+      "emb_name": "မိူင်းၵမ်ႇပေႃးတီးယႃး — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+      "emb_native": "គណៈកម្មាធិការជាតិរៀបចំការបោះឆ្នោត",
+      "chamber_name": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly)",
+      "legal_citation": "ပိူင်မိူင်း (မိူင်းၵမ်ႇပေႃးတီးယႃး) (ပုဒ်ႈ 150 မႂ်ႇ)",
+      "legal_summary": "မိူင်းၵမ်ႇပေႃးတီးယႃး — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ပဵၼ် ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ဢၼ်မီးတီႈ Phnom Penh။ ပိုၼ်ႉထၢၼ်: ပိူင်မိူင်း (မိူင်းၵမ်ႇပေႃးတီးယႃး) (ပုဒ်ႈ 150 မႂ်ႇ)။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation)။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "ပိူင်မိူင်း (မိူင်းၵမ်ႇပေႃးတီးယႃး) (ပုဒ်ႈ 150 မႂ်ႇ) · Phnom Penh",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် မိူင်းၵမ်ႇပေႃးတီးယႃး။",
+      "chamber_sub": "125 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1997",
+          "title": "01 · ပိုၼ်ႉထၢၼ်ပိူင်မိူင်း",
+          "detail": "မိူင်းၵမ်ႇပေႃးတီးယႃး — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း (Phnom Penh)"
+        },
+        {
+          "year": "Charter",
+          "title": "ၾိင်ႈမိူင်းပိူင်လူင်",
+          "detail": "ပိူင်မိူင်း (မိူင်းၵမ်ႇပေႃးတီးယႃး) (ပုဒ်ႈ 150 မႂ်ႇ)"
+        },
+        {
+          "year": "2023",
+          "title": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "detail": "2023-07-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2019-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "18",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "title": "List Proportional Representation",
+          "body": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation)။"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Bicameral",
+          "body": "25 (24 Provinces & Phnom Penh Municipality)"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "မိူင်းၵမ်ႇပေႃးတီးယႃး — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+          "body": "Phnom Penh (2019-12-01)"
+        }
+      ]
+    },
+    "KP": {
+      "name": "မိူင်းၵၢဝ်းလီႁွင်ႇ",
+      "capital": "Pyongyang",
+      "emb_name": "မိူင်းၵၢဝ်းလီႁွင်ႇ — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ်",
+      "emb_native": "조선민주주의인민공화국 중앙선거지도위원회",
+      "chamber_name": "Choe Go In Min Hoe Ui (Supreme People's Assembly)",
+      "legal_citation": "ပိူင်မိူင်းသူဝ်ႇသျႄႇလိတ်ႉ (မိူင်းၵၢဝ်းလီႁွင်ႇ)",
+      "legal_summary": "မိူင်းၵၢဝ်းလီႁွင်ႇ — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ် ပဵၼ် လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ် ဢၼ်မီးတီႈ Pyongyang။ ပိုၼ်ႉထၢၼ်: ပိူင်မိူင်းသူဝ်ႇသျႄႇလိတ်ႉ (မိူင်းၵၢဝ်းလီႁွင်ႇ)။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided))။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 17 ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "ပိူင်မိူင်းသူဝ်ႇသျႄႇလိတ်ႉ (မိူင်းၵၢဝ်းလီႁွင်ႇ) · Pyongyang",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် မိူင်းၵၢဝ်းလီႁွင်ႇ။",
+      "chamber_sub": "687 · East Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "ၾိင်ႈမိူင်းပိူင်လူင်",
+          "detail": "ပိူင်မိူင်းသူဝ်ႇသျႄႇလိတ်ႉ (မိူင်းၵၢဝ်းလီႁွင်ႇ)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "17",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 17 ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "title": "Single-Candidate Constituency (State-Guided)",
+          "body": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided))။"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Unicameral",
+          "body": "9 Provinces & 4 Special Cities"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "မိူင်းၵၢဝ်းလီႁွင်ႇ — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ်",
+          "body": "Pyongyang (2005-01-01)"
+        }
+      ]
+    },
+    "KR": {
+      "name": "မိူင်းၵၢဝ်းလီၸၢၼ်း",
+      "capital": "Seoul",
+      "emb_name": "မိူင်းၵၢဝ်းလီၸၢၼ်း — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+      "emb_native": "중앙선거관리위원회",
+      "chamber_name": "Kuk Hoe (National Assembly)",
+      "legal_citation": "ပိူင်မိူင်း မိူင်းသမတ Korea, ပုဒ်ႈ 114–116",
+      "legal_summary": "မိူင်းၵၢဝ်းလီၸၢၼ်း — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ပဵၼ် ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ဢၼ်မီးတီႈ Seoul။ ပိုၼ်ႉထၢၼ်: ပိူင်မိူင်း မိူင်းသမတ Korea, ပုဒ်ႈ 114–116။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Kuk Hoe (National Assembly) (Unicameral, Semi-Mixed-Member Proportional)။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "ပိူင်မိူင်း မိူင်းသမတ Korea, ပုဒ်ႈ 114–116 · Seoul",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် မိူင်းၵၢဝ်းလီၸၢၼ်း။",
+      "chamber_sub": "300 · East Asia",
+      "timeline": [
+        {
+          "year": "1963",
+          "title": "01 · ပိုၼ်ႉထၢၼ်ပိူင်မိူင်း",
+          "detail": "မိူင်းၵၢဝ်းလီၸၢၼ်း — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း (Seoul)"
+        },
+        {
+          "year": "Charter",
+          "title": "ၾိင်ႈမိူင်းပိူင်လူင်",
+          "detail": "ပိူင်မိူင်း မိူင်းသမတ Korea, ပုဒ်ႈ 114–116"
+        },
+        {
+          "year": "2024",
+          "title": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "detail": "2024-04-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "18",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "title": "Semi-Mixed-Member Proportional",
+          "body": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Kuk Hoe (National Assembly) (Unicameral, Semi-Mixed-Member Proportional)။"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Unicameral",
+          "body": "17 (9 Provinces, 6 Metropolitan Cities, 1 Special City & 1 Self-Governing City)"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "မိူင်းၵၢဝ်းလီၸၢၼ်း — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+          "body": "Seoul (2005-01-01)"
+        }
+      ]
+    },
+    "KW": {
+      "name": "မိူင်းၶူႇဝဵတ်ႈ",
+      "capital": "Kuwait City",
+      "emb_name": "မိူင်းၶူႇဝဵတ်ႈ — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ်",
+      "emb_native": "إدارة شؤون الانتخابات",
+      "chamber_name": "Majles Al-Ommah (National Assembly)",
+      "legal_citation": "1962 ပိူင်မိူင်း (မိူင်းၶူႇဝဵတ်ႈ) (ၵိုတ်းဝႆႉ (2024))",
+      "legal_summary": "မိူင်းၶူႇဝဵတ်ႈ — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ် ပဵၼ် လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ် ဢၼ်မီးတီႈ Kuwait City။ ပိုၼ်ႉထၢၼ်: 1962 ပိူင်မိူင်း (မိူင်းၶူႇဝဵတ်ႈ) (ၵိုတ်းဝႆႉ (2024))။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV))။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 21 ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "1962 ပိူင်မိူင်း (မိူင်းၶူႇဝဵတ်ႈ) (ၵိုတ်းဝႆႉ (2024)) · Kuwait City",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် မိူင်းၶူႇဝဵတ်ႈ။",
+      "chamber_sub": "65 · West Asia",
+      "timeline": [
+        {
+          "year": "1962",
+          "title": "01 · ပိုၼ်ႉထၢၼ်ပိူင်မိူင်း",
+          "detail": "မိူင်းၶူႇဝဵတ်ႈ — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ် (Kuwait City)"
+        },
+        {
+          "year": "Charter",
+          "title": "ၾိင်ႈမိူင်းပိူင်လူင်",
+          "detail": "1962 ပိူင်မိူင်း (မိူင်းၶူႇဝဵတ်ႈ) (ၵိုတ်းဝႆႉ (2024))"
+        },
+        {
+          "year": "2024",
+          "title": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "detail": "2024-04-04"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "21",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 21 ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV))။"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Unicameral",
+          "body": "6 Governorates"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "မိူင်းၶူႇဝဵတ်ႈ — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ်",
+          "body": "Kuwait City (2024-02-01)"
+        }
+      ]
+    },
+    "KZ": {
+      "name": "မိူင်းၵႃႇၸၢၵ်ႇသတၼ်ႇ",
+      "capital": "Astana",
+      "emb_name": "မိူင်းၵႃႇၸၢၵ်ႇသတၼ်ႇ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+      "emb_native": "Қазақстан Республикасы Орталық сайлау комиссиясы",
+      "chamber_name": "Kurultai",
+      "legal_citation": "2026 မႄးထတ်း ပိူင်မိူင်း (မိူင်းၵႃႇၸၢၵ်ႇသတၼ်ႇ)",
+      "legal_summary": "မိူင်းၵႃႇၸၢၵ်ႇသတၼ်ႇ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ပဵၼ် ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ဢၼ်မီးတီႈ Astana။ ပိုၼ်ႉထၢၼ်: 2026 မႄးထတ်း ပိူင်မိူင်း (မိူင်းၵႃႇၸၢၵ်ႇသတၼ်ႇ)။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Kurultai (Unicameral, List Proportional Representation)။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "2026 မႄးထတ်း ပိူင်မိူင်း (မိူင်းၵႃႇၸၢၵ်ႇသတၼ်ႇ) · Astana",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် မိူင်းၵႃႇၸၢၵ်ႇသတၼ်ႇ။",
+      "chamber_sub": "145 · Central Asia",
+      "timeline": [
+        {
+          "year": "1993",
+          "title": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "1995",
+          "title": "01 · ပိုၼ်ႉထၢၼ်ပိူင်မိူင်း",
+          "detail": "မိူင်းၵႃႇၸၢၵ်ႇသတၼ်ႇ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း (Astana)"
+        },
+        {
+          "year": "2023",
+          "title": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2026-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "18",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "title": "List Proportional Representation",
+          "body": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Kurultai (Unicameral, List Proportional Representation)။"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Unicameral",
+          "body": "20 (17 Regions & 3 Cities: Astana, Almaty, Shymkent)"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "မိူင်းၵႃႇၸၢၵ်ႇသတၼ်ႇ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+          "body": "Astana (2026-07-01)"
+        }
+      ]
+    },
+    "LA": {
+      "name": "မိူင်းလၢဝ်း",
+      "capital": "Vientiane",
+      "emb_name": "မိူင်းလၢဝ်း — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ်",
+      "emb_native": "ຄະນະກຳມະການເລືອກຕັ້ງລະດັບຊາດ",
+      "chamber_name": "Sapha Heng Xat (National Assembly)",
+      "legal_citation": "ပိူင်မိူင်း (မိူင်းလၢဝ်း)",
+      "legal_summary": "မိူင်းလၢဝ်း — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ် ပဵၼ် လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ် ဢၼ်မီးတီႈ Vientiane။ ပိုၼ်ႉထၢၼ်: ပိူင်မိူင်း (မိူင်းလၢဝ်း)။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP))။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "ပိူင်မိူင်း (မိူင်းလၢဝ်း) · Vientiane",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် မိူင်းလၢဝ်း။",
+      "chamber_sub": "175 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "ၾိင်ႈမိူင်းပိူင်လူင်",
+          "detail": "ပိူင်မိူင်း (မိူင်းလၢဝ်း)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "18",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP))။"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Unicameral",
+          "body": "18 (17 Provinces & Vientiane Prefecture)"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "မိူင်းလၢဝ်း — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ်",
+          "body": "Vientiane (2026-02-22)"
+        }
+      ]
+    },
+    "LB": {
+      "name": "မိူင်းလႄႇပႃႇၼွၼ်ႇ",
+      "capital": "ဝဵင်းပေႇရုတ်ႉ",
+      "emb_name": "မိူင်းလႄႇပႃႇၼွၼ်ႇ — ၵၢၼ်ၵူတ်ႇထတ်းလေႃး",
+      "emb_native": "هيئة الإشراف على الانتخابات",
+      "chamber_name": "Majlis Al-Nuwwab (National Assembly)",
+      "legal_citation": "ပိူင်မိူင်း (မိူင်းလႄႇပႃႇၼွၼ်ႇ)",
+      "legal_summary": "မိူင်းလႄႇပႃႇၼွၼ်ႇ — ၵၢၼ်ၵူတ်ႇထတ်းလေႃး ပဵၼ် ၵၢၼ်ၵူတ်ႇထတ်းလေႃး ဢၼ်မီးတီႈ ဝဵင်းပေႇရုတ်ႉ။ ပိုၼ်ႉထၢၼ်: ပိူင်မိူင်း (မိူင်းလႄႇပႃႇၼွၼ်ႇ)။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation)။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 21 ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "ပိူင်မိူင်း (မိူင်းလႄႇပႃႇၼွၼ်ႇ) · ဝဵင်းပေႇရုတ်ႉ",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် မိူင်းလႄႇပႃႇၼွၼ်ႇ။",
+      "chamber_sub": "128 · West Asia",
+      "timeline": [
+        {
+          "year": "2017",
+          "title": "01 · ပိုၼ်ႉထၢၼ်ပိူင်မိူင်း",
+          "detail": "မိူင်းလႄႇပႃႇၼွၼ်ႇ — ၵၢၼ်ၵူတ်ႇထတ်းလေႃး (ဝဵင်းပေႇရုတ်ႉ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ၾိင်ႈမိူင်းပိူင်လူင်",
+          "detail": "ပိူင်မိူင်း (မိူင်းလႄႇပႃႇၼွၼ်ႇ)"
+        },
+        {
+          "year": "2022",
+          "title": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "detail": "2022-05-15"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "21",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 21 ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "title": "List Proportional Representation",
+          "body": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation)။"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Unicameral",
+          "body": "9 Governorates"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "မိူင်းလႄႇပႃႇၼွၼ်ႇ — ၵၢၼ်ၵူတ်ႇထတ်းလေႃး",
+          "body": "ဝဵင်းပေႇရုတ်ႉ (2020-01-01)"
+        }
+      ]
+    },
+    "LK": {
+      "name": "မိူင်းသီႇရိလင်းၵႃ",
+      "capital": "Sri Jayawardenepura Kotte",
+      "emb_name": "မိူင်းသီႇရိလင်းၵႃ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+      "emb_native": "මැතිවරණ කොමිෂන් සභාව",
+      "chamber_name": "Parliament",
+      "legal_citation": "ပိူင်မိူင်း (မိူင်းသီႇရိလင်းၵႃ), တွၼ်ႈ XIV A (19th & 21st မႄးထတ်း)",
+      "legal_summary": "မိူင်းသီႇရိလင်းၵႃ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ပဵၼ် ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ဢၼ်မီးတီႈ Sri Jayawardenepura Kotte။ ပိုၼ်ႉထၢၼ်: ပိူင်မိူင်း (မိူင်းသီႇရိလင်းၵႃ), တွၼ်ႈ XIV A (19th & 21st မႄးထတ်း)။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Parliament (Unicameral, List Proportional Representation)။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "ပိူင်မိူင်း (မိူင်းသီႇရိလင်းၵႃ), တွၼ်ႈ XIV A (19th & 21st မႄးထတ်း) · Sri Jayawardenepura Kotte",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် မိူင်းသီႇရိလင်းၵႃ။",
+      "chamber_sub": "225 · South Asia",
+      "timeline": [
+        {
+          "year": "2015",
+          "title": "01 · ပိုၼ်ႉထၢၼ်ပိူင်မိူင်း",
+          "detail": "မိူင်းသီႇရိလင်းၵႃ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း (Sri Jayawardenepura Kotte)"
+        },
+        {
+          "year": "Charter",
+          "title": "ၾိင်ႈမိူင်းပိူင်လူင်",
+          "detail": "ပိူင်မိူင်း (မိူင်းသီႇရိလင်းၵႃ), တွၼ်ႈ XIV A (19th & 21st မႄးထတ်း)"
+        },
+        {
+          "year": "2024",
+          "title": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "detail": "2024-11-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "18",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "title": "List Proportional Representation",
+          "body": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Parliament (Unicameral, List Proportional Representation)။"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Unicameral",
+          "body": "9 Provinces (25 Districts)"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "မိူင်းသီႇရိလင်းၵႃ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+          "body": "Sri Jayawardenepura Kotte (2005-01-01)"
+        }
+      ]
+    },
+    "MM": {
+      "name": "မိူင်းမၢၼ်ႈ",
+      "capital": "ဝဵင်းၼေႇပျီႇတေႃႇ",
+      "emb_name": "မိူင်းမၢၼ်ႈ — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ်",
+      "emb_native": "ပြည်ထောင်စု ရွေးကောက်ပွဲ ကော်မရှင်",
+      "chamber_name": "လုမ်းတႅၼ်းၽွင်းမိူင်းႁူမ်ႈတုမ်",
+      "legal_citation": "2008 ပိူင်မိူင်း (ပုဒ်ႈ 398–403)",
+      "legal_summary": "မိူင်းမၢၼ်ႈ — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ် ပဵၼ် လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ် ဢၼ်မီးတီႈ ဝဵင်းၼေႇပျီႇတေႃႇ။ ပိုၼ်ႉထၢၼ်: 2008 ပိူင်မိူင်း (ပုဒ်ႈ 398–403)။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် လုမ်းတႅၼ်းၽွင်းမိူင်းႁူမ်ႈတုမ် (Bicameral, First-Past-the-Post (FPTP))။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "2008 ပိူင်မိူင်း (ပုဒ်ႈ 398–403) · ဝဵင်းၼေႇပျီႇတေႃႇ",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် မိူင်းမၢၼ်ႈ။",
+      "chamber_sub": "440 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2010",
+          "title": "01 · ပိုၼ်ႉထၢၼ်ပိူင်မိူင်း",
+          "detail": "မိူင်းမၢၼ်ႈ — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ် (ဝဵင်းၼေႇပျီႇတေႃႇ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ၾိင်ႈမိူင်းပိူင်လူင်",
+          "detail": "2008 ပိူင်မိူင်း (ပုဒ်ႈ 398–403)"
+        },
+        {
+          "year": "2020",
+          "title": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "detail": "2020-11-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2022-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "18",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် လုမ်းတႅၼ်းၽွင်းမိူင်းႁူမ်ႈတုမ် (Bicameral, First-Past-the-Post (FPTP))။"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Bicameral",
+          "body": "15 (7 Regions, 7 States & Naypyidaw Union Territory)"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "မိူင်းမၢၼ်ႈ — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ်",
+          "body": "ဝဵင်းၼေႇပျီႇတေႃႇ (2022-03-01)"
+        }
+      ]
+    },
+    "MN": {
+      "name": "မိူင်းမူင်ႇၵူဝ်းလီးယႃး",
+      "capital": "Ulaanbaatar",
+      "emb_name": "မိူင်းမူင်ႇၵူဝ်းလီးယႃး — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+      "emb_native": "Монгол Улсын Сонгуулийн Ерөнхий Хороо",
+      "chamber_name": "Ulsiin Ih Hural (State Great Hural)",
+      "legal_citation": "ပိူင်မိူင်း (မိူင်းမူင်ႇၵူဝ်းလီးယႃး) (1992)",
+      "legal_summary": "မိူင်းမူင်ႇၵူဝ်းလီးယႃး — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ပဵၼ် ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ဢၼ်မီးတီႈ Ulaanbaatar။ ပိုၼ်ႉထၢၼ်: ပိူင်မိူင်း (မိူင်းမူင်ႇၵူဝ်းလီးယႃး) (1992)။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot)။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "ပိူင်မိူင်း (မိူင်းမူင်ႇၵူဝ်းလီးယႃး) (1992) · Ulaanbaatar",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် မိူင်းမူင်ႇၵူဝ်းလီးယႃး။",
+      "chamber_sub": "126 · East Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · ပိုၼ်ႉထၢၼ်ပိူင်မိူင်း",
+          "detail": "မိူင်းမူင်ႇၵူဝ်းလီးယႃး — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း (Ulaanbaatar)"
+        },
+        {
+          "year": "Charter",
+          "title": "ၾိင်ႈမိူင်းပိူင်လူင်",
+          "detail": "ပိူင်မိူင်း (မိူင်းမူင်ႇၵူဝ်းလီးယႃး) (1992)"
+        },
+        {
+          "year": "2024",
+          "title": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "detail": "2024-06-28"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2024-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "18",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot)။"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Unicameral",
+          "body": "22 (21 Aimags & Ulaanbaatar Capital City)"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "မိူင်းမူင်ႇၵူဝ်းလီးယႃး — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+          "body": "Ulaanbaatar (2024-06-01)"
+        }
+      ]
+    },
+    "MV": {
+      "name": "မိူင်းမေႃႇတိပ်ႈ",
+      "capital": "Malé",
+      "emb_name": "မိူင်းမေႃႇတိပ်ႈ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+      "emb_native": "އިލެކްޝަންސް ކޮމިޝަން",
+      "chamber_name": "Majlis (People's Majlis)",
+      "legal_citation": "ပိူင်မိူင်း (မိူင်းသမတ မိူင်းမေႃႇတိပ်ႈ) (2008), ပုဒ်ႈ 167–178",
+      "legal_summary": "မိူင်းမေႃႇတိပ်ႈ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ပဵၼ် ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ဢၼ်မီးတီႈ Malé။ ပိုၼ်ႉထၢၼ်: ပိူင်မိူင်း (မိူင်းသမတ မိူင်းမေႃႇတိပ်ႈ) (2008), ပုဒ်ႈ 167–178။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP))။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "ပိူင်မိူင်း (မိူင်းသမတ မိူင်းမေႃႇတိပ်ႈ) (2008), ပုဒ်ႈ 167–178 · Malé",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် မိူင်းမေႃႇတိပ်ႈ။",
+      "chamber_sub": "93 · South Asia",
+      "timeline": [
+        {
+          "year": "2008",
+          "title": "01 · ပိုၼ်ႉထၢၼ်ပိူင်မိူင်း",
+          "detail": "မိူင်းမေႃႇတိပ်ႈ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း (Malé)"
+        },
+        {
+          "year": "Charter",
+          "title": "ၾိင်ႈမိူင်းပိူင်လူင်",
+          "detail": "ပိူင်မိူင်း (မိူင်းသမတ မိူင်းမေႃႇတိပ်ႈ) (2008), ပုဒ်ႈ 167–178"
+        },
+        {
+          "year": "2024",
+          "title": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "detail": "2024-04-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "18",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP))။"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Unicameral",
+          "body": "20 Atolls & 5 Cities"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "မိူင်းမေႃႇတိပ်ႈ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+          "body": "Malé (2024-04-01)"
+        }
+      ]
+    },
+    "MY": {
+      "name": "မိူင်းမလေးသျႃး",
+      "capital": "Kuala Lumpur",
+      "emb_name": "မိူင်းမလေးသျႃး — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+      "emb_native": "Suruhanjaya Pilihan Raya Malaysia",
+      "chamber_name": "Dewan Rakyat (House of Representatives)",
+      "legal_citation": "ပိူင်မိူင်းၽႅတ်ႇတရႄႇ (မိူင်းမလေးသျႃး), ပုဒ်ႈ 113–120",
+      "legal_summary": "မိူင်းမလေးသျႃး — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ပဵၼ် ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ဢၼ်မီးတီႈ Kuala Lumpur။ ပိုၼ်ႉထၢၼ်: ပိူင်မိူင်းၽႅတ်ႇတရႄႇ (မိူင်းမလေးသျႃး), ပုဒ်ႈ 113–120။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP))။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "ပိူင်မိူင်းၽႅတ်ႇတရႄႇ (မိူင်းမလေးသျႃး), ပုဒ်ႈ 113–120 · Kuala Lumpur",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် မိူင်းမလေးသျႃး။",
+      "chamber_sub": "223 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1957",
+          "title": "01 · ပိုၼ်ႉထၢၼ်ပိူင်မိူင်း",
+          "detail": "မိူင်းမလေးသျႃး — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း (Kuala Lumpur)"
+        },
+        {
+          "year": "Charter",
+          "title": "ၾိင်ႈမိူင်းပိူင်လူင်",
+          "detail": "ပိူင်မိူင်းၽႅတ်ႇတရႄႇ (မိူင်းမလေးသျႃး), ပုဒ်ႈ 113–120"
+        },
+        {
+          "year": "2022",
+          "title": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2022-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "18",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP))။"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Bicameral",
+          "body": "16 (13 States & 3 Federal Territories)"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "မိူင်းမလေးသျႃး — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+          "body": "Kuala Lumpur (2022-12-01)"
+        }
+      ]
+    },
+    "NP": {
+      "name": "မိူင်းၼေႇပေႃး",
+      "capital": "ၵတ်ႉမၼ်းတူႇ",
+      "emb_name": "မိူင်းၼေႇပေႃး — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+      "emb_native": "निर्वाचन आयोग, नेपाल",
+      "chamber_name": "Pratinidhi Sabha (House of Representatives)",
+      "legal_citation": "ပိူင်မိူင်း (မိူင်းၼေႇပေႃး) (2015), ပွတ်း 24 (ပုဒ်ႈ 245–247)",
+      "legal_summary": "မိူင်းၼေႇပေႃး — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ပဵၼ် ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ဢၼ်မီးတီႈ ၵတ်ႉမၼ်းတူႇ။ ပိုၼ်ႉထၢၼ်: ပိူင်မိူင်း (မိူင်းၼေႇပေႃး) (2015), ပွတ်း 24 (ပုဒ်ႈ 245–247)။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR))။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "ပိူင်မိူင်း (မိူင်းၼေႇပေႃး) (2015), ပွတ်း 24 (ပုဒ်ႈ 245–247) · ၵတ်ႉမၼ်းတူႇ",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် မိူင်းၼေႇပေႃး။",
+      "chamber_sub": "275 · South Asia",
+      "timeline": [
+        {
+          "year": "1951",
+          "title": "01 · ပိုၼ်ႉထၢၼ်ပိူင်မိူင်း",
+          "detail": "မိူင်းၼေႇပေႃး — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း (ၵတ်ႉမၼ်းတူႇ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ၾိင်ႈမိူင်းပိူင်လူင်",
+          "detail": "ပိူင်မိူင်း (မိူင်းၼေႇပေႃး) (2015), ပွတ်း 24 (ပုဒ်ႈ 245–247)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "18",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR))။"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Bicameral",
+          "body": "7 Provinces (77 Districts)"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "မိူင်းၼေႇပေႃး — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+          "body": "ၵတ်ႉမၼ်းတူႇ (2026-01-25)"
+        }
+      ]
+    },
+    "OM": {
+      "name": "မိူင်းဢူဝ်ႇမၢၼ်ႇ",
+      "capital": "Muscat",
+      "emb_name": "မိူင်းဢူဝ်ႇမၢၼ်ႇ — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ်",
+      "emb_native": "اللجنة الرئيسية للانتخابات",
+      "chamber_name": "Majles A'Shura (Shura Council)",
+      "legal_citation": "မၢႆမီႈပိုၼ်ႉထၢၼ် (ၸိုင်ႈမိူင်း) (2021 ၶေႃႈပူင်ၶုၼ်ႁေႃၶမ်း)",
+      "legal_summary": "မိူင်းဢူဝ်ႇမၢၼ်ႇ — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ် ပဵၼ် လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ် ဢၼ်မီးတီႈ Muscat။ ပိုၼ်ႉထၢၼ်: မၢႆမီႈပိုၼ်ႉထၢၼ် (ၸိုင်ႈမိူင်း) (2021 ၶေႃႈပူင်ၶုၼ်ႁေႃၶမ်း)။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV))။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 21 ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "မၢႆမီႈပိုၼ်ႉထၢၼ် (ၸိုင်ႈမိူင်း) (2021 ၶေႃႈပူင်ၶုၼ်ႁေႃၶမ်း) · Muscat",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် မိူင်းဢူဝ်ႇမၢၼ်ႇ။",
+      "chamber_sub": "90 · West Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · ပိုၼ်ႉထၢၼ်ပိူင်မိူင်း",
+          "detail": "မိူင်းဢူဝ်ႇမၢၼ်ႇ — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ် (Muscat)"
+        },
+        {
+          "year": "Charter",
+          "title": "ၾိင်ႈမိူင်းပိူင်လူင်",
+          "detail": "မၢႆမီႈပိုၼ်ႉထၢၼ် (ၸိုင်ႈမိူင်း) (2021 ၶေႃႈပူင်ၶုၼ်ႁေႃၶမ်း)"
+        },
+        {
+          "year": "2023",
+          "title": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "detail": "2023-10-29"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2023-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "21",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 21 ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV))။"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Bicameral",
+          "body": "11 Governorates"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "မိူင်းဢူဝ်ႇမၢၼ်ႇ — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ်",
+          "body": "Muscat (2023-11-01)"
+        }
+      ]
+    },
+    "PH": {
+      "name": "မိူင်းၾီႇလိပ်ႈပိၼ်း",
+      "capital": "Manila",
+      "emb_name": "မိူင်းၾီႇလိပ်ႈပိၼ်း — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+      "emb_native": "Komisyon sa Halalan",
+      "chamber_name": "Kapulungan Ng Mga Kinatawan (House of Representatives)",
+      "legal_citation": "1987 ပိူင်မိူင်း မိူင်းၾီႇလိပ်ႈပိၼ်း, ပုဒ်ႈ IX-C",
+      "legal_summary": "မိူင်းၾီႇလိပ်ႈပိၼ်း — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ပဵၼ် ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ဢၼ်မီးတီႈ Manila။ ပိုၼ်ႉထၢၼ်: 1987 ပိူင်မိူင်း မိူင်းၾီႇလိပ်ႈပိၼ်း, ပုဒ်ႈ IX-C။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot)။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "1987 ပိူင်မိူင်း မိူင်းၾီႇလိပ်ႈပိၼ်း, ပုဒ်ႈ IX-C · Manila",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် မိူင်းၾီႇလိပ်ႈပိၼ်း။",
+      "chamber_sub": "317 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1940",
+          "title": "01 · ပိုၼ်ႉထၢၼ်ပိူင်မိူင်း",
+          "detail": "မိူင်းၾီႇလိပ်ႈပိၼ်း — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း (Manila)"
+        },
+        {
+          "year": "Charter",
+          "title": "ၾိင်ႈမိူင်းပိူင်လူင်",
+          "detail": "1987 ပိူင်မိူင်း မိူင်းၾီႇလိပ်ႈပိၼ်း, ပုဒ်ႈ IX-C"
+        },
+        {
+          "year": "2025",
+          "title": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "detail": "2025-05-12"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2025-05-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "18",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot)။"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Bicameral",
+          "body": "18 Regions (82 Provinces)"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "မိူင်းၾီႇလိပ်ႈပိၼ်း — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+          "body": "Manila (2025-05-12)"
+        }
+      ]
+    },
+    "PK": {
+      "name": "မိူင်းပႃႇၵိတ်ႈသတၼ်ႇ",
+      "capital": "Islamabad",
+      "emb_name": "မိူင်းပႃႇၵိတ်ႈသတၼ်ႇ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+      "emb_native": "الیکشن کمیشن آف پاکستان",
+      "chamber_name": "National Assembly",
+      "legal_citation": "ပိူင်မိူင်း (မိူင်းပႃႇၵိတ်ႈသတၼ်ႇ), ပွတ်း VIII (ပုဒ်ႈ 213–226)",
+      "legal_summary": "မိူင်းပႃႇၵိတ်ႈသတၼ်ႇ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ပဵၼ် ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ဢၼ်မီးတီႈ Islamabad။ ပိုၼ်ႉထၢၼ်: ပိူင်မိူင်း (မိူင်းပႃႇၵိတ်ႈသတၼ်ႇ), ပွတ်း VIII (ပုဒ်ႈ 213–226)။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် National Assembly (Bicameral, First-Past-the-Post (FPTP))။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "ပိူင်မိူင်း (မိူင်းပႃႇၵိတ်ႈသတၼ်ႇ), ပွတ်း VIII (ပုဒ်ႈ 213–226) · Islamabad",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် မိူင်းပႃႇၵိတ်ႈသတၼ်ႇ။",
+      "chamber_sub": "266 · South Asia",
+      "timeline": [
+        {
+          "year": "1956",
+          "title": "01 · ပိုၼ်ႉထၢၼ်ပိူင်မိူင်း",
+          "detail": "မိူင်းပႃႇၵိတ်ႈသတၼ်ႇ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း (Islamabad)"
+        },
+        {
+          "year": "Charter",
+          "title": "ၾိင်ႈမိူင်းပိူင်လူင်",
+          "detail": "ပိူင်မိူင်း (မိူင်းပႃႇၵိတ်ႈသတၼ်ႇ), ပွတ်း VIII (ပုဒ်ႈ 213–226)"
+        },
+        {
+          "year": "2024",
+          "title": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "detail": "2024-02-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "18",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် National Assembly (Bicameral, First-Past-the-Post (FPTP))။"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Bicameral",
+          "body": "4 Provinces & 1 Federal Territory (ICT)"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "မိူင်းပႃႇၵိတ်ႈသတၼ်ႇ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+          "body": "Islamabad (2024-04-01)"
+        }
+      ]
+    },
+    "PS": {
+      "name": "မိူင်းပႃးလဵတ်ႈသတၢႆး",
+      "capital": "East Jerusalem",
+      "emb_name": "မိူင်းပႃးလဵတ်ႈသတၢႆး — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+      "emb_native": "لجنة الانتخابات المركزية الفلسطينية",
+      "chamber_name": "မိူင်းပႃးလဵတ်ႈသတၢႆး",
+      "legal_citation": "ၾိင်ႈမိူင်းပႃႇလႅတ်ႇသတၢႆး",
+      "legal_summary": "မိူင်းပႃးလဵတ်ႈသတၢႆး — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ပဵၼ် ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ဢၼ်မီးတီႈ East Jerusalem။ ပိုၼ်ႉထၢၼ်: ၾိင်ႈမိူင်းပႃႇလႅတ်ႇသတၢႆး။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် မိူင်းပႃးလဵတ်ႈသတၢႆး (not_applicable, Not applicable)။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု — ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "ၾိင်ႈမိူင်းပႃႇလႅတ်ႇသတၢႆး · East Jerusalem",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် မိူင်းပႃးလဵတ်ႈသတၢႆး။",
+      "chamber_sub": "0 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · ပိုၼ်ႉထၢၼ်ပိူင်မိူင်း",
+          "detail": "မိူင်းပႃးလဵတ်ႈသတၢႆး — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း (East Jerusalem)"
+        },
+        {
+          "year": "Charter",
+          "title": "ၾိင်ႈမိူင်းပိူင်လူင်",
+          "detail": "ၾိင်ႈမိူင်းပႃႇလႅတ်ႇသတၢႆး"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2026-12-27)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "—",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု — ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "title": "Not applicable",
+          "body": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် မိူင်းပႃးလဵတ်ႈသတၢႆး (not_applicable, Not applicable)။"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "not_applicable",
+          "body": "16 Governorates (11 West Bank, 5 Gaza Strip)"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "မိူင်းပႃးလဵတ်ႈသတၢႆး — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+          "body": "East Jerusalem (2026-12-27)"
+        }
+      ]
+    },
+    "QA": {
+      "name": "မိူင်းၶႃႇတႃႇ",
+      "capital": "Doha",
+      "emb_name": "မိူင်းၶႃႇတႃႇ — ၵၢၼ်ၵိူဝ်းၵုမ် / ဝဵင်း",
+      "emb_native": "اللجنة الإشرافية على انتخابات مجلس الشورى",
+      "chamber_name": "Majlis Al-Shura (Shura Council)",
+      "legal_citation": "ပိူင်မိူင်း (မိူင်းၶႃႇတႃႇ) (မႄးထတ်း · 2024 သဵင်ၵူၼ်းမိူင်း)",
+      "legal_summary": "မိူင်းၶႃႇတႃႇ — ၵၢၼ်ၵိူဝ်းၵုမ် / ဝဵင်း ပဵၼ် ၵၢၼ်ၵိူဝ်းၵုမ် / ဝဵင်း ဢၼ်မီးတီႈ Doha။ ပိုၼ်ႉထၢၼ်: ပိူင်မိူင်း (မိူင်းၶႃႇတႃႇ) (မႄးထတ်း · 2024 သဵင်ၵူၼ်းမိူင်း)။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Majlis Al-Shura (Shura Council) (Unicameral, Consultative (Appointed Council))။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "ပိူင်မိူင်း (မိူင်းၶႃႇတႃႇ) (မႄးထတ်း · 2024 သဵင်ၵူၼ်းမိူင်း) · Doha",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် မိူင်းၶႃႇတႃႇ။",
+      "chamber_sub": "ၵၢၼ်ၵိူဝ်းၵုမ် / ဝဵင်း",
+      "timeline": [
+        {
+          "year": "2021",
+          "title": "01 · ပိုၼ်ႉထၢၼ်ပိူင်မိူင်း",
+          "detail": "မိူင်းၶႃႇတႃႇ — ၵၢၼ်ၵိူဝ်းၵုမ် / ဝဵင်း (Doha)"
+        },
+        {
+          "year": "Charter",
+          "title": "ၾိင်ႈမိူင်းပိူင်လူင်",
+          "detail": "ပိူင်မိူင်း (မိူင်းၶႃႇတႃႇ) (မႄးထတ်း · 2024 သဵင်ၵူၼ်းမိူင်း)"
+        },
+        {
+          "year": "2025",
+          "title": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "detail": "2025-10-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2025-11-13)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "ၵၢၼ်ၵိူဝ်းၵုမ် / ဝဵင်း",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၽူႈၼမ်း လႄႈ ၵၢၼ်တင်ႈ",
+          "title": "ပိူင်မိူင်း (မိူင်းၶႃႇတႃႇ) (မႄးထတ်း · 2024 သဵင်ၵူၼ်းမိူင်း)",
+          "body": "Doha"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Unicameral",
+          "body": "8 Municipalities"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "မိူင်းၶႃႇတႃႇ — ၵၢၼ်ၵိူဝ်းၵုမ် / ဝဵင်း",
+          "body": "Doha (2025-11-13)"
+        }
+      ]
+    },
+    "SA": {
+      "name": "မိူင်းသေႃႇတီႇဢႃႇရေးပီးယႃး",
+      "capital": "Riyadh",
+      "emb_name": "မိူင်းသေႃႇတီႇဢႃႇရေးပီးယႃး — ၵၢၼ်ၵိူဝ်းၵုမ် / ဝဵင်း",
+      "emb_native": "اللجنة العامة للانتخابات البلدية",
+      "chamber_name": "Majlis Ash-Shura (Shura Council)",
+      "legal_citation": "ၾိင်ႈမိူင်းပိုၼ်ႉထၢၼ် (ၽွင်းငမ်း) (1992)",
+      "legal_summary": "မိူင်းသေႃႇတီႇဢႃႇရေးပီးယႃး — ၵၢၼ်ၵိူဝ်းၵုမ် / ဝဵင်း ပဵၼ် ၵၢၼ်ၵိူဝ်းၵုမ် / ဝဵင်း ဢၼ်မီးတီႈ Riyadh။ ပိုၼ်ႉထၢၼ်: ၾိင်ႈမိူင်းပိုၼ်ႉထၢၼ် (ၽွင်းငမ်း) (1992)။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Majlis Ash-Shura (Shura Council) (Unicameral, Consultative (Appointed Council))။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု N/A ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "ၾိင်ႈမိူင်းပိုၼ်ႉထၢၼ် (ၽွင်းငမ်း) (1992) · Riyadh",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် မိူင်းသေႃႇတီႇဢႃႇရေးပီးယႃး။",
+      "chamber_sub": "ၵၢၼ်ၵိူဝ်းၵုမ် / ဝဵင်း",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2005",
+          "title": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2015",
+          "title": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "detail": "2024-09-02"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "ၵၢၼ်ၵိူဝ်းၵုမ် / ဝဵင်း",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု N/A ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၽူႈၼမ်း လႄႈ ၵၢၼ်တင်ႈ",
+          "title": "ၾိင်ႈမိူင်းပိုၼ်ႉထၢၼ် (ၽွင်းငမ်း) (1992)",
+          "body": "Riyadh"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Unicameral",
+          "body": "13 Administrative Regions"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "မိူင်းသေႃႇတီႇဢႃႇရေးပီးယႃး — ၵၢၼ်ၵိူဝ်းၵုမ် / ဝဵင်း",
+          "body": "Riyadh (2020-10-01)"
+        }
+      ]
+    },
+    "SG": {
+      "name": "မိူင်းသိင်ႇၵႃႇပူဝ်ႇ",
+      "capital": "မိူင်းသိင်ႇၵႃႇပူဝ်ႇ",
+      "emb_name": "မိူင်းသိင်ႇၵႃႇပူဝ်ႇ — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ်",
+      "emb_native": "Jabatan Pilihan Raya Singapura",
+      "chamber_name": "Parliament",
+      "legal_citation": "ပိူင်မိူင်း (မိူင်းသိင်ႇၵႃႇပူဝ်ႇ), ပွတ်း VI",
+      "legal_summary": "မိူင်းသိင်ႇၵႃႇပူဝ်ႇ — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ် ပဵၼ် လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ် ဢၼ်မီးတီႈ မိူင်းသိင်ႇၵႃႇပူဝ်ႇ။ ပိုၼ်ႉထၢၼ်: ပိူင်မိူင်း (မိူင်းသိင်ႇၵႃႇပူဝ်ႇ), ပွတ်း VI။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Parliament (Unicameral, Multi-Member GRC & SMC (FPTP))။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 21 ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "ပိူင်မိူင်း (မိူင်းသိင်ႇၵႃႇပူဝ်ႇ), ပွတ်း VI · မိူင်းသိင်ႇၵႃႇပူဝ်ႇ",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် မိူင်းသိင်ႇၵႃႇပူဝ်ႇ။",
+      "chamber_sub": "108 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · ပိုၼ်ႉထၢၼ်ပိူင်မိူင်း",
+          "detail": "မိူင်းသိင်ႇၵႃႇပူဝ်ႇ — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ် (မိူင်းသိင်ႇၵႃႇပူဝ်ႇ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ၾိင်ႈမိူင်းပိူင်လူင်",
+          "detail": "ပိူင်မိူင်း (မိူင်းသိင်ႇၵႃႇပူဝ်ႇ), ပွတ်း VI"
+        },
+        {
+          "year": "2025",
+          "title": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "detail": "2025-05-03"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2025-05-03)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "21",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 21 ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "title": "Multi-Member GRC & SMC (FPTP)",
+          "body": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Parliament (Unicameral, Multi-Member GRC & SMC (FPTP))။"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Unicameral",
+          "body": "City-State (5 CDC Districts; dynamic SMCs & GRCs)"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "မိူင်းသိင်ႇၵႃႇပူဝ်ႇ — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ်",
+          "body": "မိူင်းသိင်ႇၵႃႇပူဝ်ႇ (2025-05-03)"
+        }
+      ]
+    },
+    "SY": {
+      "name": "မိူင်းသီးရီးယႃး",
+      "capital": "Damascus",
+      "emb_name": "မိူင်းသီးရီးယႃး — ၵၢၼ်ၵိူဝ်းၵုမ် / ဝဵင်း",
+      "emb_native": "اللجنة القضائية العليا للانتخابات",
+      "chamber_name": "Majlis ash-Sha'ab (People's Assembly)",
+      "legal_citation": "2025 ပိုၼ်ၽၢဝ်ႇပိူင်မိူင်းၸူဝ်ႈၶၢဝ်း (2024)",
+      "legal_summary": "မိူင်းသီးရီးယႃး — ၵၢၼ်ၵိူဝ်းၵုမ် / ဝဵင်း ပဵၼ် ၵၢၼ်ၵိူဝ်းၵုမ် / ဝဵင်း ဢၼ်မီးတီႈ Damascus။ ပိုၼ်ႉထၢၼ်: 2025 ပိုၼ်ၽၢဝ်ႇပိူင်မိူင်းၸူဝ်ႈၶၢဝ်း (2024)။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Majlis ash-Sha'ab (People's Assembly) (Unicameral, Transitional (2025 Constitutional Declaration))။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "2025 ပိုၼ်ၽၢဝ်ႇပိူင်မိူင်းၸူဝ်ႈၶၢဝ်း (2024) · Damascus",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် မိူင်းသီးရီးယႃး။",
+      "chamber_sub": "ၵၢၼ်ၵိူဝ်းၵုမ် / ဝဵင်း",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2024",
+          "title": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2025",
+          "title": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "detail": "2025-10-05"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "ၵၢၼ်ၵိူဝ်းၵုမ် / ဝဵင်း",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၽူႈၼမ်း လႄႈ ၵၢၼ်တင်ႈ",
+          "title": "2025 ပိုၼ်ၽၢဝ်ႇပိူင်မိူင်းၸူဝ်ႈၶၢဝ်း (2024)",
+          "body": "Damascus"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Unicameral",
+          "body": "14 Governorates"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "မိူင်းသီးရီးယႃး — ၵၢၼ်ၵိူဝ်းၵုမ် / ဝဵင်း",
+          "body": "Damascus (2025-12-18)"
+        }
+      ]
+    },
+    "TH": {
+      "name": "မိူင်းထႆး",
+      "capital": "ၵုင်းထဵပ်ႈ",
+      "emb_name": "မိူင်းထႆး — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+      "emb_native": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "chamber_name": "Saphaphuthan Ratsadon (House of Representatives)",
+      "legal_citation": "2017 ပိူင်မိူင်း (မိူင်းထႆး), တွၼ်ႈ XII (ပုဒ်ႈ 222–227)",
+      "legal_summary": "မိူင်းထႆး — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ပဵၼ် ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ဢၼ်မီးတီႈ ၵုင်းထဵပ်ႈ။ ပိုၼ်ႉထၢၼ်: 2017 ပိူင်မိူင်း (မိူင်းထႆး), တွၼ်ႈ XII (ပုဒ်ႈ 222–227)။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Saphaphuthan Ratsadon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR))။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "2017 ပိူင်မိူင်း (မိူင်းထႆး), တွၼ်ႈ XII (ပုဒ်ႈ 222–227) · ၵုင်းထဵပ်ႈ",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် မိူင်းထႆး။",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · ပိုၼ်ႉထၢၼ်ပိူင်မိူင်း",
+          "detail": "မိူင်းထႆး — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း (ၵုင်းထဵပ်ႈ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ၾိင်ႈမိူင်းပိူင်လူင်",
+          "detail": "2017 ပိူင်မိူင်း (မိူင်းထႆး), တွၼ်ႈ XII (ပုဒ်ႈ 222–227)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "18",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Saphaphuthan Ratsadon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR))။"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Bicameral",
+          "body": "77 (76 Provinces & Bangkok Special Administrative Area)"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "မိူင်းထႆး — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+          "body": "ၵုင်းထဵပ်ႈ (2024-07-26)"
+        }
+      ]
+    },
+    "TJ": {
+      "name": "မိူင်းတႃႇၵျီႇၵီႇသတၼ်ႇ",
+      "capital": "Dushanbe",
+      "emb_name": "မိူင်းတႃႇၵျီႇၵီႇသတၼ်ႇ — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ်",
+      "emb_native": "Комиссияи марказии интихобот ва раъйпурсӣ",
+      "chamber_name": "Majlisi namoyandogon (House of Representatives)",
+      "legal_citation": "ပိူင်မိူင်း (မိူင်းတႃႇၵျီႇၵီႇသတၼ်ႇ)",
+      "legal_summary": "မိူင်းတႃႇၵျီႇၵီႇသတၼ်ႇ — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ် ပဵၼ် လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ် ဢၼ်မီးတီႈ Dushanbe။ ပိုၼ်ႉထၢၼ်: ပိူင်မိူင်း (မိူင်းတႃႇၵျီႇၵီႇသတၼ်ႇ)။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR))။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "ပိူင်မိူင်း (မိူင်းတႃႇၵျီႇၵီႇသတၼ်ႇ) · Dushanbe",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် မိူင်းတႃႇၵျီႇၵီႇသတၼ်ႇ။",
+      "chamber_sub": "63 · Central Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · ပိုၼ်ႉထၢၼ်ပိူင်မိူင်း",
+          "detail": "မိူင်းတႃႇၵျီႇၵီႇသတၼ်ႇ — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ် (Dushanbe)"
+        },
+        {
+          "year": "Charter",
+          "title": "ၾိင်ႈမိူင်းပိူင်လူင်",
+          "detail": "ပိူင်မိူင်း (မိူင်းတႃႇၵျီႇၵီႇသတၼ်ႇ)"
+        },
+        {
+          "year": "2025",
+          "title": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "detail": "2025-03-02"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2021-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "18",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR))။"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Bicameral",
+          "body": "5 (2 Regions, GBAO Autonomous Region, Districts of Republican Subordination & Dushanbe)"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "မိူင်းတႃႇၵျီႇၵီႇသတၼ်ႇ — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ်",
+          "body": "Dushanbe (2021-12-01)"
+        }
+      ]
+    },
+    "TL": {
+      "name": "မိူင်းတီႇမေႃးပွတ်းဝၼ်းဢွၵ်ႇ",
+      "capital": "Dili",
+      "emb_name": "မိူင်းတီႇမေႃးပွတ်းဝၼ်းဢွၵ်ႇ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+      "emb_native": "Comissão Nacional de Eleições",
+      "chamber_name": "National Parliament",
+      "legal_citation": "ပိူင်မိူင်း (မိူင်းတီႇမေႃးပွတ်းဝၼ်းဢွၵ်ႇ), ပုဒ်ႈ 65",
+      "legal_summary": "မိူင်းတီႇမေႃးပွတ်းဝၼ်းဢွၵ်ႇ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ပဵၼ် ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ဢၼ်မီးတီႈ Dili။ ပိုၼ်ႉထၢၼ်: ပိူင်မိူင်း (မိူင်းတီႇမေႃးပွတ်းဝၼ်းဢွၵ်ႇ), ပုဒ်ႈ 65။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် National Parliament (Unicameral, List Proportional Representation)။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 17 ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "ပိူင်မိူင်း (မိူင်းတီႇမေႃးပွတ်းဝၼ်းဢွၵ်ႇ), ပုဒ်ႈ 65 · Dili",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် မိူင်းတီႇမေႃးပွတ်းဝၼ်းဢွၵ်ႇ။",
+      "chamber_sub": "65 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · ပိုၼ်ႉထၢၼ်ပိူင်မိူင်း",
+          "detail": "မိူင်းတီႇမေႃးပွတ်းဝၼ်းဢွၵ်ႇ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း (Dili)"
+        },
+        {
+          "year": "Charter",
+          "title": "ၾိင်ႈမိူင်းပိူင်လူင်",
+          "detail": "ပိူင်မိူင်း (မိူင်းတီႇမေႃးပွတ်းဝၼ်းဢွၵ်ႇ), ပုဒ်ႈ 65"
+        },
+        {
+          "year": "2023",
+          "title": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "detail": "2023-05-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2007-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "17",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 17 ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "title": "List Proportional Representation",
+          "body": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် National Parliament (Unicameral, List Proportional Representation)။"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Unicameral",
+          "body": "14 (13 Municipalities & Oecusse Special Region)"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "မိူင်းတီႇမေႃးပွတ်းဝၼ်းဢွၵ်ႇ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+          "body": "Dili (2007-06-01)"
+        }
+      ]
+    },
+    "TM": {
+      "name": "မိူင်းတၢၵ်ႈမႅၼ်ႇၼီႇသတၼ်ႇ",
+      "capital": "Ashgabat",
+      "emb_name": "မိူင်းတၢၵ်ႈမႅၼ်ႇၼီႇသတၼ်ႇ — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ်",
+      "emb_native": "Türkmenistanda saýlawlary we sala salşyklary geçirmek boýunça merkezi topar",
+      "chamber_name": "Mejlis (Assembly)",
+      "legal_citation": "ပိူင်မိူင်း (မိူင်းတၢၵ်ႈမႅၼ်ႇၼီႇသတၼ်ႇ)",
+      "legal_summary": "မိူင်းတၢၵ်ႈမႅၼ်ႇၼီႇသတၼ်ႇ — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ် ပဵၼ် လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ် ဢၼ်မီးတီႈ Ashgabat။ ပိုၼ်ႉထၢၼ်: ပိူင်မိူင်း (မိူင်းတၢၵ်ႈမႅၼ်ႇၼီႇသတၼ်ႇ)။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP))။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "ပိူင်မိူင်း (မိူင်းတၢၵ်ႈမႅၼ်ႇၼီႇသတၼ်ႇ) · Ashgabat",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် မိူင်းတၢၵ်ႈမႅၼ်ႇၼီႇသတၼ်ႇ။",
+      "chamber_sub": "125 · Central Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · ပိုၼ်ႉထၢၼ်ပိူင်မိူင်း",
+          "detail": "မိူင်းတၢၵ်ႈမႅၼ်ႇၼီႇသတၼ်ႇ — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ် (Ashgabat)"
+        },
+        {
+          "year": "Charter",
+          "title": "ၾိင်ႈမိူင်းပိူင်လူင်",
+          "detail": "ပိူင်မိူင်း (မိူင်းတၢၵ်ႈမႅၼ်ႇၼီႇသတၼ်ႇ)"
+        },
+        {
+          "year": "2023",
+          "title": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "detail": "2023-03-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "18",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP))။"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Unicameral",
+          "body": "6 (5 Welayats & Ashgabat Capital City)"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "မိူင်းတၢၵ်ႈမႅၼ်ႇၼီႇသတၼ်ႇ — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ်",
+          "body": "Ashgabat (2005-01-01)"
+        }
+      ]
+    },
+    "TR": {
+      "name": "မိူင်းၽိၼ်ႇလၢၼ",
+      "capital": "Ankara",
+      "emb_name": "မိူင်းၽိၼ်ႇလၢၼ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+      "emb_native": "Yüksek Seçim Kurulu",
+      "chamber_name": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye)",
+      "legal_citation": "ပိူင်မိူင်း (မိူင်းသမတ မိူင်းၽိၼ်ႇလၢၼ) (1982), ပုဒ်ႈ 79",
+      "legal_summary": "မိူင်းၽိၼ်ႇလၢၼ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ပဵၼ် ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ဢၼ်မီးတီႈ Ankara။ ပိုၼ်ႉထၢၼ်: ပိူင်မိူင်း (မိူင်းသမတ မိူင်းၽိၼ်ႇလၢၼ) (1982), ပုဒ်ႈ 79။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral, List Proportional Representation)။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "ပိူင်မိူင်း (မိူင်းသမတ မိူင်းၽိၼ်ႇလၢၼ) (1982), ပုဒ်ႈ 79 · Ankara",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် မိူင်းၽိၼ်ႇလၢၼ။",
+      "chamber_sub": "600 · West Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · ပိုၼ်ႉထၢၼ်ပိူင်မိူင်း",
+          "detail": "မိူင်းၽိၼ်ႇလၢၼ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း (Ankara)"
+        },
+        {
+          "year": "Charter",
+          "title": "ၾိင်ႈမိူင်းပိူင်လူင်",
+          "detail": "ပိူင်မိူင်း (မိူင်းသမတ မိူင်းၽိၼ်ႇလၢၼ) (1982), ပုဒ်ႈ 79"
+        },
+        {
+          "year": "2023",
+          "title": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "detail": "2023-05-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2018-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "18",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "title": "List Proportional Representation",
+          "body": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral, List Proportional Representation)။"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Unicameral",
+          "body": "81 Provinces"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "မိူင်းၽိၼ်ႇလၢၼ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+          "body": "Ankara (2018-06-01)"
+        }
+      ]
+    },
+    "UZ": {
+      "name": "ဢူႇၸပႄႉၵိတ်ႇသတၼ်ႇ",
+      "capital": "Tashkent",
+      "emb_name": "ဢူႇၸပႄႉၵိတ်ႇသတၼ်ႇ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+      "emb_native": "Oʻzbekiston Respublikasi Markaziy saylov komissiyasi",
+      "chamber_name": "Qonunchilik palatasi (Legislative Chamber)",
+      "legal_citation": "ပိူင်မိူင်း (ဢူႇၸပႄႉၵိတ်ႇသတၼ်ႇ) (2023 မႄးထတ်း)",
+      "legal_summary": "ဢူႇၸပႄႉၵိတ်ႇသတၼ်ႇ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ပဵၼ် ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ဢၼ်မီးတီႈ Tashkent။ ပိုၼ်ႉထၢၼ်: ပိူင်မိူင်း (ဢူႇၸပႄႉၵိတ်ႇသတၼ်ႇ) (2023 မႄးထတ်း)။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Qonunchilik palatasi (Legislative Chamber) (Bicameral, Parallel / Mixed Dual-Ballot)။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "ပိူင်မိူင်း (ဢူႇၸပႄႉၵိတ်ႇသတၼ်ႇ) (2023 မႄးထတ်း) · Tashkent",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် ဢူႇၸပႄႉၵိတ်ႇသတၼ်ႇ။",
+      "chamber_sub": "150 · Central Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · ပိုၼ်ႉထၢၼ်ပိူင်မိူင်း",
+          "detail": "ဢူႇၸပႄႉၵိတ်ႇသတၼ်ႇ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း (Tashkent)"
+        },
+        {
+          "year": "Charter",
+          "title": "ၾိင်ႈမိူင်းပိူင်လူင်",
+          "detail": "ပိူင်မိူင်း (ဢူႇၸပႄႉၵိတ်ႇသတၼ်ႇ) (2023 မႄးထတ်း)"
+        },
+        {
+          "year": "2024",
+          "title": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "detail": "2024-10-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2024-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "18",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Qonunchilik palatasi (Legislative Chamber) (Bicameral, Parallel / Mixed Dual-Ballot)။"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Bicameral",
+          "body": "14 (12 Regions, Karakalpakstan Autonomous Republic & Tashkent City)"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "ဢူႇၸပႄႉၵိတ်ႇသတၼ်ႇ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+          "body": "Tashkent (2024-11-01)"
+        }
+      ]
+    },
+    "VN": {
+      "name": "မိူင်းဝႅတ်ႉၼမ်း",
+      "capital": "Hanoi",
+      "emb_name": "မိူင်းဝႅတ်ႉၼမ်း — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ်",
+      "emb_native": "Hội đồng Bầu cử Quốc gia",
+      "chamber_name": "Quoc-Hoi (National Assembly)",
+      "legal_citation": "2013 ပိူင်မိူင်း (မိူင်းဝႅတ်ႉၼမ်း), ပုဒ်ႈ 117",
+      "legal_summary": "မိူင်းဝႅတ်ႉၼမ်း — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ် ပဵၼ် လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ် ဢၼ်မီးတီႈ Hanoi။ ပိုၼ်ႉထၢၼ်: 2013 ပိူင်မိူင်း (မိူင်းဝႅတ်ႉၼမ်း), ပုဒ်ႈ 117။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Quoc-Hoi (National Assembly) (Unicameral, Two-Round Majority)။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "2013 ပိူင်မိူင်း (မိူင်းဝႅတ်ႉၼမ်း), ပုဒ်ႈ 117 · Hanoi",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် မိူင်းဝႅတ်ႉၼမ်း။",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1946",
+          "title": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2013",
+          "title": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2025",
+          "title": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "detail": "2026-03-15"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "18",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "title": "Two-Round Majority",
+          "body": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Quoc-Hoi (National Assembly) (Unicameral, Two-Round Majority)။"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Unicameral",
+          "body": "34 (28 Provinces & 6 Centrally Governed Cities)"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "မိူင်းဝႅတ်ႉၼမ်း — လူင်ပွင်ၸိုင်ႈ / ႁွင်ႈၵၢၼ်",
+          "body": "Hanoi (2021-03-01)"
+        }
+      ]
+    },
+    "YE": {
+      "name": "မိူင်းယႄႇမႅၼ်ႇ",
+      "capital": "Aden",
+      "emb_name": "မိူင်းယႄႇမႅၼ်ႇ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+      "emb_native": "اللجنة العليا للانتخابات والاستفتاء",
+      "chamber_name": "Majlis Annowab (House of Representatives)",
+      "legal_citation": "ပိူင်မိူင်း (မိူင်းယႄႇမႅၼ်ႇ) (1991, မႄးထတ်း 2001)",
+      "legal_summary": "မိူင်းယႄႇမႅၼ်ႇ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ပဵၼ် ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း ဢၼ်မီးတီႈ Aden။ ပိုၼ်ႉထၢၼ်: ပိူင်မိူင်း (မိူင်းယႄႇမႅၼ်ႇ) (1991, မႄးထတ်း 2001)။",
+      "elections_conducted": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP))။",
+      "voter_registry_model": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။",
+      "leadership_and_tenure": "ပိူင်မိူင်း (မိူင်းယႄႇမႅၼ်ႇ) (1991, မႄးထတ်း 2001) · Aden",
+      "dispute_adjudication": "ၶေႃႈၶတ်းၸႂ်လိူၵ်ႈတင်ႈၵႄႈလိတ်ႈတီႈလုမ်းတတ်းသိၼ် မိူင်းယႄႇမႅၼ်ႇ။",
+      "chamber_sub": "301 · West Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · ပိုၼ်ႉထၢၼ်ပိူင်မိူင်း",
+          "detail": "မိူင်းယႄႇမႅၼ်ႇ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း (Aden)"
+        },
+        {
+          "year": "Charter",
+          "title": "ၾိင်ႈမိူင်းပိူင်လူင်",
+          "detail": "ပိူင်မိူင်း (မိူင်းယႄႇမႅၼ်ႇ) (1991, မႄးထတ်း 2001)"
+        },
+        {
+          "year": "2003",
+          "title": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "detail": "2003-04-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ပိုၼ်း",
+          "detail": "IPU Parline / Wikidata (2019-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ပိူင်သဵၼ်ႈမၢႆၵူၼ်းပၼ်သဵင်",
+          "title": "18",
+          "body": "သဵၼ်ႈမၢႆၵူၼ်းမိူင်းဢႃႇယု 18 ၸွမ်းၾိင်ႈမိူင်း။"
+        },
+        {
+          "kicker": "ၵၢၼ်လိူၵ်ႈတင်ႈ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "ႁဵတ်းၵၢၼ်လိူၵ်ႈတင်ႈပၼ် Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP))။"
+        },
+        {
+          "kicker": "ၵၢၼ်ၽွင်းငမ်း",
+          "title": "Bicameral",
+          "body": "22 (21 Governorates & Amanat Al Asimah / Sana'a Municipality)"
+        },
+        {
+          "kicker": "ၸုမ်းတၢင်းၵၢၼ်",
+          "title": "မိူင်းယႄႇမႅၼ်ႇ — ၵေႃႇမသျိၼ်ႇလွတ်ႈလႅဝ်း",
+          "body": "Aden (2019-03-01)"
+        }
+      ]
+    }
+  }
+}

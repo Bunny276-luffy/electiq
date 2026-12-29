@@ -1,0 +1,2860 @@
+{
+  "locale": "ur",
+  "ui": {
+    "nav_atlas": "اٹلس",
+    "nav_knowledge": "سیکھیں اور کوئز",
+    "nav_search": "تلاش",
+    "nav_countries": "ممالک",
+    "hero_kicker": "ELECTIQ // SOVEREIGN 48",
+    "hero_sub": "48 ایشیائی ممالک۔ ایک مکانی شہری اٹلس۔",
+    "hero_enter": "نمائش دیکھیں",
+    "hero_vector": "2D ویکٹر نقشہ",
+    "globe_label": "3D گھومتا گلوب",
+    "globe_pause": "روکیں",
+    "globe_rotate": "گھمائیں",
+    "legend_all": "سب",
+    "scroll_explore": "مزید دیکھیں",
+    "replay_intro": "دوبارہ چلائیں",
+    "view_civic": "پارلیمنٹ دیکھیں ←",
+    "native_toggle_label": "سرکاری اصل رسم الخط",
+    "locale_toggle_label": "زبان",
+    "act02_eyebrow": "باب 02 · آئینی دستاویز اور انتخابی ادارہ",
+    "act03_eyebrow": "باب 03 · علاقائی حدود اور پارلیمانی حجم",
+    "act04_eyebrow": "باب 04 · شہری حق رائے دہی",
+    "act04_title": "ووٹر لسٹ سے مصدقہ نشست تک",
+    "act04_title_consult": "ووٹر لسٹ سے مصدقہ نشست تک",
+    "tab_charter": "01 · آئینی بنیاد",
+    "tab_powers": "02 · کمیشن کے اختیارات اور فہرست",
+    "tab_timeline": "03 · تاریخی سنگ میل",
+    "field_legal_citation": "بنیادی قانونی دستاویز",
+    "field_elections_conducted": "منعقدہ انتخابات",
+    "field_voter_registry": "ووٹر رجسٹریشن ماڈل",
+    "field_leadership": "قیادت اور تقرری",
+    "field_dispute": "تنازعات کا فیصلہ",
+    "field_admin_territory": "انتظامی تقسیم",
+    "field_simple_majority": "سادہ اکثریت (50%+1)",
+    "field_two_thirds": "دو تہائی حد",
+    "field_full_chamber": "مکمل ایوان",
+    "source_reference": "ماخذ حوالہ",
+    "official_portal_btn": "سرکاری پورٹل کھولیں",
+    "world_heritage": "ثقافتی ورثہ",
+    "official_authority": "سرکاری قومی ادارہ",
+    "archival_plates_title": "محفوظ شہری اور ورثہ تصاویر",
+    "archival_plates_sub": "محفوظ شہری اور ورثہ تصاویر",
+    "close_lightbox": "بند کریں",
+    "role_civic_seat": "سرکاری قومی ادارہ",
+    "role_judicial_or_chamber": "ایوانِ زیریں",
+    "role_cultural_monument": "ثقافتی ورثہ",
+    "lower_chamber": "ایوانِ زیریں",
+    "upper_chamber": "ایوانِ بالا",
+    "est": "قیام",
+    "age_label": "Age",
+    "open_btn": "Open",
+    "enter_btn": "Enter",
+    "non_electoral_badge": "مشاورتی / بلدیاتی ڈھانچہ",
+    "non_electoral_note": "مشاورتی / بلدیاتی ڈھانچہ",
+    "models": {
+      "Independent Commission": "خودمختار کمیشن",
+      "Governmental / Ministry": "حکومتی / وزارت",
+      "Mixed Supervisory": "مخلوط نگرانی",
+      "Consultative / Municipal Framework": "مشاورتی / بلدیاتی ڈھانچہ"
+    },
+    "models_short": {
+      "Independent Commission": "خودمختار کمیشن",
+      "Governmental / Ministry": "حکومتی",
+      "Mixed Supervisory": "مخلوط نگرانی",
+      "Consultative / Municipal Framework": "مشاورتی"
+    },
+    "across_5_subregions": "تمام 5 ذیلی خطوں میں",
+    "continue_atlas": "اٹلس جاری رکھیں",
+    "all_48_states": "تمام 48 خودمختار ریاستیں",
+    "footer_tagline": "زندہ اٹلس",
+    "footer_about": "ایشیا کی تمام 48 خودمختار ریاستوں کا ڈیجیٹل میوزیم اور آئینی اٹلس۔",
+    "footer_verify": "ووٹنگ کے طریقہ کار کی تصدیق ہمیشہ سرکاری انتخابی حکام سے کریں۔",
+    "footer_nav_atlas": "Atlas Entrance (48 Nations)",
+    "footer_nav_knowledge": "سیکھیں اور کوئز (48)",
+    "gallery_eyebrow": "Plate III · Civic Architecture & Heritage",
+    "gallery_title": "تمام 48 ایوان اور یادگاریں",
+    "gallery_sub": "Swipe or scrub across every sovereign Asian state's verified parliament or heritage landmark.",
+    "gallery_cluster_cta": "Explore 48-Flag Cluster",
+    "map_eyebrow": "Explore the Map",
+    "map_title": "تمام 48 ایشیائی ممالک کا انٹرایکٹو 2D نقشہ",
+    "map_sub": "Hover or tap any country (or small-state pin below) to see who runs elections and open its visual story.",
+    "map_small_states": "Small States:",
+    "dir_eyebrow": "Complete Collection",
+    "dir_title": "تمام 48 خودمختار ایشیائی ممالک",
+    "dir_all_models": "All Models",
+    "dir_search_ph": "Search country, EMB, capital...",
+    "dir_empty": "No sovereign Asian state matches your current filters.",
+    "dir_reset": "Reset filters",
+    "heritage_prefix": "ورثہ",
+    "ribbon_aria": "Dual continuous strips of all 48 Asian flags and cultural heritage monuments",
+    "search_ph": "48 ممالک یا کمیشن تلاش کریں…",
+    "search_empty": "No country matches",
+    "search_quiz_cta": "48-Flag Cluster & Quiz",
+    "knowledge_kicker": "سیکھیں اور کوئز · 48",
+    "knowledge_title": "سیکھیں اور کوئز",
+    "knowledge_sub": "ایشیا کی تمام 48 خودمختار ریاستوں کا ڈیجیٹل میوزیم اور آئینی اٹلس۔",
+    "tab_cluster": "48 Countries",
+    "tab_quiz": "Quick Quiz",
+    "tab_handbook": "Ask & Search",
+    "sr_South Asia": "جنوبی ایشیا",
+    "sr_East Asia": "مشرقی ایشیا",
+    "sr_Southeast Asia": "جنوب مشرقی ایشیا",
+    "sr_Central Asia": "وسطی ایشیا",
+    "sr_West Asia": "مغربی ایشیا",
+    "verified_label": "دسمبر 2026 تصدیق شدہ",
+    "sources_heading": "بنیادی ذرائع اور قانونی نوٹس"
+  },
+  "countries": {
+    "AE": {
+      "name": "متحدہ عرب امارات",
+      "capital": "ابو ظہبی",
+      "emb_name": "متحدہ عرب امارات — مشاورتی / بلدیاتی ڈھانچہ",
+      "emb_native": "اللجنة الوطنية للانتخابات",
+      "chamber_name": "Majlis Watani Itihadi (Federal National Council)",
+      "legal_citation": "آئین (متحدہ عرب امارات), آرٹیکلز 68–92",
+      "legal_summary": "متحدہ عرب امارات — مشاورتی / بلدیاتی ڈھانچہ ایک مشاورتی / بلدیاتی ڈھانچہ ہے جس کا صدر دفتر ابو ظہبی میں ہے۔ قانونی بنیاد: آئین (متحدہ عرب امارات), آرٹیکلز 68–92۔",
+      "elections_conducted": "یہ ادارہ Majlis Watani Itihadi (Federal National Council) (Unicameral، Single Non-Transferable Vote (SNTV)) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت 25 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (متحدہ عرب امارات), آرٹیکلز 68–92 · ابو ظہبی",
+      "dispute_adjudication": "انتخابی عذرداریاں متحدہ عرب امارات کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "مشاورتی / بلدیاتی ڈھانچہ",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · آئینی بنیاد",
+          "detail": "متحدہ عرب امارات — مشاورتی / بلدیاتی ڈھانچہ (ابو ظہبی)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (متحدہ عرب امارات), آرٹیکلز 68–92"
+        },
+        {
+          "year": "2023",
+          "title": "منعقدہ انتخابات",
+          "detail": "2023-10-07"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2019-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "مشاورتی / بلدیاتی ڈھانچہ",
+          "body": "قومی انتخابی قانون کے تحت 25 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "قیادت اور تقرری",
+          "title": "آئین (متحدہ عرب امارات), آرٹیکلز 68–92",
+          "body": "ابو ظہبی"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "7 Emirates"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "متحدہ عرب امارات — مشاورتی / بلدیاتی ڈھانچہ",
+          "body": "ابو ظہبی (2019-11-01)"
+        }
+      ]
+    },
+    "AF": {
+      "name": "افغانستان",
+      "capital": "کابل",
+      "emb_name": "افغانستان — مشاورتی / بلدیاتی ڈھانچہ",
+      "emb_native": "د افغانستان د ټاکنو خپلواک کمیسیون",
+      "chamber_name": "Wolesi Jirga (House of the People)",
+      "legal_citation": "2004 آئین (معطل (2021))",
+      "legal_summary": "افغانستان — مشاورتی / بلدیاتی ڈھانچہ ایک مشاورتی / بلدیاتی ڈھانچہ ہے جس کا صدر دفتر کابل میں ہے۔ قانونی بنیاد: 2004 آئین (معطل (2021))۔",
+      "elections_conducted": "یہ ادارہ Wolesi Jirga (House of the People) (Bicameral، Not applicable) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت N/A عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "2004 آئین (معطل (2021)) · کابل",
+      "dispute_adjudication": "انتخابی عذرداریاں افغانستان کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "مشاورتی / بلدیاتی ڈھانچہ",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · آئینی بنیاد",
+          "detail": "افغانستان — مشاورتی / بلدیاتی ڈھانچہ (کابل)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "2004 آئین (معطل (2021))"
+        },
+        {
+          "year": "2018",
+          "title": "منعقدہ انتخابات",
+          "detail": "2018-10-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "مشاورتی / بلدیاتی ڈھانچہ",
+          "body": "قومی انتخابی قانون کے تحت N/A عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "قیادت اور تقرری",
+          "title": "2004 آئین (معطل (2021))",
+          "body": "کابل"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Bicameral",
+          "body": "34 Provinces"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "افغانستان — مشاورتی / بلدیاتی ڈھانچہ",
+          "body": "کابل (2018-10-01)"
+        }
+      ]
+    },
+    "AM": {
+      "name": "آرمینیا",
+      "capital": "یریوان",
+      "emb_name": "آرمینیا — خودمختار کمیشن",
+      "emb_native": "Հայաստանի Հանրապետության կենտրոնական ընտրական հանձնաժողով",
+      "chamber_name": "Azgayin Zhoghov (National Assembly)",
+      "legal_citation": "آئین (آرمینیا) (2015), آرٹیکل 194",
+      "legal_summary": "آرمینیا — خودمختار کمیشن ایک خودمختار کمیشن ہے جس کا صدر دفتر یریوان میں ہے۔ قانونی بنیاد: آئین (آرمینیا) (2015), آرٹیکل 194۔",
+      "elections_conducted": "یہ ادارہ Azgayin Zhoghov (National Assembly) (Unicameral، List Proportional Representation) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (آرمینیا) (2015), آرٹیکل 194 · یریوان",
+      "dispute_adjudication": "انتخابی عذرداریاں آرمینیا کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "105 · West Asia",
+      "timeline": [
+        {
+          "year": "1995",
+          "title": "01 · آئینی بنیاد",
+          "detail": "آرمینیا — خودمختار کمیشن (یریوان)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (آرمینیا) (2015), آرٹیکل 194"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "18",
+          "body": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "منعقدہ انتخابات",
+          "title": "List Proportional Representation",
+          "body": "یہ ادارہ Azgayin Zhoghov (National Assembly) (Unicameral، List Proportional Representation) کے انتخابات کراتا ہے۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "11 (10 Marzer & Yerevan Capital)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "آرمینیا — خودمختار کمیشن",
+          "body": "یریوان (2026-06-07)"
+        }
+      ]
+    },
+    "AZ": {
+      "name": "آذربائیجان",
+      "capital": "باکو",
+      "emb_name": "آذربائیجان — خودمختار کمیشن",
+      "emb_native": "Azərbaycan Respublikasının Mərkəzi Seçki Komissiyası",
+      "chamber_name": "آذربائیجان قومی اسمبلی",
+      "legal_citation": "آئین (آذربائیجان)",
+      "legal_summary": "آذربائیجان — خودمختار کمیشن ایک خودمختار کمیشن ہے جس کا صدر دفتر باکو میں ہے۔ قانونی بنیاد: آئین (آذربائیجان)۔",
+      "elections_conducted": "یہ ادارہ آذربائیجان قومی اسمبلی (Unicameral، First-Past-the-Post (FPTP)) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (آذربائیجان) · باکو",
+      "dispute_adjudication": "انتخابی عذرداریاں آذربائیجان کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "125 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · آئینی بنیاد",
+          "detail": "آذربائیجان — خودمختار کمیشن (باکو)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (آذربائیجان)"
+        },
+        {
+          "year": "2024",
+          "title": "منعقدہ انتخابات",
+          "detail": "2024-09-01"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "18",
+          "body": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "منعقدہ انتخابات",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "یہ ادارہ آذربائیجان قومی اسمبلی (Unicameral، First-Past-the-Post (FPTP)) کے انتخابات کراتا ہے۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "66 Districts, 12 Cities & 1 Autonomous Republic (Nakhchivan)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "آذربائیجان — خودمختار کمیشن",
+          "body": "باکو (2005-01-01)"
+        }
+      ]
+    },
+    "BD": {
+      "name": "عوامی جمہوریہ بنگلہ دیش",
+      "capital": "ڈھاکہ",
+      "emb_name": "عوامی جمہوریہ بنگلہ دیش — خودمختار کمیشن",
+      "emb_native": "বাংলাদেশ নির্বাচন কমিশন",
+      "chamber_name": "جاتیہ سنسد",
+      "legal_citation": "آئین (عوامی جمہوریہ بنگلہ دیش), آرٹیکلز 118–126",
+      "legal_summary": "عوامی جمہوریہ بنگلہ دیش — خودمختار کمیشن ایک خودمختار کمیشن ہے جس کا صدر دفتر ڈھاکہ میں ہے۔ قانونی بنیاد: آئین (عوامی جمہوریہ بنگلہ دیش), آرٹیکلز 118–126۔",
+      "elections_conducted": "یہ ادارہ جاتیہ سنسد (Unicameral، First-Past-the-Post (FPTP)) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (عوامی جمہوریہ بنگلہ دیش), آرٹیکلز 118–126 · ڈھاکہ",
+      "dispute_adjudication": "انتخابی عذرداریاں عوامی جمہوریہ بنگلہ دیش کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "350 · South Asia",
+      "timeline": [
+        {
+          "year": "1972",
+          "title": "01 · آئینی بنیاد",
+          "detail": "عوامی جمہوریہ بنگلہ دیش — خودمختار کمیشن (ڈھاکہ)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (عوامی جمہوریہ بنگلہ دیش), آرٹیکلز 118–126"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "18",
+          "body": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "منعقدہ انتخابات",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "یہ ادارہ جاتیہ سنسد (Unicameral، First-Past-the-Post (FPTP)) کے انتخابات کراتا ہے۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "8 Divisions (64 Districts)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "عوامی جمہوریہ بنگلہ دیش — خودمختار کمیشن",
+          "body": "ڈھاکہ (2026-02-12)"
+        }
+      ]
+    },
+    "BH": {
+      "name": "بحرین",
+      "capital": "منامہ",
+      "emb_name": "بحرین — حکومتی / وزارت",
+      "emb_native": "اللجنة العليا للإشراف على سلامة الانتخاب",
+      "chamber_name": "بحرین قومی اسمبلی",
+      "legal_citation": "2002 آئین (بحرین)",
+      "legal_summary": "بحرین — حکومتی / وزارت ایک حکومتی / وزارت ہے جس کا صدر دفتر منامہ میں ہے۔ قانونی بنیاد: 2002 آئین (بحرین)۔",
+      "elections_conducted": "یہ ادارہ بحرین قومی اسمبلی (Bicameral، Two-Round Majority) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت 20 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "2002 آئین (بحرین) · منامہ",
+      "dispute_adjudication": "انتخابی عذرداریاں بحرین کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "40 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · آئینی بنیاد",
+          "detail": "بحرین — حکومتی / وزارت (منامہ)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "2002 آئین (بحرین)"
+        },
+        {
+          "year": "2022",
+          "title": "منعقدہ انتخابات",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2022-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "20",
+          "body": "قومی انتخابی قانون کے تحت 20 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "منعقدہ انتخابات",
+          "title": "Two-Round Majority",
+          "body": "یہ ادارہ بحرین قومی اسمبلی (Bicameral، Two-Round Majority) کے انتخابات کراتا ہے۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Bicameral",
+          "body": "4 Governorates"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "بحرین — حکومتی / وزارت",
+          "body": "منامہ (2022-11-01)"
+        }
+      ]
+    },
+    "BN": {
+      "name": "برونائی دار السلام",
+      "capital": "بندر سری بگاوان",
+      "emb_name": "برونائی دار السلام — مشاورتی / بلدیاتی ڈھانچہ",
+      "emb_native": "Majlis Mesyuarat Negeri",
+      "chamber_name": "Majlis Mesyuarat Negara (Legislative Council)",
+      "legal_citation": "1959 آئین (معطل (1962))",
+      "legal_summary": "برونائی دار السلام — مشاورتی / بلدیاتی ڈھانچہ ایک مشاورتی / بلدیاتی ڈھانچہ ہے جس کا صدر دفتر بندر سری بگاوان میں ہے۔ قانونی بنیاد: 1959 آئین (معطل (1962))۔",
+      "elections_conducted": "یہ ادارہ Majlis Mesyuarat Negara (Legislative Council) (Unicameral، Consultative (Appointed Council)) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت N/A عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "1959 آئین (معطل (1962)) · بندر سری بگاوان",
+      "dispute_adjudication": "انتخابی عذرداریاں برونائی دار السلام کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "مشاورتی / بلدیاتی ڈھانچہ",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "1959 آئین (معطل (1962))"
+        },
+        {
+          "year": "2023",
+          "title": "منعقدہ انتخابات",
+          "detail": "2023-01-20"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2023-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "مشاورتی / بلدیاتی ڈھانچہ",
+          "body": "قومی انتخابی قانون کے تحت N/A عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "قیادت اور تقرری",
+          "title": "1959 آئین (معطل (1962))",
+          "body": "بندر سری بگاوان"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "4 Districts (Daerah)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "برونائی دار السلام — مشاورتی / بلدیاتی ڈھانچہ",
+          "body": "بندر سری بگاوان (2023-05-01)"
+        }
+      ]
+    },
+    "BT": {
+      "name": "بھوٹان",
+      "capital": "تھمپو",
+      "emb_name": "بھوٹان — خودمختار کمیشن",
+      "emb_native": "རྒྱལ་ཡོངས་འོས་བསྡུའི་ལྷན་ཚོགས།",
+      "chamber_name": "Tshogdu (National Assembly)",
+      "legal_citation": "آئین (مملکت بھوٹان), آرٹیکل 24",
+      "legal_summary": "بھوٹان — خودمختار کمیشن ایک خودمختار کمیشن ہے جس کا صدر دفتر تھمپو میں ہے۔ قانونی بنیاد: آئین (مملکت بھوٹان), آرٹیکل 24۔",
+      "elections_conducted": "یہ ادارہ Tshogdu (National Assembly) (Bicameral، First-Past-the-Post (FPTP)) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (مملکت بھوٹان), آرٹیکل 24 · تھمپو",
+      "dispute_adjudication": "انتخابی عذرداریاں بھوٹان کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "47 · South Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · آئینی بنیاد",
+          "detail": "بھوٹان — خودمختار کمیشن (تھمپو)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (مملکت بھوٹان), آرٹیکل 24"
+        },
+        {
+          "year": "2024",
+          "title": "منعقدہ انتخابات",
+          "detail": "2024-01-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "18",
+          "body": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "منعقدہ انتخابات",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "یہ ادارہ Tshogdu (National Assembly) (Bicameral، First-Past-the-Post (FPTP)) کے انتخابات کراتا ہے۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Bicameral",
+          "body": "20 Dzongkhags (Districts)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "بھوٹان — خودمختار کمیشن",
+          "body": "تھمپو (2018-10-01)"
+        }
+      ]
+    },
+    "CN": {
+      "name": "عوامی جمہوریہ چین",
+      "capital": "بیجنگ",
+      "emb_name": "عوامی جمہوریہ چین — حکومتی / وزارت",
+      "emb_native": "全国人民代表大会常务委员会",
+      "chamber_name": "قومی عوامی کانگریس (چین)",
+      "legal_citation": "آئین (عوامی جمہوریہ عوامی جمہوریہ چین) (1982)",
+      "legal_summary": "عوامی جمہوریہ چین — حکومتی / وزارت ایک حکومتی / وزارت ہے جس کا صدر دفتر بیجنگ میں ہے۔ قانونی بنیاد: آئین (عوامی جمہوریہ عوامی جمہوریہ چین) (1982)۔",
+      "elections_conducted": "یہ ادارہ قومی عوامی کانگریس (چین) (Unicameral، Indirect Tiered Congress) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (عوامی جمہوریہ عوامی جمہوریہ چین) (1982) · بیجنگ",
+      "dispute_adjudication": "انتخابی عذرداریاں عوامی جمہوریہ چین کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "2,977 · East Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · آئینی بنیاد",
+          "detail": "عوامی جمہوریہ چین — حکومتی / وزارت (بیجنگ)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (عوامی جمہوریہ عوامی جمہوریہ چین) (1982)"
+        },
+        {
+          "year": "2023",
+          "title": "منعقدہ انتخابات",
+          "detail": "2023-03-05"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "18",
+          "body": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "منعقدہ انتخابات",
+          "title": "Indirect Tiered Congress",
+          "body": "یہ ادارہ قومی عوامی کانگریس (چین) (Unicameral، Indirect Tiered Congress) کے انتخابات کراتا ہے۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "34 (23 Provinces, 5 Autonomous Regions, 4 Municipalities & 2 SARs)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "عوامی جمہوریہ چین — حکومتی / وزارت",
+          "body": "بیجنگ (2020-01-01)"
+        }
+      ]
+    },
+    "CY": {
+      "name": "قبرص",
+      "capital": "نیکوسیا",
+      "emb_name": "قبرص — حکومتی / وزارت",
+      "emb_native": "Κεντρική Υπηρεσία Εκλογών",
+      "chamber_name": "ایوان نمائندگان (قبرص)",
+      "legal_citation": "آئین (جمہوریہ قبرص) (1960), آرٹیکل 62",
+      "legal_summary": "قبرص — حکومتی / وزارت ایک حکومتی / وزارت ہے جس کا صدر دفتر نیکوسیا میں ہے۔ قانونی بنیاد: آئین (جمہوریہ قبرص) (1960), آرٹیکل 62۔",
+      "elections_conducted": "یہ ادارہ ایوان نمائندگان (قبرص) (Unicameral، List Proportional Representation) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (جمہوریہ قبرص) (1960), آرٹیکل 62 · نیکوسیا",
+      "dispute_adjudication": "انتخابی عذرداریاں قبرص کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "56 · West Asia",
+      "timeline": [
+        {
+          "year": "1960",
+          "title": "01 · آئینی بنیاد",
+          "detail": "قبرص — حکومتی / وزارت (نیکوسیا)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (جمہوریہ قبرص) (1960), آرٹیکل 62"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "18",
+          "body": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "منعقدہ انتخابات",
+          "title": "List Proportional Representation",
+          "body": "یہ ادارہ ایوان نمائندگان (قبرص) (Unicameral، List Proportional Representation) کے انتخابات کراتا ہے۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "قبرص — حکومتی / وزارت",
+          "body": "نیکوسیا (2021-06-01)"
+        }
+      ]
+    },
+    "GE": {
+      "name": "جارجیا",
+      "capital": "تفلیس",
+      "emb_name": "جارجیا — خودمختار کمیشن",
+      "emb_native": "საქართველოს ცენტრალური საარჩევნო კომისია",
+      "chamber_name": "Sakartvelos Parlamenti (Parliament)",
+      "legal_citation": "آئین (جارجیا)",
+      "legal_summary": "جارجیا — خودمختار کمیشن ایک خودمختار کمیشن ہے جس کا صدر دفتر تفلیس میں ہے۔ قانونی بنیاد: آئین (جارجیا)۔",
+      "elections_conducted": "یہ ادارہ Sakartvelos Parlamenti (Parliament) (Unicameral، List Proportional Representation) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (جارجیا) · تفلیس",
+      "dispute_adjudication": "انتخابی عذرداریاں جارجیا کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "150 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · آئینی بنیاد",
+          "detail": "جارجیا — خودمختار کمیشن (تفلیس)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (جارجیا)"
+        },
+        {
+          "year": "2024",
+          "title": "منعقدہ انتخابات",
+          "detail": "2024-10-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "18",
+          "body": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "منعقدہ انتخابات",
+          "title": "List Proportional Representation",
+          "body": "یہ ادارہ Sakartvelos Parlamenti (Parliament) (Unicameral، List Proportional Representation) کے انتخابات کراتا ہے۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "12 (9 Regions, 2 Autonomous Republics & Tbilisi Capital)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "جارجیا — خودمختار کمیشن",
+          "body": "تفلیس (2005-01-01)"
+        }
+      ]
+    },
+    "ID": {
+      "name": "انڈونیشیا",
+      "capital": "جکارتا",
+      "emb_name": "انڈونیشیا — خودمختار کمیشن",
+      "emb_native": "Komisi Pemilihan Umum Republik Indonesia",
+      "chamber_name": "Dewan Perwakilan Rakyat (House of Representatives)",
+      "legal_citation": "1945 آئین (آرٹیکل 22E)",
+      "legal_summary": "انڈونیشیا — خودمختار کمیشن ایک خودمختار کمیشن ہے جس کا صدر دفتر جکارتا میں ہے۔ قانونی بنیاد: 1945 آئین (آرٹیکل 22E)۔",
+      "elections_conducted": "یہ ادارہ Dewan Perwakilan Rakyat (House of Representatives) (Unicameral، List Proportional Representation) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت 17 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "1945 آئین (آرٹیکل 22E) · جکارتا",
+      "dispute_adjudication": "انتخابی عذرداریاں انڈونیشیا کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "580 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · آئینی بنیاد",
+          "detail": "انڈونیشیا — خودمختار کمیشن (جکارتا)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "1945 آئین (آرٹیکل 22E)"
+        },
+        {
+          "year": "2024",
+          "title": "منعقدہ انتخابات",
+          "detail": "2024-02-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "17",
+          "body": "قومی انتخابی قانون کے تحت 17 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "منعقدہ انتخابات",
+          "title": "List Proportional Representation",
+          "body": "یہ ادارہ Dewan Perwakilan Rakyat (House of Representatives) (Unicameral، List Proportional Representation) کے انتخابات کراتا ہے۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "38 Provinces (including Special Regions)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "انڈونیشیا — خودمختار کمیشن",
+          "body": "جکارتا (2024-02-01)"
+        }
+      ]
+    },
+    "IL": {
+      "name": "اسرائیل",
+      "capital": "یروشلم",
+      "emb_name": "اسرائیل — مخلوط نگرانی",
+      "emb_native": "ועדת הבחירות המרכזית",
+      "chamber_name": "کنیست",
+      "legal_citation": "بنیادی قانون: کنیسٹ (1958)",
+      "legal_summary": "اسرائیل — مخلوط نگرانی ایک مخلوط نگرانی ہے جس کا صدر دفتر یروشلم میں ہے۔ قانونی بنیاد: بنیادی قانون: کنیسٹ (1958)۔",
+      "elections_conducted": "یہ ادارہ کنیست (Unicameral، List Proportional Representation) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "بنیادی قانون: کنیسٹ (1958) · یروشلم",
+      "dispute_adjudication": "انتخابی عذرداریاں اسرائیل کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "120 · West Asia",
+      "timeline": [
+        {
+          "year": "1949",
+          "title": "01 · آئینی بنیاد",
+          "detail": "اسرائیل — مخلوط نگرانی (یروشلم)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "بنیادی قانون: کنیسٹ (1958)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "18",
+          "body": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "منعقدہ انتخابات",
+          "title": "List Proportional Representation",
+          "body": "یہ ادارہ کنیست (Unicameral، List Proportional Representation) کے انتخابات کراتا ہے۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "اسرائیل — مخلوط نگرانی",
+          "body": "یروشلم (2005-01-01)"
+        }
+      ]
+    },
+    "IN": {
+      "name": "بھارت",
+      "capital": "نئی دہلی",
+      "emb_name": "الیکشن کمیشن آف انڈیا",
+      "emb_native": "भारत निर्वाचन आयोग",
+      "chamber_name": "پارلیمان بھارت",
+      "legal_citation": "آئین (بھارت), آرٹیکل 324",
+      "legal_summary": "الیکشن کمیشن آف انڈیا ایک خودمختار کمیشن ہے جس کا صدر دفتر نئی دہلی میں ہے۔ قانونی بنیاد: آئین (بھارت), آرٹیکل 324۔",
+      "elections_conducted": "یہ ادارہ پارلیمان بھارت (Bicameral، First-Past-the-Post (FPTP)) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (بھارت), آرٹیکل 324 · نئی دہلی",
+      "dispute_adjudication": "انتخابی عذرداریاں بھارت کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "543 · South Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · آئینی بنیاد",
+          "detail": "آئین (بھارت), آرٹیکل 324 · 1950"
+        },
+        {
+          "year": "1951",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "الیکشن کمیشن آف انڈیا · 1951"
+        },
+        {
+          "year": "2013",
+          "title": "EVM + VVPAT",
+          "detail": "EVM + VVPAT · 2013"
+        },
+        {
+          "year": "2023",
+          "title": "قیادت اور تقرری",
+          "detail": "الیکشن کمیشن آف انڈیا · 2023"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "18",
+          "body": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "منعقدہ انتخابات",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "یہ ادارہ پارلیمان بھارت (Bicameral، First-Past-the-Post (FPTP)) کے انتخابات کراتا ہے۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Bicameral",
+          "body": "36 (28 States & 8 Union Territories)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "الیکشن کمیشن آف انڈیا",
+          "body": "نئی دہلی (2022-08-01)"
+        }
+      ]
+    },
+    "IQ": {
+      "name": "عراق",
+      "capital": "بغداد",
+      "emb_name": "عراق — خودمختار کمیشن",
+      "emb_native": "المفوضية العليا المستقلة للانتخابات",
+      "chamber_name": "Council of Representatives of Iraq",
+      "legal_citation": "2005 آئین (عراق), آرٹیکل 102",
+      "legal_summary": "عراق — خودمختار کمیشن ایک خودمختار کمیشن ہے جس کا صدر دفتر بغداد میں ہے۔ قانونی بنیاد: 2005 آئین (عراق), آرٹیکل 102۔",
+      "elections_conducted": "یہ ادارہ Council of Representatives of Iraq (Unicameral، Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "2005 آئین (عراق), آرٹیکل 102 · بغداد",
+      "dispute_adjudication": "انتخابی عذرداریاں عراق کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "329 · West Asia",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · آئینی بنیاد",
+          "detail": "عراق — خودمختار کمیشن (بغداد)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "2005 آئین (عراق), آرٹیکل 102"
+        },
+        {
+          "year": "2025",
+          "title": "منعقدہ انتخابات",
+          "detail": "2025-11-11"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2022-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "18",
+          "body": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "منعقدہ انتخابات",
+          "title": "Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)",
+          "body": "یہ ادارہ Council of Representatives of Iraq (Unicameral، Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) کے انتخابات کراتا ہے۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "19 Governorates (including 4 in Kurdistan Region)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "عراق — خودمختار کمیشن",
+          "body": "بغداد (2022-01-01)"
+        }
+      ]
+    },
+    "IR": {
+      "name": "ایران",
+      "capital": "تہران، ایران",
+      "emb_name": "شوریٰ نگہبان",
+      "emb_native": "شورای نگهبان و ستاد انتخابات کشور",
+      "chamber_name": "مجلس ایران",
+      "legal_citation": "آئین (اسلامی جمہوریہ ایران), آرٹیکل 99",
+      "legal_summary": "شوریٰ نگہبان ایک مخلوط نگرانی ہے جس کا صدر دفتر تہران، ایران میں ہے۔ قانونی بنیاد: آئین (اسلامی جمہوریہ ایران), آرٹیکل 99۔",
+      "elections_conducted": "یہ ادارہ مجلس ایران (Unicameral، Two-Round Majority) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (اسلامی جمہوریہ ایران), آرٹیکل 99 · تہران، ایران",
+      "dispute_adjudication": "انتخابی عذرداریاں ایران کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "290 · South Asia",
+      "timeline": [
+        {
+          "year": "1979",
+          "title": "01 · آئینی بنیاد",
+          "detail": "شوریٰ نگہبان (تہران، ایران)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (اسلامی جمہوریہ ایران), آرٹیکل 99"
+        },
+        {
+          "year": "2024",
+          "title": "منعقدہ انتخابات",
+          "detail": "2024-05-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2022-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "18",
+          "body": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "منعقدہ انتخابات",
+          "title": "Two-Round Majority",
+          "body": "یہ ادارہ مجلس ایران (Unicameral، Two-Round Majority) کے انتخابات کراتا ہے۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "31 Provinces"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "شوریٰ نگہبان",
+          "body": "تہران، ایران (2022-05-01)"
+        }
+      ]
+    },
+    "JO": {
+      "name": "اردن",
+      "capital": "عمان",
+      "emb_name": "اردن — خودمختار کمیشن",
+      "emb_native": "الهيئة المستقلة للانتخاب",
+      "chamber_name": "Majlis Al-Nuwaab (House of Representatives)",
+      "legal_citation": "آئین (اردن) (2011 ترامیم), آرٹیکل 67",
+      "legal_summary": "اردن — خودمختار کمیشن ایک خودمختار کمیشن ہے جس کا صدر دفتر عمان میں ہے۔ قانونی بنیاد: آئین (اردن) (2011 ترامیم), آرٹیکل 67۔",
+      "elections_conducted": "یہ ادارہ Majlis Al-Nuwaab (House of Representatives) (Bicameral، Parallel / Mixed Dual-Ballot) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (اردن) (2011 ترامیم), آرٹیکل 67 · عمان",
+      "dispute_adjudication": "انتخابی عذرداریاں اردن کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "138 · West Asia",
+      "timeline": [
+        {
+          "year": "2012",
+          "title": "01 · آئینی بنیاد",
+          "detail": "اردن — خودمختار کمیشن (عمان)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (اردن) (2011 ترامیم), آرٹیکل 67"
+        },
+        {
+          "year": "2024",
+          "title": "منعقدہ انتخابات",
+          "detail": "2024-09-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2024-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "18",
+          "body": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "منعقدہ انتخابات",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "یہ ادارہ Majlis Al-Nuwaab (House of Representatives) (Bicameral، Parallel / Mixed Dual-Ballot) کے انتخابات کراتا ہے۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Bicameral",
+          "body": "12 Governorates"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "اردن — خودمختار کمیشن",
+          "body": "عمان (2024-10-01)"
+        }
+      ]
+    },
+    "JP": {
+      "name": "جاپان",
+      "capital": "توکیو",
+      "emb_name": "جاپان — حکومتی / وزارت",
+      "emb_native": "中央選挙管理会",
+      "chamber_name": "پارلیمان جاپان",
+      "legal_citation": "آئین (جاپان) (1947), آرٹیکلز 43–47",
+      "legal_summary": "جاپان — حکومتی / وزارت ایک حکومتی / وزارت ہے جس کا صدر دفتر توکیو میں ہے۔ قانونی بنیاد: آئین (جاپان) (1947), آرٹیکلز 43–47۔",
+      "elections_conducted": "یہ ادارہ پارلیمان جاپان (Bicameral، Parallel / Mixed Dual-Ballot) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (جاپان) (1947), آرٹیکلز 43–47 · توکیو",
+      "dispute_adjudication": "انتخابی عذرداریاں جاپان کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "465 · East Asia",
+      "timeline": [
+        {
+          "year": "1952",
+          "title": "01 · آئینی بنیاد",
+          "detail": "جاپان — حکومتی / وزارت (توکیو)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (جاپان) (1947), آرٹیکلز 43–47"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "18",
+          "body": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "منعقدہ انتخابات",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "یہ ادارہ پارلیمان جاپان (Bicameral، Parallel / Mixed Dual-Ballot) کے انتخابات کراتا ہے۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Bicameral",
+          "body": "47 Prefectures"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "جاپان — حکومتی / وزارت",
+          "body": "توکیو (2022-07-01)"
+        }
+      ]
+    },
+    "KG": {
+      "name": "کرغیزستان",
+      "capital": "بشکیک",
+      "emb_name": "کرغیزستان — خودمختار کمیشن",
+      "emb_native": "Кыргыз Республикасынын Борбордук шайлоо комиссиясы",
+      "chamber_name": "Jogorku Kenesh (Supreme Council)",
+      "legal_citation": "آئین (کرغیزستان) (2021), آرٹیکلز 2 & 107",
+      "legal_summary": "کرغیزستان — خودمختار کمیشن ایک خودمختار کمیشن ہے جس کا صدر دفتر بشکیک میں ہے۔ قانونی بنیاد: آئین (کرغیزستان) (2021), آرٹیکلز 2 & 107۔",
+      "elections_conducted": "یہ ادارہ Jogorku Kenesh (Supreme Council) (Unicameral، Single Non-Transferable Vote (SNTV)) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (کرغیزستان) (2021), آرٹیکلز 2 & 107 · بشکیک",
+      "dispute_adjudication": "انتخابی عذرداریاں کرغیزستان کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "90 · Central Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · آئینی بنیاد",
+          "detail": "کرغیزستان — خودمختار کمیشن (بشکیک)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (کرغیزستان) (2021), آرٹیکلز 2 & 107"
+        },
+        {
+          "year": "2025",
+          "title": "منعقدہ انتخابات",
+          "detail": "2025-11-30"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2021-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "18",
+          "body": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "منعقدہ انتخابات",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "یہ ادارہ Jogorku Kenesh (Supreme Council) (Unicameral، Single Non-Transferable Vote (SNTV)) کے انتخابات کراتا ہے۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "9 (7 Regions & 2 Cities: Bishkek, Osh)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "کرغیزستان — خودمختار کمیشن",
+          "body": "بشکیک (2021-11-01)"
+        }
+      ]
+    },
+    "KH": {
+      "name": "کمبوڈیا",
+      "capital": "پنوم پن",
+      "emb_name": "کمبوڈیا — خودمختار کمیشن",
+      "emb_native": "គណៈកម្មាធិការជាតិរៀបចំការបោះឆ្នោត",
+      "chamber_name": "کمبوڈیا پارلیمان",
+      "legal_citation": "آئین (کمبوڈیا) (آرٹیکل 150 نیا)",
+      "legal_summary": "کمبوڈیا — خودمختار کمیشن ایک خودمختار کمیشن ہے جس کا صدر دفتر پنوم پن میں ہے۔ قانونی بنیاد: آئین (کمبوڈیا) (آرٹیکل 150 نیا)۔",
+      "elections_conducted": "یہ ادارہ کمبوڈیا پارلیمان (Bicameral، List Proportional Representation) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (کمبوڈیا) (آرٹیکل 150 نیا) · پنوم پن",
+      "dispute_adjudication": "انتخابی عذرداریاں کمبوڈیا کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "125 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1997",
+          "title": "01 · آئینی بنیاد",
+          "detail": "کمبوڈیا — خودمختار کمیشن (پنوم پن)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (کمبوڈیا) (آرٹیکل 150 نیا)"
+        },
+        {
+          "year": "2023",
+          "title": "منعقدہ انتخابات",
+          "detail": "2023-07-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2019-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "18",
+          "body": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "منعقدہ انتخابات",
+          "title": "List Proportional Representation",
+          "body": "یہ ادارہ کمبوڈیا پارلیمان (Bicameral، List Proportional Representation) کے انتخابات کراتا ہے۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Bicameral",
+          "body": "25 (24 Provinces & Phnom Penh Municipality)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "کمبوڈیا — خودمختار کمیشن",
+          "body": "پنوم پن (2019-12-01)"
+        }
+      ]
+    },
+    "KP": {
+      "name": "شمالی کوریا",
+      "capital": "پیانگ یانگ",
+      "emb_name": "شمالی کوریا — حکومتی / وزارت",
+      "emb_native": "조선민주주의인민공화국 중앙선거지도위원회",
+      "chamber_name": "Choe Go In Min Hoe Ui (Supreme People's Assembly)",
+      "legal_citation": "سوشلسٹ آئین (شمالی کوریا)",
+      "legal_summary": "شمالی کوریا — حکومتی / وزارت ایک حکومتی / وزارت ہے جس کا صدر دفتر پیانگ یانگ میں ہے۔ قانونی بنیاد: سوشلسٹ آئین (شمالی کوریا)۔",
+      "elections_conducted": "یہ ادارہ Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral، Single-Candidate Constituency (State-Guided)) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت 17 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "سوشلسٹ آئین (شمالی کوریا) · پیانگ یانگ",
+      "dispute_adjudication": "انتخابی عذرداریاں شمالی کوریا کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "687 · East Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "سوشلسٹ آئین (شمالی کوریا)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "17",
+          "body": "قومی انتخابی قانون کے تحت 17 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "منعقدہ انتخابات",
+          "title": "Single-Candidate Constituency (State-Guided)",
+          "body": "یہ ادارہ Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral، Single-Candidate Constituency (State-Guided)) کے انتخابات کراتا ہے۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "9 Provinces & 4 Special Cities"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "شمالی کوریا — حکومتی / وزارت",
+          "body": "پیانگ یانگ (2005-01-01)"
+        }
+      ]
+    },
+    "KR": {
+      "name": "جنوبی کوریا",
+      "capital": "سؤل",
+      "emb_name": "جنوبی کوریا — خودمختار کمیشن",
+      "emb_native": "중앙선거관리위원회",
+      "chamber_name": "Kuk Hoe (National Assembly)",
+      "legal_citation": "آئین جمہوریہ Korea, آرٹیکلز 114–116",
+      "legal_summary": "جنوبی کوریا — خودمختار کمیشن ایک خودمختار کمیشن ہے جس کا صدر دفتر سؤل میں ہے۔ قانونی بنیاد: آئین جمہوریہ Korea, آرٹیکلز 114–116۔",
+      "elections_conducted": "یہ ادارہ Kuk Hoe (National Assembly) (Unicameral، Semi-Mixed-Member Proportional) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین جمہوریہ Korea, آرٹیکلز 114–116 · سؤل",
+      "dispute_adjudication": "انتخابی عذرداریاں جنوبی کوریا کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "300 · East Asia",
+      "timeline": [
+        {
+          "year": "1963",
+          "title": "01 · آئینی بنیاد",
+          "detail": "جنوبی کوریا — خودمختار کمیشن (سؤل)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین جمہوریہ Korea, آرٹیکلز 114–116"
+        },
+        {
+          "year": "2024",
+          "title": "منعقدہ انتخابات",
+          "detail": "2024-04-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "18",
+          "body": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "منعقدہ انتخابات",
+          "title": "Semi-Mixed-Member Proportional",
+          "body": "یہ ادارہ Kuk Hoe (National Assembly) (Unicameral، Semi-Mixed-Member Proportional) کے انتخابات کراتا ہے۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "17 (9 Provinces, 6 Metropolitan Cities, 1 Special City & 1 Self-Governing City)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "جنوبی کوریا — خودمختار کمیشن",
+          "body": "سؤل (2005-01-01)"
+        }
+      ]
+    },
+    "KW": {
+      "name": "کویت",
+      "capital": "کویت شہر",
+      "emb_name": "کویت — حکومتی / وزارت",
+      "emb_native": "إدارة شؤون الانتخابات",
+      "chamber_name": "Majles Al-Ommah (National Assembly)",
+      "legal_citation": "1962 آئین (کویت) (معطل (2024))",
+      "legal_summary": "کویت — حکومتی / وزارت ایک حکومتی / وزارت ہے جس کا صدر دفتر کویت شہر میں ہے۔ قانونی بنیاد: 1962 آئین (کویت) (معطل (2024))۔",
+      "elections_conducted": "یہ ادارہ Majles Al-Ommah (National Assembly) (Unicameral، Single Non-Transferable Vote (SNTV)) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت 21 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "1962 آئین (کویت) (معطل (2024)) · کویت شہر",
+      "dispute_adjudication": "انتخابی عذرداریاں کویت کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "65 · West Asia",
+      "timeline": [
+        {
+          "year": "1962",
+          "title": "01 · آئینی بنیاد",
+          "detail": "کویت — حکومتی / وزارت (کویت شہر)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "1962 آئین (کویت) (معطل (2024))"
+        },
+        {
+          "year": "2024",
+          "title": "منعقدہ انتخابات",
+          "detail": "2024-04-04"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "21",
+          "body": "قومی انتخابی قانون کے تحت 21 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "منعقدہ انتخابات",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "یہ ادارہ Majles Al-Ommah (National Assembly) (Unicameral، Single Non-Transferable Vote (SNTV)) کے انتخابات کراتا ہے۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "6 Governorates"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "کویت — حکومتی / وزارت",
+          "body": "کویت شہر (2024-02-01)"
+        }
+      ]
+    },
+    "KZ": {
+      "name": "قزاقستان",
+      "capital": "آستانہ",
+      "emb_name": "قزاقستان — خودمختار کمیشن",
+      "emb_native": "Қазақстан Республикасы Орталық сайлау комиссиясы",
+      "chamber_name": "Kurultai",
+      "legal_citation": "2026 ترمیم شدہ آئین (قزاقستان)",
+      "legal_summary": "قزاقستان — خودمختار کمیشن ایک خودمختار کمیشن ہے جس کا صدر دفتر آستانہ میں ہے۔ قانونی بنیاد: 2026 ترمیم شدہ آئین (قزاقستان)۔",
+      "elections_conducted": "یہ ادارہ Kurultai (Unicameral، List Proportional Representation) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "2026 ترمیم شدہ آئین (قزاقستان) · آستانہ",
+      "dispute_adjudication": "انتخابی عذرداریاں قزاقستان کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "145 · Central Asia",
+      "timeline": [
+        {
+          "year": "1993",
+          "title": "منعقدہ انتخابات",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "1995",
+          "title": "01 · آئینی بنیاد",
+          "detail": "قزاقستان — خودمختار کمیشن (آستانہ)"
+        },
+        {
+          "year": "2023",
+          "title": "منعقدہ انتخابات",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2026-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "18",
+          "body": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "منعقدہ انتخابات",
+          "title": "List Proportional Representation",
+          "body": "یہ ادارہ Kurultai (Unicameral، List Proportional Representation) کے انتخابات کراتا ہے۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "20 (17 Regions & 3 Cities: Astana, Almaty, Shymkent)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "قزاقستان — خودمختار کمیشن",
+          "body": "آستانہ (2026-07-01)"
+        }
+      ]
+    },
+    "LA": {
+      "name": "لاؤس",
+      "capital": "وینتیان",
+      "emb_name": "لاؤس — حکومتی / وزارت",
+      "emb_native": "ຄະນະກຳມະການເລືອກຕັ້ງລະດັບຊາດ",
+      "chamber_name": "Sapha Heng Xat (National Assembly)",
+      "legal_citation": "آئین (لاؤس)",
+      "legal_summary": "لاؤس — حکومتی / وزارت ایک حکومتی / وزارت ہے جس کا صدر دفتر وینتیان میں ہے۔ قانونی بنیاد: آئین (لاؤس)۔",
+      "elections_conducted": "یہ ادارہ Sapha Heng Xat (National Assembly) (Unicameral، First-Past-the-Post (FPTP)) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (لاؤس) · وینتیان",
+      "dispute_adjudication": "انتخابی عذرداریاں لاؤس کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "175 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (لاؤس)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "18",
+          "body": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "منعقدہ انتخابات",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "یہ ادارہ Sapha Heng Xat (National Assembly) (Unicameral، First-Past-the-Post (FPTP)) کے انتخابات کراتا ہے۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "18 (17 Provinces & Vientiane Prefecture)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "لاؤس — حکومتی / وزارت",
+          "body": "وینتیان (2026-02-22)"
+        }
+      ]
+    },
+    "LB": {
+      "name": "لبنان",
+      "capital": "بیروت",
+      "emb_name": "لبنان — مخلوط نگرانی",
+      "emb_native": "هيئة الإشراف على الانتخابات",
+      "chamber_name": "Majlis Al-Nuwwab (National Assembly)",
+      "legal_citation": "آئین (لبنان)",
+      "legal_summary": "لبنان — مخلوط نگرانی ایک مخلوط نگرانی ہے جس کا صدر دفتر بیروت میں ہے۔ قانونی بنیاد: آئین (لبنان)۔",
+      "elections_conducted": "یہ ادارہ Majlis Al-Nuwwab (National Assembly) (Unicameral، List Proportional Representation) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت 21 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (لبنان) · بیروت",
+      "dispute_adjudication": "انتخابی عذرداریاں لبنان کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "128 · West Asia",
+      "timeline": [
+        {
+          "year": "2017",
+          "title": "01 · آئینی بنیاد",
+          "detail": "لبنان — مخلوط نگرانی (بیروت)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (لبنان)"
+        },
+        {
+          "year": "2022",
+          "title": "منعقدہ انتخابات",
+          "detail": "2022-05-15"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "21",
+          "body": "قومی انتخابی قانون کے تحت 21 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "منعقدہ انتخابات",
+          "title": "List Proportional Representation",
+          "body": "یہ ادارہ Majlis Al-Nuwwab (National Assembly) (Unicameral، List Proportional Representation) کے انتخابات کراتا ہے۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "9 Governorates"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "لبنان — مخلوط نگرانی",
+          "body": "بیروت (2020-01-01)"
+        }
+      ]
+    },
+    "LK": {
+      "name": "سری لنکا",
+      "capital": "کولمبو",
+      "emb_name": "سری لنکا — خودمختار کمیشن",
+      "emb_native": "මැතිවරණ කොමිෂන් සභාව",
+      "chamber_name": "Parliament",
+      "legal_citation": "آئین (سری لنکا), باب XIV A (19th & 21st ترامیم)",
+      "legal_summary": "سری لنکا — خودمختار کمیشن ایک خودمختار کمیشن ہے جس کا صدر دفتر کولمبو میں ہے۔ قانونی بنیاد: آئین (سری لنکا), باب XIV A (19th & 21st ترامیم)۔",
+      "elections_conducted": "یہ ادارہ Parliament (Unicameral، List Proportional Representation) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (سری لنکا), باب XIV A (19th & 21st ترامیم) · کولمبو",
+      "dispute_adjudication": "انتخابی عذرداریاں سری لنکا کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "225 · South Asia",
+      "timeline": [
+        {
+          "year": "2015",
+          "title": "01 · آئینی بنیاد",
+          "detail": "سری لنکا — خودمختار کمیشن (کولمبو)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (سری لنکا), باب XIV A (19th & 21st ترامیم)"
+        },
+        {
+          "year": "2024",
+          "title": "منعقدہ انتخابات",
+          "detail": "2024-11-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "18",
+          "body": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "منعقدہ انتخابات",
+          "title": "List Proportional Representation",
+          "body": "یہ ادارہ Parliament (Unicameral، List Proportional Representation) کے انتخابات کراتا ہے۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "9 Provinces (25 Districts)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "سری لنکا — خودمختار کمیشن",
+          "body": "کولمبو (2005-01-01)"
+        }
+      ]
+    },
+    "MM": {
+      "name": "میانمار",
+      "capital": "نیپیداو",
+      "emb_name": "میانمار — حکومتی / وزارت",
+      "emb_native": "ပြည်ထောင်စု ရွေးကောက်ပွဲ ကော်မရှင်",
+      "chamber_name": "Pyithu Hluttaw (House of Representatives)",
+      "legal_citation": "2008 آئین (آرٹیکلز 398–403)",
+      "legal_summary": "میانمار — حکومتی / وزارت ایک حکومتی / وزارت ہے جس کا صدر دفتر نیپیداو میں ہے۔ قانونی بنیاد: 2008 آئین (آرٹیکلز 398–403)۔",
+      "elections_conducted": "یہ ادارہ Pyithu Hluttaw (House of Representatives) (Bicameral، First-Past-the-Post (FPTP)) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "2008 آئین (آرٹیکلز 398–403) · نیپیداو",
+      "dispute_adjudication": "انتخابی عذرداریاں میانمار کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "440 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2010",
+          "title": "01 · آئینی بنیاد",
+          "detail": "میانمار — حکومتی / وزارت (نیپیداو)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "2008 آئین (آرٹیکلز 398–403)"
+        },
+        {
+          "year": "2020",
+          "title": "منعقدہ انتخابات",
+          "detail": "2020-11-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2022-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "18",
+          "body": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "منعقدہ انتخابات",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "یہ ادارہ Pyithu Hluttaw (House of Representatives) (Bicameral، First-Past-the-Post (FPTP)) کے انتخابات کراتا ہے۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Bicameral",
+          "body": "15 (7 Regions, 7 States & Naypyidaw Union Territory)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "میانمار — حکومتی / وزارت",
+          "body": "نیپیداو (2022-03-01)"
+        }
+      ]
+    },
+    "MN": {
+      "name": "منگولیا",
+      "capital": "اولان‌ باتور",
+      "emb_name": "منگولیا — خودمختار کمیشن",
+      "emb_native": "Монгол Улсын Сонгуулийн Ерөнхий Хороо",
+      "chamber_name": "Ulsiin Ih Hural (State Great Hural)",
+      "legal_citation": "آئین (منگولیا) (1992)",
+      "legal_summary": "منگولیا — خودمختار کمیشن ایک خودمختار کمیشن ہے جس کا صدر دفتر اولان‌ باتور میں ہے۔ قانونی بنیاد: آئین (منگولیا) (1992)۔",
+      "elections_conducted": "یہ ادارہ Ulsiin Ih Hural (State Great Hural) (Unicameral، Parallel / Mixed Dual-Ballot) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (منگولیا) (1992) · اولان‌ باتور",
+      "dispute_adjudication": "انتخابی عذرداریاں منگولیا کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "126 · East Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · آئینی بنیاد",
+          "detail": "منگولیا — خودمختار کمیشن (اولان‌ باتور)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (منگولیا) (1992)"
+        },
+        {
+          "year": "2024",
+          "title": "منعقدہ انتخابات",
+          "detail": "2024-06-28"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2024-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "18",
+          "body": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "منعقدہ انتخابات",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "یہ ادارہ Ulsiin Ih Hural (State Great Hural) (Unicameral، Parallel / Mixed Dual-Ballot) کے انتخابات کراتا ہے۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "22 (21 Aimags & Ulaanbaatar Capital City)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "منگولیا — خودمختار کمیشن",
+          "body": "اولان‌ باتور (2024-06-01)"
+        }
+      ]
+    },
+    "MV": {
+      "name": "مالدیپ",
+      "capital": "مالے",
+      "emb_name": "مالدیپ — خودمختار کمیشن",
+      "emb_native": "އިލެކްޝަންސް ކޮމިޝަން",
+      "chamber_name": "عوامی مجلس",
+      "legal_citation": "آئین (جمہوریہ مالدیپ) (2008), آرٹیکلز 167–178",
+      "legal_summary": "مالدیپ — خودمختار کمیشن ایک خودمختار کمیشن ہے جس کا صدر دفتر مالے میں ہے۔ قانونی بنیاد: آئین (جمہوریہ مالدیپ) (2008), آرٹیکلز 167–178۔",
+      "elections_conducted": "یہ ادارہ عوامی مجلس (Unicameral، First-Past-the-Post (FPTP)) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (جمہوریہ مالدیپ) (2008), آرٹیکلز 167–178 · مالے",
+      "dispute_adjudication": "انتخابی عذرداریاں مالدیپ کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "93 · South Asia",
+      "timeline": [
+        {
+          "year": "2008",
+          "title": "01 · آئینی بنیاد",
+          "detail": "مالدیپ — خودمختار کمیشن (مالے)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (جمہوریہ مالدیپ) (2008), آرٹیکلز 167–178"
+        },
+        {
+          "year": "2024",
+          "title": "منعقدہ انتخابات",
+          "detail": "2024-04-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "18",
+          "body": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "منعقدہ انتخابات",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "یہ ادارہ عوامی مجلس (Unicameral، First-Past-the-Post (FPTP)) کے انتخابات کراتا ہے۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "20 Atolls & 5 Cities"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "مالدیپ — خودمختار کمیشن",
+          "body": "مالے (2024-04-01)"
+        }
+      ]
+    },
+    "MY": {
+      "name": "ملائیشیا",
+      "capital": "کوالا لمپور",
+      "emb_name": "ملائیشیا — خودمختار کمیشن",
+      "emb_native": "Suruhanjaya Pilihan Raya Malaysia",
+      "chamber_name": "پارلیمان ملائیشیا",
+      "legal_citation": "وفاقی آئین (ملائیشیا), آرٹیکلز 113–120",
+      "legal_summary": "ملائیشیا — خودمختار کمیشن ایک خودمختار کمیشن ہے جس کا صدر دفتر کوالا لمپور میں ہے۔ قانونی بنیاد: وفاقی آئین (ملائیشیا), آرٹیکلز 113–120۔",
+      "elections_conducted": "یہ ادارہ پارلیمان ملائیشیا (Bicameral، First-Past-the-Post (FPTP)) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "وفاقی آئین (ملائیشیا), آرٹیکلز 113–120 · کوالا لمپور",
+      "dispute_adjudication": "انتخابی عذرداریاں ملائیشیا کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "223 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1957",
+          "title": "01 · آئینی بنیاد",
+          "detail": "ملائیشیا — خودمختار کمیشن (کوالا لمپور)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "وفاقی آئین (ملائیشیا), آرٹیکلز 113–120"
+        },
+        {
+          "year": "2022",
+          "title": "منعقدہ انتخابات",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2022-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "18",
+          "body": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "منعقدہ انتخابات",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "یہ ادارہ پارلیمان ملائیشیا (Bicameral، First-Past-the-Post (FPTP)) کے انتخابات کراتا ہے۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Bicameral",
+          "body": "16 (13 States & 3 Federal Territories)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "ملائیشیا — خودمختار کمیشن",
+          "body": "کوالا لمپور (2022-12-01)"
+        }
+      ]
+    },
+    "NP": {
+      "name": "نیپال",
+      "capital": "کھٹمنڈو",
+      "emb_name": "نیپال — خودمختار کمیشن",
+      "emb_native": "निर्वाचन आयोग, नेपाल",
+      "chamber_name": "Pratinidhi Sabha (House of Representatives)",
+      "legal_citation": "آئین (نیپال) (2015), حصہ 24 (آرٹیکلز 245–247)",
+      "legal_summary": "نیپال — خودمختار کمیشن ایک خودمختار کمیشن ہے جس کا صدر دفتر کھٹمنڈو میں ہے۔ قانونی بنیاد: آئین (نیپال) (2015), حصہ 24 (آرٹیکلز 245–247)۔",
+      "elections_conducted": "یہ ادارہ Pratinidhi Sabha (House of Representatives) (Bicameral، Parallel Mixed (FPTP + List PR)) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (نیپال) (2015), حصہ 24 (آرٹیکلز 245–247) · کھٹمنڈو",
+      "dispute_adjudication": "انتخابی عذرداریاں نیپال کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "275 · South Asia",
+      "timeline": [
+        {
+          "year": "1951",
+          "title": "01 · آئینی بنیاد",
+          "detail": "نیپال — خودمختار کمیشن (کھٹمنڈو)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (نیپال) (2015), حصہ 24 (آرٹیکلز 245–247)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "18",
+          "body": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "منعقدہ انتخابات",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "یہ ادارہ Pratinidhi Sabha (House of Representatives) (Bicameral، Parallel Mixed (FPTP + List PR)) کے انتخابات کراتا ہے۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Bicameral",
+          "body": "7 Provinces (77 Districts)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "نیپال — خودمختار کمیشن",
+          "body": "کھٹمنڈو (2026-01-25)"
+        }
+      ]
+    },
+    "OM": {
+      "name": "عمان",
+      "capital": "مسقط",
+      "emb_name": "عمان — حکومتی / وزارت",
+      "emb_native": "اللجنة الرئيسية للانتخابات",
+      "chamber_name": "Majles A'Shura (Shura Council)",
+      "legal_citation": "بنیادی آئین (ریاست) (2021 شاہی فرمان)",
+      "legal_summary": "عمان — حکومتی / وزارت ایک حکومتی / وزارت ہے جس کا صدر دفتر مسقط میں ہے۔ قانونی بنیاد: بنیادی آئین (ریاست) (2021 شاہی فرمان)۔",
+      "elections_conducted": "یہ ادارہ Majles A'Shura (Shura Council) (Bicameral، Single Non-Transferable Vote (SNTV)) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت 21 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "بنیادی آئین (ریاست) (2021 شاہی فرمان) · مسقط",
+      "dispute_adjudication": "انتخابی عذرداریاں عمان کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "90 · West Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · آئینی بنیاد",
+          "detail": "عمان — حکومتی / وزارت (مسقط)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "بنیادی آئین (ریاست) (2021 شاہی فرمان)"
+        },
+        {
+          "year": "2023",
+          "title": "منعقدہ انتخابات",
+          "detail": "2023-10-29"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2023-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "21",
+          "body": "قومی انتخابی قانون کے تحت 21 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "منعقدہ انتخابات",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "یہ ادارہ Majles A'Shura (Shura Council) (Bicameral، Single Non-Transferable Vote (SNTV)) کے انتخابات کراتا ہے۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Bicameral",
+          "body": "11 Governorates"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "عمان — حکومتی / وزارت",
+          "body": "مسقط (2023-11-01)"
+        }
+      ]
+    },
+    "PH": {
+      "name": "فلپائن",
+      "capital": "منیلا",
+      "emb_name": "فلپائن — خودمختار کمیشن",
+      "emb_native": "Komisyon sa Halalan",
+      "chamber_name": "فلپائن کانگریس",
+      "legal_citation": "1987 آئین فلپائن, آرٹیکل IX-C",
+      "legal_summary": "فلپائن — خودمختار کمیشن ایک خودمختار کمیشن ہے جس کا صدر دفتر منیلا میں ہے۔ قانونی بنیاد: 1987 آئین فلپائن, آرٹیکل IX-C۔",
+      "elections_conducted": "یہ ادارہ فلپائن کانگریس (Bicameral، Parallel / Mixed Dual-Ballot) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "1987 آئین فلپائن, آرٹیکل IX-C · منیلا",
+      "dispute_adjudication": "انتخابی عذرداریاں فلپائن کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "317 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1940",
+          "title": "01 · آئینی بنیاد",
+          "detail": "فلپائن — خودمختار کمیشن (منیلا)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "1987 آئین فلپائن, آرٹیکل IX-C"
+        },
+        {
+          "year": "2025",
+          "title": "منعقدہ انتخابات",
+          "detail": "2025-05-12"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2025-05-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "18",
+          "body": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "منعقدہ انتخابات",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "یہ ادارہ فلپائن کانگریس (Bicameral، Parallel / Mixed Dual-Ballot) کے انتخابات کراتا ہے۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Bicameral",
+          "body": "18 Regions (82 Provinces)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "فلپائن — خودمختار کمیشن",
+          "body": "منیلا (2025-05-12)"
+        }
+      ]
+    },
+    "PK": {
+      "name": "پاکستان",
+      "capital": "اسلام آباد",
+      "emb_name": "پاکستان — خودمختار کمیشن",
+      "emb_native": "الیکشن کمیشن آف پاکستان",
+      "chamber_name": "مجلس شوریٰ پاکستان",
+      "legal_citation": "آئین (پاکستان), حصہ VIII (آرٹیکلز 213–226)",
+      "legal_summary": "پاکستان — خودمختار کمیشن ایک خودمختار کمیشن ہے جس کا صدر دفتر اسلام آباد میں ہے۔ قانونی بنیاد: آئین (پاکستان), حصہ VIII (آرٹیکلز 213–226)۔",
+      "elections_conducted": "یہ ادارہ مجلس شوریٰ پاکستان (Bicameral، First-Past-the-Post (FPTP)) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (پاکستان), حصہ VIII (آرٹیکلز 213–226) · اسلام آباد",
+      "dispute_adjudication": "انتخابی عذرداریاں پاکستان کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "266 · South Asia",
+      "timeline": [
+        {
+          "year": "1956",
+          "title": "01 · آئینی بنیاد",
+          "detail": "پاکستان — خودمختار کمیشن (اسلام آباد)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (پاکستان), حصہ VIII (آرٹیکلز 213–226)"
+        },
+        {
+          "year": "2024",
+          "title": "منعقدہ انتخابات",
+          "detail": "2024-02-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "18",
+          "body": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "منعقدہ انتخابات",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "یہ ادارہ مجلس شوریٰ پاکستان (Bicameral، First-Past-the-Post (FPTP)) کے انتخابات کراتا ہے۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Bicameral",
+          "body": "4 Provinces & 1 Federal Territory (ICT)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "پاکستان — خودمختار کمیشن",
+          "body": "اسلام آباد (2024-04-01)"
+        }
+      ]
+    },
+    "PS": {
+      "name": "ریاستِ فلسطین",
+      "capital": "رام اللہ",
+      "emb_name": "ریاستِ فلسطین — خودمختار کمیشن",
+      "emb_native": "لجنة الانتخابات المركزية الفلسطينية",
+      "chamber_name": "فلسطینی قانون ساز کونسل",
+      "legal_citation": "فلسطینی بنیادی قانون",
+      "legal_summary": "ریاستِ فلسطین — خودمختار کمیشن ایک خودمختار کمیشن ہے جس کا صدر دفتر رام اللہ میں ہے۔ قانونی بنیاد: فلسطینی بنیادی قانون۔",
+      "elections_conducted": "یہ ادارہ فلسطینی قانون ساز کونسل (not_applicable، Not applicable) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت — عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "فلسطینی بنیادی قانون · رام اللہ",
+      "dispute_adjudication": "انتخابی عذرداریاں ریاستِ فلسطین کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "0 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · آئینی بنیاد",
+          "detail": "ریاستِ فلسطین — خودمختار کمیشن (رام اللہ)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "فلسطینی بنیادی قانون"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2026-12-27)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "—",
+          "body": "قومی انتخابی قانون کے تحت — عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "منعقدہ انتخابات",
+          "title": "Not applicable",
+          "body": "یہ ادارہ فلسطینی قانون ساز کونسل (not_applicable، Not applicable) کے انتخابات کراتا ہے۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "not_applicable",
+          "body": "16 Governorates (11 West Bank, 5 Gaza Strip)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "ریاستِ فلسطین — خودمختار کمیشن",
+          "body": "رام اللہ (2026-12-27)"
+        }
+      ]
+    },
+    "QA": {
+      "name": "قطر",
+      "capital": "دوحہ",
+      "emb_name": "قطر — مشاورتی / بلدیاتی ڈھانچہ",
+      "emb_native": "اللجنة الإشرافية على انتخابات مجلس الشورى",
+      "chamber_name": "Majlis Al-Shura (Shura Council)",
+      "legal_citation": "آئین (قطر) (ترمیم شدہ · 2024 ریفرنڈم)",
+      "legal_summary": "قطر — مشاورتی / بلدیاتی ڈھانچہ ایک مشاورتی / بلدیاتی ڈھانچہ ہے جس کا صدر دفتر دوحہ میں ہے۔ قانونی بنیاد: آئین (قطر) (ترمیم شدہ · 2024 ریفرنڈم)۔",
+      "elections_conducted": "یہ ادارہ Majlis Al-Shura (Shura Council) (Unicameral، Consultative (Appointed Council)) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (قطر) (ترمیم شدہ · 2024 ریفرنڈم) · دوحہ",
+      "dispute_adjudication": "انتخابی عذرداریاں قطر کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "مشاورتی / بلدیاتی ڈھانچہ",
+      "timeline": [
+        {
+          "year": "2021",
+          "title": "01 · آئینی بنیاد",
+          "detail": "قطر — مشاورتی / بلدیاتی ڈھانچہ (دوحہ)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (قطر) (ترمیم شدہ · 2024 ریفرنڈم)"
+        },
+        {
+          "year": "2025",
+          "title": "منعقدہ انتخابات",
+          "detail": "2025-10-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2025-11-13)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "مشاورتی / بلدیاتی ڈھانچہ",
+          "body": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "قیادت اور تقرری",
+          "title": "آئین (قطر) (ترمیم شدہ · 2024 ریفرنڈم)",
+          "body": "دوحہ"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "8 Municipalities"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "قطر — مشاورتی / بلدیاتی ڈھانچہ",
+          "body": "دوحہ (2025-11-13)"
+        }
+      ]
+    },
+    "SA": {
+      "name": "سعودی عرب",
+      "capital": "ریاض",
+      "emb_name": "جنرل کمیٹی برائے بلدیاتی انتخابات",
+      "emb_native": "اللجنة العامة للانتخابات البلدية",
+      "chamber_name": "مجلس شوریٰ سعودی عرب",
+      "legal_citation": "بنیادی قانون (حکمرانی) (1992)",
+      "legal_summary": "جنرل کمیٹی برائے بلدیاتی انتخابات ایک مشاورتی / بلدیاتی ڈھانچہ ہے جس کا صدر دفتر ریاض میں ہے۔ قانونی بنیاد: بنیادی قانون (حکمرانی) (1992)۔",
+      "elections_conducted": "یہ ادارہ مجلس شوریٰ سعودی عرب (Unicameral، Consultative (Appointed Council)) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت N/A عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "بنیادی قانون (حکمرانی) (1992) · ریاض",
+      "dispute_adjudication": "انتخابی عذرداریاں سعودی عرب کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "مشاورتی / بلدیاتی ڈھانچہ",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "منعقدہ انتخابات",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2005",
+          "title": "منعقدہ انتخابات",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2015",
+          "title": "منعقدہ انتخابات",
+          "detail": "2024-09-02"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "مشاورتی / بلدیاتی ڈھانچہ",
+          "body": "قومی انتخابی قانون کے تحت N/A عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "قیادت اور تقرری",
+          "title": "بنیادی قانون (حکمرانی) (1992)",
+          "body": "ریاض"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "13 Administrative Regions"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "جنرل کمیٹی برائے بلدیاتی انتخابات",
+          "body": "ریاض (2020-10-01)"
+        }
+      ]
+    },
+    "SG": {
+      "name": "سنگاپور",
+      "capital": "سنگاپور",
+      "emb_name": "سنگاپور — حکومتی / وزارت",
+      "emb_native": "Jabatan Pilihan Raya Singapura",
+      "chamber_name": "Parliament",
+      "legal_citation": "آئین (سنگاپور), حصہ VI",
+      "legal_summary": "سنگاپور — حکومتی / وزارت ایک حکومتی / وزارت ہے جس کا صدر دفتر سنگاپور میں ہے۔ قانونی بنیاد: آئین (سنگاپور), حصہ VI۔",
+      "elections_conducted": "یہ ادارہ Parliament (Unicameral، Multi-Member GRC & SMC (FPTP)) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت 21 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (سنگاپور), حصہ VI · سنگاپور",
+      "dispute_adjudication": "انتخابی عذرداریاں سنگاپور کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "108 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · آئینی بنیاد",
+          "detail": "سنگاپور — حکومتی / وزارت (سنگاپور)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (سنگاپور), حصہ VI"
+        },
+        {
+          "year": "2025",
+          "title": "منعقدہ انتخابات",
+          "detail": "2025-05-03"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2025-05-03)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "21",
+          "body": "قومی انتخابی قانون کے تحت 21 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "منعقدہ انتخابات",
+          "title": "Multi-Member GRC & SMC (FPTP)",
+          "body": "یہ ادارہ Parliament (Unicameral، Multi-Member GRC & SMC (FPTP)) کے انتخابات کراتا ہے۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "City-State (5 CDC Districts; dynamic SMCs & GRCs)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "سنگاپور — حکومتی / وزارت",
+          "body": "سنگاپور (2025-05-03)"
+        }
+      ]
+    },
+    "SY": {
+      "name": "سوریہ",
+      "capital": "دمشق",
+      "emb_name": "سوریہ — مشاورتی / بلدیاتی ڈھانچہ",
+      "emb_native": "اللجنة القضائية العليا للانتخابات",
+      "chamber_name": "سوریہ کی عوامی اسمبلی",
+      "legal_citation": "2025 عبوری آئینی اعلامیہ (2024)",
+      "legal_summary": "سوریہ — مشاورتی / بلدیاتی ڈھانچہ ایک مشاورتی / بلدیاتی ڈھانچہ ہے جس کا صدر دفتر دمشق میں ہے۔ قانونی بنیاد: 2025 عبوری آئینی اعلامیہ (2024)۔",
+      "elections_conducted": "یہ ادارہ سوریہ کی عوامی اسمبلی (Unicameral، Transitional (2025 Constitutional Declaration)) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "2025 عبوری آئینی اعلامیہ (2024) · دمشق",
+      "dispute_adjudication": "انتخابی عذرداریاں سوریہ کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "مشاورتی / بلدیاتی ڈھانچہ",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "منعقدہ انتخابات",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2024",
+          "title": "منعقدہ انتخابات",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2025",
+          "title": "منعقدہ انتخابات",
+          "detail": "2025-10-05"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "مشاورتی / بلدیاتی ڈھانچہ",
+          "body": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "قیادت اور تقرری",
+          "title": "2025 عبوری آئینی اعلامیہ (2024)",
+          "body": "دمشق"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "14 Governorates"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "سوریہ — مشاورتی / بلدیاتی ڈھانچہ",
+          "body": "دمشق (2025-12-18)"
+        }
+      ]
+    },
+    "TH": {
+      "name": "تھائی لینڈ",
+      "capital": "بینکاک",
+      "emb_name": "تھائی لینڈ — خودمختار کمیشن",
+      "emb_native": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "chamber_name": "Saphaphuthan Ratsadon (House of Representatives)",
+      "legal_citation": "2017 آئین (تھائی لینڈ), باب XII (دفعات 222–227)",
+      "legal_summary": "تھائی لینڈ — خودمختار کمیشن ایک خودمختار کمیشن ہے جس کا صدر دفتر بینکاک میں ہے۔ قانونی بنیاد: 2017 آئین (تھائی لینڈ), باب XII (دفعات 222–227)۔",
+      "elections_conducted": "یہ ادارہ Saphaphuthan Ratsadon (House of Representatives) (Bicameral، Parallel Mixed (FPTP + List PR)) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "2017 آئین (تھائی لینڈ), باب XII (دفعات 222–227) · بینکاک",
+      "dispute_adjudication": "انتخابی عذرداریاں تھائی لینڈ کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · آئینی بنیاد",
+          "detail": "تھائی لینڈ — خودمختار کمیشن (بینکاک)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "2017 آئین (تھائی لینڈ), باب XII (دفعات 222–227)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "18",
+          "body": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "منعقدہ انتخابات",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "یہ ادارہ Saphaphuthan Ratsadon (House of Representatives) (Bicameral، Parallel Mixed (FPTP + List PR)) کے انتخابات کراتا ہے۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Bicameral",
+          "body": "77 (76 Provinces & Bangkok Special Administrative Area)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "تھائی لینڈ — خودمختار کمیشن",
+          "body": "بینکاک (2024-07-26)"
+        }
+      ]
+    },
+    "TJ": {
+      "name": "تاجکستان",
+      "capital": "دوشنبہ",
+      "emb_name": "تاجکستان — حکومتی / وزارت",
+      "emb_native": "Комиссияи марказии интихобот ва раъйпурсӣ",
+      "chamber_name": "Majlisi namoyandogon (House of Representatives)",
+      "legal_citation": "آئین (تاجکستان)",
+      "legal_summary": "تاجکستان — حکومتی / وزارت ایک حکومتی / وزارت ہے جس کا صدر دفتر دوشنبہ میں ہے۔ قانونی بنیاد: آئین (تاجکستان)۔",
+      "elections_conducted": "یہ ادارہ Majlisi namoyandogon (House of Representatives) (Bicameral، Parallel Mixed (FPTP + List PR)) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (تاجکستان) · دوشنبہ",
+      "dispute_adjudication": "انتخابی عذرداریاں تاجکستان کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "63 · Central Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · آئینی بنیاد",
+          "detail": "تاجکستان — حکومتی / وزارت (دوشنبہ)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (تاجکستان)"
+        },
+        {
+          "year": "2025",
+          "title": "منعقدہ انتخابات",
+          "detail": "2025-03-02"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2021-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "18",
+          "body": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "منعقدہ انتخابات",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "یہ ادارہ Majlisi namoyandogon (House of Representatives) (Bicameral، Parallel Mixed (FPTP + List PR)) کے انتخابات کراتا ہے۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Bicameral",
+          "body": "5 (2 Regions, GBAO Autonomous Region, Districts of Republican Subordination & Dushanbe)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "تاجکستان — حکومتی / وزارت",
+          "body": "دوشنبہ (2021-12-01)"
+        }
+      ]
+    },
+    "TL": {
+      "name": "مشرقی تیمور",
+      "capital": "دیلی",
+      "emb_name": "مشرقی تیمور — خودمختار کمیشن",
+      "emb_native": "Comissão Nacional de Eleições",
+      "chamber_name": "National Parliament",
+      "legal_citation": "آئین (مشرقی تیمور), دفعہ 65",
+      "legal_summary": "مشرقی تیمور — خودمختار کمیشن ایک خودمختار کمیشن ہے جس کا صدر دفتر دیلی میں ہے۔ قانونی بنیاد: آئین (مشرقی تیمور), دفعہ 65۔",
+      "elections_conducted": "یہ ادارہ National Parliament (Unicameral، List Proportional Representation) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت 17 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (مشرقی تیمور), دفعہ 65 · دیلی",
+      "dispute_adjudication": "انتخابی عذرداریاں مشرقی تیمور کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "65 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · آئینی بنیاد",
+          "detail": "مشرقی تیمور — خودمختار کمیشن (دیلی)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (مشرقی تیمور), دفعہ 65"
+        },
+        {
+          "year": "2023",
+          "title": "منعقدہ انتخابات",
+          "detail": "2023-05-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2007-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "17",
+          "body": "قومی انتخابی قانون کے تحت 17 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "منعقدہ انتخابات",
+          "title": "List Proportional Representation",
+          "body": "یہ ادارہ National Parliament (Unicameral، List Proportional Representation) کے انتخابات کراتا ہے۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "14 (13 Municipalities & Oecusse Special Region)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "مشرقی تیمور — خودمختار کمیشن",
+          "body": "دیلی (2007-06-01)"
+        }
+      ]
+    },
+    "TM": {
+      "name": "ترکمانستان",
+      "capital": "عشق آباد",
+      "emb_name": "ترکمانستان — حکومتی / وزارت",
+      "emb_native": "Türkmenistanda saýlawlary we sala salşyklary geçirmek boýunça merkezi topar",
+      "chamber_name": "Mejlis (Assembly)",
+      "legal_citation": "آئین (ترکمانستان)",
+      "legal_summary": "ترکمانستان — حکومتی / وزارت ایک حکومتی / وزارت ہے جس کا صدر دفتر عشق آباد میں ہے۔ قانونی بنیاد: آئین (ترکمانستان)۔",
+      "elections_conducted": "یہ ادارہ Mejlis (Assembly) (Unicameral، First-Past-the-Post (FPTP)) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (ترکمانستان) · عشق آباد",
+      "dispute_adjudication": "انتخابی عذرداریاں ترکمانستان کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "125 · Central Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · آئینی بنیاد",
+          "detail": "ترکمانستان — حکومتی / وزارت (عشق آباد)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (ترکمانستان)"
+        },
+        {
+          "year": "2023",
+          "title": "منعقدہ انتخابات",
+          "detail": "2023-03-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "18",
+          "body": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "منعقدہ انتخابات",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "یہ ادارہ Mejlis (Assembly) (Unicameral، First-Past-the-Post (FPTP)) کے انتخابات کراتا ہے۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "6 (5 Welayats & Ashgabat Capital City)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "ترکمانستان — حکومتی / وزارت",
+          "body": "عشق آباد (2005-01-01)"
+        }
+      ]
+    },
+    "TR": {
+      "name": "ترکیہ",
+      "capital": "انقرہ",
+      "emb_name": "ترکیہ — خودمختار کمیشن",
+      "emb_native": "Yüksek Seçim Kurulu",
+      "chamber_name": "ترکی قومی اسمبلی",
+      "legal_citation": "آئین (جمہوریہ ترکیہ) (1982), آرٹیکل 79",
+      "legal_summary": "ترکیہ — خودمختار کمیشن ایک خودمختار کمیشن ہے جس کا صدر دفتر انقرہ میں ہے۔ قانونی بنیاد: آئین (جمہوریہ ترکیہ) (1982), آرٹیکل 79۔",
+      "elections_conducted": "یہ ادارہ ترکی قومی اسمبلی (Unicameral، List Proportional Representation) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (جمہوریہ ترکیہ) (1982), آرٹیکل 79 · انقرہ",
+      "dispute_adjudication": "انتخابی عذرداریاں ترکیہ کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "600 · West Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · آئینی بنیاد",
+          "detail": "ترکیہ — خودمختار کمیشن (انقرہ)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (جمہوریہ ترکیہ) (1982), آرٹیکل 79"
+        },
+        {
+          "year": "2023",
+          "title": "منعقدہ انتخابات",
+          "detail": "2023-05-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2018-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "18",
+          "body": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "منعقدہ انتخابات",
+          "title": "List Proportional Representation",
+          "body": "یہ ادارہ ترکی قومی اسمبلی (Unicameral، List Proportional Representation) کے انتخابات کراتا ہے۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "81 Provinces"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "ترکیہ — خودمختار کمیشن",
+          "body": "انقرہ (2018-06-01)"
+        }
+      ]
+    },
+    "UZ": {
+      "name": "ازبکستان",
+      "capital": "تاشقند",
+      "emb_name": "ازبکستان — خودمختار کمیشن",
+      "emb_native": "Oʻzbekiston Respublikasi Markaziy saylov komissiyasi",
+      "chamber_name": "Qonunchilik palatasi (Legislative Chamber)",
+      "legal_citation": "آئین (ازبکستان) (2023 ترمیم شدہ)",
+      "legal_summary": "ازبکستان — خودمختار کمیشن ایک خودمختار کمیشن ہے جس کا صدر دفتر تاشقند میں ہے۔ قانونی بنیاد: آئین (ازبکستان) (2023 ترمیم شدہ)۔",
+      "elections_conducted": "یہ ادارہ Qonunchilik palatasi (Legislative Chamber) (Bicameral، Parallel / Mixed Dual-Ballot) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (ازبکستان) (2023 ترمیم شدہ) · تاشقند",
+      "dispute_adjudication": "انتخابی عذرداریاں ازبکستان کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "150 · Central Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · آئینی بنیاد",
+          "detail": "ازبکستان — خودمختار کمیشن (تاشقند)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (ازبکستان) (2023 ترمیم شدہ)"
+        },
+        {
+          "year": "2024",
+          "title": "منعقدہ انتخابات",
+          "detail": "2024-10-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2024-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "18",
+          "body": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "منعقدہ انتخابات",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "یہ ادارہ Qonunchilik palatasi (Legislative Chamber) (Bicameral، Parallel / Mixed Dual-Ballot) کے انتخابات کراتا ہے۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Bicameral",
+          "body": "14 (12 Regions, Karakalpakstan Autonomous Republic & Tashkent City)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "ازبکستان — خودمختار کمیشن",
+          "body": "تاشقند (2024-11-01)"
+        }
+      ]
+    },
+    "VN": {
+      "name": "ویتنام",
+      "capital": "ہنوئی",
+      "emb_name": "ویتنام — حکومتی / وزارت",
+      "emb_native": "Hội đồng Bầu cử Quốc gia",
+      "chamber_name": "Quoc-Hoi (National Assembly)",
+      "legal_citation": "2013 آئین (ویتنام), آرٹیکل 117",
+      "legal_summary": "ویتنام — حکومتی / وزارت ایک حکومتی / وزارت ہے جس کا صدر دفتر ہنوئی میں ہے۔ قانونی بنیاد: 2013 آئین (ویتنام), آرٹیکل 117۔",
+      "elections_conducted": "یہ ادارہ Quoc-Hoi (National Assembly) (Unicameral، Two-Round Majority) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "2013 آئین (ویتنام), آرٹیکل 117 · ہنوئی",
+      "dispute_adjudication": "انتخابی عذرداریاں ویتنام کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1946",
+          "title": "منعقدہ انتخابات",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2013",
+          "title": "منعقدہ انتخابات",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2025",
+          "title": "منعقدہ انتخابات",
+          "detail": "2026-03-15"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "18",
+          "body": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "منعقدہ انتخابات",
+          "title": "Two-Round Majority",
+          "body": "یہ ادارہ Quoc-Hoi (National Assembly) (Unicameral، Two-Round Majority) کے انتخابات کراتا ہے۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Unicameral",
+          "body": "34 (28 Provinces & 6 Centrally Governed Cities)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "ویتنام — حکومتی / وزارت",
+          "body": "ہنوئی (2021-03-01)"
+        }
+      ]
+    },
+    "YE": {
+      "name": "یمن",
+      "capital": "صنعاء",
+      "emb_name": "یمن — خودمختار کمیشن",
+      "emb_native": "اللجنة العليا للانتخابات والاستفتاء",
+      "chamber_name": "Majlis Annowab (House of Representatives)",
+      "legal_citation": "آئین (یمن) (1991, ترمیم شدہ 2001)",
+      "legal_summary": "یمن — خودمختار کمیشن ایک خودمختار کمیشن ہے جس کا صدر دفتر صنعاء میں ہے۔ قانونی بنیاد: آئین (یمن) (1991, ترمیم شدہ 2001)۔",
+      "elections_conducted": "یہ ادارہ Majlis Annowab (House of Representatives) (Bicameral، First-Past-the-Post (FPTP)) کے انتخابات کراتا ہے۔",
+      "voter_registry_model": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔",
+      "leadership_and_tenure": "آئین (یمن) (1991, ترمیم شدہ 2001) · صنعاء",
+      "dispute_adjudication": "انتخابی عذرداریاں یمن کے آئینی فریم ورک کے تحت مجاز عدالتوں میں سنی جاتی ہیں۔",
+      "chamber_sub": "301 · West Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · آئینی بنیاد",
+          "detail": "یمن — خودمختار کمیشن (صنعاء)"
+        },
+        {
+          "year": "Charter",
+          "title": "بنیادی قانونی دستاویز",
+          "detail": "آئین (یمن) (1991, ترمیم شدہ 2001)"
+        },
+        {
+          "year": "2003",
+          "title": "منعقدہ انتخابات",
+          "detail": "2003-04-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تاریخی سنگ میل",
+          "detail": "IPU Parline / Wikidata (2019-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ووٹر رجسٹریشن ماڈل",
+          "title": "18",
+          "body": "قومی انتخابی قانون کے تحت 18 عمر کے اہل شہریوں کی سرکاری ووٹر لسٹ۔"
+        },
+        {
+          "kicker": "منعقدہ انتخابات",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "یہ ادارہ Majlis Annowab (House of Representatives) (Bicameral، First-Past-the-Post (FPTP)) کے انتخابات کراتا ہے۔"
+        },
+        {
+          "kicker": "انتظامی تقسیم",
+          "title": "Bicameral",
+          "body": "22 (21 Governorates & Amanat Al Asimah / Sana'a Municipality)"
+        },
+        {
+          "kicker": "سرکاری قومی ادارہ",
+          "title": "یمن — خودمختار کمیشن",
+          "body": "صنعاء (2019-03-01)"
+        }
+      ]
+    }
+  }
+}

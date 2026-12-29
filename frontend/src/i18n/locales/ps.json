@@ -1,0 +1,2860 @@
+{
+  "locale": "ps",
+  "ui": {
+    "nav_atlas": "اټلس",
+    "nav_knowledge": "زده کړه او ازموینه",
+    "nav_search": "لټون",
+    "nav_countries": "هېوادونه",
+    "hero_kicker": "ELECTIQ // SOVEREIGN 48",
+    "hero_sub": "د اسیا ۴۸ هېوادونه. یو مدني او ځایي اټلس.",
+    "hero_enter": "نندارتون ته ننوځئ",
+    "hero_vector": "۲D ویکټور نقشه",
+    "globe_label": "۳D ګرځېدونکې کره",
+    "globe_pause": "ودرول",
+    "globe_rotate": "څرخول",
+    "legend_all": "ټول",
+    "scroll_explore": "د سپړنې لپاره ښکته لاړ شئ",
+    "replay_intro": "بیا وګورئ",
+    "view_civic": "د پارلمان ودانۍ ←",
+    "native_toggle_label": "رسمي اصلي لیکدود",
+    "locale_toggle_label": "ژبه",
+    "act02_eyebrow": "څپرکی ۰۲ · قانوني دوسیه او ټاکنیزه اداره",
+    "act03_eyebrow": "څپرکی ۰۳ · قلمرو او د پارلمان کچه",
+    "act04_eyebrow": "څپرکی ۰۴ · د اتباعو د رایې حق",
+    "act04_title": "د رایې ورکوونکو له لېست تر څوکۍ پورې",
+    "act04_title_consult": "د رایې ورکوونکو له لېست تر څوکۍ پورې",
+    "tab_charter": "۰۱ · اساسي قانون بنسټ",
+    "tab_powers": "۰۲ · واکونه او د رایې لېست",
+    "tab_timeline": "۰۳ · تاریخي پړاوونه",
+    "field_legal_citation": "اصلي قانوني سند",
+    "field_elections_conducted": "ترسره کېدونکې ټاکنې",
+    "field_voter_registry": "د نوم لیکنې ډول",
+    "field_leadership": "مشرتابه او ټاکنه",
+    "field_dispute": "د شخړو هوارول",
+    "field_admin_territory": "اداري وېش",
+    "field_simple_majority": "ساده اکثریت (50%+1)",
+    "field_two_thirds": "دوه پر درې برخه",
+    "field_full_chamber": "بشپړ مجلس",
+    "source_reference": "د سرچینې حواله",
+    "official_portal_btn": "رسمي پورټل پرانیزئ",
+    "world_heritage": "کلتوري میراث",
+    "official_authority": "رسمي ملي اداره",
+    "archival_plates_title": "آرشیفي او میراثي انځورونه",
+    "archival_plates_sub": "آرشیفي او میراثي انځورونه",
+    "close_lightbox": "تړل",
+    "role_civic_seat": "رسمي ملي اداره",
+    "role_judicial_or_chamber": "ولسي جرګه",
+    "role_cultural_monument": "کلتوري میراث",
+    "lower_chamber": "ولسي جرګه",
+    "upper_chamber": "مشرانو جرګه",
+    "est": "تاسیس",
+    "age_label": "Age",
+    "open_btn": "Open",
+    "enter_btn": "Enter",
+    "non_electoral_badge": "مشورتي / ښاري چوکاټ",
+    "non_electoral_note": "مشورتي / ښاري چوکاټ",
+    "models": {
+      "Independent Commission": "خپلواک کمیسیون",
+      "Governmental / Ministry": "حکومتي / وزارت",
+      "Mixed Supervisory": "ګډه څارنه",
+      "Consultative / Municipal Framework": "مشورتي / ښاري چوکاټ"
+    },
+    "models_short": {
+      "Independent Commission": "خپلواک کمیسیون",
+      "Governmental / Ministry": "حکومتي",
+      "Mixed Supervisory": "ګډه څارنه",
+      "Consultative / Municipal Framework": "مشورتي"
+    },
+    "across_5_subregions": "په ټولو ۵ سیمو کې",
+    "continue_atlas": "اټلس ته دوام ورکړئ",
+    "all_48_states": "ټول ۴۸ خپلواک هېوادونه",
+    "footer_tagline": "ژوندی اټلس",
+    "footer_about": "د اسیا د ټولو ۴۸ خپلواکو هېوادونو ډیجیټل موزیم او د اساسي قانون اټلس.",
+    "footer_verify": "د رایې ورکولو کړنلارې تل د رسمي ټاکنیزو ادارو سره تایید کړئ.",
+    "footer_nav_atlas": "Atlas Entrance (48 Nations)",
+    "footer_nav_knowledge": "زده کړه او ازموینه (48)",
+    "gallery_eyebrow": "Plate III · Civic Architecture & Heritage",
+    "gallery_title": "ټول ۴۸ جرګې او تاریخي ځایونه",
+    "gallery_sub": "Swipe or scrub across every sovereign Asian state's verified parliament or heritage landmark.",
+    "gallery_cluster_cta": "Explore 48-Flag Cluster",
+    "map_eyebrow": "Explore the Map",
+    "map_title": "د اسیا د ۴۸ هېوادونو متقابله ۲D نقشه",
+    "map_sub": "Hover or tap any country (or small-state pin below) to see who runs elections and open its visual story.",
+    "map_small_states": "Small States:",
+    "dir_eyebrow": "Complete Collection",
+    "dir_title": "ټول ۴۸ خپلواک اسیایي هېوادونه",
+    "dir_all_models": "All Models",
+    "dir_search_ph": "Search country, EMB, capital...",
+    "dir_empty": "No sovereign Asian state matches your current filters.",
+    "dir_reset": "Reset filters",
+    "heritage_prefix": "میراث",
+    "ribbon_aria": "Dual continuous strips of all 48 Asian flags and cultural heritage monuments",
+    "search_ph": "۴۸ هېوادونه یا کمیسیونونه ولټوئ…",
+    "search_empty": "No country matches",
+    "search_quiz_cta": "48-Flag Cluster & Quiz",
+    "knowledge_kicker": "زده کړه او ازموینه · 48",
+    "knowledge_title": "زده کړه او ازموینه",
+    "knowledge_sub": "د اسیا د ټولو ۴۸ خپلواکو هېوادونو ډیجیټل موزیم او د اساسي قانون اټلس.",
+    "tab_cluster": "48 Countries",
+    "tab_quiz": "Quick Quiz",
+    "tab_handbook": "Ask & Search",
+    "sr_South Asia": "سوېلي اسیا",
+    "sr_East Asia": "ختیځه اسیا",
+    "sr_Southeast Asia": "سوېل ختیځه اسیا",
+    "sr_Central Asia": "منځنۍ اسیا",
+    "sr_West Asia": "لوېدیځه اسیا",
+    "verified_label": "ډسمبر ۲۰۲۶ تایید شوی",
+    "sources_heading": "اصلي سرچینې او یادښتونه"
+  },
+  "countries": {
+    "AE": {
+      "name": "متحده عرب امارات",
+      "capital": "ابوظبی",
+      "emb_name": "متحده عرب امارات — مشورتي / ښاري چوکاټ",
+      "emb_native": "اللجنة الوطنية للانتخابات",
+      "chamber_name": "Majlis Watani Itihadi (Federal National Council)",
+      "legal_citation": "اساسي قانون (متحده عرب امارات), مادې 68–92",
+      "legal_summary": "متحده عرب امارات — مشورتي / ښاري چوکاټ یوه مشورتي / ښاري چوکاټ اداره ده چې مرکز یې په ابوظبی کې دی. قانوني بنسټ: اساسي قانون (متحده عرب امارات), مادې 68–92.",
+      "elections_conducted": "د Majlis Watani Itihadi (Federal National Council) (Unicameral، Single Non-Transferable Vote (SNTV)) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د 25 عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "اساسي قانون (متحده عرب امارات), مادې 68–92 · ابوظبی",
+      "dispute_adjudication": "ټاکنیز شکایتونه د متحده عرب امارات د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "مشورتي / ښاري چوکاټ",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "۰۱ · اساسي قانون بنسټ",
+          "detail": "متحده عرب امارات — مشورتي / ښاري چوکاټ (ابوظبی)"
+        },
+        {
+          "year": "Charter",
+          "title": "اصلي قانوني سند",
+          "detail": "اساسي قانون (متحده عرب امارات), مادې 68–92"
+        },
+        {
+          "year": "2023",
+          "title": "ترسره کېدونکې ټاکنې",
+          "detail": "2023-10-07"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2019-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "مشورتي / ښاري چوکاټ",
+          "body": "د ملي ټاکنیز قانون له مخې د 25 عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "مشرتابه او ټاکنه",
+          "title": "اساسي قانون (متحده عرب امارات), مادې 68–92",
+          "body": "ابوظبی"
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Unicameral",
+          "body": "7 Emirates"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "متحده عرب امارات — مشورتي / ښاري چوکاټ",
+          "body": "ابوظبی (2019-11-01)"
+        }
+      ]
+    },
+    "AF": {
+      "name": "افغانستان",
+      "capital": "کابل",
+      "emb_name": "د افغانستان د ټاکنو خپلواک کمیسیون (ځنډول شوی)",
+      "emb_native": "د افغانستان د ټاکنو خپلواک کمیسیون",
+      "chamber_name": "Wolesi Jirga (House of the People)",
+      "legal_citation": "2004 اساسي قانون (ځنډول شوی (2021))",
+      "legal_summary": "د افغانستان د ټاکنو خپلواک کمیسیون (ځنډول شوی) یوه مشورتي / ښاري چوکاټ اداره ده چې مرکز یې په کابل کې دی. قانوني بنسټ: 2004 اساسي قانون (ځنډول شوی (2021)).",
+      "elections_conducted": "د Wolesi Jirga (House of the People) (Bicameral، Not applicable) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د N/A عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "2004 اساسي قانون (ځنډول شوی (2021)) · کابل",
+      "dispute_adjudication": "ټاکنیز شکایتونه د افغانستان د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "مشورتي / ښاري چوکاټ",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "۰۱ · اساسي قانون بنسټ",
+          "detail": "د افغانستان د ټاکنو خپلواک کمیسیون (ځنډول شوی) (کابل)"
+        },
+        {
+          "year": "Charter",
+          "title": "اصلي قانوني سند",
+          "detail": "2004 اساسي قانون (ځنډول شوی (2021))"
+        },
+        {
+          "year": "2018",
+          "title": "ترسره کېدونکې ټاکنې",
+          "detail": "2018-10-21"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "مشورتي / ښاري چوکاټ",
+          "body": "د ملي ټاکنیز قانون له مخې د N/A عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "مشرتابه او ټاکنه",
+          "title": "2004 اساسي قانون (ځنډول شوی (2021))",
+          "body": "کابل"
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Bicameral",
+          "body": "34 Provinces"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "د افغانستان د ټاکنو خپلواک کمیسیون (ځنډول شوی)",
+          "body": "کابل (2018-10-01)"
+        }
+      ]
+    },
+    "AM": {
+      "name": "ارمنستان",
+      "capital": "Yerevan",
+      "emb_name": "ارمنستان — خپلواک کمیسیون",
+      "emb_native": "Հայաստանի Հանրապետության կենտրոնական ընտրական հանձնաժողով",
+      "chamber_name": "Azgayin Zhoghov (National Assembly)",
+      "legal_citation": "اساسي قانون (ارمنستان) (2015), ماده 194",
+      "legal_summary": "ارمنستان — خپلواک کمیسیون یوه خپلواک کمیسیون اداره ده چې مرکز یې په Yerevan کې دی. قانوني بنسټ: اساسي قانون (ارمنستان) (2015), ماده 194.",
+      "elections_conducted": "د Azgayin Zhoghov (National Assembly) (Unicameral، List Proportional Representation) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "اساسي قانون (ارمنستان) (2015), ماده 194 · Yerevan",
+      "dispute_adjudication": "ټاکنیز شکایتونه د ارمنستان د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "105 · West Asia",
+      "timeline": [
+        {
+          "year": "1995",
+          "title": "۰۱ · اساسي قانون بنسټ",
+          "detail": "ارمنستان — خپلواک کمیسیون (Yerevan)"
+        },
+        {
+          "year": "Charter",
+          "title": "اصلي قانوني سند",
+          "detail": "اساسي قانون (ارمنستان) (2015), ماده 194"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "18",
+          "body": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "ترسره کېدونکې ټاکنې",
+          "title": "List Proportional Representation",
+          "body": "د Azgayin Zhoghov (National Assembly) (Unicameral، List Proportional Representation) ټاکنیز بهیرونه تنظیموي."
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Unicameral",
+          "body": "11 (10 Marzer & Yerevan Capital)"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "ارمنستان — خپلواک کمیسیون",
+          "body": "Yerevan (2026-06-07)"
+        }
+      ]
+    },
+    "AZ": {
+      "name": "آزربایجان",
+      "capital": "باکو",
+      "emb_name": "آزربایجان — خپلواک کمیسیون",
+      "emb_native": "Azərbaycan Respublikasının Mərkəzi Seçki Komissiyası",
+      "chamber_name": "Milli Majlis (National Assembly)",
+      "legal_citation": "اساسي قانون (آزربایجان)",
+      "legal_summary": "آزربایجان — خپلواک کمیسیون یوه خپلواک کمیسیون اداره ده چې مرکز یې په باکو کې دی. قانوني بنسټ: اساسي قانون (آزربایجان).",
+      "elections_conducted": "د Milli Majlis (National Assembly) (Unicameral، First-Past-the-Post (FPTP)) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "اساسي قانون (آزربایجان) · باکو",
+      "dispute_adjudication": "ټاکنیز شکایتونه د آزربایجان د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "125 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "۰۱ · اساسي قانون بنسټ",
+          "detail": "آزربایجان — خپلواک کمیسیون (باکو)"
+        },
+        {
+          "year": "Charter",
+          "title": "اصلي قانوني سند",
+          "detail": "اساسي قانون (آزربایجان)"
+        },
+        {
+          "year": "2024",
+          "title": "ترسره کېدونکې ټاکنې",
+          "detail": "2024-09-01"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "18",
+          "body": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "ترسره کېدونکې ټاکنې",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "د Milli Majlis (National Assembly) (Unicameral، First-Past-the-Post (FPTP)) ټاکنیز بهیرونه تنظیموي."
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Unicameral",
+          "body": "66 Districts, 12 Cities & 1 Autonomous Republic (Nakhchivan)"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "آزربایجان — خپلواک کمیسیون",
+          "body": "باکو (2005-01-01)"
+        }
+      ]
+    },
+    "BD": {
+      "name": "بنګله دېش",
+      "capital": "ډاکه",
+      "emb_name": "بنګله دېش — خپلواک کمیسیون",
+      "emb_native": "বাংলাদেশ নির্বাচন কমিশন",
+      "chamber_name": "Jatiya Sangsad (Parliament)",
+      "legal_citation": "اساسي قانون (بنګله دېش), مادې 118–126",
+      "legal_summary": "بنګله دېش — خپلواک کمیسیون یوه خپلواک کمیسیون اداره ده چې مرکز یې په ډاکه کې دی. قانوني بنسټ: اساسي قانون (بنګله دېش), مادې 118–126.",
+      "elections_conducted": "د Jatiya Sangsad (Parliament) (Unicameral، First-Past-the-Post (FPTP)) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "اساسي قانون (بنګله دېش), مادې 118–126 · ډاکه",
+      "dispute_adjudication": "ټاکنیز شکایتونه د بنګله دېش د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "350 · South Asia",
+      "timeline": [
+        {
+          "year": "1972",
+          "title": "۰۱ · اساسي قانون بنسټ",
+          "detail": "بنګله دېش — خپلواک کمیسیون (ډاکه)"
+        },
+        {
+          "year": "Charter",
+          "title": "اصلي قانوني سند",
+          "detail": "اساسي قانون (بنګله دېش), مادې 118–126"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "18",
+          "body": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "ترسره کېدونکې ټاکنې",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "د Jatiya Sangsad (Parliament) (Unicameral، First-Past-the-Post (FPTP)) ټاکنیز بهیرونه تنظیموي."
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Unicameral",
+          "body": "8 Divisions (64 Districts)"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "بنګله دېش — خپلواک کمیسیون",
+          "body": "ډاکه (2026-02-12)"
+        }
+      ]
+    },
+    "BH": {
+      "name": "بحرین",
+      "capital": "منامه",
+      "emb_name": "بحرین — حکومتي / وزارت",
+      "emb_native": "اللجنة العليا للإشراف على سلامة الانتخاب",
+      "chamber_name": "Majlis Al-Nuwab (Council of Representatives)",
+      "legal_citation": "2002 اساسي قانون (بحرین)",
+      "legal_summary": "بحرین — حکومتي / وزارت یوه حکومتي / وزارت اداره ده چې مرکز یې په منامه کې دی. قانوني بنسټ: 2002 اساسي قانون (بحرین).",
+      "elections_conducted": "د Majlis Al-Nuwab (Council of Representatives) (Bicameral، Two-Round Majority) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د 20 عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "2002 اساسي قانون (بحرین) · منامه",
+      "dispute_adjudication": "ټاکنیز شکایتونه د بحرین د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "40 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "۰۱ · اساسي قانون بنسټ",
+          "detail": "بحرین — حکومتي / وزارت (منامه)"
+        },
+        {
+          "year": "Charter",
+          "title": "اصلي قانوني سند",
+          "detail": "2002 اساسي قانون (بحرین)"
+        },
+        {
+          "year": "2022",
+          "title": "ترسره کېدونکې ټاکنې",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2022-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "20",
+          "body": "د ملي ټاکنیز قانون له مخې د 20 عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "ترسره کېدونکې ټاکنې",
+          "title": "Two-Round Majority",
+          "body": "د Majlis Al-Nuwab (Council of Representatives) (Bicameral، Two-Round Majority) ټاکنیز بهیرونه تنظیموي."
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Bicameral",
+          "body": "4 Governorates"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "بحرین — حکومتي / وزارت",
+          "body": "منامه (2022-11-01)"
+        }
+      ]
+    },
+    "BN": {
+      "name": "برونای",
+      "capital": "سری بګاوان بندر",
+      "emb_name": "برونای — مشورتي / ښاري چوکاټ",
+      "emb_native": "Majlis Mesyuarat Negeri",
+      "chamber_name": "Majlis Mesyuarat Negara (Legislative Council)",
+      "legal_citation": "1959 اساسي قانون (ځنډول شوی (1962))",
+      "legal_summary": "برونای — مشورتي / ښاري چوکاټ یوه مشورتي / ښاري چوکاټ اداره ده چې مرکز یې په سری بګاوان بندر کې دی. قانوني بنسټ: 1959 اساسي قانون (ځنډول شوی (1962)).",
+      "elections_conducted": "د Majlis Mesyuarat Negara (Legislative Council) (Unicameral، Consultative (Appointed Council)) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د N/A عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "1959 اساسي قانون (ځنډول شوی (1962)) · سری بګاوان بندر",
+      "dispute_adjudication": "ټاکنیز شکایتونه د برونای د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "مشورتي / ښاري چوکاټ",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "اصلي قانوني سند",
+          "detail": "1959 اساسي قانون (ځنډول شوی (1962))"
+        },
+        {
+          "year": "2023",
+          "title": "ترسره کېدونکې ټاکنې",
+          "detail": "2023-01-20"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2023-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "مشورتي / ښاري چوکاټ",
+          "body": "د ملي ټاکنیز قانون له مخې د N/A عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "مشرتابه او ټاکنه",
+          "title": "1959 اساسي قانون (ځنډول شوی (1962))",
+          "body": "سری بګاوان بندر"
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Unicameral",
+          "body": "4 Districts (Daerah)"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "برونای — مشورتي / ښاري چوکاټ",
+          "body": "سری بګاوان بندر (2023-05-01)"
+        }
+      ]
+    },
+    "BT": {
+      "name": "بوتان",
+      "capital": "تیمفو",
+      "emb_name": "د بوتان ټاکنیز کمیسیون",
+      "emb_native": "རྒྱལ་ཡོངས་འོས་བསྡུའི་ལྷན་ཚོགས།",
+      "chamber_name": "Tshogdu (National Assembly)",
+      "legal_citation": "اساسي قانون (پاچاهي بوتان), ماده 24",
+      "legal_summary": "د بوتان ټاکنیز کمیسیون یوه خپلواک کمیسیون اداره ده چې مرکز یې په تیمفو کې دی. قانوني بنسټ: اساسي قانون (پاچاهي بوتان), ماده 24.",
+      "elections_conducted": "د Tshogdu (National Assembly) (Bicameral، First-Past-the-Post (FPTP)) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "اساسي قانون (پاچاهي بوتان), ماده 24 · تیمفو",
+      "dispute_adjudication": "ټاکنیز شکایتونه د بوتان د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "47 · South Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "۰۱ · اساسي قانون بنسټ",
+          "detail": "د بوتان ټاکنیز کمیسیون (تیمفو)"
+        },
+        {
+          "year": "Charter",
+          "title": "اصلي قانوني سند",
+          "detail": "اساسي قانون (پاچاهي بوتان), ماده 24"
+        },
+        {
+          "year": "2024",
+          "title": "ترسره کېدونکې ټاکنې",
+          "detail": "2024-01-09"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "18",
+          "body": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "ترسره کېدونکې ټاکنې",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "د Tshogdu (National Assembly) (Bicameral، First-Past-the-Post (FPTP)) ټاکنیز بهیرونه تنظیموي."
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Bicameral",
+          "body": "20 Dzongkhags (Districts)"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "د بوتان ټاکنیز کمیسیون",
+          "body": "تیمفو (2018-10-01)"
+        }
+      ]
+    },
+    "CN": {
+      "name": "چين",
+      "capital": "بېجنګ",
+      "emb_name": "چين — حکومتي / وزارت",
+      "emb_native": "全国人民代表大会常务委员会",
+      "chamber_name": "Quanguo Renmin Daibiao Dahui (National People's Congress)",
+      "legal_citation": "اساسي قانون (ولسي جمهوریت چين) (1982)",
+      "legal_summary": "چين — حکومتي / وزارت یوه حکومتي / وزارت اداره ده چې مرکز یې په بېجنګ کې دی. قانوني بنسټ: اساسي قانون (ولسي جمهوریت چين) (1982).",
+      "elections_conducted": "د Quanguo Renmin Daibiao Dahui (National People's Congress) (Unicameral، Indirect Tiered Congress) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "اساسي قانون (ولسي جمهوریت چين) (1982) · بېجنګ",
+      "dispute_adjudication": "ټاکنیز شکایتونه د چين د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "2,977 · East Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "۰۱ · اساسي قانون بنسټ",
+          "detail": "چين — حکومتي / وزارت (بېجنګ)"
+        },
+        {
+          "year": "Charter",
+          "title": "اصلي قانوني سند",
+          "detail": "اساسي قانون (ولسي جمهوریت چين) (1982)"
+        },
+        {
+          "year": "2023",
+          "title": "ترسره کېدونکې ټاکنې",
+          "detail": "2023-03-05"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "18",
+          "body": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "ترسره کېدونکې ټاکنې",
+          "title": "Indirect Tiered Congress",
+          "body": "د Quanguo Renmin Daibiao Dahui (National People's Congress) (Unicameral، Indirect Tiered Congress) ټاکنیز بهیرونه تنظیموي."
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Unicameral",
+          "body": "34 (23 Provinces, 5 Autonomous Regions, 4 Municipalities & 2 SARs)"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "چين — حکومتي / وزارت",
+          "body": "بېجنګ (2020-01-01)"
+        }
+      ]
+    },
+    "CY": {
+      "name": "قبرس",
+      "capital": "نيکوزيا",
+      "emb_name": "قبرس — حکومتي / وزارت",
+      "emb_native": "Κεντρική Υπηρεσία Εκλογών",
+      "chamber_name": "Vouli Antiprosopon (House of Representatives)",
+      "legal_citation": "اساسي قانون (جمهوریت قبرس) (1960), ماده 62",
+      "legal_summary": "قبرس — حکومتي / وزارت یوه حکومتي / وزارت اداره ده چې مرکز یې په نيکوزيا کې دی. قانوني بنسټ: اساسي قانون (جمهوریت قبرس) (1960), ماده 62.",
+      "elections_conducted": "د Vouli Antiprosopon (House of Representatives) (Unicameral، List Proportional Representation) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "اساسي قانون (جمهوریت قبرس) (1960), ماده 62 · نيکوزيا",
+      "dispute_adjudication": "ټاکنیز شکایتونه د قبرس د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "56 · West Asia",
+      "timeline": [
+        {
+          "year": "1960",
+          "title": "۰۱ · اساسي قانون بنسټ",
+          "detail": "قبرس — حکومتي / وزارت (نيکوزيا)"
+        },
+        {
+          "year": "Charter",
+          "title": "اصلي قانوني سند",
+          "detail": "اساسي قانون (جمهوریت قبرس) (1960), ماده 62"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "18",
+          "body": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "ترسره کېدونکې ټاکنې",
+          "title": "List Proportional Representation",
+          "body": "د Vouli Antiprosopon (House of Representatives) (Unicameral، List Proportional Representation) ټاکنیز بهیرونه تنظیموي."
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "قبرس — حکومتي / وزارت",
+          "body": "نيکوزيا (2021-06-01)"
+        }
+      ]
+    },
+    "GE": {
+      "name": "ګرجستان",
+      "capital": "تفلیس",
+      "emb_name": "ګرجستان — خپلواک کمیسیون",
+      "emb_native": "საქართველოს ცენტრალური საარჩევნო კომისია",
+      "chamber_name": "Sakartvelos Parlamenti (Parliament)",
+      "legal_citation": "اساسي قانون (ګرجستان)",
+      "legal_summary": "ګرجستان — خپلواک کمیسیون یوه خپلواک کمیسیون اداره ده چې مرکز یې په تفلیس کې دی. قانوني بنسټ: اساسي قانون (ګرجستان).",
+      "elections_conducted": "د Sakartvelos Parlamenti (Parliament) (Unicameral، List Proportional Representation) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "اساسي قانون (ګرجستان) · تفلیس",
+      "dispute_adjudication": "ټاکنیز شکایتونه د ګرجستان د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "150 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "۰۱ · اساسي قانون بنسټ",
+          "detail": "ګرجستان — خپلواک کمیسیون (تفلیس)"
+        },
+        {
+          "year": "Charter",
+          "title": "اصلي قانوني سند",
+          "detail": "اساسي قانون (ګرجستان)"
+        },
+        {
+          "year": "2024",
+          "title": "ترسره کېدونکې ټاکنې",
+          "detail": "2024-10-26"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "18",
+          "body": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "ترسره کېدونکې ټاکنې",
+          "title": "List Proportional Representation",
+          "body": "د Sakartvelos Parlamenti (Parliament) (Unicameral، List Proportional Representation) ټاکنیز بهیرونه تنظیموي."
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Unicameral",
+          "body": "12 (9 Regions, 2 Autonomous Republics & Tbilisi Capital)"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "ګرجستان — خپلواک کمیسیون",
+          "body": "تفلیس (2005-01-01)"
+        }
+      ]
+    },
+    "ID": {
+      "name": "اندونېزيا",
+      "capital": "جاکارتا",
+      "emb_name": "اندونېزيا — خپلواک کمیسیون",
+      "emb_native": "Komisi Pemilihan Umum Republik Indonesia",
+      "chamber_name": "Dewan Perwakilan Rakyat (House of Representatives)",
+      "legal_citation": "1945 اساسي قانون (ماده 22E)",
+      "legal_summary": "اندونېزيا — خپلواک کمیسیون یوه خپلواک کمیسیون اداره ده چې مرکز یې په جاکارتا کې دی. قانوني بنسټ: 1945 اساسي قانون (ماده 22E).",
+      "elections_conducted": "د Dewan Perwakilan Rakyat (House of Representatives) (Unicameral، List Proportional Representation) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د 17 عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "1945 اساسي قانون (ماده 22E) · جاکارتا",
+      "dispute_adjudication": "ټاکنیز شکایتونه د اندونېزيا د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "580 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "۰۱ · اساسي قانون بنسټ",
+          "detail": "اندونېزيا — خپلواک کمیسیون (جاکارتا)"
+        },
+        {
+          "year": "Charter",
+          "title": "اصلي قانوني سند",
+          "detail": "1945 اساسي قانون (ماده 22E)"
+        },
+        {
+          "year": "2024",
+          "title": "ترسره کېدونکې ټاکنې",
+          "detail": "2024-02-14"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "17",
+          "body": "د ملي ټاکنیز قانون له مخې د 17 عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "ترسره کېدونکې ټاکنې",
+          "title": "List Proportional Representation",
+          "body": "د Dewan Perwakilan Rakyat (House of Representatives) (Unicameral، List Proportional Representation) ټاکنیز بهیرونه تنظیموي."
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Unicameral",
+          "body": "38 Provinces (including Special Regions)"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "اندونېزيا — خپلواک کمیسیون",
+          "body": "جاکارتا (2024-02-01)"
+        }
+      ]
+    },
+    "IL": {
+      "name": "اسراييل",
+      "capital": "بيت المقدس",
+      "emb_name": "اسراييل — ګډه څارنه",
+      "emb_native": "ועדת הבחירות המרכזית",
+      "chamber_name": "Knesset (Parliament)",
+      "legal_citation": "اساسي قانون: کنیسټ (1958)",
+      "legal_summary": "اسراييل — ګډه څارنه یوه ګډه څارنه اداره ده چې مرکز یې په بيت المقدس کې دی. قانوني بنسټ: اساسي قانون: کنیسټ (1958).",
+      "elections_conducted": "د Knesset (Parliament) (Unicameral، List Proportional Representation) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "اساسي قانون: کنیسټ (1958) · بيت المقدس",
+      "dispute_adjudication": "ټاکنیز شکایتونه د اسراييل د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "120 · West Asia",
+      "timeline": [
+        {
+          "year": "1949",
+          "title": "۰۱ · اساسي قانون بنسټ",
+          "detail": "اسراييل — ګډه څارنه (بيت المقدس)"
+        },
+        {
+          "year": "Charter",
+          "title": "اصلي قانوني سند",
+          "detail": "اساسي قانون: کنیسټ (1958)"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "18",
+          "body": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "ترسره کېدونکې ټاکنې",
+          "title": "List Proportional Representation",
+          "body": "د Knesset (Parliament) (Unicameral، List Proportional Representation) ټاکنیز بهیرونه تنظیموي."
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "اسراييل — ګډه څارنه",
+          "body": "بيت المقدس (2005-01-01)"
+        }
+      ]
+    },
+    "IN": {
+      "name": "هند",
+      "capital": "نوي دهلي",
+      "emb_name": "هند — خپلواک کمیسیون",
+      "emb_native": "भारत निर्वाचन आयोग",
+      "chamber_name": "د هند پارلمان",
+      "legal_citation": "اساسي قانون (هند), ماده 324",
+      "legal_summary": "هند — خپلواک کمیسیون یوه خپلواک کمیسیون اداره ده چې مرکز یې په نوي دهلي کې دی. قانوني بنسټ: اساسي قانون (هند), ماده 324.",
+      "elections_conducted": "د د هند پارلمان (Bicameral، First-Past-the-Post (FPTP)) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "اساسي قانون (هند), ماده 324 · نوي دهلي",
+      "dispute_adjudication": "ټاکنیز شکایتونه د هند د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "543 · South Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "۰۱ · اساسي قانون بنسټ",
+          "detail": "اساسي قانون (هند), ماده 324 · 1950"
+        },
+        {
+          "year": "1951",
+          "title": "اصلي قانوني سند",
+          "detail": "هند — خپلواک کمیسیون · 1951"
+        },
+        {
+          "year": "2013",
+          "title": "EVM + VVPAT",
+          "detail": "EVM + VVPAT · 2013"
+        },
+        {
+          "year": "2023",
+          "title": "مشرتابه او ټاکنه",
+          "detail": "هند — خپلواک کمیسیون · 2023"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "18",
+          "body": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "ترسره کېدونکې ټاکنې",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "د د هند پارلمان (Bicameral، First-Past-the-Post (FPTP)) ټاکنیز بهیرونه تنظیموي."
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Bicameral",
+          "body": "36 (28 States & 8 Union Territories)"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "هند — خپلواک کمیسیون",
+          "body": "نوي دهلي (2022-08-01)"
+        }
+      ]
+    },
+    "IQ": {
+      "name": "عراق",
+      "capital": "بغداد",
+      "emb_name": "عراق — خپلواک کمیسیون",
+      "emb_native": "المفوضية العليا المستقلة للانتخابات",
+      "chamber_name": "Council of Representatives of Iraq",
+      "legal_citation": "2005 اساسي قانون (عراق), ماده 102",
+      "legal_summary": "عراق — خپلواک کمیسیون یوه خپلواک کمیسیون اداره ده چې مرکز یې په بغداد کې دی. قانوني بنسټ: 2005 اساسي قانون (عراق), ماده 102.",
+      "elections_conducted": "د Council of Representatives of Iraq (Unicameral، Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "2005 اساسي قانون (عراق), ماده 102 · بغداد",
+      "dispute_adjudication": "ټاکنیز شکایتونه د عراق د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "329 · West Asia",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "۰۱ · اساسي قانون بنسټ",
+          "detail": "عراق — خپلواک کمیسیون (بغداد)"
+        },
+        {
+          "year": "Charter",
+          "title": "اصلي قانوني سند",
+          "detail": "2005 اساسي قانون (عراق), ماده 102"
+        },
+        {
+          "year": "2025",
+          "title": "ترسره کېدونکې ټاکنې",
+          "detail": "2025-11-11"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2022-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "18",
+          "body": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "ترسره کېدونکې ټاکنې",
+          "title": "Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)",
+          "body": "د Council of Representatives of Iraq (Unicameral، Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) ټاکنیز بهیرونه تنظیموي."
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Unicameral",
+          "body": "19 Governorates (including 4 in Kurdistan Region)"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "عراق — خپلواک کمیسیون",
+          "body": "بغداد (2022-01-01)"
+        }
+      ]
+    },
+    "IR": {
+      "name": "ايران",
+      "capital": "تهران",
+      "emb_name": "ايران — ګډه څارنه",
+      "emb_native": "شورای نگهبان و ستاد انتخابات کشور",
+      "chamber_name": "Majles Shoraye Eslami (Islamic Parliament of Iran)",
+      "legal_citation": "اساسي قانون (اسلامي جمهوریت ايران), ماده 99",
+      "legal_summary": "ايران — ګډه څارنه یوه ګډه څارنه اداره ده چې مرکز یې په تهران کې دی. قانوني بنسټ: اساسي قانون (اسلامي جمهوریت ايران), ماده 99.",
+      "elections_conducted": "د Majles Shoraye Eslami (Islamic Parliament of Iran) (Unicameral، Two-Round Majority) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "اساسي قانون (اسلامي جمهوریت ايران), ماده 99 · تهران",
+      "dispute_adjudication": "ټاکنیز شکایتونه د ايران د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "290 · South Asia",
+      "timeline": [
+        {
+          "year": "1979",
+          "title": "۰۱ · اساسي قانون بنسټ",
+          "detail": "ايران — ګډه څارنه (تهران)"
+        },
+        {
+          "year": "Charter",
+          "title": "اصلي قانوني سند",
+          "detail": "اساسي قانون (اسلامي جمهوریت ايران), ماده 99"
+        },
+        {
+          "year": "2024",
+          "title": "ترسره کېدونکې ټاکنې",
+          "detail": "2024-05-10"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2022-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "18",
+          "body": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "ترسره کېدونکې ټاکنې",
+          "title": "Two-Round Majority",
+          "body": "د Majles Shoraye Eslami (Islamic Parliament of Iran) (Unicameral، Two-Round Majority) ټاکنیز بهیرونه تنظیموي."
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Unicameral",
+          "body": "31 Provinces"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "ايران — ګډه څارنه",
+          "body": "تهران (2022-05-01)"
+        }
+      ]
+    },
+    "JO": {
+      "name": "اردن",
+      "capital": "آمان",
+      "emb_name": "اردن — خپلواک کمیسیون",
+      "emb_native": "الهيئة المستقلة للانتخاب",
+      "chamber_name": "Majlis Al-Nuwaab (House of Representatives)",
+      "legal_citation": "اساسي قانون (اردن) (2011 تعدیلونه), ماده 67",
+      "legal_summary": "اردن — خپلواک کمیسیون یوه خپلواک کمیسیون اداره ده چې مرکز یې په آمان کې دی. قانوني بنسټ: اساسي قانون (اردن) (2011 تعدیلونه), ماده 67.",
+      "elections_conducted": "د Majlis Al-Nuwaab (House of Representatives) (Bicameral، Parallel / Mixed Dual-Ballot) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "اساسي قانون (اردن) (2011 تعدیلونه), ماده 67 · آمان",
+      "dispute_adjudication": "ټاکنیز شکایتونه د اردن د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "138 · West Asia",
+      "timeline": [
+        {
+          "year": "2012",
+          "title": "۰۱ · اساسي قانون بنسټ",
+          "detail": "اردن — خپلواک کمیسیون (آمان)"
+        },
+        {
+          "year": "Charter",
+          "title": "اصلي قانوني سند",
+          "detail": "اساسي قانون (اردن) (2011 تعدیلونه), ماده 67"
+        },
+        {
+          "year": "2024",
+          "title": "ترسره کېدونکې ټاکنې",
+          "detail": "2024-09-10"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2024-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "18",
+          "body": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "ترسره کېدونکې ټاکنې",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "د Majlis Al-Nuwaab (House of Representatives) (Bicameral، Parallel / Mixed Dual-Ballot) ټاکنیز بهیرونه تنظیموي."
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Bicameral",
+          "body": "12 Governorates"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "اردن — خپلواک کمیسیون",
+          "body": "آمان (2024-10-01)"
+        }
+      ]
+    },
+    "JP": {
+      "name": "جاپان",
+      "capital": "توکيو",
+      "emb_name": "جاپان — حکومتي / وزارت",
+      "emb_native": "中央選挙管理会",
+      "chamber_name": "Shugiin (House of Representatives)",
+      "legal_citation": "اساسي قانون (جاپان) (1947), مادې 43–47",
+      "legal_summary": "جاپان — حکومتي / وزارت یوه حکومتي / وزارت اداره ده چې مرکز یې په توکيو کې دی. قانوني بنسټ: اساسي قانون (جاپان) (1947), مادې 43–47.",
+      "elections_conducted": "د Shugiin (House of Representatives) (Bicameral، Parallel / Mixed Dual-Ballot) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "اساسي قانون (جاپان) (1947), مادې 43–47 · توکيو",
+      "dispute_adjudication": "ټاکنیز شکایتونه د جاپان د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "465 · East Asia",
+      "timeline": [
+        {
+          "year": "1952",
+          "title": "۰۱ · اساسي قانون بنسټ",
+          "detail": "جاپان — حکومتي / وزارت (توکيو)"
+        },
+        {
+          "year": "Charter",
+          "title": "اصلي قانوني سند",
+          "detail": "اساسي قانون (جاپان) (1947), مادې 43–47"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "18",
+          "body": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "ترسره کېدونکې ټاکنې",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "د Shugiin (House of Representatives) (Bicameral، Parallel / Mixed Dual-Ballot) ټاکنیز بهیرونه تنظیموي."
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Bicameral",
+          "body": "47 Prefectures"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "جاپان — حکومتي / وزارت",
+          "body": "توکيو (2022-07-01)"
+        }
+      ]
+    },
+    "KG": {
+      "name": "قرغزستان",
+      "capital": "بشکیک",
+      "emb_name": "قرغزستان — خپلواک کمیسیون",
+      "emb_native": "Кыргыз Республикасынын Борбордук шайлоо комиссиясы",
+      "chamber_name": "Jogorku Kenesh (Supreme Council)",
+      "legal_citation": "اساسي قانون (قرغزستان) (2021), مادې 2 & 107",
+      "legal_summary": "قرغزستان — خپلواک کمیسیون یوه خپلواک کمیسیون اداره ده چې مرکز یې په بشکیک کې دی. قانوني بنسټ: اساسي قانون (قرغزستان) (2021), مادې 2 & 107.",
+      "elections_conducted": "د Jogorku Kenesh (Supreme Council) (Unicameral، Single Non-Transferable Vote (SNTV)) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "اساسي قانون (قرغزستان) (2021), مادې 2 & 107 · بشکیک",
+      "dispute_adjudication": "ټاکنیز شکایتونه د قرغزستان د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "90 · Central Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "۰۱ · اساسي قانون بنسټ",
+          "detail": "قرغزستان — خپلواک کمیسیون (بشکیک)"
+        },
+        {
+          "year": "Charter",
+          "title": "اصلي قانوني سند",
+          "detail": "اساسي قانون (قرغزستان) (2021), مادې 2 & 107"
+        },
+        {
+          "year": "2025",
+          "title": "ترسره کېدونکې ټاکنې",
+          "detail": "2025-11-30"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2021-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "18",
+          "body": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "ترسره کېدونکې ټاکنې",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "د Jogorku Kenesh (Supreme Council) (Unicameral، Single Non-Transferable Vote (SNTV)) ټاکنیز بهیرونه تنظیموي."
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Unicameral",
+          "body": "9 (7 Regions & 2 Cities: Bishkek, Osh)"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "قرغزستان — خپلواک کمیسیون",
+          "body": "بشکیک (2021-11-01)"
+        }
+      ]
+    },
+    "KH": {
+      "name": "کمبوديا",
+      "capital": "پنوم پن",
+      "emb_name": "کمبوديا — خپلواک کمیسیون",
+      "emb_native": "គណៈកម្មាធិការជាតិរៀបចំការបោះឆ្នោត",
+      "chamber_name": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly)",
+      "legal_citation": "اساسي قانون (کمبوديا) (ماده 150 نوی)",
+      "legal_summary": "کمبوديا — خپلواک کمیسیون یوه خپلواک کمیسیون اداره ده چې مرکز یې په پنوم پن کې دی. قانوني بنسټ: اساسي قانون (کمبوديا) (ماده 150 نوی).",
+      "elections_conducted": "د Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral، List Proportional Representation) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "اساسي قانون (کمبوديا) (ماده 150 نوی) · پنوم پن",
+      "dispute_adjudication": "ټاکنیز شکایتونه د کمبوديا د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "125 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1997",
+          "title": "۰۱ · اساسي قانون بنسټ",
+          "detail": "کمبوديا — خپلواک کمیسیون (پنوم پن)"
+        },
+        {
+          "year": "Charter",
+          "title": "اصلي قانوني سند",
+          "detail": "اساسي قانون (کمبوديا) (ماده 150 نوی)"
+        },
+        {
+          "year": "2023",
+          "title": "ترسره کېدونکې ټاکنې",
+          "detail": "2023-07-23"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2019-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "18",
+          "body": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "ترسره کېدونکې ټاکنې",
+          "title": "List Proportional Representation",
+          "body": "د Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral، List Proportional Representation) ټاکنیز بهیرونه تنظیموي."
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Bicameral",
+          "body": "25 (24 Provinces & Phnom Penh Municipality)"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "کمبوديا — خپلواک کمیسیون",
+          "body": "پنوم پن (2019-12-01)"
+        }
+      ]
+    },
+    "KP": {
+      "name": "شمالي کوريا",
+      "capital": "پیونگیانگ",
+      "emb_name": "شمالي کوريا — حکومتي / وزارت",
+      "emb_native": "조선민주주의인민공화국 중앙선거지도위원회",
+      "chamber_name": "Choe Go In Min Hoe Ui (Supreme People's Assembly)",
+      "legal_citation": "سوسیالیستي اساسي قانون (شمالي کوريا)",
+      "legal_summary": "شمالي کوريا — حکومتي / وزارت یوه حکومتي / وزارت اداره ده چې مرکز یې په پیونگیانگ کې دی. قانوني بنسټ: سوسیالیستي اساسي قانون (شمالي کوريا).",
+      "elections_conducted": "د Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral، Single-Candidate Constituency (State-Guided)) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د 17 عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "سوسیالیستي اساسي قانون (شمالي کوريا) · پیونگیانگ",
+      "dispute_adjudication": "ټاکنیز شکایتونه د شمالي کوريا د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "687 · East Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "اصلي قانوني سند",
+          "detail": "سوسیالیستي اساسي قانون (شمالي کوريا)"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "17",
+          "body": "د ملي ټاکنیز قانون له مخې د 17 عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "ترسره کېدونکې ټاکنې",
+          "title": "Single-Candidate Constituency (State-Guided)",
+          "body": "د Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral، Single-Candidate Constituency (State-Guided)) ټاکنیز بهیرونه تنظیموي."
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Unicameral",
+          "body": "9 Provinces & 4 Special Cities"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "شمالي کوريا — حکومتي / وزارت",
+          "body": "پیونگیانگ (2005-01-01)"
+        }
+      ]
+    },
+    "KR": {
+      "name": "سوېلي کوريا",
+      "capital": "سيول",
+      "emb_name": "سوېلي کوريا — خپلواک کمیسیون",
+      "emb_native": "중앙선거관리위원회",
+      "chamber_name": "Kuk Hoe (National Assembly)",
+      "legal_citation": "اساسي قانون جمهوریت Korea, مادې 114–116",
+      "legal_summary": "سوېلي کوريا — خپلواک کمیسیون یوه خپلواک کمیسیون اداره ده چې مرکز یې په سيول کې دی. قانوني بنسټ: اساسي قانون جمهوریت Korea, مادې 114–116.",
+      "elections_conducted": "د Kuk Hoe (National Assembly) (Unicameral، Semi-Mixed-Member Proportional) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "اساسي قانون جمهوریت Korea, مادې 114–116 · سيول",
+      "dispute_adjudication": "ټاکنیز شکایتونه د سوېلي کوريا د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "300 · East Asia",
+      "timeline": [
+        {
+          "year": "1963",
+          "title": "۰۱ · اساسي قانون بنسټ",
+          "detail": "سوېلي کوريا — خپلواک کمیسیون (سيول)"
+        },
+        {
+          "year": "Charter",
+          "title": "اصلي قانوني سند",
+          "detail": "اساسي قانون جمهوریت Korea, مادې 114–116"
+        },
+        {
+          "year": "2024",
+          "title": "ترسره کېدونکې ټاکنې",
+          "detail": "2024-04-10"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "18",
+          "body": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "ترسره کېدونکې ټاکنې",
+          "title": "Semi-Mixed-Member Proportional",
+          "body": "د Kuk Hoe (National Assembly) (Unicameral، Semi-Mixed-Member Proportional) ټاکنیز بهیرونه تنظیموي."
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Unicameral",
+          "body": "17 (9 Provinces, 6 Metropolitan Cities, 1 Special City & 1 Self-Governing City)"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "سوېلي کوريا — خپلواک کمیسیون",
+          "body": "سيول (2005-01-01)"
+        }
+      ]
+    },
+    "KW": {
+      "name": "کوېټ",
+      "capital": "Kuwait City",
+      "emb_name": "کوېټ — حکومتي / وزارت",
+      "emb_native": "إدارة شؤون الانتخابات",
+      "chamber_name": "Majles Al-Ommah (National Assembly)",
+      "legal_citation": "1962 اساسي قانون (کوېټ) (ځنډول شوی (2024))",
+      "legal_summary": "کوېټ — حکومتي / وزارت یوه حکومتي / وزارت اداره ده چې مرکز یې په Kuwait City کې دی. قانوني بنسټ: 1962 اساسي قانون (کوېټ) (ځنډول شوی (2024)).",
+      "elections_conducted": "د Majles Al-Ommah (National Assembly) (Unicameral، Single Non-Transferable Vote (SNTV)) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د 21 عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "1962 اساسي قانون (کوېټ) (ځنډول شوی (2024)) · Kuwait City",
+      "dispute_adjudication": "ټاکنیز شکایتونه د کوېټ د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "65 · West Asia",
+      "timeline": [
+        {
+          "year": "1962",
+          "title": "۰۱ · اساسي قانون بنسټ",
+          "detail": "کوېټ — حکومتي / وزارت (Kuwait City)"
+        },
+        {
+          "year": "Charter",
+          "title": "اصلي قانوني سند",
+          "detail": "1962 اساسي قانون (کوېټ) (ځنډول شوی (2024))"
+        },
+        {
+          "year": "2024",
+          "title": "ترسره کېدونکې ټاکنې",
+          "detail": "2024-04-04"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "21",
+          "body": "د ملي ټاکنیز قانون له مخې د 21 عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "ترسره کېدونکې ټاکنې",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "د Majles Al-Ommah (National Assembly) (Unicameral، Single Non-Transferable Vote (SNTV)) ټاکنیز بهیرونه تنظیموي."
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Unicameral",
+          "body": "6 Governorates"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "کوېټ — حکومتي / وزارت",
+          "body": "Kuwait City (2024-02-01)"
+        }
+      ]
+    },
+    "KZ": {
+      "name": "قزاقستان",
+      "capital": "استانه",
+      "emb_name": "قزاقستان — خپلواک کمیسیون",
+      "emb_native": "Қазақстан Республикасы Орталық сайлау комиссиясы",
+      "chamber_name": "Kurultai",
+      "legal_citation": "2026 اصلاح شوی اساسي قانون (قزاقستان)",
+      "legal_summary": "قزاقستان — خپلواک کمیسیون یوه خپلواک کمیسیون اداره ده چې مرکز یې په استانه کې دی. قانوني بنسټ: 2026 اصلاح شوی اساسي قانون (قزاقستان).",
+      "elections_conducted": "د Kurultai (Unicameral، List Proportional Representation) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "2026 اصلاح شوی اساسي قانون (قزاقستان) · استانه",
+      "dispute_adjudication": "ټاکنیز شکایتونه د قزاقستان د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "145 · Central Asia",
+      "timeline": [
+        {
+          "year": "1993",
+          "title": "ترسره کېدونکې ټاکنې",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "1995",
+          "title": "۰۱ · اساسي قانون بنسټ",
+          "detail": "قزاقستان — خپلواک کمیسیون (استانه)"
+        },
+        {
+          "year": "2023",
+          "title": "ترسره کېدونکې ټاکنې",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2026-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "18",
+          "body": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "ترسره کېدونکې ټاکنې",
+          "title": "List Proportional Representation",
+          "body": "د Kurultai (Unicameral، List Proportional Representation) ټاکنیز بهیرونه تنظیموي."
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Unicameral",
+          "body": "20 (17 Regions & 3 Cities: Astana, Almaty, Shymkent)"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "قزاقستان — خپلواک کمیسیون",
+          "body": "استانه (2026-07-01)"
+        }
+      ]
+    },
+    "LA": {
+      "name": "لاوس",
+      "capital": "وینتیان",
+      "emb_name": "لاوس — حکومتي / وزارت",
+      "emb_native": "ຄະນະກຳມະການເລືອກຕັ້ງລະດັບຊາດ",
+      "chamber_name": "Sapha Heng Xat (National Assembly)",
+      "legal_citation": "اساسي قانون (لاوس)",
+      "legal_summary": "لاوس — حکومتي / وزارت یوه حکومتي / وزارت اداره ده چې مرکز یې په وینتیان کې دی. قانوني بنسټ: اساسي قانون (لاوس).",
+      "elections_conducted": "د Sapha Heng Xat (National Assembly) (Unicameral، First-Past-the-Post (FPTP)) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "اساسي قانون (لاوس) · وینتیان",
+      "dispute_adjudication": "ټاکنیز شکایتونه د لاوس د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "175 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "اصلي قانوني سند",
+          "detail": "اساسي قانون (لاوس)"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "18",
+          "body": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "ترسره کېدونکې ټاکنې",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "د Sapha Heng Xat (National Assembly) (Unicameral، First-Past-the-Post (FPTP)) ټاکنیز بهیرونه تنظیموي."
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Unicameral",
+          "body": "18 (17 Provinces & Vientiane Prefecture)"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "لاوس — حکومتي / وزارت",
+          "body": "وینتیان (2026-02-22)"
+        }
+      ]
+    },
+    "LB": {
+      "name": "لېبنان",
+      "capital": "بېروت",
+      "emb_name": "لېبنان — ګډه څارنه",
+      "emb_native": "هيئة الإشراف على الانتخابات",
+      "chamber_name": "Majlis Al-Nuwwab (National Assembly)",
+      "legal_citation": "اساسي قانون (لېبنان)",
+      "legal_summary": "لېبنان — ګډه څارنه یوه ګډه څارنه اداره ده چې مرکز یې په بېروت کې دی. قانوني بنسټ: اساسي قانون (لېبنان).",
+      "elections_conducted": "د Majlis Al-Nuwwab (National Assembly) (Unicameral، List Proportional Representation) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د 21 عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "اساسي قانون (لېبنان) · بېروت",
+      "dispute_adjudication": "ټاکنیز شکایتونه د لېبنان د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "128 · West Asia",
+      "timeline": [
+        {
+          "year": "2017",
+          "title": "۰۱ · اساسي قانون بنسټ",
+          "detail": "لېبنان — ګډه څارنه (بېروت)"
+        },
+        {
+          "year": "Charter",
+          "title": "اصلي قانوني سند",
+          "detail": "اساسي قانون (لېبنان)"
+        },
+        {
+          "year": "2022",
+          "title": "ترسره کېدونکې ټاکنې",
+          "detail": "2022-05-15"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "21",
+          "body": "د ملي ټاکنیز قانون له مخې د 21 عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "ترسره کېدونکې ټاکنې",
+          "title": "List Proportional Representation",
+          "body": "د Majlis Al-Nuwwab (National Assembly) (Unicameral، List Proportional Representation) ټاکنیز بهیرونه تنظیموي."
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Unicameral",
+          "body": "9 Governorates"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "لېبنان — ګډه څارنه",
+          "body": "بېروت (2020-01-01)"
+        }
+      ]
+    },
+    "LK": {
+      "name": "سريلانکا",
+      "capital": "کولمبو",
+      "emb_name": "سريلانکا — خپلواک کمیسیون",
+      "emb_native": "මැතිවරණ කොමිෂන් සභාව",
+      "chamber_name": "Parliament",
+      "legal_citation": "اساسي قانون (سريلانکا), څپرکی XIV A (19th & 21st تعدیلونه)",
+      "legal_summary": "سريلانکا — خپلواک کمیسیون یوه خپلواک کمیسیون اداره ده چې مرکز یې په کولمبو کې دی. قانوني بنسټ: اساسي قانون (سريلانکا), څپرکی XIV A (19th & 21st تعدیلونه).",
+      "elections_conducted": "د Parliament (Unicameral، List Proportional Representation) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "اساسي قانون (سريلانکا), څپرکی XIV A (19th & 21st تعدیلونه) · کولمبو",
+      "dispute_adjudication": "ټاکنیز شکایتونه د سريلانکا د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "225 · South Asia",
+      "timeline": [
+        {
+          "year": "2015",
+          "title": "۰۱ · اساسي قانون بنسټ",
+          "detail": "سريلانکا — خپلواک کمیسیون (کولمبو)"
+        },
+        {
+          "year": "Charter",
+          "title": "اصلي قانوني سند",
+          "detail": "اساسي قانون (سريلانکا), څپرکی XIV A (19th & 21st تعدیلونه)"
+        },
+        {
+          "year": "2024",
+          "title": "ترسره کېدونکې ټاکنې",
+          "detail": "2024-11-14"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "18",
+          "body": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "ترسره کېدونکې ټاکنې",
+          "title": "List Proportional Representation",
+          "body": "د Parliament (Unicameral، List Proportional Representation) ټاکنیز بهیرونه تنظیموي."
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Unicameral",
+          "body": "9 Provinces (25 Districts)"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "سريلانکا — خپلواک کمیسیون",
+          "body": "کولمبو (2005-01-01)"
+        }
+      ]
+    },
+    "MM": {
+      "name": "ميانمار",
+      "capital": "نایپیداو",
+      "emb_name": "ميانمار — حکومتي / وزارت",
+      "emb_native": "ပြည်ထောင်စု ရွေးကောက်ပွဲ ကော်မရှင်",
+      "chamber_name": "Pyithu Hluttaw (House of Representatives)",
+      "legal_citation": "2008 اساسي قانون (مادې 398–403)",
+      "legal_summary": "ميانمار — حکومتي / وزارت یوه حکومتي / وزارت اداره ده چې مرکز یې په نایپیداو کې دی. قانوني بنسټ: 2008 اساسي قانون (مادې 398–403).",
+      "elections_conducted": "د Pyithu Hluttaw (House of Representatives) (Bicameral، First-Past-the-Post (FPTP)) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "2008 اساسي قانون (مادې 398–403) · نایپیداو",
+      "dispute_adjudication": "ټاکنیز شکایتونه د ميانمار د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "440 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2010",
+          "title": "۰۱ · اساسي قانون بنسټ",
+          "detail": "ميانمار — حکومتي / وزارت (نایپیداو)"
+        },
+        {
+          "year": "Charter",
+          "title": "اصلي قانوني سند",
+          "detail": "2008 اساسي قانون (مادې 398–403)"
+        },
+        {
+          "year": "2020",
+          "title": "ترسره کېدونکې ټاکنې",
+          "detail": "2020-11-08"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2022-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "18",
+          "body": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "ترسره کېدونکې ټاکنې",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "د Pyithu Hluttaw (House of Representatives) (Bicameral، First-Past-the-Post (FPTP)) ټاکنیز بهیرونه تنظیموي."
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Bicameral",
+          "body": "15 (7 Regions, 7 States & Naypyidaw Union Territory)"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "ميانمار — حکومتي / وزارت",
+          "body": "نایپیداو (2022-03-01)"
+        }
+      ]
+    },
+    "MN": {
+      "name": "منګوليا",
+      "capital": "اولان باتور",
+      "emb_name": "منګوليا — خپلواک کمیسیون",
+      "emb_native": "Монгол Улсын Сонгуулийн Ерөнхий Хороо",
+      "chamber_name": "Ulsiin Ih Hural (State Great Hural)",
+      "legal_citation": "اساسي قانون (منګوليا) (1992)",
+      "legal_summary": "منګوليا — خپلواک کمیسیون یوه خپلواک کمیسیون اداره ده چې مرکز یې په اولان باتور کې دی. قانوني بنسټ: اساسي قانون (منګوليا) (1992).",
+      "elections_conducted": "د Ulsiin Ih Hural (State Great Hural) (Unicameral، Parallel / Mixed Dual-Ballot) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "اساسي قانون (منګوليا) (1992) · اولان باتور",
+      "dispute_adjudication": "ټاکنیز شکایتونه د منګوليا د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "126 · East Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "۰۱ · اساسي قانون بنسټ",
+          "detail": "منګوليا — خپلواک کمیسیون (اولان باتور)"
+        },
+        {
+          "year": "Charter",
+          "title": "اصلي قانوني سند",
+          "detail": "اساسي قانون (منګوليا) (1992)"
+        },
+        {
+          "year": "2024",
+          "title": "ترسره کېدونکې ټاکنې",
+          "detail": "2024-06-28"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2024-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "18",
+          "body": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "ترسره کېدونکې ټاکنې",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "د Ulsiin Ih Hural (State Great Hural) (Unicameral، Parallel / Mixed Dual-Ballot) ټاکنیز بهیرونه تنظیموي."
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Unicameral",
+          "body": "22 (21 Aimags & Ulaanbaatar Capital City)"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "منګوليا — خپلواک کمیسیون",
+          "body": "اولان باتور (2024-06-01)"
+        }
+      ]
+    },
+    "MV": {
+      "name": "مالديپ",
+      "capital": "ماله",
+      "emb_name": "مالديپ — خپلواک کمیسیون",
+      "emb_native": "އިލެކްޝަންސް ކޮމިޝަން",
+      "chamber_name": "Majlis (People's Majlis)",
+      "legal_citation": "اساسي قانون (جمهوریت مالديپ) (2008), مادې 167–178",
+      "legal_summary": "مالديپ — خپلواک کمیسیون یوه خپلواک کمیسیون اداره ده چې مرکز یې په ماله کې دی. قانوني بنسټ: اساسي قانون (جمهوریت مالديپ) (2008), مادې 167–178.",
+      "elections_conducted": "د Majlis (People's Majlis) (Unicameral، First-Past-the-Post (FPTP)) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "اساسي قانون (جمهوریت مالديپ) (2008), مادې 167–178 · ماله",
+      "dispute_adjudication": "ټاکنیز شکایتونه د مالديپ د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "93 · South Asia",
+      "timeline": [
+        {
+          "year": "2008",
+          "title": "۰۱ · اساسي قانون بنسټ",
+          "detail": "مالديپ — خپلواک کمیسیون (ماله)"
+        },
+        {
+          "year": "Charter",
+          "title": "اصلي قانوني سند",
+          "detail": "اساسي قانون (جمهوریت مالديپ) (2008), مادې 167–178"
+        },
+        {
+          "year": "2024",
+          "title": "ترسره کېدونکې ټاکنې",
+          "detail": "2024-04-21"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "18",
+          "body": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "ترسره کېدونکې ټاکنې",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "د Majlis (People's Majlis) (Unicameral، First-Past-the-Post (FPTP)) ټاکنیز بهیرونه تنظیموي."
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Unicameral",
+          "body": "20 Atolls & 5 Cities"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "مالديپ — خپلواک کمیسیون",
+          "body": "ماله (2024-04-01)"
+        }
+      ]
+    },
+    "MY": {
+      "name": "مالېزيا",
+      "capital": "کوالالامپور",
+      "emb_name": "مالېزيا — خپلواک کمیسیون",
+      "emb_native": "Suruhanjaya Pilihan Raya Malaysia",
+      "chamber_name": "Dewan Rakyat (House of Representatives)",
+      "legal_citation": "فدرالي اساسي قانون (مالېزيا), مادې 113–120",
+      "legal_summary": "مالېزيا — خپلواک کمیسیون یوه خپلواک کمیسیون اداره ده چې مرکز یې په کوالالامپور کې دی. قانوني بنسټ: فدرالي اساسي قانون (مالېزيا), مادې 113–120.",
+      "elections_conducted": "د Dewan Rakyat (House of Representatives) (Bicameral، First-Past-the-Post (FPTP)) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "فدرالي اساسي قانون (مالېزيا), مادې 113–120 · کوالالامپور",
+      "dispute_adjudication": "ټاکنیز شکایتونه د مالېزيا د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "223 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1957",
+          "title": "۰۱ · اساسي قانون بنسټ",
+          "detail": "مالېزيا — خپلواک کمیسیون (کوالالامپور)"
+        },
+        {
+          "year": "Charter",
+          "title": "اصلي قانوني سند",
+          "detail": "فدرالي اساسي قانون (مالېزيا), مادې 113–120"
+        },
+        {
+          "year": "2022",
+          "title": "ترسره کېدونکې ټاکنې",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2022-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "18",
+          "body": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "ترسره کېدونکې ټاکنې",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "د Dewan Rakyat (House of Representatives) (Bicameral، First-Past-the-Post (FPTP)) ټاکنیز بهیرونه تنظیموي."
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Bicameral",
+          "body": "16 (13 States & 3 Federal Territories)"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "مالېزيا — خپلواک کمیسیون",
+          "body": "کوالالامپور (2022-12-01)"
+        }
+      ]
+    },
+    "NP": {
+      "name": "نيپال",
+      "capital": "کاتماندو",
+      "emb_name": "نيپال — خپلواک کمیسیون",
+      "emb_native": "निर्वाचन आयोग, नेपाल",
+      "chamber_name": "Pratinidhi Sabha (House of Representatives)",
+      "legal_citation": "اساسي قانون (نيپال) (2015), برخه 24 (مادې 245–247)",
+      "legal_summary": "نيپال — خپلواک کمیسیون یوه خپلواک کمیسیون اداره ده چې مرکز یې په کاتماندو کې دی. قانوني بنسټ: اساسي قانون (نيپال) (2015), برخه 24 (مادې 245–247).",
+      "elections_conducted": "د Pratinidhi Sabha (House of Representatives) (Bicameral، Parallel Mixed (FPTP + List PR)) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "اساسي قانون (نيپال) (2015), برخه 24 (مادې 245–247) · کاتماندو",
+      "dispute_adjudication": "ټاکنیز شکایتونه د نيپال د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "275 · South Asia",
+      "timeline": [
+        {
+          "year": "1951",
+          "title": "۰۱ · اساسي قانون بنسټ",
+          "detail": "نيپال — خپلواک کمیسیون (کاتماندو)"
+        },
+        {
+          "year": "Charter",
+          "title": "اصلي قانوني سند",
+          "detail": "اساسي قانون (نيپال) (2015), برخه 24 (مادې 245–247)"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "18",
+          "body": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "ترسره کېدونکې ټاکنې",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "د Pratinidhi Sabha (House of Representatives) (Bicameral، Parallel Mixed (FPTP + List PR)) ټاکنیز بهیرونه تنظیموي."
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Bicameral",
+          "body": "7 Provinces (77 Districts)"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "نيپال — خپلواک کمیسیون",
+          "body": "کاتماندو (2026-01-25)"
+        }
+      ]
+    },
+    "OM": {
+      "name": "عمان",
+      "capital": "مسقط",
+      "emb_name": "عمان — حکومتي / وزارت",
+      "emb_native": "اللجنة الرئيسية للانتخابات",
+      "chamber_name": "Majles A'Shura (Shura Council)",
+      "legal_citation": "بنسټیز نظام (دولت) (2021 شاهي فرمان)",
+      "legal_summary": "عمان — حکومتي / وزارت یوه حکومتي / وزارت اداره ده چې مرکز یې په مسقط کې دی. قانوني بنسټ: بنسټیز نظام (دولت) (2021 شاهي فرمان).",
+      "elections_conducted": "د Majles A'Shura (Shura Council) (Bicameral، Single Non-Transferable Vote (SNTV)) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د 21 عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "بنسټیز نظام (دولت) (2021 شاهي فرمان) · مسقط",
+      "dispute_adjudication": "ټاکنیز شکایتونه د عمان د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "90 · West Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "۰۱ · اساسي قانون بنسټ",
+          "detail": "عمان — حکومتي / وزارت (مسقط)"
+        },
+        {
+          "year": "Charter",
+          "title": "اصلي قانوني سند",
+          "detail": "بنسټیز نظام (دولت) (2021 شاهي فرمان)"
+        },
+        {
+          "year": "2023",
+          "title": "ترسره کېدونکې ټاکنې",
+          "detail": "2023-10-29"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2023-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "21",
+          "body": "د ملي ټاکنیز قانون له مخې د 21 عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "ترسره کېدونکې ټاکنې",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "د Majles A'Shura (Shura Council) (Bicameral، Single Non-Transferable Vote (SNTV)) ټاکنیز بهیرونه تنظیموي."
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Bicameral",
+          "body": "11 Governorates"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "عمان — حکومتي / وزارت",
+          "body": "مسقط (2023-11-01)"
+        }
+      ]
+    },
+    "PH": {
+      "name": "پېليپين",
+      "capital": "مانيلا",
+      "emb_name": "پېليپين — خپلواک کمیسیون",
+      "emb_native": "Komisyon sa Halalan",
+      "chamber_name": "Kapulungan Ng Mga Kinatawan (House of Representatives)",
+      "legal_citation": "1987 اساسي قانون پېليپين, ماده IX-C",
+      "legal_summary": "پېليپين — خپلواک کمیسیون یوه خپلواک کمیسیون اداره ده چې مرکز یې په مانيلا کې دی. قانوني بنسټ: 1987 اساسي قانون پېليپين, ماده IX-C.",
+      "elections_conducted": "د Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral، Parallel / Mixed Dual-Ballot) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "1987 اساسي قانون پېليپين, ماده IX-C · مانيلا",
+      "dispute_adjudication": "ټاکنیز شکایتونه د پېليپين د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "317 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1940",
+          "title": "۰۱ · اساسي قانون بنسټ",
+          "detail": "پېليپين — خپلواک کمیسیون (مانيلا)"
+        },
+        {
+          "year": "Charter",
+          "title": "اصلي قانوني سند",
+          "detail": "1987 اساسي قانون پېليپين, ماده IX-C"
+        },
+        {
+          "year": "2025",
+          "title": "ترسره کېدونکې ټاکنې",
+          "detail": "2025-05-12"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2025-05-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "18",
+          "body": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "ترسره کېدونکې ټاکنې",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "د Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral، Parallel / Mixed Dual-Ballot) ټاکنیز بهیرونه تنظیموي."
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Bicameral",
+          "body": "18 Regions (82 Provinces)"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "پېليپين — خپلواک کمیسیون",
+          "body": "مانيلا (2025-05-12)"
+        }
+      ]
+    },
+    "PK": {
+      "name": "پاکستان",
+      "capital": "اسلام آباد",
+      "emb_name": "پاکستان — خپلواک کمیسیون",
+      "emb_native": "الیکشن کمیشن آف پاکستان",
+      "chamber_name": "National Assembly",
+      "legal_citation": "اساسي قانون (پاکستان), برخه VIII (مادې 213–226)",
+      "legal_summary": "پاکستان — خپلواک کمیسیون یوه خپلواک کمیسیون اداره ده چې مرکز یې په اسلام آباد کې دی. قانوني بنسټ: اساسي قانون (پاکستان), برخه VIII (مادې 213–226).",
+      "elections_conducted": "د National Assembly (Bicameral، First-Past-the-Post (FPTP)) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "اساسي قانون (پاکستان), برخه VIII (مادې 213–226) · اسلام آباد",
+      "dispute_adjudication": "ټاکنیز شکایتونه د پاکستان د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "266 · South Asia",
+      "timeline": [
+        {
+          "year": "1956",
+          "title": "۰۱ · اساسي قانون بنسټ",
+          "detail": "پاکستان — خپلواک کمیسیون (اسلام آباد)"
+        },
+        {
+          "year": "Charter",
+          "title": "اصلي قانوني سند",
+          "detail": "اساسي قانون (پاکستان), برخه VIII (مادې 213–226)"
+        },
+        {
+          "year": "2024",
+          "title": "ترسره کېدونکې ټاکنې",
+          "detail": "2024-02-08"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "18",
+          "body": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "ترسره کېدونکې ټاکنې",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "د National Assembly (Bicameral، First-Past-the-Post (FPTP)) ټاکنیز بهیرونه تنظیموي."
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Bicameral",
+          "body": "4 Provinces & 1 Federal Territory (ICT)"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "پاکستان — خپلواک کمیسیون",
+          "body": "اسلام آباد (2024-04-01)"
+        }
+      ]
+    },
+    "PS": {
+      "name": "فلسطين",
+      "capital": "رام الله",
+      "emb_name": "فلسطين — خپلواک کمیسیون",
+      "emb_native": "لجنة الانتخابات المركزية الفلسطينية",
+      "chamber_name": "فلسطين",
+      "legal_citation": "د فلسطین اساسي قانون",
+      "legal_summary": "فلسطين — خپلواک کمیسیون یوه خپلواک کمیسیون اداره ده چې مرکز یې په رام الله کې دی. قانوني بنسټ: د فلسطین اساسي قانون.",
+      "elections_conducted": "د فلسطين (not_applicable، Not applicable) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د — عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "د فلسطین اساسي قانون · رام الله",
+      "dispute_adjudication": "ټاکنیز شکایتونه د فلسطين د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "0 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "۰۱ · اساسي قانون بنسټ",
+          "detail": "فلسطين — خپلواک کمیسیون (رام الله)"
+        },
+        {
+          "year": "Charter",
+          "title": "اصلي قانوني سند",
+          "detail": "د فلسطین اساسي قانون"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2026-12-27)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "—",
+          "body": "د ملي ټاکنیز قانون له مخې د — عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "ترسره کېدونکې ټاکنې",
+          "title": "Not applicable",
+          "body": "د فلسطين (not_applicable، Not applicable) ټاکنیز بهیرونه تنظیموي."
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "not_applicable",
+          "body": "16 Governorates (11 West Bank, 5 Gaza Strip)"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "فلسطين — خپلواک کمیسیون",
+          "body": "رام الله (2026-12-27)"
+        }
+      ]
+    },
+    "QA": {
+      "name": "قطر",
+      "capital": "دوها",
+      "emb_name": "قطر — مشورتي / ښاري چوکاټ",
+      "emb_native": "اللجنة الإشرافية على انتخابات مجلس الشورى",
+      "chamber_name": "Majlis Al-Shura (Shura Council)",
+      "legal_citation": "اساسي قانون (قطر) (تعدیل شوی · 2024 ټولپوښتنه)",
+      "legal_summary": "قطر — مشورتي / ښاري چوکاټ یوه مشورتي / ښاري چوکاټ اداره ده چې مرکز یې په دوها کې دی. قانوني بنسټ: اساسي قانون (قطر) (تعدیل شوی · 2024 ټولپوښتنه).",
+      "elections_conducted": "د Majlis Al-Shura (Shura Council) (Unicameral، Consultative (Appointed Council)) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "اساسي قانون (قطر) (تعدیل شوی · 2024 ټولپوښتنه) · دوها",
+      "dispute_adjudication": "ټاکنیز شکایتونه د قطر د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "مشورتي / ښاري چوکاټ",
+      "timeline": [
+        {
+          "year": "2021",
+          "title": "۰۱ · اساسي قانون بنسټ",
+          "detail": "قطر — مشورتي / ښاري چوکاټ (دوها)"
+        },
+        {
+          "year": "Charter",
+          "title": "اصلي قانوني سند",
+          "detail": "اساسي قانون (قطر) (تعدیل شوی · 2024 ټولپوښتنه)"
+        },
+        {
+          "year": "2025",
+          "title": "ترسره کېدونکې ټاکنې",
+          "detail": "2025-10-09"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2025-11-13)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "مشورتي / ښاري چوکاټ",
+          "body": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "مشرتابه او ټاکنه",
+          "title": "اساسي قانون (قطر) (تعدیل شوی · 2024 ټولپوښتنه)",
+          "body": "دوها"
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Unicameral",
+          "body": "8 Municipalities"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "قطر — مشورتي / ښاري چوکاټ",
+          "body": "دوها (2025-11-13)"
+        }
+      ]
+    },
+    "SA": {
+      "name": "سعودي عربستان",
+      "capital": "رياض",
+      "emb_name": "سعودي عربستان — مشورتي / ښاري چوکاټ",
+      "emb_native": "اللجنة العامة للانتخابات البلدية",
+      "chamber_name": "Majlis Ash-Shura (Shura Council)",
+      "legal_citation": "اساسي قانون (حکومتولي) (1992)",
+      "legal_summary": "سعودي عربستان — مشورتي / ښاري چوکاټ یوه مشورتي / ښاري چوکاټ اداره ده چې مرکز یې په رياض کې دی. قانوني بنسټ: اساسي قانون (حکومتولي) (1992).",
+      "elections_conducted": "د Majlis Ash-Shura (Shura Council) (Unicameral، Consultative (Appointed Council)) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د N/A عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "اساسي قانون (حکومتولي) (1992) · رياض",
+      "dispute_adjudication": "ټاکنیز شکایتونه د سعودي عربستان د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "مشورتي / ښاري چوکاټ",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "ترسره کېدونکې ټاکنې",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2005",
+          "title": "ترسره کېدونکې ټاکنې",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2015",
+          "title": "ترسره کېدونکې ټاکنې",
+          "detail": "2024-09-02"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "مشورتي / ښاري چوکاټ",
+          "body": "د ملي ټاکنیز قانون له مخې د N/A عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "مشرتابه او ټاکنه",
+          "title": "اساسي قانون (حکومتولي) (1992)",
+          "body": "رياض"
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Unicameral",
+          "body": "13 Administrative Regions"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "سعودي عربستان — مشورتي / ښاري چوکاټ",
+          "body": "رياض (2020-10-01)"
+        }
+      ]
+    },
+    "SG": {
+      "name": "سنګاپور",
+      "capital": "سنګاپور",
+      "emb_name": "سنګاپور — حکومتي / وزارت",
+      "emb_native": "Jabatan Pilihan Raya Singapura",
+      "chamber_name": "Parliament",
+      "legal_citation": "اساسي قانون (سنګاپور), برخه VI",
+      "legal_summary": "سنګاپور — حکومتي / وزارت یوه حکومتي / وزارت اداره ده چې مرکز یې په سنګاپور کې دی. قانوني بنسټ: اساسي قانون (سنګاپور), برخه VI.",
+      "elections_conducted": "د Parliament (Unicameral، Multi-Member GRC & SMC (FPTP)) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د 21 عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "اساسي قانون (سنګاپور), برخه VI · سنګاپور",
+      "dispute_adjudication": "ټاکنیز شکایتونه د سنګاپور د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "108 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "۰۱ · اساسي قانون بنسټ",
+          "detail": "سنګاپور — حکومتي / وزارت (سنګاپور)"
+        },
+        {
+          "year": "Charter",
+          "title": "اصلي قانوني سند",
+          "detail": "اساسي قانون (سنګاپور), برخه VI"
+        },
+        {
+          "year": "2025",
+          "title": "ترسره کېدونکې ټاکنې",
+          "detail": "2025-05-03"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2025-05-03)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "21",
+          "body": "د ملي ټاکنیز قانون له مخې د 21 عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "ترسره کېدونکې ټاکنې",
+          "title": "Multi-Member GRC & SMC (FPTP)",
+          "body": "د Parliament (Unicameral، Multi-Member GRC & SMC (FPTP)) ټاکنیز بهیرونه تنظیموي."
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Unicameral",
+          "body": "City-State (5 CDC Districts; dynamic SMCs & GRCs)"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "سنګاپور — حکومتي / وزارت",
+          "body": "سنګاپور (2025-05-03)"
+        }
+      ]
+    },
+    "SY": {
+      "name": "سوريه",
+      "capital": "د مشق",
+      "emb_name": "سوريه — مشورتي / ښاري چوکاټ",
+      "emb_native": "اللجنة القضائية العليا للانتخابات",
+      "chamber_name": "Majlis ash-Sha'ab (People's Assembly)",
+      "legal_citation": "2025 لنډمهاله اساسي اعلامیه (2024)",
+      "legal_summary": "سوريه — مشورتي / ښاري چوکاټ یوه مشورتي / ښاري چوکاټ اداره ده چې مرکز یې په د مشق کې دی. قانوني بنسټ: 2025 لنډمهاله اساسي اعلامیه (2024).",
+      "elections_conducted": "د Majlis ash-Sha'ab (People's Assembly) (Unicameral، Transitional (2025 Constitutional Declaration)) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "2025 لنډمهاله اساسي اعلامیه (2024) · د مشق",
+      "dispute_adjudication": "ټاکنیز شکایتونه د سوريه د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "مشورتي / ښاري چوکاټ",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "ترسره کېدونکې ټاکنې",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2024",
+          "title": "ترسره کېدونکې ټاکنې",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2025",
+          "title": "ترسره کېدونکې ټاکنې",
+          "detail": "2025-10-05"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "مشورتي / ښاري چوکاټ",
+          "body": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "مشرتابه او ټاکنه",
+          "title": "2025 لنډمهاله اساسي اعلامیه (2024)",
+          "body": "د مشق"
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Unicameral",
+          "body": "14 Governorates"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "سوريه — مشورتي / ښاري چوکاټ",
+          "body": "د مشق (2025-12-18)"
+        }
+      ]
+    },
+    "TH": {
+      "name": "تايلنډ",
+      "capital": "بانګکوک",
+      "emb_name": "تايلنډ — خپلواک کمیسیون",
+      "emb_native": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "chamber_name": "Saphaphuthan Ratsadon (House of Representatives)",
+      "legal_citation": "2017 اساسي قانون (تايلنډ), څپرکی XII (بندونه 222–227)",
+      "legal_summary": "تايلنډ — خپلواک کمیسیون یوه خپلواک کمیسیون اداره ده چې مرکز یې په بانګکوک کې دی. قانوني بنسټ: 2017 اساسي قانون (تايلنډ), څپرکی XII (بندونه 222–227).",
+      "elections_conducted": "د Saphaphuthan Ratsadon (House of Representatives) (Bicameral، Parallel Mixed (FPTP + List PR)) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "2017 اساسي قانون (تايلنډ), څپرکی XII (بندونه 222–227) · بانګکوک",
+      "dispute_adjudication": "ټاکنیز شکایتونه د تايلنډ د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "۰۱ · اساسي قانون بنسټ",
+          "detail": "تايلنډ — خپلواک کمیسیون (بانګکوک)"
+        },
+        {
+          "year": "Charter",
+          "title": "اصلي قانوني سند",
+          "detail": "2017 اساسي قانون (تايلنډ), څپرکی XII (بندونه 222–227)"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "18",
+          "body": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "ترسره کېدونکې ټاکنې",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "د Saphaphuthan Ratsadon (House of Representatives) (Bicameral، Parallel Mixed (FPTP + List PR)) ټاکنیز بهیرونه تنظیموي."
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Bicameral",
+          "body": "77 (76 Provinces & Bangkok Special Administrative Area)"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "تايلنډ — خپلواک کمیسیون",
+          "body": "بانګکوک (2024-07-26)"
+        }
+      ]
+    },
+    "TJ": {
+      "name": "تاجيکستان",
+      "capital": "دوشنبه",
+      "emb_name": "تاجيکستان — حکومتي / وزارت",
+      "emb_native": "Комиссияи марказии интихобот ва раъйпурсӣ",
+      "chamber_name": "Majlisi namoyandogon (House of Representatives)",
+      "legal_citation": "اساسي قانون (تاجيکستان)",
+      "legal_summary": "تاجيکستان — حکومتي / وزارت یوه حکومتي / وزارت اداره ده چې مرکز یې په دوشنبه کې دی. قانوني بنسټ: اساسي قانون (تاجيکستان).",
+      "elections_conducted": "د Majlisi namoyandogon (House of Representatives) (Bicameral، Parallel Mixed (FPTP + List PR)) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "اساسي قانون (تاجيکستان) · دوشنبه",
+      "dispute_adjudication": "ټاکنیز شکایتونه د تاجيکستان د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "63 · Central Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "۰۱ · اساسي قانون بنسټ",
+          "detail": "تاجيکستان — حکومتي / وزارت (دوشنبه)"
+        },
+        {
+          "year": "Charter",
+          "title": "اصلي قانوني سند",
+          "detail": "اساسي قانون (تاجيکستان)"
+        },
+        {
+          "year": "2025",
+          "title": "ترسره کېدونکې ټاکنې",
+          "detail": "2025-03-02"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2021-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "18",
+          "body": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "ترسره کېدونکې ټاکنې",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "د Majlisi namoyandogon (House of Representatives) (Bicameral، Parallel Mixed (FPTP + List PR)) ټاکنیز بهیرونه تنظیموي."
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Bicameral",
+          "body": "5 (2 Regions, GBAO Autonomous Region, Districts of Republican Subordination & Dushanbe)"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "تاجيکستان — حکومتي / وزارت",
+          "body": "دوشنبه (2021-12-01)"
+        }
+      ]
+    },
+    "TL": {
+      "name": "ختيځ تيمور",
+      "capital": "دیلی",
+      "emb_name": "ختيځ تيمور — خپلواک کمیسیون",
+      "emb_native": "Comissão Nacional de Eleições",
+      "chamber_name": "National Parliament",
+      "legal_citation": "اساسي قانون (ختيځ تيمور), بند 65",
+      "legal_summary": "ختيځ تيمور — خپلواک کمیسیون یوه خپلواک کمیسیون اداره ده چې مرکز یې په دیلی کې دی. قانوني بنسټ: اساسي قانون (ختيځ تيمور), بند 65.",
+      "elections_conducted": "د National Parliament (Unicameral، List Proportional Representation) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د 17 عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "اساسي قانون (ختيځ تيمور), بند 65 · دیلی",
+      "dispute_adjudication": "ټاکنیز شکایتونه د ختيځ تيمور د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "65 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "۰۱ · اساسي قانون بنسټ",
+          "detail": "ختيځ تيمور — خپلواک کمیسیون (دیلی)"
+        },
+        {
+          "year": "Charter",
+          "title": "اصلي قانوني سند",
+          "detail": "اساسي قانون (ختيځ تيمور), بند 65"
+        },
+        {
+          "year": "2023",
+          "title": "ترسره کېدونکې ټاکنې",
+          "detail": "2023-05-21"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2007-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "17",
+          "body": "د ملي ټاکنیز قانون له مخې د 17 عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "ترسره کېدونکې ټاکنې",
+          "title": "List Proportional Representation",
+          "body": "د National Parliament (Unicameral، List Proportional Representation) ټاکنیز بهیرونه تنظیموي."
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Unicameral",
+          "body": "14 (13 Municipalities & Oecusse Special Region)"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "ختيځ تيمور — خپلواک کمیسیون",
+          "body": "دیلی (2007-06-01)"
+        }
+      ]
+    },
+    "TM": {
+      "name": "ترکمنستان",
+      "capital": "عشق آباد",
+      "emb_name": "ترکمنستان — حکومتي / وزارت",
+      "emb_native": "Türkmenistanda saýlawlary we sala salşyklary geçirmek boýunça merkezi topar",
+      "chamber_name": "Mejlis (Assembly)",
+      "legal_citation": "اساسي قانون (ترکمنستان)",
+      "legal_summary": "ترکمنستان — حکومتي / وزارت یوه حکومتي / وزارت اداره ده چې مرکز یې په عشق آباد کې دی. قانوني بنسټ: اساسي قانون (ترکمنستان).",
+      "elections_conducted": "د Mejlis (Assembly) (Unicameral، First-Past-the-Post (FPTP)) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "اساسي قانون (ترکمنستان) · عشق آباد",
+      "dispute_adjudication": "ټاکنیز شکایتونه د ترکمنستان د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "125 · Central Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "۰۱ · اساسي قانون بنسټ",
+          "detail": "ترکمنستان — حکومتي / وزارت (عشق آباد)"
+        },
+        {
+          "year": "Charter",
+          "title": "اصلي قانوني سند",
+          "detail": "اساسي قانون (ترکمنستان)"
+        },
+        {
+          "year": "2023",
+          "title": "ترسره کېدونکې ټاکنې",
+          "detail": "2023-03-26"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "18",
+          "body": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "ترسره کېدونکې ټاکنې",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "د Mejlis (Assembly) (Unicameral، First-Past-the-Post (FPTP)) ټاکنیز بهیرونه تنظیموي."
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Unicameral",
+          "body": "6 (5 Welayats & Ashgabat Capital City)"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "ترکمنستان — حکومتي / وزارت",
+          "body": "عشق آباد (2005-01-01)"
+        }
+      ]
+    },
+    "TR": {
+      "name": "تورکيه",
+      "capital": "انقره",
+      "emb_name": "تورکيه — خپلواک کمیسیون",
+      "emb_native": "Yüksek Seçim Kurulu",
+      "chamber_name": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye)",
+      "legal_citation": "اساسي قانون (جمهوریت تورکيه) (1982), ماده 79",
+      "legal_summary": "تورکيه — خپلواک کمیسیون یوه خپلواک کمیسیون اداره ده چې مرکز یې په انقره کې دی. قانوني بنسټ: اساسي قانون (جمهوریت تورکيه) (1982), ماده 79.",
+      "elections_conducted": "د Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral، List Proportional Representation) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "اساسي قانون (جمهوریت تورکيه) (1982), ماده 79 · انقره",
+      "dispute_adjudication": "ټاکنیز شکایتونه د تورکيه د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "600 · West Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "۰۱ · اساسي قانون بنسټ",
+          "detail": "تورکيه — خپلواک کمیسیون (انقره)"
+        },
+        {
+          "year": "Charter",
+          "title": "اصلي قانوني سند",
+          "detail": "اساسي قانون (جمهوریت تورکيه) (1982), ماده 79"
+        },
+        {
+          "year": "2023",
+          "title": "ترسره کېدونکې ټاکنې",
+          "detail": "2023-05-14"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2018-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "18",
+          "body": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "ترسره کېدونکې ټاکنې",
+          "title": "List Proportional Representation",
+          "body": "د Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral، List Proportional Representation) ټاکنیز بهیرونه تنظیموي."
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Unicameral",
+          "body": "81 Provinces"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "تورکيه — خپلواک کمیسیون",
+          "body": "انقره (2018-06-01)"
+        }
+      ]
+    },
+    "UZ": {
+      "name": "اوزبکستان",
+      "capital": "تاشكند",
+      "emb_name": "اوزبکستان — خپلواک کمیسیون",
+      "emb_native": "Oʻzbekiston Respublikasi Markaziy saylov komissiyasi",
+      "chamber_name": "Qonunchilik palatasi (Legislative Chamber)",
+      "legal_citation": "اساسي قانون (اوزبکستان) (2023 اصلاح شوی)",
+      "legal_summary": "اوزبکستان — خپلواک کمیسیون یوه خپلواک کمیسیون اداره ده چې مرکز یې په تاشكند کې دی. قانوني بنسټ: اساسي قانون (اوزبکستان) (2023 اصلاح شوی).",
+      "elections_conducted": "د Qonunchilik palatasi (Legislative Chamber) (Bicameral، Parallel / Mixed Dual-Ballot) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "اساسي قانون (اوزبکستان) (2023 اصلاح شوی) · تاشكند",
+      "dispute_adjudication": "ټاکنیز شکایتونه د اوزبکستان د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "150 · Central Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "۰۱ · اساسي قانون بنسټ",
+          "detail": "اوزبکستان — خپلواک کمیسیون (تاشكند)"
+        },
+        {
+          "year": "Charter",
+          "title": "اصلي قانوني سند",
+          "detail": "اساسي قانون (اوزبکستان) (2023 اصلاح شوی)"
+        },
+        {
+          "year": "2024",
+          "title": "ترسره کېدونکې ټاکنې",
+          "detail": "2024-10-27"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2024-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "18",
+          "body": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "ترسره کېدونکې ټاکنې",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "د Qonunchilik palatasi (Legislative Chamber) (Bicameral، Parallel / Mixed Dual-Ballot) ټاکنیز بهیرونه تنظیموي."
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Bicameral",
+          "body": "14 (12 Regions, Karakalpakstan Autonomous Republic & Tashkent City)"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "اوزبکستان — خپلواک کمیسیون",
+          "body": "تاشكند (2024-11-01)"
+        }
+      ]
+    },
+    "VN": {
+      "name": "ويتنام",
+      "capital": "هانوی",
+      "emb_name": "ويتنام — حکومتي / وزارت",
+      "emb_native": "Hội đồng Bầu cử Quốc gia",
+      "chamber_name": "Quoc-Hoi (National Assembly)",
+      "legal_citation": "2013 اساسي قانون (ويتنام), ماده 117",
+      "legal_summary": "ويتنام — حکومتي / وزارت یوه حکومتي / وزارت اداره ده چې مرکز یې په هانوی کې دی. قانوني بنسټ: 2013 اساسي قانون (ويتنام), ماده 117.",
+      "elections_conducted": "د Quoc-Hoi (National Assembly) (Unicameral، Two-Round Majority) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "2013 اساسي قانون (ويتنام), ماده 117 · هانوی",
+      "dispute_adjudication": "ټاکنیز شکایتونه د ويتنام د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1946",
+          "title": "ترسره کېدونکې ټاکنې",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2013",
+          "title": "ترسره کېدونکې ټاکنې",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2025",
+          "title": "ترسره کېدونکې ټاکنې",
+          "detail": "2026-03-15"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "18",
+          "body": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "ترسره کېدونکې ټاکنې",
+          "title": "Two-Round Majority",
+          "body": "د Quoc-Hoi (National Assembly) (Unicameral، Two-Round Majority) ټاکنیز بهیرونه تنظیموي."
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Unicameral",
+          "body": "34 (28 Provinces & 6 Centrally Governed Cities)"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "ويتنام — حکومتي / وزارت",
+          "body": "هانوی (2021-03-01)"
+        }
+      ]
+    },
+    "YE": {
+      "name": "يمن",
+      "capital": "صنعا",
+      "emb_name": "يمن — خپلواک کمیسیون",
+      "emb_native": "اللجنة العليا للانتخابات والاستفتاء",
+      "chamber_name": "Majlis Annowab (House of Representatives)",
+      "legal_citation": "اساسي قانون (يمن) (1991, تعدیل شوی 2001)",
+      "legal_summary": "يمن — خپلواک کمیسیون یوه خپلواک کمیسیون اداره ده چې مرکز یې په صنعا کې دی. قانوني بنسټ: اساسي قانون (يمن) (1991, تعدیل شوی 2001).",
+      "elections_conducted": "د Majlis Annowab (House of Representatives) (Bicameral، First-Past-the-Post (FPTP)) ټاکنیز بهیرونه تنظیموي.",
+      "voter_registry_model": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست.",
+      "leadership_and_tenure": "اساسي قانون (يمن) (1991, تعدیل شوی 2001) · صنعا",
+      "dispute_adjudication": "ټاکنیز شکایتونه د يمن د اساسي قانون له مخې اړوندو محکمو ته وړاندې کېږي.",
+      "chamber_sub": "301 · West Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "۰۱ · اساسي قانون بنسټ",
+          "detail": "يمن — خپلواک کمیسیون (صنعا)"
+        },
+        {
+          "year": "Charter",
+          "title": "اصلي قانوني سند",
+          "detail": "اساسي قانون (يمن) (1991, تعدیل شوی 2001)"
+        },
+        {
+          "year": "2003",
+          "title": "ترسره کېدونکې ټاکنې",
+          "detail": "2003-04-27"
+        },
+        {
+          "year": "2026",
+          "title": "۰۳ · تاریخي پړاوونه",
+          "detail": "IPU Parline / Wikidata (2019-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "د نوم لیکنې ډول",
+          "title": "18",
+          "body": "د ملي ټاکنیز قانون له مخې د 18 عمر لرونکو اتباعو رسمي لېست."
+        },
+        {
+          "kicker": "ترسره کېدونکې ټاکنې",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "د Majlis Annowab (House of Representatives) (Bicameral، First-Past-the-Post (FPTP)) ټاکنیز بهیرونه تنظیموي."
+        },
+        {
+          "kicker": "اداري وېش",
+          "title": "Bicameral",
+          "body": "22 (21 Governorates & Amanat Al Asimah / Sana'a Municipality)"
+        },
+        {
+          "kicker": "رسمي ملي اداره",
+          "title": "يمن — خپلواک کمیسیون",
+          "body": "صنعا (2019-03-01)"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,2860 @@
+{
+  "locale": "ta",
+  "ui": {
+    "nav_atlas": "அட்லஸ்",
+    "nav_knowledge": "கற்றல் & வினாடிவினா",
+    "nav_search": "தேடு",
+    "nav_countries": "நாடுகள்",
+    "hero_kicker": "ELECTIQ // SOVEREIGN 48",
+    "hero_sub": "48 ஆசிய நாடுகள். ஒரே இடவியல் குடிமை அட்லஸ்.",
+    "hero_enter": "கண்காட்சியைப் பார்",
+    "hero_vector": "2D வெக்டார் வரைபடம்",
+    "globe_label": "3D சுழலும் கோளம்",
+    "globe_pause": "நிறுத்து",
+    "globe_rotate": "சுற்று",
+    "legend_all": "அனைத்தும்",
+    "scroll_explore": "கீழே நகர்த்தவும்",
+    "replay_intro": "மீண்டும் இயக்கு",
+    "view_civic": "நாடாளுமன்றம் →",
+    "native_toggle_label": "அதிகாரப்பூர்வ எழுத்து",
+    "locale_toggle_label": "மொழி",
+    "act02_eyebrow": "அத்தியாயம் 02 · சட்ட ஆவணம் & தேர்தல் ஆணையம்",
+    "act03_eyebrow": "அத்தியாயம் 03 · நிலப்பரப்பு & சட்டமன்ற அளவு",
+    "act04_eyebrow": "அத்தியாயம் 04 · குடிமக்கள் வாக்குரிமை",
+    "act04_title": "வாக்காளர் பட்டியலில் இருந்து சான்றளிக்கப்பட்ட இருக்கை வரை",
+    "act04_title_consult": "வாக்காளர் பட்டியலில் இருந்து சான்றளிக்கப்பட்ட இருக்கை வரை",
+    "tab_charter": "01 · அரசியலமைப்பு அடிப்படை",
+    "tab_powers": "02 · ஆணைய அதிகாரங்கள் & பட்டியல்",
+    "tab_timeline": "03 · வரலாற்று மைல்கற்கள்",
+    "field_legal_citation": "முதன்மை சட்ட ஆவணம்",
+    "field_elections_conducted": "நடத்தும் தேர்தல்கள்",
+    "field_voter_registry": "வாக்காளர் பட்டியல் முறை",
+    "field_leadership": "தலைமை & நியமனம்",
+    "field_dispute": "தகராறு தீர்வு",
+    "field_admin_territory": "நிர்வாகப் பிரிவுகள்",
+    "field_simple_majority": "எளிய பெரும்பான்மை (50%+1)",
+    "field_two_thirds": "மூன்றில் இரண்டு பங்கு",
+    "field_full_chamber": "முழு அவை",
+    "source_reference": "மூல ஆதாரம்",
+    "official_portal_btn": "அதிகாரப்பூர்வ தளம்",
+    "world_heritage": "பாரம்பரிய இடம்",
+    "official_authority": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+    "archival_plates_title": "காப்பகக் கட்டிடப் படங்கள்",
+    "archival_plates_sub": "காப்பகக் கட்டிடப் படங்கள்",
+    "close_lightbox": "மூடு",
+    "role_civic_seat": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+    "role_judicial_or_chamber": "கீழ்சபை",
+    "role_cultural_monument": "பாரம்பரிய இடம்",
+    "lower_chamber": "கீழ்சபை",
+    "upper_chamber": "மேல்சபை",
+    "est": "நிறுவப்பட்டது",
+    "age_label": "Age",
+    "open_btn": "Open",
+    "enter_btn": "Enter",
+    "non_electoral_badge": "ஆலோசனை / நகராட்சி கட்டமைப்பு",
+    "non_electoral_note": "ஆலோசனை / நகராட்சி கட்டமைப்பு",
+    "models": {
+      "Independent Commission": "சுயாதீன ஆணையம்",
+      "Governmental / Ministry": "அரசு / அமைச்சகம்",
+      "Mixed Supervisory": "கலப்பு மேற்பார்வை",
+      "Consultative / Municipal Framework": "ஆலோசனை / நகராட்சி கட்டமைப்பு"
+    },
+    "models_short": {
+      "Independent Commission": "சுயாதீன ஆணையம்",
+      "Governmental / Ministry": "அரசு",
+      "Mixed Supervisory": "கலப்பு மேற்பார்வை",
+      "Consultative / Municipal Framework": "ஆலோசனை"
+    },
+    "across_5_subregions": "அனைத்து 5 துணைப் பகுதிகளிலும்",
+    "continue_atlas": "அட்லஸைத் தொடரவும்",
+    "all_48_states": "அனைத்து 48 இறையாண்மை நாடுகள்",
+    "footer_tagline": "வாழும் அட்லஸ்",
+    "footer_about": "ஆசியாவின் அனைத்து 48 நாடுகளையும் உள்ளடக்கிய டிஜிட்டல் அருங்காட்சியகம் மற்றும் அரசியலமைப்பு அட்லஸ்.",
+    "footer_verify": "வாக்காளர் நடைமுறைகளை எப்போதும் அதிகாரப்பூர்வ தேர்தல் ஆணையங்களிடம் உறுதிப்படுத்தவும்.",
+    "footer_nav_atlas": "Atlas Entrance (48 Nations)",
+    "footer_nav_knowledge": "கற்றல் & வினாடிவினா (48)",
+    "gallery_eyebrow": "Plate III · Civic Architecture & Heritage",
+    "gallery_title": "அனைத்து 48 அவைகள் & நினைவுச்சின்னங்கள்",
+    "gallery_sub": "Swipe or scrub across every sovereign Asian state's verified parliament or heritage landmark.",
+    "gallery_cluster_cta": "Explore 48-Flag Cluster",
+    "map_eyebrow": "Explore the Map",
+    "map_title": "48 ஆசிய நாடுகளின் ஊடாடும் 2D வரைபடம்",
+    "map_sub": "Hover or tap any country (or small-state pin below) to see who runs elections and open its visual story.",
+    "map_small_states": "Small States:",
+    "dir_eyebrow": "Complete Collection",
+    "dir_title": "அனைத்து 48 இறையாண்மை ஆசிய நாடுகள்",
+    "dir_all_models": "All Models",
+    "dir_search_ph": "Search country, EMB, capital...",
+    "dir_empty": "No sovereign Asian state matches your current filters.",
+    "dir_reset": "Reset filters",
+    "heritage_prefix": "பாரம்பரியம்",
+    "ribbon_aria": "Dual continuous strips of all 48 Asian flags and cultural heritage monuments",
+    "search_ph": "48 நாடுகள் அல்லது ஆணையங்களைத் தேடுங்கள்…",
+    "search_empty": "No country matches",
+    "search_quiz_cta": "48-Flag Cluster & Quiz",
+    "knowledge_kicker": "கற்றல் & வினாடிவினா · 48",
+    "knowledge_title": "கற்றல் & வினாடிவினா",
+    "knowledge_sub": "ஆசியாவின் அனைத்து 48 நாடுகளையும் உள்ளடக்கிய டிஜிட்டல் அருங்காட்சியகம் மற்றும் அரசியலமைப்பு அட்லஸ்.",
+    "tab_cluster": "48 Countries",
+    "tab_quiz": "Quick Quiz",
+    "tab_handbook": "Ask & Search",
+    "sr_South Asia": "தெற்காசியா",
+    "sr_East Asia": "கிழக்காசியா",
+    "sr_Southeast Asia": "தென்கிழக்காசியா",
+    "sr_Central Asia": "மத்திய ஆசியா",
+    "sr_West Asia": "மேற்காசியா",
+    "verified_label": "டிசம்பர் 2026 சரிபார்க்கப்பட்டது",
+    "sources_heading": "முதன்மை ஆதாரங்கள்"
+  },
+  "countries": {
+    "AE": {
+      "name": "ஐக்கிய அரபு அமீரகம்",
+      "capital": "அபுதாபி",
+      "emb_name": "ஐக்கிய அரபு அமீரகம் — ஆலோசனை / நகராட்சி கட்டமைப்பு",
+      "emb_native": "اللجنة الوطنية للانتخابات",
+      "chamber_name": "Majlis Watani Itihadi (Federal National Council)",
+      "legal_citation": "அரசியலமைப்பு (ஐக்கிய அரபு அமீரகம்), பிரிவுகள் 68–92",
+      "legal_summary": "ஐக்கிய அரபு அமீரகம் — ஆலோசனை / நகராட்சி கட்டமைப்பு, அபுதாபி தலைமையகமாகக் கொண்ட ஆலோசனை / நகராட்சி கட்டமைப்பு. சட்ட அடிப்படை: அரசியலமைப்பு (ஐக்கிய அரபு அமீரகம்), பிரிவுகள் 68–92.",
+      "elections_conducted": "Majlis Watani Itihadi (Federal National Council) (Unicameral, Single Non-Transferable Vote (SNTV)) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி 25 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "அரசியலமைப்பு (ஐக்கிய அரபு அமீரகம்), பிரிவுகள் 68–92 · அபுதாபி",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் ஐக்கிய அரபு அமீரகம் அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "ஆலோசனை / நகராட்சி கட்டமைப்பு",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · அரசியலமைப்பு அடிப்படை",
+          "detail": "ஐக்கிய அரபு அமீரகம் — ஆலோசனை / நகராட்சி கட்டமைப்பு (அபுதாபி)"
+        },
+        {
+          "year": "Charter",
+          "title": "முதன்மை சட்ட ஆவணம்",
+          "detail": "அரசியலமைப்பு (ஐக்கிய அரபு அமீரகம்), பிரிவுகள் 68–92"
+        },
+        {
+          "year": "2023",
+          "title": "நடத்தும் தேர்தல்கள்",
+          "detail": "2023-10-07"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2019-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "ஆலோசனை / நகராட்சி கட்டமைப்பு",
+          "body": "தேசிய தேர்தல் சட்டப்படி 25 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "தலைமை & நியமனம்",
+          "title": "அரசியலமைப்பு (ஐக்கிய அரபு அமீரகம்), பிரிவுகள் 68–92",
+          "body": "அபுதாபி"
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Unicameral",
+          "body": "7 Emirates"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "ஐக்கிய அரபு அமீரகம் — ஆலோசனை / நகராட்சி கட்டமைப்பு",
+          "body": "அபுதாபி (2019-11-01)"
+        }
+      ]
+    },
+    "AF": {
+      "name": "ஆப்கானித்தான்",
+      "capital": "காபூல்",
+      "emb_name": "ஆப்கானித்தான் — ஆலோசனை / நகராட்சி கட்டமைப்பு",
+      "emb_native": "د افغانستان د ټاکنو خپلواک کمیسیون",
+      "chamber_name": "Wolesi Jirga (House of the People)",
+      "legal_citation": "2004 அரசியலமைப்பு (நிறுத்திவைக்கப்பட்டது (2021))",
+      "legal_summary": "ஆப்கானித்தான் — ஆலோசனை / நகராட்சி கட்டமைப்பு, காபூல் தலைமையகமாகக் கொண்ட ஆலோசனை / நகராட்சி கட்டமைப்பு. சட்ட அடிப்படை: 2004 அரசியலமைப்பு (நிறுத்திவைக்கப்பட்டது (2021)).",
+      "elections_conducted": "Wolesi Jirga (House of the People) (Bicameral, Not applicable) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி N/A வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "2004 அரசியலமைப்பு (நிறுத்திவைக்கப்பட்டது (2021)) · காபூல்",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் ஆப்கானித்தான் அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "ஆலோசனை / நகராட்சி கட்டமைப்பு",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · அரசியலமைப்பு அடிப்படை",
+          "detail": "ஆப்கானித்தான் — ஆலோசனை / நகராட்சி கட்டமைப்பு (காபூல்)"
+        },
+        {
+          "year": "Charter",
+          "title": "முதன்மை சட்ட ஆவணம்",
+          "detail": "2004 அரசியலமைப்பு (நிறுத்திவைக்கப்பட்டது (2021))"
+        },
+        {
+          "year": "2018",
+          "title": "நடத்தும் தேர்தல்கள்",
+          "detail": "2018-10-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "ஆலோசனை / நகராட்சி கட்டமைப்பு",
+          "body": "தேசிய தேர்தல் சட்டப்படி N/A வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "தலைமை & நியமனம்",
+          "title": "2004 அரசியலமைப்பு (நிறுத்திவைக்கப்பட்டது (2021))",
+          "body": "காபூல்"
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Bicameral",
+          "body": "34 Provinces"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "ஆப்கானித்தான் — ஆலோசனை / நகராட்சி கட்டமைப்பு",
+          "body": "காபூல் (2018-10-01)"
+        }
+      ]
+    },
+    "AM": {
+      "name": "ஆர்மீனியா",
+      "capital": "யெரெவான்",
+      "emb_name": "ஆர்மீனியா — சுயாதீன ஆணையம்",
+      "emb_native": "Հայաստանի Հանրապետության կենտրոնական ընտրական հանձնաժողով",
+      "chamber_name": "Azgayin Zhoghov (National Assembly)",
+      "legal_citation": "அரசியலமைப்பு (ஆர்மீனியா) (2015), பிரிவு 194",
+      "legal_summary": "ஆர்மீனியா — சுயாதீன ஆணையம், யெரெவான் தலைமையகமாகக் கொண்ட சுயாதீன ஆணையம். சட்ட அடிப்படை: அரசியலமைப்பு (ஆர்மீனியா) (2015), பிரிவு 194.",
+      "elections_conducted": "Azgayin Zhoghov (National Assembly) (Unicameral, List Proportional Representation) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "அரசியலமைப்பு (ஆர்மீனியா) (2015), பிரிவு 194 · யெரெவான்",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் ஆர்மீனியா அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "105 · West Asia",
+      "timeline": [
+        {
+          "year": "1995",
+          "title": "01 · அரசியலமைப்பு அடிப்படை",
+          "detail": "ஆர்மீனியா — சுயாதீன ஆணையம் (யெரெவான்)"
+        },
+        {
+          "year": "Charter",
+          "title": "முதன்மை சட்ட ஆவணம்",
+          "detail": "அரசியலமைப்பு (ஆர்மீனியா) (2015), பிரிவு 194"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "18",
+          "body": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "நடத்தும் தேர்தல்கள்",
+          "title": "List Proportional Representation",
+          "body": "Azgayin Zhoghov (National Assembly) (Unicameral, List Proportional Representation) தேர்தல்களை நடத்துகிறது."
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Unicameral",
+          "body": "11 (10 Marzer & Yerevan Capital)"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "ஆர்மீனியா — சுயாதீன ஆணையம்",
+          "body": "யெரெவான் (2026-06-07)"
+        }
+      ]
+    },
+    "AZ": {
+      "name": "அசர்பைச்சான்",
+      "capital": "பாகு",
+      "emb_name": "அசர்பைச்சான் — சுயாதீன ஆணையம்",
+      "emb_native": "Azərbaycan Respublikasının Mərkəzi Seçki Komissiyası",
+      "chamber_name": "Milli Majlis (National Assembly)",
+      "legal_citation": "அரசியலமைப்பு (அசர்பைச்சான்)",
+      "legal_summary": "அசர்பைச்சான் — சுயாதீன ஆணையம், பாகு தலைமையகமாகக் கொண்ட சுயாதீன ஆணையம். சட்ட அடிப்படை: அரசியலமைப்பு (அசர்பைச்சான்).",
+      "elections_conducted": "Milli Majlis (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "அரசியலமைப்பு (அசர்பைச்சான்) · பாகு",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் அசர்பைச்சான் அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "125 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · அரசியலமைப்பு அடிப்படை",
+          "detail": "அசர்பைச்சான் — சுயாதீன ஆணையம் (பாகு)"
+        },
+        {
+          "year": "Charter",
+          "title": "முதன்மை சட்ட ஆவணம்",
+          "detail": "அரசியலமைப்பு (அசர்பைச்சான்)"
+        },
+        {
+          "year": "2024",
+          "title": "நடத்தும் தேர்தல்கள்",
+          "detail": "2024-09-01"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "18",
+          "body": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "நடத்தும் தேர்தல்கள்",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Milli Majlis (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) தேர்தல்களை நடத்துகிறது."
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Unicameral",
+          "body": "66 Districts, 12 Cities & 1 Autonomous Republic (Nakhchivan)"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "அசர்பைச்சான் — சுயாதீன ஆணையம்",
+          "body": "பாகு (2005-01-01)"
+        }
+      ]
+    },
+    "BD": {
+      "name": "வங்காளதேசம்",
+      "capital": "டாக்கா",
+      "emb_name": "வங்காளதேசம் — சுயாதீன ஆணையம்",
+      "emb_native": "বাংলাদেশ নির্বাচন কমিশন",
+      "chamber_name": "வங்காளதேச நாடாளுமன்றம்",
+      "legal_citation": "அரசியலமைப்பு (வங்காளதேசம்), பிரிவுகள் 118–126",
+      "legal_summary": "வங்காளதேசம் — சுயாதீன ஆணையம், டாக்கா தலைமையகமாகக் கொண்ட சுயாதீன ஆணையம். சட்ட அடிப்படை: அரசியலமைப்பு (வங்காளதேசம்), பிரிவுகள் 118–126.",
+      "elections_conducted": "வங்காளதேச நாடாளுமன்றம் (Unicameral, First-Past-the-Post (FPTP)) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "அரசியலமைப்பு (வங்காளதேசம்), பிரிவுகள் 118–126 · டாக்கா",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் வங்காளதேசம் அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "350 · South Asia",
+      "timeline": [
+        {
+          "year": "1972",
+          "title": "01 · அரசியலமைப்பு அடிப்படை",
+          "detail": "வங்காளதேசம் — சுயாதீன ஆணையம் (டாக்கா)"
+        },
+        {
+          "year": "Charter",
+          "title": "முதன்மை சட்ட ஆவணம்",
+          "detail": "அரசியலமைப்பு (வங்காளதேசம்), பிரிவுகள் 118–126"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "18",
+          "body": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "நடத்தும் தேர்தல்கள்",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "வங்காளதேச நாடாளுமன்றம் (Unicameral, First-Past-the-Post (FPTP)) தேர்தல்களை நடத்துகிறது."
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Unicameral",
+          "body": "8 Divisions (64 Districts)"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "வங்காளதேசம் — சுயாதீன ஆணையம்",
+          "body": "டாக்கா (2026-02-12)"
+        }
+      ]
+    },
+    "BH": {
+      "name": "பகுறைன்",
+      "capital": "மனாமா",
+      "emb_name": "பகுறைன் — அரசு / அமைச்சகம்",
+      "emb_native": "اللجنة العليا للإشراف على سلامة الانتخاب",
+      "chamber_name": "Majlis Al-Nuwab (Council of Representatives)",
+      "legal_citation": "2002 அரசியலமைப்பு (பகுறைன்)",
+      "legal_summary": "பகுறைன் — அரசு / அமைச்சகம், மனாமா தலைமையகமாகக் கொண்ட அரசு / அமைச்சகம். சட்ட அடிப்படை: 2002 அரசியலமைப்பு (பகுறைன்).",
+      "elections_conducted": "Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி 20 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "2002 அரசியலமைப்பு (பகுறைன்) · மனாமா",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் பகுறைன் அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "40 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · அரசியலமைப்பு அடிப்படை",
+          "detail": "பகுறைன் — அரசு / அமைச்சகம் (மனாமா)"
+        },
+        {
+          "year": "Charter",
+          "title": "முதன்மை சட்ட ஆவணம்",
+          "detail": "2002 அரசியலமைப்பு (பகுறைன்)"
+        },
+        {
+          "year": "2022",
+          "title": "நடத்தும் தேர்தல்கள்",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2022-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "20",
+          "body": "தேசிய தேர்தல் சட்டப்படி 20 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "நடத்தும் தேர்தல்கள்",
+          "title": "Two-Round Majority",
+          "body": "Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority) தேர்தல்களை நடத்துகிறது."
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Bicameral",
+          "body": "4 Governorates"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "பகுறைன் — அரசு / அமைச்சகம்",
+          "body": "மனாமா (2022-11-01)"
+        }
+      ]
+    },
+    "BN": {
+      "name": "புரூணை",
+      "capital": "பண்டர் செரி பெகாவான்",
+      "emb_name": "புரூணை — ஆலோசனை / நகராட்சி கட்டமைப்பு",
+      "emb_native": "Majlis Mesyuarat Negeri",
+      "chamber_name": "Majlis Mesyuarat Negara (Legislative Council)",
+      "legal_citation": "1959 அரசியலமைப்பு (நிறுத்திவைக்கப்பட்டது (1962))",
+      "legal_summary": "புரூணை — ஆலோசனை / நகராட்சி கட்டமைப்பு, பண்டர் செரி பெகாவான் தலைமையகமாகக் கொண்ட ஆலோசனை / நகராட்சி கட்டமைப்பு. சட்ட அடிப்படை: 1959 அரசியலமைப்பு (நிறுத்திவைக்கப்பட்டது (1962)).",
+      "elections_conducted": "Majlis Mesyuarat Negara (Legislative Council) (Unicameral, Consultative (Appointed Council)) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி N/A வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "1959 அரசியலமைப்பு (நிறுத்திவைக்கப்பட்டது (1962)) · பண்டர் செரி பெகாவான்",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் புரூணை அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "ஆலோசனை / நகராட்சி கட்டமைப்பு",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "முதன்மை சட்ட ஆவணம்",
+          "detail": "1959 அரசியலமைப்பு (நிறுத்திவைக்கப்பட்டது (1962))"
+        },
+        {
+          "year": "2023",
+          "title": "நடத்தும் தேர்தல்கள்",
+          "detail": "2023-01-20"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2023-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "ஆலோசனை / நகராட்சி கட்டமைப்பு",
+          "body": "தேசிய தேர்தல் சட்டப்படி N/A வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "தலைமை & நியமனம்",
+          "title": "1959 அரசியலமைப்பு (நிறுத்திவைக்கப்பட்டது (1962))",
+          "body": "பண்டர் செரி பெகாவான்"
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Unicameral",
+          "body": "4 Districts (Daerah)"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "புரூணை — ஆலோசனை / நகராட்சி கட்டமைப்பு",
+          "body": "பண்டர் செரி பெகாவான் (2023-05-01)"
+        }
+      ]
+    },
+    "BT": {
+      "name": "பூட்டான்",
+      "capital": "திம்பு",
+      "emb_name": "பூட்டான் — சுயாதீன ஆணையம்",
+      "emb_native": "རྒྱལ་ཡོངས་འོས་བསྡུའི་ལྷན་ཚོགས།",
+      "chamber_name": "பூட்டான் நாடாளுமன்றம்",
+      "legal_citation": "அரசியலமைப்பு (இராச்சியம் பூட்டான்), பிரிவு 24",
+      "legal_summary": "பூட்டான் — சுயாதீன ஆணையம், திம்பு தலைமையகமாகக் கொண்ட சுயாதீன ஆணையம். சட்ட அடிப்படை: அரசியலமைப்பு (இராச்சியம் பூட்டான்), பிரிவு 24.",
+      "elections_conducted": "பூட்டான் நாடாளுமன்றம் (Bicameral, First-Past-the-Post (FPTP)) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "அரசியலமைப்பு (இராச்சியம் பூட்டான்), பிரிவு 24 · திம்பு",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் பூட்டான் அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "47 · South Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · அரசியலமைப்பு அடிப்படை",
+          "detail": "பூட்டான் — சுயாதீன ஆணையம் (திம்பு)"
+        },
+        {
+          "year": "Charter",
+          "title": "முதன்மை சட்ட ஆவணம்",
+          "detail": "அரசியலமைப்பு (இராச்சியம் பூட்டான்), பிரிவு 24"
+        },
+        {
+          "year": "2024",
+          "title": "நடத்தும் தேர்தல்கள்",
+          "detail": "2024-01-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "18",
+          "body": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "நடத்தும் தேர்தல்கள்",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "பூட்டான் நாடாளுமன்றம் (Bicameral, First-Past-the-Post (FPTP)) தேர்தல்களை நடத்துகிறது."
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Bicameral",
+          "body": "20 Dzongkhags (Districts)"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "பூட்டான் — சுயாதீன ஆணையம்",
+          "body": "திம்பு (2018-10-01)"
+        }
+      ]
+    },
+    "CN": {
+      "name": "சீன மக்கள் குடியரசு",
+      "capital": "பெய்ஜிங்",
+      "emb_name": "சீன மக்கள் குடியரசு — அரசு / அமைச்சகம்",
+      "emb_native": "全国人民代表大会常务委员会",
+      "chamber_name": "தேசிய மக்கள் பேராயம்",
+      "legal_citation": "அரசியலமைப்பு (மக்கள் குடியரசு சீன மக்கள் குடியரசு) (1982)",
+      "legal_summary": "சீன மக்கள் குடியரசு — அரசு / அமைச்சகம், பெய்ஜிங் தலைமையகமாகக் கொண்ட அரசு / அமைச்சகம். சட்ட அடிப்படை: அரசியலமைப்பு (மக்கள் குடியரசு சீன மக்கள் குடியரசு) (1982).",
+      "elections_conducted": "தேசிய மக்கள் பேராயம் (Unicameral, Indirect Tiered Congress) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "அரசியலமைப்பு (மக்கள் குடியரசு சீன மக்கள் குடியரசு) (1982) · பெய்ஜிங்",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் சீன மக்கள் குடியரசு அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "2,977 · East Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · அரசியலமைப்பு அடிப்படை",
+          "detail": "சீன மக்கள் குடியரசு — அரசு / அமைச்சகம் (பெய்ஜிங்)"
+        },
+        {
+          "year": "Charter",
+          "title": "முதன்மை சட்ட ஆவணம்",
+          "detail": "அரசியலமைப்பு (மக்கள் குடியரசு சீன மக்கள் குடியரசு) (1982)"
+        },
+        {
+          "year": "2023",
+          "title": "நடத்தும் தேர்தல்கள்",
+          "detail": "2023-03-05"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "18",
+          "body": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "நடத்தும் தேர்தல்கள்",
+          "title": "Indirect Tiered Congress",
+          "body": "தேசிய மக்கள் பேராயம் (Unicameral, Indirect Tiered Congress) தேர்தல்களை நடத்துகிறது."
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Unicameral",
+          "body": "34 (23 Provinces, 5 Autonomous Regions, 4 Municipalities & 2 SARs)"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "சீன மக்கள் குடியரசு — அரசு / அமைச்சகம்",
+          "body": "பெய்ஜிங் (2020-01-01)"
+        }
+      ]
+    },
+    "CY": {
+      "name": "சைப்பிரஸ்",
+      "capital": "நிக்கோசியா",
+      "emb_name": "சைப்பிரஸ் — அரசு / அமைச்சகம்",
+      "emb_native": "Κεντρική Υπηρεσία Εκλογών",
+      "chamber_name": "Vouli Antiprosopon (House of Representatives)",
+      "legal_citation": "அரசியலமைப்பு (குடியரசு சைப்பிரஸ்) (1960), பிரிவு 62",
+      "legal_summary": "சைப்பிரஸ் — அரசு / அமைச்சகம், நிக்கோசியா தலைமையகமாகக் கொண்ட அரசு / அமைச்சகம். சட்ட அடிப்படை: அரசியலமைப்பு (குடியரசு சைப்பிரஸ்) (1960), பிரிவு 62.",
+      "elections_conducted": "Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "அரசியலமைப்பு (குடியரசு சைப்பிரஸ்) (1960), பிரிவு 62 · நிக்கோசியா",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் சைப்பிரஸ் அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "56 · West Asia",
+      "timeline": [
+        {
+          "year": "1960",
+          "title": "01 · அரசியலமைப்பு அடிப்படை",
+          "detail": "சைப்பிரஸ் — அரசு / அமைச்சகம் (நிக்கோசியா)"
+        },
+        {
+          "year": "Charter",
+          "title": "முதன்மை சட்ட ஆவணம்",
+          "detail": "அரசியலமைப்பு (குடியரசு சைப்பிரஸ்) (1960), பிரிவு 62"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "18",
+          "body": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "நடத்தும் தேர்தல்கள்",
+          "title": "List Proportional Representation",
+          "body": "Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation) தேர்தல்களை நடத்துகிறது."
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "சைப்பிரஸ் — அரசு / அமைச்சகம்",
+          "body": "நிக்கோசியா (2021-06-01)"
+        }
+      ]
+    },
+    "GE": {
+      "name": "சியார்சியா",
+      "capital": "திபிலீசி",
+      "emb_name": "சியார்சியா — சுயாதீன ஆணையம்",
+      "emb_native": "საქართველოს ცენტრალური საარჩევნო კომისია",
+      "chamber_name": "Sakartvelos Parlamenti (Parliament)",
+      "legal_citation": "அரசியலமைப்பு (சியார்சியா)",
+      "legal_summary": "சியார்சியா — சுயாதீன ஆணையம், திபிலீசி தலைமையகமாகக் கொண்ட சுயாதீன ஆணையம். சட்ட அடிப்படை: அரசியலமைப்பு (சியார்சியா).",
+      "elections_conducted": "Sakartvelos Parlamenti (Parliament) (Unicameral, List Proportional Representation) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "அரசியலமைப்பு (சியார்சியா) · திபிலீசி",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் சியார்சியா அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "150 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · அரசியலமைப்பு அடிப்படை",
+          "detail": "சியார்சியா — சுயாதீன ஆணையம் (திபிலீசி)"
+        },
+        {
+          "year": "Charter",
+          "title": "முதன்மை சட்ட ஆவணம்",
+          "detail": "அரசியலமைப்பு (சியார்சியா)"
+        },
+        {
+          "year": "2024",
+          "title": "நடத்தும் தேர்தல்கள்",
+          "detail": "2024-10-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "18",
+          "body": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "நடத்தும் தேர்தல்கள்",
+          "title": "List Proportional Representation",
+          "body": "Sakartvelos Parlamenti (Parliament) (Unicameral, List Proportional Representation) தேர்தல்களை நடத்துகிறது."
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Unicameral",
+          "body": "12 (9 Regions, 2 Autonomous Republics & Tbilisi Capital)"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "சியார்சியா — சுயாதீன ஆணையம்",
+          "body": "திபிலீசி (2005-01-01)"
+        }
+      ]
+    },
+    "ID": {
+      "name": "இந்தோனேசியா",
+      "capital": "ஜகார்த்தா",
+      "emb_name": "இந்தோனேசியா — சுயாதீன ஆணையம்",
+      "emb_native": "Komisi Pemilihan Umum Republik Indonesia",
+      "chamber_name": "இந்தோனேசிய மக்களின் கலந்தாய்வுப் பேரவை",
+      "legal_citation": "1945 அரசியலமைப்பு (பிரிவு 22E)",
+      "legal_summary": "இந்தோனேசியா — சுயாதீன ஆணையம், ஜகார்த்தா தலைமையகமாகக் கொண்ட சுயாதீன ஆணையம். சட்ட அடிப்படை: 1945 அரசியலமைப்பு (பிரிவு 22E).",
+      "elections_conducted": "இந்தோனேசிய மக்களின் கலந்தாய்வுப் பேரவை (Unicameral, List Proportional Representation) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி 17 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "1945 அரசியலமைப்பு (பிரிவு 22E) · ஜகார்த்தா",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் இந்தோனேசியா அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "580 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · அரசியலமைப்பு அடிப்படை",
+          "detail": "இந்தோனேசியா — சுயாதீன ஆணையம் (ஜகார்த்தா)"
+        },
+        {
+          "year": "Charter",
+          "title": "முதன்மை சட்ட ஆவணம்",
+          "detail": "1945 அரசியலமைப்பு (பிரிவு 22E)"
+        },
+        {
+          "year": "2024",
+          "title": "நடத்தும் தேர்தல்கள்",
+          "detail": "2024-02-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "17",
+          "body": "தேசிய தேர்தல் சட்டப்படி 17 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "நடத்தும் தேர்தல்கள்",
+          "title": "List Proportional Representation",
+          "body": "இந்தோனேசிய மக்களின் கலந்தாய்வுப் பேரவை (Unicameral, List Proportional Representation) தேர்தல்களை நடத்துகிறது."
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Unicameral",
+          "body": "38 Provinces (including Special Regions)"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "இந்தோனேசியா — சுயாதீன ஆணையம்",
+          "body": "ஜகார்த்தா (2024-02-01)"
+        }
+      ]
+    },
+    "IL": {
+      "name": "இசுரேல்",
+      "capital": "எருசலேம்",
+      "emb_name": "இசுரேல் — கலப்பு மேற்பார்வை",
+      "emb_native": "ועדת הבחירות המרכזית",
+      "chamber_name": "கெனெசெட்",
+      "legal_citation": "அடிப்படைச் சட்டம்: நெசெட் (1958)",
+      "legal_summary": "இசுரேல் — கலப்பு மேற்பார்வை, எருசலேம் தலைமையகமாகக் கொண்ட கலப்பு மேற்பார்வை. சட்ட அடிப்படை: அடிப்படைச் சட்டம்: நெசெட் (1958).",
+      "elections_conducted": "கெனெசெட் (Unicameral, List Proportional Representation) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "அடிப்படைச் சட்டம்: நெசெட் (1958) · எருசலேம்",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் இசுரேல் அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "120 · West Asia",
+      "timeline": [
+        {
+          "year": "1949",
+          "title": "01 · அரசியலமைப்பு அடிப்படை",
+          "detail": "இசுரேல் — கலப்பு மேற்பார்வை (எருசலேம்)"
+        },
+        {
+          "year": "Charter",
+          "title": "முதன்மை சட்ட ஆவணம்",
+          "detail": "அடிப்படைச் சட்டம்: நெசெட் (1958)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "18",
+          "body": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "நடத்தும் தேர்தல்கள்",
+          "title": "List Proportional Representation",
+          "body": "கெனெசெட் (Unicameral, List Proportional Representation) தேர்தல்களை நடத்துகிறது."
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "இசுரேல் — கலப்பு மேற்பார்வை",
+          "body": "எருசலேம் (2005-01-01)"
+        }
+      ]
+    },
+    "IN": {
+      "name": "இந்தியா",
+      "capital": "புது தில்லி",
+      "emb_name": "இந்தியத் தேர்தல் ஆணையம்",
+      "emb_native": "भारत निर्वाचन आयोग",
+      "chamber_name": "இந்திய நாடாளுமன்றம்",
+      "legal_citation": "அரசியலமைப்பு (இந்தியா), பிரிவு 324",
+      "legal_summary": "இந்தியத் தேர்தல் ஆணையம், புது தில்லி தலைமையகமாகக் கொண்ட சுயாதீன ஆணையம். சட்ட அடிப்படை: அரசியலமைப்பு (இந்தியா), பிரிவு 324.",
+      "elections_conducted": "இந்திய நாடாளுமன்றம் (Bicameral, First-Past-the-Post (FPTP)) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "அரசியலமைப்பு (இந்தியா), பிரிவு 324 · புது தில்லி",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் இந்தியா அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "543 · South Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · அரசியலமைப்பு அடிப்படை",
+          "detail": "அரசியலமைப்பு (இந்தியா), பிரிவு 324 · 1950"
+        },
+        {
+          "year": "1951",
+          "title": "முதன்மை சட்ட ஆவணம்",
+          "detail": "இந்தியத் தேர்தல் ஆணையம் · 1951"
+        },
+        {
+          "year": "2013",
+          "title": "EVM + VVPAT",
+          "detail": "EVM + VVPAT · 2013"
+        },
+        {
+          "year": "2023",
+          "title": "தலைமை & நியமனம்",
+          "detail": "இந்தியத் தேர்தல் ஆணையம் · 2023"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "18",
+          "body": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "நடத்தும் தேர்தல்கள்",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "இந்திய நாடாளுமன்றம் (Bicameral, First-Past-the-Post (FPTP)) தேர்தல்களை நடத்துகிறது."
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Bicameral",
+          "body": "36 (28 States & 8 Union Territories)"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "இந்தியத் தேர்தல் ஆணையம்",
+          "body": "புது தில்லி (2022-08-01)"
+        }
+      ]
+    },
+    "IQ": {
+      "name": "இராக்",
+      "capital": "பகுதாது",
+      "emb_name": "இராக் — சுயாதீன ஆணையம்",
+      "emb_native": "المفوضية العليا المستقلة للانتخابات",
+      "chamber_name": "Council of Representatives of Iraq",
+      "legal_citation": "2005 அரசியலமைப்பு (இராக்), பிரிவு 102",
+      "legal_summary": "இராக் — சுயாதீன ஆணையம், பகுதாது தலைமையகமாகக் கொண்ட சுயாதீன ஆணையம். சட்ட அடிப்படை: 2005 அரசியலமைப்பு (இராக்), பிரிவு 102.",
+      "elections_conducted": "Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "2005 அரசியலமைப்பு (இராக்), பிரிவு 102 · பகுதாது",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் இராக் அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "329 · West Asia",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · அரசியலமைப்பு அடிப்படை",
+          "detail": "இராக் — சுயாதீன ஆணையம் (பகுதாது)"
+        },
+        {
+          "year": "Charter",
+          "title": "முதன்மை சட்ட ஆவணம்",
+          "detail": "2005 அரசியலமைப்பு (இராக்), பிரிவு 102"
+        },
+        {
+          "year": "2025",
+          "title": "நடத்தும் தேர்தல்கள்",
+          "detail": "2025-11-11"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2022-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "18",
+          "body": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "நடத்தும் தேர்தல்கள்",
+          "title": "Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)",
+          "body": "Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) தேர்தல்களை நடத்துகிறது."
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Unicameral",
+          "body": "19 Governorates (including 4 in Kurdistan Region)"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "இராக் — சுயாதீன ஆணையம்",
+          "body": "பகுதாது (2022-01-01)"
+        }
+      ]
+    },
+    "IR": {
+      "name": "ஈரான்",
+      "capital": "தெஹ்ரான்",
+      "emb_name": "பாதுகாவலர்கள் மன்றம் (ஈரான்)",
+      "emb_native": "شورای نگهبان و ستاد انتخابات کشور",
+      "chamber_name": "ஈரான் நாடாளுமன்றம்",
+      "legal_citation": "அரசியலமைப்பு (இஸ்லாமியக் குடியரசு ஈரான்), பிரிவு 99",
+      "legal_summary": "பாதுகாவலர்கள் மன்றம் (ஈரான்), தெஹ்ரான் தலைமையகமாகக் கொண்ட கலப்பு மேற்பார்வை. சட்ட அடிப்படை: அரசியலமைப்பு (இஸ்லாமியக் குடியரசு ஈரான்), பிரிவு 99.",
+      "elections_conducted": "ஈரான் நாடாளுமன்றம் (Unicameral, Two-Round Majority) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "அரசியலமைப்பு (இஸ்லாமியக் குடியரசு ஈரான்), பிரிவு 99 · தெஹ்ரான்",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் ஈரான் அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "290 · South Asia",
+      "timeline": [
+        {
+          "year": "1979",
+          "title": "01 · அரசியலமைப்பு அடிப்படை",
+          "detail": "பாதுகாவலர்கள் மன்றம் (ஈரான்) (தெஹ்ரான்)"
+        },
+        {
+          "year": "Charter",
+          "title": "முதன்மை சட்ட ஆவணம்",
+          "detail": "அரசியலமைப்பு (இஸ்லாமியக் குடியரசு ஈரான்), பிரிவு 99"
+        },
+        {
+          "year": "2024",
+          "title": "நடத்தும் தேர்தல்கள்",
+          "detail": "2024-05-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2022-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "18",
+          "body": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "நடத்தும் தேர்தல்கள்",
+          "title": "Two-Round Majority",
+          "body": "ஈரான் நாடாளுமன்றம் (Unicameral, Two-Round Majority) தேர்தல்களை நடத்துகிறது."
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Unicameral",
+          "body": "31 Provinces"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "பாதுகாவலர்கள் மன்றம் (ஈரான்)",
+          "body": "தெஹ்ரான் (2022-05-01)"
+        }
+      ]
+    },
+    "JO": {
+      "name": "யோர்தான்",
+      "capital": "அம்மான்",
+      "emb_name": "யோர்தான் — சுயாதீன ஆணையம்",
+      "emb_native": "الهيئة المستقلة للانتخاب",
+      "chamber_name": "Majlis Al-Nuwaab (House of Representatives)",
+      "legal_citation": "அரசியலமைப்பு (யோர்தான்) (2011 திருத்தங்கள்), பிரிவு 67",
+      "legal_summary": "யோர்தான் — சுயாதீன ஆணையம், அம்மான் தலைமையகமாகக் கொண்ட சுயாதீன ஆணையம். சட்ட அடிப்படை: அரசியலமைப்பு (யோர்தான்) (2011 திருத்தங்கள்), பிரிவு 67.",
+      "elections_conducted": "Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "அரசியலமைப்பு (யோர்தான்) (2011 திருத்தங்கள்), பிரிவு 67 · அம்மான்",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் யோர்தான் அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "138 · West Asia",
+      "timeline": [
+        {
+          "year": "2012",
+          "title": "01 · அரசியலமைப்பு அடிப்படை",
+          "detail": "யோர்தான் — சுயாதீன ஆணையம் (அம்மான்)"
+        },
+        {
+          "year": "Charter",
+          "title": "முதன்மை சட்ட ஆவணம்",
+          "detail": "அரசியலமைப்பு (யோர்தான்) (2011 திருத்தங்கள்), பிரிவு 67"
+        },
+        {
+          "year": "2024",
+          "title": "நடத்தும் தேர்தல்கள்",
+          "detail": "2024-09-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2024-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "18",
+          "body": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "நடத்தும் தேர்தல்கள்",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) தேர்தல்களை நடத்துகிறது."
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Bicameral",
+          "body": "12 Governorates"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "யோர்தான் — சுயாதீன ஆணையம்",
+          "body": "அம்மான் (2024-10-01)"
+        }
+      ]
+    },
+    "JP": {
+      "name": "ஜப்பான்",
+      "capital": "தோக்கியோ",
+      "emb_name": "ஜப்பான் — அரசு / அமைச்சகம்",
+      "emb_native": "中央選挙管理会",
+      "chamber_name": "சப்பானிய நாடாளுமன்றம்",
+      "legal_citation": "அரசியலமைப்பு (ஜப்பான்) (1947), பிரிவுகள் 43–47",
+      "legal_summary": "ஜப்பான் — அரசு / அமைச்சகம், தோக்கியோ தலைமையகமாகக் கொண்ட அரசு / அமைச்சகம். சட்ட அடிப்படை: அரசியலமைப்பு (ஜப்பான்) (1947), பிரிவுகள் 43–47.",
+      "elections_conducted": "சப்பானிய நாடாளுமன்றம் (Bicameral, Parallel / Mixed Dual-Ballot) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "அரசியலமைப்பு (ஜப்பான்) (1947), பிரிவுகள் 43–47 · தோக்கியோ",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் ஜப்பான் அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "465 · East Asia",
+      "timeline": [
+        {
+          "year": "1952",
+          "title": "01 · அரசியலமைப்பு அடிப்படை",
+          "detail": "ஜப்பான் — அரசு / அமைச்சகம் (தோக்கியோ)"
+        },
+        {
+          "year": "Charter",
+          "title": "முதன்மை சட்ட ஆவணம்",
+          "detail": "அரசியலமைப்பு (ஜப்பான்) (1947), பிரிவுகள் 43–47"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "18",
+          "body": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "நடத்தும் தேர்தல்கள்",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "சப்பானிய நாடாளுமன்றம் (Bicameral, Parallel / Mixed Dual-Ballot) தேர்தல்களை நடத்துகிறது."
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Bicameral",
+          "body": "47 Prefectures"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "ஜப்பான் — அரசு / அமைச்சகம்",
+          "body": "தோக்கியோ (2022-07-01)"
+        }
+      ]
+    },
+    "KG": {
+      "name": "கிர்கிசுத்தான்",
+      "capital": "பிசுக்கெக்",
+      "emb_name": "கிர்கிசுத்தான் — சுயாதீன ஆணையம்",
+      "emb_native": "Кыргыз Республикасынын Борбордук шайлоо комиссиясы",
+      "chamber_name": "Jogorku Kenesh (Supreme Council)",
+      "legal_citation": "அரசியலமைப்பு (கிர்கிசுத்தான்) (2021), பிரிவுகள் 2 & 107",
+      "legal_summary": "கிர்கிசுத்தான் — சுயாதீன ஆணையம், பிசுக்கெக் தலைமையகமாகக் கொண்ட சுயாதீன ஆணையம். சட்ட அடிப்படை: அரசியலமைப்பு (கிர்கிசுத்தான்) (2021), பிரிவுகள் 2 & 107.",
+      "elections_conducted": "Jogorku Kenesh (Supreme Council) (Unicameral, Single Non-Transferable Vote (SNTV)) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "அரசியலமைப்பு (கிர்கிசுத்தான்) (2021), பிரிவுகள் 2 & 107 · பிசுக்கெக்",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் கிர்கிசுத்தான் அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "90 · Central Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · அரசியலமைப்பு அடிப்படை",
+          "detail": "கிர்கிசுத்தான் — சுயாதீன ஆணையம் (பிசுக்கெக்)"
+        },
+        {
+          "year": "Charter",
+          "title": "முதன்மை சட்ட ஆவணம்",
+          "detail": "அரசியலமைப்பு (கிர்கிசுத்தான்) (2021), பிரிவுகள் 2 & 107"
+        },
+        {
+          "year": "2025",
+          "title": "நடத்தும் தேர்தல்கள்",
+          "detail": "2025-11-30"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2021-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "18",
+          "body": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "நடத்தும் தேர்தல்கள்",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Jogorku Kenesh (Supreme Council) (Unicameral, Single Non-Transferable Vote (SNTV)) தேர்தல்களை நடத்துகிறது."
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Unicameral",
+          "body": "9 (7 Regions & 2 Cities: Bishkek, Osh)"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "கிர்கிசுத்தான் — சுயாதீன ஆணையம்",
+          "body": "பிசுக்கெக் (2021-11-01)"
+        }
+      ]
+    },
+    "KH": {
+      "name": "கம்போடியா",
+      "capital": "புனோம் பென்",
+      "emb_name": "கம்போடியா — சுயாதீன ஆணையம்",
+      "emb_native": "គណៈកម្មាធិការជាតិរៀបចំការបោះឆ្នោត",
+      "chamber_name": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly)",
+      "legal_citation": "அரசியலமைப்பு (கம்போடியா) (பிரிவு 150 புதிய)",
+      "legal_summary": "கம்போடியா — சுயாதீன ஆணையம், புனோம் பென் தலைமையகமாகக் கொண்ட சுயாதீன ஆணையம். சட்ட அடிப்படை: அரசியலமைப்பு (கம்போடியா) (பிரிவு 150 புதிய).",
+      "elections_conducted": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "அரசியலமைப்பு (கம்போடியா) (பிரிவு 150 புதிய) · புனோம் பென்",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் கம்போடியா அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "125 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1997",
+          "title": "01 · அரசியலமைப்பு அடிப்படை",
+          "detail": "கம்போடியா — சுயாதீன ஆணையம் (புனோம் பென்)"
+        },
+        {
+          "year": "Charter",
+          "title": "முதன்மை சட்ட ஆவணம்",
+          "detail": "அரசியலமைப்பு (கம்போடியா) (பிரிவு 150 புதிய)"
+        },
+        {
+          "year": "2023",
+          "title": "நடத்தும் தேர்தல்கள்",
+          "detail": "2023-07-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2019-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "18",
+          "body": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "நடத்தும் தேர்தல்கள்",
+          "title": "List Proportional Representation",
+          "body": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation) தேர்தல்களை நடத்துகிறது."
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Bicameral",
+          "body": "25 (24 Provinces & Phnom Penh Municipality)"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "கம்போடியா — சுயாதீன ஆணையம்",
+          "body": "புனோம் பென் (2019-12-01)"
+        }
+      ]
+    },
+    "KP": {
+      "name": "வடகொரியா",
+      "capital": "பியொங்யாங்",
+      "emb_name": "வடகொரியா — அரசு / அமைச்சகம்",
+      "emb_native": "조선민주주의인민공화국 중앙선거지도위원회",
+      "chamber_name": "Choe Go In Min Hoe Ui (Supreme People's Assembly)",
+      "legal_citation": "சோசலிச அரசியலமைப்பு (வடகொரியா)",
+      "legal_summary": "வடகொரியா — அரசு / அமைச்சகம், பியொங்யாங் தலைமையகமாகக் கொண்ட அரசு / அமைச்சகம். சட்ட அடிப்படை: சோசலிச அரசியலமைப்பு (வடகொரியா).",
+      "elections_conducted": "Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided)) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி 17 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "சோசலிச அரசியலமைப்பு (வடகொரியா) · பியொங்யாங்",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் வடகொரியா அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "687 · East Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "முதன்மை சட்ட ஆவணம்",
+          "detail": "சோசலிச அரசியலமைப்பு (வடகொரியா)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "17",
+          "body": "தேசிய தேர்தல் சட்டப்படி 17 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "நடத்தும் தேர்தல்கள்",
+          "title": "Single-Candidate Constituency (State-Guided)",
+          "body": "Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided)) தேர்தல்களை நடத்துகிறது."
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Unicameral",
+          "body": "9 Provinces & 4 Special Cities"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "வடகொரியா — அரசு / அமைச்சகம்",
+          "body": "பியொங்யாங் (2005-01-01)"
+        }
+      ]
+    },
+    "KR": {
+      "name": "தென் கொரியா",
+      "capital": "சியோல்",
+      "emb_name": "தென் கொரியா — சுயாதீன ஆணையம்",
+      "emb_native": "중앙선거관리위원회",
+      "chamber_name": "Kuk Hoe (National Assembly)",
+      "legal_citation": "அரசியலமைப்பு குடியரசு Korea, பிரிவுகள் 114–116",
+      "legal_summary": "தென் கொரியா — சுயாதீன ஆணையம், சியோல் தலைமையகமாகக் கொண்ட சுயாதீன ஆணையம். சட்ட அடிப்படை: அரசியலமைப்பு குடியரசு Korea, பிரிவுகள் 114–116.",
+      "elections_conducted": "Kuk Hoe (National Assembly) (Unicameral, Semi-Mixed-Member Proportional) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "அரசியலமைப்பு குடியரசு Korea, பிரிவுகள் 114–116 · சியோல்",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் தென் கொரியா அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "300 · East Asia",
+      "timeline": [
+        {
+          "year": "1963",
+          "title": "01 · அரசியலமைப்பு அடிப்படை",
+          "detail": "தென் கொரியா — சுயாதீன ஆணையம் (சியோல்)"
+        },
+        {
+          "year": "Charter",
+          "title": "முதன்மை சட்ட ஆவணம்",
+          "detail": "அரசியலமைப்பு குடியரசு Korea, பிரிவுகள் 114–116"
+        },
+        {
+          "year": "2024",
+          "title": "நடத்தும் தேர்தல்கள்",
+          "detail": "2024-04-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "18",
+          "body": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "நடத்தும் தேர்தல்கள்",
+          "title": "Semi-Mixed-Member Proportional",
+          "body": "Kuk Hoe (National Assembly) (Unicameral, Semi-Mixed-Member Proportional) தேர்தல்களை நடத்துகிறது."
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Unicameral",
+          "body": "17 (9 Provinces, 6 Metropolitan Cities, 1 Special City & 1 Self-Governing City)"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "தென் கொரியா — சுயாதீன ஆணையம்",
+          "body": "சியோல் (2005-01-01)"
+        }
+      ]
+    },
+    "KW": {
+      "name": "குவைத்",
+      "capital": "குவைத் நகரம்",
+      "emb_name": "குவைத் — அரசு / அமைச்சகம்",
+      "emb_native": "إدارة شؤون الانتخابات",
+      "chamber_name": "Majles Al-Ommah (National Assembly)",
+      "legal_citation": "1962 அரசியலமைப்பு (குவைத்) (நிறுத்திவைக்கப்பட்டது (2024))",
+      "legal_summary": "குவைத் — அரசு / அமைச்சகம், குவைத் நகரம் தலைமையகமாகக் கொண்ட அரசு / அமைச்சகம். சட்ட அடிப்படை: 1962 அரசியலமைப்பு (குவைத்) (நிறுத்திவைக்கப்பட்டது (2024)).",
+      "elections_conducted": "Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV)) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி 21 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "1962 அரசியலமைப்பு (குவைத்) (நிறுத்திவைக்கப்பட்டது (2024)) · குவைத் நகரம்",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் குவைத் அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "65 · West Asia",
+      "timeline": [
+        {
+          "year": "1962",
+          "title": "01 · அரசியலமைப்பு அடிப்படை",
+          "detail": "குவைத் — அரசு / அமைச்சகம் (குவைத் நகரம்)"
+        },
+        {
+          "year": "Charter",
+          "title": "முதன்மை சட்ட ஆவணம்",
+          "detail": "1962 அரசியலமைப்பு (குவைத்) (நிறுத்திவைக்கப்பட்டது (2024))"
+        },
+        {
+          "year": "2024",
+          "title": "நடத்தும் தேர்தல்கள்",
+          "detail": "2024-04-04"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "21",
+          "body": "தேசிய தேர்தல் சட்டப்படி 21 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "நடத்தும் தேர்தல்கள்",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV)) தேர்தல்களை நடத்துகிறது."
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Unicameral",
+          "body": "6 Governorates"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "குவைத் — அரசு / அமைச்சகம்",
+          "body": "குவைத் நகரம் (2024-02-01)"
+        }
+      ]
+    },
+    "KZ": {
+      "name": "கசக்குத்தான்",
+      "capital": "அஸ்டானா",
+      "emb_name": "கசக்குத்தான் — சுயாதீன ஆணையம்",
+      "emb_native": "Қазақстан Республикасы Орталық сайлау комиссиясы",
+      "chamber_name": "Kurultai",
+      "legal_citation": "2026 திருத்தப்பட்டது அரசியலமைப்பு (கசக்குத்தான்)",
+      "legal_summary": "கசக்குத்தான் — சுயாதீன ஆணையம், அஸ்டானா தலைமையகமாகக் கொண்ட சுயாதீன ஆணையம். சட்ட அடிப்படை: 2026 திருத்தப்பட்டது அரசியலமைப்பு (கசக்குத்தான்).",
+      "elections_conducted": "Kurultai (Unicameral, List Proportional Representation) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "2026 திருத்தப்பட்டது அரசியலமைப்பு (கசக்குத்தான்) · அஸ்டானா",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் கசக்குத்தான் அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "145 · Central Asia",
+      "timeline": [
+        {
+          "year": "1993",
+          "title": "நடத்தும் தேர்தல்கள்",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "1995",
+          "title": "01 · அரசியலமைப்பு அடிப்படை",
+          "detail": "கசக்குத்தான் — சுயாதீன ஆணையம் (அஸ்டானா)"
+        },
+        {
+          "year": "2023",
+          "title": "நடத்தும் தேர்தல்கள்",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2026-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "18",
+          "body": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "நடத்தும் தேர்தல்கள்",
+          "title": "List Proportional Representation",
+          "body": "Kurultai (Unicameral, List Proportional Representation) தேர்தல்களை நடத்துகிறது."
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Unicameral",
+          "body": "20 (17 Regions & 3 Cities: Astana, Almaty, Shymkent)"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "கசக்குத்தான் — சுயாதீன ஆணையம்",
+          "body": "அஸ்டானா (2026-07-01)"
+        }
+      ]
+    },
+    "LA": {
+      "name": "லாவோஸ்",
+      "capital": "வியஞ்சான்",
+      "emb_name": "லாவோஸ் — அரசு / அமைச்சகம்",
+      "emb_native": "ຄະນະກຳມະການເລືອກຕັ້ງລະດັບຊາດ",
+      "chamber_name": "Sapha Heng Xat (National Assembly)",
+      "legal_citation": "அரசியலமைப்பு (லாவோஸ்)",
+      "legal_summary": "லாவோஸ் — அரசு / அமைச்சகம், வியஞ்சான் தலைமையகமாகக் கொண்ட அரசு / அமைச்சகம். சட்ட அடிப்படை: அரசியலமைப்பு (லாவோஸ்).",
+      "elections_conducted": "Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "அரசியலமைப்பு (லாவோஸ்) · வியஞ்சான்",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் லாவோஸ் அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "175 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "முதன்மை சட்ட ஆவணம்",
+          "detail": "அரசியலமைப்பு (லாவோஸ்)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "18",
+          "body": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "நடத்தும் தேர்தல்கள்",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) தேர்தல்களை நடத்துகிறது."
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Unicameral",
+          "body": "18 (17 Provinces & Vientiane Prefecture)"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "லாவோஸ் — அரசு / அமைச்சகம்",
+          "body": "வியஞ்சான் (2026-02-22)"
+        }
+      ]
+    },
+    "LB": {
+      "name": "லெபனான்",
+      "capital": "பைறூத்து",
+      "emb_name": "லெபனான் — கலப்பு மேற்பார்வை",
+      "emb_native": "هيئة الإشراف على الانتخابات",
+      "chamber_name": "Majlis Al-Nuwwab (National Assembly)",
+      "legal_citation": "அரசியலமைப்பு (லெபனான்)",
+      "legal_summary": "லெபனான் — கலப்பு மேற்பார்வை, பைறூத்து தலைமையகமாகக் கொண்ட கலப்பு மேற்பார்வை. சட்ட அடிப்படை: அரசியலமைப்பு (லெபனான்).",
+      "elections_conducted": "Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி 21 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "அரசியலமைப்பு (லெபனான்) · பைறூத்து",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் லெபனான் அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "128 · West Asia",
+      "timeline": [
+        {
+          "year": "2017",
+          "title": "01 · அரசியலமைப்பு அடிப்படை",
+          "detail": "லெபனான் — கலப்பு மேற்பார்வை (பைறூத்து)"
+        },
+        {
+          "year": "Charter",
+          "title": "முதன்மை சட்ட ஆவணம்",
+          "detail": "அரசியலமைப்பு (லெபனான்)"
+        },
+        {
+          "year": "2022",
+          "title": "நடத்தும் தேர்தல்கள்",
+          "detail": "2022-05-15"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "21",
+          "body": "தேசிய தேர்தல் சட்டப்படி 21 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "நடத்தும் தேர்தல்கள்",
+          "title": "List Proportional Representation",
+          "body": "Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation) தேர்தல்களை நடத்துகிறது."
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Unicameral",
+          "body": "9 Governorates"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "லெபனான் — கலப்பு மேற்பார்வை",
+          "body": "பைறூத்து (2020-01-01)"
+        }
+      ]
+    },
+    "LK": {
+      "name": "இலங்கை",
+      "capital": "கொழும்பு",
+      "emb_name": "இலங்கை — சுயாதீன ஆணையம்",
+      "emb_native": "මැතිවරණ කොමිෂන් සභාව",
+      "chamber_name": "இலங்கைப் பாராளுமன்றம்",
+      "legal_citation": "அரசியலமைப்பு (இலங்கை), அத்தியாயம் XIV A (19th & 21st திருத்தங்கள்)",
+      "legal_summary": "இலங்கை — சுயாதீன ஆணையம், கொழும்பு தலைமையகமாகக் கொண்ட சுயாதீன ஆணையம். சட்ட அடிப்படை: அரசியலமைப்பு (இலங்கை), அத்தியாயம் XIV A (19th & 21st திருத்தங்கள்).",
+      "elections_conducted": "இலங்கைப் பாராளுமன்றம் (Unicameral, List Proportional Representation) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "அரசியலமைப்பு (இலங்கை), அத்தியாயம் XIV A (19th & 21st திருத்தங்கள்) · கொழும்பு",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் இலங்கை அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "225 · South Asia",
+      "timeline": [
+        {
+          "year": "2015",
+          "title": "01 · அரசியலமைப்பு அடிப்படை",
+          "detail": "இலங்கை — சுயாதீன ஆணையம் (கொழும்பு)"
+        },
+        {
+          "year": "Charter",
+          "title": "முதன்மை சட்ட ஆவணம்",
+          "detail": "அரசியலமைப்பு (இலங்கை), அத்தியாயம் XIV A (19th & 21st திருத்தங்கள்)"
+        },
+        {
+          "year": "2024",
+          "title": "நடத்தும் தேர்தல்கள்",
+          "detail": "2024-11-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "18",
+          "body": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "நடத்தும் தேர்தல்கள்",
+          "title": "List Proportional Representation",
+          "body": "இலங்கைப் பாராளுமன்றம் (Unicameral, List Proportional Representation) தேர்தல்களை நடத்துகிறது."
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Unicameral",
+          "body": "9 Provinces (25 Districts)"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "இலங்கை — சுயாதீன ஆணையம்",
+          "body": "கொழும்பு (2005-01-01)"
+        }
+      ]
+    },
+    "MM": {
+      "name": "மியான்மர்",
+      "capital": "நைப்பியிதோ",
+      "emb_name": "மியான்மர் — அரசு / அமைச்சகம்",
+      "emb_native": "ပြည်ထောင်စု ရွေးကောက်ပွဲ ကော်မရှင်",
+      "chamber_name": "Pyithu Hluttaw (House of Representatives)",
+      "legal_citation": "2008 அரசியலமைப்பு (பிரிவுகள் 398–403)",
+      "legal_summary": "மியான்மர் — அரசு / அமைச்சகம், நைப்பியிதோ தலைமையகமாகக் கொண்ட அரசு / அமைச்சகம். சட்ட அடிப்படை: 2008 அரசியலமைப்பு (பிரிவுகள் 398–403).",
+      "elections_conducted": "Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "2008 அரசியலமைப்பு (பிரிவுகள் 398–403) · நைப்பியிதோ",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் மியான்மர் அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "440 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2010",
+          "title": "01 · அரசியலமைப்பு அடிப்படை",
+          "detail": "மியான்மர் — அரசு / அமைச்சகம் (நைப்பியிதோ)"
+        },
+        {
+          "year": "Charter",
+          "title": "முதன்மை சட்ட ஆவணம்",
+          "detail": "2008 அரசியலமைப்பு (பிரிவுகள் 398–403)"
+        },
+        {
+          "year": "2020",
+          "title": "நடத்தும் தேர்தல்கள்",
+          "detail": "2020-11-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2022-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "18",
+          "body": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "நடத்தும் தேர்தல்கள்",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) தேர்தல்களை நடத்துகிறது."
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Bicameral",
+          "body": "15 (7 Regions, 7 States & Naypyidaw Union Territory)"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "மியான்மர் — அரசு / அமைச்சகம்",
+          "body": "நைப்பியிதோ (2022-03-01)"
+        }
+      ]
+    },
+    "MN": {
+      "name": "மங்கோலியா",
+      "capital": "ஊலான் பாடோர்",
+      "emb_name": "மங்கோலியா — சுயாதீன ஆணையம்",
+      "emb_native": "Монгол Улсын Сонгуулийн Ерөнхий Хороо",
+      "chamber_name": "Ulsiin Ih Hural (State Great Hural)",
+      "legal_citation": "அரசியலமைப்பு (மங்கோலியா) (1992)",
+      "legal_summary": "மங்கோலியா — சுயாதீன ஆணையம், ஊலான் பாடோர் தலைமையகமாகக் கொண்ட சுயாதீன ஆணையம். சட்ட அடிப்படை: அரசியலமைப்பு (மங்கோலியா) (1992).",
+      "elections_conducted": "Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "அரசியலமைப்பு (மங்கோலியா) (1992) · ஊலான் பாடோர்",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் மங்கோலியா அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "126 · East Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · அரசியலமைப்பு அடிப்படை",
+          "detail": "மங்கோலியா — சுயாதீன ஆணையம் (ஊலான் பாடோர்)"
+        },
+        {
+          "year": "Charter",
+          "title": "முதன்மை சட்ட ஆவணம்",
+          "detail": "அரசியலமைப்பு (மங்கோலியா) (1992)"
+        },
+        {
+          "year": "2024",
+          "title": "நடத்தும் தேர்தல்கள்",
+          "detail": "2024-06-28"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2024-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "18",
+          "body": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "நடத்தும் தேர்தல்கள்",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot) தேர்தல்களை நடத்துகிறது."
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Unicameral",
+          "body": "22 (21 Aimags & Ulaanbaatar Capital City)"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "மங்கோலியா — சுயாதீன ஆணையம்",
+          "body": "ஊலான் பாடோர் (2024-06-01)"
+        }
+      ]
+    },
+    "MV": {
+      "name": "மாலைத்தீவுகள்",
+      "capital": "மாலே",
+      "emb_name": "மாலைத்தீவுகள் — சுயாதீன ஆணையம்",
+      "emb_native": "އިލެކްޝަންސް ކޮމިޝަން",
+      "chamber_name": "Majlis (People's Majlis)",
+      "legal_citation": "அரசியலமைப்பு (குடியரசு மாலைத்தீவுகள்) (2008), பிரிவுகள் 167–178",
+      "legal_summary": "மாலைத்தீவுகள் — சுயாதீன ஆணையம், மாலே தலைமையகமாகக் கொண்ட சுயாதீன ஆணையம். சட்ட அடிப்படை: அரசியலமைப்பு (குடியரசு மாலைத்தீவுகள்) (2008), பிரிவுகள் 167–178.",
+      "elections_conducted": "Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "அரசியலமைப்பு (குடியரசு மாலைத்தீவுகள்) (2008), பிரிவுகள் 167–178 · மாலே",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் மாலைத்தீவுகள் அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "93 · South Asia",
+      "timeline": [
+        {
+          "year": "2008",
+          "title": "01 · அரசியலமைப்பு அடிப்படை",
+          "detail": "மாலைத்தீவுகள் — சுயாதீன ஆணையம் (மாலே)"
+        },
+        {
+          "year": "Charter",
+          "title": "முதன்மை சட்ட ஆவணம்",
+          "detail": "அரசியலமைப்பு (குடியரசு மாலைத்தீவுகள்) (2008), பிரிவுகள் 167–178"
+        },
+        {
+          "year": "2024",
+          "title": "நடத்தும் தேர்தல்கள்",
+          "detail": "2024-04-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "18",
+          "body": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "நடத்தும் தேர்தல்கள்",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)) தேர்தல்களை நடத்துகிறது."
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Unicameral",
+          "body": "20 Atolls & 5 Cities"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "மாலைத்தீவுகள் — சுயாதீன ஆணையம்",
+          "body": "மாலே (2024-04-01)"
+        }
+      ]
+    },
+    "MY": {
+      "name": "மலேசியா",
+      "capital": "கோலாலம்பூர்",
+      "emb_name": "மலேசியா — சுயாதீன ஆணையம்",
+      "emb_native": "Suruhanjaya Pilihan Raya Malaysia",
+      "chamber_name": "மலேசிய நாடாளுமன்றம்",
+      "legal_citation": "கூட்டாட்சி அரசியலமைப்பு (மலேசியா), பிரிவுகள் 113–120",
+      "legal_summary": "மலேசியா — சுயாதீன ஆணையம், கோலாலம்பூர் தலைமையகமாகக் கொண்ட சுயாதீன ஆணையம். சட்ட அடிப்படை: கூட்டாட்சி அரசியலமைப்பு (மலேசியா), பிரிவுகள் 113–120.",
+      "elections_conducted": "மலேசிய நாடாளுமன்றம் (Bicameral, First-Past-the-Post (FPTP)) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "கூட்டாட்சி அரசியலமைப்பு (மலேசியா), பிரிவுகள் 113–120 · கோலாலம்பூர்",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் மலேசியா அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "223 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1957",
+          "title": "01 · அரசியலமைப்பு அடிப்படை",
+          "detail": "மலேசியா — சுயாதீன ஆணையம் (கோலாலம்பூர்)"
+        },
+        {
+          "year": "Charter",
+          "title": "முதன்மை சட்ட ஆவணம்",
+          "detail": "கூட்டாட்சி அரசியலமைப்பு (மலேசியா), பிரிவுகள் 113–120"
+        },
+        {
+          "year": "2022",
+          "title": "நடத்தும் தேர்தல்கள்",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2022-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "18",
+          "body": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "நடத்தும் தேர்தல்கள்",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "மலேசிய நாடாளுமன்றம் (Bicameral, First-Past-the-Post (FPTP)) தேர்தல்களை நடத்துகிறது."
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Bicameral",
+          "body": "16 (13 States & 3 Federal Territories)"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "மலேசியா — சுயாதீன ஆணையம்",
+          "body": "கோலாலம்பூர் (2022-12-01)"
+        }
+      ]
+    },
+    "NP": {
+      "name": "நேபாளம்",
+      "capital": "காட்மாண்டூ",
+      "emb_name": "நேபாளம் — சுயாதீன ஆணையம்",
+      "emb_native": "निर्वाचन आयोग, नेपाल",
+      "chamber_name": "நேபாள நாடாளுமன்றம்",
+      "legal_citation": "அரசியலமைப்பு (நேபாளம்) (2015), பகுதி 24 (பிரிவுகள் 245–247)",
+      "legal_summary": "நேபாளம் — சுயாதீன ஆணையம், காட்மாண்டூ தலைமையகமாகக் கொண்ட சுயாதீன ஆணையம். சட்ட அடிப்படை: அரசியலமைப்பு (நேபாளம்) (2015), பகுதி 24 (பிரிவுகள் 245–247).",
+      "elections_conducted": "நேபாள நாடாளுமன்றம் (Bicameral, Parallel Mixed (FPTP + List PR)) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "அரசியலமைப்பு (நேபாளம்) (2015), பகுதி 24 (பிரிவுகள் 245–247) · காட்மாண்டூ",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் நேபாளம் அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "275 · South Asia",
+      "timeline": [
+        {
+          "year": "1951",
+          "title": "01 · அரசியலமைப்பு அடிப்படை",
+          "detail": "நேபாளம் — சுயாதீன ஆணையம் (காட்மாண்டூ)"
+        },
+        {
+          "year": "Charter",
+          "title": "முதன்மை சட்ட ஆவணம்",
+          "detail": "அரசியலமைப்பு (நேபாளம்) (2015), பகுதி 24 (பிரிவுகள் 245–247)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "18",
+          "body": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "நடத்தும் தேர்தல்கள்",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "நேபாள நாடாளுமன்றம் (Bicameral, Parallel Mixed (FPTP + List PR)) தேர்தல்களை நடத்துகிறது."
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Bicameral",
+          "body": "7 Provinces (77 Districts)"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "நேபாளம் — சுயாதீன ஆணையம்",
+          "body": "காட்மாண்டூ (2026-01-25)"
+        }
+      ]
+    },
+    "OM": {
+      "name": "ஓமான்",
+      "capital": "மஸ்கத்",
+      "emb_name": "ஓமான் — அரசு / அமைச்சகம்",
+      "emb_native": "اللجنة الرئيسية للانتخابات",
+      "chamber_name": "Majles A'Shura (Shura Council)",
+      "legal_citation": "அடிப்படை விதி (மாநிலம்) (2021 அரச ஆணை)",
+      "legal_summary": "ஓமான் — அரசு / அமைச்சகம், மஸ்கத் தலைமையகமாகக் கொண்ட அரசு / அமைச்சகம். சட்ட அடிப்படை: அடிப்படை விதி (மாநிலம்) (2021 அரச ஆணை).",
+      "elections_conducted": "Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி 21 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "அடிப்படை விதி (மாநிலம்) (2021 அரச ஆணை) · மஸ்கத்",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் ஓமான் அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "90 · West Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · அரசியலமைப்பு அடிப்படை",
+          "detail": "ஓமான் — அரசு / அமைச்சகம் (மஸ்கத்)"
+        },
+        {
+          "year": "Charter",
+          "title": "முதன்மை சட்ட ஆவணம்",
+          "detail": "அடிப்படை விதி (மாநிலம்) (2021 அரச ஆணை)"
+        },
+        {
+          "year": "2023",
+          "title": "நடத்தும் தேர்தல்கள்",
+          "detail": "2023-10-29"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2023-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "21",
+          "body": "தேசிய தேர்தல் சட்டப்படி 21 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "நடத்தும் தேர்தல்கள்",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)) தேர்தல்களை நடத்துகிறது."
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Bicameral",
+          "body": "11 Governorates"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "ஓமான் — அரசு / அமைச்சகம்",
+          "body": "மஸ்கத் (2023-11-01)"
+        }
+      ]
+    },
+    "PH": {
+      "name": "பிலிப்பீன்சு",
+      "capital": "மணிலா",
+      "emb_name": "பிலிப்பீன்சு — சுயாதீன ஆணையம்",
+      "emb_native": "Komisyon sa Halalan",
+      "chamber_name": "பிலிப்பீன்சு காங்கிரசு",
+      "legal_citation": "1987 அரசியலமைப்பு பிலிப்பீன்சு, பிரிவு IX-C",
+      "legal_summary": "பிலிப்பீன்சு — சுயாதீன ஆணையம், மணிலா தலைமையகமாகக் கொண்ட சுயாதீன ஆணையம். சட்ட அடிப்படை: 1987 அரசியலமைப்பு பிலிப்பீன்சு, பிரிவு IX-C.",
+      "elections_conducted": "பிலிப்பீன்சு காங்கிரசு (Bicameral, Parallel / Mixed Dual-Ballot) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "1987 அரசியலமைப்பு பிலிப்பீன்சு, பிரிவு IX-C · மணிலா",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் பிலிப்பீன்சு அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "317 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1940",
+          "title": "01 · அரசியலமைப்பு அடிப்படை",
+          "detail": "பிலிப்பீன்சு — சுயாதீன ஆணையம் (மணிலா)"
+        },
+        {
+          "year": "Charter",
+          "title": "முதன்மை சட்ட ஆவணம்",
+          "detail": "1987 அரசியலமைப்பு பிலிப்பீன்சு, பிரிவு IX-C"
+        },
+        {
+          "year": "2025",
+          "title": "நடத்தும் தேர்தல்கள்",
+          "detail": "2025-05-12"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2025-05-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "18",
+          "body": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "நடத்தும் தேர்தல்கள்",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "பிலிப்பீன்சு காங்கிரசு (Bicameral, Parallel / Mixed Dual-Ballot) தேர்தல்களை நடத்துகிறது."
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Bicameral",
+          "body": "18 Regions (82 Provinces)"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "பிலிப்பீன்சு — சுயாதீன ஆணையம்",
+          "body": "மணிலா (2025-05-12)"
+        }
+      ]
+    },
+    "PK": {
+      "name": "பாக்கித்தான்",
+      "capital": "இஸ்லாமாபாத்",
+      "emb_name": "பாக்கித்தான் — சுயாதீன ஆணையம்",
+      "emb_native": "الیکشن کمیشن آف پاکستان",
+      "chamber_name": "National Assembly",
+      "legal_citation": "அரசியலமைப்பு (பாக்கித்தான்), பகுதி VIII (பிரிவுகள் 213–226)",
+      "legal_summary": "பாக்கித்தான் — சுயாதீன ஆணையம், இஸ்லாமாபாத் தலைமையகமாகக் கொண்ட சுயாதீன ஆணையம். சட்ட அடிப்படை: அரசியலமைப்பு (பாக்கித்தான்), பகுதி VIII (பிரிவுகள் 213–226).",
+      "elections_conducted": "National Assembly (Bicameral, First-Past-the-Post (FPTP)) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "அரசியலமைப்பு (பாக்கித்தான்), பகுதி VIII (பிரிவுகள் 213–226) · இஸ்லாமாபாத்",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் பாக்கித்தான் அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "266 · South Asia",
+      "timeline": [
+        {
+          "year": "1956",
+          "title": "01 · அரசியலமைப்பு அடிப்படை",
+          "detail": "பாக்கித்தான் — சுயாதீன ஆணையம் (இஸ்லாமாபாத்)"
+        },
+        {
+          "year": "Charter",
+          "title": "முதன்மை சட்ட ஆவணம்",
+          "detail": "அரசியலமைப்பு (பாக்கித்தான்), பகுதி VIII (பிரிவுகள் 213–226)"
+        },
+        {
+          "year": "2024",
+          "title": "நடத்தும் தேர்தல்கள்",
+          "detail": "2024-02-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "18",
+          "body": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "நடத்தும் தேர்தல்கள்",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "National Assembly (Bicameral, First-Past-the-Post (FPTP)) தேர்தல்களை நடத்துகிறது."
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Bicameral",
+          "body": "4 Provinces & 1 Federal Territory (ICT)"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "பாக்கித்தான் — சுயாதீன ஆணையம்",
+          "body": "இஸ்லாமாபாத் (2024-04-01)"
+        }
+      ]
+    },
+    "PS": {
+      "name": "பலத்தீன் நாடு",
+      "capital": "ரம்லா",
+      "emb_name": "பலத்தீன் நாடு — சுயாதீன ஆணையம்",
+      "emb_native": "لجنة الانتخابات المركزية الفلسطينية",
+      "chamber_name": "பலத்தீன் நாடு",
+      "legal_citation": "பாலஸ்தீன அடிப்படைச் சட்டம்",
+      "legal_summary": "பலத்தீன் நாடு — சுயாதீன ஆணையம், ரம்லா தலைமையகமாகக் கொண்ட சுயாதீன ஆணையம். சட்ட அடிப்படை: பாலஸ்தீன அடிப்படைச் சட்டம்.",
+      "elections_conducted": "பலத்தீன் நாடு (not_applicable, Not applicable) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி — வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "பாலஸ்தீன அடிப்படைச் சட்டம் · ரம்லா",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் பலத்தீன் நாடு அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "0 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · அரசியலமைப்பு அடிப்படை",
+          "detail": "பலத்தீன் நாடு — சுயாதீன ஆணையம் (ரம்லா)"
+        },
+        {
+          "year": "Charter",
+          "title": "முதன்மை சட்ட ஆவணம்",
+          "detail": "பாலஸ்தீன அடிப்படைச் சட்டம்"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2026-12-27)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "—",
+          "body": "தேசிய தேர்தல் சட்டப்படி — வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "நடத்தும் தேர்தல்கள்",
+          "title": "Not applicable",
+          "body": "பலத்தீன் நாடு (not_applicable, Not applicable) தேர்தல்களை நடத்துகிறது."
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "not_applicable",
+          "body": "16 Governorates (11 West Bank, 5 Gaza Strip)"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "பலத்தீன் நாடு — சுயாதீன ஆணையம்",
+          "body": "ரம்லா (2026-12-27)"
+        }
+      ]
+    },
+    "QA": {
+      "name": "கத்தார்",
+      "capital": "தோகா",
+      "emb_name": "கத்தார் — ஆலோசனை / நகராட்சி கட்டமைப்பு",
+      "emb_native": "اللجنة الإشرافية على انتخابات مجلس الشورى",
+      "chamber_name": "Majlis Al-Shura (Shura Council)",
+      "legal_citation": "அரசியலமைப்பு (கத்தார்) (திருத்தப்பட்டது · 2024 பொது வாக்கெடுப்பு)",
+      "legal_summary": "கத்தார் — ஆலோசனை / நகராட்சி கட்டமைப்பு, தோகா தலைமையகமாகக் கொண்ட ஆலோசனை / நகராட்சி கட்டமைப்பு. சட்ட அடிப்படை: அரசியலமைப்பு (கத்தார்) (திருத்தப்பட்டது · 2024 பொது வாக்கெடுப்பு).",
+      "elections_conducted": "Majlis Al-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "அரசியலமைப்பு (கத்தார்) (திருத்தப்பட்டது · 2024 பொது வாக்கெடுப்பு) · தோகா",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் கத்தார் அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "ஆலோசனை / நகராட்சி கட்டமைப்பு",
+      "timeline": [
+        {
+          "year": "2021",
+          "title": "01 · அரசியலமைப்பு அடிப்படை",
+          "detail": "கத்தார் — ஆலோசனை / நகராட்சி கட்டமைப்பு (தோகா)"
+        },
+        {
+          "year": "Charter",
+          "title": "முதன்மை சட்ட ஆவணம்",
+          "detail": "அரசியலமைப்பு (கத்தார்) (திருத்தப்பட்டது · 2024 பொது வாக்கெடுப்பு)"
+        },
+        {
+          "year": "2025",
+          "title": "நடத்தும் தேர்தல்கள்",
+          "detail": "2025-10-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2025-11-13)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "ஆலோசனை / நகராட்சி கட்டமைப்பு",
+          "body": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "தலைமை & நியமனம்",
+          "title": "அரசியலமைப்பு (கத்தார்) (திருத்தப்பட்டது · 2024 பொது வாக்கெடுப்பு)",
+          "body": "தோகா"
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Unicameral",
+          "body": "8 Municipalities"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "கத்தார் — ஆலோசனை / நகராட்சி கட்டமைப்பு",
+          "body": "தோகா (2025-11-13)"
+        }
+      ]
+    },
+    "SA": {
+      "name": "சவூதி அரேபியா",
+      "capital": "ரியாத்",
+      "emb_name": "சவூதி அரேபியா — ஆலோசனை / நகராட்சி கட்டமைப்பு",
+      "emb_native": "اللجنة العامة للانتخابات البلدية",
+      "chamber_name": "Majlis Ash-Shura (Shura Council)",
+      "legal_citation": "அடிப்படைச் சட்டம் (ஆட்சி) (1992)",
+      "legal_summary": "சவூதி அரேபியா — ஆலோசனை / நகராட்சி கட்டமைப்பு, ரியாத் தலைமையகமாகக் கொண்ட ஆலோசனை / நகராட்சி கட்டமைப்பு. சட்ட அடிப்படை: அடிப்படைச் சட்டம் (ஆட்சி) (1992).",
+      "elections_conducted": "Majlis Ash-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி N/A வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "அடிப்படைச் சட்டம் (ஆட்சி) (1992) · ரியாத்",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் சவூதி அரேபியா அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "ஆலோசனை / நகராட்சி கட்டமைப்பு",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "நடத்தும் தேர்தல்கள்",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2005",
+          "title": "நடத்தும் தேர்தல்கள்",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2015",
+          "title": "நடத்தும் தேர்தல்கள்",
+          "detail": "2024-09-02"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "ஆலோசனை / நகராட்சி கட்டமைப்பு",
+          "body": "தேசிய தேர்தல் சட்டப்படி N/A வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "தலைமை & நியமனம்",
+          "title": "அடிப்படைச் சட்டம் (ஆட்சி) (1992)",
+          "body": "ரியாத்"
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Unicameral",
+          "body": "13 Administrative Regions"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "சவூதி அரேபியா — ஆலோசனை / நகராட்சி கட்டமைப்பு",
+          "body": "ரியாத் (2020-10-01)"
+        }
+      ]
+    },
+    "SG": {
+      "name": "சிங்கப்பூர்",
+      "capital": "சிங்கப்பூர்",
+      "emb_name": "சிங்கப்பூர் — அரசு / அமைச்சகம்",
+      "emb_native": "Jabatan Pilihan Raya Singapura",
+      "chamber_name": "சிங்கப்பூர் நாடாளுமன்றம்",
+      "legal_citation": "அரசியலமைப்பு (சிங்கப்பூர்), பகுதி VI",
+      "legal_summary": "சிங்கப்பூர் — அரசு / அமைச்சகம், சிங்கப்பூர் தலைமையகமாகக் கொண்ட அரசு / அமைச்சகம். சட்ட அடிப்படை: அரசியலமைப்பு (சிங்கப்பூர்), பகுதி VI.",
+      "elections_conducted": "சிங்கப்பூர் நாடாளுமன்றம் (Unicameral, Multi-Member GRC & SMC (FPTP)) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி 21 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "அரசியலமைப்பு (சிங்கப்பூர்), பகுதி VI · சிங்கப்பூர்",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் சிங்கப்பூர் அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "108 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · அரசியலமைப்பு அடிப்படை",
+          "detail": "சிங்கப்பூர் — அரசு / அமைச்சகம் (சிங்கப்பூர்)"
+        },
+        {
+          "year": "Charter",
+          "title": "முதன்மை சட்ட ஆவணம்",
+          "detail": "அரசியலமைப்பு (சிங்கப்பூர்), பகுதி VI"
+        },
+        {
+          "year": "2025",
+          "title": "நடத்தும் தேர்தல்கள்",
+          "detail": "2025-05-03"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2025-05-03)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "21",
+          "body": "தேசிய தேர்தல் சட்டப்படி 21 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "நடத்தும் தேர்தல்கள்",
+          "title": "Multi-Member GRC & SMC (FPTP)",
+          "body": "சிங்கப்பூர் நாடாளுமன்றம் (Unicameral, Multi-Member GRC & SMC (FPTP)) தேர்தல்களை நடத்துகிறது."
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Unicameral",
+          "body": "City-State (5 CDC Districts; dynamic SMCs & GRCs)"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "சிங்கப்பூர் — அரசு / அமைச்சகம்",
+          "body": "சிங்கப்பூர் (2025-05-03)"
+        }
+      ]
+    },
+    "SY": {
+      "name": "சிரியா",
+      "capital": "திமிஷ்கு",
+      "emb_name": "சிரியா — ஆலோசனை / நகராட்சி கட்டமைப்பு",
+      "emb_native": "اللجنة القضائية العليا للانتخابات",
+      "chamber_name": "Majlis ash-Sha'ab (People's Assembly)",
+      "legal_citation": "2025 இடைக்கால அரசியலமைப்புப் பிரகடனம் (2024)",
+      "legal_summary": "சிரியா — ஆலோசனை / நகராட்சி கட்டமைப்பு, திமிஷ்கு தலைமையகமாகக் கொண்ட ஆலோசனை / நகராட்சி கட்டமைப்பு. சட்ட அடிப்படை: 2025 இடைக்கால அரசியலமைப்புப் பிரகடனம் (2024).",
+      "elections_conducted": "Majlis ash-Sha'ab (People's Assembly) (Unicameral, Transitional (2025 Constitutional Declaration)) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "2025 இடைக்கால அரசியலமைப்புப் பிரகடனம் (2024) · திமிஷ்கு",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் சிரியா அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "ஆலோசனை / நகராட்சி கட்டமைப்பு",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "நடத்தும் தேர்தல்கள்",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2024",
+          "title": "நடத்தும் தேர்தல்கள்",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2025",
+          "title": "நடத்தும் தேர்தல்கள்",
+          "detail": "2025-10-05"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "ஆலோசனை / நகராட்சி கட்டமைப்பு",
+          "body": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "தலைமை & நியமனம்",
+          "title": "2025 இடைக்கால அரசியலமைப்புப் பிரகடனம் (2024)",
+          "body": "திமிஷ்கு"
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Unicameral",
+          "body": "14 Governorates"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "சிரியா — ஆலோசனை / நகராட்சி கட்டமைப்பு",
+          "body": "திமிஷ்கு (2025-12-18)"
+        }
+      ]
+    },
+    "TH": {
+      "name": "தாய்லாந்து",
+      "capital": "பாங்கொக்",
+      "emb_name": "தாய்லாந்து — சுயாதீன ஆணையம்",
+      "emb_native": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "chamber_name": "தாய்லாந்தின் தேசியப் பேரவை",
+      "legal_citation": "2017 அரசியலமைப்பு (தாய்லாந்து), அத்தியாயம் XII (உட்பிரிவுகள் 222–227)",
+      "legal_summary": "தாய்லாந்து — சுயாதீன ஆணையம், பாங்கொக் தலைமையகமாகக் கொண்ட சுயாதீன ஆணையம். சட்ட அடிப்படை: 2017 அரசியலமைப்பு (தாய்லாந்து), அத்தியாயம் XII (உட்பிரிவுகள் 222–227).",
+      "elections_conducted": "தாய்லாந்தின் தேசியப் பேரவை (Bicameral, Parallel Mixed (FPTP + List PR)) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "2017 அரசியலமைப்பு (தாய்லாந்து), அத்தியாயம் XII (உட்பிரிவுகள் 222–227) · பாங்கொக்",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் தாய்லாந்து அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · அரசியலமைப்பு அடிப்படை",
+          "detail": "தாய்லாந்து — சுயாதீன ஆணையம் (பாங்கொக்)"
+        },
+        {
+          "year": "Charter",
+          "title": "முதன்மை சட்ட ஆவணம்",
+          "detail": "2017 அரசியலமைப்பு (தாய்லாந்து), அத்தியாயம் XII (உட்பிரிவுகள் 222–227)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "18",
+          "body": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "நடத்தும் தேர்தல்கள்",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "தாய்லாந்தின் தேசியப் பேரவை (Bicameral, Parallel Mixed (FPTP + List PR)) தேர்தல்களை நடத்துகிறது."
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Bicameral",
+          "body": "77 (76 Provinces & Bangkok Special Administrative Area)"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "தாய்லாந்து — சுயாதீன ஆணையம்",
+          "body": "பாங்கொக் (2024-07-26)"
+        }
+      ]
+    },
+    "TJ": {
+      "name": "தஜிகிஸ்தான்",
+      "capital": "துசான்பே",
+      "emb_name": "தஜிகிஸ்தான் — அரசு / அமைச்சகம்",
+      "emb_native": "Комиссияи марказии интихобот ва раъйпурсӣ",
+      "chamber_name": "Majlisi namoyandogon (House of Representatives)",
+      "legal_citation": "அரசியலமைப்பு (தஜிகிஸ்தான்)",
+      "legal_summary": "தஜிகிஸ்தான் — அரசு / அமைச்சகம், துசான்பே தலைமையகமாகக் கொண்ட அரசு / அமைச்சகம். சட்ட அடிப்படை: அரசியலமைப்பு (தஜிகிஸ்தான்).",
+      "elections_conducted": "Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "அரசியலமைப்பு (தஜிகிஸ்தான்) · துசான்பே",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் தஜிகிஸ்தான் அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "63 · Central Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · அரசியலமைப்பு அடிப்படை",
+          "detail": "தஜிகிஸ்தான் — அரசு / அமைச்சகம் (துசான்பே)"
+        },
+        {
+          "year": "Charter",
+          "title": "முதன்மை சட்ட ஆவணம்",
+          "detail": "அரசியலமைப்பு (தஜிகிஸ்தான்)"
+        },
+        {
+          "year": "2025",
+          "title": "நடத்தும் தேர்தல்கள்",
+          "detail": "2025-03-02"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2021-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "18",
+          "body": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "நடத்தும் தேர்தல்கள்",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) தேர்தல்களை நடத்துகிறது."
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Bicameral",
+          "body": "5 (2 Regions, GBAO Autonomous Region, Districts of Republican Subordination & Dushanbe)"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "தஜிகிஸ்தான் — அரசு / அமைச்சகம்",
+          "body": "துசான்பே (2021-12-01)"
+        }
+      ]
+    },
+    "TL": {
+      "name": "கிழக்குத் திமோர்",
+      "capital": "டிலி",
+      "emb_name": "கிழக்குத் திமோர் — சுயாதீன ஆணையம்",
+      "emb_native": "Comissão Nacional de Eleições",
+      "chamber_name": "National Parliament",
+      "legal_citation": "அரசியலமைப்பு (கிழக்குத் திமோர்), உட்பிரிவு 65",
+      "legal_summary": "கிழக்குத் திமோர் — சுயாதீன ஆணையம், டிலி தலைமையகமாகக் கொண்ட சுயாதீன ஆணையம். சட்ட அடிப்படை: அரசியலமைப்பு (கிழக்குத் திமோர்), உட்பிரிவு 65.",
+      "elections_conducted": "National Parliament (Unicameral, List Proportional Representation) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி 17 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "அரசியலமைப்பு (கிழக்குத் திமோர்), உட்பிரிவு 65 · டிலி",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் கிழக்குத் திமோர் அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "65 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · அரசியலமைப்பு அடிப்படை",
+          "detail": "கிழக்குத் திமோர் — சுயாதீன ஆணையம் (டிலி)"
+        },
+        {
+          "year": "Charter",
+          "title": "முதன்மை சட்ட ஆவணம்",
+          "detail": "அரசியலமைப்பு (கிழக்குத் திமோர்), உட்பிரிவு 65"
+        },
+        {
+          "year": "2023",
+          "title": "நடத்தும் தேர்தல்கள்",
+          "detail": "2023-05-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2007-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "17",
+          "body": "தேசிய தேர்தல் சட்டப்படி 17 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "நடத்தும் தேர்தல்கள்",
+          "title": "List Proportional Representation",
+          "body": "National Parliament (Unicameral, List Proportional Representation) தேர்தல்களை நடத்துகிறது."
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Unicameral",
+          "body": "14 (13 Municipalities & Oecusse Special Region)"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "கிழக்குத் திமோர் — சுயாதீன ஆணையம்",
+          "body": "டிலி (2007-06-01)"
+        }
+      ]
+    },
+    "TM": {
+      "name": "துருக்மெனித்தான்",
+      "capital": "அசுகாபாத்",
+      "emb_name": "துருக்மெனித்தான் — அரசு / அமைச்சகம்",
+      "emb_native": "Türkmenistanda saýlawlary we sala salşyklary geçirmek boýunça merkezi topar",
+      "chamber_name": "Mejlis (Assembly)",
+      "legal_citation": "அரசியலமைப்பு (துருக்மெனித்தான்)",
+      "legal_summary": "துருக்மெனித்தான் — அரசு / அமைச்சகம், அசுகாபாத் தலைமையகமாகக் கொண்ட அரசு / அமைச்சகம். சட்ட அடிப்படை: அரசியலமைப்பு (துருக்மெனித்தான்).",
+      "elections_conducted": "Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP)) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "அரசியலமைப்பு (துருக்மெனித்தான்) · அசுகாபாத்",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் துருக்மெனித்தான் அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "125 · Central Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · அரசியலமைப்பு அடிப்படை",
+          "detail": "துருக்மெனித்தான் — அரசு / அமைச்சகம் (அசுகாபாத்)"
+        },
+        {
+          "year": "Charter",
+          "title": "முதன்மை சட்ட ஆவணம்",
+          "detail": "அரசியலமைப்பு (துருக்மெனித்தான்)"
+        },
+        {
+          "year": "2023",
+          "title": "நடத்தும் தேர்தல்கள்",
+          "detail": "2023-03-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "18",
+          "body": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "நடத்தும் தேர்தல்கள்",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP)) தேர்தல்களை நடத்துகிறது."
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Unicameral",
+          "body": "6 (5 Welayats & Ashgabat Capital City)"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "துருக்மெனித்தான் — அரசு / அமைச்சகம்",
+          "body": "அசுகாபாத் (2005-01-01)"
+        }
+      ]
+    },
+    "TR": {
+      "name": "துருக்கி",
+      "capital": "அங்காரா",
+      "emb_name": "துருக்கி — சுயாதீன ஆணையம்",
+      "emb_native": "Yüksek Seçim Kurulu",
+      "chamber_name": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye)",
+      "legal_citation": "அரசியலமைப்பு (குடியரசு துருக்கி) (1982), பிரிவு 79",
+      "legal_summary": "துருக்கி — சுயாதீன ஆணையம், அங்காரா தலைமையகமாகக் கொண்ட சுயாதீன ஆணையம். சட்ட அடிப்படை: அரசியலமைப்பு (குடியரசு துருக்கி) (1982), பிரிவு 79.",
+      "elections_conducted": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral, List Proportional Representation) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "அரசியலமைப்பு (குடியரசு துருக்கி) (1982), பிரிவு 79 · அங்காரா",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் துருக்கி அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "600 · West Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · அரசியலமைப்பு அடிப்படை",
+          "detail": "துருக்கி — சுயாதீன ஆணையம் (அங்காரா)"
+        },
+        {
+          "year": "Charter",
+          "title": "முதன்மை சட்ட ஆவணம்",
+          "detail": "அரசியலமைப்பு (குடியரசு துருக்கி) (1982), பிரிவு 79"
+        },
+        {
+          "year": "2023",
+          "title": "நடத்தும் தேர்தல்கள்",
+          "detail": "2023-05-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2018-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "18",
+          "body": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "நடத்தும் தேர்தல்கள்",
+          "title": "List Proportional Representation",
+          "body": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral, List Proportional Representation) தேர்தல்களை நடத்துகிறது."
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Unicameral",
+          "body": "81 Provinces"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "துருக்கி — சுயாதீன ஆணையம்",
+          "body": "அங்காரா (2018-06-01)"
+        }
+      ]
+    },
+    "UZ": {
+      "name": "உசுபெக்கித்தான்",
+      "capital": "தாஷ்கந்து",
+      "emb_name": "உசுபெக்கித்தான் — சுயாதீன ஆணையம்",
+      "emb_native": "Oʻzbekiston Respublikasi Markaziy saylov komissiyasi",
+      "chamber_name": "Qonunchilik palatasi (Legislative Chamber)",
+      "legal_citation": "அரசியலமைப்பு (உசுபெக்கித்தான்) (2023 திருத்தப்பட்டது)",
+      "legal_summary": "உசுபெக்கித்தான் — சுயாதீன ஆணையம், தாஷ்கந்து தலைமையகமாகக் கொண்ட சுயாதீன ஆணையம். சட்ட அடிப்படை: அரசியலமைப்பு (உசுபெக்கித்தான்) (2023 திருத்தப்பட்டது).",
+      "elections_conducted": "Qonunchilik palatasi (Legislative Chamber) (Bicameral, Parallel / Mixed Dual-Ballot) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "அரசியலமைப்பு (உசுபெக்கித்தான்) (2023 திருத்தப்பட்டது) · தாஷ்கந்து",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் உசுபெக்கித்தான் அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "150 · Central Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · அரசியலமைப்பு அடிப்படை",
+          "detail": "உசுபெக்கித்தான் — சுயாதீன ஆணையம் (தாஷ்கந்து)"
+        },
+        {
+          "year": "Charter",
+          "title": "முதன்மை சட்ட ஆவணம்",
+          "detail": "அரசியலமைப்பு (உசுபெக்கித்தான்) (2023 திருத்தப்பட்டது)"
+        },
+        {
+          "year": "2024",
+          "title": "நடத்தும் தேர்தல்கள்",
+          "detail": "2024-10-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2024-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "18",
+          "body": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "நடத்தும் தேர்தல்கள்",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Qonunchilik palatasi (Legislative Chamber) (Bicameral, Parallel / Mixed Dual-Ballot) தேர்தல்களை நடத்துகிறது."
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Bicameral",
+          "body": "14 (12 Regions, Karakalpakstan Autonomous Republic & Tashkent City)"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "உசுபெக்கித்தான் — சுயாதீன ஆணையம்",
+          "body": "தாஷ்கந்து (2024-11-01)"
+        }
+      ]
+    },
+    "VN": {
+      "name": "வியட்நாம்",
+      "capital": "ஹனோய்",
+      "emb_name": "வியட்நாம் — அரசு / அமைச்சகம்",
+      "emb_native": "Hội đồng Bầu cử Quốc gia",
+      "chamber_name": "Quoc-Hoi (National Assembly)",
+      "legal_citation": "2013 அரசியலமைப்பு (வியட்நாம்), பிரிவு 117",
+      "legal_summary": "வியட்நாம் — அரசு / அமைச்சகம், ஹனோய் தலைமையகமாகக் கொண்ட அரசு / அமைச்சகம். சட்ட அடிப்படை: 2013 அரசியலமைப்பு (வியட்நாம்), பிரிவு 117.",
+      "elections_conducted": "Quoc-Hoi (National Assembly) (Unicameral, Two-Round Majority) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "2013 அரசியலமைப்பு (வியட்நாம்), பிரிவு 117 · ஹனோய்",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் வியட்நாம் அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1946",
+          "title": "நடத்தும் தேர்தல்கள்",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2013",
+          "title": "நடத்தும் தேர்தல்கள்",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2025",
+          "title": "நடத்தும் தேர்தல்கள்",
+          "detail": "2026-03-15"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "18",
+          "body": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "நடத்தும் தேர்தல்கள்",
+          "title": "Two-Round Majority",
+          "body": "Quoc-Hoi (National Assembly) (Unicameral, Two-Round Majority) தேர்தல்களை நடத்துகிறது."
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Unicameral",
+          "body": "34 (28 Provinces & 6 Centrally Governed Cities)"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "வியட்நாம் — அரசு / அமைச்சகம்",
+          "body": "ஹனோய் (2021-03-01)"
+        }
+      ]
+    },
+    "YE": {
+      "name": "யெமன்",
+      "capital": "சன்ஆ",
+      "emb_name": "யெமன் — சுயாதீன ஆணையம்",
+      "emb_native": "اللجنة العليا للانتخابات والاستفتاء",
+      "chamber_name": "Majlis Annowab (House of Representatives)",
+      "legal_citation": "அரசியலமைப்பு (யெமன்) (1991, திருத்தப்பட்டது 2001)",
+      "legal_summary": "யெமன் — சுயாதீன ஆணையம், சன்ஆ தலைமையகமாகக் கொண்ட சுயாதீன ஆணையம். சட்ட அடிப்படை: அரசியலமைப்பு (யெமன்) (1991, திருத்தப்பட்டது 2001).",
+      "elections_conducted": "Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) தேர்தல்களை நடத்துகிறது.",
+      "voter_registry_model": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்.",
+      "leadership_and_tenure": "அரசியலமைப்பு (யெமன்) (1991, திருத்தப்பட்டது 2001) · சன்ஆ",
+      "dispute_adjudication": "தேர்தல் மனுக்கள் யெமன் அரசியலமைப்பு நீதிமன்றங்களில் தீர்க்கப்படுகின்றன.",
+      "chamber_sub": "301 · West Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · அரசியலமைப்பு அடிப்படை",
+          "detail": "யெமன் — சுயாதீன ஆணையம் (சன்ஆ)"
+        },
+        {
+          "year": "Charter",
+          "title": "முதன்மை சட்ட ஆவணம்",
+          "detail": "அரசியலமைப்பு (யெமன்) (1991, திருத்தப்பட்டது 2001)"
+        },
+        {
+          "year": "2003",
+          "title": "நடத்தும் தேர்தல்கள்",
+          "detail": "2003-04-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · வரலாற்று மைல்கற்கள்",
+          "detail": "IPU Parline / Wikidata (2019-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "வாக்காளர் பட்டியல் முறை",
+          "title": "18",
+          "body": "தேசிய தேர்தல் சட்டப்படி 18 வயதுடைய குடிமக்களின் அதிகாரப்பூர்வ வாக்காளர் பட்டியல்."
+        },
+        {
+          "kicker": "நடத்தும் தேர்தல்கள்",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) தேர்தல்களை நடத்துகிறது."
+        },
+        {
+          "kicker": "நிர்வாகப் பிரிவுகள்",
+          "title": "Bicameral",
+          "body": "22 (21 Governorates & Amanat Al Asimah / Sana'a Municipality)"
+        },
+        {
+          "kicker": "அதிகாரப்பூர்வ தேசிய ஆணையம்",
+          "title": "யெமன் — சுயாதீன ஆணையம்",
+          "body": "சன்ஆ (2019-03-01)"
+        }
+      ]
+    }
+  }
+}

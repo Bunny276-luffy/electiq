@@ -108,6 +108,7 @@ export function formatCompulsory(val: CountryRecord['legislature']['compulsory_v
 }
 
 export function formatPrimarySeats(country: CountryRecord): string {
+  if (country.iso2 === 'CN') return '2,977 elected/active seats (3,000 statutory cap)'
   const { elected_seats, ipu_raw_seats, structure } = country.legislature
   if (structure === 'not_applicable') return 'Dissolved / Inactive'
   if (elected_seats === null && ipu_raw_seats === null) return 'Not available'

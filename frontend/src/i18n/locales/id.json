@@ -1,0 +1,2860 @@
+{
+  "locale": "id",
+  "ui": {
+    "nav_atlas": "Atlas",
+    "nav_knowledge": "Belajar & Kuis",
+    "nav_search": "Cari",
+    "nav_countries": "Negara",
+    "hero_kicker": "ELECTIQ // SOVEREIGN 48",
+    "hero_sub": "48 negara Asia. Satu atlas kewargaan spasial.",
+    "hero_enter": "Masuk Pameran",
+    "hero_vector": "Peta Vektor 2D",
+    "globe_label": "Globe 3D Berputar",
+    "globe_pause": "Jeda",
+    "globe_rotate": "Putar",
+    "legend_all": "Semua",
+    "scroll_explore": "Gulir untuk Jelajah",
+    "replay_intro": "Putar Ulang",
+    "view_civic": "Lihat Gedung Parlemen →",
+    "native_toggle_label": "Aksara Resmi Asli",
+    "locale_toggle_label": "Bahasa",
+    "act02_eyebrow": "BAB 02 · BERKAS HUKUM & PENYELENGGARA",
+    "act03_eyebrow": "BAB 03 · WILAYAH & SKALA PARLEMEN",
+    "act04_eyebrow": "BAB 04 · HAK PILIH WARGA",
+    "act04_title": "Dari Daftar Pemilih ke Kursi Sah",
+    "act04_title_consult": "Dari Daftar Pemilih ke Kursi Sah",
+    "tab_charter": "01 · Dasar Konstitusi",
+    "tab_powers": "02 · Wewenang & Daftar Pemilih",
+    "tab_timeline": "03 · Tonggak Sejarah",
+    "field_legal_citation": "Instrumen Hukum Utama",
+    "field_elections_conducted": "Pemilu yang Diselenggarakan",
+    "field_voter_registry": "Model Daftar Pemilih",
+    "field_leadership": "Kepemimpinan & Pengangkatan",
+    "field_dispute": "Penyelesaian Sengketa",
+    "field_admin_territory": "Pembagian Wilayah",
+    "field_simple_majority": "Mayoritas Sederhana (50%+1)",
+    "field_two_thirds": "Ambang Dua Pertiga",
+    "field_full_chamber": "Total Kursi",
+    "source_reference": "Referensi Sumber",
+    "official_portal_btn": "Buka Portal Resmi",
+    "world_heritage": "Warisan Budaya",
+    "official_authority": "Otoritas Nasional Resmi",
+    "archival_plates_title": "Arsip Bangunan Sipil & Warisan",
+    "archival_plates_sub": "Arsip Bangunan Sipil & Warisan",
+    "close_lightbox": "Tutup",
+    "role_civic_seat": "Otoritas Nasional Resmi",
+    "role_judicial_or_chamber": "Majelis Rendah",
+    "role_cultural_monument": "Warisan Budaya",
+    "lower_chamber": "Majelis Rendah",
+    "upper_chamber": "Majelis Tinggi",
+    "est": "DIDIRIKAN",
+    "age_label": "Age",
+    "open_btn": "Open",
+    "enter_btn": "Enter",
+    "non_electoral_badge": "Kerangka Konsultatif / Kota",
+    "non_electoral_note": "Kerangka Konsultatif / Kota",
+    "models": {
+      "Independent Commission": "Komisi Independen",
+      "Governmental / Ministry": "Pemerintah / Kementerian",
+      "Mixed Supervisory": "Pengawasan Campuran",
+      "Consultative / Municipal Framework": "Kerangka Konsultatif / Kota"
+    },
+    "models_short": {
+      "Independent Commission": "Komisi Independen",
+      "Governmental / Ministry": "Pemerintah",
+      "Mixed Supervisory": "Pengawasan Campuran",
+      "Consultative / Municipal Framework": "Kerangka Konsultatif"
+    },
+    "across_5_subregions": "DI SELURUH 5 SUB-KAWASAN",
+    "continue_atlas": "Lanjutkan Atlas",
+    "all_48_states": "Semua 48 Negara Berdaulat",
+    "footer_tagline": "Atlas Hidup",
+    "footer_about": "Museum digital dan atlas konstitusi yang mencakup seluruh 48 negara berdaulat Asia.",
+    "footer_verify": "Selalu verifikasi prosedur pemungutan suara pada otoritas pemilu resmi.",
+    "footer_nav_atlas": "Atlas Entrance (48 Nations)",
+    "footer_nav_knowledge": "Belajar & Kuis (48)",
+    "gallery_eyebrow": "Plate III · Civic Architecture & Heritage",
+    "gallery_title": "Semua 48 Parlemen & Monumen",
+    "gallery_sub": "Swipe or scrub across every sovereign Asian state's verified parliament or heritage landmark.",
+    "gallery_cluster_cta": "Explore 48-Flag Cluster",
+    "map_eyebrow": "Explore the Map",
+    "map_title": "Peta 2D Interaktif 48 Negara Asia",
+    "map_sub": "Hover or tap any country (or small-state pin below) to see who runs elections and open its visual story.",
+    "map_small_states": "Small States:",
+    "dir_eyebrow": "Complete Collection",
+    "dir_title": "Semua 48 Negara Berdaulat Asia",
+    "dir_all_models": "All Models",
+    "dir_search_ph": "Search country, EMB, capital...",
+    "dir_empty": "No sovereign Asian state matches your current filters.",
+    "dir_reset": "Reset filters",
+    "heritage_prefix": "Warisan",
+    "ribbon_aria": "Dual continuous strips of all 48 Asian flags and cultural heritage monuments",
+    "search_ph": "Cari 48 negara atau komisi…",
+    "search_empty": "No country matches",
+    "search_quiz_cta": "48-Flag Cluster & Quiz",
+    "knowledge_kicker": "Belajar & Kuis · 48",
+    "knowledge_title": "Belajar & Kuis",
+    "knowledge_sub": "Museum digital dan atlas konstitusi yang mencakup seluruh 48 negara berdaulat Asia.",
+    "tab_cluster": "48 Countries",
+    "tab_quiz": "Quick Quiz",
+    "tab_handbook": "Ask & Search",
+    "sr_South Asia": "Asia Selatan",
+    "sr_East Asia": "Asia Timur",
+    "sr_Southeast Asia": "Asia Tenggara",
+    "sr_Central Asia": "Asia Tengah",
+    "sr_West Asia": "Asia Barat",
+    "verified_label": "Terverifikasi Des 2026",
+    "sources_heading": "Sumber Utama & Catatan"
+  },
+  "countries": {
+    "AE": {
+      "name": "Uni Emirat Arab",
+      "capital": "Abu Dhabi",
+      "emb_name": "Uni Emirat Arab — Kerangka Konsultatif / Kota",
+      "emb_native": "اللجنة الوطنية للانتخابات",
+      "chamber_name": "Majlis Watani Itihadi (Federal National Council)",
+      "legal_citation": "Konstitusi (Uni Emirat Arab), Pasal-pasal 68–92",
+      "legal_summary": "Uni Emirat Arab — Kerangka Konsultatif / Kota adalah Kerangka Konsultatif / Kota yang berkantor pusat di Abu Dhabi. Dasar hukum: Konstitusi (Uni Emirat Arab), Pasal-pasal 68–92.",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Majlis Watani Itihadi (Federal National Council) (Unicameral, Single Non-Transferable Vote (SNTV)).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia 25 menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "Konstitusi (Uni Emirat Arab), Pasal-pasal 68–92 · Abu Dhabi",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Uni Emirat Arab.",
+      "chamber_sub": "Kerangka Konsultatif / Kota",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Dasar Konstitusi",
+          "detail": "Uni Emirat Arab — Kerangka Konsultatif / Kota (Abu Dhabi)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumen Hukum Utama",
+          "detail": "Konstitusi (Uni Emirat Arab), Pasal-pasal 68–92"
+        },
+        {
+          "year": "2023",
+          "title": "Pemilu yang Diselenggarakan",
+          "detail": "2023-10-07"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2019-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "Kerangka Konsultatif / Kota",
+          "body": "Daftar pemilih resmi bagi warga negara berusia 25 menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Kepemimpinan & Pengangkatan",
+          "title": "Konstitusi (Uni Emirat Arab), Pasal-pasal 68–92",
+          "body": "Abu Dhabi"
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Unicameral",
+          "body": "7 Emirates"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Uni Emirat Arab — Kerangka Konsultatif / Kota",
+          "body": "Abu Dhabi (2019-11-01)"
+        }
+      ]
+    },
+    "AF": {
+      "name": "Afganistan",
+      "capital": "Kabul",
+      "emb_name": "Afganistan — Kerangka Konsultatif / Kota",
+      "emb_native": "د افغانستان د ټاکنو خپلواک کمیسیون",
+      "chamber_name": "Wolesi Jirga (House of the People)",
+      "legal_citation": "2004 Konstitusi (ditangguhkan (2021))",
+      "legal_summary": "Afganistan — Kerangka Konsultatif / Kota adalah Kerangka Konsultatif / Kota yang berkantor pusat di Kabul. Dasar hukum: 2004 Konstitusi (ditangguhkan (2021)).",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Wolesi Jirga (House of the People) (Bicameral, Not applicable).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia N/A menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "2004 Konstitusi (ditangguhkan (2021)) · Kabul",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Afganistan.",
+      "chamber_sub": "Kerangka Konsultatif / Kota",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · Dasar Konstitusi",
+          "detail": "Afganistan — Kerangka Konsultatif / Kota (Kabul)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumen Hukum Utama",
+          "detail": "2004 Konstitusi (ditangguhkan (2021))"
+        },
+        {
+          "year": "2018",
+          "title": "Pemilu yang Diselenggarakan",
+          "detail": "2018-10-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "Kerangka Konsultatif / Kota",
+          "body": "Daftar pemilih resmi bagi warga negara berusia N/A menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Kepemimpinan & Pengangkatan",
+          "title": "2004 Konstitusi (ditangguhkan (2021))",
+          "body": "Kabul"
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Bicameral",
+          "body": "34 Provinces"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Afganistan — Kerangka Konsultatif / Kota",
+          "body": "Kabul (2018-10-01)"
+        }
+      ]
+    },
+    "AM": {
+      "name": "Armenia",
+      "capital": "Yerevan",
+      "emb_name": "Armenia — Komisi Independen",
+      "emb_native": "Հայաստանի Հանրապետության կենտրոնական ընտրական հանձնաժողով",
+      "chamber_name": "Majelis Nasional",
+      "legal_citation": "Konstitusi (Armenia) (2015), Pasal 194",
+      "legal_summary": "Armenia — Komisi Independen adalah Komisi Independen yang berkantor pusat di Yerevan. Dasar hukum: Konstitusi (Armenia) (2015), Pasal 194.",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Majelis Nasional (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "Konstitusi (Armenia) (2015), Pasal 194 · Yerevan",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Armenia.",
+      "chamber_sub": "105 · West Asia",
+      "timeline": [
+        {
+          "year": "1995",
+          "title": "01 · Dasar Konstitusi",
+          "detail": "Armenia — Komisi Independen (Yerevan)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumen Hukum Utama",
+          "detail": "Konstitusi (Armenia) (2015), Pasal 194"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "18",
+          "body": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Pemilu yang Diselenggarakan",
+          "title": "List Proportional Representation",
+          "body": "Menyelenggarakan pemilu untuk Majelis Nasional (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Unicameral",
+          "body": "11 (10 Marzer & Yerevan Capital)"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Armenia — Komisi Independen",
+          "body": "Yerevan (2026-06-07)"
+        }
+      ]
+    },
+    "AZ": {
+      "name": "Azerbaijan",
+      "capital": "Baku",
+      "emb_name": "Azerbaijan — Komisi Independen",
+      "emb_native": "Azərbaycan Respublikasının Mərkəzi Seçki Komissiyası",
+      "chamber_name": "Majelis Nasional Azerbaijan",
+      "legal_citation": "Konstitusi (Azerbaijan)",
+      "legal_summary": "Azerbaijan — Komisi Independen adalah Komisi Independen yang berkantor pusat di Baku. Dasar hukum: Konstitusi (Azerbaijan).",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Majelis Nasional Azerbaijan (Unicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "Konstitusi (Azerbaijan) · Baku",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Azerbaijan.",
+      "chamber_sub": "125 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · Dasar Konstitusi",
+          "detail": "Azerbaijan — Komisi Independen (Baku)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumen Hukum Utama",
+          "detail": "Konstitusi (Azerbaijan)"
+        },
+        {
+          "year": "2024",
+          "title": "Pemilu yang Diselenggarakan",
+          "detail": "2024-09-01"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "18",
+          "body": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Pemilu yang Diselenggarakan",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Menyelenggarakan pemilu untuk Majelis Nasional Azerbaijan (Unicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Unicameral",
+          "body": "66 Districts, 12 Cities & 1 Autonomous Republic (Nakhchivan)"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Azerbaijan — Komisi Independen",
+          "body": "Baku (2005-01-01)"
+        }
+      ]
+    },
+    "BD": {
+      "name": "Bangladesh",
+      "capital": "Dhaka",
+      "emb_name": "Bangladesh — Komisi Independen",
+      "emb_native": "বাংলাদেশ নির্বাচন কমিশন",
+      "chamber_name": "Jatiyo Sangshad",
+      "legal_citation": "Konstitusi (Bangladesh), Pasal-pasal 118–126",
+      "legal_summary": "Bangladesh — Komisi Independen adalah Komisi Independen yang berkantor pusat di Dhaka. Dasar hukum: Konstitusi (Bangladesh), Pasal-pasal 118–126.",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Jatiyo Sangshad (Unicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "Konstitusi (Bangladesh), Pasal-pasal 118–126 · Dhaka",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Bangladesh.",
+      "chamber_sub": "350 · South Asia",
+      "timeline": [
+        {
+          "year": "1972",
+          "title": "01 · Dasar Konstitusi",
+          "detail": "Bangladesh — Komisi Independen (Dhaka)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumen Hukum Utama",
+          "detail": "Konstitusi (Bangladesh), Pasal-pasal 118–126"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "18",
+          "body": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Pemilu yang Diselenggarakan",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Menyelenggarakan pemilu untuk Jatiyo Sangshad (Unicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Unicameral",
+          "body": "8 Divisions (64 Districts)"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Bangladesh — Komisi Independen",
+          "body": "Dhaka (2026-02-12)"
+        }
+      ]
+    },
+    "BH": {
+      "name": "Bahrain",
+      "capital": "Al-Manamah",
+      "emb_name": "Bahrain — Pemerintah / Kementerian",
+      "emb_native": "اللجنة العليا للإشراف على سلامة الانتخاب",
+      "chamber_name": "Majlis Al-Nuwab (Council of Representatives)",
+      "legal_citation": "2002 Konstitusi (Bahrain)",
+      "legal_summary": "Bahrain — Pemerintah / Kementerian adalah Pemerintah / Kementerian yang berkantor pusat di Al-Manamah. Dasar hukum: 2002 Konstitusi (Bahrain).",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia 20 menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "2002 Konstitusi (Bahrain) · Al-Manamah",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Bahrain.",
+      "chamber_sub": "40 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · Dasar Konstitusi",
+          "detail": "Bahrain — Pemerintah / Kementerian (Al-Manamah)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumen Hukum Utama",
+          "detail": "2002 Konstitusi (Bahrain)"
+        },
+        {
+          "year": "2022",
+          "title": "Pemilu yang Diselenggarakan",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2022-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "20",
+          "body": "Daftar pemilih resmi bagi warga negara berusia 20 menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Pemilu yang Diselenggarakan",
+          "title": "Two-Round Majority",
+          "body": "Menyelenggarakan pemilu untuk Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority)."
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Bicameral",
+          "body": "4 Governorates"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Bahrain — Pemerintah / Kementerian",
+          "body": "Al-Manamah (2022-11-01)"
+        }
+      ]
+    },
+    "BN": {
+      "name": "Brunei",
+      "capital": "Bandar Seri Begawan",
+      "emb_name": "Brunei — Kerangka Konsultatif / Kota",
+      "emb_native": "Majlis Mesyuarat Negeri",
+      "chamber_name": "Majelis Negara Brunei",
+      "legal_citation": "1959 Konstitusi (ditangguhkan (1962))",
+      "legal_summary": "Brunei — Kerangka Konsultatif / Kota adalah Kerangka Konsultatif / Kota yang berkantor pusat di Bandar Seri Begawan. Dasar hukum: 1959 Konstitusi (ditangguhkan (1962)).",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Majelis Negara Brunei (Unicameral, Consultative (Appointed Council)).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia N/A menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "1959 Konstitusi (ditangguhkan (1962)) · Bandar Seri Begawan",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Brunei.",
+      "chamber_sub": "Kerangka Konsultatif / Kota",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Instrumen Hukum Utama",
+          "detail": "1959 Konstitusi (ditangguhkan (1962))"
+        },
+        {
+          "year": "2023",
+          "title": "Pemilu yang Diselenggarakan",
+          "detail": "2023-01-20"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2023-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "Kerangka Konsultatif / Kota",
+          "body": "Daftar pemilih resmi bagi warga negara berusia N/A menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Kepemimpinan & Pengangkatan",
+          "title": "1959 Konstitusi (ditangguhkan (1962))",
+          "body": "Bandar Seri Begawan"
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Unicameral",
+          "body": "4 Districts (Daerah)"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Brunei — Kerangka Konsultatif / Kota",
+          "body": "Bandar Seri Begawan (2023-05-01)"
+        }
+      ]
+    },
+    "BT": {
+      "name": "Bhutan",
+      "capital": "Thimphu",
+      "emb_name": "Bhutan — Komisi Independen",
+      "emb_native": "རྒྱལ་ཡོངས་འོས་བསྡུའི་ལྷན་ཚོགས།",
+      "chamber_name": "Tshogdu (National Assembly)",
+      "legal_citation": "Konstitusi (Kerajaan Bhutan), Pasal 24",
+      "legal_summary": "Bhutan — Komisi Independen adalah Komisi Independen yang berkantor pusat di Thimphu. Dasar hukum: Konstitusi (Kerajaan Bhutan), Pasal 24.",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "Konstitusi (Kerajaan Bhutan), Pasal 24 · Thimphu",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Bhutan.",
+      "chamber_sub": "47 · South Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Dasar Konstitusi",
+          "detail": "Bhutan — Komisi Independen (Thimphu)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumen Hukum Utama",
+          "detail": "Konstitusi (Kerajaan Bhutan), Pasal 24"
+        },
+        {
+          "year": "2024",
+          "title": "Pemilu yang Diselenggarakan",
+          "detail": "2024-01-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "18",
+          "body": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Pemilu yang Diselenggarakan",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Menyelenggarakan pemilu untuk Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Bicameral",
+          "body": "20 Dzongkhags (Districts)"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Bhutan — Komisi Independen",
+          "body": "Thimphu (2018-10-01)"
+        }
+      ]
+    },
+    "CN": {
+      "name": "Tiongkok",
+      "capital": "Beijing",
+      "emb_name": "Tiongkok — Pemerintah / Kementerian",
+      "emb_native": "全国人民代表大会常务委员会",
+      "chamber_name": "Kongres Rakyat Nasional",
+      "legal_citation": "Konstitusi (Republik Rakyat Tiongkok) (1982)",
+      "legal_summary": "Tiongkok — Pemerintah / Kementerian adalah Pemerintah / Kementerian yang berkantor pusat di Beijing. Dasar hukum: Konstitusi (Republik Rakyat Tiongkok) (1982).",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Kongres Rakyat Nasional (Unicameral, Indirect Tiered Congress).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "Konstitusi (Republik Rakyat Tiongkok) (1982) · Beijing",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Tiongkok.",
+      "chamber_sub": "2,977 · East Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · Dasar Konstitusi",
+          "detail": "Tiongkok — Pemerintah / Kementerian (Beijing)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumen Hukum Utama",
+          "detail": "Konstitusi (Republik Rakyat Tiongkok) (1982)"
+        },
+        {
+          "year": "2023",
+          "title": "Pemilu yang Diselenggarakan",
+          "detail": "2023-03-05"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "18",
+          "body": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Pemilu yang Diselenggarakan",
+          "title": "Indirect Tiered Congress",
+          "body": "Menyelenggarakan pemilu untuk Kongres Rakyat Nasional (Unicameral, Indirect Tiered Congress)."
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Unicameral",
+          "body": "34 (23 Provinces, 5 Autonomous Regions, 4 Municipalities & 2 SARs)"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Tiongkok — Pemerintah / Kementerian",
+          "body": "Beijing (2020-01-01)"
+        }
+      ]
+    },
+    "CY": {
+      "name": "Siprus",
+      "capital": "Nikosia",
+      "emb_name": "Siprus — Pemerintah / Kementerian",
+      "emb_native": "Κεντρική Υπηρεσία Εκλογών",
+      "chamber_name": "Vouli Antiprosopon (House of Representatives)",
+      "legal_citation": "Konstitusi (Republik Siprus) (1960), Pasal 62",
+      "legal_summary": "Siprus — Pemerintah / Kementerian adalah Pemerintah / Kementerian yang berkantor pusat di Nikosia. Dasar hukum: Konstitusi (Republik Siprus) (1960), Pasal 62.",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "Konstitusi (Republik Siprus) (1960), Pasal 62 · Nikosia",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Siprus.",
+      "chamber_sub": "56 · West Asia",
+      "timeline": [
+        {
+          "year": "1960",
+          "title": "01 · Dasar Konstitusi",
+          "detail": "Siprus — Pemerintah / Kementerian (Nikosia)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumen Hukum Utama",
+          "detail": "Konstitusi (Republik Siprus) (1960), Pasal 62"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "18",
+          "body": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Pemilu yang Diselenggarakan",
+          "title": "List Proportional Representation",
+          "body": "Menyelenggarakan pemilu untuk Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Siprus — Pemerintah / Kementerian",
+          "body": "Nikosia (2021-06-01)"
+        }
+      ]
+    },
+    "GE": {
+      "name": "Georgia",
+      "capital": "Tbilisi",
+      "emb_name": "Georgia — Komisi Independen",
+      "emb_native": "საქართველოს ცენტრალური საარჩევნო კომისია",
+      "chamber_name": "Parlemen Georgia",
+      "legal_citation": "Konstitusi (Georgia)",
+      "legal_summary": "Georgia — Komisi Independen adalah Komisi Independen yang berkantor pusat di Tbilisi. Dasar hukum: Konstitusi (Georgia).",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Parlemen Georgia (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "Konstitusi (Georgia) · Tbilisi",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Georgia.",
+      "chamber_sub": "150 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · Dasar Konstitusi",
+          "detail": "Georgia — Komisi Independen (Tbilisi)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumen Hukum Utama",
+          "detail": "Konstitusi (Georgia)"
+        },
+        {
+          "year": "2024",
+          "title": "Pemilu yang Diselenggarakan",
+          "detail": "2024-10-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "18",
+          "body": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Pemilu yang Diselenggarakan",
+          "title": "List Proportional Representation",
+          "body": "Menyelenggarakan pemilu untuk Parlemen Georgia (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Unicameral",
+          "body": "12 (9 Regions, 2 Autonomous Republics & Tbilisi Capital)"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Georgia — Komisi Independen",
+          "body": "Tbilisi (2005-01-01)"
+        }
+      ]
+    },
+    "ID": {
+      "name": "Indonesia",
+      "capital": "Jakarta",
+      "emb_name": "Indonesia — Komisi Independen",
+      "emb_native": "Komisi Pemilihan Umum Republik Indonesia",
+      "chamber_name": "Majelis Permusyawaratan Rakyat",
+      "legal_citation": "1945 Konstitusi (Pasal 22E)",
+      "legal_summary": "Indonesia — Komisi Independen adalah Komisi Independen yang berkantor pusat di Jakarta. Dasar hukum: 1945 Konstitusi (Pasal 22E).",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Majelis Permusyawaratan Rakyat (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia 17 menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "1945 Konstitusi (Pasal 22E) · Jakarta",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Indonesia.",
+      "chamber_sub": "580 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · Dasar Konstitusi",
+          "detail": "Indonesia — Komisi Independen (Jakarta)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumen Hukum Utama",
+          "detail": "1945 Konstitusi (Pasal 22E)"
+        },
+        {
+          "year": "2024",
+          "title": "Pemilu yang Diselenggarakan",
+          "detail": "2024-02-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "17",
+          "body": "Daftar pemilih resmi bagi warga negara berusia 17 menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Pemilu yang Diselenggarakan",
+          "title": "List Proportional Representation",
+          "body": "Menyelenggarakan pemilu untuk Majelis Permusyawaratan Rakyat (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Unicameral",
+          "body": "38 Provinces (including Special Regions)"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Indonesia — Komisi Independen",
+          "body": "Jakarta (2024-02-01)"
+        }
+      ]
+    },
+    "IL": {
+      "name": "Israel",
+      "capital": "Yerusalem",
+      "emb_name": "Israel — Pengawasan Campuran",
+      "emb_native": "ועדת הבחירות המרכזית",
+      "chamber_name": "Knesset",
+      "legal_citation": "Hukum Dasar: Knesset (1958)",
+      "legal_summary": "Israel — Pengawasan Campuran adalah Pengawasan Campuran yang berkantor pusat di Yerusalem. Dasar hukum: Hukum Dasar: Knesset (1958).",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Knesset (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "Hukum Dasar: Knesset (1958) · Yerusalem",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Israel.",
+      "chamber_sub": "120 · West Asia",
+      "timeline": [
+        {
+          "year": "1949",
+          "title": "01 · Dasar Konstitusi",
+          "detail": "Israel — Pengawasan Campuran (Yerusalem)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumen Hukum Utama",
+          "detail": "Hukum Dasar: Knesset (1958)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "18",
+          "body": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Pemilu yang Diselenggarakan",
+          "title": "List Proportional Representation",
+          "body": "Menyelenggarakan pemilu untuk Knesset (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Israel — Pengawasan Campuran",
+          "body": "Yerusalem (2005-01-01)"
+        }
+      ]
+    },
+    "IN": {
+      "name": "India",
+      "capital": "New Delhi",
+      "emb_name": "Komisi Pemilihan Umum India",
+      "emb_native": "भारत निर्वाचन आयोग",
+      "chamber_name": "Parlemen India",
+      "legal_citation": "Konstitusi (India), Pasal 324",
+      "legal_summary": "Komisi Pemilihan Umum India adalah Komisi Independen yang berkantor pusat di New Delhi. Dasar hukum: Konstitusi (India), Pasal 324.",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Parlemen India (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "Konstitusi (India), Pasal 324 · New Delhi",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi India.",
+      "chamber_sub": "543 · South Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · Dasar Konstitusi",
+          "detail": "Konstitusi (India), Pasal 324 · 1950"
+        },
+        {
+          "year": "1951",
+          "title": "Instrumen Hukum Utama",
+          "detail": "Komisi Pemilihan Umum India · 1951"
+        },
+        {
+          "year": "2013",
+          "title": "EVM + VVPAT",
+          "detail": "EVM + VVPAT · 2013"
+        },
+        {
+          "year": "2023",
+          "title": "Kepemimpinan & Pengangkatan",
+          "detail": "Komisi Pemilihan Umum India · 2023"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "18",
+          "body": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Pemilu yang Diselenggarakan",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Menyelenggarakan pemilu untuk Parlemen India (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Bicameral",
+          "body": "36 (28 States & 8 Union Territories)"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Komisi Pemilihan Umum India",
+          "body": "New Delhi (2022-08-01)"
+        }
+      ]
+    },
+    "IQ": {
+      "name": "Irak",
+      "capital": "Bagdad",
+      "emb_name": "Irak — Komisi Independen",
+      "emb_native": "المفوضية العليا المستقلة للانتخابات",
+      "chamber_name": "Majelis Perwakilan Irak",
+      "legal_citation": "2005 Konstitusi (Irak), Pasal 102",
+      "legal_summary": "Irak — Komisi Independen adalah Komisi Independen yang berkantor pusat di Bagdad. Dasar hukum: 2005 Konstitusi (Irak), Pasal 102.",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Majelis Perwakilan Irak (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "2005 Konstitusi (Irak), Pasal 102 · Bagdad",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Irak.",
+      "chamber_sub": "329 · West Asia",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · Dasar Konstitusi",
+          "detail": "Irak — Komisi Independen (Bagdad)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumen Hukum Utama",
+          "detail": "2005 Konstitusi (Irak), Pasal 102"
+        },
+        {
+          "year": "2025",
+          "title": "Pemilu yang Diselenggarakan",
+          "detail": "2025-11-11"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2022-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "18",
+          "body": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Pemilu yang Diselenggarakan",
+          "title": "Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)",
+          "body": "Menyelenggarakan pemilu untuk Majelis Perwakilan Irak (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7))."
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Unicameral",
+          "body": "19 Governorates (including 4 in Kurdistan Region)"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Irak — Komisi Independen",
+          "body": "Bagdad (2022-01-01)"
+        }
+      ]
+    },
+    "IR": {
+      "name": "Iran",
+      "capital": "Teheran",
+      "emb_name": "Dewan Wali Iran",
+      "emb_native": "شورای نگهبان و ستاد انتخابات کشور",
+      "chamber_name": "Majelis Permusyawaratan Islam",
+      "legal_citation": "Konstitusi (Republik Islam Iran), Pasal 99",
+      "legal_summary": "Dewan Wali Iran adalah Pengawasan Campuran yang berkantor pusat di Teheran. Dasar hukum: Konstitusi (Republik Islam Iran), Pasal 99.",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Majelis Permusyawaratan Islam (Unicameral, Two-Round Majority).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "Konstitusi (Republik Islam Iran), Pasal 99 · Teheran",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Iran.",
+      "chamber_sub": "290 · South Asia",
+      "timeline": [
+        {
+          "year": "1979",
+          "title": "01 · Dasar Konstitusi",
+          "detail": "Dewan Wali Iran (Teheran)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumen Hukum Utama",
+          "detail": "Konstitusi (Republik Islam Iran), Pasal 99"
+        },
+        {
+          "year": "2024",
+          "title": "Pemilu yang Diselenggarakan",
+          "detail": "2024-05-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2022-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "18",
+          "body": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Pemilu yang Diselenggarakan",
+          "title": "Two-Round Majority",
+          "body": "Menyelenggarakan pemilu untuk Majelis Permusyawaratan Islam (Unicameral, Two-Round Majority)."
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Unicameral",
+          "body": "31 Provinces"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Dewan Wali Iran",
+          "body": "Teheran (2022-05-01)"
+        }
+      ]
+    },
+    "JO": {
+      "name": "Yordania",
+      "capital": "Amman",
+      "emb_name": "Yordania — Komisi Independen",
+      "emb_native": "الهيئة المستقلة للانتخاب",
+      "chamber_name": "Parlemen Yordania",
+      "legal_citation": "Konstitusi (Yordania) (2011 Amandemen), Pasal 67",
+      "legal_summary": "Yordania — Komisi Independen adalah Komisi Independen yang berkantor pusat di Amman. Dasar hukum: Konstitusi (Yordania) (2011 Amandemen), Pasal 67.",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Parlemen Yordania (Bicameral, Parallel / Mixed Dual-Ballot).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "Konstitusi (Yordania) (2011 Amandemen), Pasal 67 · Amman",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Yordania.",
+      "chamber_sub": "138 · West Asia",
+      "timeline": [
+        {
+          "year": "2012",
+          "title": "01 · Dasar Konstitusi",
+          "detail": "Yordania — Komisi Independen (Amman)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumen Hukum Utama",
+          "detail": "Konstitusi (Yordania) (2011 Amandemen), Pasal 67"
+        },
+        {
+          "year": "2024",
+          "title": "Pemilu yang Diselenggarakan",
+          "detail": "2024-09-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2024-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "18",
+          "body": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Pemilu yang Diselenggarakan",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Menyelenggarakan pemilu untuk Parlemen Yordania (Bicameral, Parallel / Mixed Dual-Ballot)."
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Bicameral",
+          "body": "12 Governorates"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Yordania — Komisi Independen",
+          "body": "Amman (2024-10-01)"
+        }
+      ]
+    },
+    "JP": {
+      "name": "Jepang",
+      "capital": "Tokyo",
+      "emb_name": "Jepang — Pemerintah / Kementerian",
+      "emb_native": "中央選挙管理会",
+      "chamber_name": "Parlemen Jepang",
+      "legal_citation": "Konstitusi (Jepang) (1947), Pasal-pasal 43–47",
+      "legal_summary": "Jepang — Pemerintah / Kementerian adalah Pemerintah / Kementerian yang berkantor pusat di Tokyo. Dasar hukum: Konstitusi (Jepang) (1947), Pasal-pasal 43–47.",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Parlemen Jepang (Bicameral, Parallel / Mixed Dual-Ballot).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "Konstitusi (Jepang) (1947), Pasal-pasal 43–47 · Tokyo",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Jepang.",
+      "chamber_sub": "465 · East Asia",
+      "timeline": [
+        {
+          "year": "1952",
+          "title": "01 · Dasar Konstitusi",
+          "detail": "Jepang — Pemerintah / Kementerian (Tokyo)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumen Hukum Utama",
+          "detail": "Konstitusi (Jepang) (1947), Pasal-pasal 43–47"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "18",
+          "body": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Pemilu yang Diselenggarakan",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Menyelenggarakan pemilu untuk Parlemen Jepang (Bicameral, Parallel / Mixed Dual-Ballot)."
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Bicameral",
+          "body": "47 Prefectures"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Jepang — Pemerintah / Kementerian",
+          "body": "Tokyo (2022-07-01)"
+        }
+      ]
+    },
+    "KG": {
+      "name": "Kirgizstan",
+      "capital": "Bishkek",
+      "emb_name": "Kirgizstan — Komisi Independen",
+      "emb_native": "Кыргыз Республикасынын Борбордук шайлоо комиссиясы",
+      "chamber_name": "Dewan Agung",
+      "legal_citation": "Konstitusi (Kirgizstan) (2021), Pasal-pasal 2 & 107",
+      "legal_summary": "Kirgizstan — Komisi Independen adalah Komisi Independen yang berkantor pusat di Bishkek. Dasar hukum: Konstitusi (Kirgizstan) (2021), Pasal-pasal 2 & 107.",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Dewan Agung (Unicameral, Single Non-Transferable Vote (SNTV)).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "Konstitusi (Kirgizstan) (2021), Pasal-pasal 2 & 107 · Bishkek",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Kirgizstan.",
+      "chamber_sub": "90 · Central Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · Dasar Konstitusi",
+          "detail": "Kirgizstan — Komisi Independen (Bishkek)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumen Hukum Utama",
+          "detail": "Konstitusi (Kirgizstan) (2021), Pasal-pasal 2 & 107"
+        },
+        {
+          "year": "2025",
+          "title": "Pemilu yang Diselenggarakan",
+          "detail": "2025-11-30"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2021-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "18",
+          "body": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Pemilu yang Diselenggarakan",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Menyelenggarakan pemilu untuk Dewan Agung (Unicameral, Single Non-Transferable Vote (SNTV))."
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Unicameral",
+          "body": "9 (7 Regions & 2 Cities: Bishkek, Osh)"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Kirgizstan — Komisi Independen",
+          "body": "Bishkek (2021-11-01)"
+        }
+      ]
+    },
+    "KH": {
+      "name": "Kamboja",
+      "capital": "Phnom Penh",
+      "emb_name": "Kamboja — Komisi Independen",
+      "emb_native": "គណៈកម្មាធិការជាតិរៀបចំការបោះឆ្នោត",
+      "chamber_name": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly)",
+      "legal_citation": "Konstitusi (Kamboja) (Pasal 150 Baru)",
+      "legal_summary": "Kamboja — Komisi Independen adalah Komisi Independen yang berkantor pusat di Phnom Penh. Dasar hukum: Konstitusi (Kamboja) (Pasal 150 Baru).",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "Konstitusi (Kamboja) (Pasal 150 Baru) · Phnom Penh",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Kamboja.",
+      "chamber_sub": "125 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1997",
+          "title": "01 · Dasar Konstitusi",
+          "detail": "Kamboja — Komisi Independen (Phnom Penh)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumen Hukum Utama",
+          "detail": "Konstitusi (Kamboja) (Pasal 150 Baru)"
+        },
+        {
+          "year": "2023",
+          "title": "Pemilu yang Diselenggarakan",
+          "detail": "2023-07-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2019-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "18",
+          "body": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Pemilu yang Diselenggarakan",
+          "title": "List Proportional Representation",
+          "body": "Menyelenggarakan pemilu untuk Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Bicameral",
+          "body": "25 (24 Provinces & Phnom Penh Municipality)"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Kamboja — Komisi Independen",
+          "body": "Phnom Penh (2019-12-01)"
+        }
+      ]
+    },
+    "KP": {
+      "name": "Korea Utara",
+      "capital": "Pyongyang",
+      "emb_name": "Korea Utara — Pemerintah / Kementerian",
+      "emb_native": "조선민주주의인민공화국 중앙선거지도위원회",
+      "chamber_name": "Majelis Rakyat Tertinggi",
+      "legal_citation": "Konstitusi Sosialis (Korea Utara)",
+      "legal_summary": "Korea Utara — Pemerintah / Kementerian adalah Pemerintah / Kementerian yang berkantor pusat di Pyongyang. Dasar hukum: Konstitusi Sosialis (Korea Utara).",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Majelis Rakyat Tertinggi (Unicameral, Single-Candidate Constituency (State-Guided)).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia 17 menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "Konstitusi Sosialis (Korea Utara) · Pyongyang",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Korea Utara.",
+      "chamber_sub": "687 · East Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Instrumen Hukum Utama",
+          "detail": "Konstitusi Sosialis (Korea Utara)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "17",
+          "body": "Daftar pemilih resmi bagi warga negara berusia 17 menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Pemilu yang Diselenggarakan",
+          "title": "Single-Candidate Constituency (State-Guided)",
+          "body": "Menyelenggarakan pemilu untuk Majelis Rakyat Tertinggi (Unicameral, Single-Candidate Constituency (State-Guided))."
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Unicameral",
+          "body": "9 Provinces & 4 Special Cities"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Korea Utara — Pemerintah / Kementerian",
+          "body": "Pyongyang (2005-01-01)"
+        }
+      ]
+    },
+    "KR": {
+      "name": "Korea Selatan",
+      "capital": "Seoul",
+      "emb_name": "Korea Selatan — Komisi Independen",
+      "emb_native": "중앙선거관리위원회",
+      "chamber_name": "Majelis Nasional",
+      "legal_citation": "Konstitusi Republik Korea, Pasal-pasal 114–116",
+      "legal_summary": "Korea Selatan — Komisi Independen adalah Komisi Independen yang berkantor pusat di Seoul. Dasar hukum: Konstitusi Republik Korea, Pasal-pasal 114–116.",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Majelis Nasional (Unicameral, Semi-Mixed-Member Proportional).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "Konstitusi Republik Korea, Pasal-pasal 114–116 · Seoul",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Korea Selatan.",
+      "chamber_sub": "300 · East Asia",
+      "timeline": [
+        {
+          "year": "1963",
+          "title": "01 · Dasar Konstitusi",
+          "detail": "Korea Selatan — Komisi Independen (Seoul)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumen Hukum Utama",
+          "detail": "Konstitusi Republik Korea, Pasal-pasal 114–116"
+        },
+        {
+          "year": "2024",
+          "title": "Pemilu yang Diselenggarakan",
+          "detail": "2024-04-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "18",
+          "body": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Pemilu yang Diselenggarakan",
+          "title": "Semi-Mixed-Member Proportional",
+          "body": "Menyelenggarakan pemilu untuk Majelis Nasional (Unicameral, Semi-Mixed-Member Proportional)."
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Unicameral",
+          "body": "17 (9 Provinces, 6 Metropolitan Cities, 1 Special City & 1 Self-Governing City)"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Korea Selatan — Komisi Independen",
+          "body": "Seoul (2005-01-01)"
+        }
+      ]
+    },
+    "KW": {
+      "name": "Kuwait",
+      "capital": "Kota Kuwait",
+      "emb_name": "Kuwait — Pemerintah / Kementerian",
+      "emb_native": "إدارة شؤون الانتخابات",
+      "chamber_name": "Majelis Nasional",
+      "legal_citation": "1962 Konstitusi (Kuwait) (ditangguhkan (2024))",
+      "legal_summary": "Kuwait — Pemerintah / Kementerian adalah Pemerintah / Kementerian yang berkantor pusat di Kota Kuwait. Dasar hukum: 1962 Konstitusi (Kuwait) (ditangguhkan (2024)).",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Majelis Nasional (Unicameral, Single Non-Transferable Vote (SNTV)).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia 21 menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "1962 Konstitusi (Kuwait) (ditangguhkan (2024)) · Kota Kuwait",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Kuwait.",
+      "chamber_sub": "65 · West Asia",
+      "timeline": [
+        {
+          "year": "1962",
+          "title": "01 · Dasar Konstitusi",
+          "detail": "Kuwait — Pemerintah / Kementerian (Kota Kuwait)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumen Hukum Utama",
+          "detail": "1962 Konstitusi (Kuwait) (ditangguhkan (2024))"
+        },
+        {
+          "year": "2024",
+          "title": "Pemilu yang Diselenggarakan",
+          "detail": "2024-04-04"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "21",
+          "body": "Daftar pemilih resmi bagi warga negara berusia 21 menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Pemilu yang Diselenggarakan",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Menyelenggarakan pemilu untuk Majelis Nasional (Unicameral, Single Non-Transferable Vote (SNTV))."
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Unicameral",
+          "body": "6 Governorates"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Kuwait — Pemerintah / Kementerian",
+          "body": "Kota Kuwait (2024-02-01)"
+        }
+      ]
+    },
+    "KZ": {
+      "name": "Kazakhstan",
+      "capital": "Astana",
+      "emb_name": "Kazakhstan — Komisi Independen",
+      "emb_native": "Қазақстан Республикасы Орталық сайлау комиссиясы",
+      "chamber_name": "Parlemen Kazakhstan",
+      "legal_citation": "2026 direvisi Konstitusi (Kazakhstan)",
+      "legal_summary": "Kazakhstan — Komisi Independen adalah Komisi Independen yang berkantor pusat di Astana. Dasar hukum: 2026 direvisi Konstitusi (Kazakhstan).",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Parlemen Kazakhstan (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "2026 direvisi Konstitusi (Kazakhstan) · Astana",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Kazakhstan.",
+      "chamber_sub": "145 · Central Asia",
+      "timeline": [
+        {
+          "year": "1993",
+          "title": "Pemilu yang Diselenggarakan",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "1995",
+          "title": "01 · Dasar Konstitusi",
+          "detail": "Kazakhstan — Komisi Independen (Astana)"
+        },
+        {
+          "year": "2023",
+          "title": "Pemilu yang Diselenggarakan",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2026-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "18",
+          "body": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Pemilu yang Diselenggarakan",
+          "title": "List Proportional Representation",
+          "body": "Menyelenggarakan pemilu untuk Parlemen Kazakhstan (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Unicameral",
+          "body": "20 (17 Regions & 3 Cities: Astana, Almaty, Shymkent)"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Kazakhstan — Komisi Independen",
+          "body": "Astana (2026-07-01)"
+        }
+      ]
+    },
+    "LA": {
+      "name": "Laos",
+      "capital": "Vientiane",
+      "emb_name": "Laos — Pemerintah / Kementerian",
+      "emb_native": "ຄະນະກຳມະການເລືອກຕັ້ງລະດັບຊາດ",
+      "chamber_name": "Majelis Nasional",
+      "legal_citation": "Konstitusi (Laos)",
+      "legal_summary": "Laos — Pemerintah / Kementerian adalah Pemerintah / Kementerian yang berkantor pusat di Vientiane. Dasar hukum: Konstitusi (Laos).",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Majelis Nasional (Unicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "Konstitusi (Laos) · Vientiane",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Laos.",
+      "chamber_sub": "175 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Instrumen Hukum Utama",
+          "detail": "Konstitusi (Laos)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "18",
+          "body": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Pemilu yang Diselenggarakan",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Menyelenggarakan pemilu untuk Majelis Nasional (Unicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Unicameral",
+          "body": "18 (17 Provinces & Vientiane Prefecture)"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Laos — Pemerintah / Kementerian",
+          "body": "Vientiane (2026-02-22)"
+        }
+      ]
+    },
+    "LB": {
+      "name": "Lebanon",
+      "capital": "Beirut",
+      "emb_name": "Lebanon — Pengawasan Campuran",
+      "emb_native": "هيئة الإشراف على الانتخابات",
+      "chamber_name": "Parlemen Lebanon",
+      "legal_citation": "Konstitusi (Lebanon)",
+      "legal_summary": "Lebanon — Pengawasan Campuran adalah Pengawasan Campuran yang berkantor pusat di Beirut. Dasar hukum: Konstitusi (Lebanon).",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Parlemen Lebanon (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia 21 menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "Konstitusi (Lebanon) · Beirut",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Lebanon.",
+      "chamber_sub": "128 · West Asia",
+      "timeline": [
+        {
+          "year": "2017",
+          "title": "01 · Dasar Konstitusi",
+          "detail": "Lebanon — Pengawasan Campuran (Beirut)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumen Hukum Utama",
+          "detail": "Konstitusi (Lebanon)"
+        },
+        {
+          "year": "2022",
+          "title": "Pemilu yang Diselenggarakan",
+          "detail": "2022-05-15"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "21",
+          "body": "Daftar pemilih resmi bagi warga negara berusia 21 menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Pemilu yang Diselenggarakan",
+          "title": "List Proportional Representation",
+          "body": "Menyelenggarakan pemilu untuk Parlemen Lebanon (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Unicameral",
+          "body": "9 Governorates"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Lebanon — Pengawasan Campuran",
+          "body": "Beirut (2020-01-01)"
+        }
+      ]
+    },
+    "LK": {
+      "name": "Sri Lanka",
+      "capital": "Kolombo",
+      "emb_name": "Sri Lanka — Komisi Independen",
+      "emb_native": "මැතිවරණ කොමිෂන් සභාව",
+      "chamber_name": "Parlemen Sri Lanka",
+      "legal_citation": "Konstitusi (Sri Lanka), Bab XIV A (19th & 21st Amandemen)",
+      "legal_summary": "Sri Lanka — Komisi Independen adalah Komisi Independen yang berkantor pusat di Kolombo. Dasar hukum: Konstitusi (Sri Lanka), Bab XIV A (19th & 21st Amandemen).",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Parlemen Sri Lanka (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "Konstitusi (Sri Lanka), Bab XIV A (19th & 21st Amandemen) · Kolombo",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Sri Lanka.",
+      "chamber_sub": "225 · South Asia",
+      "timeline": [
+        {
+          "year": "2015",
+          "title": "01 · Dasar Konstitusi",
+          "detail": "Sri Lanka — Komisi Independen (Kolombo)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumen Hukum Utama",
+          "detail": "Konstitusi (Sri Lanka), Bab XIV A (19th & 21st Amandemen)"
+        },
+        {
+          "year": "2024",
+          "title": "Pemilu yang Diselenggarakan",
+          "detail": "2024-11-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "18",
+          "body": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Pemilu yang Diselenggarakan",
+          "title": "List Proportional Representation",
+          "body": "Menyelenggarakan pemilu untuk Parlemen Sri Lanka (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Unicameral",
+          "body": "9 Provinces (25 Districts)"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Sri Lanka — Komisi Independen",
+          "body": "Kolombo (2005-01-01)"
+        }
+      ]
+    },
+    "MM": {
+      "name": "Myanmar",
+      "capital": "Naypyidaw",
+      "emb_name": "Myanmar — Pemerintah / Kementerian",
+      "emb_native": "ပြည်ထောင်စု ရွေးကောက်ပွဲ ကော်မရှင်",
+      "chamber_name": "Majelis Persatuan",
+      "legal_citation": "2008 Konstitusi (Pasal-pasal 398–403)",
+      "legal_summary": "Myanmar — Pemerintah / Kementerian adalah Pemerintah / Kementerian yang berkantor pusat di Naypyidaw. Dasar hukum: 2008 Konstitusi (Pasal-pasal 398–403).",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Majelis Persatuan (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "2008 Konstitusi (Pasal-pasal 398–403) · Naypyidaw",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Myanmar.",
+      "chamber_sub": "440 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2010",
+          "title": "01 · Dasar Konstitusi",
+          "detail": "Myanmar — Pemerintah / Kementerian (Naypyidaw)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumen Hukum Utama",
+          "detail": "2008 Konstitusi (Pasal-pasal 398–403)"
+        },
+        {
+          "year": "2020",
+          "title": "Pemilu yang Diselenggarakan",
+          "detail": "2020-11-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2022-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "18",
+          "body": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Pemilu yang Diselenggarakan",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Menyelenggarakan pemilu untuk Majelis Persatuan (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Bicameral",
+          "body": "15 (7 Regions, 7 States & Naypyidaw Union Territory)"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Myanmar — Pemerintah / Kementerian",
+          "body": "Naypyidaw (2022-03-01)"
+        }
+      ]
+    },
+    "MN": {
+      "name": "Mongolia",
+      "capital": "Ulaanbaatar",
+      "emb_name": "Mongolia — Komisi Independen",
+      "emb_native": "Монгол Улсын Сонгуулийн Ерөнхий Хороо",
+      "chamber_name": "Khural Agung Negara",
+      "legal_citation": "Konstitusi (Mongolia) (1992)",
+      "legal_summary": "Mongolia — Komisi Independen adalah Komisi Independen yang berkantor pusat di Ulaanbaatar. Dasar hukum: Konstitusi (Mongolia) (1992).",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Khural Agung Negara (Unicameral, Parallel / Mixed Dual-Ballot).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "Konstitusi (Mongolia) (1992) · Ulaanbaatar",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Mongolia.",
+      "chamber_sub": "126 · East Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Dasar Konstitusi",
+          "detail": "Mongolia — Komisi Independen (Ulaanbaatar)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumen Hukum Utama",
+          "detail": "Konstitusi (Mongolia) (1992)"
+        },
+        {
+          "year": "2024",
+          "title": "Pemilu yang Diselenggarakan",
+          "detail": "2024-06-28"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2024-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "18",
+          "body": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Pemilu yang Diselenggarakan",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Menyelenggarakan pemilu untuk Khural Agung Negara (Unicameral, Parallel / Mixed Dual-Ballot)."
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Unicameral",
+          "body": "22 (21 Aimags & Ulaanbaatar Capital City)"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Mongolia — Komisi Independen",
+          "body": "Ulaanbaatar (2024-06-01)"
+        }
+      ]
+    },
+    "MV": {
+      "name": "Maladewa",
+      "capital": "Malé",
+      "emb_name": "Maladewa — Komisi Independen",
+      "emb_native": "އިލެކްޝަންސް ކޮމިޝަން",
+      "chamber_name": "Majelis Rakyat",
+      "legal_citation": "Konstitusi (Republik Maladewa) (2008), Pasal-pasal 167–178",
+      "legal_summary": "Maladewa — Komisi Independen adalah Komisi Independen yang berkantor pusat di Malé. Dasar hukum: Konstitusi (Republik Maladewa) (2008), Pasal-pasal 167–178.",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Majelis Rakyat (Unicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "Konstitusi (Republik Maladewa) (2008), Pasal-pasal 167–178 · Malé",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Maladewa.",
+      "chamber_sub": "93 · South Asia",
+      "timeline": [
+        {
+          "year": "2008",
+          "title": "01 · Dasar Konstitusi",
+          "detail": "Maladewa — Komisi Independen (Malé)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumen Hukum Utama",
+          "detail": "Konstitusi (Republik Maladewa) (2008), Pasal-pasal 167–178"
+        },
+        {
+          "year": "2024",
+          "title": "Pemilu yang Diselenggarakan",
+          "detail": "2024-04-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "18",
+          "body": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Pemilu yang Diselenggarakan",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Menyelenggarakan pemilu untuk Majelis Rakyat (Unicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Unicameral",
+          "body": "20 Atolls & 5 Cities"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Maladewa — Komisi Independen",
+          "body": "Malé (2024-04-01)"
+        }
+      ]
+    },
+    "MY": {
+      "name": "Malaysia",
+      "capital": "Kuala Lumpur",
+      "emb_name": "Malaysia — Komisi Independen",
+      "emb_native": "Suruhanjaya Pilihan Raya Malaysia",
+      "chamber_name": "Parlemen Malaysia",
+      "legal_citation": "Konstitusi Federal (Malaysia), Pasal-pasal 113–120",
+      "legal_summary": "Malaysia — Komisi Independen adalah Komisi Independen yang berkantor pusat di Kuala Lumpur. Dasar hukum: Konstitusi Federal (Malaysia), Pasal-pasal 113–120.",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Parlemen Malaysia (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "Konstitusi Federal (Malaysia), Pasal-pasal 113–120 · Kuala Lumpur",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Malaysia.",
+      "chamber_sub": "223 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1957",
+          "title": "01 · Dasar Konstitusi",
+          "detail": "Malaysia — Komisi Independen (Kuala Lumpur)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumen Hukum Utama",
+          "detail": "Konstitusi Federal (Malaysia), Pasal-pasal 113–120"
+        },
+        {
+          "year": "2022",
+          "title": "Pemilu yang Diselenggarakan",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2022-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "18",
+          "body": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Pemilu yang Diselenggarakan",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Menyelenggarakan pemilu untuk Parlemen Malaysia (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Bicameral",
+          "body": "16 (13 States & 3 Federal Territories)"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Malaysia — Komisi Independen",
+          "body": "Kuala Lumpur (2022-12-01)"
+        }
+      ]
+    },
+    "NP": {
+      "name": "Nepal",
+      "capital": "Kathmandu",
+      "emb_name": "Nepal — Komisi Independen",
+      "emb_native": "निर्वाचन आयोग, नेपाल",
+      "chamber_name": "Parlemen Federal Nepal",
+      "legal_citation": "Konstitusi (Nepal) (2015), Bagian 24 (Pasal-pasal 245–247)",
+      "legal_summary": "Nepal — Komisi Independen adalah Komisi Independen yang berkantor pusat di Kathmandu. Dasar hukum: Konstitusi (Nepal) (2015), Bagian 24 (Pasal-pasal 245–247).",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Parlemen Federal Nepal (Bicameral, Parallel Mixed (FPTP + List PR)).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "Konstitusi (Nepal) (2015), Bagian 24 (Pasal-pasal 245–247) · Kathmandu",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Nepal.",
+      "chamber_sub": "275 · South Asia",
+      "timeline": [
+        {
+          "year": "1951",
+          "title": "01 · Dasar Konstitusi",
+          "detail": "Nepal — Komisi Independen (Kathmandu)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumen Hukum Utama",
+          "detail": "Konstitusi (Nepal) (2015), Bagian 24 (Pasal-pasal 245–247)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "18",
+          "body": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Pemilu yang Diselenggarakan",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Menyelenggarakan pemilu untuk Parlemen Federal Nepal (Bicameral, Parallel Mixed (FPTP + List PR))."
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Bicameral",
+          "body": "7 Provinces (77 Districts)"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Nepal — Komisi Independen",
+          "body": "Kathmandu (2026-01-25)"
+        }
+      ]
+    },
+    "OM": {
+      "name": "Oman",
+      "capital": "Muskat",
+      "emb_name": "Oman — Pemerintah / Kementerian",
+      "emb_native": "اللجنة الرئيسية للانتخابات",
+      "chamber_name": "Dewan Oman",
+      "legal_citation": "Statuta Dasar (Negara) (2021 Dekrit Kerajaan)",
+      "legal_summary": "Oman — Pemerintah / Kementerian adalah Pemerintah / Kementerian yang berkantor pusat di Muskat. Dasar hukum: Statuta Dasar (Negara) (2021 Dekrit Kerajaan).",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Dewan Oman (Bicameral, Single Non-Transferable Vote (SNTV)).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia 21 menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "Statuta Dasar (Negara) (2021 Dekrit Kerajaan) · Muskat",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Oman.",
+      "chamber_sub": "90 · West Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · Dasar Konstitusi",
+          "detail": "Oman — Pemerintah / Kementerian (Muskat)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumen Hukum Utama",
+          "detail": "Statuta Dasar (Negara) (2021 Dekrit Kerajaan)"
+        },
+        {
+          "year": "2023",
+          "title": "Pemilu yang Diselenggarakan",
+          "detail": "2023-10-29"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2023-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "21",
+          "body": "Daftar pemilih resmi bagi warga negara berusia 21 menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Pemilu yang Diselenggarakan",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Menyelenggarakan pemilu untuk Dewan Oman (Bicameral, Single Non-Transferable Vote (SNTV))."
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Bicameral",
+          "body": "11 Governorates"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Oman — Pemerintah / Kementerian",
+          "body": "Muskat (2023-11-01)"
+        }
+      ]
+    },
+    "PH": {
+      "name": "Filipina",
+      "capital": "Manila",
+      "emb_name": "Filipina — Komisi Independen",
+      "emb_native": "Komisyon sa Halalan",
+      "chamber_name": "Kongres Filipina",
+      "legal_citation": "1987 Konstitusi Filipina, Pasal IX-C",
+      "legal_summary": "Filipina — Komisi Independen adalah Komisi Independen yang berkantor pusat di Manila. Dasar hukum: 1987 Konstitusi Filipina, Pasal IX-C.",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Kongres Filipina (Bicameral, Parallel / Mixed Dual-Ballot).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "1987 Konstitusi Filipina, Pasal IX-C · Manila",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Filipina.",
+      "chamber_sub": "317 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1940",
+          "title": "01 · Dasar Konstitusi",
+          "detail": "Filipina — Komisi Independen (Manila)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumen Hukum Utama",
+          "detail": "1987 Konstitusi Filipina, Pasal IX-C"
+        },
+        {
+          "year": "2025",
+          "title": "Pemilu yang Diselenggarakan",
+          "detail": "2025-05-12"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2025-05-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "18",
+          "body": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Pemilu yang Diselenggarakan",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Menyelenggarakan pemilu untuk Kongres Filipina (Bicameral, Parallel / Mixed Dual-Ballot)."
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Bicameral",
+          "body": "18 Regions (82 Provinces)"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Filipina — Komisi Independen",
+          "body": "Manila (2025-05-12)"
+        }
+      ]
+    },
+    "PK": {
+      "name": "Pakistan",
+      "capital": "Islamabad",
+      "emb_name": "Pakistan — Komisi Independen",
+      "emb_native": "الیکشن کمیشن آف پاکستان",
+      "chamber_name": "Parlemen Pakistan",
+      "legal_citation": "Konstitusi (Pakistan), Bagian VIII (Pasal-pasal 213–226)",
+      "legal_summary": "Pakistan — Komisi Independen adalah Komisi Independen yang berkantor pusat di Islamabad. Dasar hukum: Konstitusi (Pakistan), Bagian VIII (Pasal-pasal 213–226).",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Parlemen Pakistan (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "Konstitusi (Pakistan), Bagian VIII (Pasal-pasal 213–226) · Islamabad",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Pakistan.",
+      "chamber_sub": "266 · South Asia",
+      "timeline": [
+        {
+          "year": "1956",
+          "title": "01 · Dasar Konstitusi",
+          "detail": "Pakistan — Komisi Independen (Islamabad)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumen Hukum Utama",
+          "detail": "Konstitusi (Pakistan), Bagian VIII (Pasal-pasal 213–226)"
+        },
+        {
+          "year": "2024",
+          "title": "Pemilu yang Diselenggarakan",
+          "detail": "2024-02-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "18",
+          "body": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Pemilu yang Diselenggarakan",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Menyelenggarakan pemilu untuk Parlemen Pakistan (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Bicameral",
+          "body": "4 Provinces & 1 Federal Territory (ICT)"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Pakistan — Komisi Independen",
+          "body": "Islamabad (2024-04-01)"
+        }
+      ]
+    },
+    "PS": {
+      "name": "Palestina",
+      "capital": "Ramallah",
+      "emb_name": "Palestina — Komisi Independen",
+      "emb_native": "لجنة الانتخابات المركزية الفلسطينية",
+      "chamber_name": "Dewan Legislatif Palestina",
+      "legal_citation": "Hukum Dasar Palestina",
+      "legal_summary": "Palestina — Komisi Independen adalah Komisi Independen yang berkantor pusat di Ramallah. Dasar hukum: Hukum Dasar Palestina.",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Dewan Legislatif Palestina (not_applicable, Not applicable).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia — menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "Hukum Dasar Palestina · Ramallah",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Palestina.",
+      "chamber_sub": "0 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · Dasar Konstitusi",
+          "detail": "Palestina — Komisi Independen (Ramallah)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumen Hukum Utama",
+          "detail": "Hukum Dasar Palestina"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2026-12-27)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "—",
+          "body": "Daftar pemilih resmi bagi warga negara berusia — menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Pemilu yang Diselenggarakan",
+          "title": "Not applicable",
+          "body": "Menyelenggarakan pemilu untuk Dewan Legislatif Palestina (not_applicable, Not applicable)."
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "not_applicable",
+          "body": "16 Governorates (11 West Bank, 5 Gaza Strip)"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Palestina — Komisi Independen",
+          "body": "Ramallah (2026-12-27)"
+        }
+      ]
+    },
+    "QA": {
+      "name": "Qatar",
+      "capital": "Doha",
+      "emb_name": "Qatar — Kerangka Konsultatif / Kota",
+      "emb_native": "اللجنة الإشرافية على انتخابات مجلس الشورى",
+      "chamber_name": "Majelis Permusyawaratan Qatar",
+      "legal_citation": "Konstitusi (Qatar) (diamandemen · 2024 referendum)",
+      "legal_summary": "Qatar — Kerangka Konsultatif / Kota adalah Kerangka Konsultatif / Kota yang berkantor pusat di Doha. Dasar hukum: Konstitusi (Qatar) (diamandemen · 2024 referendum).",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Majelis Permusyawaratan Qatar (Unicameral, Consultative (Appointed Council)).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "Konstitusi (Qatar) (diamandemen · 2024 referendum) · Doha",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Qatar.",
+      "chamber_sub": "Kerangka Konsultatif / Kota",
+      "timeline": [
+        {
+          "year": "2021",
+          "title": "01 · Dasar Konstitusi",
+          "detail": "Qatar — Kerangka Konsultatif / Kota (Doha)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumen Hukum Utama",
+          "detail": "Konstitusi (Qatar) (diamandemen · 2024 referendum)"
+        },
+        {
+          "year": "2025",
+          "title": "Pemilu yang Diselenggarakan",
+          "detail": "2025-10-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2025-11-13)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "Kerangka Konsultatif / Kota",
+          "body": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Kepemimpinan & Pengangkatan",
+          "title": "Konstitusi (Qatar) (diamandemen · 2024 referendum)",
+          "body": "Doha"
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Unicameral",
+          "body": "8 Municipalities"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Qatar — Kerangka Konsultatif / Kota",
+          "body": "Doha (2025-11-13)"
+        }
+      ]
+    },
+    "SA": {
+      "name": "Arab Saudi",
+      "capital": "Riyadh",
+      "emb_name": "Arab Saudi — Kerangka Konsultatif / Kota",
+      "emb_native": "اللجنة العامة للانتخابات البلدية",
+      "chamber_name": "Majelis Permusyawaratan Arab Saudi",
+      "legal_citation": "Hukum Dasar (Pemerintahan) (1992)",
+      "legal_summary": "Arab Saudi — Kerangka Konsultatif / Kota adalah Kerangka Konsultatif / Kota yang berkantor pusat di Riyadh. Dasar hukum: Hukum Dasar (Pemerintahan) (1992).",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Majelis Permusyawaratan Arab Saudi (Unicameral, Consultative (Appointed Council)).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia N/A menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "Hukum Dasar (Pemerintahan) (1992) · Riyadh",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Arab Saudi.",
+      "chamber_sub": "Kerangka Konsultatif / Kota",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "Pemilu yang Diselenggarakan",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2005",
+          "title": "Pemilu yang Diselenggarakan",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2015",
+          "title": "Pemilu yang Diselenggarakan",
+          "detail": "2024-09-02"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "Kerangka Konsultatif / Kota",
+          "body": "Daftar pemilih resmi bagi warga negara berusia N/A menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Kepemimpinan & Pengangkatan",
+          "title": "Hukum Dasar (Pemerintahan) (1992)",
+          "body": "Riyadh"
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Unicameral",
+          "body": "13 Administrative Regions"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Arab Saudi — Kerangka Konsultatif / Kota",
+          "body": "Riyadh (2020-10-01)"
+        }
+      ]
+    },
+    "SG": {
+      "name": "Singapura",
+      "capital": "Singapura",
+      "emb_name": "Singapura — Pemerintah / Kementerian",
+      "emb_native": "Jabatan Pilihan Raya Singapura",
+      "chamber_name": "Parlemen Singapura",
+      "legal_citation": "Konstitusi (Singapura), Bagian VI",
+      "legal_summary": "Singapura — Pemerintah / Kementerian adalah Pemerintah / Kementerian yang berkantor pusat di Singapura. Dasar hukum: Konstitusi (Singapura), Bagian VI.",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Parlemen Singapura (Unicameral, Multi-Member GRC & SMC (FPTP)).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia 21 menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "Konstitusi (Singapura), Bagian VI · Singapura",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Singapura.",
+      "chamber_sub": "108 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · Dasar Konstitusi",
+          "detail": "Singapura — Pemerintah / Kementerian (Singapura)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumen Hukum Utama",
+          "detail": "Konstitusi (Singapura), Bagian VI"
+        },
+        {
+          "year": "2025",
+          "title": "Pemilu yang Diselenggarakan",
+          "detail": "2025-05-03"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2025-05-03)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "21",
+          "body": "Daftar pemilih resmi bagi warga negara berusia 21 menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Pemilu yang Diselenggarakan",
+          "title": "Multi-Member GRC & SMC (FPTP)",
+          "body": "Menyelenggarakan pemilu untuk Parlemen Singapura (Unicameral, Multi-Member GRC & SMC (FPTP))."
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Unicameral",
+          "body": "City-State (5 CDC Districts; dynamic SMCs & GRCs)"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Singapura — Pemerintah / Kementerian",
+          "body": "Singapura (2025-05-03)"
+        }
+      ]
+    },
+    "SY": {
+      "name": "Suriah",
+      "capital": "Damaskus",
+      "emb_name": "Suriah — Kerangka Konsultatif / Kota",
+      "emb_native": "اللجنة القضائية العليا للانتخابات",
+      "chamber_name": "Majelis Rakyat Suriah",
+      "legal_citation": "2025 Deklarasi Konstitusi Transisi (2024)",
+      "legal_summary": "Suriah — Kerangka Konsultatif / Kota adalah Kerangka Konsultatif / Kota yang berkantor pusat di Damaskus. Dasar hukum: 2025 Deklarasi Konstitusi Transisi (2024).",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Majelis Rakyat Suriah (Unicameral, Transitional (2025 Constitutional Declaration)).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "2025 Deklarasi Konstitusi Transisi (2024) · Damaskus",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Suriah.",
+      "chamber_sub": "Kerangka Konsultatif / Kota",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "Pemilu yang Diselenggarakan",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2024",
+          "title": "Pemilu yang Diselenggarakan",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2025",
+          "title": "Pemilu yang Diselenggarakan",
+          "detail": "2025-10-05"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "Kerangka Konsultatif / Kota",
+          "body": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Kepemimpinan & Pengangkatan",
+          "title": "2025 Deklarasi Konstitusi Transisi (2024)",
+          "body": "Damaskus"
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Unicameral",
+          "body": "14 Governorates"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Suriah — Kerangka Konsultatif / Kota",
+          "body": "Damaskus (2025-12-18)"
+        }
+      ]
+    },
+    "TH": {
+      "name": "Thailand",
+      "capital": "Bangkok",
+      "emb_name": "Thailand — Komisi Independen",
+      "emb_native": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "chamber_name": "Parlemen Thailand",
+      "legal_citation": "2017 Konstitusi (Thailand), Bab XII (Ayat 222–227)",
+      "legal_summary": "Thailand — Komisi Independen adalah Komisi Independen yang berkantor pusat di Bangkok. Dasar hukum: 2017 Konstitusi (Thailand), Bab XII (Ayat 222–227).",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Parlemen Thailand (Bicameral, Parallel Mixed (FPTP + List PR)).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "2017 Konstitusi (Thailand), Bab XII (Ayat 222–227) · Bangkok",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Thailand.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · Dasar Konstitusi",
+          "detail": "Thailand — Komisi Independen (Bangkok)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumen Hukum Utama",
+          "detail": "2017 Konstitusi (Thailand), Bab XII (Ayat 222–227)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "18",
+          "body": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Pemilu yang Diselenggarakan",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Menyelenggarakan pemilu untuk Parlemen Thailand (Bicameral, Parallel Mixed (FPTP + List PR))."
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Bicameral",
+          "body": "77 (76 Provinces & Bangkok Special Administrative Area)"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Thailand — Komisi Independen",
+          "body": "Bangkok (2024-07-26)"
+        }
+      ]
+    },
+    "TJ": {
+      "name": "Tajikistan",
+      "capital": "Dushanbe",
+      "emb_name": "Tajikistan — Pemerintah / Kementerian",
+      "emb_native": "Комиссияи марказии интихобот ва раъйпурсӣ",
+      "chamber_name": "Majlisi namoyandogon (House of Representatives)",
+      "legal_citation": "Konstitusi (Tajikistan)",
+      "legal_summary": "Tajikistan — Pemerintah / Kementerian adalah Pemerintah / Kementerian yang berkantor pusat di Dushanbe. Dasar hukum: Konstitusi (Tajikistan).",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "Konstitusi (Tajikistan) · Dushanbe",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Tajikistan.",
+      "chamber_sub": "63 · Central Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · Dasar Konstitusi",
+          "detail": "Tajikistan — Pemerintah / Kementerian (Dushanbe)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumen Hukum Utama",
+          "detail": "Konstitusi (Tajikistan)"
+        },
+        {
+          "year": "2025",
+          "title": "Pemilu yang Diselenggarakan",
+          "detail": "2025-03-02"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2021-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "18",
+          "body": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Pemilu yang Diselenggarakan",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Menyelenggarakan pemilu untuk Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR))."
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Bicameral",
+          "body": "5 (2 Regions, GBAO Autonomous Region, Districts of Republican Subordination & Dushanbe)"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Tajikistan — Pemerintah / Kementerian",
+          "body": "Dushanbe (2021-12-01)"
+        }
+      ]
+    },
+    "TL": {
+      "name": "Timor Leste",
+      "capital": "Dili",
+      "emb_name": "Timor Leste — Komisi Independen",
+      "emb_native": "Comissão Nacional de Eleições",
+      "chamber_name": "Parlamento Nacional",
+      "legal_citation": "Konstitusi (Timor Leste), Ayat 65",
+      "legal_summary": "Timor Leste — Komisi Independen adalah Komisi Independen yang berkantor pusat di Dili. Dasar hukum: Konstitusi (Timor Leste), Ayat 65.",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Parlamento Nacional (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia 17 menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "Konstitusi (Timor Leste), Ayat 65 · Dili",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Timor Leste.",
+      "chamber_sub": "65 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Dasar Konstitusi",
+          "detail": "Timor Leste — Komisi Independen (Dili)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumen Hukum Utama",
+          "detail": "Konstitusi (Timor Leste), Ayat 65"
+        },
+        {
+          "year": "2023",
+          "title": "Pemilu yang Diselenggarakan",
+          "detail": "2023-05-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2007-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "17",
+          "body": "Daftar pemilih resmi bagi warga negara berusia 17 menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Pemilu yang Diselenggarakan",
+          "title": "List Proportional Representation",
+          "body": "Menyelenggarakan pemilu untuk Parlamento Nacional (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Unicameral",
+          "body": "14 (13 Municipalities & Oecusse Special Region)"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Timor Leste — Komisi Independen",
+          "body": "Dili (2007-06-01)"
+        }
+      ]
+    },
+    "TM": {
+      "name": "Turkmenistan",
+      "capital": "Ashgabat",
+      "emb_name": "Turkmenistan — Pemerintah / Kementerian",
+      "emb_native": "Türkmenistanda saýlawlary we sala salşyklary geçirmek boýunça merkezi topar",
+      "chamber_name": "Dewan Nasional Turkmenistan",
+      "legal_citation": "Konstitusi (Turkmenistan)",
+      "legal_summary": "Turkmenistan — Pemerintah / Kementerian adalah Pemerintah / Kementerian yang berkantor pusat di Ashgabat. Dasar hukum: Konstitusi (Turkmenistan).",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Dewan Nasional Turkmenistan (Unicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "Konstitusi (Turkmenistan) · Ashgabat",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Turkmenistan.",
+      "chamber_sub": "125 · Central Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Dasar Konstitusi",
+          "detail": "Turkmenistan — Pemerintah / Kementerian (Ashgabat)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumen Hukum Utama",
+          "detail": "Konstitusi (Turkmenistan)"
+        },
+        {
+          "year": "2023",
+          "title": "Pemilu yang Diselenggarakan",
+          "detail": "2023-03-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "18",
+          "body": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Pemilu yang Diselenggarakan",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Menyelenggarakan pemilu untuk Dewan Nasional Turkmenistan (Unicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Unicameral",
+          "body": "6 (5 Welayats & Ashgabat Capital City)"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Turkmenistan — Pemerintah / Kementerian",
+          "body": "Ashgabat (2005-01-01)"
+        }
+      ]
+    },
+    "TR": {
+      "name": "Turki",
+      "capital": "Ankara",
+      "emb_name": "Turki — Komisi Independen",
+      "emb_native": "Yüksek Seçim Kurulu",
+      "chamber_name": "Majelis Agung Nasional Turki",
+      "legal_citation": "Konstitusi (Republik Turki) (1982), Pasal 79",
+      "legal_summary": "Turki — Komisi Independen adalah Komisi Independen yang berkantor pusat di Ankara. Dasar hukum: Konstitusi (Republik Turki) (1982), Pasal 79.",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Majelis Agung Nasional Turki (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "Konstitusi (Republik Turki) (1982), Pasal 79 · Ankara",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Turki.",
+      "chamber_sub": "600 · West Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · Dasar Konstitusi",
+          "detail": "Turki — Komisi Independen (Ankara)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumen Hukum Utama",
+          "detail": "Konstitusi (Republik Turki) (1982), Pasal 79"
+        },
+        {
+          "year": "2023",
+          "title": "Pemilu yang Diselenggarakan",
+          "detail": "2023-05-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2018-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "18",
+          "body": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Pemilu yang Diselenggarakan",
+          "title": "List Proportional Representation",
+          "body": "Menyelenggarakan pemilu untuk Majelis Agung Nasional Turki (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Unicameral",
+          "body": "81 Provinces"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Turki — Komisi Independen",
+          "body": "Ankara (2018-06-01)"
+        }
+      ]
+    },
+    "UZ": {
+      "name": "Uzbekistan",
+      "capital": "Tashkent",
+      "emb_name": "Uzbekistan — Komisi Independen",
+      "emb_native": "Oʻzbekiston Respublikasi Markaziy saylov komissiyasi",
+      "chamber_name": "Oliy Majlis",
+      "legal_citation": "Konstitusi (Uzbekistan) (2023 direvisi)",
+      "legal_summary": "Uzbekistan — Komisi Independen adalah Komisi Independen yang berkantor pusat di Tashkent. Dasar hukum: Konstitusi (Uzbekistan) (2023 direvisi).",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Oliy Majlis (Bicameral, Parallel / Mixed Dual-Ballot).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "Konstitusi (Uzbekistan) (2023 direvisi) · Tashkent",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Uzbekistan.",
+      "chamber_sub": "150 · Central Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · Dasar Konstitusi",
+          "detail": "Uzbekistan — Komisi Independen (Tashkent)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumen Hukum Utama",
+          "detail": "Konstitusi (Uzbekistan) (2023 direvisi)"
+        },
+        {
+          "year": "2024",
+          "title": "Pemilu yang Diselenggarakan",
+          "detail": "2024-10-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2024-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "18",
+          "body": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Pemilu yang Diselenggarakan",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Menyelenggarakan pemilu untuk Oliy Majlis (Bicameral, Parallel / Mixed Dual-Ballot)."
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Bicameral",
+          "body": "14 (12 Regions, Karakalpakstan Autonomous Republic & Tashkent City)"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Uzbekistan — Komisi Independen",
+          "body": "Tashkent (2024-11-01)"
+        }
+      ]
+    },
+    "VN": {
+      "name": "Vietnam",
+      "capital": "Hanoi",
+      "emb_name": "Vietnam — Pemerintah / Kementerian",
+      "emb_native": "Hội đồng Bầu cử Quốc gia",
+      "chamber_name": "Majelis Nasional",
+      "legal_citation": "2013 Konstitusi (Vietnam), Pasal 117",
+      "legal_summary": "Vietnam — Pemerintah / Kementerian adalah Pemerintah / Kementerian yang berkantor pusat di Hanoi. Dasar hukum: 2013 Konstitusi (Vietnam), Pasal 117.",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Majelis Nasional (Unicameral, Two-Round Majority).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "2013 Konstitusi (Vietnam), Pasal 117 · Hanoi",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Vietnam.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1946",
+          "title": "Pemilu yang Diselenggarakan",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2013",
+          "title": "Pemilu yang Diselenggarakan",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2025",
+          "title": "Pemilu yang Diselenggarakan",
+          "detail": "2026-03-15"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "18",
+          "body": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Pemilu yang Diselenggarakan",
+          "title": "Two-Round Majority",
+          "body": "Menyelenggarakan pemilu untuk Majelis Nasional (Unicameral, Two-Round Majority)."
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Unicameral",
+          "body": "34 (28 Provinces & 6 Centrally Governed Cities)"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Vietnam — Pemerintah / Kementerian",
+          "body": "Hanoi (2021-03-01)"
+        }
+      ]
+    },
+    "YE": {
+      "name": "Yaman",
+      "capital": "Sana'a",
+      "emb_name": "Yaman — Komisi Independen",
+      "emb_native": "اللجنة العليا للانتخابات والاستفتاء",
+      "chamber_name": "Majlis Annowab (House of Representatives)",
+      "legal_citation": "Konstitusi (Yaman) (1991, diamandemen 2001)",
+      "legal_summary": "Yaman — Komisi Independen adalah Komisi Independen yang berkantor pusat di Sana'a. Dasar hukum: Konstitusi (Yaman) (1991, diamandemen 2001).",
+      "elections_conducted": "Menyelenggarakan pemilu untuk Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional.",
+      "leadership_and_tenure": "Konstitusi (Yaman) (1991, diamandemen 2001) · Sana'a",
+      "dispute_adjudication": "Sengketa pemilu diselesaikan melalui peradilan yang ditetapkan konstitusi Yaman.",
+      "chamber_sub": "301 · West Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Dasar Konstitusi",
+          "detail": "Yaman — Komisi Independen (Sana'a)"
+        },
+        {
+          "year": "Charter",
+          "title": "Instrumen Hukum Utama",
+          "detail": "Konstitusi (Yaman) (1991, diamandemen 2001)"
+        },
+        {
+          "year": "2003",
+          "title": "Pemilu yang Diselenggarakan",
+          "detail": "2003-04-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tonggak Sejarah",
+          "detail": "IPU Parline / Wikidata (2019-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Model Daftar Pemilih",
+          "title": "18",
+          "body": "Daftar pemilih resmi bagi warga negara berusia 18 menurut undang-undang pemilu nasional."
+        },
+        {
+          "kicker": "Pemilu yang Diselenggarakan",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Menyelenggarakan pemilu untuk Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Pembagian Wilayah",
+          "title": "Bicameral",
+          "body": "22 (21 Governorates & Amanat Al Asimah / Sana'a Municipality)"
+        },
+        {
+          "kicker": "Otoritas Nasional Resmi",
+          "title": "Yaman — Komisi Independen",
+          "body": "Sana'a (2019-03-01)"
+        }
+      ]
+    }
+  }
+}

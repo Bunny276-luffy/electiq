@@ -1,0 +1,2860 @@
+{
+  "locale": "lo",
+  "ui": {
+    "nav_atlas": "ແຜນທີ່",
+    "nav_knowledge": "ຮຽນຮູ້ & ຄຳຖາມ",
+    "nav_search": "ຄົ້ນຫາ",
+    "nav_countries": "ປະເທດ",
+    "hero_kicker": "ELECTIQ // SOVEREIGN 48",
+    "hero_sub": "48 ປະເທດອາຊີ ໃນແຜນທີ່ພົນລະເມືອງດຽວ.",
+    "hero_enter": "ເຂົ້າຊົມ",
+    "hero_vector": "ແຜນທີ່ 2D",
+    "globe_label": "ໜ່ວຍໂລກ 3D",
+    "globe_pause": "ຢຸດ",
+    "globe_rotate": "ໝູນ",
+    "legend_all": "ທັງໝົດ",
+    "scroll_explore": "ເລື່ອນລົງ",
+    "replay_intro": "ຫຼິ້ນຄືນ",
+    "view_civic": "ເບິ່ງສະພາ →",
+    "native_toggle_label": "ຕົວອັກສອນທາງການ",
+    "locale_toggle_label": "ພາສາ",
+    "act02_eyebrow": "ບົດ 02 · ເອກະສານກົດໝາຍ",
+    "act03_eyebrow": "ບົດ 03 · ອານາເຂດ ແລະ ຂະໜາດສະພາ",
+    "act04_eyebrow": "ບົດ 04 · ສິດເລືອກຕັ້ງ",
+    "act04_title": "ຈາກບັນຊີຜູ້ມີສິດເຖິງທີ່ນັ່ງທາງການ",
+    "act04_title_consult": "ຈາກບັນຊີຜູ້ມີສິດເຖິງທີ່ນັ່ງທາງການ",
+    "tab_charter": "01 · ພື້ນຖານລັດຖະທຳມະນູນ",
+    "tab_powers": "02 · ອຳນາດ ແລະ ບັນຊີ",
+    "tab_timeline": "03 · ເຫດການປະຫວັດສາດ",
+    "field_legal_citation": "ເອກະສານກົດໝາຍຫຼັກ",
+    "field_elections_conducted": "ການເລືອກຕັ້ງ",
+    "field_voter_registry": "ການລົງທະບຽນຜູ້ມີສິດ",
+    "field_leadership": "ການນຳ ແລະ ການແຕ່ງຕັ້ງ",
+    "field_dispute": "ການແກ້ໄຂຂໍ້ຂັດແຍ່ງ",
+    "field_admin_territory": "ເຂດການປົກຄອງ",
+    "field_simple_majority": "ສຽງຂ້າງຫຼາຍທຳມະດາ (50%+1)",
+    "field_two_thirds": "ສອງສ່ວນສາມ",
+    "field_full_chamber": "ທັງສະພາ",
+    "source_reference": "ແຫຼ່ງອ້າງອີງ",
+    "official_portal_btn": "ເປີດເວັບໄຊທາງການ",
+    "world_heritage": "ມໍລະດົກວັດທະນະທຳ",
+    "official_authority": "ອົງກອນແຫ່ງຊາດ",
+    "archival_plates_title": "ຄັງຮູບພາບ",
+    "archival_plates_sub": "ຄັງຮູບພາບ",
+    "close_lightbox": "ປິດ",
+    "role_civic_seat": "ອົງກອນແຫ່ງຊາດ",
+    "role_judicial_or_chamber": "ສະພາລຸ່ມ",
+    "role_cultural_monument": "ມໍລະດົກວັດທະນະທຳ",
+    "lower_chamber": "ສະພາລຸ່ມ",
+    "upper_chamber": "ສະພາເທິງ",
+    "est": "ສ້າງຕັ້ງ",
+    "age_label": "Age",
+    "open_btn": "Open",
+    "enter_btn": "Enter",
+    "non_electoral_badge": "ກອບປຶກສາຫາລື",
+    "non_electoral_note": "ກອບປຶກສາຫາລື",
+    "models": {
+      "Independent Commission": "ຄະນະກຳມະການເອກະລາດ",
+      "Governmental / Ministry": "ລັດຖະບານ / ກະຊວງ",
+      "Mixed Supervisory": "ການຕິດຕາມແບບປະສົມ",
+      "Consultative / Municipal Framework": "ກອບປຶກສາຫາລື"
+    },
+    "models_short": {
+      "Independent Commission": "ຄະນະກຳມະການເອກະລາດ",
+      "Governmental / Ministry": "ລັດຖະບານ",
+      "Mixed Supervisory": "ການຕິດຕາມແບບປະສົມ",
+      "Consultative / Municipal Framework": "ກອບປຶກສາຫາລື"
+    },
+    "across_5_subregions": "ທົ່ວທັງ 5 ອະນຸພາກພື້ນ",
+    "continue_atlas": "ສືບຕໍ່ເບິ່ງແອດລາສ",
+    "all_48_states": "ທັງໝົດ 48 ປະເທດ",
+    "footer_tagline": "ແອດລາສມີຊີວິດ",
+    "footer_about": "ພິພິທະພັນດິຈິຕອນ ແລະ ແອດລາສລັດຖະທຳມະນູນຄອບຄຸມທັງ 48 ປະເທດໃນອາຊີ.",
+    "footer_verify": "ກວດສອບຂັ້ນຕອນການປ່ອນບັດກັບອົງການເລືອກຕັ້ງທາງການສະເໝີ.",
+    "footer_nav_atlas": "Atlas Entrance (48 Nations)",
+    "footer_nav_knowledge": "ຮຽນຮູ້ & ຄຳຖາມ (48)",
+    "gallery_eyebrow": "Plate III · Civic Architecture & Heritage",
+    "gallery_title": "ລັດຖະສະພາ ແລະ ມໍລະດົກທັງ 48",
+    "gallery_sub": "Swipe or scrub across every sovereign Asian state's verified parliament or heritage landmark.",
+    "gallery_cluster_cta": "Explore 48-Flag Cluster",
+    "map_eyebrow": "Explore the Map",
+    "map_title": "ແຜນທີ່ 2D ຂອງ 48 ປະເທດອາຊີ",
+    "map_sub": "Hover or tap any country (or small-state pin below) to see who runs elections and open its visual story.",
+    "map_small_states": "Small States:",
+    "dir_eyebrow": "Complete Collection",
+    "dir_title": "ທັງໝົດ 48 ປະເທດອາຊີ",
+    "dir_all_models": "All Models",
+    "dir_search_ph": "Search country, EMB, capital...",
+    "dir_empty": "No sovereign Asian state matches your current filters.",
+    "dir_reset": "Reset filters",
+    "heritage_prefix": "ມໍລະດົກ",
+    "ribbon_aria": "Dual continuous strips of all 48 Asian flags and cultural heritage monuments",
+    "search_ph": "ຄົ້ນຫາ 48 ປະເທດ…",
+    "search_empty": "No country matches",
+    "search_quiz_cta": "48-Flag Cluster & Quiz",
+    "knowledge_kicker": "ຮຽນຮູ້ & ຄຳຖາມ · 48",
+    "knowledge_title": "ຮຽນຮູ້ & ຄຳຖາມ",
+    "knowledge_sub": "ພິພິທະພັນດິຈິຕອນ ແລະ ແອດລາສລັດຖະທຳມະນູນຄອບຄຸມທັງ 48 ປະເທດໃນອາຊີ.",
+    "tab_cluster": "48 Countries",
+    "tab_quiz": "Quick Quiz",
+    "tab_handbook": "Ask & Search",
+    "sr_South Asia": "ອາຊີໃຕ້",
+    "sr_East Asia": "ອາຊີຕາເວັນອອກ",
+    "sr_Southeast Asia": "ອາຊີຕາເວັນອອກສ່ຽງໃຕ້",
+    "sr_Central Asia": "ອາຊີກາງ",
+    "sr_West Asia": "ອາຊີຕາເວັນຕົກ",
+    "verified_label": "ຢືນຢັນ ທັນວາ 2026",
+    "sources_heading": "ແຫຼ່ງຂໍ້ມູນຫຼັກ"
+  },
+  "countries": {
+    "AE": {
+      "name": "ສະຫະລັດອາຣັບເອມີເຣດ",
+      "capital": "ອາບູດາບີ",
+      "emb_name": "ສະຫະລັດອາຣັບເອມີເຣດ — ກອບປຶກສາຫາລື",
+      "emb_native": "اللجنة الوطنية للانتخابات",
+      "chamber_name": "Majlis Watani Itihadi (Federal National Council)",
+      "legal_citation": "ລັດຖະທຳມະນູນ (ສະຫະລັດອາຣັບເອມີເຣດ), ມາດຕາ 68–92",
+      "legal_summary": "ສະຫະລັດອາຣັບເອມີເຣດ — ກອບປຶກສາຫາລື ແມ່ນ ກອບປຶກສາຫາລື ຕັ້ງຢູ່ ອາບູດາບີ. ພື້ນຖານກົດໝາຍ: ລັດຖະທຳມະນູນ (ສະຫະລັດອາຣັບເອມີເຣດ), ມາດຕາ 68–92.",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ Majlis Watani Itihadi (Federal National Council) (Unicameral, Single Non-Transferable Vote (SNTV)).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 25 ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "ລັດຖະທຳມະນູນ (ສະຫະລັດອາຣັບເອມີເຣດ), ມາດຕາ 68–92 · ອາບູດາບີ",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ ສະຫະລັດອາຣັບເອມີເຣດ.",
+      "chamber_sub": "ກອບປຶກສາຫາລື",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · ພື້ນຖານລັດຖະທຳມະນູນ",
+          "detail": "ສະຫະລັດອາຣັບເອມີເຣດ — ກອບປຶກສາຫາລື (ອາບູດາບີ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ເອກະສານກົດໝາຍຫຼັກ",
+          "detail": "ລັດຖະທຳມະນູນ (ສະຫະລັດອາຣັບເອມີເຣດ), ມາດຕາ 68–92"
+        },
+        {
+          "year": "2023",
+          "title": "ການເລືອກຕັ້ງ",
+          "detail": "2023-10-07"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2019-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "ກອບປຶກສາຫາລື",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 25 ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການນຳ ແລະ ການແຕ່ງຕັ້ງ",
+          "title": "ລັດຖະທຳມະນູນ (ສະຫະລັດອາຣັບເອມີເຣດ), ມາດຕາ 68–92",
+          "body": "ອາບູດາບີ"
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Unicameral",
+          "body": "7 Emirates"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "ສະຫະລັດອາຣັບເອມີເຣດ — ກອບປຶກສາຫາລື",
+          "body": "ອາບູດາບີ (2019-11-01)"
+        }
+      ]
+    },
+    "AF": {
+      "name": "ປະເທດອາຟະການິດສະຖານ",
+      "capital": "ຄາບູລ",
+      "emb_name": "ປະເທດອາຟະການິດສະຖານ — ກອບປຶກສາຫາລື",
+      "emb_native": "د افغانستان د ټاکنو خپلواک کمیسیون",
+      "chamber_name": "Wolesi Jirga (House of the People)",
+      "legal_citation": "2004 ລັດຖະທຳມະນູນ (ໂຈະ (2021))",
+      "legal_summary": "ປະເທດອາຟະການິດສະຖານ — ກອບປຶກສາຫາລື ແມ່ນ ກອບປຶກສາຫາລື ຕັ້ງຢູ່ ຄາບູລ. ພື້ນຖານກົດໝາຍ: 2004 ລັດຖະທຳມະນູນ (ໂຈະ (2021)).",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ Wolesi Jirga (House of the People) (Bicameral, Not applicable).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ N/A ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "2004 ລັດຖະທຳມະນູນ (ໂຈະ (2021)) · ຄາບູລ",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ ປະເທດອາຟະການິດສະຖານ.",
+      "chamber_sub": "ກອບປຶກສາຫາລື",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · ພື້ນຖານລັດຖະທຳມະນູນ",
+          "detail": "ປະເທດອາຟະການິດສະຖານ — ກອບປຶກສາຫາລື (ຄາບູລ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ເອກະສານກົດໝາຍຫຼັກ",
+          "detail": "2004 ລັດຖະທຳມະນູນ (ໂຈະ (2021))"
+        },
+        {
+          "year": "2018",
+          "title": "ການເລືອກຕັ້ງ",
+          "detail": "2018-10-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "ກອບປຶກສາຫາລື",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ N/A ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການນຳ ແລະ ການແຕ່ງຕັ້ງ",
+          "title": "2004 ລັດຖະທຳມະນູນ (ໂຈະ (2021))",
+          "body": "ຄາບູລ"
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Bicameral",
+          "body": "34 Provinces"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "ປະເທດອາຟະການິດສະຖານ — ກອບປຶກສາຫາລື",
+          "body": "ຄາບູລ (2018-10-01)"
+        }
+      ]
+    },
+    "AM": {
+      "name": "ປະເທດອາກເມນີ",
+      "capital": "Yerevan",
+      "emb_name": "ປະເທດອາກເມນີ — ຄະນະກຳມະການເອກະລາດ",
+      "emb_native": "Հայաստանի Հանրապետության կենտրոնական ընտրական հանձնաժողով",
+      "chamber_name": "Azgayin Zhoghov (National Assembly)",
+      "legal_citation": "ລັດຖະທຳມະນູນ (ປະເທດອາກເມນີ) (2015), ມາດຕາ 194",
+      "legal_summary": "ປະເທດອາກເມນີ — ຄະນະກຳມະການເອກະລາດ ແມ່ນ ຄະນະກຳມະການເອກະລາດ ຕັ້ງຢູ່ Yerevan. ພື້ນຖານກົດໝາຍ: ລັດຖະທຳມະນູນ (ປະເທດອາກເມນີ) (2015), ມາດຕາ 194.",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ Azgayin Zhoghov (National Assembly) (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "ລັດຖະທຳມະນູນ (ປະເທດອາກເມນີ) (2015), ມາດຕາ 194 · Yerevan",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ ປະເທດອາກເມນີ.",
+      "chamber_sub": "105 · West Asia",
+      "timeline": [
+        {
+          "year": "1995",
+          "title": "01 · ພື້ນຖານລັດຖະທຳມະນູນ",
+          "detail": "ປະເທດອາກເມນີ — ຄະນະກຳມະການເອກະລາດ (Yerevan)"
+        },
+        {
+          "year": "Charter",
+          "title": "ເອກະສານກົດໝາຍຫຼັກ",
+          "detail": "ລັດຖະທຳມະນູນ (ປະເທດອາກເມນີ) (2015), ມາດຕາ 194"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "18",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການເລືອກຕັ້ງ",
+          "title": "List Proportional Representation",
+          "body": "ຈັດການເລືອກຕັ້ງສຳລັບ Azgayin Zhoghov (National Assembly) (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Unicameral",
+          "body": "11 (10 Marzer & Yerevan Capital)"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "ປະເທດອາກເມນີ — ຄະນະກຳມະການເອກະລາດ",
+          "body": "Yerevan (2026-06-07)"
+        }
+      ]
+    },
+    "AZ": {
+      "name": "ປະເທດອາແຊກໄບຊານ",
+      "capital": "ບາກູ",
+      "emb_name": "ປະເທດອາແຊກໄບຊານ — ຄະນະກຳມະການເອກະລາດ",
+      "emb_native": "Azərbaycan Respublikasının Mərkəzi Seçki Komissiyası",
+      "chamber_name": "Milli Majlis (National Assembly)",
+      "legal_citation": "ລັດຖະທຳມະນູນ (ປະເທດອາແຊກໄບຊານ)",
+      "legal_summary": "ປະເທດອາແຊກໄບຊານ — ຄະນະກຳມະການເອກະລາດ ແມ່ນ ຄະນະກຳມະການເອກະລາດ ຕັ້ງຢູ່ ບາກູ. ພື້ນຖານກົດໝາຍ: ລັດຖະທຳມະນູນ (ປະເທດອາແຊກໄບຊານ).",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ Milli Majlis (National Assembly) (Unicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "ລັດຖະທຳມະນູນ (ປະເທດອາແຊກໄບຊານ) · ບາກູ",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ ປະເທດອາແຊກໄບຊານ.",
+      "chamber_sub": "125 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · ພື້ນຖານລັດຖະທຳມະນູນ",
+          "detail": "ປະເທດອາແຊກໄບຊານ — ຄະນະກຳມະການເອກະລາດ (ບາກູ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ເອກະສານກົດໝາຍຫຼັກ",
+          "detail": "ລັດຖະທຳມະນູນ (ປະເທດອາແຊກໄບຊານ)"
+        },
+        {
+          "year": "2024",
+          "title": "ການເລືອກຕັ້ງ",
+          "detail": "2024-09-01"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "18",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການເລືອກຕັ້ງ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "ຈັດການເລືອກຕັ້ງສຳລັບ Milli Majlis (National Assembly) (Unicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Unicameral",
+          "body": "66 Districts, 12 Cities & 1 Autonomous Republic (Nakhchivan)"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "ປະເທດອາແຊກໄບຊານ — ຄະນະກຳມະການເອກະລາດ",
+          "body": "ບາກູ (2005-01-01)"
+        }
+      ]
+    },
+    "BD": {
+      "name": "ປະເທດບັງກລາເທດ",
+      "capital": "ທາກາ",
+      "emb_name": "ປະເທດບັງກລາເທດ — ຄະນະກຳມະການເອກະລາດ",
+      "emb_native": "বাংলাদেশ নির্বাচন কমিশন",
+      "chamber_name": "Jatiya Sangsad (Parliament)",
+      "legal_citation": "ລັດຖະທຳມະນູນ (ປະເທດບັງກລາເທດ), ມາດຕາ 118–126",
+      "legal_summary": "ປະເທດບັງກລາເທດ — ຄະນະກຳມະການເອກະລາດ ແມ່ນ ຄະນະກຳມະການເອກະລາດ ຕັ້ງຢູ່ ທາກາ. ພື້ນຖານກົດໝາຍ: ລັດຖະທຳມະນູນ (ປະເທດບັງກລາເທດ), ມາດຕາ 118–126.",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "ລັດຖະທຳມະນູນ (ປະເທດບັງກລາເທດ), ມາດຕາ 118–126 · ທາກາ",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ ປະເທດບັງກລາເທດ.",
+      "chamber_sub": "350 · South Asia",
+      "timeline": [
+        {
+          "year": "1972",
+          "title": "01 · ພື້ນຖານລັດຖະທຳມະນູນ",
+          "detail": "ປະເທດບັງກລາເທດ — ຄະນະກຳມະການເອກະລາດ (ທາກາ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ເອກະສານກົດໝາຍຫຼັກ",
+          "detail": "ລັດຖະທຳມະນູນ (ປະເທດບັງກລາເທດ), ມາດຕາ 118–126"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "18",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການເລືອກຕັ້ງ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "ຈັດການເລືອກຕັ້ງສຳລັບ Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Unicameral",
+          "body": "8 Divisions (64 Districts)"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "ປະເທດບັງກລາເທດ — ຄະນະກຳມະການເອກະລາດ",
+          "body": "ທາກາ (2026-02-12)"
+        }
+      ]
+    },
+    "BH": {
+      "name": "ປະເທດບາເຣນ",
+      "capital": "Manama",
+      "emb_name": "ປະເທດບາເຣນ — ລັດຖະບານ / ກະຊວງ",
+      "emb_native": "اللجنة العليا للإشراف على سلامة الانتخاب",
+      "chamber_name": "Majlis Al-Nuwab (Council of Representatives)",
+      "legal_citation": "2002 ລັດຖະທຳມະນູນ (ປະເທດບາເຣນ)",
+      "legal_summary": "ປະເທດບາເຣນ — ລັດຖະບານ / ກະຊວງ ແມ່ນ ລັດຖະບານ / ກະຊວງ ຕັ້ງຢູ່ Manama. ພື້ນຖານກົດໝາຍ: 2002 ລັດຖະທຳມະນູນ (ປະເທດບາເຣນ).",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 20 ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "2002 ລັດຖະທຳມະນູນ (ປະເທດບາເຣນ) · Manama",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ ປະເທດບາເຣນ.",
+      "chamber_sub": "40 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · ພື້ນຖານລັດຖະທຳມະນູນ",
+          "detail": "ປະເທດບາເຣນ — ລັດຖະບານ / ກະຊວງ (Manama)"
+        },
+        {
+          "year": "Charter",
+          "title": "ເອກະສານກົດໝາຍຫຼັກ",
+          "detail": "2002 ລັດຖະທຳມະນູນ (ປະເທດບາເຣນ)"
+        },
+        {
+          "year": "2022",
+          "title": "ການເລືອກຕັ້ງ",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2022-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "20",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 20 ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການເລືອກຕັ້ງ",
+          "title": "Two-Round Majority",
+          "body": "ຈັດການເລືອກຕັ້ງສຳລັບ Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority)."
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Bicameral",
+          "body": "4 Governorates"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "ປະເທດບາເຣນ — ລັດຖະບານ / ກະຊວງ",
+          "body": "Manama (2022-11-01)"
+        }
+      ]
+    },
+    "BN": {
+      "name": "ປະເທດບູໄນ",
+      "capital": "ບັນດາເຊີລີເບີກາວັນ",
+      "emb_name": "ປະເທດບູໄນ — ກອບປຶກສາຫາລື",
+      "emb_native": "Majlis Mesyuarat Negeri",
+      "chamber_name": "Majlis Mesyuarat Negara (Legislative Council)",
+      "legal_citation": "1959 ລັດຖະທຳມະນູນ (ໂຈະ (1962))",
+      "legal_summary": "ປະເທດບູໄນ — ກອບປຶກສາຫາລື ແມ່ນ ກອບປຶກສາຫາລື ຕັ້ງຢູ່ ບັນດາເຊີລີເບີກາວັນ. ພື້ນຖານກົດໝາຍ: 1959 ລັດຖະທຳມະນູນ (ໂຈະ (1962)).",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ Majlis Mesyuarat Negara (Legislative Council) (Unicameral, Consultative (Appointed Council)).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ N/A ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "1959 ລັດຖະທຳມະນູນ (ໂຈະ (1962)) · ບັນດາເຊີລີເບີກາວັນ",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ ປະເທດບູໄນ.",
+      "chamber_sub": "ກອບປຶກສາຫາລື",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "ເອກະສານກົດໝາຍຫຼັກ",
+          "detail": "1959 ລັດຖະທຳມະນູນ (ໂຈະ (1962))"
+        },
+        {
+          "year": "2023",
+          "title": "ການເລືອກຕັ້ງ",
+          "detail": "2023-01-20"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2023-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "ກອບປຶກສາຫາລື",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ N/A ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການນຳ ແລະ ການແຕ່ງຕັ້ງ",
+          "title": "1959 ລັດຖະທຳມະນູນ (ໂຈະ (1962))",
+          "body": "ບັນດາເຊີລີເບີກາວັນ"
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Unicameral",
+          "body": "4 Districts (Daerah)"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "ປະເທດບູໄນ — ກອບປຶກສາຫາລື",
+          "body": "ບັນດາເຊີລີເບີກາວັນ (2023-05-01)"
+        }
+      ]
+    },
+    "BT": {
+      "name": "ປະເທດພູຖານ",
+      "capital": "ທິມພູ",
+      "emb_name": "ປະເທດພູຖານ — ຄະນະກຳມະການເອກະລາດ",
+      "emb_native": "རྒྱལ་ཡོངས་འོས་བསྡུའི་ལྷན་ཚོགས།",
+      "chamber_name": "Tshogdu (National Assembly)",
+      "legal_citation": "ລັດຖະທຳມະນູນ (ລາຊະອານາຈັກ ປະເທດພູຖານ), ມາດຕາ 24",
+      "legal_summary": "ປະເທດພູຖານ — ຄະນະກຳມະການເອກະລາດ ແມ່ນ ຄະນະກຳມະການເອກະລາດ ຕັ້ງຢູ່ ທິມພູ. ພື້ນຖານກົດໝາຍ: ລັດຖະທຳມະນູນ (ລາຊະອານາຈັກ ປະເທດພູຖານ), ມາດຕາ 24.",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "ລັດຖະທຳມະນູນ (ລາຊະອານາຈັກ ປະເທດພູຖານ), ມາດຕາ 24 · ທິມພູ",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ ປະເທດພູຖານ.",
+      "chamber_sub": "47 · South Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · ພື້ນຖານລັດຖະທຳມະນູນ",
+          "detail": "ປະເທດພູຖານ — ຄະນະກຳມະການເອກະລາດ (ທິມພູ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ເອກະສານກົດໝາຍຫຼັກ",
+          "detail": "ລັດຖະທຳມະນູນ (ລາຊະອານາຈັກ ປະເທດພູຖານ), ມາດຕາ 24"
+        },
+        {
+          "year": "2024",
+          "title": "ການເລືອກຕັ້ງ",
+          "detail": "2024-01-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "18",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການເລືອກຕັ້ງ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "ຈັດການເລືອກຕັ້ງສຳລັບ Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Bicameral",
+          "body": "20 Dzongkhags (Districts)"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "ປະເທດພູຖານ — ຄະນະກຳມະການເອກະລາດ",
+          "body": "ທິມພູ (2018-10-01)"
+        }
+      ]
+    },
+    "CN": {
+      "name": "ປະເທດຈີນ",
+      "capital": "ປັກກິ່ງ",
+      "emb_name": "ປະເທດຈີນ — ລັດຖະບານ / ກະຊວງ",
+      "emb_native": "全国人民代表大会常务委员会",
+      "chamber_name": "Quanguo Renmin Daibiao Dahui (National People's Congress)",
+      "legal_citation": "ລັດຖະທຳມະນູນ (ສາທາລະນະລັດປະຊາຊົນ ປະເທດຈີນ) (1982)",
+      "legal_summary": "ປະເທດຈີນ — ລັດຖະບານ / ກະຊວງ ແມ່ນ ລັດຖະບານ / ກະຊວງ ຕັ້ງຢູ່ ປັກກິ່ງ. ພື້ນຖານກົດໝາຍ: ລັດຖະທຳມະນູນ (ສາທາລະນະລັດປະຊາຊົນ ປະເທດຈີນ) (1982).",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ Quanguo Renmin Daibiao Dahui (National People's Congress) (Unicameral, Indirect Tiered Congress).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "ລັດຖະທຳມະນູນ (ສາທາລະນະລັດປະຊາຊົນ ປະເທດຈີນ) (1982) · ປັກກິ່ງ",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ ປະເທດຈີນ.",
+      "chamber_sub": "2,977 · East Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · ພື້ນຖານລັດຖະທຳມະນູນ",
+          "detail": "ປະເທດຈີນ — ລັດຖະບານ / ກະຊວງ (ປັກກິ່ງ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ເອກະສານກົດໝາຍຫຼັກ",
+          "detail": "ລັດຖະທຳມະນູນ (ສາທາລະນະລັດປະຊາຊົນ ປະເທດຈີນ) (1982)"
+        },
+        {
+          "year": "2023",
+          "title": "ການເລືອກຕັ້ງ",
+          "detail": "2023-03-05"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "18",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການເລືອກຕັ້ງ",
+          "title": "Indirect Tiered Congress",
+          "body": "ຈັດການເລືອກຕັ້ງສຳລັບ Quanguo Renmin Daibiao Dahui (National People's Congress) (Unicameral, Indirect Tiered Congress)."
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Unicameral",
+          "body": "34 (23 Provinces, 5 Autonomous Regions, 4 Municipalities & 2 SARs)"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "ປະເທດຈີນ — ລັດຖະບານ / ກະຊວງ",
+          "body": "ປັກກິ່ງ (2020-01-01)"
+        }
+      ]
+    },
+    "CY": {
+      "name": "ປະເທດໄຊປຣັດ",
+      "capital": "Nicosia",
+      "emb_name": "ປະເທດໄຊປຣັດ — ລັດຖະບານ / ກະຊວງ",
+      "emb_native": "Κεντρική Υπηρεσία Εκλογών",
+      "chamber_name": "Vouli Antiprosopon (House of Representatives)",
+      "legal_citation": "ລັດຖະທຳມະນູນ (ສາທາລະນະລັດ ປະເທດໄຊປຣັດ) (1960), ມາດຕາ 62",
+      "legal_summary": "ປະເທດໄຊປຣັດ — ລັດຖະບານ / ກະຊວງ ແມ່ນ ລັດຖະບານ / ກະຊວງ ຕັ້ງຢູ່ Nicosia. ພື້ນຖານກົດໝາຍ: ລັດຖະທຳມະນູນ (ສາທາລະນະລັດ ປະເທດໄຊປຣັດ) (1960), ມາດຕາ 62.",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "ລັດຖະທຳມະນູນ (ສາທາລະນະລັດ ປະເທດໄຊປຣັດ) (1960), ມາດຕາ 62 · Nicosia",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ ປະເທດໄຊປຣັດ.",
+      "chamber_sub": "56 · West Asia",
+      "timeline": [
+        {
+          "year": "1960",
+          "title": "01 · ພື້ນຖານລັດຖະທຳມະນູນ",
+          "detail": "ປະເທດໄຊປຣັດ — ລັດຖະບານ / ກະຊວງ (Nicosia)"
+        },
+        {
+          "year": "Charter",
+          "title": "ເອກະສານກົດໝາຍຫຼັກ",
+          "detail": "ລັດຖະທຳມະນູນ (ສາທາລະນະລັດ ປະເທດໄຊປຣັດ) (1960), ມາດຕາ 62"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "18",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການເລືອກຕັ້ງ",
+          "title": "List Proportional Representation",
+          "body": "ຈັດການເລືອກຕັ້ງສຳລັບ Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "ປະເທດໄຊປຣັດ — ລັດຖະບານ / ກະຊວງ",
+          "body": "Nicosia (2021-06-01)"
+        }
+      ]
+    },
+    "GE": {
+      "name": "ປະເທດຊອກຊີ",
+      "capital": "Tbilisi",
+      "emb_name": "ປະເທດຊອກຊີ — ຄະນະກຳມະການເອກະລາດ",
+      "emb_native": "საქართველოს ცენტრალური საარჩევნო კომისია",
+      "chamber_name": "Sakartvelos Parlamenti (Parliament)",
+      "legal_citation": "ລັດຖະທຳມະນູນ (ປະເທດຊອກຊີ)",
+      "legal_summary": "ປະເທດຊອກຊີ — ຄະນະກຳມະການເອກະລາດ ແມ່ນ ຄະນະກຳມະການເອກະລາດ ຕັ້ງຢູ່ Tbilisi. ພື້ນຖານກົດໝາຍ: ລັດຖະທຳມະນູນ (ປະເທດຊອກຊີ).",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ Sakartvelos Parlamenti (Parliament) (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "ລັດຖະທຳມະນູນ (ປະເທດຊອກຊີ) · Tbilisi",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ ປະເທດຊອກຊີ.",
+      "chamber_sub": "150 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · ພື້ນຖານລັດຖະທຳມະນູນ",
+          "detail": "ປະເທດຊອກຊີ — ຄະນະກຳມະການເອກະລາດ (Tbilisi)"
+        },
+        {
+          "year": "Charter",
+          "title": "ເອກະສານກົດໝາຍຫຼັກ",
+          "detail": "ລັດຖະທຳມະນູນ (ປະເທດຊອກຊີ)"
+        },
+        {
+          "year": "2024",
+          "title": "ການເລືອກຕັ້ງ",
+          "detail": "2024-10-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "18",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການເລືອກຕັ້ງ",
+          "title": "List Proportional Representation",
+          "body": "ຈັດການເລືອກຕັ້ງສຳລັບ Sakartvelos Parlamenti (Parliament) (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Unicameral",
+          "body": "12 (9 Regions, 2 Autonomous Republics & Tbilisi Capital)"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "ປະເທດຊອກຊີ — ຄະນະກຳມະການເອກະລາດ",
+          "body": "Tbilisi (2005-01-01)"
+        }
+      ]
+    },
+    "ID": {
+      "name": "ປະເທດອິນໂດເນເຊຍ",
+      "capital": "ຈາກາຕາ",
+      "emb_name": "ປະເທດອິນໂດເນເຊຍ — ຄະນະກຳມະການເອກະລາດ",
+      "emb_native": "Komisi Pemilihan Umum Republik Indonesia",
+      "chamber_name": "Dewan Perwakilan Rakyat (House of Representatives)",
+      "legal_citation": "1945 ລັດຖະທຳມະນູນ (ມາດຕາ 22E)",
+      "legal_summary": "ປະເທດອິນໂດເນເຊຍ — ຄະນະກຳມະການເອກະລາດ ແມ່ນ ຄະນະກຳມະການເອກະລາດ ຕັ້ງຢູ່ ຈາກາຕາ. ພື້ນຖານກົດໝາຍ: 1945 ລັດຖະທຳມະນູນ (ມາດຕາ 22E).",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 17 ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "1945 ລັດຖະທຳມະນູນ (ມາດຕາ 22E) · ຈາກາຕາ",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ ປະເທດອິນໂດເນເຊຍ.",
+      "chamber_sub": "580 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · ພື້ນຖານລັດຖະທຳມະນູນ",
+          "detail": "ປະເທດອິນໂດເນເຊຍ — ຄະນະກຳມະການເອກະລາດ (ຈາກາຕາ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ເອກະສານກົດໝາຍຫຼັກ",
+          "detail": "1945 ລັດຖະທຳມະນູນ (ມາດຕາ 22E)"
+        },
+        {
+          "year": "2024",
+          "title": "ການເລືອກຕັ້ງ",
+          "detail": "2024-02-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "17",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 17 ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການເລືອກຕັ້ງ",
+          "title": "List Proportional Representation",
+          "body": "ຈັດການເລືອກຕັ້ງສຳລັບ Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Unicameral",
+          "body": "38 Provinces (including Special Regions)"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "ປະເທດອິນໂດເນເຊຍ — ຄະນະກຳມະການເອກະລາດ",
+          "body": "ຈາກາຕາ (2024-02-01)"
+        }
+      ]
+    },
+    "IL": {
+      "name": "ປະເທດອິດສະຣາແອນ",
+      "capital": "ເຢ​ຣູ​ຊາ​ເລັມ",
+      "emb_name": "ປະເທດອິດສະຣາແອນ — ການຕິດຕາມແບບປະສົມ",
+      "emb_native": "ועדת הבחירות המרכזית",
+      "chamber_name": "Knesset (Parliament)",
+      "legal_citation": "ກົດໝາຍພື້ນຖານ: ເຄເນັດ (1958)",
+      "legal_summary": "ປະເທດອິດສະຣາແອນ — ການຕິດຕາມແບບປະສົມ ແມ່ນ ການຕິດຕາມແບບປະສົມ ຕັ້ງຢູ່ ເຢ​ຣູ​ຊາ​ເລັມ. ພື້ນຖານກົດໝາຍ: ກົດໝາຍພື້ນຖານ: ເຄເນັດ (1958).",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ Knesset (Parliament) (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "ກົດໝາຍພື້ນຖານ: ເຄເນັດ (1958) · ເຢ​ຣູ​ຊາ​ເລັມ",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ ປະເທດອິດສະຣາແອນ.",
+      "chamber_sub": "120 · West Asia",
+      "timeline": [
+        {
+          "year": "1949",
+          "title": "01 · ພື້ນຖານລັດຖະທຳມະນູນ",
+          "detail": "ປະເທດອິດສະຣາແອນ — ການຕິດຕາມແບບປະສົມ (ເຢ​ຣູ​ຊາ​ເລັມ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ເອກະສານກົດໝາຍຫຼັກ",
+          "detail": "ກົດໝາຍພື້ນຖານ: ເຄເນັດ (1958)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "18",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການເລືອກຕັ້ງ",
+          "title": "List Proportional Representation",
+          "body": "ຈັດການເລືອກຕັ້ງສຳລັບ Knesset (Parliament) (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "ປະເທດອິດສະຣາແອນ — ການຕິດຕາມແບບປະສົມ",
+          "body": "ເຢ​ຣູ​ຊາ​ເລັມ (2005-01-01)"
+        }
+      ]
+    },
+    "IN": {
+      "name": "ປະເທດອິນເດຍ",
+      "capital": "ນິວເດລີ",
+      "emb_name": "ປະເທດອິນເດຍ — ຄະນະກຳມະການເອກະລາດ",
+      "emb_native": "भारत निर्वाचन आयोग",
+      "chamber_name": "Lok Sabha (House of the People)",
+      "legal_citation": "ລັດຖະທຳມະນູນ (ປະເທດອິນເດຍ), ມາດຕາ 324",
+      "legal_summary": "ປະເທດອິນເດຍ — ຄະນະກຳມະການເອກະລາດ ແມ່ນ ຄະນະກຳມະການເອກະລາດ ຕັ້ງຢູ່ ນິວເດລີ. ພື້ນຖານກົດໝາຍ: ລັດຖະທຳມະນູນ (ປະເທດອິນເດຍ), ມາດຕາ 324.",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ Lok Sabha (House of the People) (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "ລັດຖະທຳມະນູນ (ປະເທດອິນເດຍ), ມາດຕາ 324 · ນິວເດລີ",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ ປະເທດອິນເດຍ.",
+      "chamber_sub": "543 · South Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · ພື້ນຖານລັດຖະທຳມະນູນ",
+          "detail": "ລັດຖະທຳມະນູນ (ປະເທດອິນເດຍ), ມາດຕາ 324 · 1950"
+        },
+        {
+          "year": "1951",
+          "title": "ເອກະສານກົດໝາຍຫຼັກ",
+          "detail": "ປະເທດອິນເດຍ — ຄະນະກຳມະການເອກະລາດ · 1951"
+        },
+        {
+          "year": "2013",
+          "title": "EVM + VVPAT",
+          "detail": "EVM + VVPAT · 2013"
+        },
+        {
+          "year": "2023",
+          "title": "ການນຳ ແລະ ການແຕ່ງຕັ້ງ",
+          "detail": "ປະເທດອິນເດຍ — ຄະນະກຳມະການເອກະລາດ · 2023"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "18",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການເລືອກຕັ້ງ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "ຈັດການເລືອກຕັ້ງສຳລັບ Lok Sabha (House of the People) (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Bicameral",
+          "body": "36 (28 States & 8 Union Territories)"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "ປະເທດອິນເດຍ — ຄະນະກຳມະການເອກະລາດ",
+          "body": "ນິວເດລີ (2022-08-01)"
+        }
+      ]
+    },
+    "IQ": {
+      "name": "Iraq",
+      "capital": "Baghdad",
+      "emb_name": "Iraq — ຄະນະກຳມະການເອກະລາດ",
+      "emb_native": "المفوضية العليا المستقلة للانتخابات",
+      "chamber_name": "Council of Representatives of Iraq",
+      "legal_citation": "2005 ລັດຖະທຳມະນູນ (Iraq), ມາດຕາ 102",
+      "legal_summary": "Iraq — ຄະນະກຳມະການເອກະລາດ ແມ່ນ ຄະນະກຳມະການເອກະລາດ ຕັ້ງຢູ່ Baghdad. ພື້ນຖານກົດໝາຍ: 2005 ລັດຖະທຳມະນູນ (Iraq), ມາດຕາ 102.",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "2005 ລັດຖະທຳມະນູນ (Iraq), ມາດຕາ 102 · Baghdad",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ Iraq.",
+      "chamber_sub": "329 · West Asia",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · ພື້ນຖານລັດຖະທຳມະນູນ",
+          "detail": "Iraq — ຄະນະກຳມະການເອກະລາດ (Baghdad)"
+        },
+        {
+          "year": "Charter",
+          "title": "ເອກະສານກົດໝາຍຫຼັກ",
+          "detail": "2005 ລັດຖະທຳມະນູນ (Iraq), ມາດຕາ 102"
+        },
+        {
+          "year": "2025",
+          "title": "ການເລືອກຕັ້ງ",
+          "detail": "2025-11-11"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2022-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "18",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການເລືອກຕັ້ງ",
+          "title": "Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)",
+          "body": "ຈັດການເລືອກຕັ້ງສຳລັບ Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7))."
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Unicameral",
+          "body": "19 Governorates (including 4 in Kurdistan Region)"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "Iraq — ຄະນະກຳມະການເອກະລາດ",
+          "body": "Baghdad (2022-01-01)"
+        }
+      ]
+    },
+    "IR": {
+      "name": "ປະເທດອີຣານ",
+      "capital": "ເຕເຮຣານ",
+      "emb_name": "ປະເທດອີຣານ — ການຕິດຕາມແບບປະສົມ",
+      "emb_native": "شورای نگهبان و ستاد انتخابات کشور",
+      "chamber_name": "Majles Shoraye Eslami (Islamic Parliament of Iran)",
+      "legal_citation": "ລັດຖະທຳມະນູນ (ສາທາລະນະລັດອິດສະລາມ ປະເທດອີຣານ), ມາດຕາ 99",
+      "legal_summary": "ປະເທດອີຣານ — ການຕິດຕາມແບບປະສົມ ແມ່ນ ການຕິດຕາມແບບປະສົມ ຕັ້ງຢູ່ ເຕເຮຣານ. ພື້ນຖານກົດໝາຍ: ລັດຖະທຳມະນູນ (ສາທາລະນະລັດອິດສະລາມ ປະເທດອີຣານ), ມາດຕາ 99.",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ Majles Shoraye Eslami (Islamic Parliament of Iran) (Unicameral, Two-Round Majority).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "ລັດຖະທຳມະນູນ (ສາທາລະນະລັດອິດສະລາມ ປະເທດອີຣານ), ມາດຕາ 99 · ເຕເຮຣານ",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ ປະເທດອີຣານ.",
+      "chamber_sub": "290 · South Asia",
+      "timeline": [
+        {
+          "year": "1979",
+          "title": "01 · ພື້ນຖານລັດຖະທຳມະນູນ",
+          "detail": "ປະເທດອີຣານ — ການຕິດຕາມແບບປະສົມ (ເຕເຮຣານ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ເອກະສານກົດໝາຍຫຼັກ",
+          "detail": "ລັດຖະທຳມະນູນ (ສາທາລະນະລັດອິດສະລາມ ປະເທດອີຣານ), ມາດຕາ 99"
+        },
+        {
+          "year": "2024",
+          "title": "ການເລືອກຕັ້ງ",
+          "detail": "2024-05-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2022-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "18",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການເລືອກຕັ້ງ",
+          "title": "Two-Round Majority",
+          "body": "ຈັດການເລືອກຕັ້ງສຳລັບ Majles Shoraye Eslami (Islamic Parliament of Iran) (Unicameral, Two-Round Majority)."
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Unicameral",
+          "body": "31 Provinces"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "ປະເທດອີຣານ — ການຕິດຕາມແບບປະສົມ",
+          "body": "ເຕເຮຣານ (2022-05-01)"
+        }
+      ]
+    },
+    "JO": {
+      "name": "ປະເທດຊອກດານີ",
+      "capital": "Amman",
+      "emb_name": "ປະເທດຊອກດານີ — ຄະນະກຳມະການເອກະລາດ",
+      "emb_native": "الهيئة المستقلة للانتخاب",
+      "chamber_name": "Majlis Al-Nuwaab (House of Representatives)",
+      "legal_citation": "ລັດຖະທຳມະນູນ (ປະເທດຊອກດານີ) (2011 ການປັບປຸງ), ມາດຕາ 67",
+      "legal_summary": "ປະເທດຊອກດານີ — ຄະນະກຳມະການເອກະລາດ ແມ່ນ ຄະນະກຳມະການເອກະລາດ ຕັ້ງຢູ່ Amman. ພື້ນຖານກົດໝາຍ: ລັດຖະທຳມະນູນ (ປະເທດຊອກດານີ) (2011 ການປັບປຸງ), ມາດຕາ 67.",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "ລັດຖະທຳມະນູນ (ປະເທດຊອກດານີ) (2011 ການປັບປຸງ), ມາດຕາ 67 · Amman",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ ປະເທດຊອກດານີ.",
+      "chamber_sub": "138 · West Asia",
+      "timeline": [
+        {
+          "year": "2012",
+          "title": "01 · ພື້ນຖານລັດຖະທຳມະນູນ",
+          "detail": "ປະເທດຊອກດານີ — ຄະນະກຳມະການເອກະລາດ (Amman)"
+        },
+        {
+          "year": "Charter",
+          "title": "ເອກະສານກົດໝາຍຫຼັກ",
+          "detail": "ລັດຖະທຳມະນູນ (ປະເທດຊອກດານີ) (2011 ການປັບປຸງ), ມາດຕາ 67"
+        },
+        {
+          "year": "2024",
+          "title": "ການເລືອກຕັ້ງ",
+          "detail": "2024-09-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2024-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "18",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການເລືອກຕັ້ງ",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "ຈັດການເລືອກຕັ້ງສຳລັບ Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot)."
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Bicameral",
+          "body": "12 Governorates"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "ປະເທດຊອກດານີ — ຄະນະກຳມະການເອກະລາດ",
+          "body": "Amman (2024-10-01)"
+        }
+      ]
+    },
+    "JP": {
+      "name": "ປະເທດຍີ່ປຸ່ນ",
+      "capital": "ໂຕກຽວ",
+      "emb_name": "ປະເທດຍີ່ປຸ່ນ — ລັດຖະບານ / ກະຊວງ",
+      "emb_native": "中央選挙管理会",
+      "chamber_name": "Shugiin (House of Representatives)",
+      "legal_citation": "ລັດຖະທຳມະນູນ (ປະເທດຍີ່ປຸ່ນ) (1947), ມາດຕາ 43–47",
+      "legal_summary": "ປະເທດຍີ່ປຸ່ນ — ລັດຖະບານ / ກະຊວງ ແມ່ນ ລັດຖະບານ / ກະຊວງ ຕັ້ງຢູ່ ໂຕກຽວ. ພື້ນຖານກົດໝາຍ: ລັດຖະທຳມະນູນ (ປະເທດຍີ່ປຸ່ນ) (1947), ມາດຕາ 43–47.",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ Shugiin (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "ລັດຖະທຳມະນູນ (ປະເທດຍີ່ປຸ່ນ) (1947), ມາດຕາ 43–47 · ໂຕກຽວ",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ ປະເທດຍີ່ປຸ່ນ.",
+      "chamber_sub": "465 · East Asia",
+      "timeline": [
+        {
+          "year": "1952",
+          "title": "01 · ພື້ນຖານລັດຖະທຳມະນູນ",
+          "detail": "ປະເທດຍີ່ປຸ່ນ — ລັດຖະບານ / ກະຊວງ (ໂຕກຽວ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ເອກະສານກົດໝາຍຫຼັກ",
+          "detail": "ລັດຖະທຳມະນູນ (ປະເທດຍີ່ປຸ່ນ) (1947), ມາດຕາ 43–47"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "18",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການເລືອກຕັ້ງ",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "ຈັດການເລືອກຕັ້ງສຳລັບ Shugiin (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot)."
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Bicameral",
+          "body": "47 Prefectures"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "ປະເທດຍີ່ປຸ່ນ — ລັດຖະບານ / ກະຊວງ",
+          "body": "ໂຕກຽວ (2022-07-01)"
+        }
+      ]
+    },
+    "KG": {
+      "name": "ປະເທດກຽກກິດສະຖານ",
+      "capital": "ບິສເຄກ",
+      "emb_name": "ປະເທດກຽກກິດສະຖານ — ຄະນະກຳມະການເອກະລາດ",
+      "emb_native": "Кыргыз Республикасынын Борбордук шайлоо комиссиясы",
+      "chamber_name": "Jogorku Kenesh (Supreme Council)",
+      "legal_citation": "ລັດຖະທຳມະນູນ (ປະເທດກຽກກິດສະຖານ) (2021), ມາດຕາ 2 & 107",
+      "legal_summary": "ປະເທດກຽກກິດສະຖານ — ຄະນະກຳມະການເອກະລາດ ແມ່ນ ຄະນະກຳມະການເອກະລາດ ຕັ້ງຢູ່ ບິສເຄກ. ພື້ນຖານກົດໝາຍ: ລັດຖະທຳມະນູນ (ປະເທດກຽກກິດສະຖານ) (2021), ມາດຕາ 2 & 107.",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ Jogorku Kenesh (Supreme Council) (Unicameral, Single Non-Transferable Vote (SNTV)).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "ລັດຖະທຳມະນູນ (ປະເທດກຽກກິດສະຖານ) (2021), ມາດຕາ 2 & 107 · ບິສເຄກ",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ ປະເທດກຽກກິດສະຖານ.",
+      "chamber_sub": "90 · Central Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · ພື້ນຖານລັດຖະທຳມະນູນ",
+          "detail": "ປະເທດກຽກກິດສະຖານ — ຄະນະກຳມະການເອກະລາດ (ບິສເຄກ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ເອກະສານກົດໝາຍຫຼັກ",
+          "detail": "ລັດຖະທຳມະນູນ (ປະເທດກຽກກິດສະຖານ) (2021), ມາດຕາ 2 & 107"
+        },
+        {
+          "year": "2025",
+          "title": "ການເລືອກຕັ້ງ",
+          "detail": "2025-11-30"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2021-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "18",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການເລືອກຕັ້ງ",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "ຈັດການເລືອກຕັ້ງສຳລັບ Jogorku Kenesh (Supreme Council) (Unicameral, Single Non-Transferable Vote (SNTV))."
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Unicameral",
+          "body": "9 (7 Regions & 2 Cities: Bishkek, Osh)"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "ປະເທດກຽກກິດສະຖານ — ຄະນະກຳມະການເອກະລາດ",
+          "body": "ບິສເຄກ (2021-11-01)"
+        }
+      ]
+    },
+    "KH": {
+      "name": "ປະເທດກຳປູເຈຍ",
+      "capital": "ພະນົມເປນ",
+      "emb_name": "ປະເທດກຳປູເຈຍ — ຄະນະກຳມະການເອກະລາດ",
+      "emb_native": "គណៈកម្មាធិការជាតិរៀបចំការបោះឆ្នោត",
+      "chamber_name": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly)",
+      "legal_citation": "ລັດຖະທຳມະນູນ (ປະເທດກຳປູເຈຍ) (ມາດຕາ 150 ໃໝ່)",
+      "legal_summary": "ປະເທດກຳປູເຈຍ — ຄະນະກຳມະການເອກະລາດ ແມ່ນ ຄະນະກຳມະການເອກະລາດ ຕັ້ງຢູ່ ພະນົມເປນ. ພື້ນຖານກົດໝາຍ: ລັດຖະທຳມະນູນ (ປະເທດກຳປູເຈຍ) (ມາດຕາ 150 ໃໝ່).",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "ລັດຖະທຳມະນູນ (ປະເທດກຳປູເຈຍ) (ມາດຕາ 150 ໃໝ່) · ພະນົມເປນ",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ ປະເທດກຳປູເຈຍ.",
+      "chamber_sub": "125 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1997",
+          "title": "01 · ພື້ນຖານລັດຖະທຳມະນູນ",
+          "detail": "ປະເທດກຳປູເຈຍ — ຄະນະກຳມະການເອກະລາດ (ພະນົມເປນ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ເອກະສານກົດໝາຍຫຼັກ",
+          "detail": "ລັດຖະທຳມະນູນ (ປະເທດກຳປູເຈຍ) (ມາດຕາ 150 ໃໝ່)"
+        },
+        {
+          "year": "2023",
+          "title": "ການເລືອກຕັ້ງ",
+          "detail": "2023-07-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2019-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "18",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການເລືອກຕັ້ງ",
+          "title": "List Proportional Representation",
+          "body": "ຈັດການເລືອກຕັ້ງສຳລັບ Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Bicameral",
+          "body": "25 (24 Provinces & Phnom Penh Municipality)"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "ປະເທດກຳປູເຈຍ — ຄະນະກຳມະການເອກະລາດ",
+          "body": "ພະນົມເປນ (2019-12-01)"
+        }
+      ]
+    },
+    "KP": {
+      "name": "ປະເທດເກົາຫຼີເໜືອ",
+      "capital": "ພຽງຢາງ",
+      "emb_name": "ປະເທດເກົາຫຼີເໜືອ — ລັດຖະບານ / ກະຊວງ",
+      "emb_native": "조선민주주의인민공화국 중앙선거지도위원회",
+      "chamber_name": "Choe Go In Min Hoe Ui (Supreme People's Assembly)",
+      "legal_citation": "ລັດຖະທຳມະນູນສັງຄົມນິຍົມ (ປະເທດເກົາຫຼີເໜືອ)",
+      "legal_summary": "ປະເທດເກົາຫຼີເໜືອ — ລັດຖະບານ / ກະຊວງ ແມ່ນ ລັດຖະບານ / ກະຊວງ ຕັ້ງຢູ່ ພຽງຢາງ. ພື້ນຖານກົດໝາຍ: ລັດຖະທຳມະນູນສັງຄົມນິຍົມ (ປະເທດເກົາຫຼີເໜືອ).",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided)).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 17 ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "ລັດຖະທຳມະນູນສັງຄົມນິຍົມ (ປະເທດເກົາຫຼີເໜືອ) · ພຽງຢາງ",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ ປະເທດເກົາຫຼີເໜືອ.",
+      "chamber_sub": "687 · East Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "ເອກະສານກົດໝາຍຫຼັກ",
+          "detail": "ລັດຖະທຳມະນູນສັງຄົມນິຍົມ (ປະເທດເກົາຫຼີເໜືອ)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "17",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 17 ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການເລືອກຕັ້ງ",
+          "title": "Single-Candidate Constituency (State-Guided)",
+          "body": "ຈັດການເລືອກຕັ້ງສຳລັບ Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided))."
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Unicameral",
+          "body": "9 Provinces & 4 Special Cities"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "ປະເທດເກົາຫຼີເໜືອ — ລັດຖະບານ / ກະຊວງ",
+          "body": "ພຽງຢາງ (2005-01-01)"
+        }
+      ]
+    },
+    "KR": {
+      "name": "ປະເທດເກົາຫຼີໃຕ້",
+      "capital": "ໂຊລ",
+      "emb_name": "ປະເທດເກົາຫຼີໃຕ້ — ຄະນະກຳມະການເອກະລາດ",
+      "emb_native": "중앙선거관리위원회",
+      "chamber_name": "Kuk Hoe (National Assembly)",
+      "legal_citation": "ລັດຖະທຳມະນູນ ສາທາລະນະລັດ Korea, ມາດຕາ 114–116",
+      "legal_summary": "ປະເທດເກົາຫຼີໃຕ້ — ຄະນະກຳມະການເອກະລາດ ແມ່ນ ຄະນະກຳມະການເອກະລາດ ຕັ້ງຢູ່ ໂຊລ. ພື້ນຖານກົດໝາຍ: ລັດຖະທຳມະນູນ ສາທາລະນະລັດ Korea, ມາດຕາ 114–116.",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ Kuk Hoe (National Assembly) (Unicameral, Semi-Mixed-Member Proportional).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "ລັດຖະທຳມະນູນ ສາທາລະນະລັດ Korea, ມາດຕາ 114–116 · ໂຊລ",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ ປະເທດເກົາຫຼີໃຕ້.",
+      "chamber_sub": "300 · East Asia",
+      "timeline": [
+        {
+          "year": "1963",
+          "title": "01 · ພື້ນຖານລັດຖະທຳມະນູນ",
+          "detail": "ປະເທດເກົາຫຼີໃຕ້ — ຄະນະກຳມະການເອກະລາດ (ໂຊລ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ເອກະສານກົດໝາຍຫຼັກ",
+          "detail": "ລັດຖະທຳມະນູນ ສາທາລະນະລັດ Korea, ມາດຕາ 114–116"
+        },
+        {
+          "year": "2024",
+          "title": "ການເລືອກຕັ້ງ",
+          "detail": "2024-04-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "18",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການເລືອກຕັ້ງ",
+          "title": "Semi-Mixed-Member Proportional",
+          "body": "ຈັດການເລືອກຕັ້ງສຳລັບ Kuk Hoe (National Assembly) (Unicameral, Semi-Mixed-Member Proportional)."
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Unicameral",
+          "body": "17 (9 Provinces, 6 Metropolitan Cities, 1 Special City & 1 Self-Governing City)"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "ປະເທດເກົາຫຼີໃຕ້ — ຄະນະກຳມະການເອກະລາດ",
+          "body": "ໂຊລ (2005-01-01)"
+        }
+      ]
+    },
+    "KW": {
+      "name": "ປະເທດກູເວດ",
+      "capital": "Kuwait City",
+      "emb_name": "ປະເທດກູເວດ — ລັດຖະບານ / ກະຊວງ",
+      "emb_native": "إدارة شؤون الانتخابات",
+      "chamber_name": "Majles Al-Ommah (National Assembly)",
+      "legal_citation": "1962 ລັດຖະທຳມະນູນ (ປະເທດກູເວດ) (ໂຈະ (2024))",
+      "legal_summary": "ປະເທດກູເວດ — ລັດຖະບານ / ກະຊວງ ແມ່ນ ລັດຖະບານ / ກະຊວງ ຕັ້ງຢູ່ Kuwait City. ພື້ນຖານກົດໝາຍ: 1962 ລັດຖະທຳມະນູນ (ປະເທດກູເວດ) (ໂຈະ (2024)).",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV)).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 21 ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "1962 ລັດຖະທຳມະນູນ (ປະເທດກູເວດ) (ໂຈະ (2024)) · Kuwait City",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ ປະເທດກູເວດ.",
+      "chamber_sub": "65 · West Asia",
+      "timeline": [
+        {
+          "year": "1962",
+          "title": "01 · ພື້ນຖານລັດຖະທຳມະນູນ",
+          "detail": "ປະເທດກູເວດ — ລັດຖະບານ / ກະຊວງ (Kuwait City)"
+        },
+        {
+          "year": "Charter",
+          "title": "ເອກະສານກົດໝາຍຫຼັກ",
+          "detail": "1962 ລັດຖະທຳມະນູນ (ປະເທດກູເວດ) (ໂຈະ (2024))"
+        },
+        {
+          "year": "2024",
+          "title": "ການເລືອກຕັ້ງ",
+          "detail": "2024-04-04"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "21",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 21 ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການເລືອກຕັ້ງ",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "ຈັດການເລືອກຕັ້ງສຳລັບ Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV))."
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Unicameral",
+          "body": "6 Governorates"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "ປະເທດກູເວດ — ລັດຖະບານ / ກະຊວງ",
+          "body": "Kuwait City (2024-02-01)"
+        }
+      ]
+    },
+    "KZ": {
+      "name": "ຄາຊັກສະຖານ",
+      "capital": "Astana",
+      "emb_name": "ຄາຊັກສະຖານ — ຄະນະກຳມະການເອກະລາດ",
+      "emb_native": "Қазақстан Республикасы Орталық сайлау комиссиясы",
+      "chamber_name": "Kurultai",
+      "legal_citation": "2026 ປັບປຸງແລ້ວ ລັດຖະທຳມະນູນ (ຄາຊັກສະຖານ)",
+      "legal_summary": "ຄາຊັກສະຖານ — ຄະນະກຳມະການເອກະລາດ ແມ່ນ ຄະນະກຳມະການເອກະລາດ ຕັ້ງຢູ່ Astana. ພື້ນຖານກົດໝາຍ: 2026 ປັບປຸງແລ້ວ ລັດຖະທຳມະນູນ (ຄາຊັກສະຖານ).",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ Kurultai (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "2026 ປັບປຸງແລ້ວ ລັດຖະທຳມະນູນ (ຄາຊັກສະຖານ) · Astana",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ ຄາຊັກສະຖານ.",
+      "chamber_sub": "145 · Central Asia",
+      "timeline": [
+        {
+          "year": "1993",
+          "title": "ການເລືອກຕັ້ງ",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "1995",
+          "title": "01 · ພື້ນຖານລັດຖະທຳມະນູນ",
+          "detail": "ຄາຊັກສະຖານ — ຄະນະກຳມະການເອກະລາດ (Astana)"
+        },
+        {
+          "year": "2023",
+          "title": "ການເລືອກຕັ້ງ",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2026-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "18",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການເລືອກຕັ້ງ",
+          "title": "List Proportional Representation",
+          "body": "ຈັດການເລືອກຕັ້ງສຳລັບ Kurultai (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Unicameral",
+          "body": "20 (17 Regions & 3 Cities: Astana, Almaty, Shymkent)"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "ຄາຊັກສະຖານ — ຄະນະກຳມະການເອກະລາດ",
+          "body": "Astana (2026-07-01)"
+        }
+      ]
+    },
+    "LA": {
+      "name": "ປະເທດລາວ",
+      "capital": "ວຽງຈັນ",
+      "emb_name": "ປະເທດລາວ — ລັດຖະບານ / ກະຊວງ",
+      "emb_native": "ຄະນະກຳມະການເລືອກຕັ້ງລະດັບຊາດ",
+      "chamber_name": "ສະພາແຫ່ງຊາດ",
+      "legal_citation": "ລັດຖະທຳມະນູນ (ປະເທດລາວ)",
+      "legal_summary": "ປະເທດລາວ — ລັດຖະບານ / ກະຊວງ ແມ່ນ ລັດຖະບານ / ກະຊວງ ຕັ້ງຢູ່ ວຽງຈັນ. ພື້ນຖານກົດໝາຍ: ລັດຖະທຳມະນູນ (ປະເທດລາວ).",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ ສະພາແຫ່ງຊາດ (Unicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "ລັດຖະທຳມະນູນ (ປະເທດລາວ) · ວຽງຈັນ",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ ປະເທດລາວ.",
+      "chamber_sub": "175 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "ເອກະສານກົດໝາຍຫຼັກ",
+          "detail": "ລັດຖະທຳມະນູນ (ປະເທດລາວ)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "18",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການເລືອກຕັ້ງ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "ຈັດການເລືອກຕັ້ງສຳລັບ ສະພາແຫ່ງຊາດ (Unicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Unicameral",
+          "body": "18 (17 Provinces & Vientiane Prefecture)"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "ປະເທດລາວ — ລັດຖະບານ / ກະຊວງ",
+          "body": "ວຽງຈັນ (2026-02-22)"
+        }
+      ]
+    },
+    "LB": {
+      "name": "ປະເທດເລບານອນ",
+      "capital": "Beirut",
+      "emb_name": "ປະເທດເລບານອນ — ການຕິດຕາມແບບປະສົມ",
+      "emb_native": "هيئة الإشراف على الانتخابات",
+      "chamber_name": "Majlis Al-Nuwwab (National Assembly)",
+      "legal_citation": "ລັດຖະທຳມະນູນ (ປະເທດເລບານອນ)",
+      "legal_summary": "ປະເທດເລບານອນ — ການຕິດຕາມແບບປະສົມ ແມ່ນ ການຕິດຕາມແບບປະສົມ ຕັ້ງຢູ່ Beirut. ພື້ນຖານກົດໝາຍ: ລັດຖະທຳມະນູນ (ປະເທດເລບານອນ).",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 21 ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "ລັດຖະທຳມະນູນ (ປະເທດເລບານອນ) · Beirut",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ ປະເທດເລບານອນ.",
+      "chamber_sub": "128 · West Asia",
+      "timeline": [
+        {
+          "year": "2017",
+          "title": "01 · ພື້ນຖານລັດຖະທຳມະນູນ",
+          "detail": "ປະເທດເລບານອນ — ການຕິດຕາມແບບປະສົມ (Beirut)"
+        },
+        {
+          "year": "Charter",
+          "title": "ເອກະສານກົດໝາຍຫຼັກ",
+          "detail": "ລັດຖະທຳມະນູນ (ປະເທດເລບານອນ)"
+        },
+        {
+          "year": "2022",
+          "title": "ການເລືອກຕັ້ງ",
+          "detail": "2022-05-15"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "21",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 21 ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການເລືອກຕັ້ງ",
+          "title": "List Proportional Representation",
+          "body": "ຈັດການເລືອກຕັ້ງສຳລັບ Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Unicameral",
+          "body": "9 Governorates"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "ປະເທດເລບານອນ — ການຕິດຕາມແບບປະສົມ",
+          "body": "Beirut (2020-01-01)"
+        }
+      ]
+    },
+    "LK": {
+      "name": "ປະເທດສີລັງກາ",
+      "capital": "ໂກະລັມບະ",
+      "emb_name": "ປະເທດສີລັງກາ — ຄະນະກຳມະການເອກະລາດ",
+      "emb_native": "මැතිවරණ කොමිෂන් සභාව",
+      "chamber_name": "Parliament",
+      "legal_citation": "ລັດຖະທຳມະນູນ (ປະເທດສີລັງກາ), ໝວດ XIV A (19th & 21st ການປັບປຸງ)",
+      "legal_summary": "ປະເທດສີລັງກາ — ຄະນະກຳມະການເອກະລາດ ແມ່ນ ຄະນະກຳມະການເອກະລາດ ຕັ້ງຢູ່ ໂກະລັມບະ. ພື້ນຖານກົດໝາຍ: ລັດຖະທຳມະນູນ (ປະເທດສີລັງກາ), ໝວດ XIV A (19th & 21st ການປັບປຸງ).",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ Parliament (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "ລັດຖະທຳມະນູນ (ປະເທດສີລັງກາ), ໝວດ XIV A (19th & 21st ການປັບປຸງ) · ໂກະລັມບະ",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ ປະເທດສີລັງກາ.",
+      "chamber_sub": "225 · South Asia",
+      "timeline": [
+        {
+          "year": "2015",
+          "title": "01 · ພື້ນຖານລັດຖະທຳມະນູນ",
+          "detail": "ປະເທດສີລັງກາ — ຄະນະກຳມະການເອກະລາດ (ໂກະລັມບະ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ເອກະສານກົດໝາຍຫຼັກ",
+          "detail": "ລັດຖະທຳມະນູນ (ປະເທດສີລັງກາ), ໝວດ XIV A (19th & 21st ການປັບປຸງ)"
+        },
+        {
+          "year": "2024",
+          "title": "ການເລືອກຕັ້ງ",
+          "detail": "2024-11-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "18",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການເລືອກຕັ້ງ",
+          "title": "List Proportional Representation",
+          "body": "ຈັດການເລືອກຕັ້ງສຳລັບ Parliament (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Unicameral",
+          "body": "9 Provinces (25 Districts)"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "ປະເທດສີລັງກາ — ຄະນະກຳມະການເອກະລາດ",
+          "body": "ໂກະລັມບະ (2005-01-01)"
+        }
+      ]
+    },
+    "MM": {
+      "name": "ປະເທດມຽນມາ",
+      "capital": "ເນປິດໍ",
+      "emb_name": "ປະເທດມຽນມາ — ລັດຖະບານ / ກະຊວງ",
+      "emb_native": "ပြည်ထောင်စု ရွေးကောက်ပွဲ ကော်မရှင်",
+      "chamber_name": "Pyithu Hluttaw (House of Representatives)",
+      "legal_citation": "2008 ລັດຖະທຳມະນູນ (ມາດຕາ 398–403)",
+      "legal_summary": "ປະເທດມຽນມາ — ລັດຖະບານ / ກະຊວງ ແມ່ນ ລັດຖະບານ / ກະຊວງ ຕັ້ງຢູ່ ເນປິດໍ. ພື້ນຖານກົດໝາຍ: 2008 ລັດຖະທຳມະນູນ (ມາດຕາ 398–403).",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "2008 ລັດຖະທຳມະນູນ (ມາດຕາ 398–403) · ເນປິດໍ",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ ປະເທດມຽນມາ.",
+      "chamber_sub": "440 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2010",
+          "title": "01 · ພື້ນຖານລັດຖະທຳມະນູນ",
+          "detail": "ປະເທດມຽນມາ — ລັດຖະບານ / ກະຊວງ (ເນປິດໍ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ເອກະສານກົດໝາຍຫຼັກ",
+          "detail": "2008 ລັດຖະທຳມະນູນ (ມາດຕາ 398–403)"
+        },
+        {
+          "year": "2020",
+          "title": "ການເລືອກຕັ້ງ",
+          "detail": "2020-11-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2022-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "18",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການເລືອກຕັ້ງ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "ຈັດການເລືອກຕັ້ງສຳລັບ Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Bicameral",
+          "body": "15 (7 Regions, 7 States & Naypyidaw Union Territory)"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "ປະເທດມຽນມາ — ລັດຖະບານ / ກະຊວງ",
+          "body": "ເນປິດໍ (2022-03-01)"
+        }
+      ]
+    },
+    "MN": {
+      "name": "ປະເທດມົງໂກລີ",
+      "capital": "ອູລານບາຕາ",
+      "emb_name": "ປະເທດມົງໂກລີ — ຄະນະກຳມະການເອກະລາດ",
+      "emb_native": "Монгол Улсын Сонгуулийн Ерөнхий Хороо",
+      "chamber_name": "Ulsiin Ih Hural (State Great Hural)",
+      "legal_citation": "ລັດຖະທຳມະນູນ (ປະເທດມົງໂກລີ) (1992)",
+      "legal_summary": "ປະເທດມົງໂກລີ — ຄະນະກຳມະການເອກະລາດ ແມ່ນ ຄະນະກຳມະການເອກະລາດ ຕັ້ງຢູ່ ອູລານບາຕາ. ພື້ນຖານກົດໝາຍ: ລັດຖະທຳມະນູນ (ປະເທດມົງໂກລີ) (1992).",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "ລັດຖະທຳມະນູນ (ປະເທດມົງໂກລີ) (1992) · ອູລານບາຕາ",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ ປະເທດມົງໂກລີ.",
+      "chamber_sub": "126 · East Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · ພື້ນຖານລັດຖະທຳມະນູນ",
+          "detail": "ປະເທດມົງໂກລີ — ຄະນະກຳມະການເອກະລາດ (ອູລານບາຕາ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ເອກະສານກົດໝາຍຫຼັກ",
+          "detail": "ລັດຖະທຳມະນູນ (ປະເທດມົງໂກລີ) (1992)"
+        },
+        {
+          "year": "2024",
+          "title": "ການເລືອກຕັ້ງ",
+          "detail": "2024-06-28"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2024-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "18",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການເລືອກຕັ້ງ",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "ຈັດການເລືອກຕັ້ງສຳລັບ Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot)."
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Unicameral",
+          "body": "22 (21 Aimags & Ulaanbaatar Capital City)"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "ປະເທດມົງໂກລີ — ຄະນະກຳມະການເອກະລາດ",
+          "body": "ອູລານບາຕາ (2024-06-01)"
+        }
+      ]
+    },
+    "MV": {
+      "name": "ປະເທດມານດີວ",
+      "capital": "ມາເລ",
+      "emb_name": "ປະເທດມານດີວ — ຄະນະກຳມະການເອກະລາດ",
+      "emb_native": "އިލެކްޝަންސް ކޮމިޝަން",
+      "chamber_name": "Majlis (People's Majlis)",
+      "legal_citation": "ລັດຖະທຳມະນູນ (ສາທາລະນະລັດ ປະເທດມານດີວ) (2008), ມາດຕາ 167–178",
+      "legal_summary": "ປະເທດມານດີວ — ຄະນະກຳມະການເອກະລາດ ແມ່ນ ຄະນະກຳມະການເອກະລາດ ຕັ້ງຢູ່ ມາເລ. ພື້ນຖານກົດໝາຍ: ລັດຖະທຳມະນູນ (ສາທາລະນະລັດ ປະເທດມານດີວ) (2008), ມາດຕາ 167–178.",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "ລັດຖະທຳມະນູນ (ສາທາລະນະລັດ ປະເທດມານດີວ) (2008), ມາດຕາ 167–178 · ມາເລ",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ ປະເທດມານດີວ.",
+      "chamber_sub": "93 · South Asia",
+      "timeline": [
+        {
+          "year": "2008",
+          "title": "01 · ພື້ນຖານລັດຖະທຳມະນູນ",
+          "detail": "ປະເທດມານດີວ — ຄະນະກຳມະການເອກະລາດ (ມາເລ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ເອກະສານກົດໝາຍຫຼັກ",
+          "detail": "ລັດຖະທຳມະນູນ (ສາທາລະນະລັດ ປະເທດມານດີວ) (2008), ມາດຕາ 167–178"
+        },
+        {
+          "year": "2024",
+          "title": "ການເລືອກຕັ້ງ",
+          "detail": "2024-04-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "18",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການເລືອກຕັ້ງ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "ຈັດການເລືອກຕັ້ງສຳລັບ Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Unicameral",
+          "body": "20 Atolls & 5 Cities"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "ປະເທດມານດີວ — ຄະນະກຳມະການເອກະລາດ",
+          "body": "ມາເລ (2024-04-01)"
+        }
+      ]
+    },
+    "MY": {
+      "name": "ປະເທດມາເລເຊຍ",
+      "capital": "ກົວລະລຸມປູ",
+      "emb_name": "ປະເທດມາເລເຊຍ — ຄະນະກຳມະການເອກະລາດ",
+      "emb_native": "Suruhanjaya Pilihan Raya Malaysia",
+      "chamber_name": "Dewan Rakyat (House of Representatives)",
+      "legal_citation": "ລັດຖະທຳມະນູນສະຫະພັນ (ປະເທດມາເລເຊຍ), ມາດຕາ 113–120",
+      "legal_summary": "ປະເທດມາເລເຊຍ — ຄະນະກຳມະການເອກະລາດ ແມ່ນ ຄະນະກຳມະການເອກະລາດ ຕັ້ງຢູ່ ກົວລະລຸມປູ. ພື້ນຖານກົດໝາຍ: ລັດຖະທຳມະນູນສະຫະພັນ (ປະເທດມາເລເຊຍ), ມາດຕາ 113–120.",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "ລັດຖະທຳມະນູນສະຫະພັນ (ປະເທດມາເລເຊຍ), ມາດຕາ 113–120 · ກົວລະລຸມປູ",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ ປະເທດມາເລເຊຍ.",
+      "chamber_sub": "223 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1957",
+          "title": "01 · ພື້ນຖານລັດຖະທຳມະນູນ",
+          "detail": "ປະເທດມາເລເຊຍ — ຄະນະກຳມະການເອກະລາດ (ກົວລະລຸມປູ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ເອກະສານກົດໝາຍຫຼັກ",
+          "detail": "ລັດຖະທຳມະນູນສະຫະພັນ (ປະເທດມາເລເຊຍ), ມາດຕາ 113–120"
+        },
+        {
+          "year": "2022",
+          "title": "ການເລືອກຕັ້ງ",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2022-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "18",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການເລືອກຕັ້ງ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "ຈັດການເລືອກຕັ້ງສຳລັບ Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Bicameral",
+          "body": "16 (13 States & 3 Federal Territories)"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "ປະເທດມາເລເຊຍ — ຄະນະກຳມະການເອກະລາດ",
+          "body": "ກົວລະລຸມປູ (2022-12-01)"
+        }
+      ]
+    },
+    "NP": {
+      "name": "ເນປານ",
+      "capital": "ກາດມານດຸ",
+      "emb_name": "ເນປານ — ຄະນະກຳມະການເອກະລາດ",
+      "emb_native": "निर्वाचन आयोग, नेपाल",
+      "chamber_name": "Pratinidhi Sabha (House of Representatives)",
+      "legal_citation": "ລັດຖະທຳມະນູນ (ເນປານ) (2015), ພາກ 24 (ມາດຕາ 245–247)",
+      "legal_summary": "ເນປານ — ຄະນະກຳມະການເອກະລາດ ແມ່ນ ຄະນະກຳມະການເອກະລາດ ຕັ້ງຢູ່ ກາດມານດຸ. ພື້ນຖານກົດໝາຍ: ລັດຖະທຳມະນູນ (ເນປານ) (2015), ພາກ 24 (ມາດຕາ 245–247).",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "ລັດຖະທຳມະນູນ (ເນປານ) (2015), ພາກ 24 (ມາດຕາ 245–247) · ກາດມານດຸ",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ ເນປານ.",
+      "chamber_sub": "275 · South Asia",
+      "timeline": [
+        {
+          "year": "1951",
+          "title": "01 · ພື້ນຖານລັດຖະທຳມະນູນ",
+          "detail": "ເນປານ — ຄະນະກຳມະການເອກະລາດ (ກາດມານດຸ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ເອກະສານກົດໝາຍຫຼັກ",
+          "detail": "ລັດຖະທຳມະນູນ (ເນປານ) (2015), ພາກ 24 (ມາດຕາ 245–247)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "18",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການເລືອກຕັ້ງ",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "ຈັດການເລືອກຕັ້ງສຳລັບ Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR))."
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Bicameral",
+          "body": "7 Provinces (77 Districts)"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "ເນປານ — ຄະນະກຳມະການເອກະລາດ",
+          "body": "ກາດມານດຸ (2026-01-25)"
+        }
+      ]
+    },
+    "OM": {
+      "name": "Oman",
+      "capital": "Muscat",
+      "emb_name": "Oman — ລັດຖະບານ / ກະຊວງ",
+      "emb_native": "اللجنة الرئيسية للانتخابات",
+      "chamber_name": "Majles A'Shura (Shura Council)",
+      "legal_citation": "ທຳມະນູນພື້ນຖານ (ລັດ) (2021 ພະລາຊະດຳລັດ)",
+      "legal_summary": "Oman — ລັດຖະບານ / ກະຊວງ ແມ່ນ ລັດຖະບານ / ກະຊວງ ຕັ້ງຢູ່ Muscat. ພື້ນຖານກົດໝາຍ: ທຳມະນູນພື້ນຖານ (ລັດ) (2021 ພະລາຊະດຳລັດ).",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 21 ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "ທຳມະນູນພື້ນຖານ (ລັດ) (2021 ພະລາຊະດຳລັດ) · Muscat",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ Oman.",
+      "chamber_sub": "90 · West Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · ພື້ນຖານລັດຖະທຳມະນູນ",
+          "detail": "Oman — ລັດຖະບານ / ກະຊວງ (Muscat)"
+        },
+        {
+          "year": "Charter",
+          "title": "ເອກະສານກົດໝາຍຫຼັກ",
+          "detail": "ທຳມະນູນພື້ນຖານ (ລັດ) (2021 ພະລາຊະດຳລັດ)"
+        },
+        {
+          "year": "2023",
+          "title": "ການເລືອກຕັ້ງ",
+          "detail": "2023-10-29"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2023-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "21",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 21 ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການເລືອກຕັ້ງ",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "ຈັດການເລືອກຕັ້ງສຳລັບ Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV))."
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Bicameral",
+          "body": "11 Governorates"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "Oman — ລັດຖະບານ / ກະຊວງ",
+          "body": "Muscat (2023-11-01)"
+        }
+      ]
+    },
+    "PH": {
+      "name": "ປະເທດຟີລິບປິນ",
+      "capital": "ມະນິລາ",
+      "emb_name": "ປະເທດຟີລິບປິນ — ຄະນະກຳມະການເອກະລາດ",
+      "emb_native": "Komisyon sa Halalan",
+      "chamber_name": "Kapulungan Ng Mga Kinatawan (House of Representatives)",
+      "legal_citation": "1987 ລັດຖະທຳມະນູນ ປະເທດຟີລິບປິນ, ມາດຕາ IX-C",
+      "legal_summary": "ປະເທດຟີລິບປິນ — ຄະນະກຳມະການເອກະລາດ ແມ່ນ ຄະນະກຳມະການເອກະລາດ ຕັ້ງຢູ່ ມະນິລາ. ພື້ນຖານກົດໝາຍ: 1987 ລັດຖະທຳມະນູນ ປະເທດຟີລິບປິນ, ມາດຕາ IX-C.",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "1987 ລັດຖະທຳມະນູນ ປະເທດຟີລິບປິນ, ມາດຕາ IX-C · ມະນິລາ",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ ປະເທດຟີລິບປິນ.",
+      "chamber_sub": "317 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1940",
+          "title": "01 · ພື້ນຖານລັດຖະທຳມະນູນ",
+          "detail": "ປະເທດຟີລິບປິນ — ຄະນະກຳມະການເອກະລາດ (ມະນິລາ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ເອກະສານກົດໝາຍຫຼັກ",
+          "detail": "1987 ລັດຖະທຳມະນູນ ປະເທດຟີລິບປິນ, ມາດຕາ IX-C"
+        },
+        {
+          "year": "2025",
+          "title": "ການເລືອກຕັ້ງ",
+          "detail": "2025-05-12"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2025-05-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "18",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການເລືອກຕັ້ງ",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "ຈັດການເລືອກຕັ້ງສຳລັບ Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot)."
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Bicameral",
+          "body": "18 Regions (82 Provinces)"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "ປະເທດຟີລິບປິນ — ຄະນະກຳມະການເອກະລາດ",
+          "body": "ມະນິລາ (2025-05-12)"
+        }
+      ]
+    },
+    "PK": {
+      "name": "ປະເທດປາກີສະຖານ",
+      "capital": "Islamabad",
+      "emb_name": "ປະເທດປາກີສະຖານ — ຄະນະກຳມະການເອກະລາດ",
+      "emb_native": "الیکشن کمیشن آف پاکستان",
+      "chamber_name": "National Assembly",
+      "legal_citation": "ລັດຖະທຳມະນູນ (ປະເທດປາກີສະຖານ), ພາກ VIII (ມາດຕາ 213–226)",
+      "legal_summary": "ປະເທດປາກີສະຖານ — ຄະນະກຳມະການເອກະລາດ ແມ່ນ ຄະນະກຳມະການເອກະລາດ ຕັ້ງຢູ່ Islamabad. ພື້ນຖານກົດໝາຍ: ລັດຖະທຳມະນູນ (ປະເທດປາກີສະຖານ), ພາກ VIII (ມາດຕາ 213–226).",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ National Assembly (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "ລັດຖະທຳມະນູນ (ປະເທດປາກີສະຖານ), ພາກ VIII (ມາດຕາ 213–226) · Islamabad",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ ປະເທດປາກີສະຖານ.",
+      "chamber_sub": "266 · South Asia",
+      "timeline": [
+        {
+          "year": "1956",
+          "title": "01 · ພື້ນຖານລັດຖະທຳມະນູນ",
+          "detail": "ປະເທດປາກີສະຖານ — ຄະນະກຳມະການເອກະລາດ (Islamabad)"
+        },
+        {
+          "year": "Charter",
+          "title": "ເອກະສານກົດໝາຍຫຼັກ",
+          "detail": "ລັດຖະທຳມະນູນ (ປະເທດປາກີສະຖານ), ພາກ VIII (ມາດຕາ 213–226)"
+        },
+        {
+          "year": "2024",
+          "title": "ການເລືອກຕັ້ງ",
+          "detail": "2024-02-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "18",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການເລືອກຕັ້ງ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "ຈັດການເລືອກຕັ້ງສຳລັບ National Assembly (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Bicameral",
+          "body": "4 Provinces & 1 Federal Territory (ICT)"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "ປະເທດປາກີສະຖານ — ຄະນະກຳມະການເອກະລາດ",
+          "body": "Islamabad (2024-04-01)"
+        }
+      ]
+    },
+    "PS": {
+      "name": "ລັດປາແລັດສະໄຕ",
+      "capital": "East Jerusalem",
+      "emb_name": "ລັດປາແລັດສະໄຕ — ຄະນະກຳມະການເອກະລາດ",
+      "emb_native": "لجنة الانتخابات المركزية الفلسطينية",
+      "chamber_name": "ລັດປາແລັດສະໄຕ",
+      "legal_citation": "ກົດໝາຍພື້ນຖານປາແລັດສະຕິນ",
+      "legal_summary": "ລັດປາແລັດສະໄຕ — ຄະນະກຳມະການເອກະລາດ ແມ່ນ ຄະນະກຳມະການເອກະລາດ ຕັ້ງຢູ່ East Jerusalem. ພື້ນຖານກົດໝາຍ: ກົດໝາຍພື້ນຖານປາແລັດສະຕິນ.",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ ລັດປາແລັດສະໄຕ (not_applicable, Not applicable).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ — ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "ກົດໝາຍພື້ນຖານປາແລັດສະຕິນ · East Jerusalem",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ ລັດປາແລັດສະໄຕ.",
+      "chamber_sub": "0 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · ພື້ນຖານລັດຖະທຳມະນູນ",
+          "detail": "ລັດປາແລັດສະໄຕ — ຄະນະກຳມະການເອກະລາດ (East Jerusalem)"
+        },
+        {
+          "year": "Charter",
+          "title": "ເອກະສານກົດໝາຍຫຼັກ",
+          "detail": "ກົດໝາຍພື້ນຖານປາແລັດສະຕິນ"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2026-12-27)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "—",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ — ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການເລືອກຕັ້ງ",
+          "title": "Not applicable",
+          "body": "ຈັດການເລືອກຕັ້ງສຳລັບ ລັດປາແລັດສະໄຕ (not_applicable, Not applicable)."
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "not_applicable",
+          "body": "16 Governorates (11 West Bank, 5 Gaza Strip)"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "ລັດປາແລັດສະໄຕ — ຄະນະກຳມະການເອກະລາດ",
+          "body": "East Jerusalem (2026-12-27)"
+        }
+      ]
+    },
+    "QA": {
+      "name": "ປະເທດກາຕາ",
+      "capital": "ໂດຮາ",
+      "emb_name": "ປະເທດກາຕາ — ກອບປຶກສາຫາລື",
+      "emb_native": "اللجنة الإشرافية على انتخابات مجلس الشورى",
+      "chamber_name": "Majlis Al-Shura (Shura Council)",
+      "legal_citation": "ລັດຖະທຳມະນູນ (ປະເທດກາຕາ) (ແກ້ໄຂ · 2024 ປະຊາມະຕິ)",
+      "legal_summary": "ປະເທດກາຕາ — ກອບປຶກສາຫາລື ແມ່ນ ກອບປຶກສາຫາລື ຕັ້ງຢູ່ ໂດຮາ. ພື້ນຖານກົດໝາຍ: ລັດຖະທຳມະນູນ (ປະເທດກາຕາ) (ແກ້ໄຂ · 2024 ປະຊາມະຕິ).",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ Majlis Al-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "ລັດຖະທຳມະນູນ (ປະເທດກາຕາ) (ແກ້ໄຂ · 2024 ປະຊາມະຕິ) · ໂດຮາ",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ ປະເທດກາຕາ.",
+      "chamber_sub": "ກອບປຶກສາຫາລື",
+      "timeline": [
+        {
+          "year": "2021",
+          "title": "01 · ພື້ນຖານລັດຖະທຳມະນູນ",
+          "detail": "ປະເທດກາຕາ — ກອບປຶກສາຫາລື (ໂດຮາ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ເອກະສານກົດໝາຍຫຼັກ",
+          "detail": "ລັດຖະທຳມະນູນ (ປະເທດກາຕາ) (ແກ້ໄຂ · 2024 ປະຊາມະຕິ)"
+        },
+        {
+          "year": "2025",
+          "title": "ການເລືອກຕັ້ງ",
+          "detail": "2025-10-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2025-11-13)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "ກອບປຶກສາຫາລື",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການນຳ ແລະ ການແຕ່ງຕັ້ງ",
+          "title": "ລັດຖະທຳມະນູນ (ປະເທດກາຕາ) (ແກ້ໄຂ · 2024 ປະຊາມະຕິ)",
+          "body": "ໂດຮາ"
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Unicameral",
+          "body": "8 Municipalities"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "ປະເທດກາຕາ — ກອບປຶກສາຫາລື",
+          "body": "ໂດຮາ (2025-11-13)"
+        }
+      ]
+    },
+    "SA": {
+      "name": "ປະເທດຊາອຸດິອາຣາເບຍ",
+      "capital": "ຣິຍາດ",
+      "emb_name": "ປະເທດຊາອຸດິອາຣາເບຍ — ກອບປຶກສາຫາລື",
+      "emb_native": "اللجنة العامة للانتخابات البلدية",
+      "chamber_name": "Majlis Ash-Shura (Shura Council)",
+      "legal_citation": "ກົດໝາຍພື້ນຖານ (ການປົກຄອງ) (1992)",
+      "legal_summary": "ປະເທດຊາອຸດິອາຣາເບຍ — ກອບປຶກສາຫາລື ແມ່ນ ກອບປຶກສາຫາລື ຕັ້ງຢູ່ ຣິຍາດ. ພື້ນຖານກົດໝາຍ: ກົດໝາຍພື້ນຖານ (ການປົກຄອງ) (1992).",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ Majlis Ash-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ N/A ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "ກົດໝາຍພື້ນຖານ (ການປົກຄອງ) (1992) · ຣິຍາດ",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ ປະເທດຊາອຸດິອາຣາເບຍ.",
+      "chamber_sub": "ກອບປຶກສາຫາລື",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "ການເລືອກຕັ້ງ",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2005",
+          "title": "ການເລືອກຕັ້ງ",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2015",
+          "title": "ການເລືອກຕັ້ງ",
+          "detail": "2024-09-02"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "ກອບປຶກສາຫາລື",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ N/A ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການນຳ ແລະ ການແຕ່ງຕັ້ງ",
+          "title": "ກົດໝາຍພື້ນຖານ (ການປົກຄອງ) (1992)",
+          "body": "ຣິຍາດ"
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Unicameral",
+          "body": "13 Administrative Regions"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "ປະເທດຊາອຸດິອາຣາເບຍ — ກອບປຶກສາຫາລື",
+          "body": "ຣິຍາດ (2020-10-01)"
+        }
+      ]
+    },
+    "SG": {
+      "name": "ປະເທດສິງກະໂປ",
+      "capital": "ປະເທດສິງກະໂປ",
+      "emb_name": "ປະເທດສິງກະໂປ — ລັດຖະບານ / ກະຊວງ",
+      "emb_native": "Jabatan Pilihan Raya Singapura",
+      "chamber_name": "Parliament",
+      "legal_citation": "ລັດຖະທຳມະນູນ (ປະເທດສິງກະໂປ), ພາກ VI",
+      "legal_summary": "ປະເທດສິງກະໂປ — ລັດຖະບານ / ກະຊວງ ແມ່ນ ລັດຖະບານ / ກະຊວງ ຕັ້ງຢູ່ ປະເທດສິງກະໂປ. ພື້ນຖານກົດໝາຍ: ລັດຖະທຳມະນູນ (ປະເທດສິງກະໂປ), ພາກ VI.",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ Parliament (Unicameral, Multi-Member GRC & SMC (FPTP)).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 21 ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "ລັດຖະທຳມະນູນ (ປະເທດສິງກະໂປ), ພາກ VI · ປະເທດສິງກະໂປ",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ ປະເທດສິງກະໂປ.",
+      "chamber_sub": "108 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · ພື້ນຖານລັດຖະທຳມະນູນ",
+          "detail": "ປະເທດສິງກະໂປ — ລັດຖະບານ / ກະຊວງ (ປະເທດສິງກະໂປ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ເອກະສານກົດໝາຍຫຼັກ",
+          "detail": "ລັດຖະທຳມະນູນ (ປະເທດສິງກະໂປ), ພາກ VI"
+        },
+        {
+          "year": "2025",
+          "title": "ການເລືອກຕັ້ງ",
+          "detail": "2025-05-03"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2025-05-03)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "21",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 21 ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການເລືອກຕັ້ງ",
+          "title": "Multi-Member GRC & SMC (FPTP)",
+          "body": "ຈັດການເລືອກຕັ້ງສຳລັບ Parliament (Unicameral, Multi-Member GRC & SMC (FPTP))."
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Unicameral",
+          "body": "City-State (5 CDC Districts; dynamic SMCs & GRCs)"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "ປະເທດສິງກະໂປ — ລັດຖະບານ / ກະຊວງ",
+          "body": "ປະເທດສິງກະໂປ (2025-05-03)"
+        }
+      ]
+    },
+    "SY": {
+      "name": "ປະເທດຊີເຣຍ",
+      "capital": "Damascus",
+      "emb_name": "ປະເທດຊີເຣຍ — ກອບປຶກສາຫາລື",
+      "emb_native": "اللجنة القضائية العليا للانتخابات",
+      "chamber_name": "Majlis ash-Sha'ab (People's Assembly)",
+      "legal_citation": "2025 ຖະແຫຼງການລັດຖະທຳມະນູນຊົ່ວຄາວ (2024)",
+      "legal_summary": "ປະເທດຊີເຣຍ — ກອບປຶກສາຫາລື ແມ່ນ ກອບປຶກສາຫາລື ຕັ້ງຢູ່ Damascus. ພື້ນຖານກົດໝາຍ: 2025 ຖະແຫຼງການລັດຖະທຳມະນູນຊົ່ວຄາວ (2024).",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ Majlis ash-Sha'ab (People's Assembly) (Unicameral, Transitional (2025 Constitutional Declaration)).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "2025 ຖະແຫຼງການລັດຖະທຳມະນູນຊົ່ວຄາວ (2024) · Damascus",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ ປະເທດຊີເຣຍ.",
+      "chamber_sub": "ກອບປຶກສາຫາລື",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "ການເລືອກຕັ້ງ",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2024",
+          "title": "ການເລືອກຕັ້ງ",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2025",
+          "title": "ການເລືອກຕັ້ງ",
+          "detail": "2025-10-05"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "ກອບປຶກສາຫາລື",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການນຳ ແລະ ການແຕ່ງຕັ້ງ",
+          "title": "2025 ຖະແຫຼງການລັດຖະທຳມະນູນຊົ່ວຄາວ (2024)",
+          "body": "Damascus"
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Unicameral",
+          "body": "14 Governorates"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "ປະເທດຊີເຣຍ — ກອບປຶກສາຫາລື",
+          "body": "Damascus (2025-12-18)"
+        }
+      ]
+    },
+    "TH": {
+      "name": "ປະເທດໄທ",
+      "capital": "ບາງກອກ",
+      "emb_name": "ປະເທດໄທ — ຄະນະກຳມະການເອກະລາດ",
+      "emb_native": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "chamber_name": "ລັດຖະສະພາໄທ",
+      "legal_citation": "2017 ລັດຖະທຳມະນູນ (ປະເທດໄທ), ໝວດ XII (ມາດຕາ 222–227)",
+      "legal_summary": "ປະເທດໄທ — ຄະນະກຳມະການເອກະລາດ ແມ່ນ ຄະນະກຳມະການເອກະລາດ ຕັ້ງຢູ່ ບາງກອກ. ພື້ນຖານກົດໝາຍ: 2017 ລັດຖະທຳມະນູນ (ປະເທດໄທ), ໝວດ XII (ມາດຕາ 222–227).",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ ລັດຖະສະພາໄທ (Bicameral, Parallel Mixed (FPTP + List PR)).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "2017 ລັດຖະທຳມະນູນ (ປະເທດໄທ), ໝວດ XII (ມາດຕາ 222–227) · ບາງກອກ",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ ປະເທດໄທ.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · ພື້ນຖານລັດຖະທຳມະນູນ",
+          "detail": "ປະເທດໄທ — ຄະນະກຳມະການເອກະລາດ (ບາງກອກ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ເອກະສານກົດໝາຍຫຼັກ",
+          "detail": "2017 ລັດຖະທຳມະນູນ (ປະເທດໄທ), ໝວດ XII (ມາດຕາ 222–227)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "18",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການເລືອກຕັ້ງ",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "ຈັດການເລືອກຕັ້ງສຳລັບ ລັດຖະສະພາໄທ (Bicameral, Parallel Mixed (FPTP + List PR))."
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Bicameral",
+          "body": "77 (76 Provinces & Bangkok Special Administrative Area)"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "ປະເທດໄທ — ຄະນະກຳມະການເອກະລາດ",
+          "body": "ບາງກອກ (2024-07-26)"
+        }
+      ]
+    },
+    "TJ": {
+      "name": "ທາຈິກິດສະຖານ",
+      "capital": "ດູຊານເບ",
+      "emb_name": "ທາຈິກິດສະຖານ — ລັດຖະບານ / ກະຊວງ",
+      "emb_native": "Комиссияи марказии интихобот ва раъйпурсӣ",
+      "chamber_name": "Majlisi namoyandogon (House of Representatives)",
+      "legal_citation": "ລັດຖະທຳມະນູນ (ທາຈິກິດສະຖານ)",
+      "legal_summary": "ທາຈິກິດສະຖານ — ລັດຖະບານ / ກະຊວງ ແມ່ນ ລັດຖະບານ / ກະຊວງ ຕັ້ງຢູ່ ດູຊານເບ. ພື້ນຖານກົດໝາຍ: ລັດຖະທຳມະນູນ (ທາຈິກິດສະຖານ).",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "ລັດຖະທຳມະນູນ (ທາຈິກິດສະຖານ) · ດູຊານເບ",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ ທາຈິກິດສະຖານ.",
+      "chamber_sub": "63 · Central Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · ພື້ນຖານລັດຖະທຳມະນູນ",
+          "detail": "ທາຈິກິດສະຖານ — ລັດຖະບານ / ກະຊວງ (ດູຊານເບ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ເອກະສານກົດໝາຍຫຼັກ",
+          "detail": "ລັດຖະທຳມະນູນ (ທາຈິກິດສະຖານ)"
+        },
+        {
+          "year": "2025",
+          "title": "ການເລືອກຕັ້ງ",
+          "detail": "2025-03-02"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2021-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "18",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການເລືອກຕັ້ງ",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "ຈັດການເລືອກຕັ້ງສຳລັບ Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR))."
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Bicameral",
+          "body": "5 (2 Regions, GBAO Autonomous Region, Districts of Republican Subordination & Dushanbe)"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "ທາຈິກິດສະຖານ — ລັດຖະບານ / ກະຊວງ",
+          "body": "ດູຊານເບ (2021-12-01)"
+        }
+      ]
+    },
+    "TL": {
+      "name": "ປະເທດຕີມໍແລັດສະເຕ",
+      "capital": "ດິລີ",
+      "emb_name": "ປະເທດຕີມໍແລັດສະເຕ — ຄະນະກຳມະການເອກະລາດ",
+      "emb_native": "Comissão Nacional de Eleições",
+      "chamber_name": "National Parliament",
+      "legal_citation": "ລັດຖະທຳມະນູນ (ປະເທດຕີມໍແລັດສະເຕ), ມາດຕາ 65",
+      "legal_summary": "ປະເທດຕີມໍແລັດສະເຕ — ຄະນະກຳມະການເອກະລາດ ແມ່ນ ຄະນະກຳມະການເອກະລາດ ຕັ້ງຢູ່ ດິລີ. ພື້ນຖານກົດໝາຍ: ລັດຖະທຳມະນູນ (ປະເທດຕີມໍແລັດສະເຕ), ມາດຕາ 65.",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ National Parliament (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 17 ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "ລັດຖະທຳມະນູນ (ປະເທດຕີມໍແລັດສະເຕ), ມາດຕາ 65 · ດິລີ",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ ປະເທດຕີມໍແລັດສະເຕ.",
+      "chamber_sub": "65 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · ພື້ນຖານລັດຖະທຳມະນູນ",
+          "detail": "ປະເທດຕີມໍແລັດສະເຕ — ຄະນະກຳມະການເອກະລາດ (ດິລີ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ເອກະສານກົດໝາຍຫຼັກ",
+          "detail": "ລັດຖະທຳມະນູນ (ປະເທດຕີມໍແລັດສະເຕ), ມາດຕາ 65"
+        },
+        {
+          "year": "2023",
+          "title": "ການເລືອກຕັ້ງ",
+          "detail": "2023-05-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2007-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "17",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 17 ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການເລືອກຕັ້ງ",
+          "title": "List Proportional Representation",
+          "body": "ຈັດການເລືອກຕັ້ງສຳລັບ National Parliament (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Unicameral",
+          "body": "14 (13 Municipalities & Oecusse Special Region)"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "ປະເທດຕີມໍແລັດສະເຕ — ຄະນະກຳມະການເອກະລາດ",
+          "body": "ດິລີ (2007-06-01)"
+        }
+      ]
+    },
+    "TM": {
+      "name": "ເຕີກເມນິສະຖານ",
+      "capital": "ອາສກາບັດ",
+      "emb_name": "ເຕີກເມນິສະຖານ — ລັດຖະບານ / ກະຊວງ",
+      "emb_native": "Türkmenistanda saýlawlary we sala salşyklary geçirmek boýunça merkezi topar",
+      "chamber_name": "Mejlis (Assembly)",
+      "legal_citation": "ລັດຖະທຳມະນູນ (ເຕີກເມນິສະຖານ)",
+      "legal_summary": "ເຕີກເມນິສະຖານ — ລັດຖະບານ / ກະຊວງ ແມ່ນ ລັດຖະບານ / ກະຊວງ ຕັ້ງຢູ່ ອາສກາບັດ. ພື້ນຖານກົດໝາຍ: ລັດຖະທຳມະນູນ (ເຕີກເມນິສະຖານ).",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "ລັດຖະທຳມະນູນ (ເຕີກເມນິສະຖານ) · ອາສກາບັດ",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ ເຕີກເມນິສະຖານ.",
+      "chamber_sub": "125 · Central Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · ພື້ນຖານລັດຖະທຳມະນູນ",
+          "detail": "ເຕີກເມນິສະຖານ — ລັດຖະບານ / ກະຊວງ (ອາສກາບັດ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ເອກະສານກົດໝາຍຫຼັກ",
+          "detail": "ລັດຖະທຳມະນູນ (ເຕີກເມນິສະຖານ)"
+        },
+        {
+          "year": "2023",
+          "title": "ການເລືອກຕັ້ງ",
+          "detail": "2023-03-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "18",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການເລືອກຕັ້ງ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "ຈັດການເລືອກຕັ້ງສຳລັບ Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Unicameral",
+          "body": "6 (5 Welayats & Ashgabat Capital City)"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "ເຕີກເມນິສະຖານ — ລັດຖະບານ / ກະຊວງ",
+          "body": "ອາສກາບັດ (2005-01-01)"
+        }
+      ]
+    },
+    "TR": {
+      "name": "ປະເທດຕຸຣກີ",
+      "capital": "ອັງກາລາ",
+      "emb_name": "ປະເທດຕຸຣກີ — ຄະນະກຳມະການເອກະລາດ",
+      "emb_native": "Yüksek Seçim Kurulu",
+      "chamber_name": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye)",
+      "legal_citation": "ລັດຖະທຳມະນູນ (ສາທາລະນະລັດ ປະເທດຕຸຣກີ) (1982), ມາດຕາ 79",
+      "legal_summary": "ປະເທດຕຸຣກີ — ຄະນະກຳມະການເອກະລາດ ແມ່ນ ຄະນະກຳມະການເອກະລາດ ຕັ້ງຢູ່ ອັງກາລາ. ພື້ນຖານກົດໝາຍ: ລັດຖະທຳມະນູນ (ສາທາລະນະລັດ ປະເທດຕຸຣກີ) (1982), ມາດຕາ 79.",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "ລັດຖະທຳມະນູນ (ສາທາລະນະລັດ ປະເທດຕຸຣກີ) (1982), ມາດຕາ 79 · ອັງກາລາ",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ ປະເທດຕຸຣກີ.",
+      "chamber_sub": "600 · West Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · ພື້ນຖານລັດຖະທຳມະນູນ",
+          "detail": "ປະເທດຕຸຣກີ — ຄະນະກຳມະການເອກະລາດ (ອັງກາລາ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ເອກະສານກົດໝາຍຫຼັກ",
+          "detail": "ລັດຖະທຳມະນູນ (ສາທາລະນະລັດ ປະເທດຕຸຣກີ) (1982), ມາດຕາ 79"
+        },
+        {
+          "year": "2023",
+          "title": "ການເລືອກຕັ້ງ",
+          "detail": "2023-05-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2018-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "18",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການເລືອກຕັ້ງ",
+          "title": "List Proportional Representation",
+          "body": "ຈັດການເລືອກຕັ້ງສຳລັບ Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Unicameral",
+          "body": "81 Provinces"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "ປະເທດຕຸຣກີ — ຄະນະກຳມະການເອກະລາດ",
+          "body": "ອັງກາລາ (2018-06-01)"
+        }
+      ]
+    },
+    "UZ": {
+      "name": "ອຸສເບກິສຖານ",
+      "capital": "ຕັສ​ເກັນ",
+      "emb_name": "ອຸສເບກິສຖານ — ຄະນະກຳມະການເອກະລາດ",
+      "emb_native": "Oʻzbekiston Respublikasi Markaziy saylov komissiyasi",
+      "chamber_name": "Qonunchilik palatasi (Legislative Chamber)",
+      "legal_citation": "ລັດຖະທຳມະນູນ (ອຸສເບກິສຖານ) (2023 ປັບປຸງແລ້ວ)",
+      "legal_summary": "ອຸສເບກິສຖານ — ຄະນະກຳມະການເອກະລາດ ແມ່ນ ຄະນະກຳມະການເອກະລາດ ຕັ້ງຢູ່ ຕັສ​ເກັນ. ພື້ນຖານກົດໝາຍ: ລັດຖະທຳມະນູນ (ອຸສເບກິສຖານ) (2023 ປັບປຸງແລ້ວ).",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ Qonunchilik palatasi (Legislative Chamber) (Bicameral, Parallel / Mixed Dual-Ballot).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "ລັດຖະທຳມະນູນ (ອຸສເບກິສຖານ) (2023 ປັບປຸງແລ້ວ) · ຕັສ​ເກັນ",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ ອຸສເບກິສຖານ.",
+      "chamber_sub": "150 · Central Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · ພື້ນຖານລັດຖະທຳມະນູນ",
+          "detail": "ອຸສເບກິສຖານ — ຄະນະກຳມະການເອກະລາດ (ຕັສ​ເກັນ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ເອກະສານກົດໝາຍຫຼັກ",
+          "detail": "ລັດຖະທຳມະນູນ (ອຸສເບກິສຖານ) (2023 ປັບປຸງແລ້ວ)"
+        },
+        {
+          "year": "2024",
+          "title": "ການເລືອກຕັ້ງ",
+          "detail": "2024-10-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2024-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "18",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການເລືອກຕັ້ງ",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "ຈັດການເລືອກຕັ້ງສຳລັບ Qonunchilik palatasi (Legislative Chamber) (Bicameral, Parallel / Mixed Dual-Ballot)."
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Bicameral",
+          "body": "14 (12 Regions, Karakalpakstan Autonomous Republic & Tashkent City)"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "ອຸສເບກິສຖານ — ຄະນະກຳມະການເອກະລາດ",
+          "body": "ຕັສ​ເກັນ (2024-11-01)"
+        }
+      ]
+    },
+    "VN": {
+      "name": "ປະເທດຫວຽດນາມ",
+      "capital": "ຮ່າໂນ້ຍ",
+      "emb_name": "ປະເທດຫວຽດນາມ — ລັດຖະບານ / ກະຊວງ",
+      "emb_native": "Hội đồng Bầu cử Quốc gia",
+      "chamber_name": "Quoc-Hoi (National Assembly)",
+      "legal_citation": "2013 ລັດຖະທຳມະນູນ (ປະເທດຫວຽດນາມ), ມາດຕາ 117",
+      "legal_summary": "ປະເທດຫວຽດນາມ — ລັດຖະບານ / ກະຊວງ ແມ່ນ ລັດຖະບານ / ກະຊວງ ຕັ້ງຢູ່ ຮ່າໂນ້ຍ. ພື້ນຖານກົດໝາຍ: 2013 ລັດຖະທຳມະນູນ (ປະເທດຫວຽດນາມ), ມາດຕາ 117.",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ Quoc-Hoi (National Assembly) (Unicameral, Two-Round Majority).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "2013 ລັດຖະທຳມະນູນ (ປະເທດຫວຽດນາມ), ມາດຕາ 117 · ຮ່າໂນ້ຍ",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ ປະເທດຫວຽດນາມ.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1946",
+          "title": "ການເລືອກຕັ້ງ",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2013",
+          "title": "ການເລືອກຕັ້ງ",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2025",
+          "title": "ການເລືອກຕັ້ງ",
+          "detail": "2026-03-15"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "18",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການເລືອກຕັ້ງ",
+          "title": "Two-Round Majority",
+          "body": "ຈັດການເລືອກຕັ້ງສຳລັບ Quoc-Hoi (National Assembly) (Unicameral, Two-Round Majority)."
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Unicameral",
+          "body": "34 (28 Provinces & 6 Centrally Governed Cities)"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "ປະເທດຫວຽດນາມ — ລັດຖະບານ / ກະຊວງ",
+          "body": "ຮ່າໂນ້ຍ (2021-03-01)"
+        }
+      ]
+    },
+    "YE": {
+      "name": "ເຢເມນ",
+      "capital": "Aden",
+      "emb_name": "ເຢເມນ — ຄະນະກຳມະການເອກະລາດ",
+      "emb_native": "اللجنة العليا للانتخابات والاستفتاء",
+      "chamber_name": "Majlis Annowab (House of Representatives)",
+      "legal_citation": "ລັດຖະທຳມະນູນ (ເຢເມນ) (1991, ແກ້ໄຂ 2001)",
+      "legal_summary": "ເຢເມນ — ຄະນະກຳມະການເອກະລາດ ແມ່ນ ຄະນະກຳມະການເອກະລາດ ຕັ້ງຢູ່ Aden. ພື້ນຖານກົດໝາຍ: ລັດຖະທຳມະນູນ (ເຢເມນ) (1991, ແກ້ໄຂ 2001).",
+      "elections_conducted": "ຈັດການເລືອກຕັ້ງສຳລັບ Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ.",
+      "leadership_and_tenure": "ລັດຖະທຳມະນູນ (ເຢເມນ) (1991, ແກ້ໄຂ 2001) · Aden",
+      "dispute_adjudication": "ຂໍ້ຂັດແຍ່ງຖືກພິຈາລະນາຕາມສານໃນ ເຢເມນ.",
+      "chamber_sub": "301 · West Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · ພື້ນຖານລັດຖະທຳມະນູນ",
+          "detail": "ເຢເມນ — ຄະນະກຳມະການເອກະລາດ (Aden)"
+        },
+        {
+          "year": "Charter",
+          "title": "ເອກະສານກົດໝາຍຫຼັກ",
+          "detail": "ລັດຖະທຳມະນູນ (ເຢເມນ) (1991, ແກ້ໄຂ 2001)"
+        },
+        {
+          "year": "2003",
+          "title": "ການເລືອກຕັ້ງ",
+          "detail": "2003-04-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ເຫດການປະຫວັດສາດ",
+          "detail": "IPU Parline / Wikidata (2019-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ການລົງທະບຽນຜູ້ມີສິດ",
+          "title": "18",
+          "body": "ບັນຊີຜູ້ມີສິດສຳລັບພົນລະເມືອງອາຍຸ 18 ຕາມກົດໝາຍ."
+        },
+        {
+          "kicker": "ການເລືອກຕັ້ງ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "ຈັດການເລືອກຕັ້ງສຳລັບ Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "ເຂດການປົກຄອງ",
+          "title": "Bicameral",
+          "body": "22 (21 Governorates & Amanat Al Asimah / Sana'a Municipality)"
+        },
+        {
+          "kicker": "ອົງກອນແຫ່ງຊາດ",
+          "title": "ເຢເມນ — ຄະນະກຳມະການເອກະລາດ",
+          "body": "Aden (2019-03-01)"
+        }
+      ]
+    }
+  }
+}

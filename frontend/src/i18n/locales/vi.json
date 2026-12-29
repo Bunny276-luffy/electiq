@@ -1,0 +1,2860 @@
+{
+  "locale": "vi",
+  "ui": {
+    "nav_atlas": "Bản đồ",
+    "nav_knowledge": "Học & Trắc nghiệm",
+    "nav_search": "Tìm kiếm",
+    "nav_countries": "Quốc gia",
+    "hero_kicker": "ELECTIQ // SOVEREIGN 48",
+    "hero_sub": "48 quốc gia châu Á trong một bản đồ công dân không gian.",
+    "hero_enter": "Vào Triển lãm",
+    "hero_vector": "Bản đồ Vector 2D",
+    "globe_label": "Quả địa cầu 3D",
+    "globe_pause": "Tạm dừng",
+    "globe_rotate": "Xoay",
+    "legend_all": "Tất cả",
+    "scroll_explore": "Cuộn để khám phá",
+    "replay_intro": "Xem lại phần mở đầu",
+    "view_civic": "Xem tòa nhà Quốc hội →",
+    "native_toggle_label": "Chữ viết gốc chính thức",
+    "locale_toggle_label": "Ngôn ngữ",
+    "act02_eyebrow": "PHẦN 02 · HỒ SƠ HIẾN PHÁP & CƠ QUAN BẦU CỬ",
+    "act03_eyebrow": "PHẦN 03 · LÃNH THỔ & QUY MÔ QUỐC HỘI",
+    "act04_eyebrow": "PHẦN 04 · QUYỀN BẦU CỬ CÔNG DÂN",
+    "act04_title": "Từ Danh sách Cử tri đến Ghế Chứng nhận",
+    "act04_title_consult": "Từ Danh sách Cử tri đến Ghế Chứng nhận",
+    "tab_charter": "01 · Cơ sở Hiến pháp",
+    "tab_powers": "02 · Quyền hạn & Danh sách cử tri",
+    "tab_timeline": "03 · Dấu mốc Lịch sử",
+    "field_legal_citation": "Văn bản pháp lý chính",
+    "field_elections_conducted": "Các cuộc bầu cử phụ trách",
+    "field_voter_registry": "Mô hình đăng ký cử tri",
+    "field_leadership": "Lãnh đạo & Bổ nhiệm",
+    "field_dispute": "Giải quyết tranh chấp",
+    "field_admin_territory": "Đơn vị hành chính",
+    "field_simple_majority": "Đa số đơn giản (50%+1)",
+    "field_two_thirds": "Ngưỡng hai phần ba",
+    "field_full_chamber": "Toàn bộ nghị viện",
+    "source_reference": "Nguồn tham khảo",
+    "official_portal_btn": "Mở Cổng Chính thức",
+    "world_heritage": "Di sản Văn hóa",
+    "official_authority": "Cơ quan Quốc gia Chính thức",
+    "archival_plates_title": "Kho ảnh Kiến trúc & Di sản",
+    "archival_plates_sub": "Kho ảnh Kiến trúc & Di sản",
+    "close_lightbox": "Đóng",
+    "role_civic_seat": "Cơ quan Quốc gia Chính thức",
+    "role_judicial_or_chamber": "Hạ viện",
+    "role_cultural_monument": "Di sản Văn hóa",
+    "lower_chamber": "Hạ viện",
+    "upper_chamber": "Thượng viện",
+    "est": "THÀNH LẬP",
+    "age_label": "Age",
+    "open_btn": "Open",
+    "enter_btn": "Enter",
+    "non_electoral_badge": "Cơ chế Tham vấn / Đô thị",
+    "non_electoral_note": "Cơ chế Tham vấn / Đô thị",
+    "models": {
+      "Independent Commission": "Ủy ban Độc lập",
+      "Governmental / Ministry": "Chính phủ / Bộ",
+      "Mixed Supervisory": "Giám sát Hỗn hợp",
+      "Consultative / Municipal Framework": "Cơ chế Tham vấn / Đô thị"
+    },
+    "models_short": {
+      "Independent Commission": "Ủy ban Độc lập",
+      "Governmental / Ministry": "Chính phủ",
+      "Mixed Supervisory": "Giám sát Hỗn hợp",
+      "Consultative / Municipal Framework": "Cơ chế Tham vấn"
+    },
+    "across_5_subregions": "TRÊN CẢ 5 TIỂU VÙNG",
+    "continue_atlas": "Tiếp tục khám phá Atlas",
+    "all_48_states": "Toàn bộ 48 quốc gia có chủ quyền",
+    "footer_tagline": "Atlas Sống động",
+    "footer_about": "Bảo tàng số và atlas hiến pháp bao quát cả 48 quốc gia có chủ quyền châu Á.",
+    "footer_verify": "Luôn xác minh thủ tục bỏ phiếu với cơ quan bầu cử quốc gia chính thức.",
+    "footer_nav_atlas": "Atlas Entrance (48 Nations)",
+    "footer_nav_knowledge": "Học & Trắc nghiệm (48)",
+    "gallery_eyebrow": "Plate III · Civic Architecture & Heritage",
+    "gallery_title": "Toàn bộ 48 nghị viện & di sản",
+    "gallery_sub": "Swipe or scrub across every sovereign Asian state's verified parliament or heritage landmark.",
+    "gallery_cluster_cta": "Explore 48-Flag Cluster",
+    "map_eyebrow": "Explore the Map",
+    "map_title": "Bản đồ 2D tương tác 48 quốc gia châu Á",
+    "map_sub": "Hover or tap any country (or small-state pin below) to see who runs elections and open its visual story.",
+    "map_small_states": "Small States:",
+    "dir_eyebrow": "Complete Collection",
+    "dir_title": "Toàn bộ 48 quốc gia châu Á",
+    "dir_all_models": "All Models",
+    "dir_search_ph": "Search country, EMB, capital...",
+    "dir_empty": "No sovereign Asian state matches your current filters.",
+    "dir_reset": "Reset filters",
+    "heritage_prefix": "Di sản",
+    "ribbon_aria": "Dual continuous strips of all 48 Asian flags and cultural heritage monuments",
+    "search_ph": "Tìm trong 48 quốc gia hoặc ủy ban…",
+    "search_empty": "No country matches",
+    "search_quiz_cta": "48-Flag Cluster & Quiz",
+    "knowledge_kicker": "Học & Trắc nghiệm · 48",
+    "knowledge_title": "Học & Trắc nghiệm",
+    "knowledge_sub": "Bảo tàng số và atlas hiến pháp bao quát cả 48 quốc gia có chủ quyền châu Á.",
+    "tab_cluster": "48 Countries",
+    "tab_quiz": "Quick Quiz",
+    "tab_handbook": "Ask & Search",
+    "sr_South Asia": "Nam Á",
+    "sr_East Asia": "Đông Á",
+    "sr_Southeast Asia": "Đông Nam Á",
+    "sr_Central Asia": "Trung Á",
+    "sr_West Asia": "Tây Á",
+    "verified_label": "Xác minh tháng 12/2026",
+    "sources_heading": "Nguồn chính & ghi chú"
+  },
+  "countries": {
+    "AE": {
+      "name": "các Tiểu vương quốc Ả Rập Thống nhất",
+      "capital": "Abu Dhabi",
+      "emb_name": "các Tiểu vương quốc Ả Rập Thống nhất — Cơ chế Tham vấn / Đô thị",
+      "emb_native": "اللجنة الوطنية للانتخابات",
+      "chamber_name": "Hội đồng Tối cao Liên bang",
+      "legal_citation": "Hiến pháp (các Tiểu vương quốc Ả Rập Thống nhất), Các điều 68–92",
+      "legal_summary": "các Tiểu vương quốc Ả Rập Thống nhất — Cơ chế Tham vấn / Đô thị là cơ quan Cơ chế Tham vấn / Đô thị có trụ sở tại Abu Dhabi. Cơ sở pháp lý: Hiến pháp (các Tiểu vương quốc Ả Rập Thống nhất), Các điều 68–92.",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Hội đồng Tối cao Liên bang (Unicameral, Single Non-Transferable Vote (SNTV)).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ 25 theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "Hiến pháp (các Tiểu vương quốc Ả Rập Thống nhất), Các điều 68–92 · Abu Dhabi",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp các Tiểu vương quốc Ả Rập Thống nhất.",
+      "chamber_sub": "Cơ chế Tham vấn / Đô thị",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Cơ sở Hiến pháp",
+          "detail": "các Tiểu vương quốc Ả Rập Thống nhất — Cơ chế Tham vấn / Đô thị (Abu Dhabi)"
+        },
+        {
+          "year": "Charter",
+          "title": "Văn bản pháp lý chính",
+          "detail": "Hiến pháp (các Tiểu vương quốc Ả Rập Thống nhất), Các điều 68–92"
+        },
+        {
+          "year": "2023",
+          "title": "Các cuộc bầu cử phụ trách",
+          "detail": "2023-10-07"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2019-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "Cơ chế Tham vấn / Đô thị",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ 25 theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Lãnh đạo & Bổ nhiệm",
+          "title": "Hiến pháp (các Tiểu vương quốc Ả Rập Thống nhất), Các điều 68–92",
+          "body": "Abu Dhabi"
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Unicameral",
+          "body": "7 Emirates"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "các Tiểu vương quốc Ả Rập Thống nhất — Cơ chế Tham vấn / Đô thị",
+          "body": "Abu Dhabi (2019-11-01)"
+        }
+      ]
+    },
+    "AF": {
+      "name": "Afghanistan",
+      "capital": "Kabul",
+      "emb_name": "Afghanistan — Cơ chế Tham vấn / Đô thị",
+      "emb_native": "د افغانستان د ټاکنو خپلواک کمیسیون",
+      "chamber_name": "Wolesi Jirga (House of the People)",
+      "legal_citation": "2004 Hiến pháp (đình chỉ (2021))",
+      "legal_summary": "Afghanistan — Cơ chế Tham vấn / Đô thị là cơ quan Cơ chế Tham vấn / Đô thị có trụ sở tại Kabul. Cơ sở pháp lý: 2004 Hiến pháp (đình chỉ (2021)).",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Wolesi Jirga (House of the People) (Bicameral, Not applicable).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ N/A theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "2004 Hiến pháp (đình chỉ (2021)) · Kabul",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Afghanistan.",
+      "chamber_sub": "Cơ chế Tham vấn / Đô thị",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · Cơ sở Hiến pháp",
+          "detail": "Afghanistan — Cơ chế Tham vấn / Đô thị (Kabul)"
+        },
+        {
+          "year": "Charter",
+          "title": "Văn bản pháp lý chính",
+          "detail": "2004 Hiến pháp (đình chỉ (2021))"
+        },
+        {
+          "year": "2018",
+          "title": "Các cuộc bầu cử phụ trách",
+          "detail": "2018-10-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "Cơ chế Tham vấn / Đô thị",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ N/A theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Lãnh đạo & Bổ nhiệm",
+          "title": "2004 Hiến pháp (đình chỉ (2021))",
+          "body": "Kabul"
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Bicameral",
+          "body": "34 Provinces"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Afghanistan — Cơ chế Tham vấn / Đô thị",
+          "body": "Kabul (2018-10-01)"
+        }
+      ]
+    },
+    "AM": {
+      "name": "Armenia",
+      "capital": "Yerevan",
+      "emb_name": "Armenia — Ủy ban Độc lập",
+      "emb_native": "Հայաստանի Հանրապետության կենտրոնական ընտրական հանձնաժողով",
+      "chamber_name": "Quốc hội Armenia",
+      "legal_citation": "Hiến pháp (Armenia) (2015), Điều 194",
+      "legal_summary": "Armenia — Ủy ban Độc lập là cơ quan Ủy ban Độc lập có trụ sở tại Yerevan. Cơ sở pháp lý: Hiến pháp (Armenia) (2015), Điều 194.",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Quốc hội Armenia (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "Hiến pháp (Armenia) (2015), Điều 194 · Yerevan",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Armenia.",
+      "chamber_sub": "105 · West Asia",
+      "timeline": [
+        {
+          "year": "1995",
+          "title": "01 · Cơ sở Hiến pháp",
+          "detail": "Armenia — Ủy ban Độc lập (Yerevan)"
+        },
+        {
+          "year": "Charter",
+          "title": "Văn bản pháp lý chính",
+          "detail": "Hiến pháp (Armenia) (2015), Điều 194"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "18",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Các cuộc bầu cử phụ trách",
+          "title": "List Proportional Representation",
+          "body": "Tổ chức quy trình bầu cử cho Quốc hội Armenia (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Unicameral",
+          "body": "11 (10 Marzer & Yerevan Capital)"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Armenia — Ủy ban Độc lập",
+          "body": "Yerevan (2026-06-07)"
+        }
+      ]
+    },
+    "AZ": {
+      "name": "Azerbaijan",
+      "capital": "Baku",
+      "emb_name": "Azerbaijan — Ủy ban Độc lập",
+      "emb_native": "Azərbaycan Respublikasının Mərkəzi Seçki Komissiyası",
+      "chamber_name": "Quốc hội (Azerbaijan)",
+      "legal_citation": "Hiến pháp (Azerbaijan)",
+      "legal_summary": "Azerbaijan — Ủy ban Độc lập là cơ quan Ủy ban Độc lập có trụ sở tại Baku. Cơ sở pháp lý: Hiến pháp (Azerbaijan).",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Quốc hội (Azerbaijan) (Unicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "Hiến pháp (Azerbaijan) · Baku",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Azerbaijan.",
+      "chamber_sub": "125 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · Cơ sở Hiến pháp",
+          "detail": "Azerbaijan — Ủy ban Độc lập (Baku)"
+        },
+        {
+          "year": "Charter",
+          "title": "Văn bản pháp lý chính",
+          "detail": "Hiến pháp (Azerbaijan)"
+        },
+        {
+          "year": "2024",
+          "title": "Các cuộc bầu cử phụ trách",
+          "detail": "2024-09-01"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "18",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Các cuộc bầu cử phụ trách",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Tổ chức quy trình bầu cử cho Quốc hội (Azerbaijan) (Unicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Unicameral",
+          "body": "66 Districts, 12 Cities & 1 Autonomous Republic (Nakhchivan)"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Azerbaijan — Ủy ban Độc lập",
+          "body": "Baku (2005-01-01)"
+        }
+      ]
+    },
+    "BD": {
+      "name": "Bangladesh",
+      "capital": "Dhaka",
+      "emb_name": "Bangladesh — Ủy ban Độc lập",
+      "emb_native": "বাংলাদেশ নির্বাচন কমিশন",
+      "chamber_name": "Jatiya Sangsad",
+      "legal_citation": "Hiến pháp (Bangladesh), Các điều 118–126",
+      "legal_summary": "Bangladesh — Ủy ban Độc lập là cơ quan Ủy ban Độc lập có trụ sở tại Dhaka. Cơ sở pháp lý: Hiến pháp (Bangladesh), Các điều 118–126.",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Jatiya Sangsad (Unicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "Hiến pháp (Bangladesh), Các điều 118–126 · Dhaka",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Bangladesh.",
+      "chamber_sub": "350 · South Asia",
+      "timeline": [
+        {
+          "year": "1972",
+          "title": "01 · Cơ sở Hiến pháp",
+          "detail": "Bangladesh — Ủy ban Độc lập (Dhaka)"
+        },
+        {
+          "year": "Charter",
+          "title": "Văn bản pháp lý chính",
+          "detail": "Hiến pháp (Bangladesh), Các điều 118–126"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "18",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Các cuộc bầu cử phụ trách",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Tổ chức quy trình bầu cử cho Jatiya Sangsad (Unicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Unicameral",
+          "body": "8 Divisions (64 Districts)"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Bangladesh — Ủy ban Độc lập",
+          "body": "Dhaka (2026-02-12)"
+        }
+      ]
+    },
+    "BH": {
+      "name": "Bahrain",
+      "capital": "Manama",
+      "emb_name": "Bahrain — Chính phủ / Bộ",
+      "emb_native": "اللجنة العليا للإشراف على سلامة الانتخاب",
+      "chamber_name": "Quốc hội",
+      "legal_citation": "2002 Hiến pháp (Bahrain)",
+      "legal_summary": "Bahrain — Chính phủ / Bộ là cơ quan Chính phủ / Bộ có trụ sở tại Manama. Cơ sở pháp lý: 2002 Hiến pháp (Bahrain).",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Quốc hội (Bicameral, Two-Round Majority).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ 20 theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "2002 Hiến pháp (Bahrain) · Manama",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Bahrain.",
+      "chamber_sub": "40 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · Cơ sở Hiến pháp",
+          "detail": "Bahrain — Chính phủ / Bộ (Manama)"
+        },
+        {
+          "year": "Charter",
+          "title": "Văn bản pháp lý chính",
+          "detail": "2002 Hiến pháp (Bahrain)"
+        },
+        {
+          "year": "2022",
+          "title": "Các cuộc bầu cử phụ trách",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2022-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "20",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ 20 theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Các cuộc bầu cử phụ trách",
+          "title": "Two-Round Majority",
+          "body": "Tổ chức quy trình bầu cử cho Quốc hội (Bicameral, Two-Round Majority)."
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Bicameral",
+          "body": "4 Governorates"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Bahrain — Chính phủ / Bộ",
+          "body": "Manama (2022-11-01)"
+        }
+      ]
+    },
+    "BN": {
+      "name": "Brunei",
+      "capital": "Bandar Seri Begawan",
+      "emb_name": "Brunei — Cơ chế Tham vấn / Đô thị",
+      "emb_native": "Majlis Mesyuarat Negeri",
+      "chamber_name": "Hội đồng Lập pháp Brunei",
+      "legal_citation": "1959 Hiến pháp (đình chỉ (1962))",
+      "legal_summary": "Brunei — Cơ chế Tham vấn / Đô thị là cơ quan Cơ chế Tham vấn / Đô thị có trụ sở tại Bandar Seri Begawan. Cơ sở pháp lý: 1959 Hiến pháp (đình chỉ (1962)).",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Hội đồng Lập pháp Brunei (Unicameral, Consultative (Appointed Council)).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ N/A theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "1959 Hiến pháp (đình chỉ (1962)) · Bandar Seri Begawan",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Brunei.",
+      "chamber_sub": "Cơ chế Tham vấn / Đô thị",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Văn bản pháp lý chính",
+          "detail": "1959 Hiến pháp (đình chỉ (1962))"
+        },
+        {
+          "year": "2023",
+          "title": "Các cuộc bầu cử phụ trách",
+          "detail": "2023-01-20"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2023-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "Cơ chế Tham vấn / Đô thị",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ N/A theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Lãnh đạo & Bổ nhiệm",
+          "title": "1959 Hiến pháp (đình chỉ (1962))",
+          "body": "Bandar Seri Begawan"
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Unicameral",
+          "body": "4 Districts (Daerah)"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Brunei — Cơ chế Tham vấn / Đô thị",
+          "body": "Bandar Seri Begawan (2023-05-01)"
+        }
+      ]
+    },
+    "BT": {
+      "name": "Bhutan",
+      "capital": "Thimphu",
+      "emb_name": "Bhutan — Ủy ban Độc lập",
+      "emb_native": "རྒྱལ་ཡོངས་འོས་བསྡུའི་ལྷན་ཚོགས།",
+      "chamber_name": "Nghị viện Bhutan",
+      "legal_citation": "Hiến pháp (Vương quốc Bhutan), Điều 24",
+      "legal_summary": "Bhutan — Ủy ban Độc lập là cơ quan Ủy ban Độc lập có trụ sở tại Thimphu. Cơ sở pháp lý: Hiến pháp (Vương quốc Bhutan), Điều 24.",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Nghị viện Bhutan (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "Hiến pháp (Vương quốc Bhutan), Điều 24 · Thimphu",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Bhutan.",
+      "chamber_sub": "47 · South Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Cơ sở Hiến pháp",
+          "detail": "Bhutan — Ủy ban Độc lập (Thimphu)"
+        },
+        {
+          "year": "Charter",
+          "title": "Văn bản pháp lý chính",
+          "detail": "Hiến pháp (Vương quốc Bhutan), Điều 24"
+        },
+        {
+          "year": "2024",
+          "title": "Các cuộc bầu cử phụ trách",
+          "detail": "2024-01-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "18",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Các cuộc bầu cử phụ trách",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Tổ chức quy trình bầu cử cho Nghị viện Bhutan (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Bicameral",
+          "body": "20 Dzongkhags (Districts)"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Bhutan — Ủy ban Độc lập",
+          "body": "Thimphu (2018-10-01)"
+        }
+      ]
+    },
+    "CN": {
+      "name": "Trung Quốc",
+      "capital": "Bắc Kinh",
+      "emb_name": "Trung Quốc — Chính phủ / Bộ",
+      "emb_native": "全国人民代表大会常务委员会",
+      "chamber_name": "Đại hội đại biểu Nhân dân toàn quốc",
+      "legal_citation": "Hiến pháp (Cộng hòa Nhân dân Trung Quốc) (1982)",
+      "legal_summary": "Trung Quốc — Chính phủ / Bộ là cơ quan Chính phủ / Bộ có trụ sở tại Bắc Kinh. Cơ sở pháp lý: Hiến pháp (Cộng hòa Nhân dân Trung Quốc) (1982).",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Đại hội đại biểu Nhân dân toàn quốc (Unicameral, Indirect Tiered Congress).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "Hiến pháp (Cộng hòa Nhân dân Trung Quốc) (1982) · Bắc Kinh",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Trung Quốc.",
+      "chamber_sub": "2,977 · East Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · Cơ sở Hiến pháp",
+          "detail": "Trung Quốc — Chính phủ / Bộ (Bắc Kinh)"
+        },
+        {
+          "year": "Charter",
+          "title": "Văn bản pháp lý chính",
+          "detail": "Hiến pháp (Cộng hòa Nhân dân Trung Quốc) (1982)"
+        },
+        {
+          "year": "2023",
+          "title": "Các cuộc bầu cử phụ trách",
+          "detail": "2023-03-05"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "18",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Các cuộc bầu cử phụ trách",
+          "title": "Indirect Tiered Congress",
+          "body": "Tổ chức quy trình bầu cử cho Đại hội đại biểu Nhân dân toàn quốc (Unicameral, Indirect Tiered Congress)."
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Unicameral",
+          "body": "34 (23 Provinces, 5 Autonomous Regions, 4 Municipalities & 2 SARs)"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Trung Quốc — Chính phủ / Bộ",
+          "body": "Bắc Kinh (2020-01-01)"
+        }
+      ]
+    },
+    "CY": {
+      "name": "Síp",
+      "capital": "Nicosia",
+      "emb_name": "Síp — Chính phủ / Bộ",
+      "emb_native": "Κεντρική Υπηρεσία Εκλογών",
+      "chamber_name": "Vouli Antiprosopon (House of Representatives)",
+      "legal_citation": "Hiến pháp (Cộng hòa Síp) (1960), Điều 62",
+      "legal_summary": "Síp — Chính phủ / Bộ là cơ quan Chính phủ / Bộ có trụ sở tại Nicosia. Cơ sở pháp lý: Hiến pháp (Cộng hòa Síp) (1960), Điều 62.",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "Hiến pháp (Cộng hòa Síp) (1960), Điều 62 · Nicosia",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Síp.",
+      "chamber_sub": "56 · West Asia",
+      "timeline": [
+        {
+          "year": "1960",
+          "title": "01 · Cơ sở Hiến pháp",
+          "detail": "Síp — Chính phủ / Bộ (Nicosia)"
+        },
+        {
+          "year": "Charter",
+          "title": "Văn bản pháp lý chính",
+          "detail": "Hiến pháp (Cộng hòa Síp) (1960), Điều 62"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "18",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Các cuộc bầu cử phụ trách",
+          "title": "List Proportional Representation",
+          "body": "Tổ chức quy trình bầu cử cho Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Síp — Chính phủ / Bộ",
+          "body": "Nicosia (2021-06-01)"
+        }
+      ]
+    },
+    "GE": {
+      "name": "Gruzia",
+      "capital": "Tbilisi",
+      "emb_name": "Gruzia — Ủy ban Độc lập",
+      "emb_native": "საქართველოს ცენტრალური საარჩევნო კომისია",
+      "chamber_name": "Quốc hội Gruzia",
+      "legal_citation": "Hiến pháp (Gruzia)",
+      "legal_summary": "Gruzia — Ủy ban Độc lập là cơ quan Ủy ban Độc lập có trụ sở tại Tbilisi. Cơ sở pháp lý: Hiến pháp (Gruzia).",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Quốc hội Gruzia (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "Hiến pháp (Gruzia) · Tbilisi",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Gruzia.",
+      "chamber_sub": "150 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · Cơ sở Hiến pháp",
+          "detail": "Gruzia — Ủy ban Độc lập (Tbilisi)"
+        },
+        {
+          "year": "Charter",
+          "title": "Văn bản pháp lý chính",
+          "detail": "Hiến pháp (Gruzia)"
+        },
+        {
+          "year": "2024",
+          "title": "Các cuộc bầu cử phụ trách",
+          "detail": "2024-10-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "18",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Các cuộc bầu cử phụ trách",
+          "title": "List Proportional Representation",
+          "body": "Tổ chức quy trình bầu cử cho Quốc hội Gruzia (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Unicameral",
+          "body": "12 (9 Regions, 2 Autonomous Republics & Tbilisi Capital)"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Gruzia — Ủy ban Độc lập",
+          "body": "Tbilisi (2005-01-01)"
+        }
+      ]
+    },
+    "ID": {
+      "name": "Indonesia",
+      "capital": "Jakarta",
+      "emb_name": "Indonesia — Ủy ban Độc lập",
+      "emb_native": "Komisi Pemilihan Umum Republik Indonesia",
+      "chamber_name": "Hội nghị Hiệp thương Nhân dân",
+      "legal_citation": "1945 Hiến pháp (Điều 22E)",
+      "legal_summary": "Indonesia — Ủy ban Độc lập là cơ quan Ủy ban Độc lập có trụ sở tại Jakarta. Cơ sở pháp lý: 1945 Hiến pháp (Điều 22E).",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Hội nghị Hiệp thương Nhân dân (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ 17 theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "1945 Hiến pháp (Điều 22E) · Jakarta",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Indonesia.",
+      "chamber_sub": "580 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · Cơ sở Hiến pháp",
+          "detail": "Indonesia — Ủy ban Độc lập (Jakarta)"
+        },
+        {
+          "year": "Charter",
+          "title": "Văn bản pháp lý chính",
+          "detail": "1945 Hiến pháp (Điều 22E)"
+        },
+        {
+          "year": "2024",
+          "title": "Các cuộc bầu cử phụ trách",
+          "detail": "2024-02-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "17",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ 17 theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Các cuộc bầu cử phụ trách",
+          "title": "List Proportional Representation",
+          "body": "Tổ chức quy trình bầu cử cho Hội nghị Hiệp thương Nhân dân (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Unicameral",
+          "body": "38 Provinces (including Special Regions)"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Indonesia — Ủy ban Độc lập",
+          "body": "Jakarta (2024-02-01)"
+        }
+      ]
+    },
+    "IL": {
+      "name": "Israel",
+      "capital": "Jerusalem",
+      "emb_name": "Israel — Giám sát Hỗn hợp",
+      "emb_native": "ועדת הבחירות המרכזית",
+      "chamber_name": "Knesset",
+      "legal_citation": "Luật Cơ bản: Knesset (1958)",
+      "legal_summary": "Israel — Giám sát Hỗn hợp là cơ quan Giám sát Hỗn hợp có trụ sở tại Jerusalem. Cơ sở pháp lý: Luật Cơ bản: Knesset (1958).",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Knesset (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "Luật Cơ bản: Knesset (1958) · Jerusalem",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Israel.",
+      "chamber_sub": "120 · West Asia",
+      "timeline": [
+        {
+          "year": "1949",
+          "title": "01 · Cơ sở Hiến pháp",
+          "detail": "Israel — Giám sát Hỗn hợp (Jerusalem)"
+        },
+        {
+          "year": "Charter",
+          "title": "Văn bản pháp lý chính",
+          "detail": "Luật Cơ bản: Knesset (1958)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "18",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Các cuộc bầu cử phụ trách",
+          "title": "List Proportional Representation",
+          "body": "Tổ chức quy trình bầu cử cho Knesset (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Israel — Giám sát Hỗn hợp",
+          "body": "Jerusalem (2005-01-01)"
+        }
+      ]
+    },
+    "IN": {
+      "name": "Ấn Độ",
+      "capital": "New Delhi",
+      "emb_name": "Ủy ban Bầu cử Ấn Độ",
+      "emb_native": "भारत निर्वाचन आयोग",
+      "chamber_name": "Quốc hội Ấn Độ",
+      "legal_citation": "Hiến pháp (Ấn Độ), Điều 324",
+      "legal_summary": "Ủy ban Bầu cử Ấn Độ là cơ quan Ủy ban Độc lập có trụ sở tại New Delhi. Cơ sở pháp lý: Hiến pháp (Ấn Độ), Điều 324.",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Quốc hội Ấn Độ (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "Hiến pháp (Ấn Độ), Điều 324 · New Delhi",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Ấn Độ.",
+      "chamber_sub": "543 · South Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · Cơ sở Hiến pháp",
+          "detail": "Hiến pháp (Ấn Độ), Điều 324 · 1950"
+        },
+        {
+          "year": "1951",
+          "title": "Văn bản pháp lý chính",
+          "detail": "Ủy ban Bầu cử Ấn Độ · 1951"
+        },
+        {
+          "year": "2013",
+          "title": "EVM + VVPAT",
+          "detail": "EVM + VVPAT · 2013"
+        },
+        {
+          "year": "2023",
+          "title": "Lãnh đạo & Bổ nhiệm",
+          "detail": "Ủy ban Bầu cử Ấn Độ · 2023"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "18",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Các cuộc bầu cử phụ trách",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Tổ chức quy trình bầu cử cho Quốc hội Ấn Độ (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Bicameral",
+          "body": "36 (28 States & 8 Union Territories)"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Ủy ban Bầu cử Ấn Độ",
+          "body": "New Delhi (2022-08-01)"
+        }
+      ]
+    },
+    "IQ": {
+      "name": "Iraq",
+      "capital": "Bagdad",
+      "emb_name": "Iraq — Ủy ban Độc lập",
+      "emb_native": "المفوضية العليا المستقلة للانتخابات",
+      "chamber_name": "Quốc hội Iraq",
+      "legal_citation": "2005 Hiến pháp (Iraq), Điều 102",
+      "legal_summary": "Iraq — Ủy ban Độc lập là cơ quan Ủy ban Độc lập có trụ sở tại Bagdad. Cơ sở pháp lý: 2005 Hiến pháp (Iraq), Điều 102.",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Quốc hội Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "2005 Hiến pháp (Iraq), Điều 102 · Bagdad",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Iraq.",
+      "chamber_sub": "329 · West Asia",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · Cơ sở Hiến pháp",
+          "detail": "Iraq — Ủy ban Độc lập (Bagdad)"
+        },
+        {
+          "year": "Charter",
+          "title": "Văn bản pháp lý chính",
+          "detail": "2005 Hiến pháp (Iraq), Điều 102"
+        },
+        {
+          "year": "2025",
+          "title": "Các cuộc bầu cử phụ trách",
+          "detail": "2025-11-11"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2022-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "18",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Các cuộc bầu cử phụ trách",
+          "title": "Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)",
+          "body": "Tổ chức quy trình bầu cử cho Quốc hội Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7))."
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Unicameral",
+          "body": "19 Governorates (including 4 in Kurdistan Region)"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Iraq — Ủy ban Độc lập",
+          "body": "Bagdad (2022-01-01)"
+        }
+      ]
+    },
+    "IR": {
+      "name": "Iran",
+      "capital": "Tehran",
+      "emb_name": "Hội đồng Giám hộ Iran",
+      "emb_native": "شورای نگهبان و ستاد انتخابات کشور",
+      "chamber_name": "Quốc hội Iran",
+      "legal_citation": "Hiến pháp (Cộng hòa Hồi giáo Iran), Điều 99",
+      "legal_summary": "Hội đồng Giám hộ Iran là cơ quan Giám sát Hỗn hợp có trụ sở tại Tehran. Cơ sở pháp lý: Hiến pháp (Cộng hòa Hồi giáo Iran), Điều 99.",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Quốc hội Iran (Unicameral, Two-Round Majority).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "Hiến pháp (Cộng hòa Hồi giáo Iran), Điều 99 · Tehran",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Iran.",
+      "chamber_sub": "290 · South Asia",
+      "timeline": [
+        {
+          "year": "1979",
+          "title": "01 · Cơ sở Hiến pháp",
+          "detail": "Hội đồng Giám hộ Iran (Tehran)"
+        },
+        {
+          "year": "Charter",
+          "title": "Văn bản pháp lý chính",
+          "detail": "Hiến pháp (Cộng hòa Hồi giáo Iran), Điều 99"
+        },
+        {
+          "year": "2024",
+          "title": "Các cuộc bầu cử phụ trách",
+          "detail": "2024-05-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2022-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "18",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Các cuộc bầu cử phụ trách",
+          "title": "Two-Round Majority",
+          "body": "Tổ chức quy trình bầu cử cho Quốc hội Iran (Unicameral, Two-Round Majority)."
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Unicameral",
+          "body": "31 Provinces"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Hội đồng Giám hộ Iran",
+          "body": "Tehran (2022-05-01)"
+        }
+      ]
+    },
+    "JO": {
+      "name": "Jordan",
+      "capital": "Amman",
+      "emb_name": "Jordan — Ủy ban Độc lập",
+      "emb_native": "الهيئة المستقلة للانتخاب",
+      "chamber_name": "Quốc hội Jordan",
+      "legal_citation": "Hiến pháp (Jordan) (2011 Các sửa đổi), Điều 67",
+      "legal_summary": "Jordan — Ủy ban Độc lập là cơ quan Ủy ban Độc lập có trụ sở tại Amman. Cơ sở pháp lý: Hiến pháp (Jordan) (2011 Các sửa đổi), Điều 67.",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Quốc hội Jordan (Bicameral, Parallel / Mixed Dual-Ballot).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "Hiến pháp (Jordan) (2011 Các sửa đổi), Điều 67 · Amman",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Jordan.",
+      "chamber_sub": "138 · West Asia",
+      "timeline": [
+        {
+          "year": "2012",
+          "title": "01 · Cơ sở Hiến pháp",
+          "detail": "Jordan — Ủy ban Độc lập (Amman)"
+        },
+        {
+          "year": "Charter",
+          "title": "Văn bản pháp lý chính",
+          "detail": "Hiến pháp (Jordan) (2011 Các sửa đổi), Điều 67"
+        },
+        {
+          "year": "2024",
+          "title": "Các cuộc bầu cử phụ trách",
+          "detail": "2024-09-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2024-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "18",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Các cuộc bầu cử phụ trách",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Tổ chức quy trình bầu cử cho Quốc hội Jordan (Bicameral, Parallel / Mixed Dual-Ballot)."
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Bicameral",
+          "body": "12 Governorates"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Jordan — Ủy ban Độc lập",
+          "body": "Amman (2024-10-01)"
+        }
+      ]
+    },
+    "JP": {
+      "name": "Nhật Bản",
+      "capital": "Tokyo",
+      "emb_name": "Nhật Bản — Chính phủ / Bộ",
+      "emb_native": "中央選挙管理会",
+      "chamber_name": "Nghị viện Quốc gia",
+      "legal_citation": "Hiến pháp (Nhật Bản) (1947), Các điều 43–47",
+      "legal_summary": "Nhật Bản — Chính phủ / Bộ là cơ quan Chính phủ / Bộ có trụ sở tại Tokyo. Cơ sở pháp lý: Hiến pháp (Nhật Bản) (1947), Các điều 43–47.",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Nghị viện Quốc gia (Bicameral, Parallel / Mixed Dual-Ballot).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "Hiến pháp (Nhật Bản) (1947), Các điều 43–47 · Tokyo",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Nhật Bản.",
+      "chamber_sub": "465 · East Asia",
+      "timeline": [
+        {
+          "year": "1952",
+          "title": "01 · Cơ sở Hiến pháp",
+          "detail": "Nhật Bản — Chính phủ / Bộ (Tokyo)"
+        },
+        {
+          "year": "Charter",
+          "title": "Văn bản pháp lý chính",
+          "detail": "Hiến pháp (Nhật Bản) (1947), Các điều 43–47"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "18",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Các cuộc bầu cử phụ trách",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Tổ chức quy trình bầu cử cho Nghị viện Quốc gia (Bicameral, Parallel / Mixed Dual-Ballot)."
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Bicameral",
+          "body": "47 Prefectures"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Nhật Bản — Chính phủ / Bộ",
+          "body": "Tokyo (2022-07-01)"
+        }
+      ]
+    },
+    "KG": {
+      "name": "Kyrgyzstan",
+      "capital": "Bishkek",
+      "emb_name": "Kyrgyzstan — Ủy ban Độc lập",
+      "emb_native": "Кыргыз Республикасынын Борбордук шайлоо комиссиясы",
+      "chamber_name": "Jogorku Kenesh (Supreme Council)",
+      "legal_citation": "Hiến pháp (Kyrgyzstan) (2021), Các điều 2 & 107",
+      "legal_summary": "Kyrgyzstan — Ủy ban Độc lập là cơ quan Ủy ban Độc lập có trụ sở tại Bishkek. Cơ sở pháp lý: Hiến pháp (Kyrgyzstan) (2021), Các điều 2 & 107.",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Jogorku Kenesh (Supreme Council) (Unicameral, Single Non-Transferable Vote (SNTV)).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "Hiến pháp (Kyrgyzstan) (2021), Các điều 2 & 107 · Bishkek",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Kyrgyzstan.",
+      "chamber_sub": "90 · Central Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · Cơ sở Hiến pháp",
+          "detail": "Kyrgyzstan — Ủy ban Độc lập (Bishkek)"
+        },
+        {
+          "year": "Charter",
+          "title": "Văn bản pháp lý chính",
+          "detail": "Hiến pháp (Kyrgyzstan) (2021), Các điều 2 & 107"
+        },
+        {
+          "year": "2025",
+          "title": "Các cuộc bầu cử phụ trách",
+          "detail": "2025-11-30"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2021-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "18",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Các cuộc bầu cử phụ trách",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Tổ chức quy trình bầu cử cho Jogorku Kenesh (Supreme Council) (Unicameral, Single Non-Transferable Vote (SNTV))."
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Unicameral",
+          "body": "9 (7 Regions & 2 Cities: Bishkek, Osh)"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Kyrgyzstan — Ủy ban Độc lập",
+          "body": "Bishkek (2021-11-01)"
+        }
+      ]
+    },
+    "KH": {
+      "name": "Campuchia",
+      "capital": "Phnôm Pênh",
+      "emb_name": "Campuchia — Ủy ban Độc lập",
+      "emb_native": "គណៈកម្មាធិការជាតិរៀបចំការបោះឆ្នោត",
+      "chamber_name": "Quốc hội Campuchia",
+      "legal_citation": "Hiến pháp (Campuchia) (Điều 150 Mới)",
+      "legal_summary": "Campuchia — Ủy ban Độc lập là cơ quan Ủy ban Độc lập có trụ sở tại Phnôm Pênh. Cơ sở pháp lý: Hiến pháp (Campuchia) (Điều 150 Mới).",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Quốc hội Campuchia (Bicameral, List Proportional Representation).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "Hiến pháp (Campuchia) (Điều 150 Mới) · Phnôm Pênh",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Campuchia.",
+      "chamber_sub": "125 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1997",
+          "title": "01 · Cơ sở Hiến pháp",
+          "detail": "Campuchia — Ủy ban Độc lập (Phnôm Pênh)"
+        },
+        {
+          "year": "Charter",
+          "title": "Văn bản pháp lý chính",
+          "detail": "Hiến pháp (Campuchia) (Điều 150 Mới)"
+        },
+        {
+          "year": "2023",
+          "title": "Các cuộc bầu cử phụ trách",
+          "detail": "2023-07-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2019-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "18",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Các cuộc bầu cử phụ trách",
+          "title": "List Proportional Representation",
+          "body": "Tổ chức quy trình bầu cử cho Quốc hội Campuchia (Bicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Bicameral",
+          "body": "25 (24 Provinces & Phnom Penh Municipality)"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Campuchia — Ủy ban Độc lập",
+          "body": "Phnôm Pênh (2019-12-01)"
+        }
+      ]
+    },
+    "KP": {
+      "name": "Cộng hòa Dân chủ Nhân dân Triều Tiên",
+      "capital": "Bình Nhưỡng",
+      "emb_name": "Cộng hòa Dân chủ Nhân dân Triều Tiên — Chính phủ / Bộ",
+      "emb_native": "조선민주주의인민공화국 중앙선거지도위원회",
+      "chamber_name": "Hội đồng Nhân dân Tối cao",
+      "legal_citation": "Hiến pháp Xã hội chủ nghĩa (Cộng hòa Dân chủ Nhân dân Triều Tiên)",
+      "legal_summary": "Cộng hòa Dân chủ Nhân dân Triều Tiên — Chính phủ / Bộ là cơ quan Chính phủ / Bộ có trụ sở tại Bình Nhưỡng. Cơ sở pháp lý: Hiến pháp Xã hội chủ nghĩa (Cộng hòa Dân chủ Nhân dân Triều Tiên).",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Hội đồng Nhân dân Tối cao (Unicameral, Single-Candidate Constituency (State-Guided)).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ 17 theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "Hiến pháp Xã hội chủ nghĩa (Cộng hòa Dân chủ Nhân dân Triều Tiên) · Bình Nhưỡng",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Cộng hòa Dân chủ Nhân dân Triều Tiên.",
+      "chamber_sub": "687 · East Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Văn bản pháp lý chính",
+          "detail": "Hiến pháp Xã hội chủ nghĩa (Cộng hòa Dân chủ Nhân dân Triều Tiên)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "17",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ 17 theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Các cuộc bầu cử phụ trách",
+          "title": "Single-Candidate Constituency (State-Guided)",
+          "body": "Tổ chức quy trình bầu cử cho Hội đồng Nhân dân Tối cao (Unicameral, Single-Candidate Constituency (State-Guided))."
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Unicameral",
+          "body": "9 Provinces & 4 Special Cities"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Cộng hòa Dân chủ Nhân dân Triều Tiên — Chính phủ / Bộ",
+          "body": "Bình Nhưỡng (2005-01-01)"
+        }
+      ]
+    },
+    "KR": {
+      "name": "Hàn Quốc",
+      "capital": "Seoul",
+      "emb_name": "Ủy ban Bầu cử Quốc gia",
+      "emb_native": "중앙선거관리위원회",
+      "chamber_name": "Quốc hội Hàn Quốc",
+      "legal_citation": "Hiến pháp Cộng hòa Korea, Các điều 114–116",
+      "legal_summary": "Ủy ban Bầu cử Quốc gia là cơ quan Ủy ban Độc lập có trụ sở tại Seoul. Cơ sở pháp lý: Hiến pháp Cộng hòa Korea, Các điều 114–116.",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Quốc hội Hàn Quốc (Unicameral, Semi-Mixed-Member Proportional).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "Hiến pháp Cộng hòa Korea, Các điều 114–116 · Seoul",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Hàn Quốc.",
+      "chamber_sub": "300 · East Asia",
+      "timeline": [
+        {
+          "year": "1963",
+          "title": "01 · Cơ sở Hiến pháp",
+          "detail": "Ủy ban Bầu cử Quốc gia (Seoul)"
+        },
+        {
+          "year": "Charter",
+          "title": "Văn bản pháp lý chính",
+          "detail": "Hiến pháp Cộng hòa Korea, Các điều 114–116"
+        },
+        {
+          "year": "2024",
+          "title": "Các cuộc bầu cử phụ trách",
+          "detail": "2024-04-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "18",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Các cuộc bầu cử phụ trách",
+          "title": "Semi-Mixed-Member Proportional",
+          "body": "Tổ chức quy trình bầu cử cho Quốc hội Hàn Quốc (Unicameral, Semi-Mixed-Member Proportional)."
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Unicameral",
+          "body": "17 (9 Provinces, 6 Metropolitan Cities, 1 Special City & 1 Self-Governing City)"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Ủy ban Bầu cử Quốc gia",
+          "body": "Seoul (2005-01-01)"
+        }
+      ]
+    },
+    "KW": {
+      "name": "Kuwait",
+      "capital": "Thành phố Kuwait",
+      "emb_name": "Kuwait — Chính phủ / Bộ",
+      "emb_native": "إدارة شؤون الانتخابات",
+      "chamber_name": "Quốc hội",
+      "legal_citation": "1962 Hiến pháp (Kuwait) (đình chỉ (2024))",
+      "legal_summary": "Kuwait — Chính phủ / Bộ là cơ quan Chính phủ / Bộ có trụ sở tại Thành phố Kuwait. Cơ sở pháp lý: 1962 Hiến pháp (Kuwait) (đình chỉ (2024)).",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Quốc hội (Unicameral, Single Non-Transferable Vote (SNTV)).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ 21 theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "1962 Hiến pháp (Kuwait) (đình chỉ (2024)) · Thành phố Kuwait",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Kuwait.",
+      "chamber_sub": "65 · West Asia",
+      "timeline": [
+        {
+          "year": "1962",
+          "title": "01 · Cơ sở Hiến pháp",
+          "detail": "Kuwait — Chính phủ / Bộ (Thành phố Kuwait)"
+        },
+        {
+          "year": "Charter",
+          "title": "Văn bản pháp lý chính",
+          "detail": "1962 Hiến pháp (Kuwait) (đình chỉ (2024))"
+        },
+        {
+          "year": "2024",
+          "title": "Các cuộc bầu cử phụ trách",
+          "detail": "2024-04-04"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "21",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ 21 theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Các cuộc bầu cử phụ trách",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Tổ chức quy trình bầu cử cho Quốc hội (Unicameral, Single Non-Transferable Vote (SNTV))."
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Unicameral",
+          "body": "6 Governorates"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Kuwait — Chính phủ / Bộ",
+          "body": "Thành phố Kuwait (2024-02-01)"
+        }
+      ]
+    },
+    "KZ": {
+      "name": "Kazakhstan",
+      "capital": "Astana",
+      "emb_name": "Kazakhstan — Ủy ban Độc lập",
+      "emb_native": "Қазақстан Республикасы Орталық сайлау комиссиясы",
+      "chamber_name": "Kurultai",
+      "legal_citation": "2026 sửa đổi Hiến pháp (Kazakhstan)",
+      "legal_summary": "Kazakhstan — Ủy ban Độc lập là cơ quan Ủy ban Độc lập có trụ sở tại Astana. Cơ sở pháp lý: 2026 sửa đổi Hiến pháp (Kazakhstan).",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Kurultai (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "2026 sửa đổi Hiến pháp (Kazakhstan) · Astana",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Kazakhstan.",
+      "chamber_sub": "145 · Central Asia",
+      "timeline": [
+        {
+          "year": "1993",
+          "title": "Các cuộc bầu cử phụ trách",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "1995",
+          "title": "01 · Cơ sở Hiến pháp",
+          "detail": "Kazakhstan — Ủy ban Độc lập (Astana)"
+        },
+        {
+          "year": "2023",
+          "title": "Các cuộc bầu cử phụ trách",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2026-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "18",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Các cuộc bầu cử phụ trách",
+          "title": "List Proportional Representation",
+          "body": "Tổ chức quy trình bầu cử cho Kurultai (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Unicameral",
+          "body": "20 (17 Regions & 3 Cities: Astana, Almaty, Shymkent)"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Kazakhstan — Ủy ban Độc lập",
+          "body": "Astana (2026-07-01)"
+        }
+      ]
+    },
+    "LA": {
+      "name": "Lào",
+      "capital": "Viêng Chăn",
+      "emb_name": "Lào — Chính phủ / Bộ",
+      "emb_native": "ຄະນະກຳມະການເລືອກຕັ້ງລະດັບຊາດ",
+      "chamber_name": "Quốc hội Lào",
+      "legal_citation": "Hiến pháp (Lào)",
+      "legal_summary": "Lào — Chính phủ / Bộ là cơ quan Chính phủ / Bộ có trụ sở tại Viêng Chăn. Cơ sở pháp lý: Hiến pháp (Lào).",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Quốc hội Lào (Unicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "Hiến pháp (Lào) · Viêng Chăn",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Lào.",
+      "chamber_sub": "175 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Văn bản pháp lý chính",
+          "detail": "Hiến pháp (Lào)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "18",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Các cuộc bầu cử phụ trách",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Tổ chức quy trình bầu cử cho Quốc hội Lào (Unicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Unicameral",
+          "body": "18 (17 Provinces & Vientiane Prefecture)"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Lào — Chính phủ / Bộ",
+          "body": "Viêng Chăn (2026-02-22)"
+        }
+      ]
+    },
+    "LB": {
+      "name": "Liban",
+      "capital": "Beirut",
+      "emb_name": "Liban — Giám sát Hỗn hợp",
+      "emb_native": "هيئة الإشراف على الانتخابات",
+      "chamber_name": "Nghị viện Liban",
+      "legal_citation": "Hiến pháp (Liban)",
+      "legal_summary": "Liban — Giám sát Hỗn hợp là cơ quan Giám sát Hỗn hợp có trụ sở tại Beirut. Cơ sở pháp lý: Hiến pháp (Liban).",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Nghị viện Liban (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ 21 theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "Hiến pháp (Liban) · Beirut",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Liban.",
+      "chamber_sub": "128 · West Asia",
+      "timeline": [
+        {
+          "year": "2017",
+          "title": "01 · Cơ sở Hiến pháp",
+          "detail": "Liban — Giám sát Hỗn hợp (Beirut)"
+        },
+        {
+          "year": "Charter",
+          "title": "Văn bản pháp lý chính",
+          "detail": "Hiến pháp (Liban)"
+        },
+        {
+          "year": "2022",
+          "title": "Các cuộc bầu cử phụ trách",
+          "detail": "2022-05-15"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "21",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ 21 theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Các cuộc bầu cử phụ trách",
+          "title": "List Proportional Representation",
+          "body": "Tổ chức quy trình bầu cử cho Nghị viện Liban (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Unicameral",
+          "body": "9 Governorates"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Liban — Giám sát Hỗn hợp",
+          "body": "Beirut (2020-01-01)"
+        }
+      ]
+    },
+    "LK": {
+      "name": "Sri Lanka",
+      "capital": "Colombo",
+      "emb_name": "Sri Lanka — Ủy ban Độc lập",
+      "emb_native": "මැතිවරණ කොමිෂන් සභාව",
+      "chamber_name": "Quốc hội Sri Lanka",
+      "legal_citation": "Hiến pháp (Sri Lanka), Chương XIV A (19th & 21st Các sửa đổi)",
+      "legal_summary": "Sri Lanka — Ủy ban Độc lập là cơ quan Ủy ban Độc lập có trụ sở tại Colombo. Cơ sở pháp lý: Hiến pháp (Sri Lanka), Chương XIV A (19th & 21st Các sửa đổi).",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Quốc hội Sri Lanka (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "Hiến pháp (Sri Lanka), Chương XIV A (19th & 21st Các sửa đổi) · Colombo",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Sri Lanka.",
+      "chamber_sub": "225 · South Asia",
+      "timeline": [
+        {
+          "year": "2015",
+          "title": "01 · Cơ sở Hiến pháp",
+          "detail": "Sri Lanka — Ủy ban Độc lập (Colombo)"
+        },
+        {
+          "year": "Charter",
+          "title": "Văn bản pháp lý chính",
+          "detail": "Hiến pháp (Sri Lanka), Chương XIV A (19th & 21st Các sửa đổi)"
+        },
+        {
+          "year": "2024",
+          "title": "Các cuộc bầu cử phụ trách",
+          "detail": "2024-11-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "18",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Các cuộc bầu cử phụ trách",
+          "title": "List Proportional Representation",
+          "body": "Tổ chức quy trình bầu cử cho Quốc hội Sri Lanka (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Unicameral",
+          "body": "9 Provinces (25 Districts)"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Sri Lanka — Ủy ban Độc lập",
+          "body": "Colombo (2005-01-01)"
+        }
+      ]
+    },
+    "MM": {
+      "name": "Myanma",
+      "capital": "Naypyidaw",
+      "emb_name": "Myanma — Chính phủ / Bộ",
+      "emb_native": "ပြည်ထောင်စု ရွေးကောက်ပွဲ ကော်မရှင်",
+      "chamber_name": "Quốc hội Liên bang Myanmar",
+      "legal_citation": "2008 Hiến pháp (Các điều 398–403)",
+      "legal_summary": "Myanma — Chính phủ / Bộ là cơ quan Chính phủ / Bộ có trụ sở tại Naypyidaw. Cơ sở pháp lý: 2008 Hiến pháp (Các điều 398–403).",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Quốc hội Liên bang Myanmar (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "2008 Hiến pháp (Các điều 398–403) · Naypyidaw",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Myanma.",
+      "chamber_sub": "440 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2010",
+          "title": "01 · Cơ sở Hiến pháp",
+          "detail": "Myanma — Chính phủ / Bộ (Naypyidaw)"
+        },
+        {
+          "year": "Charter",
+          "title": "Văn bản pháp lý chính",
+          "detail": "2008 Hiến pháp (Các điều 398–403)"
+        },
+        {
+          "year": "2020",
+          "title": "Các cuộc bầu cử phụ trách",
+          "detail": "2020-11-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2022-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "18",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Các cuộc bầu cử phụ trách",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Tổ chức quy trình bầu cử cho Quốc hội Liên bang Myanmar (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Bicameral",
+          "body": "15 (7 Regions, 7 States & Naypyidaw Union Territory)"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Myanma — Chính phủ / Bộ",
+          "body": "Naypyidaw (2022-03-01)"
+        }
+      ]
+    },
+    "MN": {
+      "name": "Mông Cổ",
+      "capital": "Ulaanbaatar",
+      "emb_name": "Mông Cổ — Ủy ban Độc lập",
+      "emb_native": "Монгол Улсын Сонгуулийн Ерөнхий Хороо",
+      "chamber_name": "Đại Khural Quốc gia",
+      "legal_citation": "Hiến pháp (Mông Cổ) (1992)",
+      "legal_summary": "Mông Cổ — Ủy ban Độc lập là cơ quan Ủy ban Độc lập có trụ sở tại Ulaanbaatar. Cơ sở pháp lý: Hiến pháp (Mông Cổ) (1992).",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Đại Khural Quốc gia (Unicameral, Parallel / Mixed Dual-Ballot).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "Hiến pháp (Mông Cổ) (1992) · Ulaanbaatar",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Mông Cổ.",
+      "chamber_sub": "126 · East Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Cơ sở Hiến pháp",
+          "detail": "Mông Cổ — Ủy ban Độc lập (Ulaanbaatar)"
+        },
+        {
+          "year": "Charter",
+          "title": "Văn bản pháp lý chính",
+          "detail": "Hiến pháp (Mông Cổ) (1992)"
+        },
+        {
+          "year": "2024",
+          "title": "Các cuộc bầu cử phụ trách",
+          "detail": "2024-06-28"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2024-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "18",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Các cuộc bầu cử phụ trách",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Tổ chức quy trình bầu cử cho Đại Khural Quốc gia (Unicameral, Parallel / Mixed Dual-Ballot)."
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Unicameral",
+          "body": "22 (21 Aimags & Ulaanbaatar Capital City)"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Mông Cổ — Ủy ban Độc lập",
+          "body": "Ulaanbaatar (2024-06-01)"
+        }
+      ]
+    },
+    "MV": {
+      "name": "Maldives",
+      "capital": "Malé",
+      "emb_name": "Maldives — Ủy ban Độc lập",
+      "emb_native": "އިލެކްޝަންސް ކޮމިޝަން",
+      "chamber_name": "Majlis (People's Majlis)",
+      "legal_citation": "Hiến pháp (Cộng hòa Maldives) (2008), Các điều 167–178",
+      "legal_summary": "Maldives — Ủy ban Độc lập là cơ quan Ủy ban Độc lập có trụ sở tại Malé. Cơ sở pháp lý: Hiến pháp (Cộng hòa Maldives) (2008), Các điều 167–178.",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "Hiến pháp (Cộng hòa Maldives) (2008), Các điều 167–178 · Malé",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Maldives.",
+      "chamber_sub": "93 · South Asia",
+      "timeline": [
+        {
+          "year": "2008",
+          "title": "01 · Cơ sở Hiến pháp",
+          "detail": "Maldives — Ủy ban Độc lập (Malé)"
+        },
+        {
+          "year": "Charter",
+          "title": "Văn bản pháp lý chính",
+          "detail": "Hiến pháp (Cộng hòa Maldives) (2008), Các điều 167–178"
+        },
+        {
+          "year": "2024",
+          "title": "Các cuộc bầu cử phụ trách",
+          "detail": "2024-04-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "18",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Các cuộc bầu cử phụ trách",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Tổ chức quy trình bầu cử cho Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Unicameral",
+          "body": "20 Atolls & 5 Cities"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Maldives — Ủy ban Độc lập",
+          "body": "Malé (2024-04-01)"
+        }
+      ]
+    },
+    "MY": {
+      "name": "Malaysia",
+      "capital": "Kuala Lumpur",
+      "emb_name": "Malaysia — Ủy ban Độc lập",
+      "emb_native": "Suruhanjaya Pilihan Raya Malaysia",
+      "chamber_name": "Dewan Rakyat (House of Representatives)",
+      "legal_citation": "Hiến pháp Liên bang (Malaysia), Các điều 113–120",
+      "legal_summary": "Malaysia — Ủy ban Độc lập là cơ quan Ủy ban Độc lập có trụ sở tại Kuala Lumpur. Cơ sở pháp lý: Hiến pháp Liên bang (Malaysia), Các điều 113–120.",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "Hiến pháp Liên bang (Malaysia), Các điều 113–120 · Kuala Lumpur",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Malaysia.",
+      "chamber_sub": "223 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1957",
+          "title": "01 · Cơ sở Hiến pháp",
+          "detail": "Malaysia — Ủy ban Độc lập (Kuala Lumpur)"
+        },
+        {
+          "year": "Charter",
+          "title": "Văn bản pháp lý chính",
+          "detail": "Hiến pháp Liên bang (Malaysia), Các điều 113–120"
+        },
+        {
+          "year": "2022",
+          "title": "Các cuộc bầu cử phụ trách",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2022-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "18",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Các cuộc bầu cử phụ trách",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Tổ chức quy trình bầu cử cho Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Bicameral",
+          "body": "16 (13 States & 3 Federal Territories)"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Malaysia — Ủy ban Độc lập",
+          "body": "Kuala Lumpur (2022-12-01)"
+        }
+      ]
+    },
+    "NP": {
+      "name": "Nepal",
+      "capital": "Kathmandu",
+      "emb_name": "Nepal — Ủy ban Độc lập",
+      "emb_native": "निर्वाचन आयोग, नेपाल",
+      "chamber_name": "Quốc hội Liên bang Nepal",
+      "legal_citation": "Hiến pháp (Nepal) (2015), Phần 24 (Các điều 245–247)",
+      "legal_summary": "Nepal — Ủy ban Độc lập là cơ quan Ủy ban Độc lập có trụ sở tại Kathmandu. Cơ sở pháp lý: Hiến pháp (Nepal) (2015), Phần 24 (Các điều 245–247).",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Quốc hội Liên bang Nepal (Bicameral, Parallel Mixed (FPTP + List PR)).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "Hiến pháp (Nepal) (2015), Phần 24 (Các điều 245–247) · Kathmandu",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Nepal.",
+      "chamber_sub": "275 · South Asia",
+      "timeline": [
+        {
+          "year": "1951",
+          "title": "01 · Cơ sở Hiến pháp",
+          "detail": "Nepal — Ủy ban Độc lập (Kathmandu)"
+        },
+        {
+          "year": "Charter",
+          "title": "Văn bản pháp lý chính",
+          "detail": "Hiến pháp (Nepal) (2015), Phần 24 (Các điều 245–247)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "18",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Các cuộc bầu cử phụ trách",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Tổ chức quy trình bầu cử cho Quốc hội Liên bang Nepal (Bicameral, Parallel Mixed (FPTP + List PR))."
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Bicameral",
+          "body": "7 Provinces (77 Districts)"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Nepal — Ủy ban Độc lập",
+          "body": "Kathmandu (2026-01-25)"
+        }
+      ]
+    },
+    "OM": {
+      "name": "Oman",
+      "capital": "Muscat",
+      "emb_name": "Oman — Chính phủ / Bộ",
+      "emb_native": "اللجنة الرئيسية للانتخابات",
+      "chamber_name": "Majles A'Shura (Shura Council)",
+      "legal_citation": "Quy chế Cơ bản (Nhà nước) (2021 Sắc lệnh Hoàng gia)",
+      "legal_summary": "Oman — Chính phủ / Bộ là cơ quan Chính phủ / Bộ có trụ sở tại Muscat. Cơ sở pháp lý: Quy chế Cơ bản (Nhà nước) (2021 Sắc lệnh Hoàng gia).",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ 21 theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "Quy chế Cơ bản (Nhà nước) (2021 Sắc lệnh Hoàng gia) · Muscat",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Oman.",
+      "chamber_sub": "90 · West Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · Cơ sở Hiến pháp",
+          "detail": "Oman — Chính phủ / Bộ (Muscat)"
+        },
+        {
+          "year": "Charter",
+          "title": "Văn bản pháp lý chính",
+          "detail": "Quy chế Cơ bản (Nhà nước) (2021 Sắc lệnh Hoàng gia)"
+        },
+        {
+          "year": "2023",
+          "title": "Các cuộc bầu cử phụ trách",
+          "detail": "2023-10-29"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2023-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "21",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ 21 theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Các cuộc bầu cử phụ trách",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Tổ chức quy trình bầu cử cho Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV))."
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Bicameral",
+          "body": "11 Governorates"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Oman — Chính phủ / Bộ",
+          "body": "Muscat (2023-11-01)"
+        }
+      ]
+    },
+    "PH": {
+      "name": "Philippines",
+      "capital": "Manila",
+      "emb_name": "Philippines — Ủy ban Độc lập",
+      "emb_native": "Komisyon sa Halalan",
+      "chamber_name": "Đại hội Philippines",
+      "legal_citation": "1987 Hiến pháp Philippines, Điều IX-C",
+      "legal_summary": "Philippines — Ủy ban Độc lập là cơ quan Ủy ban Độc lập có trụ sở tại Manila. Cơ sở pháp lý: 1987 Hiến pháp Philippines, Điều IX-C.",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Đại hội Philippines (Bicameral, Parallel / Mixed Dual-Ballot).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "1987 Hiến pháp Philippines, Điều IX-C · Manila",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Philippines.",
+      "chamber_sub": "317 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1940",
+          "title": "01 · Cơ sở Hiến pháp",
+          "detail": "Philippines — Ủy ban Độc lập (Manila)"
+        },
+        {
+          "year": "Charter",
+          "title": "Văn bản pháp lý chính",
+          "detail": "1987 Hiến pháp Philippines, Điều IX-C"
+        },
+        {
+          "year": "2025",
+          "title": "Các cuộc bầu cử phụ trách",
+          "detail": "2025-05-12"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2025-05-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "18",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Các cuộc bầu cử phụ trách",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Tổ chức quy trình bầu cử cho Đại hội Philippines (Bicameral, Parallel / Mixed Dual-Ballot)."
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Bicameral",
+          "body": "18 Regions (82 Provinces)"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Philippines — Ủy ban Độc lập",
+          "body": "Manila (2025-05-12)"
+        }
+      ]
+    },
+    "PK": {
+      "name": "Pakistan",
+      "capital": "Islamabad",
+      "emb_name": "Pakistan — Ủy ban Độc lập",
+      "emb_native": "الیکشن کمیشن آف پاکستان",
+      "chamber_name": "National Assembly",
+      "legal_citation": "Hiến pháp (Pakistan), Phần VIII (Các điều 213–226)",
+      "legal_summary": "Pakistan — Ủy ban Độc lập là cơ quan Ủy ban Độc lập có trụ sở tại Islamabad. Cơ sở pháp lý: Hiến pháp (Pakistan), Phần VIII (Các điều 213–226).",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho National Assembly (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "Hiến pháp (Pakistan), Phần VIII (Các điều 213–226) · Islamabad",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Pakistan.",
+      "chamber_sub": "266 · South Asia",
+      "timeline": [
+        {
+          "year": "1956",
+          "title": "01 · Cơ sở Hiến pháp",
+          "detail": "Pakistan — Ủy ban Độc lập (Islamabad)"
+        },
+        {
+          "year": "Charter",
+          "title": "Văn bản pháp lý chính",
+          "detail": "Hiến pháp (Pakistan), Phần VIII (Các điều 213–226)"
+        },
+        {
+          "year": "2024",
+          "title": "Các cuộc bầu cử phụ trách",
+          "detail": "2024-02-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "18",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Các cuộc bầu cử phụ trách",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Tổ chức quy trình bầu cử cho National Assembly (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Bicameral",
+          "body": "4 Provinces & 1 Federal Territory (ICT)"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Pakistan — Ủy ban Độc lập",
+          "body": "Islamabad (2024-04-01)"
+        }
+      ]
+    },
+    "PS": {
+      "name": "Nhà nước Palestine",
+      "capital": "Ramallah",
+      "emb_name": "Nhà nước Palestine — Ủy ban Độc lập",
+      "emb_native": "لجنة الانتخابات المركزية الفلسطينية",
+      "chamber_name": "Nhà nước Palestine",
+      "legal_citation": "Luật Cơ bản Nhà nước Palestine",
+      "legal_summary": "Nhà nước Palestine — Ủy ban Độc lập là cơ quan Ủy ban Độc lập có trụ sở tại Ramallah. Cơ sở pháp lý: Luật Cơ bản Nhà nước Palestine.",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Nhà nước Palestine (not_applicable, Not applicable).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ — theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "Luật Cơ bản Nhà nước Palestine · Ramallah",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Nhà nước Palestine.",
+      "chamber_sub": "0 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · Cơ sở Hiến pháp",
+          "detail": "Nhà nước Palestine — Ủy ban Độc lập (Ramallah)"
+        },
+        {
+          "year": "Charter",
+          "title": "Văn bản pháp lý chính",
+          "detail": "Luật Cơ bản Nhà nước Palestine"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2026-12-27)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "—",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ — theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Các cuộc bầu cử phụ trách",
+          "title": "Not applicable",
+          "body": "Tổ chức quy trình bầu cử cho Nhà nước Palestine (not_applicable, Not applicable)."
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "not_applicable",
+          "body": "16 Governorates (11 West Bank, 5 Gaza Strip)"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Nhà nước Palestine — Ủy ban Độc lập",
+          "body": "Ramallah (2026-12-27)"
+        }
+      ]
+    },
+    "QA": {
+      "name": "Qatar",
+      "capital": "Doha",
+      "emb_name": "Qatar — Cơ chế Tham vấn / Đô thị",
+      "emb_native": "اللجنة الإشرافية على انتخابات مجلس الشورى",
+      "chamber_name": "Majlis Al-Shura (Shura Council)",
+      "legal_citation": "Hiến pháp (Qatar) (sửa đổi · 2024 trưng cầu dân ý)",
+      "legal_summary": "Qatar — Cơ chế Tham vấn / Đô thị là cơ quan Cơ chế Tham vấn / Đô thị có trụ sở tại Doha. Cơ sở pháp lý: Hiến pháp (Qatar) (sửa đổi · 2024 trưng cầu dân ý).",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Majlis Al-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "Hiến pháp (Qatar) (sửa đổi · 2024 trưng cầu dân ý) · Doha",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Qatar.",
+      "chamber_sub": "Cơ chế Tham vấn / Đô thị",
+      "timeline": [
+        {
+          "year": "2021",
+          "title": "01 · Cơ sở Hiến pháp",
+          "detail": "Qatar — Cơ chế Tham vấn / Đô thị (Doha)"
+        },
+        {
+          "year": "Charter",
+          "title": "Văn bản pháp lý chính",
+          "detail": "Hiến pháp (Qatar) (sửa đổi · 2024 trưng cầu dân ý)"
+        },
+        {
+          "year": "2025",
+          "title": "Các cuộc bầu cử phụ trách",
+          "detail": "2025-10-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2025-11-13)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "Cơ chế Tham vấn / Đô thị",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Lãnh đạo & Bổ nhiệm",
+          "title": "Hiến pháp (Qatar) (sửa đổi · 2024 trưng cầu dân ý)",
+          "body": "Doha"
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Unicameral",
+          "body": "8 Municipalities"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Qatar — Cơ chế Tham vấn / Đô thị",
+          "body": "Doha (2025-11-13)"
+        }
+      ]
+    },
+    "SA": {
+      "name": "Ả Rập Xê Út",
+      "capital": "Riyadh",
+      "emb_name": "Ả Rập Xê Út — Cơ chế Tham vấn / Đô thị",
+      "emb_native": "اللجنة العامة للانتخابات البلدية",
+      "chamber_name": "Majlis Ash-Shura (Shura Council)",
+      "legal_citation": "Luật Cơ bản (Quản trị) (1992)",
+      "legal_summary": "Ả Rập Xê Út — Cơ chế Tham vấn / Đô thị là cơ quan Cơ chế Tham vấn / Đô thị có trụ sở tại Riyadh. Cơ sở pháp lý: Luật Cơ bản (Quản trị) (1992).",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Majlis Ash-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ N/A theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "Luật Cơ bản (Quản trị) (1992) · Riyadh",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Ả Rập Xê Út.",
+      "chamber_sub": "Cơ chế Tham vấn / Đô thị",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "Các cuộc bầu cử phụ trách",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2005",
+          "title": "Các cuộc bầu cử phụ trách",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2015",
+          "title": "Các cuộc bầu cử phụ trách",
+          "detail": "2024-09-02"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "Cơ chế Tham vấn / Đô thị",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ N/A theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Lãnh đạo & Bổ nhiệm",
+          "title": "Luật Cơ bản (Quản trị) (1992)",
+          "body": "Riyadh"
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Unicameral",
+          "body": "13 Administrative Regions"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Ả Rập Xê Út — Cơ chế Tham vấn / Đô thị",
+          "body": "Riyadh (2020-10-01)"
+        }
+      ]
+    },
+    "SG": {
+      "name": "Singapore",
+      "capital": "Singapore",
+      "emb_name": "Singapore — Chính phủ / Bộ",
+      "emb_native": "Jabatan Pilihan Raya Singapura",
+      "chamber_name": "Quốc hội Singapore",
+      "legal_citation": "Hiến pháp (Singapore), Phần VI",
+      "legal_summary": "Singapore — Chính phủ / Bộ là cơ quan Chính phủ / Bộ có trụ sở tại Singapore. Cơ sở pháp lý: Hiến pháp (Singapore), Phần VI.",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Quốc hội Singapore (Unicameral, Multi-Member GRC & SMC (FPTP)).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ 21 theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "Hiến pháp (Singapore), Phần VI · Singapore",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Singapore.",
+      "chamber_sub": "108 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · Cơ sở Hiến pháp",
+          "detail": "Singapore — Chính phủ / Bộ (Singapore)"
+        },
+        {
+          "year": "Charter",
+          "title": "Văn bản pháp lý chính",
+          "detail": "Hiến pháp (Singapore), Phần VI"
+        },
+        {
+          "year": "2025",
+          "title": "Các cuộc bầu cử phụ trách",
+          "detail": "2025-05-03"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2025-05-03)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "21",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ 21 theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Các cuộc bầu cử phụ trách",
+          "title": "Multi-Member GRC & SMC (FPTP)",
+          "body": "Tổ chức quy trình bầu cử cho Quốc hội Singapore (Unicameral, Multi-Member GRC & SMC (FPTP))."
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Unicameral",
+          "body": "City-State (5 CDC Districts; dynamic SMCs & GRCs)"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Singapore — Chính phủ / Bộ",
+          "body": "Singapore (2025-05-03)"
+        }
+      ]
+    },
+    "SY": {
+      "name": "Syria",
+      "capital": "Damas",
+      "emb_name": "Syria — Cơ chế Tham vấn / Đô thị",
+      "emb_native": "اللجنة القضائية العليا للانتخابات",
+      "chamber_name": "Quốc hội Syria",
+      "legal_citation": "2025 Tuyên bố Hiến pháp Chuyển tiếp (2024)",
+      "legal_summary": "Syria — Cơ chế Tham vấn / Đô thị là cơ quan Cơ chế Tham vấn / Đô thị có trụ sở tại Damas. Cơ sở pháp lý: 2025 Tuyên bố Hiến pháp Chuyển tiếp (2024).",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Quốc hội Syria (Unicameral, Transitional (2025 Constitutional Declaration)).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "2025 Tuyên bố Hiến pháp Chuyển tiếp (2024) · Damas",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Syria.",
+      "chamber_sub": "Cơ chế Tham vấn / Đô thị",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "Các cuộc bầu cử phụ trách",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2024",
+          "title": "Các cuộc bầu cử phụ trách",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2025",
+          "title": "Các cuộc bầu cử phụ trách",
+          "detail": "2025-10-05"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "Cơ chế Tham vấn / Đô thị",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Lãnh đạo & Bổ nhiệm",
+          "title": "2025 Tuyên bố Hiến pháp Chuyển tiếp (2024)",
+          "body": "Damas"
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Unicameral",
+          "body": "14 Governorates"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Syria — Cơ chế Tham vấn / Đô thị",
+          "body": "Damas (2025-12-18)"
+        }
+      ]
+    },
+    "TH": {
+      "name": "Thái Lan",
+      "capital": "Băng Cốc",
+      "emb_name": "Thái Lan — Ủy ban Độc lập",
+      "emb_native": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "chamber_name": "Quốc hội Thái Lan",
+      "legal_citation": "2017 Hiến pháp (Thái Lan), Chương XII (Các mục 222–227)",
+      "legal_summary": "Thái Lan — Ủy ban Độc lập là cơ quan Ủy ban Độc lập có trụ sở tại Băng Cốc. Cơ sở pháp lý: 2017 Hiến pháp (Thái Lan), Chương XII (Các mục 222–227).",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Quốc hội Thái Lan (Bicameral, Parallel Mixed (FPTP + List PR)).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "2017 Hiến pháp (Thái Lan), Chương XII (Các mục 222–227) · Băng Cốc",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Thái Lan.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · Cơ sở Hiến pháp",
+          "detail": "Thái Lan — Ủy ban Độc lập (Băng Cốc)"
+        },
+        {
+          "year": "Charter",
+          "title": "Văn bản pháp lý chính",
+          "detail": "2017 Hiến pháp (Thái Lan), Chương XII (Các mục 222–227)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "18",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Các cuộc bầu cử phụ trách",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Tổ chức quy trình bầu cử cho Quốc hội Thái Lan (Bicameral, Parallel Mixed (FPTP + List PR))."
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Bicameral",
+          "body": "77 (76 Provinces & Bangkok Special Administrative Area)"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Thái Lan — Ủy ban Độc lập",
+          "body": "Băng Cốc (2024-07-26)"
+        }
+      ]
+    },
+    "TJ": {
+      "name": "Tajikistan",
+      "capital": "Dushanbe",
+      "emb_name": "Tajikistan — Chính phủ / Bộ",
+      "emb_native": "Комиссияи марказии интихобот ва раъйпурсӣ",
+      "chamber_name": "Majlisi namoyandogon (House of Representatives)",
+      "legal_citation": "Hiến pháp (Tajikistan)",
+      "legal_summary": "Tajikistan — Chính phủ / Bộ là cơ quan Chính phủ / Bộ có trụ sở tại Dushanbe. Cơ sở pháp lý: Hiến pháp (Tajikistan).",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "Hiến pháp (Tajikistan) · Dushanbe",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Tajikistan.",
+      "chamber_sub": "63 · Central Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · Cơ sở Hiến pháp",
+          "detail": "Tajikistan — Chính phủ / Bộ (Dushanbe)"
+        },
+        {
+          "year": "Charter",
+          "title": "Văn bản pháp lý chính",
+          "detail": "Hiến pháp (Tajikistan)"
+        },
+        {
+          "year": "2025",
+          "title": "Các cuộc bầu cử phụ trách",
+          "detail": "2025-03-02"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2021-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "18",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Các cuộc bầu cử phụ trách",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Tổ chức quy trình bầu cử cho Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR))."
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Bicameral",
+          "body": "5 (2 Regions, GBAO Autonomous Region, Districts of Republican Subordination & Dushanbe)"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Tajikistan — Chính phủ / Bộ",
+          "body": "Dushanbe (2021-12-01)"
+        }
+      ]
+    },
+    "TL": {
+      "name": "Đông Timor",
+      "capital": "Dili",
+      "emb_name": "Đông Timor — Ủy ban Độc lập",
+      "emb_native": "Comissão Nacional de Eleições",
+      "chamber_name": "Nghị viện Quốc gia",
+      "legal_citation": "Hiến pháp (Đông Timor), Mục 65",
+      "legal_summary": "Đông Timor — Ủy ban Độc lập là cơ quan Ủy ban Độc lập có trụ sở tại Dili. Cơ sở pháp lý: Hiến pháp (Đông Timor), Mục 65.",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Nghị viện Quốc gia (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ 17 theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "Hiến pháp (Đông Timor), Mục 65 · Dili",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Đông Timor.",
+      "chamber_sub": "65 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Cơ sở Hiến pháp",
+          "detail": "Đông Timor — Ủy ban Độc lập (Dili)"
+        },
+        {
+          "year": "Charter",
+          "title": "Văn bản pháp lý chính",
+          "detail": "Hiến pháp (Đông Timor), Mục 65"
+        },
+        {
+          "year": "2023",
+          "title": "Các cuộc bầu cử phụ trách",
+          "detail": "2023-05-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2007-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "17",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ 17 theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Các cuộc bầu cử phụ trách",
+          "title": "List Proportional Representation",
+          "body": "Tổ chức quy trình bầu cử cho Nghị viện Quốc gia (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Unicameral",
+          "body": "14 (13 Municipalities & Oecusse Special Region)"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Đông Timor — Ủy ban Độc lập",
+          "body": "Dili (2007-06-01)"
+        }
+      ]
+    },
+    "TM": {
+      "name": "Turkmenistan",
+      "capital": "Ashgabat",
+      "emb_name": "Turkmenistan — Chính phủ / Bộ",
+      "emb_native": "Türkmenistanda saýlawlary we sala salşyklary geçirmek boýunça merkezi topar",
+      "chamber_name": "Mejlis (Assembly)",
+      "legal_citation": "Hiến pháp (Turkmenistan)",
+      "legal_summary": "Turkmenistan — Chính phủ / Bộ là cơ quan Chính phủ / Bộ có trụ sở tại Ashgabat. Cơ sở pháp lý: Hiến pháp (Turkmenistan).",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "Hiến pháp (Turkmenistan) · Ashgabat",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Turkmenistan.",
+      "chamber_sub": "125 · Central Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Cơ sở Hiến pháp",
+          "detail": "Turkmenistan — Chính phủ / Bộ (Ashgabat)"
+        },
+        {
+          "year": "Charter",
+          "title": "Văn bản pháp lý chính",
+          "detail": "Hiến pháp (Turkmenistan)"
+        },
+        {
+          "year": "2023",
+          "title": "Các cuộc bầu cử phụ trách",
+          "detail": "2023-03-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "18",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Các cuộc bầu cử phụ trách",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Tổ chức quy trình bầu cử cho Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Unicameral",
+          "body": "6 (5 Welayats & Ashgabat Capital City)"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Turkmenistan — Chính phủ / Bộ",
+          "body": "Ashgabat (2005-01-01)"
+        }
+      ]
+    },
+    "TR": {
+      "name": "Thổ Nhĩ Kỳ",
+      "capital": "Ankara",
+      "emb_name": "Thổ Nhĩ Kỳ — Ủy ban Độc lập",
+      "emb_native": "Yüksek Seçim Kurulu",
+      "chamber_name": "Hội nghị Đại quốc dân Thổ Nhĩ Kỳ",
+      "legal_citation": "Hiến pháp (Cộng hòa Thổ Nhĩ Kỳ) (1982), Điều 79",
+      "legal_summary": "Thổ Nhĩ Kỳ — Ủy ban Độc lập là cơ quan Ủy ban Độc lập có trụ sở tại Ankara. Cơ sở pháp lý: Hiến pháp (Cộng hòa Thổ Nhĩ Kỳ) (1982), Điều 79.",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Hội nghị Đại quốc dân Thổ Nhĩ Kỳ (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "Hiến pháp (Cộng hòa Thổ Nhĩ Kỳ) (1982), Điều 79 · Ankara",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Thổ Nhĩ Kỳ.",
+      "chamber_sub": "600 · West Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · Cơ sở Hiến pháp",
+          "detail": "Thổ Nhĩ Kỳ — Ủy ban Độc lập (Ankara)"
+        },
+        {
+          "year": "Charter",
+          "title": "Văn bản pháp lý chính",
+          "detail": "Hiến pháp (Cộng hòa Thổ Nhĩ Kỳ) (1982), Điều 79"
+        },
+        {
+          "year": "2023",
+          "title": "Các cuộc bầu cử phụ trách",
+          "detail": "2023-05-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2018-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "18",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Các cuộc bầu cử phụ trách",
+          "title": "List Proportional Representation",
+          "body": "Tổ chức quy trình bầu cử cho Hội nghị Đại quốc dân Thổ Nhĩ Kỳ (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Unicameral",
+          "body": "81 Provinces"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Thổ Nhĩ Kỳ — Ủy ban Độc lập",
+          "body": "Ankara (2018-06-01)"
+        }
+      ]
+    },
+    "UZ": {
+      "name": "Uzbekistan",
+      "capital": "Tashkent",
+      "emb_name": "Uzbekistan — Ủy ban Độc lập",
+      "emb_native": "Oʻzbekiston Respublikasi Markaziy saylov komissiyasi",
+      "chamber_name": "Qonunchilik palatasi (Legislative Chamber)",
+      "legal_citation": "Hiến pháp (Uzbekistan) (2023 sửa đổi)",
+      "legal_summary": "Uzbekistan — Ủy ban Độc lập là cơ quan Ủy ban Độc lập có trụ sở tại Tashkent. Cơ sở pháp lý: Hiến pháp (Uzbekistan) (2023 sửa đổi).",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Qonunchilik palatasi (Legislative Chamber) (Bicameral, Parallel / Mixed Dual-Ballot).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "Hiến pháp (Uzbekistan) (2023 sửa đổi) · Tashkent",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Uzbekistan.",
+      "chamber_sub": "150 · Central Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · Cơ sở Hiến pháp",
+          "detail": "Uzbekistan — Ủy ban Độc lập (Tashkent)"
+        },
+        {
+          "year": "Charter",
+          "title": "Văn bản pháp lý chính",
+          "detail": "Hiến pháp (Uzbekistan) (2023 sửa đổi)"
+        },
+        {
+          "year": "2024",
+          "title": "Các cuộc bầu cử phụ trách",
+          "detail": "2024-10-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2024-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "18",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Các cuộc bầu cử phụ trách",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Tổ chức quy trình bầu cử cho Qonunchilik palatasi (Legislative Chamber) (Bicameral, Parallel / Mixed Dual-Ballot)."
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Bicameral",
+          "body": "14 (12 Regions, Karakalpakstan Autonomous Republic & Tashkent City)"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Uzbekistan — Ủy ban Độc lập",
+          "body": "Tashkent (2024-11-01)"
+        }
+      ]
+    },
+    "VN": {
+      "name": "Việt Nam",
+      "capital": "Hà Nội",
+      "emb_name": "Việt Nam — Chính phủ / Bộ",
+      "emb_native": "Hội đồng Bầu cử Quốc gia",
+      "chamber_name": "Quốc hội Việt Nam",
+      "legal_citation": "2013 Hiến pháp (Việt Nam), Điều 117",
+      "legal_summary": "Việt Nam — Chính phủ / Bộ là cơ quan Chính phủ / Bộ có trụ sở tại Hà Nội. Cơ sở pháp lý: 2013 Hiến pháp (Việt Nam), Điều 117.",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Quốc hội Việt Nam (Unicameral, Two-Round Majority).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "2013 Hiến pháp (Việt Nam), Điều 117 · Hà Nội",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Việt Nam.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1946",
+          "title": "Các cuộc bầu cử phụ trách",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2013",
+          "title": "Các cuộc bầu cử phụ trách",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2025",
+          "title": "Các cuộc bầu cử phụ trách",
+          "detail": "2026-03-15"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "18",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Các cuộc bầu cử phụ trách",
+          "title": "Two-Round Majority",
+          "body": "Tổ chức quy trình bầu cử cho Quốc hội Việt Nam (Unicameral, Two-Round Majority)."
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Unicameral",
+          "body": "34 (28 Provinces & 6 Centrally Governed Cities)"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Việt Nam — Chính phủ / Bộ",
+          "body": "Hà Nội (2021-03-01)"
+        }
+      ]
+    },
+    "YE": {
+      "name": "Yemen",
+      "capital": "Sana'a",
+      "emb_name": "Yemen — Ủy ban Độc lập",
+      "emb_native": "اللجنة العليا للانتخابات والاستفتاء",
+      "chamber_name": "Majlis Annowab (House of Representatives)",
+      "legal_citation": "Hiến pháp (Yemen) (1991, sửa đổi 2001)",
+      "legal_summary": "Yemen — Ủy ban Độc lập là cơ quan Ủy ban Độc lập có trụ sở tại Sana'a. Cơ sở pháp lý: Hiến pháp (Yemen) (1991, sửa đổi 2001).",
+      "elections_conducted": "Tổ chức quy trình bầu cử cho Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia.",
+      "leadership_and_tenure": "Hiến pháp (Yemen) (1991, sửa đổi 2001) · Sana'a",
+      "dispute_adjudication": "Các khiếu nại bầu cử được giải quyết tại tòa án có thẩm quyền theo hiến pháp Yemen.",
+      "chamber_sub": "301 · West Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Cơ sở Hiến pháp",
+          "detail": "Yemen — Ủy ban Độc lập (Sana'a)"
+        },
+        {
+          "year": "Charter",
+          "title": "Văn bản pháp lý chính",
+          "detail": "Hiến pháp (Yemen) (1991, sửa đổi 2001)"
+        },
+        {
+          "year": "2003",
+          "title": "Các cuộc bầu cử phụ trách",
+          "detail": "2003-04-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Dấu mốc Lịch sử",
+          "detail": "IPU Parline / Wikidata (2019-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Mô hình đăng ký cử tri",
+          "title": "18",
+          "body": "Danh sách cử tri chính thức dành cho công dân đủ 18 theo luật bầu cử quốc gia."
+        },
+        {
+          "kicker": "Các cuộc bầu cử phụ trách",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Tổ chức quy trình bầu cử cho Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Đơn vị hành chính",
+          "title": "Bicameral",
+          "body": "22 (21 Governorates & Amanat Al Asimah / Sana'a Municipality)"
+        },
+        {
+          "kicker": "Cơ quan Quốc gia Chính thức",
+          "title": "Yemen — Ủy ban Độc lập",
+          "body": "Sana'a (2019-03-01)"
+        }
+      ]
+    }
+  }
+}

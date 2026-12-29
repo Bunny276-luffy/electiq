@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef } from 'react'
 import type { Position } from 'geojson'
 import { ALL_COUNTRIES, EMB_MODELS, SUBREGIONS } from '../data/electoralData'
-import { ASIA_GEO, MODEL_PALETTE } from '../data/asiaGeoData'
+import { ASIA_GEO, EMB_MODEL_COLORS } from '../data/asiaGeoData'
 import { useMotion } from '../context/MotionContext'
 import type { MultiverseMode } from '../store/useAtlasStore'
 import type { CountryRecord, EmbModel, Subregion } from '../types/electiq'
@@ -268,13 +268,13 @@ export function Canvas2DGlobe3D({
       const R = Math.min(w, height) * 0.42
       const lerp = st.reduced ? 1 : Math.min(1, dt * 6.5)
 
-      if (!dragging && !st.paused && !st.reduced && st.multiverseMode === 'globe') {
+      if (!dragging && !st.paused && !st.reduced) {
         yaw += 0.055 * dt
       }
 
-      globeBlend += ((st.multiverseMode === 'globe' ? 1 : 0) - globeBlend) * lerp
-      plateBlend += ((st.multiverseMode === 'subregions' ? 1 : 0) - plateBlend) * lerp
-      clusterBlend += ((st.multiverseMode === 'clusters' ? 1 : 0) - clusterBlend) * lerp
+      globeBlend += (1 - globeBlend) * lerp
+      plateBlend += (0 - plateBlend) * lerp
+      clusterBlend += (0 - clusterBlend) * lerp
 
       ctx.clearRect(0, 0, w, height)
 
@@ -433,7 +433,7 @@ export function Canvas2DGlobe3D({
 
         const isSel = n.country.iso2 === st.selectedIso
         const dimmed = st.activeModel !== 'ALL' && n.country.emb.emb_model !== st.activeModel
-        const col = isSel ? '#fde68a' : MODEL_PALETTE[n.country.emb.emb_model].stroke
+        const col = isSel ? '#fde68a' : EMB_MODEL_COLORS[n.country.emb.emb_model]
         const pulse = st.reduced || st.paused ? 1 : 0.85 + Math.sin(t * 2.4 + px * 0.05) * 0.25
 
         ctx.save()

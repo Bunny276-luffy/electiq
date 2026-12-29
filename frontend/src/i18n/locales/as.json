@@ -1,0 +1,2860 @@
+{
+  "locale": "as",
+  "ui": {
+    "nav_atlas": "এটলাছ",
+    "nav_knowledge": "শিকক আৰু কুইজ",
+    "nav_search": "বিচাৰক",
+    "nav_countries": "দেশসমূহ",
+    "hero_kicker": "ELECTIQ // SOVEREIGN 48",
+    "hero_sub": "এছিয়াৰ ৪৮খন ৰাষ্ট্ৰ। এটা স্থানিক নাগৰিক এটলাছ।",
+    "hero_enter": "প্ৰদৰ্শনী চাওক",
+    "hero_vector": "2D ভেক্টৰ মানচিত্ৰ",
+    "globe_label": "3D ঘূৰ্ণায়মান গ্লোব",
+    "globe_pause": "ৰখাউক",
+    "globe_rotate": "ঘূৰাওক",
+    "legend_all": "সকলো",
+    "scroll_explore": "তললৈ যাওক",
+    "replay_intro": "পুনৰ চাওক",
+    "view_civic": "সংসদ ভৱন →",
+    "native_toggle_label": "চৰকাৰী মূল লিপি",
+    "locale_toggle_label": "ভাষা",
+    "act02_eyebrow": "অধ্যায় ০২ · আইনী নথি আৰু নিৰ্বাচন আয়োগ",
+    "act03_eyebrow": "অধ্যায় ০৩ · ভূখণ্ড আৰু বিধানসভাৰ আকাৰ",
+    "act04_eyebrow": "অধ্যায় ০৪ · নাগৰিক ভোটাধিকাৰ",
+    "act04_title": "ভোটাৰ তালিকাৰ পৰা প্ৰমাণিত আসনলৈ",
+    "act04_title_consult": "ভোটাৰ তালিকাৰ পৰা প্ৰমাণিত আসনলৈ",
+    "tab_charter": "০১ · সাংবিধানিক আধাৰ",
+    "tab_powers": "০২ · আয়োগৰ ক্ষমতা আৰু তালিকা",
+    "tab_timeline": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+    "field_legal_citation": "মুখ্য আইনী নথি",
+    "field_elections_conducted": "পৰিচালিত নিৰ্বাচন",
+    "field_voter_registry": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+    "field_leadership": "নেতৃত্ব আৰু নিযুক্তি",
+    "field_dispute": "বিবাদ নিষ্পত্তি",
+    "field_admin_territory": "প্ৰশাসনিক বিভাজন",
+    "field_simple_majority": "সাধাৰণ সংখ্যাগৰিষ্ঠতা (50%+1)",
+    "field_two_thirds": "দুই-তৃতীয়াংশ সীমা",
+    "field_full_chamber": "সম্পূৰ্ণ সদন",
+    "source_reference": "উৎস তথ্য",
+    "official_portal_btn": "চৰকাৰী প'ৰ্টেল খোলক",
+    "world_heritage": "ঐতিহ্য স্থল",
+    "official_authority": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+    "archival_plates_title": "সংৰক্ষিত নাগৰিক আৰু ঐতিহ্য চিত্ৰ",
+    "archival_plates_sub": "সংৰক্ষিত নাগৰিক আৰু ঐতিহ্য চিত্ৰ",
+    "close_lightbox": "বন্ধ কৰক",
+    "role_civic_seat": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+    "role_judicial_or_chamber": "নিম্ন সদন",
+    "role_cultural_monument": "ঐতিহ্য স্থল",
+    "lower_chamber": "নিম্ন সদন",
+    "upper_chamber": "উচ্চ সদন",
+    "est": "স্থাপিত",
+    "age_label": "Age",
+    "open_btn": "Open",
+    "enter_btn": "Enter",
+    "non_electoral_badge": "পৰামৰ্শমূলক / পৌৰ কাঠামো",
+    "non_electoral_note": "পৰামৰ্শমূলক / পৌৰ কাঠামো",
+    "models": {
+      "Independent Commission": "স্বতন্ত্ৰ আয়োগ",
+      "Governmental / Ministry": "চৰকাৰী / মন্ত্ৰালয়",
+      "Mixed Supervisory": "মিশ্ৰ তদাৰকী",
+      "Consultative / Municipal Framework": "পৰামৰ্শমূলক / পৌৰ কাঠামো"
+    },
+    "models_short": {
+      "Independent Commission": "স্বতন্ত্ৰ আয়োগ",
+      "Governmental / Ministry": "চৰকাৰী",
+      "Mixed Supervisory": "মিশ্ৰ তদাৰকী",
+      "Consultative / Municipal Framework": "পৰামৰ্শমূলক"
+    },
+    "across_5_subregions": "দেশসমূহ (48)",
+    "continue_atlas": "এটলাছ →",
+    "all_48_states": "সকলো 48 দেশসমূহ",
+    "footer_tagline": "এটলাছ",
+    "footer_about": "এছিয়াৰ ৪৮খন ৰাষ্ট্ৰ। এটা স্থানিক নাগৰিক এটলাছ।",
+    "footer_verify": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+    "footer_nav_atlas": "Atlas Entrance (48 Nations)",
+    "footer_nav_knowledge": "শিকক আৰু কুইজ (48)",
+    "gallery_eyebrow": "Plate III · Civic Architecture & Heritage",
+    "gallery_title": "দেশসমূহ (48)",
+    "gallery_sub": "Swipe or scrub across every sovereign Asian state's verified parliament or heritage landmark.",
+    "gallery_cluster_cta": "Explore 48-Flag Cluster",
+    "map_eyebrow": "Explore the Map",
+    "map_title": "2D ভেক্টৰ মানচিত্ৰ (48)",
+    "map_sub": "Hover or tap any country (or small-state pin below) to see who runs elections and open its visual story.",
+    "map_small_states": "Small States:",
+    "dir_eyebrow": "Complete Collection",
+    "dir_title": "সকলো 48 দেশসমূহ",
+    "dir_all_models": "All Models",
+    "dir_search_ph": "Search country, EMB, capital...",
+    "dir_empty": "No sovereign Asian state matches your current filters.",
+    "dir_reset": "Reset filters",
+    "heritage_prefix": "ঐতিহ্য স্থল",
+    "ribbon_aria": "Dual continuous strips of all 48 Asian flags and cultural heritage monuments",
+    "search_ph": "বিচাৰক (48)…",
+    "search_empty": "No country matches",
+    "search_quiz_cta": "48-Flag Cluster & Quiz",
+    "knowledge_kicker": "শিকক আৰু কুইজ · 48",
+    "knowledge_title": "শিকক আৰু কুইজ",
+    "knowledge_sub": "এছিয়াৰ ৪৮খন ৰাষ্ট্ৰ। এটা স্থানিক নাগৰিক এটলাছ।",
+    "tab_cluster": "48 Countries",
+    "tab_quiz": "Quick Quiz",
+    "tab_handbook": "Ask & Search",
+    "sr_South Asia": "দেশসমূহ I",
+    "sr_East Asia": "দেশসমূহ II",
+    "sr_Southeast Asia": "দেশসমূহ III",
+    "sr_Central Asia": "দেশসমূহ IV",
+    "sr_West Asia": "দেশসমূহ V",
+    "verified_label": "2026-12",
+    "sources_heading": "উৎস তথ্য"
+  },
+  "countries": {
+    "AE": {
+      "name": "সংযুক্ত আৰৱ আমিৰাত",
+      "capital": "Abu Dhabi",
+      "emb_name": "সংযুক্ত আৰৱ আমিৰাত — পৰামৰ্শমূলক / পৌৰ কাঠামো",
+      "emb_native": "اللجنة الوطنية للانتخابات",
+      "chamber_name": "Majlis Watani Itihadi (Federal National Council)",
+      "legal_citation": "সংবিধান (সংযুক্ত আৰৱ আমিৰাত), অনুচ্ছেদসমূহ 68–92",
+      "legal_summary": "সংযুক্ত আৰৱ আমিৰাত — পৰামৰ্শমূলক / পৌৰ কাঠামো, Abu Dhabiত মুখ্য কাৰ্যালয় থকা এটা পৰামৰ্শমূলক / পৌৰ কাঠামো। আইনী আধাৰ: সংবিধান (সংযুক্ত আৰৱ আমিৰাত), অনুচ্ছেদসমূহ 68–92।",
+      "elections_conducted": "Majlis Watani Itihadi (Federal National Council) (Unicameral, Single Non-Transferable Vote (SNTV)) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 25 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "সংবিধান (সংযুক্ত আৰৱ আমিৰাত), অনুচ্ছেদসমূহ 68–92 · Abu Dhabi",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ সংযুক্ত আৰৱ আমিৰাতৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "পৰামৰ্শমূলক / পৌৰ কাঠামো",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "০১ · সাংবিধানিক আধাৰ",
+          "detail": "সংযুক্ত আৰৱ আমিৰাত — পৰামৰ্শমূলক / পৌৰ কাঠামো (Abu Dhabi)"
+        },
+        {
+          "year": "Charter",
+          "title": "মুখ্য আইনী নথি",
+          "detail": "সংবিধান (সংযুক্ত আৰৱ আমিৰাত), অনুচ্ছেদসমূহ 68–92"
+        },
+        {
+          "year": "2023",
+          "title": "পৰিচালিত নিৰ্বাচন",
+          "detail": "2023-10-07"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2019-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "পৰামৰ্শমূলক / পৌৰ কাঠামো",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 25 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "নেতৃত্ব আৰু নিযুক্তি",
+          "title": "সংবিধান (সংযুক্ত আৰৱ আমিৰাত), অনুচ্ছেদসমূহ 68–92",
+          "body": "Abu Dhabi"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Unicameral",
+          "body": "7 Emirates"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "সংযুক্ত আৰৱ আমিৰাত — পৰামৰ্শমূলক / পৌৰ কাঠামো",
+          "body": "Abu Dhabi (2019-11-01)"
+        }
+      ]
+    },
+    "AF": {
+      "name": "আফগানিস্তান",
+      "capital": "Kabul",
+      "emb_name": "আফগানিস্তান — পৰামৰ্শমূলক / পৌৰ কাঠামো",
+      "emb_native": "د افغانستان د ټاکنو خپلواک کمیسیون",
+      "chamber_name": "Wolesi Jirga (House of the People)",
+      "legal_citation": "2004 সংবিধান (স্থগিত (2021))",
+      "legal_summary": "আফগানিস্তান — পৰামৰ্শমূলক / পৌৰ কাঠামো, Kabulত মুখ্য কাৰ্যালয় থকা এটা পৰামৰ্শমূলক / পৌৰ কাঠামো। আইনী আধাৰ: 2004 সংবিধান (স্থগিত (2021))।",
+      "elections_conducted": "Wolesi Jirga (House of the People) (Bicameral, Not applicable) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি N/A বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "2004 সংবিধান (স্থগিত (2021)) · Kabul",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ আফগানিস্তানৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "পৰামৰ্শমূলক / পৌৰ কাঠামো",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "০১ · সাংবিধানিক আধাৰ",
+          "detail": "আফগানিস্তান — পৰামৰ্শমূলক / পৌৰ কাঠামো (Kabul)"
+        },
+        {
+          "year": "Charter",
+          "title": "মুখ্য আইনী নথি",
+          "detail": "2004 সংবিধান (স্থগিত (2021))"
+        },
+        {
+          "year": "2018",
+          "title": "পৰিচালিত নিৰ্বাচন",
+          "detail": "2018-10-21"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "পৰামৰ্শমূলক / পৌৰ কাঠামো",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি N/A বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "নেতৃত্ব আৰু নিযুক্তি",
+          "title": "2004 সংবিধান (স্থগিত (2021))",
+          "body": "Kabul"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Bicameral",
+          "body": "34 Provinces"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "আফগানিস্তান — পৰামৰ্শমূলক / পৌৰ কাঠামো",
+          "body": "Kabul (2018-10-01)"
+        }
+      ]
+    },
+    "AM": {
+      "name": "আৰ্মেনিয়া",
+      "capital": "Yerevan",
+      "emb_name": "আৰ্মেনিয়া — স্বতন্ত্ৰ আয়োগ",
+      "emb_native": "Հայաստանի Հանրապետության կենտրոնական ընտրական հանձնաժողով",
+      "chamber_name": "Azgayin Zhoghov (National Assembly)",
+      "legal_citation": "সংবিধান (আৰ্মেনিয়া) (2015), অনুচ্ছেদ 194",
+      "legal_summary": "আৰ্মেনিয়া — স্বতন্ত্ৰ আয়োগ, Yerevanত মুখ্য কাৰ্যালয় থকা এটা স্বতন্ত্ৰ আয়োগ। আইনী আধাৰ: সংবিধান (আৰ্মেনিয়া) (2015), অনুচ্ছেদ 194।",
+      "elections_conducted": "Azgayin Zhoghov (National Assembly) (Unicameral, List Proportional Representation) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "সংবিধান (আৰ্মেনিয়া) (2015), অনুচ্ছেদ 194 · Yerevan",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ আৰ্মেনিয়াৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "105 · West Asia",
+      "timeline": [
+        {
+          "year": "1995",
+          "title": "০১ · সাংবিধানিক আধাৰ",
+          "detail": "আৰ্মেনিয়া — স্বতন্ত্ৰ আয়োগ (Yerevan)"
+        },
+        {
+          "year": "Charter",
+          "title": "মুখ্য আইনী নথি",
+          "detail": "সংবিধান (আৰ্মেনিয়া) (2015), অনুচ্ছেদ 194"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "18",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "পৰিচালিত নিৰ্বাচন",
+          "title": "List Proportional Representation",
+          "body": "Azgayin Zhoghov (National Assembly) (Unicameral, List Proportional Representation) নিৰ্বাচন পৰিচালনা কৰে।"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Unicameral",
+          "body": "11 (10 Marzer & Yerevan Capital)"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "আৰ্মেনিয়া — স্বতন্ত্ৰ আয়োগ",
+          "body": "Yerevan (2026-06-07)"
+        }
+      ]
+    },
+    "AZ": {
+      "name": "আজেৰবাইজান",
+      "capital": "Baku",
+      "emb_name": "আজেৰবাইজান — স্বতন্ত্ৰ আয়োগ",
+      "emb_native": "Azərbaycan Respublikasının Mərkəzi Seçki Komissiyası",
+      "chamber_name": "Milli Majlis (National Assembly)",
+      "legal_citation": "সংবিধান (আজেৰবাইজান)",
+      "legal_summary": "আজেৰবাইজান — স্বতন্ত্ৰ আয়োগ, Bakuত মুখ্য কাৰ্যালয় থকা এটা স্বতন্ত্ৰ আয়োগ। আইনী আধাৰ: সংবিধান (আজেৰবাইজান)।",
+      "elections_conducted": "Milli Majlis (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "সংবিধান (আজেৰবাইজান) · Baku",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ আজেৰবাইজানৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "125 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "০১ · সাংবিধানিক আধাৰ",
+          "detail": "আজেৰবাইজান — স্বতন্ত্ৰ আয়োগ (Baku)"
+        },
+        {
+          "year": "Charter",
+          "title": "মুখ্য আইনী নথি",
+          "detail": "সংবিধান (আজেৰবাইজান)"
+        },
+        {
+          "year": "2024",
+          "title": "পৰিচালিত নিৰ্বাচন",
+          "detail": "2024-09-01"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "18",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "পৰিচালিত নিৰ্বাচন",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Milli Majlis (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) নিৰ্বাচন পৰিচালনা কৰে।"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Unicameral",
+          "body": "66 Districts, 12 Cities & 1 Autonomous Republic (Nakhchivan)"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "আজেৰবাইজান — স্বতন্ত্ৰ আয়োগ",
+          "body": "Baku (2005-01-01)"
+        }
+      ]
+    },
+    "BD": {
+      "name": "বাংলাদেশ",
+      "capital": "ঢাকা",
+      "emb_name": "বাংলাদেশ — স্বতন্ত্ৰ আয়োগ",
+      "emb_native": "বাংলাদেশ নির্বাচন কমিশন",
+      "chamber_name": "Jatiya Sangsad (Parliament)",
+      "legal_citation": "সংবিধান (বাংলাদেশ), অনুচ্ছেদসমূহ 118–126",
+      "legal_summary": "বাংলাদেশ — স্বতন্ত্ৰ আয়োগ, ঢাকাত মুখ্য কাৰ্যালয় থকা এটা স্বতন্ত্ৰ আয়োগ। আইনী আধাৰ: সংবিধান (বাংলাদেশ), অনুচ্ছেদসমূহ 118–126।",
+      "elections_conducted": "Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP)) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "সংবিধান (বাংলাদেশ), অনুচ্ছেদসমূহ 118–126 · ঢাকা",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ বাংলাদেশৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "350 · South Asia",
+      "timeline": [
+        {
+          "year": "1972",
+          "title": "০১ · সাংবিধানিক আধাৰ",
+          "detail": "বাংলাদেশ — স্বতন্ত্ৰ আয়োগ (ঢাকা)"
+        },
+        {
+          "year": "Charter",
+          "title": "মুখ্য আইনী নথি",
+          "detail": "সংবিধান (বাংলাদেশ), অনুচ্ছেদসমূহ 118–126"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "18",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "পৰিচালিত নিৰ্বাচন",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP)) নিৰ্বাচন পৰিচালনা কৰে।"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Unicameral",
+          "body": "8 Divisions (64 Districts)"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "বাংলাদেশ — স্বতন্ত্ৰ আয়োগ",
+          "body": "ঢাকা (2026-02-12)"
+        }
+      ]
+    },
+    "BH": {
+      "name": "বাহৰেইন",
+      "capital": "Manama",
+      "emb_name": "বাহৰেইন — চৰকাৰী / মন্ত্ৰালয়",
+      "emb_native": "اللجنة العليا للإشراف على سلامة الانتخاب",
+      "chamber_name": "Majlis Al-Nuwab (Council of Representatives)",
+      "legal_citation": "2002 সংবিধান (বাহৰেইন)",
+      "legal_summary": "বাহৰেইন — চৰকাৰী / মন্ত্ৰালয়, Manamaত মুখ্য কাৰ্যালয় থকা এটা চৰকাৰী / মন্ত্ৰালয়। আইনী আধাৰ: 2002 সংবিধান (বাহৰেইন)।",
+      "elections_conducted": "Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 20 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "2002 সংবিধান (বাহৰেইন) · Manama",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ বাহৰেইনৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "40 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "০১ · সাংবিধানিক আধাৰ",
+          "detail": "বাহৰেইন — চৰকাৰী / মন্ত্ৰালয় (Manama)"
+        },
+        {
+          "year": "Charter",
+          "title": "মুখ্য আইনী নথি",
+          "detail": "2002 সংবিধান (বাহৰেইন)"
+        },
+        {
+          "year": "2022",
+          "title": "পৰিচালিত নিৰ্বাচন",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2022-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "20",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 20 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "পৰিচালিত নিৰ্বাচন",
+          "title": "Two-Round Majority",
+          "body": "Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority) নিৰ্বাচন পৰিচালনা কৰে।"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Bicameral",
+          "body": "4 Governorates"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "বাহৰেইন — চৰকাৰী / মন্ত্ৰালয়",
+          "body": "Manama (2022-11-01)"
+        }
+      ]
+    },
+    "BN": {
+      "name": "ব্ৰুণেই",
+      "capital": "Bandar Seri Begawan",
+      "emb_name": "ব্ৰুণেই — পৰামৰ্শমূলক / পৌৰ কাঠামো",
+      "emb_native": "Majlis Mesyuarat Negeri",
+      "chamber_name": "Majlis Mesyuarat Negara (Legislative Council)",
+      "legal_citation": "1959 সংবিধান (স্থগিত (1962))",
+      "legal_summary": "ব্ৰুণেই — পৰামৰ্শমূলক / পৌৰ কাঠামো, Bandar Seri Begawanত মুখ্য কাৰ্যালয় থকা এটা পৰামৰ্শমূলক / পৌৰ কাঠামো। আইনী আধাৰ: 1959 সংবিধান (স্থগিত (1962))।",
+      "elections_conducted": "Majlis Mesyuarat Negara (Legislative Council) (Unicameral, Consultative (Appointed Council)) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি N/A বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "1959 সংবিধান (স্থগিত (1962)) · Bandar Seri Begawan",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ ব্ৰুণেইৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "পৰামৰ্শমূলক / পৌৰ কাঠামো",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "মুখ্য আইনী নথি",
+          "detail": "1959 সংবিধান (স্থগিত (1962))"
+        },
+        {
+          "year": "2023",
+          "title": "পৰিচালিত নিৰ্বাচন",
+          "detail": "2023-01-20"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2023-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "পৰামৰ্শমূলক / পৌৰ কাঠামো",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি N/A বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "নেতৃত্ব আৰু নিযুক্তি",
+          "title": "1959 সংবিধান (স্থগিত (1962))",
+          "body": "Bandar Seri Begawan"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Unicameral",
+          "body": "4 Districts (Daerah)"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "ব্ৰুণেই — পৰামৰ্শমূলক / পৌৰ কাঠামো",
+          "body": "Bandar Seri Begawan (2023-05-01)"
+        }
+      ]
+    },
+    "BT": {
+      "name": "ভূটান",
+      "capital": "থিম্ফু",
+      "emb_name": "ভূটান — স্বতন্ত্ৰ আয়োগ",
+      "emb_native": "རྒྱལ་ཡོངས་འོས་བསྡུའི་ལྷན་ཚོགས།",
+      "chamber_name": "Tshogdu (National Assembly)",
+      "legal_citation": "সংবিধান (ৰাজ্য ভূটান), অনুচ্ছেদ 24",
+      "legal_summary": "ভূটান — স্বতন্ত্ৰ আয়োগ, থিম্ফুত মুখ্য কাৰ্যালয় থকা এটা স্বতন্ত্ৰ আয়োগ। আইনী আধাৰ: সংবিধান (ৰাজ্য ভূটান), অনুচ্ছেদ 24।",
+      "elections_conducted": "Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP)) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "সংবিধান (ৰাজ্য ভূটান), অনুচ্ছেদ 24 · থিম্ফু",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ ভূটানৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "47 · South Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "০১ · সাংবিধানিক আধাৰ",
+          "detail": "ভূটান — স্বতন্ত্ৰ আয়োগ (থিম্ফু)"
+        },
+        {
+          "year": "Charter",
+          "title": "মুখ্য আইনী নথি",
+          "detail": "সংবিধান (ৰাজ্য ভূটান), অনুচ্ছেদ 24"
+        },
+        {
+          "year": "2024",
+          "title": "পৰিচালিত নিৰ্বাচন",
+          "detail": "2024-01-09"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "18",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "পৰিচালিত নিৰ্বাচন",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP)) নিৰ্বাচন পৰিচালনা কৰে।"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Bicameral",
+          "body": "20 Dzongkhags (Districts)"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "ভূটান — স্বতন্ত্ৰ আয়োগ",
+          "body": "থিম্ফু (2018-10-01)"
+        }
+      ]
+    },
+    "CN": {
+      "name": "চীন",
+      "capital": "বেইজিং",
+      "emb_name": "চীন — চৰকাৰী / মন্ত্ৰালয়",
+      "emb_native": "全国人民代表大会常务委员会",
+      "chamber_name": "Quanguo Renmin Daibiao Dahui (National People's Congress)",
+      "legal_citation": "সংবিধান (গণপ্ৰজাতন্ত্ৰ চীন) (1982)",
+      "legal_summary": "চীন — চৰকাৰী / মন্ত্ৰালয়, বেইজিংত মুখ্য কাৰ্যালয় থকা এটা চৰকাৰী / মন্ত্ৰালয়। আইনী আধাৰ: সংবিধান (গণপ্ৰজাতন্ত্ৰ চীন) (1982)।",
+      "elections_conducted": "Quanguo Renmin Daibiao Dahui (National People's Congress) (Unicameral, Indirect Tiered Congress) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "সংবিধান (গণপ্ৰজাতন্ত্ৰ চীন) (1982) · বেইজিং",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ চীনৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "2,977 · East Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "০১ · সাংবিধানিক আধাৰ",
+          "detail": "চীন — চৰকাৰী / মন্ত্ৰালয় (বেইজিং)"
+        },
+        {
+          "year": "Charter",
+          "title": "মুখ্য আইনী নথি",
+          "detail": "সংবিধান (গণপ্ৰজাতন্ত্ৰ চীন) (1982)"
+        },
+        {
+          "year": "2023",
+          "title": "পৰিচালিত নিৰ্বাচন",
+          "detail": "2023-03-05"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "18",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "পৰিচালিত নিৰ্বাচন",
+          "title": "Indirect Tiered Congress",
+          "body": "Quanguo Renmin Daibiao Dahui (National People's Congress) (Unicameral, Indirect Tiered Congress) নিৰ্বাচন পৰিচালনা কৰে।"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Unicameral",
+          "body": "34 (23 Provinces, 5 Autonomous Regions, 4 Municipalities & 2 SARs)"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "চীন — চৰকাৰী / মন্ত্ৰালয়",
+          "body": "বেইজিং (2020-01-01)"
+        }
+      ]
+    },
+    "CY": {
+      "name": "চাইপ্ৰাছ",
+      "capital": "Nicosia",
+      "emb_name": "চাইপ্ৰাছ — চৰকাৰী / মন্ত্ৰালয়",
+      "emb_native": "Κεντρική Υπηρεσία Εκλογών",
+      "chamber_name": "Vouli Antiprosopon (House of Representatives)",
+      "legal_citation": "সংবিধান (প্ৰজাতন্ত্ৰ চাইপ্ৰাছ) (1960), অনুচ্ছেদ 62",
+      "legal_summary": "চাইপ্ৰাছ — চৰকাৰী / মন্ত্ৰালয়, Nicosiaত মুখ্য কাৰ্যালয় থকা এটা চৰকাৰী / মন্ত্ৰালয়। আইনী আধাৰ: সংবিধান (প্ৰজাতন্ত্ৰ চাইপ্ৰাছ) (1960), অনুচ্ছেদ 62।",
+      "elections_conducted": "Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "সংবিধান (প্ৰজাতন্ত্ৰ চাইপ্ৰাছ) (1960), অনুচ্ছেদ 62 · Nicosia",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ চাইপ্ৰাছৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "56 · West Asia",
+      "timeline": [
+        {
+          "year": "1960",
+          "title": "০১ · সাংবিধানিক আধাৰ",
+          "detail": "চাইপ্ৰাছ — চৰকাৰী / মন্ত্ৰালয় (Nicosia)"
+        },
+        {
+          "year": "Charter",
+          "title": "মুখ্য আইনী নথি",
+          "detail": "সংবিধান (প্ৰজাতন্ত্ৰ চাইপ্ৰাছ) (1960), অনুচ্ছেদ 62"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "18",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "পৰিচালিত নিৰ্বাচন",
+          "title": "List Proportional Representation",
+          "body": "Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation) নিৰ্বাচন পৰিচালনা কৰে।"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "চাইপ্ৰাছ — চৰকাৰী / মন্ত্ৰালয়",
+          "body": "Nicosia (2021-06-01)"
+        }
+      ]
+    },
+    "GE": {
+      "name": "জৰ্জিয়া",
+      "capital": "Tbilisi",
+      "emb_name": "জৰ্জিয়া — স্বতন্ত্ৰ আয়োগ",
+      "emb_native": "საქართველოს ცენტრალური საარჩევნო კომისია",
+      "chamber_name": "Sakartvelos Parlamenti (Parliament)",
+      "legal_citation": "সংবিধান (জৰ্জিয়া)",
+      "legal_summary": "জৰ্জিয়া — স্বতন্ত্ৰ আয়োগ, Tbilisiত মুখ্য কাৰ্যালয় থকা এটা স্বতন্ত্ৰ আয়োগ। আইনী আধাৰ: সংবিধান (জৰ্জিয়া)।",
+      "elections_conducted": "Sakartvelos Parlamenti (Parliament) (Unicameral, List Proportional Representation) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "সংবিধান (জৰ্জিয়া) · Tbilisi",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ জৰ্জিয়াৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "150 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "০১ · সাংবিধানিক আধাৰ",
+          "detail": "জৰ্জিয়া — স্বতন্ত্ৰ আয়োগ (Tbilisi)"
+        },
+        {
+          "year": "Charter",
+          "title": "মুখ্য আইনী নথি",
+          "detail": "সংবিধান (জৰ্জিয়া)"
+        },
+        {
+          "year": "2024",
+          "title": "পৰিচালিত নিৰ্বাচন",
+          "detail": "2024-10-26"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "18",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "পৰিচালিত নিৰ্বাচন",
+          "title": "List Proportional Representation",
+          "body": "Sakartvelos Parlamenti (Parliament) (Unicameral, List Proportional Representation) নিৰ্বাচন পৰিচালনা কৰে।"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Unicameral",
+          "body": "12 (9 Regions, 2 Autonomous Republics & Tbilisi Capital)"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "জৰ্জিয়া — স্বতন্ত্ৰ আয়োগ",
+          "body": "Tbilisi (2005-01-01)"
+        }
+      ]
+    },
+    "ID": {
+      "name": "ইণ্ডোনেছিয়া",
+      "capital": "জাকাৰ্টা",
+      "emb_name": "ইণ্ডোনেছিয়া — স্বতন্ত্ৰ আয়োগ",
+      "emb_native": "Komisi Pemilihan Umum Republik Indonesia",
+      "chamber_name": "Dewan Perwakilan Rakyat (House of Representatives)",
+      "legal_citation": "1945 সংবিধান (অনুচ্ছেদ 22E)",
+      "legal_summary": "ইণ্ডোনেছিয়া — স্বতন্ত্ৰ আয়োগ, জাকাৰ্টাত মুখ্য কাৰ্যালয় থকা এটা স্বতন্ত্ৰ আয়োগ। আইনী আধাৰ: 1945 সংবিধান (অনুচ্ছেদ 22E)।",
+      "elections_conducted": "Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 17 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "1945 সংবিধান (অনুচ্ছেদ 22E) · জাকাৰ্টা",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ ইণ্ডোনেছিয়াৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "580 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "০১ · সাংবিধানিক আধাৰ",
+          "detail": "ইণ্ডোনেছিয়া — স্বতন্ত্ৰ আয়োগ (জাকাৰ্টা)"
+        },
+        {
+          "year": "Charter",
+          "title": "মুখ্য আইনী নথি",
+          "detail": "1945 সংবিধান (অনুচ্ছেদ 22E)"
+        },
+        {
+          "year": "2024",
+          "title": "পৰিচালিত নিৰ্বাচন",
+          "detail": "2024-02-14"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "17",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 17 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "পৰিচালিত নিৰ্বাচন",
+          "title": "List Proportional Representation",
+          "body": "Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation) নিৰ্বাচন পৰিচালনা কৰে।"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Unicameral",
+          "body": "38 Provinces (including Special Regions)"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "ইণ্ডোনেছিয়া — স্বতন্ত্ৰ আয়োগ",
+          "body": "জাকাৰ্টা (2024-02-01)"
+        }
+      ]
+    },
+    "IL": {
+      "name": "ইজৰাইল",
+      "capital": "জেৰুজালেম",
+      "emb_name": "ইজৰাইল — মিশ্ৰ তদাৰকী",
+      "emb_native": "ועדת הבחירות המרכזית",
+      "chamber_name": "Knesset (Parliament)",
+      "legal_citation": "মূল আইন: নেছেট (1958)",
+      "legal_summary": "ইজৰাইল — মিশ্ৰ তদাৰকী, জেৰুজালেমত মুখ্য কাৰ্যালয় থকা এটা মিশ্ৰ তদাৰকী। আইনী আধাৰ: মূল আইন: নেছেট (1958)।",
+      "elections_conducted": "Knesset (Parliament) (Unicameral, List Proportional Representation) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "মূল আইন: নেছেট (1958) · জেৰুজালেম",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ ইজৰাইলৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "120 · West Asia",
+      "timeline": [
+        {
+          "year": "1949",
+          "title": "০১ · সাংবিধানিক আধাৰ",
+          "detail": "ইজৰাইল — মিশ্ৰ তদাৰকী (জেৰুজালেম)"
+        },
+        {
+          "year": "Charter",
+          "title": "মুখ্য আইনী নথি",
+          "detail": "মূল আইন: নেছেট (1958)"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "18",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "পৰিচালিত নিৰ্বাচন",
+          "title": "List Proportional Representation",
+          "body": "Knesset (Parliament) (Unicameral, List Proportional Representation) নিৰ্বাচন পৰিচালনা কৰে।"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "ইজৰাইল — মিশ্ৰ তদাৰকী",
+          "body": "জেৰুজালেম (2005-01-01)"
+        }
+      ]
+    },
+    "IN": {
+      "name": "ভাৰত",
+      "capital": "নতুন দিল্লী",
+      "emb_name": "ভাৰতীয় নিৰ্বাচন আয়োগ",
+      "emb_native": "भारत निर्वाचन आयोग",
+      "chamber_name": "ভাৰতীয় সংসদ ভবন",
+      "legal_citation": "সংবিধান (ভাৰত), অনুচ্ছেদ 324",
+      "legal_summary": "ভাৰতীয় নিৰ্বাচন আয়োগ, নতুন দিল্লীত মুখ্য কাৰ্যালয় থকা এটা স্বতন্ত্ৰ আয়োগ। আইনী আধাৰ: সংবিধান (ভাৰত), অনুচ্ছেদ 324।",
+      "elections_conducted": "ভাৰতীয় সংসদ ভবন (Bicameral, First-Past-the-Post (FPTP)) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "সংবিধান (ভাৰত), অনুচ্ছেদ 324 · নতুন দিল্লী",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ ভাৰতৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "543 · South Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "০১ · সাংবিধানিক আধাৰ",
+          "detail": "সংবিধান (ভাৰত), অনুচ্ছেদ 324 · 1950"
+        },
+        {
+          "year": "1951",
+          "title": "মুখ্য আইনী নথি",
+          "detail": "ভাৰতীয় নিৰ্বাচন আয়োগ · 1951"
+        },
+        {
+          "year": "2013",
+          "title": "EVM + VVPAT",
+          "detail": "EVM + VVPAT · 2013"
+        },
+        {
+          "year": "2023",
+          "title": "নেতৃত্ব আৰু নিযুক্তি",
+          "detail": "ভাৰতীয় নিৰ্বাচন আয়োগ · 2023"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "18",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "পৰিচালিত নিৰ্বাচন",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "ভাৰতীয় সংসদ ভবন (Bicameral, First-Past-the-Post (FPTP)) নিৰ্বাচন পৰিচালনা কৰে।"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Bicameral",
+          "body": "36 (28 States & 8 Union Territories)"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "ভাৰতীয় নিৰ্বাচন আয়োগ",
+          "body": "নতুন দিল্লী (2022-08-01)"
+        }
+      ]
+    },
+    "IQ": {
+      "name": "ইৰাক",
+      "capital": "বাগদাদ",
+      "emb_name": "ইৰাক — স্বতন্ত্ৰ আয়োগ",
+      "emb_native": "المفوضية العليا المستقلة للانتخابات",
+      "chamber_name": "Council of Representatives of Iraq",
+      "legal_citation": "2005 সংবিধান (ইৰাক), অনুচ্ছেদ 102",
+      "legal_summary": "ইৰাক — স্বতন্ত্ৰ আয়োগ, বাগদাদত মুখ্য কাৰ্যালয় থকা এটা স্বতন্ত্ৰ আয়োগ। আইনী আধাৰ: 2005 সংবিধান (ইৰাক), অনুচ্ছেদ 102।",
+      "elections_conducted": "Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "2005 সংবিধান (ইৰাক), অনুচ্ছেদ 102 · বাগদাদ",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ ইৰাকৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "329 · West Asia",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "০১ · সাংবিধানিক আধাৰ",
+          "detail": "ইৰাক — স্বতন্ত্ৰ আয়োগ (বাগদাদ)"
+        },
+        {
+          "year": "Charter",
+          "title": "মুখ্য আইনী নথি",
+          "detail": "2005 সংবিধান (ইৰাক), অনুচ্ছেদ 102"
+        },
+        {
+          "year": "2025",
+          "title": "পৰিচালিত নিৰ্বাচন",
+          "detail": "2025-11-11"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2022-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "18",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "পৰিচালিত নিৰ্বাচন",
+          "title": "Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)",
+          "body": "Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) নিৰ্বাচন পৰিচালনা কৰে।"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Unicameral",
+          "body": "19 Governorates (including 4 in Kurdistan Region)"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "ইৰাক — স্বতন্ত্ৰ আয়োগ",
+          "body": "বাগদাদ (2022-01-01)"
+        }
+      ]
+    },
+    "IR": {
+      "name": "ইৰাণ",
+      "capital": "তেহৰাণ",
+      "emb_name": "ইৰাণ — মিশ্ৰ তদাৰকী",
+      "emb_native": "شورای نگهبان و ستاد انتخابات کشور",
+      "chamber_name": "Majles Shoraye Eslami (Islamic Parliament of Iran)",
+      "legal_citation": "সংবিধান (ইছলামিক প্ৰজাতন্ত্ৰ ইৰাণ), অনুচ্ছেদ 99",
+      "legal_summary": "ইৰাণ — মিশ্ৰ তদাৰকী, তেহৰাণত মুখ্য কাৰ্যালয় থকা এটা মিশ্ৰ তদাৰকী। আইনী আধাৰ: সংবিধান (ইছলামিক প্ৰজাতন্ত্ৰ ইৰাণ), অনুচ্ছেদ 99।",
+      "elections_conducted": "Majles Shoraye Eslami (Islamic Parliament of Iran) (Unicameral, Two-Round Majority) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "সংবিধান (ইছলামিক প্ৰজাতন্ত্ৰ ইৰাণ), অনুচ্ছেদ 99 · তেহৰাণ",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ ইৰাণৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "290 · South Asia",
+      "timeline": [
+        {
+          "year": "1979",
+          "title": "০১ · সাংবিধানিক আধাৰ",
+          "detail": "ইৰাণ — মিশ্ৰ তদাৰকী (তেহৰাণ)"
+        },
+        {
+          "year": "Charter",
+          "title": "মুখ্য আইনী নথি",
+          "detail": "সংবিধান (ইছলামিক প্ৰজাতন্ত্ৰ ইৰাণ), অনুচ্ছেদ 99"
+        },
+        {
+          "year": "2024",
+          "title": "পৰিচালিত নিৰ্বাচন",
+          "detail": "2024-05-10"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2022-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "18",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "পৰিচালিত নিৰ্বাচন",
+          "title": "Two-Round Majority",
+          "body": "Majles Shoraye Eslami (Islamic Parliament of Iran) (Unicameral, Two-Round Majority) নিৰ্বাচন পৰিচালনা কৰে।"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Unicameral",
+          "body": "31 Provinces"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "ইৰাণ — মিশ্ৰ তদাৰকী",
+          "body": "তেহৰাণ (2022-05-01)"
+        }
+      ]
+    },
+    "JO": {
+      "name": "জৰ্ডান",
+      "capital": "Amman",
+      "emb_name": "জৰ্ডান — স্বতন্ত্ৰ আয়োগ",
+      "emb_native": "الهيئة المستقلة للانتخاب",
+      "chamber_name": "Majlis Al-Nuwaab (House of Representatives)",
+      "legal_citation": "সংবিধান (জৰ্ডান) (2011 সংশোধনীসমূহ), অনুচ্ছেদ 67",
+      "legal_summary": "জৰ্ডান — স্বতন্ত্ৰ আয়োগ, Ammanত মুখ্য কাৰ্যালয় থকা এটা স্বতন্ত্ৰ আয়োগ। আইনী আধাৰ: সংবিধান (জৰ্ডান) (2011 সংশোধনীসমূহ), অনুচ্ছেদ 67।",
+      "elections_conducted": "Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "সংবিধান (জৰ্ডান) (2011 সংশোধনীসমূহ), অনুচ্ছেদ 67 · Amman",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ জৰ্ডানৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "138 · West Asia",
+      "timeline": [
+        {
+          "year": "2012",
+          "title": "০১ · সাংবিধানিক আধাৰ",
+          "detail": "জৰ্ডান — স্বতন্ত্ৰ আয়োগ (Amman)"
+        },
+        {
+          "year": "Charter",
+          "title": "মুখ্য আইনী নথি",
+          "detail": "সংবিধান (জৰ্ডান) (2011 সংশোধনীসমূহ), অনুচ্ছেদ 67"
+        },
+        {
+          "year": "2024",
+          "title": "পৰিচালিত নিৰ্বাচন",
+          "detail": "2024-09-10"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2024-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "18",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "পৰিচালিত নিৰ্বাচন",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) নিৰ্বাচন পৰিচালনা কৰে।"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Bicameral",
+          "body": "12 Governorates"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "জৰ্ডান — স্বতন্ত্ৰ আয়োগ",
+          "body": "Amman (2024-10-01)"
+        }
+      ]
+    },
+    "JP": {
+      "name": "জাপান",
+      "capital": "টকিঅ'",
+      "emb_name": "জাপান — চৰকাৰী / মন্ত্ৰালয়",
+      "emb_native": "中央選挙管理会",
+      "chamber_name": "নেচনেল ডায়েট",
+      "legal_citation": "সংবিধান (জাপান) (1947), অনুচ্ছেদসমূহ 43–47",
+      "legal_summary": "জাপান — চৰকাৰী / মন্ত্ৰালয়, টকিঅ'ত মুখ্য কাৰ্যালয় থকা এটা চৰকাৰী / মন্ত্ৰালয়। আইনী আধাৰ: সংবিধান (জাপান) (1947), অনুচ্ছেদসমূহ 43–47।",
+      "elections_conducted": "নেচনেল ডায়েট (Bicameral, Parallel / Mixed Dual-Ballot) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "সংবিধান (জাপান) (1947), অনুচ্ছেদসমূহ 43–47 · টকিঅ'",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ জাপানৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "465 · East Asia",
+      "timeline": [
+        {
+          "year": "1952",
+          "title": "০১ · সাংবিধানিক আধাৰ",
+          "detail": "জাপান — চৰকাৰী / মন্ত্ৰালয় (টকিঅ')"
+        },
+        {
+          "year": "Charter",
+          "title": "মুখ্য আইনী নথি",
+          "detail": "সংবিধান (জাপান) (1947), অনুচ্ছেদসমূহ 43–47"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "18",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "পৰিচালিত নিৰ্বাচন",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "নেচনেল ডায়েট (Bicameral, Parallel / Mixed Dual-Ballot) নিৰ্বাচন পৰিচালনা কৰে।"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Bicameral",
+          "body": "47 Prefectures"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "জাপান — চৰকাৰী / মন্ত্ৰালয়",
+          "body": "টকিঅ' (2022-07-01)"
+        }
+      ]
+    },
+    "KG": {
+      "name": "কিৰগিজস্তান",
+      "capital": "Bishkek",
+      "emb_name": "কিৰগিজস্তান — স্বতন্ত্ৰ আয়োগ",
+      "emb_native": "Кыргыз Республикасынын Борбордук шайлоо комиссиясы",
+      "chamber_name": "Jogorku Kenesh (Supreme Council)",
+      "legal_citation": "সংবিধান (কিৰগিজস্তান) (2021), অনুচ্ছেদসমূহ 2 & 107",
+      "legal_summary": "কিৰগিজস্তান — স্বতন্ত্ৰ আয়োগ, Bishkekত মুখ্য কাৰ্যালয় থকা এটা স্বতন্ত্ৰ আয়োগ। আইনী আধাৰ: সংবিধান (কিৰগিজস্তান) (2021), অনুচ্ছেদসমূহ 2 & 107।",
+      "elections_conducted": "Jogorku Kenesh (Supreme Council) (Unicameral, Single Non-Transferable Vote (SNTV)) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "সংবিধান (কিৰগিজস্তান) (2021), অনুচ্ছেদসমূহ 2 & 107 · Bishkek",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ কিৰগিজস্তানৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "90 · Central Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "০১ · সাংবিধানিক আধাৰ",
+          "detail": "কিৰগিজস্তান — স্বতন্ত্ৰ আয়োগ (Bishkek)"
+        },
+        {
+          "year": "Charter",
+          "title": "মুখ্য আইনী নথি",
+          "detail": "সংবিধান (কিৰগিজস্তান) (2021), অনুচ্ছেদসমূহ 2 & 107"
+        },
+        {
+          "year": "2025",
+          "title": "পৰিচালিত নিৰ্বাচন",
+          "detail": "2025-11-30"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2021-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "18",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "পৰিচালিত নিৰ্বাচন",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Jogorku Kenesh (Supreme Council) (Unicameral, Single Non-Transferable Vote (SNTV)) নিৰ্বাচন পৰিচালনা কৰে।"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Unicameral",
+          "body": "9 (7 Regions & 2 Cities: Bishkek, Osh)"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "কিৰগিজস্তান — স্বতন্ত্ৰ আয়োগ",
+          "body": "Bishkek (2021-11-01)"
+        }
+      ]
+    },
+    "KH": {
+      "name": "কম্বোডিয়া",
+      "capital": "Phnom Penh",
+      "emb_name": "কম্বোডিয়া — স্বতন্ত্ৰ আয়োগ",
+      "emb_native": "គណៈកម្មាធិការជាតិរៀបចំការបោះឆ្នោត",
+      "chamber_name": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly)",
+      "legal_citation": "সংবিধান (কম্বোডিয়া) (অনুচ্ছেদ 150 নতুন)",
+      "legal_summary": "কম্বোডিয়া — স্বতন্ত্ৰ আয়োগ, Phnom Penhত মুখ্য কাৰ্যালয় থকা এটা স্বতন্ত্ৰ আয়োগ। আইনী আধাৰ: সংবিধান (কম্বোডিয়া) (অনুচ্ছেদ 150 নতুন)।",
+      "elections_conducted": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "সংবিধান (কম্বোডিয়া) (অনুচ্ছেদ 150 নতুন) · Phnom Penh",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ কম্বোডিয়াৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "125 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1997",
+          "title": "০১ · সাংবিধানিক আধাৰ",
+          "detail": "কম্বোডিয়া — স্বতন্ত্ৰ আয়োগ (Phnom Penh)"
+        },
+        {
+          "year": "Charter",
+          "title": "মুখ্য আইনী নথি",
+          "detail": "সংবিধান (কম্বোডিয়া) (অনুচ্ছেদ 150 নতুন)"
+        },
+        {
+          "year": "2023",
+          "title": "পৰিচালিত নিৰ্বাচন",
+          "detail": "2023-07-23"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2019-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "18",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "পৰিচালিত নিৰ্বাচন",
+          "title": "List Proportional Representation",
+          "body": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation) নিৰ্বাচন পৰিচালনা কৰে।"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Bicameral",
+          "body": "25 (24 Provinces & Phnom Penh Municipality)"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "কম্বোডিয়া — স্বতন্ত্ৰ আয়োগ",
+          "body": "Phnom Penh (2019-12-01)"
+        }
+      ]
+    },
+    "KP": {
+      "name": "উত্তৰ কোৰিয়া",
+      "capital": "পিয়ং ইয়াং",
+      "emb_name": "উত্তৰ কোৰিয়া — চৰকাৰী / মন্ত্ৰালয়",
+      "emb_native": "조선민주주의인민공화국 중앙선거지도위원회",
+      "chamber_name": "Choe Go In Min Hoe Ui (Supreme People's Assembly)",
+      "legal_citation": "সমাজবাদী সংবিধান (উত্তৰ কোৰিয়া)",
+      "legal_summary": "উত্তৰ কোৰিয়া — চৰকাৰী / মন্ত্ৰালয়, পিয়ং ইয়াংত মুখ্য কাৰ্যালয় থকা এটা চৰকাৰী / মন্ত্ৰালয়। আইনী আধাৰ: সমাজবাদী সংবিধান (উত্তৰ কোৰিয়া)।",
+      "elections_conducted": "Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided)) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 17 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "সমাজবাদী সংবিধান (উত্তৰ কোৰিয়া) · পিয়ং ইয়াং",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ উত্তৰ কোৰিয়াৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "687 · East Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "মুখ্য আইনী নথি",
+          "detail": "সমাজবাদী সংবিধান (উত্তৰ কোৰিয়া)"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "17",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 17 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "পৰিচালিত নিৰ্বাচন",
+          "title": "Single-Candidate Constituency (State-Guided)",
+          "body": "Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided)) নিৰ্বাচন পৰিচালনা কৰে।"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Unicameral",
+          "body": "9 Provinces & 4 Special Cities"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "উত্তৰ কোৰিয়া — চৰকাৰী / মন্ত্ৰালয়",
+          "body": "পিয়ং ইয়াং (2005-01-01)"
+        }
+      ]
+    },
+    "KR": {
+      "name": "দক্ষিণ কোৰিয়া",
+      "capital": "ছিউল",
+      "emb_name": "দক্ষিণ কোৰিয়া — স্বতন্ত্ৰ আয়োগ",
+      "emb_native": "중앙선거관리위원회",
+      "chamber_name": "Kuk Hoe (National Assembly)",
+      "legal_citation": "সংবিধান প্ৰজাতন্ত্ৰ Korea, অনুচ্ছেদসমূহ 114–116",
+      "legal_summary": "দক্ষিণ কোৰিয়া — স্বতন্ত্ৰ আয়োগ, ছিউলত মুখ্য কাৰ্যালয় থকা এটা স্বতন্ত্ৰ আয়োগ। আইনী আধাৰ: সংবিধান প্ৰজাতন্ত্ৰ Korea, অনুচ্ছেদসমূহ 114–116।",
+      "elections_conducted": "Kuk Hoe (National Assembly) (Unicameral, Semi-Mixed-Member Proportional) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "সংবিধান প্ৰজাতন্ত্ৰ Korea, অনুচ্ছেদসমূহ 114–116 · ছিউল",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ দক্ষিণ কোৰিয়াৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "300 · East Asia",
+      "timeline": [
+        {
+          "year": "1963",
+          "title": "০১ · সাংবিধানিক আধাৰ",
+          "detail": "দক্ষিণ কোৰিয়া — স্বতন্ত্ৰ আয়োগ (ছিউল)"
+        },
+        {
+          "year": "Charter",
+          "title": "মুখ্য আইনী নথি",
+          "detail": "সংবিধান প্ৰজাতন্ত্ৰ Korea, অনুচ্ছেদসমূহ 114–116"
+        },
+        {
+          "year": "2024",
+          "title": "পৰিচালিত নিৰ্বাচন",
+          "detail": "2024-04-10"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "18",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "পৰিচালিত নিৰ্বাচন",
+          "title": "Semi-Mixed-Member Proportional",
+          "body": "Kuk Hoe (National Assembly) (Unicameral, Semi-Mixed-Member Proportional) নিৰ্বাচন পৰিচালনা কৰে।"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Unicameral",
+          "body": "17 (9 Provinces, 6 Metropolitan Cities, 1 Special City & 1 Self-Governing City)"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "দক্ষিণ কোৰিয়া — স্বতন্ত্ৰ আয়োগ",
+          "body": "ছিউল (2005-01-01)"
+        }
+      ]
+    },
+    "KW": {
+      "name": "কুৱেইট",
+      "capital": "Kuwait City",
+      "emb_name": "কুৱেইট — চৰকাৰী / মন্ত্ৰালয়",
+      "emb_native": "إدارة شؤون الانتخابات",
+      "chamber_name": "Majles Al-Ommah (National Assembly)",
+      "legal_citation": "1962 সংবিধান (কুৱেইট) (স্থগিত (2024))",
+      "legal_summary": "কুৱেইট — চৰকাৰী / মন্ত্ৰালয়, Kuwait Cityত মুখ্য কাৰ্যালয় থকা এটা চৰকাৰী / মন্ত্ৰালয়। আইনী আধাৰ: 1962 সংবিধান (কুৱেইট) (স্থগিত (2024))।",
+      "elections_conducted": "Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV)) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 21 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "1962 সংবিধান (কুৱেইট) (স্থগিত (2024)) · Kuwait City",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ কুৱেইটৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "65 · West Asia",
+      "timeline": [
+        {
+          "year": "1962",
+          "title": "০১ · সাংবিধানিক আধাৰ",
+          "detail": "কুৱেইট — চৰকাৰী / মন্ত্ৰালয় (Kuwait City)"
+        },
+        {
+          "year": "Charter",
+          "title": "মুখ্য আইনী নথি",
+          "detail": "1962 সংবিধান (কুৱেইট) (স্থগিত (2024))"
+        },
+        {
+          "year": "2024",
+          "title": "পৰিচালিত নিৰ্বাচন",
+          "detail": "2024-04-04"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "21",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 21 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "পৰিচালিত নিৰ্বাচন",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV)) নিৰ্বাচন পৰিচালনা কৰে।"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Unicameral",
+          "body": "6 Governorates"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "কুৱেইট — চৰকাৰী / মন্ত্ৰালয়",
+          "body": "Kuwait City (2024-02-01)"
+        }
+      ]
+    },
+    "KZ": {
+      "name": "কাজাখাস্তান",
+      "capital": "Astana",
+      "emb_name": "কাজাখাস্তান — স্বতন্ত্ৰ আয়োগ",
+      "emb_native": "Қазақстан Республикасы Орталық сайлау комиссиясы",
+      "chamber_name": "Kurultai",
+      "legal_citation": "2026 সংশোধিত সংবিধান (কাজাখাস্তান)",
+      "legal_summary": "কাজাখাস্তান — স্বতন্ত্ৰ আয়োগ, Astanaত মুখ্য কাৰ্যালয় থকা এটা স্বতন্ত্ৰ আয়োগ। আইনী আধাৰ: 2026 সংশোধিত সংবিধান (কাজাখাস্তান)।",
+      "elections_conducted": "Kurultai (Unicameral, List Proportional Representation) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "2026 সংশোধিত সংবিধান (কাজাখাস্তান) · Astana",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ কাজাখাস্তানৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "145 · Central Asia",
+      "timeline": [
+        {
+          "year": "1993",
+          "title": "পৰিচালিত নিৰ্বাচন",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "1995",
+          "title": "০১ · সাংবিধানিক আধাৰ",
+          "detail": "কাজাখাস্তান — স্বতন্ত্ৰ আয়োগ (Astana)"
+        },
+        {
+          "year": "2023",
+          "title": "পৰিচালিত নিৰ্বাচন",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2026-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "18",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "পৰিচালিত নিৰ্বাচন",
+          "title": "List Proportional Representation",
+          "body": "Kurultai (Unicameral, List Proportional Representation) নিৰ্বাচন পৰিচালনা কৰে।"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Unicameral",
+          "body": "20 (17 Regions & 3 Cities: Astana, Almaty, Shymkent)"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "কাজাখাস্তান — স্বতন্ত্ৰ আয়োগ",
+          "body": "Astana (2026-07-01)"
+        }
+      ]
+    },
+    "LA": {
+      "name": "লাউচ",
+      "capital": "ভিয়েনটিয়েন",
+      "emb_name": "লাউচ — চৰকাৰী / মন্ত্ৰালয়",
+      "emb_native": "ຄະນະກຳມະການເລືອກຕັ້ງລະດັບຊາດ",
+      "chamber_name": "Sapha Heng Xat (National Assembly)",
+      "legal_citation": "সংবিধান (লাউচ)",
+      "legal_summary": "লাউচ — চৰকাৰী / মন্ত্ৰালয়, ভিয়েনটিয়েনত মুখ্য কাৰ্যালয় থকা এটা চৰকাৰী / মন্ত্ৰালয়। আইনী আধাৰ: সংবিধান (লাউচ)।",
+      "elections_conducted": "Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "সংবিধান (লাউচ) · ভিয়েনটিয়েন",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ লাউচৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "175 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "মুখ্য আইনী নথি",
+          "detail": "সংবিধান (লাউচ)"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "18",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "পৰিচালিত নিৰ্বাচন",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) নিৰ্বাচন পৰিচালনা কৰে।"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Unicameral",
+          "body": "18 (17 Provinces & Vientiane Prefecture)"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "লাউচ — চৰকাৰী / মন্ত্ৰালয়",
+          "body": "ভিয়েনটিয়েন (2026-02-22)"
+        }
+      ]
+    },
+    "LB": {
+      "name": "লেবানন",
+      "capital": "বেইৰুত",
+      "emb_name": "লেবানন — মিশ্ৰ তদাৰকী",
+      "emb_native": "هيئة الإشراف على الانتخابات",
+      "chamber_name": "Majlis Al-Nuwwab (National Assembly)",
+      "legal_citation": "সংবিধান (লেবানন)",
+      "legal_summary": "লেবানন — মিশ্ৰ তদাৰকী, বেইৰুতত মুখ্য কাৰ্যালয় থকা এটা মিশ্ৰ তদাৰকী। আইনী আধাৰ: সংবিধান (লেবানন)।",
+      "elections_conducted": "Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 21 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "সংবিধান (লেবানন) · বেইৰুত",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ লেবাননৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "128 · West Asia",
+      "timeline": [
+        {
+          "year": "2017",
+          "title": "০১ · সাংবিধানিক আধাৰ",
+          "detail": "লেবানন — মিশ্ৰ তদাৰকী (বেইৰুত)"
+        },
+        {
+          "year": "Charter",
+          "title": "মুখ্য আইনী নথি",
+          "detail": "সংবিধান (লেবানন)"
+        },
+        {
+          "year": "2022",
+          "title": "পৰিচালিত নিৰ্বাচন",
+          "detail": "2022-05-15"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "21",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 21 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "পৰিচালিত নিৰ্বাচন",
+          "title": "List Proportional Representation",
+          "body": "Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation) নিৰ্বাচন পৰিচালনা কৰে।"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Unicameral",
+          "body": "9 Governorates"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "লেবানন — মিশ্ৰ তদাৰকী",
+          "body": "বেইৰুত (2020-01-01)"
+        }
+      ]
+    },
+    "LK": {
+      "name": "শ্ৰীলঙ্কা",
+      "capital": "Sri Jayawardenepura Kotte",
+      "emb_name": "শ্ৰীলঙ্কা — স্বতন্ত্ৰ আয়োগ",
+      "emb_native": "මැතිවරණ කොමිෂන් සභාව",
+      "chamber_name": "শ্ৰীলংকাৰ সংসদ",
+      "legal_citation": "সংবিধান (শ্ৰীলঙ্কা), অধ্যায় XIV A (19th & 21st সংশোধনীসমূহ)",
+      "legal_summary": "শ্ৰীলঙ্কা — স্বতন্ত্ৰ আয়োগ, Sri Jayawardenepura Kotteত মুখ্য কাৰ্যালয় থকা এটা স্বতন্ত্ৰ আয়োগ। আইনী আধাৰ: সংবিধান (শ্ৰীলঙ্কা), অধ্যায় XIV A (19th & 21st সংশোধনীসমূহ)।",
+      "elections_conducted": "শ্ৰীলংকাৰ সংসদ (Unicameral, List Proportional Representation) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "সংবিধান (শ্ৰীলঙ্কা), অধ্যায় XIV A (19th & 21st সংশোধনীসমূহ) · Sri Jayawardenepura Kotte",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ শ্ৰীলঙ্কাৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "225 · South Asia",
+      "timeline": [
+        {
+          "year": "2015",
+          "title": "০১ · সাংবিধানিক আধাৰ",
+          "detail": "শ্ৰীলঙ্কা — স্বতন্ত্ৰ আয়োগ (Sri Jayawardenepura Kotte)"
+        },
+        {
+          "year": "Charter",
+          "title": "মুখ্য আইনী নথি",
+          "detail": "সংবিধান (শ্ৰীলঙ্কা), অধ্যায় XIV A (19th & 21st সংশোধনীসমূহ)"
+        },
+        {
+          "year": "2024",
+          "title": "পৰিচালিত নিৰ্বাচন",
+          "detail": "2024-11-14"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "18",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "পৰিচালিত নিৰ্বাচন",
+          "title": "List Proportional Representation",
+          "body": "শ্ৰীলংকাৰ সংসদ (Unicameral, List Proportional Representation) নিৰ্বাচন পৰিচালনা কৰে।"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Unicameral",
+          "body": "9 Provinces (25 Districts)"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "শ্ৰীলঙ্কা — স্বতন্ত্ৰ আয়োগ",
+          "body": "Sri Jayawardenepura Kotte (2005-01-01)"
+        }
+      ]
+    },
+    "MM": {
+      "name": "ম্যানমাৰ",
+      "capital": "Naypyidaw",
+      "emb_name": "ম্যানমাৰ — চৰকাৰী / মন্ত্ৰালয়",
+      "emb_native": "ပြည်ထောင်စု ရွေးကောက်ပွဲ ကော်မရှင်",
+      "chamber_name": "Pyithu Hluttaw (House of Representatives)",
+      "legal_citation": "2008 সংবিধান (অনুচ্ছেদসমূহ 398–403)",
+      "legal_summary": "ম্যানমাৰ — চৰকাৰী / মন্ত্ৰালয়, Naypyidawত মুখ্য কাৰ্যালয় থকা এটা চৰকাৰী / মন্ত্ৰালয়। আইনী আধাৰ: 2008 সংবিধান (অনুচ্ছেদসমূহ 398–403)।",
+      "elections_conducted": "Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "2008 সংবিধান (অনুচ্ছেদসমূহ 398–403) · Naypyidaw",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ ম্যানমাৰৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "440 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2010",
+          "title": "০১ · সাংবিধানিক আধাৰ",
+          "detail": "ম্যানমাৰ — চৰকাৰী / মন্ত্ৰালয় (Naypyidaw)"
+        },
+        {
+          "year": "Charter",
+          "title": "মুখ্য আইনী নথি",
+          "detail": "2008 সংবিধান (অনুচ্ছেদসমূহ 398–403)"
+        },
+        {
+          "year": "2020",
+          "title": "পৰিচালিত নিৰ্বাচন",
+          "detail": "2020-11-08"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2022-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "18",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "পৰিচালিত নিৰ্বাচন",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) নিৰ্বাচন পৰিচালনা কৰে।"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Bicameral",
+          "body": "15 (7 Regions, 7 States & Naypyidaw Union Territory)"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "ম্যানমাৰ — চৰকাৰী / মন্ত্ৰালয়",
+          "body": "Naypyidaw (2022-03-01)"
+        }
+      ]
+    },
+    "MN": {
+      "name": "মঙ্গোলিয়া",
+      "capital": "Ulaanbaatar",
+      "emb_name": "মঙ্গোলিয়া — স্বতন্ত্ৰ আয়োগ",
+      "emb_native": "Монгол Улсын Сонгуулийн Ерөнхий Хороо",
+      "chamber_name": "Ulsiin Ih Hural (State Great Hural)",
+      "legal_citation": "সংবিধান (মঙ্গোলিয়া) (1992)",
+      "legal_summary": "মঙ্গোলিয়া — স্বতন্ত্ৰ আয়োগ, Ulaanbaatarত মুখ্য কাৰ্যালয় থকা এটা স্বতন্ত্ৰ আয়োগ। আইনী আধাৰ: সংবিধান (মঙ্গোলিয়া) (1992)।",
+      "elections_conducted": "Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "সংবিধান (মঙ্গোলিয়া) (1992) · Ulaanbaatar",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ মঙ্গোলিয়াৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "126 · East Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "০১ · সাংবিধানিক আধাৰ",
+          "detail": "মঙ্গোলিয়া — স্বতন্ত্ৰ আয়োগ (Ulaanbaatar)"
+        },
+        {
+          "year": "Charter",
+          "title": "মুখ্য আইনী নথি",
+          "detail": "সংবিধান (মঙ্গোলিয়া) (1992)"
+        },
+        {
+          "year": "2024",
+          "title": "পৰিচালিত নিৰ্বাচন",
+          "detail": "2024-06-28"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2024-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "18",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "পৰিচালিত নিৰ্বাচন",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot) নিৰ্বাচন পৰিচালনা কৰে।"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Unicameral",
+          "body": "22 (21 Aimags & Ulaanbaatar Capital City)"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "মঙ্গোলিয়া — স্বতন্ত্ৰ আয়োগ",
+          "body": "Ulaanbaatar (2024-06-01)"
+        }
+      ]
+    },
+    "MV": {
+      "name": "মালদ্বীপ",
+      "capital": "Malé",
+      "emb_name": "মালদ্বীপ — স্বতন্ত্ৰ আয়োগ",
+      "emb_native": "އިލެކްޝަންސް ކޮމިޝަން",
+      "chamber_name": "Majlis (People's Majlis)",
+      "legal_citation": "সংবিধান (প্ৰজাতন্ত্ৰ মালদ্বীপ) (2008), অনুচ্ছেদসমূহ 167–178",
+      "legal_summary": "মালদ্বীপ — স্বতন্ত্ৰ আয়োগ, Maléত মুখ্য কাৰ্যালয় থকা এটা স্বতন্ত্ৰ আয়োগ। আইনী আধাৰ: সংবিধান (প্ৰজাতন্ত্ৰ মালদ্বীপ) (2008), অনুচ্ছেদসমূহ 167–178।",
+      "elections_conducted": "Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "সংবিধান (প্ৰজাতন্ত্ৰ মালদ্বীপ) (2008), অনুচ্ছেদসমূহ 167–178 · Malé",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ মালদ্বীপৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "93 · South Asia",
+      "timeline": [
+        {
+          "year": "2008",
+          "title": "০১ · সাংবিধানিক আধাৰ",
+          "detail": "মালদ্বীপ — স্বতন্ত্ৰ আয়োগ (Malé)"
+        },
+        {
+          "year": "Charter",
+          "title": "মুখ্য আইনী নথি",
+          "detail": "সংবিধান (প্ৰজাতন্ত্ৰ মালদ্বীপ) (2008), অনুচ্ছেদসমূহ 167–178"
+        },
+        {
+          "year": "2024",
+          "title": "পৰিচালিত নিৰ্বাচন",
+          "detail": "2024-04-21"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "18",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "পৰিচালিত নিৰ্বাচন",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)) নিৰ্বাচন পৰিচালনা কৰে।"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Unicameral",
+          "body": "20 Atolls & 5 Cities"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "মালদ্বীপ — স্বতন্ত্ৰ আয়োগ",
+          "body": "Malé (2024-04-01)"
+        }
+      ]
+    },
+    "MY": {
+      "name": "মালয়েছিয়া",
+      "capital": "কুয়ালা লামপুৰ",
+      "emb_name": "মালয়েছিয়া — স্বতন্ত্ৰ আয়োগ",
+      "emb_native": "Suruhanjaya Pilihan Raya Malaysia",
+      "chamber_name": "Dewan Rakyat (House of Representatives)",
+      "legal_citation": "ফেডাৰেল সংবিধান (মালয়েছিয়া), অনুচ্ছেদসমূহ 113–120",
+      "legal_summary": "মালয়েছিয়া — স্বতন্ত্ৰ আয়োগ, কুয়ালা লামপুৰত মুখ্য কাৰ্যালয় থকা এটা স্বতন্ত্ৰ আয়োগ। আইনী আধাৰ: ফেডাৰেল সংবিধান (মালয়েছিয়া), অনুচ্ছেদসমূহ 113–120।",
+      "elections_conducted": "Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "ফেডাৰেল সংবিধান (মালয়েছিয়া), অনুচ্ছেদসমূহ 113–120 · কুয়ালা লামপুৰ",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ মালয়েছিয়াৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "223 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1957",
+          "title": "০১ · সাংবিধানিক আধাৰ",
+          "detail": "মালয়েছিয়া — স্বতন্ত্ৰ আয়োগ (কুয়ালা লামপুৰ)"
+        },
+        {
+          "year": "Charter",
+          "title": "মুখ্য আইনী নথি",
+          "detail": "ফেডাৰেল সংবিধান (মালয়েছিয়া), অনুচ্ছেদসমূহ 113–120"
+        },
+        {
+          "year": "2022",
+          "title": "পৰিচালিত নিৰ্বাচন",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2022-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "18",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "পৰিচালিত নিৰ্বাচন",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) নিৰ্বাচন পৰিচালনা কৰে।"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Bicameral",
+          "body": "16 (13 States & 3 Federal Territories)"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "মালয়েছিয়া — স্বতন্ত্ৰ আয়োগ",
+          "body": "কুয়ালা লামপুৰ (2022-12-01)"
+        }
+      ]
+    },
+    "NP": {
+      "name": "নেপাল",
+      "capital": "কাঠমাণ্ডু",
+      "emb_name": "নেপাল — স্বতন্ত্ৰ আয়োগ",
+      "emb_native": "निर्वाचन आयोग, नेपाल",
+      "chamber_name": "Pratinidhi Sabha (House of Representatives)",
+      "legal_citation": "সংবিধান (নেপাল) (2015), ভাগ 24 (অনুচ্ছেদসমূহ 245–247)",
+      "legal_summary": "নেপাল — স্বতন্ত্ৰ আয়োগ, কাঠমাণ্ডুত মুখ্য কাৰ্যালয় থকা এটা স্বতন্ত্ৰ আয়োগ। আইনী আধাৰ: সংবিধান (নেপাল) (2015), ভাগ 24 (অনুচ্ছেদসমূহ 245–247)।",
+      "elections_conducted": "Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "সংবিধান (নেপাল) (2015), ভাগ 24 (অনুচ্ছেদসমূহ 245–247) · কাঠমাণ্ডু",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ নেপালৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "275 · South Asia",
+      "timeline": [
+        {
+          "year": "1951",
+          "title": "০১ · সাংবিধানিক আধাৰ",
+          "detail": "নেপাল — স্বতন্ত্ৰ আয়োগ (কাঠমাণ্ডু)"
+        },
+        {
+          "year": "Charter",
+          "title": "মুখ্য আইনী নথি",
+          "detail": "সংবিধান (নেপাল) (2015), ভাগ 24 (অনুচ্ছেদসমূহ 245–247)"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "18",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "পৰিচালিত নিৰ্বাচন",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) নিৰ্বাচন পৰিচালনা কৰে।"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Bicameral",
+          "body": "7 Provinces (77 Districts)"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "নেপাল — স্বতন্ত্ৰ আয়োগ",
+          "body": "কাঠমাণ্ডু (2026-01-25)"
+        }
+      ]
+    },
+    "OM": {
+      "name": "ওমান",
+      "capital": "Muscat",
+      "emb_name": "ওমান — চৰকাৰী / মন্ত্ৰালয়",
+      "emb_native": "اللجنة الرئيسية للانتخابات",
+      "chamber_name": "Majles A'Shura (Shura Council)",
+      "legal_citation": "মূল বিধি (ৰাষ্ট্ৰ) (2021 ৰাজকীয় আদেশ)",
+      "legal_summary": "ওমান — চৰকাৰী / মন্ত্ৰালয়, Muscatত মুখ্য কাৰ্যালয় থকা এটা চৰকাৰী / মন্ত্ৰালয়। আইনী আধাৰ: মূল বিধি (ৰাষ্ট্ৰ) (2021 ৰাজকীয় আদেশ)।",
+      "elections_conducted": "Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 21 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "মূল বিধি (ৰাষ্ট্ৰ) (2021 ৰাজকীয় আদেশ) · Muscat",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ ওমানৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "90 · West Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "০১ · সাংবিধানিক আধাৰ",
+          "detail": "ওমান — চৰকাৰী / মন্ত্ৰালয় (Muscat)"
+        },
+        {
+          "year": "Charter",
+          "title": "মুখ্য আইনী নথি",
+          "detail": "মূল বিধি (ৰাষ্ট্ৰ) (2021 ৰাজকীয় আদেশ)"
+        },
+        {
+          "year": "2023",
+          "title": "পৰিচালিত নিৰ্বাচন",
+          "detail": "2023-10-29"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2023-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "21",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 21 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "পৰিচালিত নিৰ্বাচন",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)) নিৰ্বাচন পৰিচালনা কৰে।"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Bicameral",
+          "body": "11 Governorates"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "ওমান — চৰকাৰী / মন্ত্ৰালয়",
+          "body": "Muscat (2023-11-01)"
+        }
+      ]
+    },
+    "PH": {
+      "name": "ফিলিপাইন",
+      "capital": "Manila",
+      "emb_name": "ফিলিপাইন — স্বতন্ত্ৰ আয়োগ",
+      "emb_native": "Komisyon sa Halalan",
+      "chamber_name": "Kapulungan Ng Mga Kinatawan (House of Representatives)",
+      "legal_citation": "1987 সংবিধান ফিলিপাইন, অনুচ্ছেদ IX-C",
+      "legal_summary": "ফিলিপাইন — স্বতন্ত্ৰ আয়োগ, Manilaত মুখ্য কাৰ্যালয় থকা এটা স্বতন্ত্ৰ আয়োগ। আইনী আধাৰ: 1987 সংবিধান ফিলিপাইন, অনুচ্ছেদ IX-C।",
+      "elections_conducted": "Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "1987 সংবিধান ফিলিপাইন, অনুচ্ছেদ IX-C · Manila",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ ফিলিপাইনৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "317 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1940",
+          "title": "০১ · সাংবিধানিক আধাৰ",
+          "detail": "ফিলিপাইন — স্বতন্ত্ৰ আয়োগ (Manila)"
+        },
+        {
+          "year": "Charter",
+          "title": "মুখ্য আইনী নথি",
+          "detail": "1987 সংবিধান ফিলিপাইন, অনুচ্ছেদ IX-C"
+        },
+        {
+          "year": "2025",
+          "title": "পৰিচালিত নিৰ্বাচন",
+          "detail": "2025-05-12"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2025-05-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "18",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "পৰিচালিত নিৰ্বাচন",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) নিৰ্বাচন পৰিচালনা কৰে।"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Bicameral",
+          "body": "18 Regions (82 Provinces)"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "ফিলিপাইন — স্বতন্ত্ৰ আয়োগ",
+          "body": "Manila (2025-05-12)"
+        }
+      ]
+    },
+    "PK": {
+      "name": "পাকিস্তান",
+      "capital": "ইছলামাবাদ",
+      "emb_name": "পাকিস্তান — স্বতন্ত্ৰ আয়োগ",
+      "emb_native": "الیکشن کمیشن آف پاکستان",
+      "chamber_name": "National Assembly",
+      "legal_citation": "সংবিধান (পাকিস্তান), ভাগ VIII (অনুচ্ছেদসমূহ 213–226)",
+      "legal_summary": "পাকিস্তান — স্বতন্ত্ৰ আয়োগ, ইছলামাবাদত মুখ্য কাৰ্যালয় থকা এটা স্বতন্ত্ৰ আয়োগ। আইনী আধাৰ: সংবিধান (পাকিস্তান), ভাগ VIII (অনুচ্ছেদসমূহ 213–226)।",
+      "elections_conducted": "National Assembly (Bicameral, First-Past-the-Post (FPTP)) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "সংবিধান (পাকিস্তান), ভাগ VIII (অনুচ্ছেদসমূহ 213–226) · ইছলামাবাদ",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ পাকিস্তানৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "266 · South Asia",
+      "timeline": [
+        {
+          "year": "1956",
+          "title": "০১ · সাংবিধানিক আধাৰ",
+          "detail": "পাকিস্তান — স্বতন্ত্ৰ আয়োগ (ইছলামাবাদ)"
+        },
+        {
+          "year": "Charter",
+          "title": "মুখ্য আইনী নথি",
+          "detail": "সংবিধান (পাকিস্তান), ভাগ VIII (অনুচ্ছেদসমূহ 213–226)"
+        },
+        {
+          "year": "2024",
+          "title": "পৰিচালিত নিৰ্বাচন",
+          "detail": "2024-02-08"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "18",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "পৰিচালিত নিৰ্বাচন",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "National Assembly (Bicameral, First-Past-the-Post (FPTP)) নিৰ্বাচন পৰিচালনা কৰে।"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Bicameral",
+          "body": "4 Provinces & 1 Federal Territory (ICT)"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "পাকিস্তান — স্বতন্ত্ৰ আয়োগ",
+          "body": "ইছলামাবাদ (2024-04-01)"
+        }
+      ]
+    },
+    "PS": {
+      "name": "পেলেষ্টাইন",
+      "capital": "East Jerusalem",
+      "emb_name": "পেলেষ্টাইন — স্বতন্ত্ৰ আয়োগ",
+      "emb_native": "لجنة الانتخابات المركزية الفلسطينية",
+      "chamber_name": "পেলেষ্টাইন",
+      "legal_citation": "পেলেষ্টাইনী মূল আইন",
+      "legal_summary": "পেলেষ্টাইন — স্বতন্ত্ৰ আয়োগ, East Jerusalemত মুখ্য কাৰ্যালয় থকা এটা স্বতন্ত্ৰ আয়োগ। আইনী আধাৰ: পেলেষ্টাইনী মূল আইন।",
+      "elections_conducted": "পেলেষ্টাইন (not_applicable, Not applicable) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি — বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "পেলেষ্টাইনী মূল আইন · East Jerusalem",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ পেলেষ্টাইনৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "0 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "০১ · সাংবিধানিক আধাৰ",
+          "detail": "পেলেষ্টাইন — স্বতন্ত্ৰ আয়োগ (East Jerusalem)"
+        },
+        {
+          "year": "Charter",
+          "title": "মুখ্য আইনী নথি",
+          "detail": "পেলেষ্টাইনী মূল আইন"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2026-12-27)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "—",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি — বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "পৰিচালিত নিৰ্বাচন",
+          "title": "Not applicable",
+          "body": "পেলেষ্টাইন (not_applicable, Not applicable) নিৰ্বাচন পৰিচালনা কৰে।"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "not_applicable",
+          "body": "16 Governorates (11 West Bank, 5 Gaza Strip)"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "পেলেষ্টাইন — স্বতন্ত্ৰ আয়োগ",
+          "body": "East Jerusalem (2026-12-27)"
+        }
+      ]
+    },
+    "QA": {
+      "name": "কাটাৰ",
+      "capital": "Doha",
+      "emb_name": "কাটাৰ — পৰামৰ্শমূলক / পৌৰ কাঠামো",
+      "emb_native": "اللجنة الإشرافية على انتخابات مجلس الشورى",
+      "chamber_name": "Majlis Al-Shura (Shura Council)",
+      "legal_citation": "সংবিধান (কাটাৰ) (সংশোধিত · 2024 গণভোট)",
+      "legal_summary": "কাটাৰ — পৰামৰ্শমূলক / পৌৰ কাঠামো, Dohaত মুখ্য কাৰ্যালয় থকা এটা পৰামৰ্শমূলক / পৌৰ কাঠামো। আইনী আধাৰ: সংবিধান (কাটাৰ) (সংশোধিত · 2024 গণভোট)।",
+      "elections_conducted": "Majlis Al-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "সংবিধান (কাটাৰ) (সংশোধিত · 2024 গণভোট) · Doha",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ কাটাৰৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "পৰামৰ্শমূলক / পৌৰ কাঠামো",
+      "timeline": [
+        {
+          "year": "2021",
+          "title": "০১ · সাংবিধানিক আধাৰ",
+          "detail": "কাটাৰ — পৰামৰ্শমূলক / পৌৰ কাঠামো (Doha)"
+        },
+        {
+          "year": "Charter",
+          "title": "মুখ্য আইনী নথি",
+          "detail": "সংবিধান (কাটাৰ) (সংশোধিত · 2024 গণভোট)"
+        },
+        {
+          "year": "2025",
+          "title": "পৰিচালিত নিৰ্বাচন",
+          "detail": "2025-10-09"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2025-11-13)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "পৰামৰ্শমূলক / পৌৰ কাঠামো",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "নেতৃত্ব আৰু নিযুক্তি",
+          "title": "সংবিধান (কাটাৰ) (সংশোধিত · 2024 গণভোট)",
+          "body": "Doha"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Unicameral",
+          "body": "8 Municipalities"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "কাটাৰ — পৰামৰ্শমূলক / পৌৰ কাঠামো",
+          "body": "Doha (2025-11-13)"
+        }
+      ]
+    },
+    "SA": {
+      "name": "চৌদি আৰৱ",
+      "capital": "ৰিয়াধ",
+      "emb_name": "চৌদি আৰৱ — পৰামৰ্শমূলক / পৌৰ কাঠামো",
+      "emb_native": "اللجنة العامة للانتخابات البلدية",
+      "chamber_name": "Majlis Ash-Shura (Shura Council)",
+      "legal_citation": "মূল আইন (শাসন) (1992)",
+      "legal_summary": "চৌদি আৰৱ — পৰামৰ্শমূলক / পৌৰ কাঠামো, ৰিয়াধত মুখ্য কাৰ্যালয় থকা এটা পৰামৰ্শমূলক / পৌৰ কাঠামো। আইনী আধাৰ: মূল আইন (শাসন) (1992)।",
+      "elections_conducted": "Majlis Ash-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি N/A বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "মূল আইন (শাসন) (1992) · ৰিয়াধ",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ চৌদি আৰৱৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "পৰামৰ্শমূলক / পৌৰ কাঠামো",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "পৰিচালিত নিৰ্বাচন",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2005",
+          "title": "পৰিচালিত নিৰ্বাচন",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2015",
+          "title": "পৰিচালিত নিৰ্বাচন",
+          "detail": "2024-09-02"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "পৰামৰ্শমূলক / পৌৰ কাঠামো",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি N/A বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "নেতৃত্ব আৰু নিযুক্তি",
+          "title": "মূল আইন (শাসন) (1992)",
+          "body": "ৰিয়াধ"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Unicameral",
+          "body": "13 Administrative Regions"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "চৌদি আৰৱ — পৰামৰ্শমূলক / পৌৰ কাঠামো",
+          "body": "ৰিয়াধ (2020-10-01)"
+        }
+      ]
+    },
+    "SG": {
+      "name": "ছিংগাপুৰ",
+      "capital": "ছিংগাপুৰ",
+      "emb_name": "ছিংগাপুৰ — চৰকাৰী / মন্ত্ৰালয়",
+      "emb_native": "Jabatan Pilihan Raya Singapura",
+      "chamber_name": "Parliament",
+      "legal_citation": "সংবিধান (ছিংগাপুৰ), ভাগ VI",
+      "legal_summary": "ছিংগাপুৰ — চৰকাৰী / মন্ত্ৰালয়, ছিংগাপুৰত মুখ্য কাৰ্যালয় থকা এটা চৰকাৰী / মন্ত্ৰালয়। আইনী আধাৰ: সংবিধান (ছিংগাপুৰ), ভাগ VI।",
+      "elections_conducted": "Parliament (Unicameral, Multi-Member GRC & SMC (FPTP)) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 21 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "সংবিধান (ছিংগাপুৰ), ভাগ VI · ছিংগাপুৰ",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ ছিংগাপুৰৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "108 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "০১ · সাংবিধানিক আধাৰ",
+          "detail": "ছিংগাপুৰ — চৰকাৰী / মন্ত্ৰালয় (ছিংগাপুৰ)"
+        },
+        {
+          "year": "Charter",
+          "title": "মুখ্য আইনী নথি",
+          "detail": "সংবিধান (ছিংগাপুৰ), ভাগ VI"
+        },
+        {
+          "year": "2025",
+          "title": "পৰিচালিত নিৰ্বাচন",
+          "detail": "2025-05-03"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2025-05-03)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "21",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 21 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "পৰিচালিত নিৰ্বাচন",
+          "title": "Multi-Member GRC & SMC (FPTP)",
+          "body": "Parliament (Unicameral, Multi-Member GRC & SMC (FPTP)) নিৰ্বাচন পৰিচালনা কৰে।"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Unicameral",
+          "body": "City-State (5 CDC Districts; dynamic SMCs & GRCs)"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "ছিংগাপুৰ — চৰকাৰী / মন্ত্ৰালয়",
+          "body": "ছিংগাপুৰ (2025-05-03)"
+        }
+      ]
+    },
+    "SY": {
+      "name": "ছিৰিয়া",
+      "capital": "ডামাস্কাছ",
+      "emb_name": "ছিৰিয়া — পৰামৰ্শমূলক / পৌৰ কাঠামো",
+      "emb_native": "اللجنة القضائية العليا للانتخابات",
+      "chamber_name": "Majlis ash-Sha'ab (People's Assembly)",
+      "legal_citation": "2025 অন্তৰ্ৱৰ্তী সাংবিধানিক ঘোষণা (2024)",
+      "legal_summary": "ছিৰিয়া — পৰামৰ্শমূলক / পৌৰ কাঠামো, ডামাস্কাছত মুখ্য কাৰ্যালয় থকা এটা পৰামৰ্শমূলক / পৌৰ কাঠামো। আইনী আধাৰ: 2025 অন্তৰ্ৱৰ্তী সাংবিধানিক ঘোষণা (2024)।",
+      "elections_conducted": "Majlis ash-Sha'ab (People's Assembly) (Unicameral, Transitional (2025 Constitutional Declaration)) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "2025 অন্তৰ্ৱৰ্তী সাংবিধানিক ঘোষণা (2024) · ডামাস্কাছ",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ ছিৰিয়াৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "পৰামৰ্শমূলক / পৌৰ কাঠামো",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "পৰিচালিত নিৰ্বাচন",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2024",
+          "title": "পৰিচালিত নিৰ্বাচন",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2025",
+          "title": "পৰিচালিত নিৰ্বাচন",
+          "detail": "2025-10-05"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "পৰামৰ্শমূলক / পৌৰ কাঠামো",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "নেতৃত্ব আৰু নিযুক্তি",
+          "title": "2025 অন্তৰ্ৱৰ্তী সাংবিধানিক ঘোষণা (2024)",
+          "body": "ডামাস্কাছ"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Unicameral",
+          "body": "14 Governorates"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "ছিৰিয়া — পৰামৰ্শমূলক / পৌৰ কাঠামো",
+          "body": "ডামাস্কাছ (2025-12-18)"
+        }
+      ]
+    },
+    "TH": {
+      "name": "থাইলেণ্ড",
+      "capital": "বেংকক",
+      "emb_name": "থাইলেণ্ড — স্বতন্ত্ৰ আয়োগ",
+      "emb_native": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "chamber_name": "Saphaphuthan Ratsadon (House of Representatives)",
+      "legal_citation": "2017 সংবিধান (থাইলেণ্ড), অধ্যায় XII (ধাৰাসমূহ 222–227)",
+      "legal_summary": "থাইলেণ্ড — স্বতন্ত্ৰ আয়োগ, বেংককত মুখ্য কাৰ্যালয় থকা এটা স্বতন্ত্ৰ আয়োগ। আইনী আধাৰ: 2017 সংবিধান (থাইলেণ্ড), অধ্যায় XII (ধাৰাসমূহ 222–227)।",
+      "elections_conducted": "Saphaphuthan Ratsadon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "2017 সংবিধান (থাইলেণ্ড), অধ্যায় XII (ধাৰাসমূহ 222–227) · বেংকক",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ থাইলেণ্ডৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "০১ · সাংবিধানিক আধাৰ",
+          "detail": "থাইলেণ্ড — স্বতন্ত্ৰ আয়োগ (বেংকক)"
+        },
+        {
+          "year": "Charter",
+          "title": "মুখ্য আইনী নথি",
+          "detail": "2017 সংবিধান (থাইলেণ্ড), অধ্যায় XII (ধাৰাসমূহ 222–227)"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "18",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "পৰিচালিত নিৰ্বাচন",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Saphaphuthan Ratsadon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) নিৰ্বাচন পৰিচালনা কৰে।"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Bicameral",
+          "body": "77 (76 Provinces & Bangkok Special Administrative Area)"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "থাইলেণ্ড — স্বতন্ত্ৰ আয়োগ",
+          "body": "বেংকক (2024-07-26)"
+        }
+      ]
+    },
+    "TJ": {
+      "name": "তাজিকিস্তান",
+      "capital": "Dushanbe",
+      "emb_name": "তাজিকিস্তান — চৰকাৰী / মন্ত্ৰালয়",
+      "emb_native": "Комиссияи марказии интихобот ва раъйпурсӣ",
+      "chamber_name": "Majlisi namoyandogon (House of Representatives)",
+      "legal_citation": "সংবিধান (তাজিকিস্তান)",
+      "legal_summary": "তাজিকিস্তান — চৰকাৰী / মন্ত্ৰালয়, Dushanbeত মুখ্য কাৰ্যালয় থকা এটা চৰকাৰী / মন্ত্ৰালয়। আইনী আধাৰ: সংবিধান (তাজিকিস্তান)।",
+      "elections_conducted": "Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "সংবিধান (তাজিকিস্তান) · Dushanbe",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ তাজিকিস্তানৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "63 · Central Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "০১ · সাংবিধানিক আধাৰ",
+          "detail": "তাজিকিস্তান — চৰকাৰী / মন্ত্ৰালয় (Dushanbe)"
+        },
+        {
+          "year": "Charter",
+          "title": "মুখ্য আইনী নথি",
+          "detail": "সংবিধান (তাজিকিস্তান)"
+        },
+        {
+          "year": "2025",
+          "title": "পৰিচালিত নিৰ্বাচন",
+          "detail": "2025-03-02"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2021-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "18",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "পৰিচালিত নিৰ্বাচন",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) নিৰ্বাচন পৰিচালনা কৰে।"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Bicameral",
+          "body": "5 (2 Regions, GBAO Autonomous Region, Districts of Republican Subordination & Dushanbe)"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "তাজিকিস্তান — চৰকাৰী / মন্ত্ৰালয়",
+          "body": "Dushanbe (2021-12-01)"
+        }
+      ]
+    },
+    "TL": {
+      "name": "পূৱ টিমুৰ",
+      "capital": "Dili",
+      "emb_name": "পূৱ টিমুৰ — স্বতন্ত্ৰ আয়োগ",
+      "emb_native": "Comissão Nacional de Eleições",
+      "chamber_name": "National Parliament",
+      "legal_citation": "সংবিধান (পূৱ টিমুৰ), ধাৰা 65",
+      "legal_summary": "পূৱ টিমুৰ — স্বতন্ত্ৰ আয়োগ, Diliত মুখ্য কাৰ্যালয় থকা এটা স্বতন্ত্ৰ আয়োগ। আইনী আধাৰ: সংবিধান (পূৱ টিমুৰ), ধাৰা 65।",
+      "elections_conducted": "National Parliament (Unicameral, List Proportional Representation) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 17 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "সংবিধান (পূৱ টিমুৰ), ধাৰা 65 · Dili",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ পূৱ টিমুৰৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "65 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "০১ · সাংবিধানিক আধাৰ",
+          "detail": "পূৱ টিমুৰ — স্বতন্ত্ৰ আয়োগ (Dili)"
+        },
+        {
+          "year": "Charter",
+          "title": "মুখ্য আইনী নথি",
+          "detail": "সংবিধান (পূৱ টিমুৰ), ধাৰা 65"
+        },
+        {
+          "year": "2023",
+          "title": "পৰিচালিত নিৰ্বাচন",
+          "detail": "2023-05-21"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2007-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "17",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 17 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "পৰিচালিত নিৰ্বাচন",
+          "title": "List Proportional Representation",
+          "body": "National Parliament (Unicameral, List Proportional Representation) নিৰ্বাচন পৰিচালনা কৰে।"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Unicameral",
+          "body": "14 (13 Municipalities & Oecusse Special Region)"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "পূৱ টিমুৰ — স্বতন্ত্ৰ আয়োগ",
+          "body": "Dili (2007-06-01)"
+        }
+      ]
+    },
+    "TM": {
+      "name": "তুৰ্কমেনিস্তান",
+      "capital": "Ashgabat",
+      "emb_name": "তুৰ্কমেনিস্তান — চৰকাৰী / মন্ত্ৰালয়",
+      "emb_native": "Türkmenistanda saýlawlary we sala salşyklary geçirmek boýunça merkezi topar",
+      "chamber_name": "Mejlis (Assembly)",
+      "legal_citation": "সংবিধান (তুৰ্কমেনিস্তান)",
+      "legal_summary": "তুৰ্কমেনিস্তান — চৰকাৰী / মন্ত্ৰালয়, Ashgabatত মুখ্য কাৰ্যালয় থকা এটা চৰকাৰী / মন্ত্ৰালয়। আইনী আধাৰ: সংবিধান (তুৰ্কমেনিস্তান)।",
+      "elections_conducted": "Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP)) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "সংবিধান (তুৰ্কমেনিস্তান) · Ashgabat",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ তুৰ্কমেনিস্তানৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "125 · Central Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "০১ · সাংবিধানিক আধাৰ",
+          "detail": "তুৰ্কমেনিস্তান — চৰকাৰী / মন্ত্ৰালয় (Ashgabat)"
+        },
+        {
+          "year": "Charter",
+          "title": "মুখ্য আইনী নথি",
+          "detail": "সংবিধান (তুৰ্কমেনিস্তান)"
+        },
+        {
+          "year": "2023",
+          "title": "পৰিচালিত নিৰ্বাচন",
+          "detail": "2023-03-26"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "18",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "পৰিচালিত নিৰ্বাচন",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP)) নিৰ্বাচন পৰিচালনা কৰে।"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Unicameral",
+          "body": "6 (5 Welayats & Ashgabat Capital City)"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "তুৰ্কমেনিস্তান — চৰকাৰী / মন্ত্ৰালয়",
+          "body": "Ashgabat (2005-01-01)"
+        }
+      ]
+    },
+    "TR": {
+      "name": "তুৰস্ক",
+      "capital": "Ankara",
+      "emb_name": "তুৰস্ক — স্বতন্ত্ৰ আয়োগ",
+      "emb_native": "Yüksek Seçim Kurulu",
+      "chamber_name": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye)",
+      "legal_citation": "সংবিধান (প্ৰজাতন্ত্ৰ তুৰস্ক) (1982), অনুচ্ছেদ 79",
+      "legal_summary": "তুৰস্ক — স্বতন্ত্ৰ আয়োগ, Ankaraত মুখ্য কাৰ্যালয় থকা এটা স্বতন্ত্ৰ আয়োগ। আইনী আধাৰ: সংবিধান (প্ৰজাতন্ত্ৰ তুৰস্ক) (1982), অনুচ্ছেদ 79।",
+      "elections_conducted": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral, List Proportional Representation) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "সংবিধান (প্ৰজাতন্ত্ৰ তুৰস্ক) (1982), অনুচ্ছেদ 79 · Ankara",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ তুৰস্কৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "600 · West Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "০১ · সাংবিধানিক আধাৰ",
+          "detail": "তুৰস্ক — স্বতন্ত্ৰ আয়োগ (Ankara)"
+        },
+        {
+          "year": "Charter",
+          "title": "মুখ্য আইনী নথি",
+          "detail": "সংবিধান (প্ৰজাতন্ত্ৰ তুৰস্ক) (1982), অনুচ্ছেদ 79"
+        },
+        {
+          "year": "2023",
+          "title": "পৰিচালিত নিৰ্বাচন",
+          "detail": "2023-05-14"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2018-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "18",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "পৰিচালিত নিৰ্বাচন",
+          "title": "List Proportional Representation",
+          "body": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral, List Proportional Representation) নিৰ্বাচন পৰিচালনা কৰে।"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Unicameral",
+          "body": "81 Provinces"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "তুৰস্ক — স্বতন্ত্ৰ আয়োগ",
+          "body": "Ankara (2018-06-01)"
+        }
+      ]
+    },
+    "UZ": {
+      "name": "উজবেকিস্তান",
+      "capital": "Tashkent",
+      "emb_name": "উজবেকিস্তান — স্বতন্ত্ৰ আয়োগ",
+      "emb_native": "Oʻzbekiston Respublikasi Markaziy saylov komissiyasi",
+      "chamber_name": "Qonunchilik palatasi (Legislative Chamber)",
+      "legal_citation": "সংবিধান (উজবেকিস্তান) (2023 সংশোধিত)",
+      "legal_summary": "উজবেকিস্তান — স্বতন্ত্ৰ আয়োগ, Tashkentত মুখ্য কাৰ্যালয় থকা এটা স্বতন্ত্ৰ আয়োগ। আইনী আধাৰ: সংবিধান (উজবেকিস্তান) (2023 সংশোধিত)।",
+      "elections_conducted": "Qonunchilik palatasi (Legislative Chamber) (Bicameral, Parallel / Mixed Dual-Ballot) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "সংবিধান (উজবেকিস্তান) (2023 সংশোধিত) · Tashkent",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ উজবেকিস্তানৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "150 · Central Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "০১ · সাংবিধানিক আধাৰ",
+          "detail": "উজবেকিস্তান — স্বতন্ত্ৰ আয়োগ (Tashkent)"
+        },
+        {
+          "year": "Charter",
+          "title": "মুখ্য আইনী নথি",
+          "detail": "সংবিধান (উজবেকিস্তান) (2023 সংশোধিত)"
+        },
+        {
+          "year": "2024",
+          "title": "পৰিচালিত নিৰ্বাচন",
+          "detail": "2024-10-27"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2024-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "18",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "পৰিচালিত নিৰ্বাচন",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Qonunchilik palatasi (Legislative Chamber) (Bicameral, Parallel / Mixed Dual-Ballot) নিৰ্বাচন পৰিচালনা কৰে।"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Bicameral",
+          "body": "14 (12 Regions, Karakalpakstan Autonomous Republic & Tashkent City)"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "উজবেকিস্তান — স্বতন্ত্ৰ আয়োগ",
+          "body": "Tashkent (2024-11-01)"
+        }
+      ]
+    },
+    "VN": {
+      "name": "ভিয়েটনাম",
+      "capital": "Hanoi",
+      "emb_name": "ভিয়েটনাম — চৰকাৰী / মন্ত্ৰালয়",
+      "emb_native": "Hội đồng Bầu cử Quốc gia",
+      "chamber_name": "Quoc-Hoi (National Assembly)",
+      "legal_citation": "2013 সংবিধান (ভিয়েটনাম), অনুচ্ছেদ 117",
+      "legal_summary": "ভিয়েটনাম — চৰকাৰী / মন্ত্ৰালয়, Hanoiত মুখ্য কাৰ্যালয় থকা এটা চৰকাৰী / মন্ত্ৰালয়। আইনী আধাৰ: 2013 সংবিধান (ভিয়েটনাম), অনুচ্ছেদ 117।",
+      "elections_conducted": "Quoc-Hoi (National Assembly) (Unicameral, Two-Round Majority) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "2013 সংবিধান (ভিয়েটনাম), অনুচ্ছেদ 117 · Hanoi",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ ভিয়েটনামৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1946",
+          "title": "পৰিচালিত নিৰ্বাচন",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2013",
+          "title": "পৰিচালিত নিৰ্বাচন",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2025",
+          "title": "পৰিচালিত নিৰ্বাচন",
+          "detail": "2026-03-15"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "18",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "পৰিচালিত নিৰ্বাচন",
+          "title": "Two-Round Majority",
+          "body": "Quoc-Hoi (National Assembly) (Unicameral, Two-Round Majority) নিৰ্বাচন পৰিচালনা কৰে।"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Unicameral",
+          "body": "34 (28 Provinces & 6 Centrally Governed Cities)"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "ভিয়েটনাম — চৰকাৰী / মন্ত্ৰালয়",
+          "body": "Hanoi (2021-03-01)"
+        }
+      ]
+    },
+    "YE": {
+      "name": "য়েমেন",
+      "capital": "Aden",
+      "emb_name": "য়েমেন — স্বতন্ত্ৰ আয়োগ",
+      "emb_native": "اللجنة العليا للانتخابات والاستفتاء",
+      "chamber_name": "Majlis Annowab (House of Representatives)",
+      "legal_citation": "সংবিধান (য়েমেন) (1991, সংশোধিত 2001)",
+      "legal_summary": "য়েমেন — স্বতন্ত্ৰ আয়োগ, Adenত মুখ্য কাৰ্যালয় থকা এটা স্বতন্ত্ৰ আয়োগ। আইনী আধাৰ: সংবিধান (য়েমেন) (1991, সংশোধিত 2001)।",
+      "elections_conducted": "Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) নিৰ্বাচন পৰিচালনা কৰে।",
+      "voter_registry_model": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।",
+      "leadership_and_tenure": "সংবিধান (য়েমেন) (1991, সংশোধিত 2001) · Aden",
+      "dispute_adjudication": "নিৰ্বাচনী বিবাদসমূহ য়েমেনৰ সাংবিধানিক আদালতত নিষ্পত্তি হয়।",
+      "chamber_sub": "301 · West Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "০১ · সাংবিধানিক আধাৰ",
+          "detail": "য়েমেন — স্বতন্ত্ৰ আয়োগ (Aden)"
+        },
+        {
+          "year": "Charter",
+          "title": "মুখ্য আইনী নথি",
+          "detail": "সংবিধান (য়েমেন) (1991, সংশোধিত 2001)"
+        },
+        {
+          "year": "2003",
+          "title": "পৰিচালিত নিৰ্বাচন",
+          "detail": "2003-04-27"
+        },
+        {
+          "year": "2026",
+          "title": "০৩ · ঐতিহাসিক মাইলখুঁটি",
+          "detail": "IPU Parline / Wikidata (2019-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ভোটাৰ পঞ্জীয়ন পদ্ধতি",
+          "title": "18",
+          "body": "ৰাষ্ট্ৰীয় নিৰ্বাচন আইন অনুসৰি 18 বয়সৰ নাগৰিকৰ চৰকাৰী ভোটাৰ তালিকা।"
+        },
+        {
+          "kicker": "পৰিচালিত নিৰ্বাচন",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) নিৰ্বাচন পৰিচালনা কৰে।"
+        },
+        {
+          "kicker": "প্ৰশাসনিক বিভাজন",
+          "title": "Bicameral",
+          "body": "22 (21 Governorates & Amanat Al Asimah / Sana'a Municipality)"
+        },
+        {
+          "kicker": "চৰকাৰী ৰাষ্ট্ৰীয় কৰ্তৃপক্ষ",
+          "title": "য়েমেন — স্বতন্ত্ৰ আয়োগ",
+          "body": "Aden (2019-03-01)"
+        }
+      ]
+    }
+  }
+}

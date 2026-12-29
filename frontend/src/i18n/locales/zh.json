@@ -1,0 +1,2860 @@
+{
+  "locale": "zh",
+  "ui": {
+    "nav_atlas": "图集",
+    "nav_knowledge": "学习与测验",
+    "nav_search": "搜索",
+    "nav_countries": "国家",
+    "hero_kicker": "ELECTIQ // SOVEREIGN 48",
+    "hero_sub": "48 个亚洲国家，一座空间公民图集。",
+    "hero_enter": "进入展馆",
+    "hero_vector": "2D 矢量地图",
+    "globe_label": "3D 旋转地球仪",
+    "globe_pause": "暂停",
+    "globe_rotate": "旋转",
+    "legend_all": "全部",
+    "scroll_explore": "向下浏览",
+    "replay_intro": "重播开场",
+    "view_civic": "查看议会建筑 →",
+    "native_toggle_label": "官方原文字体",
+    "locale_toggle_label": "界面语言",
+    "act02_eyebrow": "第二幕 · 法定档案与宪法仲裁机构",
+    "act03_eyebrow": "第三幕 · 行政疆域与议会规模",
+    "act04_eyebrow": "第四幕 · 公民选举流程",
+    "act04_title": "从选民名册到认证席位",
+    "act04_title_consult": "从选民名册到认证席位",
+    "tab_charter": "01 · 宪法依据",
+    "tab_powers": "02 · 机构职权与选民名册",
+    "tab_timeline": "03 · 历史沿革",
+    "field_legal_citation": "主要法律依据",
+    "field_elections_conducted": "主办选举范围",
+    "field_voter_registry": "选民登记模式",
+    "field_leadership": "领导层与任命",
+    "field_dispute": "争议裁决机制",
+    "field_admin_territory": "行政区划",
+    "field_simple_majority": "简单多数 (50%+1)",
+    "field_two_thirds": "三分之二门槛",
+    "field_full_chamber": "议院总席位",
+    "source_reference": "来源参考",
+    "official_portal_btn": "访问官方网站",
+    "world_heritage": "文化遗产",
+    "official_authority": "官方国家机构",
+    "archival_plates_title": "档案与文化遗产图集",
+    "archival_plates_sub": "档案与文化遗产图集",
+    "close_lightbox": "关闭",
+    "role_civic_seat": "官方国家机构",
+    "role_judicial_or_chamber": "下议院",
+    "role_cultural_monument": "文化遗产",
+    "lower_chamber": "下议院",
+    "upper_chamber": "上议院",
+    "est": "创立于",
+    "age_label": "Age",
+    "open_btn": "Open",
+    "enter_btn": "Enter",
+    "non_electoral_badge": "协商 / 市政框架",
+    "non_electoral_note": "协商 / 市政框架",
+    "models": {
+      "Independent Commission": "独立委员会",
+      "Governmental / Ministry": "政府 / 部委制",
+      "Mixed Supervisory": "混合监督制",
+      "Consultative / Municipal Framework": "协商 / 市政框架"
+    },
+    "models_short": {
+      "Independent Commission": "独立委员会",
+      "Governmental / Ministry": "政府",
+      "Mixed Supervisory": "混合监督制",
+      "Consultative / Municipal Framework": "协商"
+    },
+    "across_5_subregions": "跨越全部 5 个次区域",
+    "continue_atlas": "继续浏览图集",
+    "all_48_states": "全部 48 个主权国家",
+    "footer_tagline": "活态图集",
+    "footer_about": "覆盖亚洲全部 48 个主权国家的数字博物馆与宪法图集。",
+    "footer_verify": "请务必向官方国家选举机构核实最新投票程序。",
+    "footer_nav_atlas": "Atlas Entrance (48 Nations)",
+    "footer_nav_knowledge": "学习与测验 (48)",
+    "gallery_eyebrow": "Plate III · Civic Architecture & Heritage",
+    "gallery_title": "全部 48 座议会与地标",
+    "gallery_sub": "Swipe or scrub across every sovereign Asian state's verified parliament or heritage landmark.",
+    "gallery_cluster_cta": "Explore 48-Flag Cluster",
+    "map_eyebrow": "Explore the Map",
+    "map_title": "48 个亚洲国家交互式 2D 地图",
+    "map_sub": "Hover or tap any country (or small-state pin below) to see who runs elections and open its visual story.",
+    "map_small_states": "Small States:",
+    "dir_eyebrow": "Complete Collection",
+    "dir_title": "全部 48 个亚洲主权国家",
+    "dir_all_models": "All Models",
+    "dir_search_ph": "Search country, EMB, capital...",
+    "dir_empty": "No sovereign Asian state matches your current filters.",
+    "dir_reset": "Reset filters",
+    "heritage_prefix": "文化遗产",
+    "ribbon_aria": "Dual continuous strips of all 48 Asian flags and cultural heritage monuments",
+    "search_ph": "搜索 48 个国家或选举机构…",
+    "search_empty": "No country matches",
+    "search_quiz_cta": "48-Flag Cluster & Quiz",
+    "knowledge_kicker": "学习与测验 · 48",
+    "knowledge_title": "学习与测验",
+    "knowledge_sub": "覆盖亚洲全部 48 个主权国家的数字博物馆与宪法图集。",
+    "tab_cluster": "48 Countries",
+    "tab_quiz": "Quick Quiz",
+    "tab_handbook": "Ask & Search",
+    "sr_South Asia": "南亚",
+    "sr_East Asia": "东亚",
+    "sr_Southeast Asia": "东南亚",
+    "sr_Central Asia": "中亚",
+    "sr_West Asia": "西亚",
+    "verified_label": "核验于 2026年12月",
+    "sources_heading": "主要来源与法定说明"
+  },
+  "countries": {
+    "AE": {
+      "name": "阿拉伯联合酋长国",
+      "capital": "阿布扎比",
+      "emb_name": "阿拉伯联合酋长国 — 协商 / 市政框架",
+      "emb_native": "اللجنة الوطنية للانتخابات",
+      "chamber_name": "联邦最高委员会",
+      "legal_citation": "宪法 (阿拉伯联合酋长国), 条款 68–92",
+      "legal_summary": "阿拉伯联合酋长国 — 协商 / 市政框架 总部位于阿布扎比，属于协商 / 市政框架。法律依据：宪法 (阿拉伯联合酋长国), 条款 68–92。",
+      "elections_conducted": "负责管理 联邦最高委员会（Unicameral，Single Non-Transferable Vote (SNTV)）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 25 适龄公民官方选民名册。",
+      "leadership_and_tenure": "宪法 (阿拉伯联合酋长国), 条款 68–92 · 阿布扎比",
+      "dispute_adjudication": "选举争议由 阿拉伯联合酋长国 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "协商 / 市政框架",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · 宪法依据",
+          "detail": "阿拉伯联合酋长国 — 协商 / 市政框架 (阿布扎比)"
+        },
+        {
+          "year": "Charter",
+          "title": "主要法律依据",
+          "detail": "宪法 (阿拉伯联合酋长国), 条款 68–92"
+        },
+        {
+          "year": "2023",
+          "title": "主办选举范围",
+          "detail": "2023-10-07"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2019-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "协商 / 市政框架",
+          "body": "依据国家选举法建立的 25 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "领导层与任命",
+          "title": "宪法 (阿拉伯联合酋长国), 条款 68–92",
+          "body": "阿布扎比"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Unicameral",
+          "body": "7 Emirates"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "阿拉伯联合酋长国 — 协商 / 市政框架",
+          "body": "阿布扎比 (2019-11-01)"
+        }
+      ]
+    },
+    "AF": {
+      "name": "阿富汗",
+      "capital": "喀布尔",
+      "emb_name": "阿富汗 — 协商 / 市政框架",
+      "emb_native": "د افغانستان د ټاکنو خپلواک کمیسیون",
+      "chamber_name": "Wolesi Jirga (House of the People)",
+      "legal_citation": "2004 宪法 (暂停 (2021))",
+      "legal_summary": "阿富汗 — 协商 / 市政框架 总部位于喀布尔，属于协商 / 市政框架。法律依据：2004 宪法 (暂停 (2021))。",
+      "elections_conducted": "负责管理 Wolesi Jirga (House of the People)（Bicameral，Not applicable）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 N/A 适龄公民官方选民名册。",
+      "leadership_and_tenure": "2004 宪法 (暂停 (2021)) · 喀布尔",
+      "dispute_adjudication": "选举争议由 阿富汗 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "协商 / 市政框架",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · 宪法依据",
+          "detail": "阿富汗 — 协商 / 市政框架 (喀布尔)"
+        },
+        {
+          "year": "Charter",
+          "title": "主要法律依据",
+          "detail": "2004 宪法 (暂停 (2021))"
+        },
+        {
+          "year": "2018",
+          "title": "主办选举范围",
+          "detail": "2018-10-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "协商 / 市政框架",
+          "body": "依据国家选举法建立的 N/A 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "领导层与任命",
+          "title": "2004 宪法 (暂停 (2021))",
+          "body": "喀布尔"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Bicameral",
+          "body": "34 Provinces"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "阿富汗 — 协商 / 市政框架",
+          "body": "喀布尔 (2018-10-01)"
+        }
+      ]
+    },
+    "AM": {
+      "name": "亞美尼亞",
+      "capital": "葉里溫",
+      "emb_name": "亞美尼亞 — 独立委员会",
+      "emb_native": "Հայաստանի Հանրապետության կենտրոնական ընտրական հանձնաժողով",
+      "chamber_name": "国民议会",
+      "legal_citation": "宪法 (亞美尼亞) (2015), 条 194",
+      "legal_summary": "亞美尼亞 — 独立委员会 总部位于葉里溫，属于独立委员会。法律依据：宪法 (亞美尼亞) (2015), 条 194。",
+      "elections_conducted": "负责管理 国民议会（Unicameral，List Proportional Representation）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 18 适龄公民官方选民名册。",
+      "leadership_and_tenure": "宪法 (亞美尼亞) (2015), 条 194 · 葉里溫",
+      "dispute_adjudication": "选举争议由 亞美尼亞 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "105 · West Asia",
+      "timeline": [
+        {
+          "year": "1995",
+          "title": "01 · 宪法依据",
+          "detail": "亞美尼亞 — 独立委员会 (葉里溫)"
+        },
+        {
+          "year": "Charter",
+          "title": "主要法律依据",
+          "detail": "宪法 (亞美尼亞) (2015), 条 194"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "18",
+          "body": "依据国家选举法建立的 18 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "主办选举范围",
+          "title": "List Proportional Representation",
+          "body": "负责管理 国民议会（Unicameral，List Proportional Representation）的选举程序。"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Unicameral",
+          "body": "11 (10 Marzer & Yerevan Capital)"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "亞美尼亞 — 独立委员会",
+          "body": "葉里溫 (2026-06-07)"
+        }
+      ]
+    },
+    "AZ": {
+      "name": "阿塞拜疆",
+      "capital": "巴庫",
+      "emb_name": "阿塞拜疆 — 独立委员会",
+      "emb_native": "Azərbaycan Respublikasının Mərkəzi Seçki Komissiyası",
+      "chamber_name": "国民议会",
+      "legal_citation": "宪法 (阿塞拜疆)",
+      "legal_summary": "阿塞拜疆 — 独立委员会 总部位于巴庫，属于独立委员会。法律依据：宪法 (阿塞拜疆)。",
+      "elections_conducted": "负责管理 国民议会（Unicameral，First-Past-the-Post (FPTP)）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 18 适龄公民官方选民名册。",
+      "leadership_and_tenure": "宪法 (阿塞拜疆) · 巴庫",
+      "dispute_adjudication": "选举争议由 阿塞拜疆 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "125 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · 宪法依据",
+          "detail": "阿塞拜疆 — 独立委员会 (巴庫)"
+        },
+        {
+          "year": "Charter",
+          "title": "主要法律依据",
+          "detail": "宪法 (阿塞拜疆)"
+        },
+        {
+          "year": "2024",
+          "title": "主办选举范围",
+          "detail": "2024-09-01"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "18",
+          "body": "依据国家选举法建立的 18 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "主办选举范围",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "负责管理 国民议会（Unicameral，First-Past-the-Post (FPTP)）的选举程序。"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Unicameral",
+          "body": "66 Districts, 12 Cities & 1 Autonomous Republic (Nakhchivan)"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "阿塞拜疆 — 独立委员会",
+          "body": "巴庫 (2005-01-01)"
+        }
+      ]
+    },
+    "BD": {
+      "name": "孟加拉國",
+      "capital": "达卡市",
+      "emb_name": "孟加拉國 — 独立委员会",
+      "emb_native": "বাংলাদেশ নির্বাচন কমিশন",
+      "chamber_name": "國民議會",
+      "legal_citation": "宪法 (孟加拉國), 条款 118–126",
+      "legal_summary": "孟加拉國 — 独立委员会 总部位于达卡市，属于独立委员会。法律依据：宪法 (孟加拉國), 条款 118–126。",
+      "elections_conducted": "负责管理 國民議會（Unicameral，First-Past-the-Post (FPTP)）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 18 适龄公民官方选民名册。",
+      "leadership_and_tenure": "宪法 (孟加拉國), 条款 118–126 · 达卡市",
+      "dispute_adjudication": "选举争议由 孟加拉國 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "350 · South Asia",
+      "timeline": [
+        {
+          "year": "1972",
+          "title": "01 · 宪法依据",
+          "detail": "孟加拉國 — 独立委员会 (达卡市)"
+        },
+        {
+          "year": "Charter",
+          "title": "主要法律依据",
+          "detail": "宪法 (孟加拉國), 条款 118–126"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "18",
+          "body": "依据国家选举法建立的 18 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "主办选举范围",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "负责管理 國民議會（Unicameral，First-Past-the-Post (FPTP)）的选举程序。"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Unicameral",
+          "body": "8 Divisions (64 Districts)"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "孟加拉國 — 独立委员会",
+          "body": "达卡市 (2026-02-12)"
+        }
+      ]
+    },
+    "BH": {
+      "name": "巴林",
+      "capital": "麦纳麦",
+      "emb_name": "巴林 — 政府 / 部委制",
+      "emb_native": "اللجنة العليا للإشراف على سلامة الانتخاب",
+      "chamber_name": "巴林国民议会",
+      "legal_citation": "2002 宪法 (巴林)",
+      "legal_summary": "巴林 — 政府 / 部委制 总部位于麦纳麦，属于政府 / 部委制。法律依据：2002 宪法 (巴林)。",
+      "elections_conducted": "负责管理 巴林国民议会（Bicameral，Two-Round Majority）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 20 适龄公民官方选民名册。",
+      "leadership_and_tenure": "2002 宪法 (巴林) · 麦纳麦",
+      "dispute_adjudication": "选举争议由 巴林 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "40 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · 宪法依据",
+          "detail": "巴林 — 政府 / 部委制 (麦纳麦)"
+        },
+        {
+          "year": "Charter",
+          "title": "主要法律依据",
+          "detail": "2002 宪法 (巴林)"
+        },
+        {
+          "year": "2022",
+          "title": "主办选举范围",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2022-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "20",
+          "body": "依据国家选举法建立的 20 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "主办选举范围",
+          "title": "Two-Round Majority",
+          "body": "负责管理 巴林国民议会（Bicameral，Two-Round Majority）的选举程序。"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Bicameral",
+          "body": "4 Governorates"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "巴林 — 政府 / 部委制",
+          "body": "麦纳麦 (2022-11-01)"
+        }
+      ]
+    },
+    "BN": {
+      "name": "汶莱",
+      "capital": "斯里巴加灣市",
+      "emb_name": "汶莱 — 协商 / 市政框架",
+      "emb_native": "Majlis Mesyuarat Negeri",
+      "chamber_name": "文莱立法会",
+      "legal_citation": "1959 宪法 (暂停 (1962))",
+      "legal_summary": "汶莱 — 协商 / 市政框架 总部位于斯里巴加灣市，属于协商 / 市政框架。法律依据：1959 宪法 (暂停 (1962))。",
+      "elections_conducted": "负责管理 文莱立法会（Unicameral，Consultative (Appointed Council)）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 N/A 适龄公民官方选民名册。",
+      "leadership_and_tenure": "1959 宪法 (暂停 (1962)) · 斯里巴加灣市",
+      "dispute_adjudication": "选举争议由 汶莱 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "协商 / 市政框架",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "主要法律依据",
+          "detail": "1959 宪法 (暂停 (1962))"
+        },
+        {
+          "year": "2023",
+          "title": "主办选举范围",
+          "detail": "2023-01-20"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2023-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "协商 / 市政框架",
+          "body": "依据国家选举法建立的 N/A 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "领导层与任命",
+          "title": "1959 宪法 (暂停 (1962))",
+          "body": "斯里巴加灣市"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Unicameral",
+          "body": "4 Districts (Daerah)"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "汶莱 — 协商 / 市政框架",
+          "body": "斯里巴加灣市 (2023-05-01)"
+        }
+      ]
+    },
+    "BT": {
+      "name": "不丹",
+      "capital": "廷布",
+      "emb_name": "不丹选举委员会",
+      "emb_native": "རྒྱལ་ཡོངས་འོས་བསྡུའི་ལྷན་ཚོགས།",
+      "chamber_name": "不丹國會",
+      "legal_citation": "宪法 (王国 不丹), 条 24",
+      "legal_summary": "不丹选举委员会 总部位于廷布，属于独立委员会。法律依据：宪法 (王国 不丹), 条 24。",
+      "elections_conducted": "负责管理 不丹國會（Bicameral，First-Past-the-Post (FPTP)）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 18 适龄公民官方选民名册。",
+      "leadership_and_tenure": "宪法 (王国 不丹), 条 24 · 廷布",
+      "dispute_adjudication": "选举争议由 不丹 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "47 · South Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · 宪法依据",
+          "detail": "不丹选举委员会 (廷布)"
+        },
+        {
+          "year": "Charter",
+          "title": "主要法律依据",
+          "detail": "宪法 (王国 不丹), 条 24"
+        },
+        {
+          "year": "2024",
+          "title": "主办选举范围",
+          "detail": "2024-01-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "18",
+          "body": "依据国家选举法建立的 18 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "主办选举范围",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "负责管理 不丹國會（Bicameral，First-Past-the-Post (FPTP)）的选举程序。"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Bicameral",
+          "body": "20 Dzongkhags (Districts)"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "不丹选举委员会",
+          "body": "廷布 (2018-10-01)"
+        }
+      ]
+    },
+    "CN": {
+      "name": "中华人民共和国",
+      "capital": "北京市",
+      "emb_name": "中华人民共和国 — 政府 / 部委制",
+      "emb_native": "全国人民代表大会常务委员会",
+      "chamber_name": "全国人民代表大会",
+      "legal_citation": "宪法 (人民共和国 中华人民共和国) (1982)",
+      "legal_summary": "中华人民共和国 — 政府 / 部委制 总部位于北京市，属于政府 / 部委制。法律依据：宪法 (人民共和国 中华人民共和国) (1982)。",
+      "elections_conducted": "负责管理 全国人民代表大会（Unicameral，Indirect Tiered Congress）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 18 适龄公民官方选民名册。",
+      "leadership_and_tenure": "宪法 (人民共和国 中华人民共和国) (1982) · 北京市",
+      "dispute_adjudication": "选举争议由 中华人民共和国 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "2,977 · East Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · 宪法依据",
+          "detail": "中华人民共和国 — 政府 / 部委制 (北京市)"
+        },
+        {
+          "year": "Charter",
+          "title": "主要法律依据",
+          "detail": "宪法 (人民共和国 中华人民共和国) (1982)"
+        },
+        {
+          "year": "2023",
+          "title": "主办选举范围",
+          "detail": "2023-03-05"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "18",
+          "body": "依据国家选举法建立的 18 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "主办选举范围",
+          "title": "Indirect Tiered Congress",
+          "body": "负责管理 全国人民代表大会（Unicameral，Indirect Tiered Congress）的选举程序。"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Unicameral",
+          "body": "34 (23 Provinces, 5 Autonomous Regions, 4 Municipalities & 2 SARs)"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "中华人民共和国 — 政府 / 部委制",
+          "body": "北京市 (2020-01-01)"
+        }
+      ]
+    },
+    "CY": {
+      "name": "塞浦路斯",
+      "capital": "尼科西亚",
+      "emb_name": "塞浦路斯 — 政府 / 部委制",
+      "emb_native": "Κεντρική Υπηρεσία Εκλογών",
+      "chamber_name": "塞浦路斯众议院",
+      "legal_citation": "宪法 (共和国 塞浦路斯) (1960), 条 62",
+      "legal_summary": "塞浦路斯 — 政府 / 部委制 总部位于尼科西亚，属于政府 / 部委制。法律依据：宪法 (共和国 塞浦路斯) (1960), 条 62。",
+      "elections_conducted": "负责管理 塞浦路斯众议院（Unicameral，List Proportional Representation）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 18 适龄公民官方选民名册。",
+      "leadership_and_tenure": "宪法 (共和国 塞浦路斯) (1960), 条 62 · 尼科西亚",
+      "dispute_adjudication": "选举争议由 塞浦路斯 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "56 · West Asia",
+      "timeline": [
+        {
+          "year": "1960",
+          "title": "01 · 宪法依据",
+          "detail": "塞浦路斯 — 政府 / 部委制 (尼科西亚)"
+        },
+        {
+          "year": "Charter",
+          "title": "主要法律依据",
+          "detail": "宪法 (共和国 塞浦路斯) (1960), 条 62"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "18",
+          "body": "依据国家选举法建立的 18 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "主办选举范围",
+          "title": "List Proportional Representation",
+          "body": "负责管理 塞浦路斯众议院（Unicameral，List Proportional Representation）的选举程序。"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "塞浦路斯 — 政府 / 部委制",
+          "body": "尼科西亚 (2021-06-01)"
+        }
+      ]
+    },
+    "GE": {
+      "name": "格鲁吉亚",
+      "capital": "第比利斯",
+      "emb_name": "格鲁吉亚 — 独立委员会",
+      "emb_native": "საქართველოს ცენტრალური საარჩევნო კომისია",
+      "chamber_name": "格鲁吉亚议会",
+      "legal_citation": "宪法 (格鲁吉亚)",
+      "legal_summary": "格鲁吉亚 — 独立委员会 总部位于第比利斯，属于独立委员会。法律依据：宪法 (格鲁吉亚)。",
+      "elections_conducted": "负责管理 格鲁吉亚议会（Unicameral，List Proportional Representation）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 18 适龄公民官方选民名册。",
+      "leadership_and_tenure": "宪法 (格鲁吉亚) · 第比利斯",
+      "dispute_adjudication": "选举争议由 格鲁吉亚 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "150 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · 宪法依据",
+          "detail": "格鲁吉亚 — 独立委员会 (第比利斯)"
+        },
+        {
+          "year": "Charter",
+          "title": "主要法律依据",
+          "detail": "宪法 (格鲁吉亚)"
+        },
+        {
+          "year": "2024",
+          "title": "主办选举范围",
+          "detail": "2024-10-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "18",
+          "body": "依据国家选举法建立的 18 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "主办选举范围",
+          "title": "List Proportional Representation",
+          "body": "负责管理 格鲁吉亚议会（Unicameral，List Proportional Representation）的选举程序。"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Unicameral",
+          "body": "12 (9 Regions, 2 Autonomous Republics & Tbilisi Capital)"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "格鲁吉亚 — 独立委员会",
+          "body": "第比利斯 (2005-01-01)"
+        }
+      ]
+    },
+    "ID": {
+      "name": "印度尼西亚",
+      "capital": "雅加达",
+      "emb_name": "印度尼西亚 — 独立委员会",
+      "emb_native": "Komisi Pemilihan Umum Republik Indonesia",
+      "chamber_name": "人民协商会议",
+      "legal_citation": "1945 宪法 (条 22E)",
+      "legal_summary": "印度尼西亚 — 独立委员会 总部位于雅加达，属于独立委员会。法律依据：1945 宪法 (条 22E)。",
+      "elections_conducted": "负责管理 人民协商会议（Unicameral，List Proportional Representation）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 17 适龄公民官方选民名册。",
+      "leadership_and_tenure": "1945 宪法 (条 22E) · 雅加达",
+      "dispute_adjudication": "选举争议由 印度尼西亚 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "580 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · 宪法依据",
+          "detail": "印度尼西亚 — 独立委员会 (雅加达)"
+        },
+        {
+          "year": "Charter",
+          "title": "主要法律依据",
+          "detail": "1945 宪法 (条 22E)"
+        },
+        {
+          "year": "2024",
+          "title": "主办选举范围",
+          "detail": "2024-02-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "17",
+          "body": "依据国家选举法建立的 17 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "主办选举范围",
+          "title": "List Proportional Representation",
+          "body": "负责管理 人民协商会议（Unicameral，List Proportional Representation）的选举程序。"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Unicameral",
+          "body": "38 Provinces (including Special Regions)"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "印度尼西亚 — 独立委员会",
+          "body": "雅加达 (2024-02-01)"
+        }
+      ]
+    },
+    "IL": {
+      "name": "以色列",
+      "capital": "耶路撒冷",
+      "emb_name": "中央選舉委員會 (以色列)",
+      "emb_native": "ועדת הבחירות המרכזית",
+      "chamber_name": "以色列國會",
+      "legal_citation": "基本法: 议会（克尼塞特） (1958)",
+      "legal_summary": "中央選舉委員會 (以色列) 总部位于耶路撒冷，属于混合监督制。法律依据：基本法: 议会（克尼塞特） (1958)。",
+      "elections_conducted": "负责管理 以色列國會（Unicameral，List Proportional Representation）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 18 适龄公民官方选民名册。",
+      "leadership_and_tenure": "基本法: 议会（克尼塞特） (1958) · 耶路撒冷",
+      "dispute_adjudication": "选举争议由 以色列 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "120 · West Asia",
+      "timeline": [
+        {
+          "year": "1949",
+          "title": "01 · 宪法依据",
+          "detail": "中央選舉委員會 (以色列) (耶路撒冷)"
+        },
+        {
+          "year": "Charter",
+          "title": "主要法律依据",
+          "detail": "基本法: 议会（克尼塞特） (1958)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "18",
+          "body": "依据国家选举法建立的 18 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "主办选举范围",
+          "title": "List Proportional Representation",
+          "body": "负责管理 以色列國會（Unicameral，List Proportional Representation）的选举程序。"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "中央選舉委員會 (以色列)",
+          "body": "耶路撒冷 (2005-01-01)"
+        }
+      ]
+    },
+    "IN": {
+      "name": "印度",
+      "capital": "新德里",
+      "emb_name": "印度选举委员会",
+      "emb_native": "भारत निर्वाचन आयोग",
+      "chamber_name": "印度议会",
+      "legal_citation": "宪法 (印度), 条 324",
+      "legal_summary": "印度选举委员会 总部位于新德里，属于独立委员会。法律依据：宪法 (印度), 条 324。",
+      "elections_conducted": "负责管理 印度议会（Bicameral，First-Past-the-Post (FPTP)）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 18 适龄公民官方选民名册。",
+      "leadership_and_tenure": "宪法 (印度), 条 324 · 新德里",
+      "dispute_adjudication": "选举争议由 印度 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "543 · South Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · 宪法依据",
+          "detail": "宪法 (印度), 条 324 · 1950"
+        },
+        {
+          "year": "1951",
+          "title": "主要法律依据",
+          "detail": "印度选举委员会 · 1951"
+        },
+        {
+          "year": "2013",
+          "title": "EVM + VVPAT",
+          "detail": "EVM + VVPAT · 2013"
+        },
+        {
+          "year": "2023",
+          "title": "领导层与任命",
+          "detail": "印度选举委员会 · 2023"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "18",
+          "body": "依据国家选举法建立的 18 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "主办选举范围",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "负责管理 印度议会（Bicameral，First-Past-the-Post (FPTP)）的选举程序。"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Bicameral",
+          "body": "36 (28 States & 8 Union Territories)"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "印度选举委员会",
+          "body": "新德里 (2022-08-01)"
+        }
+      ]
+    },
+    "IQ": {
+      "name": "伊拉克",
+      "capital": "巴格達",
+      "emb_name": "伊拉克獨立高等選舉委員會",
+      "emb_native": "المفوضية العليا المستقلة للانتخابات",
+      "chamber_name": "伊拉克国民议会",
+      "legal_citation": "2005 宪法 (伊拉克), 条 102",
+      "legal_summary": "伊拉克獨立高等選舉委員會 总部位于巴格達，属于独立委员会。法律依据：2005 宪法 (伊拉克), 条 102。",
+      "elections_conducted": "负责管理 伊拉克国民议会（Unicameral，Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 18 适龄公民官方选民名册。",
+      "leadership_and_tenure": "2005 宪法 (伊拉克), 条 102 · 巴格達",
+      "dispute_adjudication": "选举争议由 伊拉克 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "329 · West Asia",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · 宪法依据",
+          "detail": "伊拉克獨立高等選舉委員會 (巴格達)"
+        },
+        {
+          "year": "Charter",
+          "title": "主要法律依据",
+          "detail": "2005 宪法 (伊拉克), 条 102"
+        },
+        {
+          "year": "2025",
+          "title": "主办选举范围",
+          "detail": "2025-11-11"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2022-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "18",
+          "body": "依据国家选举法建立的 18 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "主办选举范围",
+          "title": "Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)",
+          "body": "负责管理 伊拉克国民议会（Unicameral，Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)）的选举程序。"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Unicameral",
+          "body": "19 Governorates (including 4 in Kurdistan Region)"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "伊拉克獨立高等選舉委員會",
+          "body": "巴格達 (2022-01-01)"
+        }
+      ]
+    },
+    "IR": {
+      "name": "伊朗",
+      "capital": "德黑兰",
+      "emb_name": "宪法监督委员会",
+      "emb_native": "شورای نگهبان و ستاد انتخابات کشور",
+      "chamber_name": "伊朗伊斯蘭會議",
+      "legal_citation": "宪法 (伊斯兰共和国 伊朗), 条 99",
+      "legal_summary": "宪法监督委员会 总部位于德黑兰，属于混合监督制。法律依据：宪法 (伊斯兰共和国 伊朗), 条 99。",
+      "elections_conducted": "负责管理 伊朗伊斯蘭會議（Unicameral，Two-Round Majority）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 18 适龄公民官方选民名册。",
+      "leadership_and_tenure": "宪法 (伊斯兰共和国 伊朗), 条 99 · 德黑兰",
+      "dispute_adjudication": "选举争议由 伊朗 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "290 · South Asia",
+      "timeline": [
+        {
+          "year": "1979",
+          "title": "01 · 宪法依据",
+          "detail": "宪法监督委员会 (德黑兰)"
+        },
+        {
+          "year": "Charter",
+          "title": "主要法律依据",
+          "detail": "宪法 (伊斯兰共和国 伊朗), 条 99"
+        },
+        {
+          "year": "2024",
+          "title": "主办选举范围",
+          "detail": "2024-05-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2022-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "18",
+          "body": "依据国家选举法建立的 18 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "主办选举范围",
+          "title": "Two-Round Majority",
+          "body": "负责管理 伊朗伊斯蘭會議（Unicameral，Two-Round Majority）的选举程序。"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Unicameral",
+          "body": "31 Provinces"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "宪法监督委员会",
+          "body": "德黑兰 (2022-05-01)"
+        }
+      ]
+    },
+    "JO": {
+      "name": "約旦",
+      "capital": "安曼",
+      "emb_name": "約旦 — 独立委员会",
+      "emb_native": "الهيئة المستقلة للانتخاب",
+      "chamber_name": "約旦國會",
+      "legal_citation": "宪法 (約旦) (2011 修正案), 条 67",
+      "legal_summary": "約旦 — 独立委员会 总部位于安曼，属于独立委员会。法律依据：宪法 (約旦) (2011 修正案), 条 67。",
+      "elections_conducted": "负责管理 約旦國會（Bicameral，Parallel / Mixed Dual-Ballot）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 18 适龄公民官方选民名册。",
+      "leadership_and_tenure": "宪法 (約旦) (2011 修正案), 条 67 · 安曼",
+      "dispute_adjudication": "选举争议由 約旦 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "138 · West Asia",
+      "timeline": [
+        {
+          "year": "2012",
+          "title": "01 · 宪法依据",
+          "detail": "約旦 — 独立委员会 (安曼)"
+        },
+        {
+          "year": "Charter",
+          "title": "主要法律依据",
+          "detail": "宪法 (約旦) (2011 修正案), 条 67"
+        },
+        {
+          "year": "2024",
+          "title": "主办选举范围",
+          "detail": "2024-09-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2024-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "18",
+          "body": "依据国家选举法建立的 18 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "主办选举范围",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "负责管理 約旦國會（Bicameral，Parallel / Mixed Dual-Ballot）的选举程序。"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Bicameral",
+          "body": "12 Governorates"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "約旦 — 独立委员会",
+          "body": "安曼 (2024-10-01)"
+        }
+      ]
+    },
+    "JP": {
+      "name": "日本",
+      "capital": "東京都",
+      "emb_name": "日本中央选举管理会",
+      "emb_native": "中央選挙管理会",
+      "chamber_name": "國會",
+      "legal_citation": "宪法 (日本) (1947), 条款 43–47",
+      "legal_summary": "日本中央选举管理会 总部位于東京都，属于政府 / 部委制。法律依据：宪法 (日本) (1947), 条款 43–47。",
+      "elections_conducted": "负责管理 國會（Bicameral，Parallel / Mixed Dual-Ballot）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 18 适龄公民官方选民名册。",
+      "leadership_and_tenure": "宪法 (日本) (1947), 条款 43–47 · 東京都",
+      "dispute_adjudication": "选举争议由 日本 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "465 · East Asia",
+      "timeline": [
+        {
+          "year": "1952",
+          "title": "01 · 宪法依据",
+          "detail": "日本中央选举管理会 (東京都)"
+        },
+        {
+          "year": "Charter",
+          "title": "主要法律依据",
+          "detail": "宪法 (日本) (1947), 条款 43–47"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "18",
+          "body": "依据国家选举法建立的 18 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "主办选举范围",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "负责管理 國會（Bicameral，Parallel / Mixed Dual-Ballot）的选举程序。"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Bicameral",
+          "body": "47 Prefectures"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "日本中央选举管理会",
+          "body": "東京都 (2022-07-01)"
+        }
+      ]
+    },
+    "KG": {
+      "name": "吉尔吉斯斯坦",
+      "capital": "比什凯克",
+      "emb_name": "吉尔吉斯共和国中央选举和公民投票委员会",
+      "emb_native": "Кыргыз Республикасынын Борбордук шайлоо комиссиясы",
+      "chamber_name": "吉尔吉斯斯坦最高会议",
+      "legal_citation": "宪法 (吉尔吉斯斯坦) (2021), 条款 2 & 107",
+      "legal_summary": "吉尔吉斯共和国中央选举和公民投票委员会 总部位于比什凯克，属于独立委员会。法律依据：宪法 (吉尔吉斯斯坦) (2021), 条款 2 & 107。",
+      "elections_conducted": "负责管理 吉尔吉斯斯坦最高会议（Unicameral，Single Non-Transferable Vote (SNTV)）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 18 适龄公民官方选民名册。",
+      "leadership_and_tenure": "宪法 (吉尔吉斯斯坦) (2021), 条款 2 & 107 · 比什凯克",
+      "dispute_adjudication": "选举争议由 吉尔吉斯斯坦 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "90 · Central Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · 宪法依据",
+          "detail": "吉尔吉斯共和国中央选举和公民投票委员会 (比什凯克)"
+        },
+        {
+          "year": "Charter",
+          "title": "主要法律依据",
+          "detail": "宪法 (吉尔吉斯斯坦) (2021), 条款 2 & 107"
+        },
+        {
+          "year": "2025",
+          "title": "主办选举范围",
+          "detail": "2025-11-30"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2021-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "18",
+          "body": "依据国家选举法建立的 18 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "主办选举范围",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "负责管理 吉尔吉斯斯坦最高会议（Unicameral，Single Non-Transferable Vote (SNTV)）的选举程序。"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Unicameral",
+          "body": "9 (7 Regions & 2 Cities: Bishkek, Osh)"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "吉尔吉斯共和国中央选举和公民投票委员会",
+          "body": "比什凯克 (2021-11-01)"
+        }
+      ]
+    },
+    "KH": {
+      "name": "柬埔寨",
+      "capital": "金边",
+      "emb_name": "柬埔寨 — 独立委员会",
+      "emb_native": "គណៈកម្មាធិការជាតិរៀបចំការបោះឆ្នោត",
+      "chamber_name": "柬埔寨国会",
+      "legal_citation": "宪法 (柬埔寨) (条 150 新)",
+      "legal_summary": "柬埔寨 — 独立委员会 总部位于金边，属于独立委员会。法律依据：宪法 (柬埔寨) (条 150 新)。",
+      "elections_conducted": "负责管理 柬埔寨国会（Bicameral，List Proportional Representation）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 18 适龄公民官方选民名册。",
+      "leadership_and_tenure": "宪法 (柬埔寨) (条 150 新) · 金边",
+      "dispute_adjudication": "选举争议由 柬埔寨 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "125 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1997",
+          "title": "01 · 宪法依据",
+          "detail": "柬埔寨 — 独立委员会 (金边)"
+        },
+        {
+          "year": "Charter",
+          "title": "主要法律依据",
+          "detail": "宪法 (柬埔寨) (条 150 新)"
+        },
+        {
+          "year": "2023",
+          "title": "主办选举范围",
+          "detail": "2023-07-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2019-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "18",
+          "body": "依据国家选举法建立的 18 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "主办选举范围",
+          "title": "List Proportional Representation",
+          "body": "负责管理 柬埔寨国会（Bicameral，List Proportional Representation）的选举程序。"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Bicameral",
+          "body": "25 (24 Provinces & Phnom Penh Municipality)"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "柬埔寨 — 独立委员会",
+          "body": "金边 (2019-12-01)"
+        }
+      ]
+    },
+    "KP": {
+      "name": "朝鮮民主主義人民共和國",
+      "capital": "平壤",
+      "emb_name": "朝鮮民主主義人民共和國 — 政府 / 部委制",
+      "emb_native": "조선민주주의인민공화국 중앙선거지도위원회",
+      "chamber_name": "最高人民会议",
+      "legal_citation": "社会主义宪法 (朝鮮民主主義人民共和國)",
+      "legal_summary": "朝鮮民主主義人民共和國 — 政府 / 部委制 总部位于平壤，属于政府 / 部委制。法律依据：社会主义宪法 (朝鮮民主主義人民共和國)。",
+      "elections_conducted": "负责管理 最高人民会议（Unicameral，Single-Candidate Constituency (State-Guided)）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 17 适龄公民官方选民名册。",
+      "leadership_and_tenure": "社会主义宪法 (朝鮮民主主義人民共和國) · 平壤",
+      "dispute_adjudication": "选举争议由 朝鮮民主主義人民共和國 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "687 · East Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "主要法律依据",
+          "detail": "社会主义宪法 (朝鮮民主主義人民共和國)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "17",
+          "body": "依据国家选举法建立的 17 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "主办选举范围",
+          "title": "Single-Candidate Constituency (State-Guided)",
+          "body": "负责管理 最高人民会议（Unicameral，Single-Candidate Constituency (State-Guided)）的选举程序。"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Unicameral",
+          "body": "9 Provinces & 4 Special Cities"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "朝鮮民主主義人民共和國 — 政府 / 部委制",
+          "body": "平壤 (2005-01-01)"
+        }
+      ]
+    },
+    "KR": {
+      "name": "大韩民国",
+      "capital": "首爾",
+      "emb_name": "中央選舉管理委員會",
+      "emb_native": "중앙선거관리위원회",
+      "chamber_name": "韓國國會",
+      "legal_citation": "宪法 共和国 Korea, 条款 114–116",
+      "legal_summary": "中央選舉管理委員會 总部位于首爾，属于独立委员会。法律依据：宪法 共和国 Korea, 条款 114–116。",
+      "elections_conducted": "负责管理 韓國國會（Unicameral，Semi-Mixed-Member Proportional）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 18 适龄公民官方选民名册。",
+      "leadership_and_tenure": "宪法 共和国 Korea, 条款 114–116 · 首爾",
+      "dispute_adjudication": "选举争议由 大韩民国 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "300 · East Asia",
+      "timeline": [
+        {
+          "year": "1963",
+          "title": "01 · 宪法依据",
+          "detail": "中央選舉管理委員會 (首爾)"
+        },
+        {
+          "year": "Charter",
+          "title": "主要法律依据",
+          "detail": "宪法 共和国 Korea, 条款 114–116"
+        },
+        {
+          "year": "2024",
+          "title": "主办选举范围",
+          "detail": "2024-04-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "18",
+          "body": "依据国家选举法建立的 18 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "主办选举范围",
+          "title": "Semi-Mixed-Member Proportional",
+          "body": "负责管理 韓國國會（Unicameral，Semi-Mixed-Member Proportional）的选举程序。"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Unicameral",
+          "body": "17 (9 Provinces, 6 Metropolitan Cities, 1 Special City & 1 Self-Governing City)"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "中央選舉管理委員會",
+          "body": "首爾 (2005-01-01)"
+        }
+      ]
+    },
+    "KW": {
+      "name": "科威特",
+      "capital": "科威特城",
+      "emb_name": "科威特 — 政府 / 部委制",
+      "emb_native": "إدارة شؤون الانتخابات",
+      "chamber_name": "科威特国民议会",
+      "legal_citation": "1962 宪法 (科威特) (暂停 (2024))",
+      "legal_summary": "科威特 — 政府 / 部委制 总部位于科威特城，属于政府 / 部委制。法律依据：1962 宪法 (科威特) (暂停 (2024))。",
+      "elections_conducted": "负责管理 科威特国民议会（Unicameral，Single Non-Transferable Vote (SNTV)）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 21 适龄公民官方选民名册。",
+      "leadership_and_tenure": "1962 宪法 (科威特) (暂停 (2024)) · 科威特城",
+      "dispute_adjudication": "选举争议由 科威特 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "65 · West Asia",
+      "timeline": [
+        {
+          "year": "1962",
+          "title": "01 · 宪法依据",
+          "detail": "科威特 — 政府 / 部委制 (科威特城)"
+        },
+        {
+          "year": "Charter",
+          "title": "主要法律依据",
+          "detail": "1962 宪法 (科威特) (暂停 (2024))"
+        },
+        {
+          "year": "2024",
+          "title": "主办选举范围",
+          "detail": "2024-04-04"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "21",
+          "body": "依据国家选举法建立的 21 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "主办选举范围",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "负责管理 科威特国民议会（Unicameral，Single Non-Transferable Vote (SNTV)）的选举程序。"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Unicameral",
+          "body": "6 Governorates"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "科威特 — 政府 / 部委制",
+          "body": "科威特城 (2024-02-01)"
+        }
+      ]
+    },
+    "KZ": {
+      "name": "哈萨克斯坦",
+      "capital": "阿斯塔纳",
+      "emb_name": "哈萨克斯坦中央选举委员会",
+      "emb_native": "Қазақстан Республикасы Орталық сайлау комиссиясы",
+      "chamber_name": "哈萨克斯坦议会",
+      "legal_citation": "2026 修订 宪法 (哈萨克斯坦)",
+      "legal_summary": "哈萨克斯坦中央选举委员会 总部位于阿斯塔纳，属于独立委员会。法律依据：2026 修订 宪法 (哈萨克斯坦)。",
+      "elections_conducted": "负责管理 哈萨克斯坦议会（Unicameral，List Proportional Representation）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 18 适龄公民官方选民名册。",
+      "leadership_and_tenure": "2026 修订 宪法 (哈萨克斯坦) · 阿斯塔纳",
+      "dispute_adjudication": "选举争议由 哈萨克斯坦 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "145 · Central Asia",
+      "timeline": [
+        {
+          "year": "1993",
+          "title": "主办选举范围",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "1995",
+          "title": "01 · 宪法依据",
+          "detail": "哈萨克斯坦中央选举委员会 (阿斯塔纳)"
+        },
+        {
+          "year": "2023",
+          "title": "主办选举范围",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2026-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "18",
+          "body": "依据国家选举法建立的 18 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "主办选举范围",
+          "title": "List Proportional Representation",
+          "body": "负责管理 哈萨克斯坦议会（Unicameral，List Proportional Representation）的选举程序。"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Unicameral",
+          "body": "20 (17 Regions & 3 Cities: Astana, Almaty, Shymkent)"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "哈萨克斯坦中央选举委员会",
+          "body": "阿斯塔纳 (2026-07-01)"
+        }
+      ]
+    },
+    "LA": {
+      "name": "老撾",
+      "capital": "永珍",
+      "emb_name": "老撾 — 政府 / 部委制",
+      "emb_native": "ຄະນະກຳມະການເລືອກຕັ້ງລະດັບຊາດ",
+      "chamber_name": "国民议会 (老挝)",
+      "legal_citation": "宪法 (老撾)",
+      "legal_summary": "老撾 — 政府 / 部委制 总部位于永珍，属于政府 / 部委制。法律依据：宪法 (老撾)。",
+      "elections_conducted": "负责管理 国民议会 (老挝)（Unicameral，First-Past-the-Post (FPTP)）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 18 适龄公民官方选民名册。",
+      "leadership_and_tenure": "宪法 (老撾) · 永珍",
+      "dispute_adjudication": "选举争议由 老撾 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "175 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "主要法律依据",
+          "detail": "宪法 (老撾)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "18",
+          "body": "依据国家选举法建立的 18 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "主办选举范围",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "负责管理 国民议会 (老挝)（Unicameral，First-Past-the-Post (FPTP)）的选举程序。"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Unicameral",
+          "body": "18 (17 Provinces & Vientiane Prefecture)"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "老撾 — 政府 / 部委制",
+          "body": "永珍 (2026-02-22)"
+        }
+      ]
+    },
+    "LB": {
+      "name": "黎巴嫩",
+      "capital": "贝鲁特",
+      "emb_name": "黎巴嫩 — 混合监督制",
+      "emb_native": "هيئة الإشراف على الانتخابات",
+      "chamber_name": "黎巴嫩国会",
+      "legal_citation": "宪法 (黎巴嫩)",
+      "legal_summary": "黎巴嫩 — 混合监督制 总部位于贝鲁特，属于混合监督制。法律依据：宪法 (黎巴嫩)。",
+      "elections_conducted": "负责管理 黎巴嫩国会（Unicameral，List Proportional Representation）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 21 适龄公民官方选民名册。",
+      "leadership_and_tenure": "宪法 (黎巴嫩) · 贝鲁特",
+      "dispute_adjudication": "选举争议由 黎巴嫩 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "128 · West Asia",
+      "timeline": [
+        {
+          "year": "2017",
+          "title": "01 · 宪法依据",
+          "detail": "黎巴嫩 — 混合监督制 (贝鲁特)"
+        },
+        {
+          "year": "Charter",
+          "title": "主要法律依据",
+          "detail": "宪法 (黎巴嫩)"
+        },
+        {
+          "year": "2022",
+          "title": "主办选举范围",
+          "detail": "2022-05-15"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "21",
+          "body": "依据国家选举法建立的 21 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "主办选举范围",
+          "title": "List Proportional Representation",
+          "body": "负责管理 黎巴嫩国会（Unicameral，List Proportional Representation）的选举程序。"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Unicameral",
+          "body": "9 Governorates"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "黎巴嫩 — 混合监督制",
+          "body": "贝鲁特 (2020-01-01)"
+        }
+      ]
+    },
+    "LK": {
+      "name": "斯里蘭卡",
+      "capital": "科伦坡",
+      "emb_name": "斯里蘭卡 — 独立委员会",
+      "emb_native": "මැතිවරණ කොමිෂන් සභාව",
+      "chamber_name": "斯里蘭卡國會",
+      "legal_citation": "宪法 (斯里蘭卡), 章 XIV A (19th & 21st 修正案)",
+      "legal_summary": "斯里蘭卡 — 独立委员会 总部位于科伦坡，属于独立委员会。法律依据：宪法 (斯里蘭卡), 章 XIV A (19th & 21st 修正案)。",
+      "elections_conducted": "负责管理 斯里蘭卡國會（Unicameral，List Proportional Representation）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 18 适龄公民官方选民名册。",
+      "leadership_and_tenure": "宪法 (斯里蘭卡), 章 XIV A (19th & 21st 修正案) · 科伦坡",
+      "dispute_adjudication": "选举争议由 斯里蘭卡 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "225 · South Asia",
+      "timeline": [
+        {
+          "year": "2015",
+          "title": "01 · 宪法依据",
+          "detail": "斯里蘭卡 — 独立委员会 (科伦坡)"
+        },
+        {
+          "year": "Charter",
+          "title": "主要法律依据",
+          "detail": "宪法 (斯里蘭卡), 章 XIV A (19th & 21st 修正案)"
+        },
+        {
+          "year": "2024",
+          "title": "主办选举范围",
+          "detail": "2024-11-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "18",
+          "body": "依据国家选举法建立的 18 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "主办选举范围",
+          "title": "List Proportional Representation",
+          "body": "负责管理 斯里蘭卡國會（Unicameral，List Proportional Representation）的选举程序。"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Unicameral",
+          "body": "9 Provinces (25 Districts)"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "斯里蘭卡 — 独立委员会",
+          "body": "科伦坡 (2005-01-01)"
+        }
+      ]
+    },
+    "MM": {
+      "name": "緬甸",
+      "capital": "奈比多",
+      "emb_name": "緬甸 — 政府 / 部委制",
+      "emb_native": "ပြည်ထောင်စု ရွေးကောက်ပွဲ ကော်မရှင်",
+      "chamber_name": "缅甸联邦议会",
+      "legal_citation": "2008 宪法 (条款 398–403)",
+      "legal_summary": "緬甸 — 政府 / 部委制 总部位于奈比多，属于政府 / 部委制。法律依据：2008 宪法 (条款 398–403)。",
+      "elections_conducted": "负责管理 缅甸联邦议会（Bicameral，First-Past-the-Post (FPTP)）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 18 适龄公民官方选民名册。",
+      "leadership_and_tenure": "2008 宪法 (条款 398–403) · 奈比多",
+      "dispute_adjudication": "选举争议由 緬甸 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "440 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2010",
+          "title": "01 · 宪法依据",
+          "detail": "緬甸 — 政府 / 部委制 (奈比多)"
+        },
+        {
+          "year": "Charter",
+          "title": "主要法律依据",
+          "detail": "2008 宪法 (条款 398–403)"
+        },
+        {
+          "year": "2020",
+          "title": "主办选举范围",
+          "detail": "2020-11-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2022-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "18",
+          "body": "依据国家选举法建立的 18 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "主办选举范围",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "负责管理 缅甸联邦议会（Bicameral，First-Past-the-Post (FPTP)）的选举程序。"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Bicameral",
+          "body": "15 (7 Regions, 7 States & Naypyidaw Union Territory)"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "緬甸 — 政府 / 部委制",
+          "body": "奈比多 (2022-03-01)"
+        }
+      ]
+    },
+    "MN": {
+      "name": "蒙古國",
+      "capital": "乌兰巴托",
+      "emb_name": "蒙古國 — 独立委员会",
+      "emb_native": "Монгол Улсын Сонгуулийн Ерөнхий Хороо",
+      "chamber_name": "國家大呼拉爾",
+      "legal_citation": "宪法 (蒙古國) (1992)",
+      "legal_summary": "蒙古國 — 独立委员会 总部位于乌兰巴托，属于独立委员会。法律依据：宪法 (蒙古國) (1992)。",
+      "elections_conducted": "负责管理 國家大呼拉爾（Unicameral，Parallel / Mixed Dual-Ballot）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 18 适龄公民官方选民名册。",
+      "leadership_and_tenure": "宪法 (蒙古國) (1992) · 乌兰巴托",
+      "dispute_adjudication": "选举争议由 蒙古國 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "126 · East Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · 宪法依据",
+          "detail": "蒙古國 — 独立委员会 (乌兰巴托)"
+        },
+        {
+          "year": "Charter",
+          "title": "主要法律依据",
+          "detail": "宪法 (蒙古國) (1992)"
+        },
+        {
+          "year": "2024",
+          "title": "主办选举范围",
+          "detail": "2024-06-28"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2024-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "18",
+          "body": "依据国家选举法建立的 18 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "主办选举范围",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "负责管理 國家大呼拉爾（Unicameral，Parallel / Mixed Dual-Ballot）的选举程序。"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Unicameral",
+          "body": "22 (21 Aimags & Ulaanbaatar Capital City)"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "蒙古國 — 独立委员会",
+          "body": "乌兰巴托 (2024-06-01)"
+        }
+      ]
+    },
+    "MV": {
+      "name": "馬爾代夫",
+      "capital": "馬累",
+      "emb_name": "馬爾代夫 — 独立委员会",
+      "emb_native": "އިލެކްޝަންސް ކޮމިޝަން",
+      "chamber_name": "人民议会",
+      "legal_citation": "宪法 (共和国 馬爾代夫) (2008), 条款 167–178",
+      "legal_summary": "馬爾代夫 — 独立委员会 总部位于馬累，属于独立委员会。法律依据：宪法 (共和国 馬爾代夫) (2008), 条款 167–178。",
+      "elections_conducted": "负责管理 人民议会（Unicameral，First-Past-the-Post (FPTP)）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 18 适龄公民官方选民名册。",
+      "leadership_and_tenure": "宪法 (共和国 馬爾代夫) (2008), 条款 167–178 · 馬累",
+      "dispute_adjudication": "选举争议由 馬爾代夫 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "93 · South Asia",
+      "timeline": [
+        {
+          "year": "2008",
+          "title": "01 · 宪法依据",
+          "detail": "馬爾代夫 — 独立委员会 (馬累)"
+        },
+        {
+          "year": "Charter",
+          "title": "主要法律依据",
+          "detail": "宪法 (共和国 馬爾代夫) (2008), 条款 167–178"
+        },
+        {
+          "year": "2024",
+          "title": "主办选举范围",
+          "detail": "2024-04-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "18",
+          "body": "依据国家选举法建立的 18 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "主办选举范围",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "负责管理 人民议会（Unicameral，First-Past-the-Post (FPTP)）的选举程序。"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Unicameral",
+          "body": "20 Atolls & 5 Cities"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "馬爾代夫 — 独立委员会",
+          "body": "馬累 (2024-04-01)"
+        }
+      ]
+    },
+    "MY": {
+      "name": "馬來西亞",
+      "capital": "吉隆坡",
+      "emb_name": "馬來西亞 — 独立委员会",
+      "emb_native": "Suruhanjaya Pilihan Raya Malaysia",
+      "chamber_name": "马来西亚国会",
+      "legal_citation": "联邦宪法 (馬來西亞), 条款 113–120",
+      "legal_summary": "馬來西亞 — 独立委员会 总部位于吉隆坡，属于独立委员会。法律依据：联邦宪法 (馬來西亞), 条款 113–120。",
+      "elections_conducted": "负责管理 马来西亚国会（Bicameral，First-Past-the-Post (FPTP)）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 18 适龄公民官方选民名册。",
+      "leadership_and_tenure": "联邦宪法 (馬來西亞), 条款 113–120 · 吉隆坡",
+      "dispute_adjudication": "选举争议由 馬來西亞 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "223 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1957",
+          "title": "01 · 宪法依据",
+          "detail": "馬來西亞 — 独立委员会 (吉隆坡)"
+        },
+        {
+          "year": "Charter",
+          "title": "主要法律依据",
+          "detail": "联邦宪法 (馬來西亞), 条款 113–120"
+        },
+        {
+          "year": "2022",
+          "title": "主办选举范围",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2022-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "18",
+          "body": "依据国家选举法建立的 18 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "主办选举范围",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "负责管理 马来西亚国会（Bicameral，First-Past-the-Post (FPTP)）的选举程序。"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Bicameral",
+          "body": "16 (13 States & 3 Federal Territories)"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "馬來西亞 — 独立委员会",
+          "body": "吉隆坡 (2022-12-01)"
+        }
+      ]
+    },
+    "NP": {
+      "name": "尼泊爾",
+      "capital": "加德滿都",
+      "emb_name": "尼泊爾 — 独立委员会",
+      "emb_native": "निर्वाचन आयोग, नेपाल",
+      "chamber_name": "尼泊尔联邦议会",
+      "legal_citation": "宪法 (尼泊爾) (2015), 部分 24 (条款 245–247)",
+      "legal_summary": "尼泊爾 — 独立委员会 总部位于加德滿都，属于独立委员会。法律依据：宪法 (尼泊爾) (2015), 部分 24 (条款 245–247)。",
+      "elections_conducted": "负责管理 尼泊尔联邦议会（Bicameral，Parallel Mixed (FPTP + List PR)）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 18 适龄公民官方选民名册。",
+      "leadership_and_tenure": "宪法 (尼泊爾) (2015), 部分 24 (条款 245–247) · 加德滿都",
+      "dispute_adjudication": "选举争议由 尼泊爾 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "275 · South Asia",
+      "timeline": [
+        {
+          "year": "1951",
+          "title": "01 · 宪法依据",
+          "detail": "尼泊爾 — 独立委员会 (加德滿都)"
+        },
+        {
+          "year": "Charter",
+          "title": "主要法律依据",
+          "detail": "宪法 (尼泊爾) (2015), 部分 24 (条款 245–247)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "18",
+          "body": "依据国家选举法建立的 18 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "主办选举范围",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "负责管理 尼泊尔联邦议会（Bicameral，Parallel Mixed (FPTP + List PR)）的选举程序。"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Bicameral",
+          "body": "7 Provinces (77 Districts)"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "尼泊爾 — 独立委员会",
+          "body": "加德滿都 (2026-01-25)"
+        }
+      ]
+    },
+    "OM": {
+      "name": "阿曼",
+      "capital": "马斯喀特",
+      "emb_name": "阿曼 — 政府 / 部委制",
+      "emb_native": "اللجنة الرئيسية للانتخابات",
+      "chamber_name": "阿曼委员会",
+      "legal_citation": "基本章程 (国家) (2021 王室法令)",
+      "legal_summary": "阿曼 — 政府 / 部委制 总部位于马斯喀特，属于政府 / 部委制。法律依据：基本章程 (国家) (2021 王室法令)。",
+      "elections_conducted": "负责管理 阿曼委员会（Bicameral，Single Non-Transferable Vote (SNTV)）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 21 适龄公民官方选民名册。",
+      "leadership_and_tenure": "基本章程 (国家) (2021 王室法令) · 马斯喀特",
+      "dispute_adjudication": "选举争议由 阿曼 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "90 · West Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · 宪法依据",
+          "detail": "阿曼 — 政府 / 部委制 (马斯喀特)"
+        },
+        {
+          "year": "Charter",
+          "title": "主要法律依据",
+          "detail": "基本章程 (国家) (2021 王室法令)"
+        },
+        {
+          "year": "2023",
+          "title": "主办选举范围",
+          "detail": "2023-10-29"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2023-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "21",
+          "body": "依据国家选举法建立的 21 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "主办选举范围",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "负责管理 阿曼委员会（Bicameral，Single Non-Transferable Vote (SNTV)）的选举程序。"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Bicameral",
+          "body": "11 Governorates"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "阿曼 — 政府 / 部委制",
+          "body": "马斯喀特 (2023-11-01)"
+        }
+      ]
+    },
+    "PH": {
+      "name": "菲律賓",
+      "capital": "马尼拉市",
+      "emb_name": "菲律賓選舉委員會",
+      "emb_native": "Komisyon sa Halalan",
+      "chamber_name": "菲律宾國會",
+      "legal_citation": "1987 宪法 菲律賓, 条 IX-C",
+      "legal_summary": "菲律賓選舉委員會 总部位于马尼拉市，属于独立委员会。法律依据：1987 宪法 菲律賓, 条 IX-C。",
+      "elections_conducted": "负责管理 菲律宾國會（Bicameral，Parallel / Mixed Dual-Ballot）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 18 适龄公民官方选民名册。",
+      "leadership_and_tenure": "1987 宪法 菲律賓, 条 IX-C · 马尼拉市",
+      "dispute_adjudication": "选举争议由 菲律賓 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "317 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1940",
+          "title": "01 · 宪法依据",
+          "detail": "菲律賓選舉委員會 (马尼拉市)"
+        },
+        {
+          "year": "Charter",
+          "title": "主要法律依据",
+          "detail": "1987 宪法 菲律賓, 条 IX-C"
+        },
+        {
+          "year": "2025",
+          "title": "主办选举范围",
+          "detail": "2025-05-12"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2025-05-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "18",
+          "body": "依据国家选举法建立的 18 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "主办选举范围",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "负责管理 菲律宾國會（Bicameral，Parallel / Mixed Dual-Ballot）的选举程序。"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Bicameral",
+          "body": "18 Regions (82 Provinces)"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "菲律賓選舉委員會",
+          "body": "马尼拉市 (2025-05-12)"
+        }
+      ]
+    },
+    "PK": {
+      "name": "巴基斯坦",
+      "capital": "伊斯兰堡",
+      "emb_name": "巴基斯坦 — 独立委员会",
+      "emb_native": "الیکشن کمیشن آف پاکستان",
+      "chamber_name": "巴基斯坦议会",
+      "legal_citation": "宪法 (巴基斯坦), 部分 VIII (条款 213–226)",
+      "legal_summary": "巴基斯坦 — 独立委员会 总部位于伊斯兰堡，属于独立委员会。法律依据：宪法 (巴基斯坦), 部分 VIII (条款 213–226)。",
+      "elections_conducted": "负责管理 巴基斯坦议会（Bicameral，First-Past-the-Post (FPTP)）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 18 适龄公民官方选民名册。",
+      "leadership_and_tenure": "宪法 (巴基斯坦), 部分 VIII (条款 213–226) · 伊斯兰堡",
+      "dispute_adjudication": "选举争议由 巴基斯坦 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "266 · South Asia",
+      "timeline": [
+        {
+          "year": "1956",
+          "title": "01 · 宪法依据",
+          "detail": "巴基斯坦 — 独立委员会 (伊斯兰堡)"
+        },
+        {
+          "year": "Charter",
+          "title": "主要法律依据",
+          "detail": "宪法 (巴基斯坦), 部分 VIII (条款 213–226)"
+        },
+        {
+          "year": "2024",
+          "title": "主办选举范围",
+          "detail": "2024-02-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "18",
+          "body": "依据国家选举法建立的 18 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "主办选举范围",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "负责管理 巴基斯坦议会（Bicameral，First-Past-the-Post (FPTP)）的选举程序。"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Bicameral",
+          "body": "4 Provinces & 1 Federal Territory (ICT)"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "巴基斯坦 — 独立委员会",
+          "body": "伊斯兰堡 (2024-04-01)"
+        }
+      ]
+    },
+    "PS": {
+      "name": "巴勒斯坦",
+      "capital": "拉姆安拉",
+      "emb_name": "巴勒斯坦 — 独立委员会",
+      "emb_native": "لجنة الانتخابات المركزية الفلسطينية",
+      "chamber_name": "巴勒斯坦立法委员会",
+      "legal_citation": "巴勒斯坦基本法",
+      "legal_summary": "巴勒斯坦 — 独立委员会 总部位于拉姆安拉，属于独立委员会。法律依据：巴勒斯坦基本法。",
+      "elections_conducted": "负责管理 巴勒斯坦立法委员会（not_applicable，Not applicable）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 — 适龄公民官方选民名册。",
+      "leadership_and_tenure": "巴勒斯坦基本法 · 拉姆安拉",
+      "dispute_adjudication": "选举争议由 巴勒斯坦 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "0 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · 宪法依据",
+          "detail": "巴勒斯坦 — 独立委员会 (拉姆安拉)"
+        },
+        {
+          "year": "Charter",
+          "title": "主要法律依据",
+          "detail": "巴勒斯坦基本法"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2026-12-27)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "—",
+          "body": "依据国家选举法建立的 — 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "主办选举范围",
+          "title": "Not applicable",
+          "body": "负责管理 巴勒斯坦立法委员会（not_applicable，Not applicable）的选举程序。"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "not_applicable",
+          "body": "16 Governorates (11 West Bank, 5 Gaza Strip)"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "巴勒斯坦 — 独立委员会",
+          "body": "拉姆安拉 (2026-12-27)"
+        }
+      ]
+    },
+    "QA": {
+      "name": "卡塔尔",
+      "capital": "多哈",
+      "emb_name": "卡塔尔 — 协商 / 市政框架",
+      "emb_native": "اللجنة الإشرافية على انتخابات مجلس الشورى",
+      "chamber_name": "协商会议",
+      "legal_citation": "宪法 (卡塔尔) (修正 · 2024 公投)",
+      "legal_summary": "卡塔尔 — 协商 / 市政框架 总部位于多哈，属于协商 / 市政框架。法律依据：宪法 (卡塔尔) (修正 · 2024 公投)。",
+      "elections_conducted": "负责管理 协商会议（Unicameral，Consultative (Appointed Council)）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 18 适龄公民官方选民名册。",
+      "leadership_and_tenure": "宪法 (卡塔尔) (修正 · 2024 公投) · 多哈",
+      "dispute_adjudication": "选举争议由 卡塔尔 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "协商 / 市政框架",
+      "timeline": [
+        {
+          "year": "2021",
+          "title": "01 · 宪法依据",
+          "detail": "卡塔尔 — 协商 / 市政框架 (多哈)"
+        },
+        {
+          "year": "Charter",
+          "title": "主要法律依据",
+          "detail": "宪法 (卡塔尔) (修正 · 2024 公投)"
+        },
+        {
+          "year": "2025",
+          "title": "主办选举范围",
+          "detail": "2025-10-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2025-11-13)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "协商 / 市政框架",
+          "body": "依据国家选举法建立的 18 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "领导层与任命",
+          "title": "宪法 (卡塔尔) (修正 · 2024 公投)",
+          "body": "多哈"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Unicameral",
+          "body": "8 Municipalities"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "卡塔尔 — 协商 / 市政框架",
+          "body": "多哈 (2025-11-13)"
+        }
+      ]
+    },
+    "SA": {
+      "name": "沙特阿拉伯",
+      "capital": "利雅德",
+      "emb_name": "沙特阿拉伯 — 协商 / 市政框架",
+      "emb_native": "اللجنة العامة للانتخابات البلدية",
+      "chamber_name": "沙特協商會議",
+      "legal_citation": "基本法 (治理) (1992)",
+      "legal_summary": "沙特阿拉伯 — 协商 / 市政框架 总部位于利雅德，属于协商 / 市政框架。法律依据：基本法 (治理) (1992)。",
+      "elections_conducted": "负责管理 沙特協商會議（Unicameral，Consultative (Appointed Council)）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 N/A 适龄公民官方选民名册。",
+      "leadership_and_tenure": "基本法 (治理) (1992) · 利雅德",
+      "dispute_adjudication": "选举争议由 沙特阿拉伯 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "协商 / 市政框架",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "主办选举范围",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2005",
+          "title": "主办选举范围",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2015",
+          "title": "主办选举范围",
+          "detail": "2024-09-02"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "协商 / 市政框架",
+          "body": "依据国家选举法建立的 N/A 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "领导层与任命",
+          "title": "基本法 (治理) (1992)",
+          "body": "利雅德"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Unicameral",
+          "body": "13 Administrative Regions"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "沙特阿拉伯 — 协商 / 市政框架",
+          "body": "利雅德 (2020-10-01)"
+        }
+      ]
+    },
+    "SG": {
+      "name": "新加坡",
+      "capital": "新加坡",
+      "emb_name": "新加坡 — 政府 / 部委制",
+      "emb_native": "Jabatan Pilihan Raya Singapura",
+      "chamber_name": "新加坡國會",
+      "legal_citation": "宪法 (新加坡), 部分 VI",
+      "legal_summary": "新加坡 — 政府 / 部委制 总部位于新加坡，属于政府 / 部委制。法律依据：宪法 (新加坡), 部分 VI。",
+      "elections_conducted": "负责管理 新加坡國會（Unicameral，Multi-Member GRC & SMC (FPTP)）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 21 适龄公民官方选民名册。",
+      "leadership_and_tenure": "宪法 (新加坡), 部分 VI · 新加坡",
+      "dispute_adjudication": "选举争议由 新加坡 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "108 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · 宪法依据",
+          "detail": "新加坡 — 政府 / 部委制 (新加坡)"
+        },
+        {
+          "year": "Charter",
+          "title": "主要法律依据",
+          "detail": "宪法 (新加坡), 部分 VI"
+        },
+        {
+          "year": "2025",
+          "title": "主办选举范围",
+          "detail": "2025-05-03"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2025-05-03)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "21",
+          "body": "依据国家选举法建立的 21 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "主办选举范围",
+          "title": "Multi-Member GRC & SMC (FPTP)",
+          "body": "负责管理 新加坡國會（Unicameral，Multi-Member GRC & SMC (FPTP)）的选举程序。"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Unicameral",
+          "body": "City-State (5 CDC Districts; dynamic SMCs & GRCs)"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "新加坡 — 政府 / 部委制",
+          "body": "新加坡 (2025-05-03)"
+        }
+      ]
+    },
+    "SY": {
+      "name": "敘利亞",
+      "capital": "大马士革",
+      "emb_name": "敘利亞 — 协商 / 市政框架",
+      "emb_native": "اللجنة القضائية العليا للانتخابات",
+      "chamber_name": "叙利亚人民议会",
+      "legal_citation": "2025 过渡宪法宣言 (2024)",
+      "legal_summary": "敘利亞 — 协商 / 市政框架 总部位于大马士革，属于协商 / 市政框架。法律依据：2025 过渡宪法宣言 (2024)。",
+      "elections_conducted": "负责管理 叙利亚人民议会（Unicameral，Transitional (2025 Constitutional Declaration)）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 18 适龄公民官方选民名册。",
+      "leadership_and_tenure": "2025 过渡宪法宣言 (2024) · 大马士革",
+      "dispute_adjudication": "选举争议由 敘利亞 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "协商 / 市政框架",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "主办选举范围",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2024",
+          "title": "主办选举范围",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2025",
+          "title": "主办选举范围",
+          "detail": "2025-10-05"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "协商 / 市政框架",
+          "body": "依据国家选举法建立的 18 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "领导层与任命",
+          "title": "2025 过渡宪法宣言 (2024)",
+          "body": "大马士革"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Unicameral",
+          "body": "14 Governorates"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "敘利亞 — 协商 / 市政框架",
+          "body": "大马士革 (2025-12-18)"
+        }
+      ]
+    },
+    "TH": {
+      "name": "泰國",
+      "capital": "曼谷",
+      "emb_name": "泰國 — 独立委员会",
+      "emb_native": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "chamber_name": "泰国国会",
+      "legal_citation": "2017 宪法 (泰國), 章 XII (节 222–227)",
+      "legal_summary": "泰國 — 独立委员会 总部位于曼谷，属于独立委员会。法律依据：2017 宪法 (泰國), 章 XII (节 222–227)。",
+      "elections_conducted": "负责管理 泰国国会（Bicameral，Parallel Mixed (FPTP + List PR)）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 18 适龄公民官方选民名册。",
+      "leadership_and_tenure": "2017 宪法 (泰國), 章 XII (节 222–227) · 曼谷",
+      "dispute_adjudication": "选举争议由 泰國 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · 宪法依据",
+          "detail": "泰國 — 独立委员会 (曼谷)"
+        },
+        {
+          "year": "Charter",
+          "title": "主要法律依据",
+          "detail": "2017 宪法 (泰國), 章 XII (节 222–227)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "18",
+          "body": "依据国家选举法建立的 18 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "主办选举范围",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "负责管理 泰国国会（Bicameral，Parallel Mixed (FPTP + List PR)）的选举程序。"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Bicameral",
+          "body": "77 (76 Provinces & Bangkok Special Administrative Area)"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "泰國 — 独立委员会",
+          "body": "曼谷 (2024-07-26)"
+        }
+      ]
+    },
+    "TJ": {
+      "name": "塔吉克斯坦",
+      "capital": "杜尚别",
+      "emb_name": "塔吉克斯坦 — 政府 / 部委制",
+      "emb_native": "Комиссияи марказии интихобот ва раъйпурсӣ",
+      "chamber_name": "最高议会",
+      "legal_citation": "宪法 (塔吉克斯坦)",
+      "legal_summary": "塔吉克斯坦 — 政府 / 部委制 总部位于杜尚别，属于政府 / 部委制。法律依据：宪法 (塔吉克斯坦)。",
+      "elections_conducted": "负责管理 最高议会（Bicameral，Parallel Mixed (FPTP + List PR)）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 18 适龄公民官方选民名册。",
+      "leadership_and_tenure": "宪法 (塔吉克斯坦) · 杜尚别",
+      "dispute_adjudication": "选举争议由 塔吉克斯坦 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "63 · Central Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · 宪法依据",
+          "detail": "塔吉克斯坦 — 政府 / 部委制 (杜尚别)"
+        },
+        {
+          "year": "Charter",
+          "title": "主要法律依据",
+          "detail": "宪法 (塔吉克斯坦)"
+        },
+        {
+          "year": "2025",
+          "title": "主办选举范围",
+          "detail": "2025-03-02"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2021-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "18",
+          "body": "依据国家选举法建立的 18 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "主办选举范围",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "负责管理 最高议会（Bicameral，Parallel Mixed (FPTP + List PR)）的选举程序。"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Bicameral",
+          "body": "5 (2 Regions, GBAO Autonomous Region, Districts of Republican Subordination & Dushanbe)"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "塔吉克斯坦 — 政府 / 部委制",
+          "body": "杜尚别 (2021-12-01)"
+        }
+      ]
+    },
+    "TL": {
+      "name": "東帝汶",
+      "capital": "帝力",
+      "emb_name": "國家選舉委員會",
+      "emb_native": "Comissão Nacional de Eleições",
+      "chamber_name": "国民议会",
+      "legal_citation": "宪法 (東帝汶), 节 65",
+      "legal_summary": "國家選舉委員會 总部位于帝力，属于独立委员会。法律依据：宪法 (東帝汶), 节 65。",
+      "elections_conducted": "负责管理 国民议会（Unicameral，List Proportional Representation）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 17 适龄公民官方选民名册。",
+      "leadership_and_tenure": "宪法 (東帝汶), 节 65 · 帝力",
+      "dispute_adjudication": "选举争议由 東帝汶 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "65 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · 宪法依据",
+          "detail": "國家選舉委員會 (帝力)"
+        },
+        {
+          "year": "Charter",
+          "title": "主要法律依据",
+          "detail": "宪法 (東帝汶), 节 65"
+        },
+        {
+          "year": "2023",
+          "title": "主办选举范围",
+          "detail": "2023-05-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2007-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "17",
+          "body": "依据国家选举法建立的 17 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "主办选举范围",
+          "title": "List Proportional Representation",
+          "body": "负责管理 国民议会（Unicameral，List Proportional Representation）的选举程序。"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Unicameral",
+          "body": "14 (13 Municipalities & Oecusse Special Region)"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "國家選舉委員會",
+          "body": "帝力 (2007-06-01)"
+        }
+      ]
+    },
+    "TM": {
+      "name": "土庫曼",
+      "capital": "阿什哈巴德",
+      "emb_name": "土庫曼 — 政府 / 部委制",
+      "emb_native": "Türkmenistanda saýlawlary we sala salşyklary geçirmek boýunça merkezi topar",
+      "chamber_name": "土库曼斯坦国会",
+      "legal_citation": "宪法 (土庫曼)",
+      "legal_summary": "土庫曼 — 政府 / 部委制 总部位于阿什哈巴德，属于政府 / 部委制。法律依据：宪法 (土庫曼)。",
+      "elections_conducted": "负责管理 土库曼斯坦国会（Unicameral，First-Past-the-Post (FPTP)）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 18 适龄公民官方选民名册。",
+      "leadership_and_tenure": "宪法 (土庫曼) · 阿什哈巴德",
+      "dispute_adjudication": "选举争议由 土庫曼 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "125 · Central Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · 宪法依据",
+          "detail": "土庫曼 — 政府 / 部委制 (阿什哈巴德)"
+        },
+        {
+          "year": "Charter",
+          "title": "主要法律依据",
+          "detail": "宪法 (土庫曼)"
+        },
+        {
+          "year": "2023",
+          "title": "主办选举范围",
+          "detail": "2023-03-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "18",
+          "body": "依据国家选举法建立的 18 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "主办选举范围",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "负责管理 土库曼斯坦国会（Unicameral，First-Past-the-Post (FPTP)）的选举程序。"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Unicameral",
+          "body": "6 (5 Welayats & Ashgabat Capital City)"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "土庫曼 — 政府 / 部委制",
+          "body": "阿什哈巴德 (2005-01-01)"
+        }
+      ]
+    },
+    "TR": {
+      "name": "土耳其",
+      "capital": "安卡拉",
+      "emb_name": "最高選舉委員會",
+      "emb_native": "Yüksek Seçim Kurulu",
+      "chamber_name": "土耳其大国民议会",
+      "legal_citation": "宪法 (共和国 土耳其) (1982), 条 79",
+      "legal_summary": "最高選舉委員會 总部位于安卡拉，属于独立委员会。法律依据：宪法 (共和国 土耳其) (1982), 条 79。",
+      "elections_conducted": "负责管理 土耳其大国民议会（Unicameral，List Proportional Representation）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 18 适龄公民官方选民名册。",
+      "leadership_and_tenure": "宪法 (共和国 土耳其) (1982), 条 79 · 安卡拉",
+      "dispute_adjudication": "选举争议由 土耳其 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "600 · West Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · 宪法依据",
+          "detail": "最高選舉委員會 (安卡拉)"
+        },
+        {
+          "year": "Charter",
+          "title": "主要法律依据",
+          "detail": "宪法 (共和国 土耳其) (1982), 条 79"
+        },
+        {
+          "year": "2023",
+          "title": "主办选举范围",
+          "detail": "2023-05-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2018-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "18",
+          "body": "依据国家选举法建立的 18 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "主办选举范围",
+          "title": "List Proportional Representation",
+          "body": "负责管理 土耳其大国民议会（Unicameral，List Proportional Representation）的选举程序。"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Unicameral",
+          "body": "81 Provinces"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "最高選舉委員會",
+          "body": "安卡拉 (2018-06-01)"
+        }
+      ]
+    },
+    "UZ": {
+      "name": "乌兹别克斯坦",
+      "capital": "塔什干",
+      "emb_name": "乌兹别克斯坦 — 独立委员会",
+      "emb_native": "Oʻzbekiston Respublikasi Markaziy saylov komissiyasi",
+      "chamber_name": "最高议会",
+      "legal_citation": "宪法 (乌兹别克斯坦) (2023 修订)",
+      "legal_summary": "乌兹别克斯坦 — 独立委员会 总部位于塔什干，属于独立委员会。法律依据：宪法 (乌兹别克斯坦) (2023 修订)。",
+      "elections_conducted": "负责管理 最高议会（Bicameral，Parallel / Mixed Dual-Ballot）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 18 适龄公民官方选民名册。",
+      "leadership_and_tenure": "宪法 (乌兹别克斯坦) (2023 修订) · 塔什干",
+      "dispute_adjudication": "选举争议由 乌兹别克斯坦 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "150 · Central Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · 宪法依据",
+          "detail": "乌兹别克斯坦 — 独立委员会 (塔什干)"
+        },
+        {
+          "year": "Charter",
+          "title": "主要法律依据",
+          "detail": "宪法 (乌兹别克斯坦) (2023 修订)"
+        },
+        {
+          "year": "2024",
+          "title": "主办选举范围",
+          "detail": "2024-10-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2024-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "18",
+          "body": "依据国家选举法建立的 18 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "主办选举范围",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "负责管理 最高议会（Bicameral，Parallel / Mixed Dual-Ballot）的选举程序。"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Bicameral",
+          "body": "14 (12 Regions, Karakalpakstan Autonomous Republic & Tashkent City)"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "乌兹别克斯坦 — 独立委员会",
+          "body": "塔什干 (2024-11-01)"
+        }
+      ]
+    },
+    "VN": {
+      "name": "越南",
+      "capital": "河內",
+      "emb_name": "越南 — 政府 / 部委制",
+      "emb_native": "Hội đồng Bầu cử Quốc gia",
+      "chamber_name": "越南国会",
+      "legal_citation": "2013 宪法 (越南), 条 117",
+      "legal_summary": "越南 — 政府 / 部委制 总部位于河內，属于政府 / 部委制。法律依据：2013 宪法 (越南), 条 117。",
+      "elections_conducted": "负责管理 越南国会（Unicameral，Two-Round Majority）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 18 适龄公民官方选民名册。",
+      "leadership_and_tenure": "2013 宪法 (越南), 条 117 · 河內",
+      "dispute_adjudication": "选举争议由 越南 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1946",
+          "title": "主办选举范围",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2013",
+          "title": "主办选举范围",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2025",
+          "title": "主办选举范围",
+          "detail": "2026-03-15"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "18",
+          "body": "依据国家选举法建立的 18 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "主办选举范围",
+          "title": "Two-Round Majority",
+          "body": "负责管理 越南国会（Unicameral，Two-Round Majority）的选举程序。"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Unicameral",
+          "body": "34 (28 Provinces & 6 Centrally Governed Cities)"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "越南 — 政府 / 部委制",
+          "body": "河內 (2021-03-01)"
+        }
+      ]
+    },
+    "YE": {
+      "name": "也门",
+      "capital": "萨那",
+      "emb_name": "也门 — 独立委员会",
+      "emb_native": "اللجنة العليا للانتخابات والاستفتاء",
+      "chamber_name": "也门议会",
+      "legal_citation": "宪法 (也门) (1991, 修正 2001)",
+      "legal_summary": "也门 — 独立委员会 总部位于萨那，属于独立委员会。法律依据：宪法 (也门) (1991, 修正 2001)。",
+      "elections_conducted": "负责管理 也门议会（Bicameral，First-Past-the-Post (FPTP)）的选举程序。",
+      "voter_registry_model": "依据国家选举法建立的 18 适龄公民官方选民名册。",
+      "leadership_and_tenure": "宪法 (也门) (1991, 修正 2001) · 萨那",
+      "dispute_adjudication": "选举争议由 也门 宪法框架指定的法定法庭与法院裁决。",
+      "chamber_sub": "301 · West Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · 宪法依据",
+          "detail": "也门 — 独立委员会 (萨那)"
+        },
+        {
+          "year": "Charter",
+          "title": "主要法律依据",
+          "detail": "宪法 (也门) (1991, 修正 2001)"
+        },
+        {
+          "year": "2003",
+          "title": "主办选举范围",
+          "detail": "2003-04-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · 历史沿革",
+          "detail": "IPU Parline / Wikidata (2019-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "选民登记模式",
+          "title": "18",
+          "body": "依据国家选举法建立的 18 适龄公民官方选民名册。"
+        },
+        {
+          "kicker": "主办选举范围",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "负责管理 也门议会（Bicameral，First-Past-the-Post (FPTP)）的选举程序。"
+        },
+        {
+          "kicker": "行政区划",
+          "title": "Bicameral",
+          "body": "22 (21 Governorates & Amanat Al Asimah / Sana'a Municipality)"
+        },
+        {
+          "kicker": "官方国家机构",
+          "title": "也门 — 独立委员会",
+          "body": "萨那 (2019-03-01)"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,2860 @@
+{
+  "locale": "he",
+  "ui": {
+    "nav_atlas": "אטלס",
+    "nav_knowledge": "למידה וחידון",
+    "nav_search": "חיפוש",
+    "nav_countries": "מדינות",
+    "hero_kicker": "ELECTIQ // SOVEREIGN 48",
+    "hero_sub": "48 מדינות אסיה. אטלס אזרחי מרחבי אחד.",
+    "hero_enter": "כניסה לתערוכה",
+    "hero_vector": "מפה דו-ממדית",
+    "globe_label": "גלובוס תלת-ממדי",
+    "globe_pause": "השהה",
+    "globe_rotate": "סובב",
+    "legend_all": "הכל",
+    "scroll_explore": "גלול לחקירה",
+    "replay_intro": "נגן שוב",
+    "view_civic": "מבנה הפרלמנט ←",
+    "native_toggle_label": "כתב מקורי רשמי",
+    "locale_toggle_label": "שפה",
+    "act02_eyebrow": "פרק 02 · תיק חוקתי וגוף בחירות",
+    "act03_eyebrow": "פרק 03 · טריטוריה והיקף הפרלמנט",
+    "act04_eyebrow": "פרק 04 · זכות הבחירה",
+    "act04_title": "מפנקס הבוחרים למושב מוסמך",
+    "act04_title_consult": "מפנקס הבוחרים למושב מוסמך",
+    "tab_charter": "01 · בסיס חוקתי",
+    "tab_powers": "02 · סמכויות ופנקס בוחרים",
+    "tab_timeline": "03 · אבני דרך היסטוריות",
+    "field_legal_citation": "מסמך חוקי מרכזי",
+    "field_elections_conducted": "בחירות מנוהלות",
+    "field_voter_registry": "מודל רישום בוחרים",
+    "field_leadership": "הנהגה ומינוי",
+    "field_dispute": "יישוב מחלוקות",
+    "field_admin_territory": "חלוקה מנהלית",
+    "field_simple_majority": "רוב רגיל (50%+1)",
+    "field_two_thirds": "סף שני שלישים",
+    "field_full_chamber": "מלוא הבית",
+    "source_reference": "מקור רשמי",
+    "official_portal_btn": "פורטל רשמי",
+    "world_heritage": "אתר מורשת",
+    "official_authority": "רשות לאומית רשמית",
+    "archival_plates_title": "ארכיון אדריכלות ומורשת",
+    "archival_plates_sub": "ארכיון אדריכלות ומורשת",
+    "close_lightbox": "סגור",
+    "role_civic_seat": "רשות לאומית רשמית",
+    "role_judicial_or_chamber": "בית תחתון",
+    "role_cultural_monument": "אתר מורשת",
+    "lower_chamber": "בית תחתון",
+    "upper_chamber": "בית עליון",
+    "est": "נוסדה",
+    "age_label": "Age",
+    "open_btn": "Open",
+    "enter_btn": "Enter",
+    "non_electoral_badge": "מסגרת מייעצת / מוניציפלית",
+    "non_electoral_note": "מסגרת מייעצת / מוניציפלית",
+    "models": {
+      "Independent Commission": "ועדה עצמאית",
+      "Governmental / Ministry": "ממשלתי / משרד",
+      "Mixed Supervisory": "פיקוח מעורב",
+      "Consultative / Municipal Framework": "מסגרת מייעצת / מוניציפלית"
+    },
+    "models_short": {
+      "Independent Commission": "ועדה עצמאית",
+      "Governmental / Ministry": "ממשלתי",
+      "Mixed Supervisory": "פיקוח מעורב",
+      "Consultative / Municipal Framework": "מסגרת מייעצת"
+    },
+    "across_5_subregions": "בכל 5 תתי-האזורים",
+    "continue_atlas": "המשך באטלס",
+    "all_48_states": "כל 48 המדינות הריבוניות",
+    "footer_tagline": "האטלס החי",
+    "footer_about": "מוזיאון דיגיטלי ואטלס חוקתי המכסה את כל 48 מדינות אסיה הריבוניות.",
+    "footer_verify": "תמיד אמתו הליכי הצבעה מול רשויות הבחירות הלאומיות הרשמיות.",
+    "footer_nav_atlas": "Atlas Entrance (48 Nations)",
+    "footer_nav_knowledge": "למידה וחידון (48)",
+    "gallery_eyebrow": "Plate III · Civic Architecture & Heritage",
+    "gallery_title": "כל 48 הפרלמנטים והאתרים",
+    "gallery_sub": "Swipe or scrub across every sovereign Asian state's verified parliament or heritage landmark.",
+    "gallery_cluster_cta": "Explore 48-Flag Cluster",
+    "map_eyebrow": "Explore the Map",
+    "map_title": "מפה דו-ממדית אינטראקטיבית של 48 מדינות אסיה",
+    "map_sub": "Hover or tap any country (or small-state pin below) to see who runs elections and open its visual story.",
+    "map_small_states": "Small States:",
+    "dir_eyebrow": "Complete Collection",
+    "dir_title": "כל 48 מדינות אסיה הריבוניות",
+    "dir_all_models": "All Models",
+    "dir_search_ph": "Search country, EMB, capital...",
+    "dir_empty": "No sovereign Asian state matches your current filters.",
+    "dir_reset": "Reset filters",
+    "heritage_prefix": "מורשת",
+    "ribbon_aria": "Dual continuous strips of all 48 Asian flags and cultural heritage monuments",
+    "search_ph": "חיפוש ב-48 מדינות או ועדות…",
+    "search_empty": "No country matches",
+    "search_quiz_cta": "48-Flag Cluster & Quiz",
+    "knowledge_kicker": "למידה וחידון · 48",
+    "knowledge_title": "למידה וחידון",
+    "knowledge_sub": "מוזיאון דיגיטלי ואטלס חוקתי המכסה את כל 48 מדינות אסיה הריבוניות.",
+    "tab_cluster": "48 Countries",
+    "tab_quiz": "Quick Quiz",
+    "tab_handbook": "Ask & Search",
+    "sr_South Asia": "דרום אסיה",
+    "sr_East Asia": "מזרח אסיה",
+    "sr_Southeast Asia": "דרום-מזרח אסיה",
+    "sr_Central Asia": "מרכז אסיה",
+    "sr_West Asia": "מערב אסיה",
+    "verified_label": "מאומת דצמבר 2026",
+    "sources_heading": "מקורות ראשיים והערות"
+  },
+  "countries": {
+    "AE": {
+      "name": "איחוד האמירויות הערביות",
+      "capital": "אבו דאבי",
+      "emb_name": "איחוד האמירויות הערביות — מסגרת מייעצת / מוניציפלית",
+      "emb_native": "اللجنة الوطنية للانتخابات",
+      "chamber_name": "המועצה הפדרלית העליונה",
+      "legal_citation": "חוקה (איחוד האמירויות הערביות), סעיפים 68–92",
+      "legal_summary": "איחוד האמירויות הערביות — מסגרת מייעצת / מוניציפלית פועלת כמסגרת מייעצת / מוניציפלית שבסיסה באבו דאבי. בסיס משפטי: חוקה (איחוד האמירויות הערביות), סעיפים 68–92.",
+      "elections_conducted": "מנהלת הליכי בחירות עבור המועצה הפדרלית העליונה (Unicameral, Single Non-Transferable Vote (SNTV)).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל 25 על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "חוקה (איחוד האמירויות הערביות), סעיפים 68–92 · אבו דאבי",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של איחוד האמירויות הערביות.",
+      "chamber_sub": "מסגרת מייעצת / מוניציפלית",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · בסיס חוקתי",
+          "detail": "איחוד האמירויות הערביות — מסגרת מייעצת / מוניציפלית (אבו דאבי)"
+        },
+        {
+          "year": "Charter",
+          "title": "מסמך חוקי מרכזי",
+          "detail": "חוקה (איחוד האמירויות הערביות), סעיפים 68–92"
+        },
+        {
+          "year": "2023",
+          "title": "בחירות מנוהלות",
+          "detail": "2023-10-07"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2019-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "מסגרת מייעצת / מוניציפלית",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל 25 על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "הנהגה ומינוי",
+          "title": "חוקה (איחוד האמירויות הערביות), סעיפים 68–92",
+          "body": "אבו דאבי"
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Unicameral",
+          "body": "7 Emirates"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "איחוד האמירויות הערביות — מסגרת מייעצת / מוניציפלית",
+          "body": "אבו דאבי (2019-11-01)"
+        }
+      ]
+    },
+    "AF": {
+      "name": "אפגניסטן",
+      "capital": "קאבול",
+      "emb_name": "אפגניסטן — מסגרת מייעצת / מוניציפלית",
+      "emb_native": "د افغانستان د ټاکنو خپلواک کمیسیون",
+      "chamber_name": "Wolesi Jirga (House of the People)",
+      "legal_citation": "2004 חוקה (מושעה (2021))",
+      "legal_summary": "אפגניסטן — מסגרת מייעצת / מוניציפלית פועלת כמסגרת מייעצת / מוניציפלית שבסיסה בקאבול. בסיס משפטי: 2004 חוקה (מושעה (2021)).",
+      "elections_conducted": "מנהלת הליכי בחירות עבור Wolesi Jirga (House of the People) (Bicameral, Not applicable).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל N/A על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "2004 חוקה (מושעה (2021)) · קאבול",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של אפגניסטן.",
+      "chamber_sub": "מסגרת מייעצת / מוניציפלית",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · בסיס חוקתי",
+          "detail": "אפגניסטן — מסגרת מייעצת / מוניציפלית (קאבול)"
+        },
+        {
+          "year": "Charter",
+          "title": "מסמך חוקי מרכזי",
+          "detail": "2004 חוקה (מושעה (2021))"
+        },
+        {
+          "year": "2018",
+          "title": "בחירות מנוהלות",
+          "detail": "2018-10-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "מסגרת מייעצת / מוניציפלית",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל N/A על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "הנהגה ומינוי",
+          "title": "2004 חוקה (מושעה (2021))",
+          "body": "קאבול"
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Bicameral",
+          "body": "34 Provinces"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "אפגניסטן — מסגרת מייעצת / מוניציפלית",
+          "body": "קאבול (2018-10-01)"
+        }
+      ]
+    },
+    "AM": {
+      "name": "ארמניה",
+      "capital": "ירוואן",
+      "emb_name": "ארמניה — ועדה עצמאית",
+      "emb_native": "Հայաստանի Հանրապետության կենտրոնական ընտրական հանձնաժողով",
+      "chamber_name": "האספה הלאומית של ארמניה",
+      "legal_citation": "חוקה (ארמניה) (2015), סעיף 194",
+      "legal_summary": "ארמניה — ועדה עצמאית פועלת כועדה עצמאית שבסיסה בירוואן. בסיס משפטי: חוקה (ארמניה) (2015), סעיף 194.",
+      "elections_conducted": "מנהלת הליכי בחירות עבור האספה הלאומית של ארמניה (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "חוקה (ארמניה) (2015), סעיף 194 · ירוואן",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של ארמניה.",
+      "chamber_sub": "105 · West Asia",
+      "timeline": [
+        {
+          "year": "1995",
+          "title": "01 · בסיס חוקתי",
+          "detail": "ארמניה — ועדה עצמאית (ירוואן)"
+        },
+        {
+          "year": "Charter",
+          "title": "מסמך חוקי מרכזי",
+          "detail": "חוקה (ארמניה) (2015), סעיף 194"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "18",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "בחירות מנוהלות",
+          "title": "List Proportional Representation",
+          "body": "מנהלת הליכי בחירות עבור האספה הלאומית של ארמניה (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Unicameral",
+          "body": "11 (10 Marzer & Yerevan Capital)"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "ארמניה — ועדה עצמאית",
+          "body": "ירוואן (2026-06-07)"
+        }
+      ]
+    },
+    "AZ": {
+      "name": "אזרבייג'ן",
+      "capital": "באקו",
+      "emb_name": "אזרבייג'ן — ועדה עצמאית",
+      "emb_native": "Azərbaycan Respublikasının Mərkəzi Seçki Komissiyası",
+      "chamber_name": "הפרלמנט של אזרבייג'ן",
+      "legal_citation": "חוקה (אזרבייג'ן)",
+      "legal_summary": "אזרבייג'ן — ועדה עצמאית פועלת כועדה עצמאית שבסיסה בבאקו. בסיס משפטי: חוקה (אזרבייג'ן).",
+      "elections_conducted": "מנהלת הליכי בחירות עבור הפרלמנט של אזרבייג'ן (Unicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "חוקה (אזרבייג'ן) · באקו",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של אזרבייג'ן.",
+      "chamber_sub": "125 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · בסיס חוקתי",
+          "detail": "אזרבייג'ן — ועדה עצמאית (באקו)"
+        },
+        {
+          "year": "Charter",
+          "title": "מסמך חוקי מרכזי",
+          "detail": "חוקה (אזרבייג'ן)"
+        },
+        {
+          "year": "2024",
+          "title": "בחירות מנוהלות",
+          "detail": "2024-09-01"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "18",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "בחירות מנוהלות",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "מנהלת הליכי בחירות עבור הפרלמנט של אזרבייג'ן (Unicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Unicameral",
+          "body": "66 Districts, 12 Cities & 1 Autonomous Republic (Nakhchivan)"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "אזרבייג'ן — ועדה עצמאית",
+          "body": "באקו (2005-01-01)"
+        }
+      ]
+    },
+    "BD": {
+      "name": "בנגלדש",
+      "capital": "דאקה",
+      "emb_name": "בנגלדש — ועדה עצמאית",
+      "emb_native": "বাংলাদেশ নির্বাচন কমিশন",
+      "chamber_name": "הפרלמנט של בנגלדש",
+      "legal_citation": "חוקה (בנגלדש), סעיפים 118–126",
+      "legal_summary": "בנגלדש — ועדה עצמאית פועלת כועדה עצמאית שבסיסה בדאקה. בסיס משפטי: חוקה (בנגלדש), סעיפים 118–126.",
+      "elections_conducted": "מנהלת הליכי בחירות עבור הפרלמנט של בנגלדש (Unicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "חוקה (בנגלדש), סעיפים 118–126 · דאקה",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של בנגלדש.",
+      "chamber_sub": "350 · South Asia",
+      "timeline": [
+        {
+          "year": "1972",
+          "title": "01 · בסיס חוקתי",
+          "detail": "בנגלדש — ועדה עצמאית (דאקה)"
+        },
+        {
+          "year": "Charter",
+          "title": "מסמך חוקי מרכזי",
+          "detail": "חוקה (בנגלדש), סעיפים 118–126"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "18",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "בחירות מנוהלות",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "מנהלת הליכי בחירות עבור הפרלמנט של בנגלדש (Unicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Unicameral",
+          "body": "8 Divisions (64 Districts)"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "בנגלדש — ועדה עצמאית",
+          "body": "דאקה (2026-02-12)"
+        }
+      ]
+    },
+    "BH": {
+      "name": "בחריין",
+      "capital": "מנאמה",
+      "emb_name": "בחריין — ממשלתי / משרד",
+      "emb_native": "اللجنة العليا للإشراف على سلامة الانتخاب",
+      "chamber_name": "האספה הלאומית של בחריין",
+      "legal_citation": "2002 חוקה (בחריין)",
+      "legal_summary": "בחריין — ממשלתי / משרד פועלת כממשלתי / משרד שבסיסה במנאמה. בסיס משפטי: 2002 חוקה (בחריין).",
+      "elections_conducted": "מנהלת הליכי בחירות עבור האספה הלאומית של בחריין (Bicameral, Two-Round Majority).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל 20 על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "2002 חוקה (בחריין) · מנאמה",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של בחריין.",
+      "chamber_sub": "40 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · בסיס חוקתי",
+          "detail": "בחריין — ממשלתי / משרד (מנאמה)"
+        },
+        {
+          "year": "Charter",
+          "title": "מסמך חוקי מרכזי",
+          "detail": "2002 חוקה (בחריין)"
+        },
+        {
+          "year": "2022",
+          "title": "בחירות מנוהלות",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2022-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "20",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל 20 על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "בחירות מנוהלות",
+          "title": "Two-Round Majority",
+          "body": "מנהלת הליכי בחירות עבור האספה הלאומית של בחריין (Bicameral, Two-Round Majority)."
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Bicameral",
+          "body": "4 Governorates"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "בחריין — ממשלתי / משרד",
+          "body": "מנאמה (2022-11-01)"
+        }
+      ]
+    },
+    "BN": {
+      "name": "ברוניי",
+      "capital": "בנדר סרי בגוואן",
+      "emb_name": "ברוניי — מסגרת מייעצת / מוניציפלית",
+      "emb_native": "Majlis Mesyuarat Negeri",
+      "chamber_name": "מועצת השורא (ברוניי)",
+      "legal_citation": "1959 חוקה (מושעה (1962))",
+      "legal_summary": "ברוניי — מסגרת מייעצת / מוניציפלית פועלת כמסגרת מייעצת / מוניציפלית שבסיסה בבנדר סרי בגוואן. בסיס משפטי: 1959 חוקה (מושעה (1962)).",
+      "elections_conducted": "מנהלת הליכי בחירות עבור מועצת השורא (ברוניי) (Unicameral, Consultative (Appointed Council)).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל N/A על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "1959 חוקה (מושעה (1962)) · בנדר סרי בגוואן",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של ברוניי.",
+      "chamber_sub": "מסגרת מייעצת / מוניציפלית",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "מסמך חוקי מרכזי",
+          "detail": "1959 חוקה (מושעה (1962))"
+        },
+        {
+          "year": "2023",
+          "title": "בחירות מנוהלות",
+          "detail": "2023-01-20"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2023-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "מסגרת מייעצת / מוניציפלית",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל N/A על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "הנהגה ומינוי",
+          "title": "1959 חוקה (מושעה (1962))",
+          "body": "בנדר סרי בגוואן"
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Unicameral",
+          "body": "4 Districts (Daerah)"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "ברוניי — מסגרת מייעצת / מוניציפלית",
+          "body": "בנדר סרי בגוואן (2023-05-01)"
+        }
+      ]
+    },
+    "BT": {
+      "name": "בהוטן",
+      "capital": "טהימפהו",
+      "emb_name": "בהוטן — ועדה עצמאית",
+      "emb_native": "རྒྱལ་ཡོངས་འོས་བསྡུའི་ལྷན་ཚོགས།",
+      "chamber_name": "הפרלמנט של בהוטן",
+      "legal_citation": "חוקה (ממלכה בהוטן), סעיף 24",
+      "legal_summary": "בהוטן — ועדה עצמאית פועלת כועדה עצמאית שבסיסה בטהימפהו. בסיס משפטי: חוקה (ממלכה בהוטן), סעיף 24.",
+      "elections_conducted": "מנהלת הליכי בחירות עבור הפרלמנט של בהוטן (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "חוקה (ממלכה בהוטן), סעיף 24 · טהימפהו",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של בהוטן.",
+      "chamber_sub": "47 · South Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · בסיס חוקתי",
+          "detail": "בהוטן — ועדה עצמאית (טהימפהו)"
+        },
+        {
+          "year": "Charter",
+          "title": "מסמך חוקי מרכזי",
+          "detail": "חוקה (ממלכה בהוטן), סעיף 24"
+        },
+        {
+          "year": "2024",
+          "title": "בחירות מנוהלות",
+          "detail": "2024-01-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "18",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "בחירות מנוהלות",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "מנהלת הליכי בחירות עבור הפרלמנט של בהוטן (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Bicameral",
+          "body": "20 Dzongkhags (Districts)"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "בהוטן — ועדה עצמאית",
+          "body": "טהימפהו (2018-10-01)"
+        }
+      ]
+    },
+    "CN": {
+      "name": "הרפובליקה העממית של סין",
+      "capital": "בייג'ינג",
+      "emb_name": "הרפובליקה העממית של סין — ממשלתי / משרד",
+      "emb_native": "全国人民代表大会常务委员会",
+      "chamber_name": "הקונגרס הלאומי העממי",
+      "legal_citation": "חוקה (רפובליקה עממית הרפובליקה העממית של סין) (1982)",
+      "legal_summary": "הרפובליקה העממית של סין — ממשלתי / משרד פועלת כממשלתי / משרד שבסיסה בבייג'ינג. בסיס משפטי: חוקה (רפובליקה עממית הרפובליקה העממית של סין) (1982).",
+      "elections_conducted": "מנהלת הליכי בחירות עבור הקונגרס הלאומי העממי (Unicameral, Indirect Tiered Congress).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "חוקה (רפובליקה עממית הרפובליקה העממית של סין) (1982) · בייג'ינג",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של הרפובליקה העממית של סין.",
+      "chamber_sub": "2,977 · East Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · בסיס חוקתי",
+          "detail": "הרפובליקה העממית של סין — ממשלתי / משרד (בייג'ינג)"
+        },
+        {
+          "year": "Charter",
+          "title": "מסמך חוקי מרכזי",
+          "detail": "חוקה (רפובליקה עממית הרפובליקה העממית של סין) (1982)"
+        },
+        {
+          "year": "2023",
+          "title": "בחירות מנוהלות",
+          "detail": "2023-03-05"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "18",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "בחירות מנוהלות",
+          "title": "Indirect Tiered Congress",
+          "body": "מנהלת הליכי בחירות עבור הקונגרס הלאומי העממי (Unicameral, Indirect Tiered Congress)."
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Unicameral",
+          "body": "34 (23 Provinces, 5 Autonomous Regions, 4 Municipalities & 2 SARs)"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "הרפובליקה העממית של סין — ממשלתי / משרד",
+          "body": "בייג'ינג (2020-01-01)"
+        }
+      ]
+    },
+    "CY": {
+      "name": "קפריסין",
+      "capital": "ניקוסיה",
+      "emb_name": "קפריסין — ממשלתי / משרד",
+      "emb_native": "Κεντρική Υπηρεσία Εκλογών",
+      "chamber_name": "בית הנבחרים של קפריסין",
+      "legal_citation": "חוקה (רפובליקה קפריסין) (1960), סעיף 62",
+      "legal_summary": "קפריסין — ממשלתי / משרד פועלת כממשלתי / משרד שבסיסה בניקוסיה. בסיס משפטי: חוקה (רפובליקה קפריסין) (1960), סעיף 62.",
+      "elections_conducted": "מנהלת הליכי בחירות עבור בית הנבחרים של קפריסין (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "חוקה (רפובליקה קפריסין) (1960), סעיף 62 · ניקוסיה",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של קפריסין.",
+      "chamber_sub": "56 · West Asia",
+      "timeline": [
+        {
+          "year": "1960",
+          "title": "01 · בסיס חוקתי",
+          "detail": "קפריסין — ממשלתי / משרד (ניקוסיה)"
+        },
+        {
+          "year": "Charter",
+          "title": "מסמך חוקי מרכזי",
+          "detail": "חוקה (רפובליקה קפריסין) (1960), סעיף 62"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "18",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "בחירות מנוהלות",
+          "title": "List Proportional Representation",
+          "body": "מנהלת הליכי בחירות עבור בית הנבחרים של קפריסין (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "קפריסין — ממשלתי / משרד",
+          "body": "ניקוסיה (2021-06-01)"
+        }
+      ]
+    },
+    "GE": {
+      "name": "גאורגיה",
+      "capital": "טביליסי",
+      "emb_name": "גאורגיה — ועדה עצמאית",
+      "emb_native": "საქართველოს ცენტრალური საარჩევნო კომისია",
+      "chamber_name": "הפרלמנט של גאורגיה",
+      "legal_citation": "חוקה (גאורגיה)",
+      "legal_summary": "גאורגיה — ועדה עצמאית פועלת כועדה עצמאית שבסיסה בטביליסי. בסיס משפטי: חוקה (גאורגיה).",
+      "elections_conducted": "מנהלת הליכי בחירות עבור הפרלמנט של גאורגיה (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "חוקה (גאורגיה) · טביליסי",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של גאורגיה.",
+      "chamber_sub": "150 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · בסיס חוקתי",
+          "detail": "גאורגיה — ועדה עצמאית (טביליסי)"
+        },
+        {
+          "year": "Charter",
+          "title": "מסמך חוקי מרכזי",
+          "detail": "חוקה (גאורגיה)"
+        },
+        {
+          "year": "2024",
+          "title": "בחירות מנוהלות",
+          "detail": "2024-10-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "18",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "בחירות מנוהלות",
+          "title": "List Proportional Representation",
+          "body": "מנהלת הליכי בחירות עבור הפרלמנט של גאורגיה (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Unicameral",
+          "body": "12 (9 Regions, 2 Autonomous Republics & Tbilisi Capital)"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "גאורגיה — ועדה עצמאית",
+          "body": "טביליסי (2005-01-01)"
+        }
+      ]
+    },
+    "ID": {
+      "name": "אינדונזיה",
+      "capital": "ג'קרטה",
+      "emb_name": "אינדונזיה — ועדה עצמאית",
+      "emb_native": "Komisi Pemilihan Umum Republik Indonesia",
+      "chamber_name": "האסיפה המייעצת של העם",
+      "legal_citation": "1945 חוקה (סעיף 22E)",
+      "legal_summary": "אינדונזיה — ועדה עצמאית פועלת כועדה עצמאית שבסיסה בג'קרטה. בסיס משפטי: 1945 חוקה (סעיף 22E).",
+      "elections_conducted": "מנהלת הליכי בחירות עבור האסיפה המייעצת של העם (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל 17 על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "1945 חוקה (סעיף 22E) · ג'קרטה",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של אינדונזיה.",
+      "chamber_sub": "580 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · בסיס חוקתי",
+          "detail": "אינדונזיה — ועדה עצמאית (ג'קרטה)"
+        },
+        {
+          "year": "Charter",
+          "title": "מסמך חוקי מרכזי",
+          "detail": "1945 חוקה (סעיף 22E)"
+        },
+        {
+          "year": "2024",
+          "title": "בחירות מנוהלות",
+          "detail": "2024-02-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "17",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל 17 על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "בחירות מנוהלות",
+          "title": "List Proportional Representation",
+          "body": "מנהלת הליכי בחירות עבור האסיפה המייעצת של העם (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Unicameral",
+          "body": "38 Provinces (including Special Regions)"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "אינדונזיה — ועדה עצמאית",
+          "body": "ג'קרטה (2024-02-01)"
+        }
+      ]
+    },
+    "IL": {
+      "name": "ישראל",
+      "capital": "ירושלים",
+      "emb_name": "ועדת הבחירות המרכזית",
+      "emb_native": "ועדת הבחירות המרכזית",
+      "chamber_name": "הכנסת",
+      "legal_citation": "חוק יסוד: הכנסת (1958)",
+      "legal_summary": "ועדת הבחירות המרכזית פועלת כפיקוח מעורב שבסיסה בירושלים. בסיס משפטי: חוק יסוד: הכנסת (1958).",
+      "elections_conducted": "מנהלת הליכי בחירות עבור הכנסת (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "חוק יסוד: הכנסת (1958) · ירושלים",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של ישראל.",
+      "chamber_sub": "120 · West Asia",
+      "timeline": [
+        {
+          "year": "1949",
+          "title": "01 · בסיס חוקתי",
+          "detail": "ועדת הבחירות המרכזית (ירושלים)"
+        },
+        {
+          "year": "Charter",
+          "title": "מסמך חוקי מרכזי",
+          "detail": "חוק יסוד: הכנסת (1958)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "18",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "בחירות מנוהלות",
+          "title": "List Proportional Representation",
+          "body": "מנהלת הליכי בחירות עבור הכנסת (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "ועדת הבחירות המרכזית",
+          "body": "ירושלים (2005-01-01)"
+        }
+      ]
+    },
+    "IN": {
+      "name": "הודו",
+      "capital": "ניו דלהי",
+      "emb_name": "ועדת הבחירות של הודו",
+      "emb_native": "भारत निर्वाचन आयोग",
+      "chamber_name": "הפרלמנט ההודי",
+      "legal_citation": "חוקה (הודו), סעיף 324",
+      "legal_summary": "ועדת הבחירות של הודו פועלת כועדה עצמאית שבסיסה בניו דלהי. בסיס משפטי: חוקה (הודו), סעיף 324.",
+      "elections_conducted": "מנהלת הליכי בחירות עבור הפרלמנט ההודי (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "חוקה (הודו), סעיף 324 · ניו דלהי",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של הודו.",
+      "chamber_sub": "543 · South Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · בסיס חוקתי",
+          "detail": "חוקה (הודו), סעיף 324 · 1950"
+        },
+        {
+          "year": "1951",
+          "title": "מסמך חוקי מרכזי",
+          "detail": "ועדת הבחירות של הודו · 1951"
+        },
+        {
+          "year": "2013",
+          "title": "EVM + VVPAT",
+          "detail": "EVM + VVPAT · 2013"
+        },
+        {
+          "year": "2023",
+          "title": "הנהגה ומינוי",
+          "detail": "ועדת הבחירות של הודו · 2023"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "18",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "בחירות מנוהלות",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "מנהלת הליכי בחירות עבור הפרלמנט ההודי (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Bicameral",
+          "body": "36 (28 States & 8 Union Territories)"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "ועדת הבחירות של הודו",
+          "body": "ניו דלהי (2022-08-01)"
+        }
+      ]
+    },
+    "IQ": {
+      "name": "עיראק",
+      "capital": "בגדאד",
+      "emb_name": "עיראק — ועדה עצמאית",
+      "emb_native": "المفوضية العليا المستقلة للانتخابات",
+      "chamber_name": "בית הנבחרים של עיראק",
+      "legal_citation": "2005 חוקה (עיראק), סעיף 102",
+      "legal_summary": "עיראק — ועדה עצמאית פועלת כועדה עצמאית שבסיסה בבגדאד. בסיס משפטי: 2005 חוקה (עיראק), סעיף 102.",
+      "elections_conducted": "מנהלת הליכי בחירות עבור בית הנבחרים של עיראק (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "2005 חוקה (עיראק), סעיף 102 · בגדאד",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של עיראק.",
+      "chamber_sub": "329 · West Asia",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · בסיס חוקתי",
+          "detail": "עיראק — ועדה עצמאית (בגדאד)"
+        },
+        {
+          "year": "Charter",
+          "title": "מסמך חוקי מרכזי",
+          "detail": "2005 חוקה (עיראק), סעיף 102"
+        },
+        {
+          "year": "2025",
+          "title": "בחירות מנוהלות",
+          "detail": "2025-11-11"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2022-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "18",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "בחירות מנוהלות",
+          "title": "Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)",
+          "body": "מנהלת הליכי בחירות עבור בית הנבחרים של עיראק (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7))."
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Unicameral",
+          "body": "19 Governorates (including 4 in Kurdistan Region)"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "עיראק — ועדה עצמאית",
+          "body": "בגדאד (2022-01-01)"
+        }
+      ]
+    },
+    "IR": {
+      "name": "איראן",
+      "capital": "טהראן",
+      "emb_name": "מועצת שומרי החוקה",
+      "emb_native": "شورای نگهبان و ستاد انتخابات کشور",
+      "chamber_name": "מג'לס",
+      "legal_citation": "חוקה (רפובליקה איסלאמית איראן), סעיף 99",
+      "legal_summary": "מועצת שומרי החוקה פועלת כפיקוח מעורב שבסיסה בטהראן. בסיס משפטי: חוקה (רפובליקה איסלאמית איראן), סעיף 99.",
+      "elections_conducted": "מנהלת הליכי בחירות עבור מג'לס (Unicameral, Two-Round Majority).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "חוקה (רפובליקה איסלאמית איראן), סעיף 99 · טהראן",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של איראן.",
+      "chamber_sub": "290 · South Asia",
+      "timeline": [
+        {
+          "year": "1979",
+          "title": "01 · בסיס חוקתי",
+          "detail": "מועצת שומרי החוקה (טהראן)"
+        },
+        {
+          "year": "Charter",
+          "title": "מסמך חוקי מרכזי",
+          "detail": "חוקה (רפובליקה איסלאמית איראן), סעיף 99"
+        },
+        {
+          "year": "2024",
+          "title": "בחירות מנוהלות",
+          "detail": "2024-05-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2022-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "18",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "בחירות מנוהלות",
+          "title": "Two-Round Majority",
+          "body": "מנהלת הליכי בחירות עבור מג'לס (Unicameral, Two-Round Majority)."
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Unicameral",
+          "body": "31 Provinces"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "מועצת שומרי החוקה",
+          "body": "טהראן (2022-05-01)"
+        }
+      ]
+    },
+    "JO": {
+      "name": "ירדן",
+      "capital": "עמאן",
+      "emb_name": "ירדן — ועדה עצמאית",
+      "emb_native": "الهيئة المستقلة للانتخاب",
+      "chamber_name": "הפרלמנט הירדני",
+      "legal_citation": "חוקה (ירדן) (2011 תיקונים), סעיף 67",
+      "legal_summary": "ירדן — ועדה עצמאית פועלת כועדה עצמאית שבסיסה בעמאן. בסיס משפטי: חוקה (ירדן) (2011 תיקונים), סעיף 67.",
+      "elections_conducted": "מנהלת הליכי בחירות עבור הפרלמנט הירדני (Bicameral, Parallel / Mixed Dual-Ballot).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "חוקה (ירדן) (2011 תיקונים), סעיף 67 · עמאן",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של ירדן.",
+      "chamber_sub": "138 · West Asia",
+      "timeline": [
+        {
+          "year": "2012",
+          "title": "01 · בסיס חוקתי",
+          "detail": "ירדן — ועדה עצמאית (עמאן)"
+        },
+        {
+          "year": "Charter",
+          "title": "מסמך חוקי מרכזי",
+          "detail": "חוקה (ירדן) (2011 תיקונים), סעיף 67"
+        },
+        {
+          "year": "2024",
+          "title": "בחירות מנוהלות",
+          "detail": "2024-09-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2024-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "18",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "בחירות מנוהלות",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "מנהלת הליכי בחירות עבור הפרלמנט הירדני (Bicameral, Parallel / Mixed Dual-Ballot)."
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Bicameral",
+          "body": "12 Governorates"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "ירדן — ועדה עצמאית",
+          "body": "עמאן (2024-10-01)"
+        }
+      ]
+    },
+    "JP": {
+      "name": "יפן",
+      "capital": "טוקיו",
+      "emb_name": "יפן — ממשלתי / משרד",
+      "emb_native": "中央選挙管理会",
+      "chamber_name": "הפרלמנט של יפן",
+      "legal_citation": "חוקה (יפן) (1947), סעיפים 43–47",
+      "legal_summary": "יפן — ממשלתי / משרד פועלת כממשלתי / משרד שבסיסה בטוקיו. בסיס משפטי: חוקה (יפן) (1947), סעיפים 43–47.",
+      "elections_conducted": "מנהלת הליכי בחירות עבור הפרלמנט של יפן (Bicameral, Parallel / Mixed Dual-Ballot).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "חוקה (יפן) (1947), סעיפים 43–47 · טוקיו",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של יפן.",
+      "chamber_sub": "465 · East Asia",
+      "timeline": [
+        {
+          "year": "1952",
+          "title": "01 · בסיס חוקתי",
+          "detail": "יפן — ממשלתי / משרד (טוקיו)"
+        },
+        {
+          "year": "Charter",
+          "title": "מסמך חוקי מרכזי",
+          "detail": "חוקה (יפן) (1947), סעיפים 43–47"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "18",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "בחירות מנוהלות",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "מנהלת הליכי בחירות עבור הפרלמנט של יפן (Bicameral, Parallel / Mixed Dual-Ballot)."
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Bicameral",
+          "body": "47 Prefectures"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "יפן — ממשלתי / משרד",
+          "body": "טוקיו (2022-07-01)"
+        }
+      ]
+    },
+    "KG": {
+      "name": "קירגיזסטן",
+      "capital": "בישקק",
+      "emb_name": "קירגיזסטן — ועדה עצמאית",
+      "emb_native": "Кыргыз Республикасынын Борбордук шайлоо комиссиясы",
+      "chamber_name": "המועצה העליונה",
+      "legal_citation": "חוקה (קירגיזסטן) (2021), סעיפים 2 & 107",
+      "legal_summary": "קירגיזסטן — ועדה עצמאית פועלת כועדה עצמאית שבסיסה בבישקק. בסיס משפטי: חוקה (קירגיזסטן) (2021), סעיפים 2 & 107.",
+      "elections_conducted": "מנהלת הליכי בחירות עבור המועצה העליונה (Unicameral, Single Non-Transferable Vote (SNTV)).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "חוקה (קירגיזסטן) (2021), סעיפים 2 & 107 · בישקק",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של קירגיזסטן.",
+      "chamber_sub": "90 · Central Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · בסיס חוקתי",
+          "detail": "קירגיזסטן — ועדה עצמאית (בישקק)"
+        },
+        {
+          "year": "Charter",
+          "title": "מסמך חוקי מרכזי",
+          "detail": "חוקה (קירגיזסטן) (2021), סעיפים 2 & 107"
+        },
+        {
+          "year": "2025",
+          "title": "בחירות מנוהלות",
+          "detail": "2025-11-30"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2021-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "18",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "בחירות מנוהלות",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "מנהלת הליכי בחירות עבור המועצה העליונה (Unicameral, Single Non-Transferable Vote (SNTV))."
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Unicameral",
+          "body": "9 (7 Regions & 2 Cities: Bishkek, Osh)"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "קירגיזסטן — ועדה עצמאית",
+          "body": "בישקק (2021-11-01)"
+        }
+      ]
+    },
+    "KH": {
+      "name": "קמבודיה",
+      "capital": "פנום פן",
+      "emb_name": "קמבודיה — ועדה עצמאית",
+      "emb_native": "គណៈកម្មាធិការជាតិរៀបចំការបោះឆ្នោត",
+      "chamber_name": "הפרלמנט של קמבודיה",
+      "legal_citation": "חוקה (קמבודיה) (סעיף 150 חדש)",
+      "legal_summary": "קמבודיה — ועדה עצמאית פועלת כועדה עצמאית שבסיסה בפנום פן. בסיס משפטי: חוקה (קמבודיה) (סעיף 150 חדש).",
+      "elections_conducted": "מנהלת הליכי בחירות עבור הפרלמנט של קמבודיה (Bicameral, List Proportional Representation).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "חוקה (קמבודיה) (סעיף 150 חדש) · פנום פן",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של קמבודיה.",
+      "chamber_sub": "125 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1997",
+          "title": "01 · בסיס חוקתי",
+          "detail": "קמבודיה — ועדה עצמאית (פנום פן)"
+        },
+        {
+          "year": "Charter",
+          "title": "מסמך חוקי מרכזי",
+          "detail": "חוקה (קמבודיה) (סעיף 150 חדש)"
+        },
+        {
+          "year": "2023",
+          "title": "בחירות מנוהלות",
+          "detail": "2023-07-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2019-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "18",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "בחירות מנוהלות",
+          "title": "List Proportional Representation",
+          "body": "מנהלת הליכי בחירות עבור הפרלמנט של קמבודיה (Bicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Bicameral",
+          "body": "25 (24 Provinces & Phnom Penh Municipality)"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "קמבודיה — ועדה עצמאית",
+          "body": "פנום פן (2019-12-01)"
+        }
+      ]
+    },
+    "KP": {
+      "name": "קוריאה הצפונית",
+      "capital": "פיונגיאנג",
+      "emb_name": "קוריאה הצפונית — ממשלתי / משרד",
+      "emb_native": "조선민주주의인민공화국 중앙선거지도위원회",
+      "chamber_name": "אספת העם העליונה",
+      "legal_citation": "חוקה סוציאליסטית (קוריאה הצפונית)",
+      "legal_summary": "קוריאה הצפונית — ממשלתי / משרד פועלת כממשלתי / משרד שבסיסה בפיונגיאנג. בסיס משפטי: חוקה סוציאליסטית (קוריאה הצפונית).",
+      "elections_conducted": "מנהלת הליכי בחירות עבור אספת העם העליונה (Unicameral, Single-Candidate Constituency (State-Guided)).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל 17 על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "חוקה סוציאליסטית (קוריאה הצפונית) · פיונגיאנג",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של קוריאה הצפונית.",
+      "chamber_sub": "687 · East Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "מסמך חוקי מרכזי",
+          "detail": "חוקה סוציאליסטית (קוריאה הצפונית)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "17",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל 17 על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "בחירות מנוהלות",
+          "title": "Single-Candidate Constituency (State-Guided)",
+          "body": "מנהלת הליכי בחירות עבור אספת העם העליונה (Unicameral, Single-Candidate Constituency (State-Guided))."
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Unicameral",
+          "body": "9 Provinces & 4 Special Cities"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "קוריאה הצפונית — ממשלתי / משרד",
+          "body": "פיונגיאנג (2005-01-01)"
+        }
+      ]
+    },
+    "KR": {
+      "name": "קוריאה הדרומית",
+      "capital": "סיאול",
+      "emb_name": "קוריאה הדרומית — ועדה עצמאית",
+      "emb_native": "중앙선거관리위원회",
+      "chamber_name": "האספה הלאומית של קוריאה הדרומית",
+      "legal_citation": "חוקה רפובליקה Korea, סעיפים 114–116",
+      "legal_summary": "קוריאה הדרומית — ועדה עצמאית פועלת כועדה עצמאית שבסיסה בסיאול. בסיס משפטי: חוקה רפובליקה Korea, סעיפים 114–116.",
+      "elections_conducted": "מנהלת הליכי בחירות עבור האספה הלאומית של קוריאה הדרומית (Unicameral, Semi-Mixed-Member Proportional).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "חוקה רפובליקה Korea, סעיפים 114–116 · סיאול",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של קוריאה הדרומית.",
+      "chamber_sub": "300 · East Asia",
+      "timeline": [
+        {
+          "year": "1963",
+          "title": "01 · בסיס חוקתי",
+          "detail": "קוריאה הדרומית — ועדה עצמאית (סיאול)"
+        },
+        {
+          "year": "Charter",
+          "title": "מסמך חוקי מרכזי",
+          "detail": "חוקה רפובליקה Korea, סעיפים 114–116"
+        },
+        {
+          "year": "2024",
+          "title": "בחירות מנוהלות",
+          "detail": "2024-04-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "18",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "בחירות מנוהלות",
+          "title": "Semi-Mixed-Member Proportional",
+          "body": "מנהלת הליכי בחירות עבור האספה הלאומית של קוריאה הדרומית (Unicameral, Semi-Mixed-Member Proportional)."
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Unicameral",
+          "body": "17 (9 Provinces, 6 Metropolitan Cities, 1 Special City & 1 Self-Governing City)"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "קוריאה הדרומית — ועדה עצמאית",
+          "body": "סיאול (2005-01-01)"
+        }
+      ]
+    },
+    "KW": {
+      "name": "כווית",
+      "capital": "כווית סיטי",
+      "emb_name": "כווית — ממשלתי / משרד",
+      "emb_native": "إدارة شؤون الانتخابات",
+      "chamber_name": "המועצה הלאומית של כווית",
+      "legal_citation": "1962 חוקה (כווית) (מושעה (2024))",
+      "legal_summary": "כווית — ממשלתי / משרד פועלת כממשלתי / משרד שבסיסה בכווית סיטי. בסיס משפטי: 1962 חוקה (כווית) (מושעה (2024)).",
+      "elections_conducted": "מנהלת הליכי בחירות עבור המועצה הלאומית של כווית (Unicameral, Single Non-Transferable Vote (SNTV)).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל 21 על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "1962 חוקה (כווית) (מושעה (2024)) · כווית סיטי",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של כווית.",
+      "chamber_sub": "65 · West Asia",
+      "timeline": [
+        {
+          "year": "1962",
+          "title": "01 · בסיס חוקתי",
+          "detail": "כווית — ממשלתי / משרד (כווית סיטי)"
+        },
+        {
+          "year": "Charter",
+          "title": "מסמך חוקי מרכזי",
+          "detail": "1962 חוקה (כווית) (מושעה (2024))"
+        },
+        {
+          "year": "2024",
+          "title": "בחירות מנוהלות",
+          "detail": "2024-04-04"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "21",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל 21 על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "בחירות מנוהלות",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "מנהלת הליכי בחירות עבור המועצה הלאומית של כווית (Unicameral, Single Non-Transferable Vote (SNTV))."
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Unicameral",
+          "body": "6 Governorates"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "כווית — ממשלתי / משרד",
+          "body": "כווית סיטי (2024-02-01)"
+        }
+      ]
+    },
+    "KZ": {
+      "name": "קזחסטן",
+      "capital": "אסטנה",
+      "emb_name": "קזחסטן — ועדה עצמאית",
+      "emb_native": "Қазақстан Республикасы Орталық сайлау комиссиясы",
+      "chamber_name": "הפרלמנט של קזחסטן",
+      "legal_citation": "2026 מתוקן חוקה (קזחסטן)",
+      "legal_summary": "קזחסטן — ועדה עצמאית פועלת כועדה עצמאית שבסיסה באסטנה. בסיס משפטי: 2026 מתוקן חוקה (קזחסטן).",
+      "elections_conducted": "מנהלת הליכי בחירות עבור הפרלמנט של קזחסטן (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "2026 מתוקן חוקה (קזחסטן) · אסטנה",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של קזחסטן.",
+      "chamber_sub": "145 · Central Asia",
+      "timeline": [
+        {
+          "year": "1993",
+          "title": "בחירות מנוהלות",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "1995",
+          "title": "01 · בסיס חוקתי",
+          "detail": "קזחסטן — ועדה עצמאית (אסטנה)"
+        },
+        {
+          "year": "2023",
+          "title": "בחירות מנוהלות",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2026-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "18",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "בחירות מנוהלות",
+          "title": "List Proportional Representation",
+          "body": "מנהלת הליכי בחירות עבור הפרלמנט של קזחסטן (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Unicameral",
+          "body": "20 (17 Regions & 3 Cities: Astana, Almaty, Shymkent)"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "קזחסטן — ועדה עצמאית",
+          "body": "אסטנה (2026-07-01)"
+        }
+      ]
+    },
+    "LA": {
+      "name": "לאוס",
+      "capital": "ויינטיאן",
+      "emb_name": "לאוס — ממשלתי / משרד",
+      "emb_native": "ຄະນະກຳມະການເລືອກຕັ້ງລະດັບຊາດ",
+      "chamber_name": "האספה הלאומית",
+      "legal_citation": "חוקה (לאוס)",
+      "legal_summary": "לאוס — ממשלתי / משרד פועלת כממשלתי / משרד שבסיסה בויינטיאן. בסיס משפטי: חוקה (לאוס).",
+      "elections_conducted": "מנהלת הליכי בחירות עבור האספה הלאומית (Unicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "חוקה (לאוס) · ויינטיאן",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של לאוס.",
+      "chamber_sub": "175 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "מסמך חוקי מרכזי",
+          "detail": "חוקה (לאוס)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "18",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "בחירות מנוהלות",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "מנהלת הליכי בחירות עבור האספה הלאומית (Unicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Unicameral",
+          "body": "18 (17 Provinces & Vientiane Prefecture)"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "לאוס — ממשלתי / משרד",
+          "body": "ויינטיאן (2026-02-22)"
+        }
+      ]
+    },
+    "LB": {
+      "name": "לבנון",
+      "capital": "ביירות",
+      "emb_name": "לבנון — פיקוח מעורב",
+      "emb_native": "هيئة الإشراف على الانتخابات",
+      "chamber_name": "הפרלמנט הלבנוני",
+      "legal_citation": "חוקה (לבנון)",
+      "legal_summary": "לבנון — פיקוח מעורב פועלת כפיקוח מעורב שבסיסה בביירות. בסיס משפטי: חוקה (לבנון).",
+      "elections_conducted": "מנהלת הליכי בחירות עבור הפרלמנט הלבנוני (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל 21 על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "חוקה (לבנון) · ביירות",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של לבנון.",
+      "chamber_sub": "128 · West Asia",
+      "timeline": [
+        {
+          "year": "2017",
+          "title": "01 · בסיס חוקתי",
+          "detail": "לבנון — פיקוח מעורב (ביירות)"
+        },
+        {
+          "year": "Charter",
+          "title": "מסמך חוקי מרכזי",
+          "detail": "חוקה (לבנון)"
+        },
+        {
+          "year": "2022",
+          "title": "בחירות מנוהלות",
+          "detail": "2022-05-15"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "21",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל 21 על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "בחירות מנוהלות",
+          "title": "List Proportional Representation",
+          "body": "מנהלת הליכי בחירות עבור הפרלמנט הלבנוני (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Unicameral",
+          "body": "9 Governorates"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "לבנון — פיקוח מעורב",
+          "body": "ביירות (2020-01-01)"
+        }
+      ]
+    },
+    "LK": {
+      "name": "סרי לנקה",
+      "capital": "קולומבו",
+      "emb_name": "סרי לנקה — ועדה עצמאית",
+      "emb_native": "මැතිවරණ කොමිෂන් සභාව",
+      "chamber_name": "הפרלמנט של סרי לנקה",
+      "legal_citation": "חוקה (סרי לנקה), פרק XIV A (19th & 21st תיקונים)",
+      "legal_summary": "סרי לנקה — ועדה עצמאית פועלת כועדה עצמאית שבסיסה בקולומבו. בסיס משפטי: חוקה (סרי לנקה), פרק XIV A (19th & 21st תיקונים).",
+      "elections_conducted": "מנהלת הליכי בחירות עבור הפרלמנט של סרי לנקה (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "חוקה (סרי לנקה), פרק XIV A (19th & 21st תיקונים) · קולומבו",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של סרי לנקה.",
+      "chamber_sub": "225 · South Asia",
+      "timeline": [
+        {
+          "year": "2015",
+          "title": "01 · בסיס חוקתי",
+          "detail": "סרי לנקה — ועדה עצמאית (קולומבו)"
+        },
+        {
+          "year": "Charter",
+          "title": "מסמך חוקי מרכזי",
+          "detail": "חוקה (סרי לנקה), פרק XIV A (19th & 21st תיקונים)"
+        },
+        {
+          "year": "2024",
+          "title": "בחירות מנוהלות",
+          "detail": "2024-11-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "18",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "בחירות מנוהלות",
+          "title": "List Proportional Representation",
+          "body": "מנהלת הליכי בחירות עבור הפרלמנט של סרי לנקה (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Unicameral",
+          "body": "9 Provinces (25 Districts)"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "סרי לנקה — ועדה עצמאית",
+          "body": "קולומבו (2005-01-01)"
+        }
+      ]
+    },
+    "MM": {
+      "name": "מיאנמר",
+      "capital": "נייפידאו",
+      "emb_name": "מיאנמר — ממשלתי / משרד",
+      "emb_native": "ပြည်ထောင်စု ရွေးကောက်ပွဲ ကော်မရှင်",
+      "chamber_name": "אספת האיחוד",
+      "legal_citation": "2008 חוקה (סעיפים 398–403)",
+      "legal_summary": "מיאנמר — ממשלתי / משרד פועלת כממשלתי / משרד שבסיסה בנייפידאו. בסיס משפטי: 2008 חוקה (סעיפים 398–403).",
+      "elections_conducted": "מנהלת הליכי בחירות עבור אספת האיחוד (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "2008 חוקה (סעיפים 398–403) · נייפידאו",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של מיאנמר.",
+      "chamber_sub": "440 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2010",
+          "title": "01 · בסיס חוקתי",
+          "detail": "מיאנמר — ממשלתי / משרד (נייפידאו)"
+        },
+        {
+          "year": "Charter",
+          "title": "מסמך חוקי מרכזי",
+          "detail": "2008 חוקה (סעיפים 398–403)"
+        },
+        {
+          "year": "2020",
+          "title": "בחירות מנוהלות",
+          "detail": "2020-11-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2022-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "18",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "בחירות מנוהלות",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "מנהלת הליכי בחירות עבור אספת האיחוד (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Bicameral",
+          "body": "15 (7 Regions, 7 States & Naypyidaw Union Territory)"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "מיאנמר — ממשלתי / משרד",
+          "body": "נייפידאו (2022-03-01)"
+        }
+      ]
+    },
+    "MN": {
+      "name": "מונגוליה",
+      "capital": "אולן בטור",
+      "emb_name": "מונגוליה — ועדה עצמאית",
+      "emb_native": "Монгол Улсын Сонгуулийн Ерөнхий Хороо",
+      "chamber_name": "החוראל הגדול",
+      "legal_citation": "חוקה (מונגוליה) (1992)",
+      "legal_summary": "מונגוליה — ועדה עצמאית פועלת כועדה עצמאית שבסיסה באולן בטור. בסיס משפטי: חוקה (מונגוליה) (1992).",
+      "elections_conducted": "מנהלת הליכי בחירות עבור החוראל הגדול (Unicameral, Parallel / Mixed Dual-Ballot).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "חוקה (מונגוליה) (1992) · אולן בטור",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של מונגוליה.",
+      "chamber_sub": "126 · East Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · בסיס חוקתי",
+          "detail": "מונגוליה — ועדה עצמאית (אולן בטור)"
+        },
+        {
+          "year": "Charter",
+          "title": "מסמך חוקי מרכזי",
+          "detail": "חוקה (מונגוליה) (1992)"
+        },
+        {
+          "year": "2024",
+          "title": "בחירות מנוהלות",
+          "detail": "2024-06-28"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2024-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "18",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "בחירות מנוהלות",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "מנהלת הליכי בחירות עבור החוראל הגדול (Unicameral, Parallel / Mixed Dual-Ballot)."
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Unicameral",
+          "body": "22 (21 Aimags & Ulaanbaatar Capital City)"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "מונגוליה — ועדה עצמאית",
+          "body": "אולן בטור (2024-06-01)"
+        }
+      ]
+    },
+    "MV": {
+      "name": "האיים המלדיביים",
+      "capital": "מאלה",
+      "emb_name": "האיים המלדיביים — ועדה עצמאית",
+      "emb_native": "އިލެކްޝަންސް ކޮމިޝަން",
+      "chamber_name": "המג'לס העממי",
+      "legal_citation": "חוקה (רפובליקה האיים המלדיביים) (2008), סעיפים 167–178",
+      "legal_summary": "האיים המלדיביים — ועדה עצמאית פועלת כועדה עצמאית שבסיסה במאלה. בסיס משפטי: חוקה (רפובליקה האיים המלדיביים) (2008), סעיפים 167–178.",
+      "elections_conducted": "מנהלת הליכי בחירות עבור המג'לס העממי (Unicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "חוקה (רפובליקה האיים המלדיביים) (2008), סעיפים 167–178 · מאלה",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של האיים המלדיביים.",
+      "chamber_sub": "93 · South Asia",
+      "timeline": [
+        {
+          "year": "2008",
+          "title": "01 · בסיס חוקתי",
+          "detail": "האיים המלדיביים — ועדה עצמאית (מאלה)"
+        },
+        {
+          "year": "Charter",
+          "title": "מסמך חוקי מרכזי",
+          "detail": "חוקה (רפובליקה האיים המלדיביים) (2008), סעיפים 167–178"
+        },
+        {
+          "year": "2024",
+          "title": "בחירות מנוהלות",
+          "detail": "2024-04-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "18",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "בחירות מנוהלות",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "מנהלת הליכי בחירות עבור המג'לס העממי (Unicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Unicameral",
+          "body": "20 Atolls & 5 Cities"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "האיים המלדיביים — ועדה עצמאית",
+          "body": "מאלה (2024-04-01)"
+        }
+      ]
+    },
+    "MY": {
+      "name": "מלזיה",
+      "capital": "קואלה לומפור",
+      "emb_name": "מלזיה — ועדה עצמאית",
+      "emb_native": "Suruhanjaya Pilihan Raya Malaysia",
+      "chamber_name": "הפרלמנט של מלזיה",
+      "legal_citation": "חוקה פדרלית (מלזיה), סעיפים 113–120",
+      "legal_summary": "מלזיה — ועדה עצמאית פועלת כועדה עצמאית שבסיסה בקואלה לומפור. בסיס משפטי: חוקה פדרלית (מלזיה), סעיפים 113–120.",
+      "elections_conducted": "מנהלת הליכי בחירות עבור הפרלמנט של מלזיה (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "חוקה פדרלית (מלזיה), סעיפים 113–120 · קואלה לומפור",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של מלזיה.",
+      "chamber_sub": "223 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1957",
+          "title": "01 · בסיס חוקתי",
+          "detail": "מלזיה — ועדה עצמאית (קואלה לומפור)"
+        },
+        {
+          "year": "Charter",
+          "title": "מסמך חוקי מרכזי",
+          "detail": "חוקה פדרלית (מלזיה), סעיפים 113–120"
+        },
+        {
+          "year": "2022",
+          "title": "בחירות מנוהלות",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2022-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "18",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "בחירות מנוהלות",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "מנהלת הליכי בחירות עבור הפרלמנט של מלזיה (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Bicameral",
+          "body": "16 (13 States & 3 Federal Territories)"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "מלזיה — ועדה עצמאית",
+          "body": "קואלה לומפור (2022-12-01)"
+        }
+      ]
+    },
+    "NP": {
+      "name": "נפאל",
+      "capital": "קטמנדו",
+      "emb_name": "נפאל — ועדה עצמאית",
+      "emb_native": "निर्वाचन आयोग, नेपाल",
+      "chamber_name": "הפרלמנט של נפאל",
+      "legal_citation": "חוקה (נפאל) (2015), חלק 24 (סעיפים 245–247)",
+      "legal_summary": "נפאל — ועדה עצמאית פועלת כועדה עצמאית שבסיסה בקטמנדו. בסיס משפטי: חוקה (נפאל) (2015), חלק 24 (סעיפים 245–247).",
+      "elections_conducted": "מנהלת הליכי בחירות עבור הפרלמנט של נפאל (Bicameral, Parallel Mixed (FPTP + List PR)).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "חוקה (נפאל) (2015), חלק 24 (סעיפים 245–247) · קטמנדו",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של נפאל.",
+      "chamber_sub": "275 · South Asia",
+      "timeline": [
+        {
+          "year": "1951",
+          "title": "01 · בסיס חוקתי",
+          "detail": "נפאל — ועדה עצמאית (קטמנדו)"
+        },
+        {
+          "year": "Charter",
+          "title": "מסמך חוקי מרכזי",
+          "detail": "חוקה (נפאל) (2015), חלק 24 (סעיפים 245–247)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "18",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "בחירות מנוהלות",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "מנהלת הליכי בחירות עבור הפרלמנט של נפאל (Bicameral, Parallel Mixed (FPTP + List PR))."
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Bicameral",
+          "body": "7 Provinces (77 Districts)"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "נפאל — ועדה עצמאית",
+          "body": "קטמנדו (2026-01-25)"
+        }
+      ]
+    },
+    "OM": {
+      "name": "עומאן",
+      "capital": "מסקט",
+      "emb_name": "עומאן — ממשלתי / משרד",
+      "emb_native": "اللجنة الرئيسية للانتخابات",
+      "chamber_name": "מועצת עומאן",
+      "legal_citation": "תקנון יסוד (מדינה) (2021 צו מלכותי)",
+      "legal_summary": "עומאן — ממשלתי / משרד פועלת כממשלתי / משרד שבסיסה במסקט. בסיס משפטי: תקנון יסוד (מדינה) (2021 צו מלכותי).",
+      "elections_conducted": "מנהלת הליכי בחירות עבור מועצת עומאן (Bicameral, Single Non-Transferable Vote (SNTV)).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל 21 על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "תקנון יסוד (מדינה) (2021 צו מלכותי) · מסקט",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של עומאן.",
+      "chamber_sub": "90 · West Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · בסיס חוקתי",
+          "detail": "עומאן — ממשלתי / משרד (מסקט)"
+        },
+        {
+          "year": "Charter",
+          "title": "מסמך חוקי מרכזי",
+          "detail": "תקנון יסוד (מדינה) (2021 צו מלכותי)"
+        },
+        {
+          "year": "2023",
+          "title": "בחירות מנוהלות",
+          "detail": "2023-10-29"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2023-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "21",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל 21 על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "בחירות מנוהלות",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "מנהלת הליכי בחירות עבור מועצת עומאן (Bicameral, Single Non-Transferable Vote (SNTV))."
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Bicameral",
+          "body": "11 Governorates"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "עומאן — ממשלתי / משרד",
+          "body": "מסקט (2023-11-01)"
+        }
+      ]
+    },
+    "PH": {
+      "name": "הפיליפינים",
+      "capital": "מנילה",
+      "emb_name": "ועדת הבחירות של הפיליפינים",
+      "emb_native": "Komisyon sa Halalan",
+      "chamber_name": "קונגרס הפיליפינים",
+      "legal_citation": "1987 חוקה הפיליפינים, סעיף IX-C",
+      "legal_summary": "ועדת הבחירות של הפיליפינים פועלת כועדה עצמאית שבסיסה במנילה. בסיס משפטי: 1987 חוקה הפיליפינים, סעיף IX-C.",
+      "elections_conducted": "מנהלת הליכי בחירות עבור קונגרס הפיליפינים (Bicameral, Parallel / Mixed Dual-Ballot).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "1987 חוקה הפיליפינים, סעיף IX-C · מנילה",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של הפיליפינים.",
+      "chamber_sub": "317 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1940",
+          "title": "01 · בסיס חוקתי",
+          "detail": "ועדת הבחירות של הפיליפינים (מנילה)"
+        },
+        {
+          "year": "Charter",
+          "title": "מסמך חוקי מרכזי",
+          "detail": "1987 חוקה הפיליפינים, סעיף IX-C"
+        },
+        {
+          "year": "2025",
+          "title": "בחירות מנוהלות",
+          "detail": "2025-05-12"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2025-05-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "18",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "בחירות מנוהלות",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "מנהלת הליכי בחירות עבור קונגרס הפיליפינים (Bicameral, Parallel / Mixed Dual-Ballot)."
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Bicameral",
+          "body": "18 Regions (82 Provinces)"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "ועדת הבחירות של הפיליפינים",
+          "body": "מנילה (2025-05-12)"
+        }
+      ]
+    },
+    "PK": {
+      "name": "פקיסטן",
+      "capital": "אסלאמאבאד",
+      "emb_name": "פקיסטן — ועדה עצמאית",
+      "emb_native": "الیکشن کمیشن آف پاکستان",
+      "chamber_name": "הפרלמנט של פקיסטן",
+      "legal_citation": "חוקה (פקיסטן), חלק VIII (סעיפים 213–226)",
+      "legal_summary": "פקיסטן — ועדה עצמאית פועלת כועדה עצמאית שבסיסה באסלאמאבאד. בסיס משפטי: חוקה (פקיסטן), חלק VIII (סעיפים 213–226).",
+      "elections_conducted": "מנהלת הליכי בחירות עבור הפרלמנט של פקיסטן (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "חוקה (פקיסטן), חלק VIII (סעיפים 213–226) · אסלאמאבאד",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של פקיסטן.",
+      "chamber_sub": "266 · South Asia",
+      "timeline": [
+        {
+          "year": "1956",
+          "title": "01 · בסיס חוקתי",
+          "detail": "פקיסטן — ועדה עצמאית (אסלאמאבאד)"
+        },
+        {
+          "year": "Charter",
+          "title": "מסמך חוקי מרכזי",
+          "detail": "חוקה (פקיסטן), חלק VIII (סעיפים 213–226)"
+        },
+        {
+          "year": "2024",
+          "title": "בחירות מנוהלות",
+          "detail": "2024-02-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "18",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "בחירות מנוהלות",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "מנהלת הליכי בחירות עבור הפרלמנט של פקיסטן (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Bicameral",
+          "body": "4 Provinces & 1 Federal Territory (ICT)"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "פקיסטן — ועדה עצמאית",
+          "body": "אסלאמאבאד (2024-04-01)"
+        }
+      ]
+    },
+    "PS": {
+      "name": "פלסטין",
+      "capital": "רמאללה",
+      "emb_name": "פלסטין — ועדה עצמאית",
+      "emb_native": "لجنة الانتخابات المركزية الفلسطينية",
+      "chamber_name": "המועצה המחוקקת הפלסטינית",
+      "legal_citation": "חוק היסוד הפלסטיני",
+      "legal_summary": "פלסטין — ועדה עצמאית פועלת כועדה עצמאית שבסיסה ברמאללה. בסיס משפטי: חוק היסוד הפלסטיני.",
+      "elections_conducted": "מנהלת הליכי בחירות עבור המועצה המחוקקת הפלסטינית (not_applicable, Not applicable).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל — על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "חוק היסוד הפלסטיני · רמאללה",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של פלסטין.",
+      "chamber_sub": "0 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · בסיס חוקתי",
+          "detail": "פלסטין — ועדה עצמאית (רמאללה)"
+        },
+        {
+          "year": "Charter",
+          "title": "מסמך חוקי מרכזי",
+          "detail": "חוק היסוד הפלסטיני"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2026-12-27)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "—",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל — על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "בחירות מנוהלות",
+          "title": "Not applicable",
+          "body": "מנהלת הליכי בחירות עבור המועצה המחוקקת הפלסטינית (not_applicable, Not applicable)."
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "not_applicable",
+          "body": "16 Governorates (11 West Bank, 5 Gaza Strip)"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "פלסטין — ועדה עצמאית",
+          "body": "רמאללה (2026-12-27)"
+        }
+      ]
+    },
+    "QA": {
+      "name": "קטר",
+      "capital": "דוחה",
+      "emb_name": "קטר — מסגרת מייעצת / מוניציפלית",
+      "emb_native": "اللجنة الإشرافية على انتخابات مجلس الشورى",
+      "chamber_name": "מועצת השורא (קטר)",
+      "legal_citation": "חוקה (קטר) (מתוקן · 2024 משאל עם)",
+      "legal_summary": "קטר — מסגרת מייעצת / מוניציפלית פועלת כמסגרת מייעצת / מוניציפלית שבסיסה בדוחה. בסיס משפטי: חוקה (קטר) (מתוקן · 2024 משאל עם).",
+      "elections_conducted": "מנהלת הליכי בחירות עבור מועצת השורא (קטר) (Unicameral, Consultative (Appointed Council)).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "חוקה (קטר) (מתוקן · 2024 משאל עם) · דוחה",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של קטר.",
+      "chamber_sub": "מסגרת מייעצת / מוניציפלית",
+      "timeline": [
+        {
+          "year": "2021",
+          "title": "01 · בסיס חוקתי",
+          "detail": "קטר — מסגרת מייעצת / מוניציפלית (דוחה)"
+        },
+        {
+          "year": "Charter",
+          "title": "מסמך חוקי מרכזי",
+          "detail": "חוקה (קטר) (מתוקן · 2024 משאל עם)"
+        },
+        {
+          "year": "2025",
+          "title": "בחירות מנוהלות",
+          "detail": "2025-10-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2025-11-13)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "מסגרת מייעצת / מוניציפלית",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "הנהגה ומינוי",
+          "title": "חוקה (קטר) (מתוקן · 2024 משאל עם)",
+          "body": "דוחה"
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Unicameral",
+          "body": "8 Municipalities"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "קטר — מסגרת מייעצת / מוניציפלית",
+          "body": "דוחה (2025-11-13)"
+        }
+      ]
+    },
+    "SA": {
+      "name": "ערב הסעודית",
+      "capital": "ריאד",
+      "emb_name": "ערב הסעודית — מסגרת מייעצת / מוניציפלית",
+      "emb_native": "اللجنة العامة للانتخابات البلدية",
+      "chamber_name": "מועצת השורא (ערב הסעודית)",
+      "legal_citation": "חוק יסוד (ממשל) (1992)",
+      "legal_summary": "ערב הסעודית — מסגרת מייעצת / מוניציפלית פועלת כמסגרת מייעצת / מוניציפלית שבסיסה בריאד. בסיס משפטי: חוק יסוד (ממשל) (1992).",
+      "elections_conducted": "מנהלת הליכי בחירות עבור מועצת השורא (ערב הסעודית) (Unicameral, Consultative (Appointed Council)).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל N/A על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "חוק יסוד (ממשל) (1992) · ריאד",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של ערב הסעודית.",
+      "chamber_sub": "מסגרת מייעצת / מוניציפלית",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "בחירות מנוהלות",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2005",
+          "title": "בחירות מנוהלות",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2015",
+          "title": "בחירות מנוהלות",
+          "detail": "2024-09-02"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "מסגרת מייעצת / מוניציפלית",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל N/A על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "הנהגה ומינוי",
+          "title": "חוק יסוד (ממשל) (1992)",
+          "body": "ריאד"
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Unicameral",
+          "body": "13 Administrative Regions"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "ערב הסעודית — מסגרת מייעצת / מוניציפלית",
+          "body": "ריאד (2020-10-01)"
+        }
+      ]
+    },
+    "SG": {
+      "name": "סינגפור",
+      "capital": "סינגפור",
+      "emb_name": "סינגפור — ממשלתי / משרד",
+      "emb_native": "Jabatan Pilihan Raya Singapura",
+      "chamber_name": "הפרלמנט של סינגפור",
+      "legal_citation": "חוקה (סינגפור), חלק VI",
+      "legal_summary": "סינגפור — ממשלתי / משרד פועלת כממשלתי / משרד שבסיסה בסינגפור. בסיס משפטי: חוקה (סינגפור), חלק VI.",
+      "elections_conducted": "מנהלת הליכי בחירות עבור הפרלמנט של סינגפור (Unicameral, Multi-Member GRC & SMC (FPTP)).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל 21 על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "חוקה (סינגפור), חלק VI · סינגפור",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של סינגפור.",
+      "chamber_sub": "108 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · בסיס חוקתי",
+          "detail": "סינגפור — ממשלתי / משרד (סינגפור)"
+        },
+        {
+          "year": "Charter",
+          "title": "מסמך חוקי מרכזי",
+          "detail": "חוקה (סינגפור), חלק VI"
+        },
+        {
+          "year": "2025",
+          "title": "בחירות מנוהלות",
+          "detail": "2025-05-03"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2025-05-03)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "21",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל 21 על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "בחירות מנוהלות",
+          "title": "Multi-Member GRC & SMC (FPTP)",
+          "body": "מנהלת הליכי בחירות עבור הפרלמנט של סינגפור (Unicameral, Multi-Member GRC & SMC (FPTP))."
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Unicameral",
+          "body": "City-State (5 CDC Districts; dynamic SMCs & GRCs)"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "סינגפור — ממשלתי / משרד",
+          "body": "סינגפור (2025-05-03)"
+        }
+      ]
+    },
+    "SY": {
+      "name": "סוריה",
+      "capital": "דמשק",
+      "emb_name": "סוריה — מסגרת מייעצת / מוניציפלית",
+      "emb_native": "اللجنة القضائية العليا للانتخابات",
+      "chamber_name": "מועצת העם הסורית",
+      "legal_citation": "2025 הצהרה חוקתית זמנית (2024)",
+      "legal_summary": "סוריה — מסגרת מייעצת / מוניציפלית פועלת כמסגרת מייעצת / מוניציפלית שבסיסה בדמשק. בסיס משפטי: 2025 הצהרה חוקתית זמנית (2024).",
+      "elections_conducted": "מנהלת הליכי בחירות עבור מועצת העם הסורית (Unicameral, Transitional (2025 Constitutional Declaration)).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "2025 הצהרה חוקתית זמנית (2024) · דמשק",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של סוריה.",
+      "chamber_sub": "מסגרת מייעצת / מוניציפלית",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "בחירות מנוהלות",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2024",
+          "title": "בחירות מנוהלות",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2025",
+          "title": "בחירות מנוהלות",
+          "detail": "2025-10-05"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "מסגרת מייעצת / מוניציפלית",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "הנהגה ומינוי",
+          "title": "2025 הצהרה חוקתית זמנית (2024)",
+          "body": "דמשק"
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Unicameral",
+          "body": "14 Governorates"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "סוריה — מסגרת מייעצת / מוניציפלית",
+          "body": "דמשק (2025-12-18)"
+        }
+      ]
+    },
+    "TH": {
+      "name": "תאילנד",
+      "capital": "בנגקוק",
+      "emb_name": "תאילנד — ועדה עצמאית",
+      "emb_native": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "chamber_name": "האספה הלאומית של תאילנד",
+      "legal_citation": "2017 חוקה (תאילנד), פרק XII (סעיפים 222–227)",
+      "legal_summary": "תאילנד — ועדה עצמאית פועלת כועדה עצמאית שבסיסה בבנגקוק. בסיס משפטי: 2017 חוקה (תאילנד), פרק XII (סעיפים 222–227).",
+      "elections_conducted": "מנהלת הליכי בחירות עבור האספה הלאומית של תאילנד (Bicameral, Parallel Mixed (FPTP + List PR)).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "2017 חוקה (תאילנד), פרק XII (סעיפים 222–227) · בנגקוק",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של תאילנד.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · בסיס חוקתי",
+          "detail": "תאילנד — ועדה עצמאית (בנגקוק)"
+        },
+        {
+          "year": "Charter",
+          "title": "מסמך חוקי מרכזי",
+          "detail": "2017 חוקה (תאילנד), פרק XII (סעיפים 222–227)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "18",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "בחירות מנוהלות",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "מנהלת הליכי בחירות עבור האספה הלאומית של תאילנד (Bicameral, Parallel Mixed (FPTP + List PR))."
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Bicameral",
+          "body": "77 (76 Provinces & Bangkok Special Administrative Area)"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "תאילנד — ועדה עצמאית",
+          "body": "בנגקוק (2024-07-26)"
+        }
+      ]
+    },
+    "TJ": {
+      "name": "טג'יקיסטן",
+      "capital": "דושנבה",
+      "emb_name": "טג'יקיסטן — ממשלתי / משרד",
+      "emb_native": "Комиссияи марказии интихобот ва раъйпурсӣ",
+      "chamber_name": "האספה העליונה",
+      "legal_citation": "חוקה (טג'יקיסטן)",
+      "legal_summary": "טג'יקיסטן — ממשלתי / משרד פועלת כממשלתי / משרד שבסיסה בדושנבה. בסיס משפטי: חוקה (טג'יקיסטן).",
+      "elections_conducted": "מנהלת הליכי בחירות עבור האספה העליונה (Bicameral, Parallel Mixed (FPTP + List PR)).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "חוקה (טג'יקיסטן) · דושנבה",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של טג'יקיסטן.",
+      "chamber_sub": "63 · Central Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · בסיס חוקתי",
+          "detail": "טג'יקיסטן — ממשלתי / משרד (דושנבה)"
+        },
+        {
+          "year": "Charter",
+          "title": "מסמך חוקי מרכזי",
+          "detail": "חוקה (טג'יקיסטן)"
+        },
+        {
+          "year": "2025",
+          "title": "בחירות מנוהלות",
+          "detail": "2025-03-02"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2021-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "18",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "בחירות מנוהלות",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "מנהלת הליכי בחירות עבור האספה העליונה (Bicameral, Parallel Mixed (FPTP + List PR))."
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Bicameral",
+          "body": "5 (2 Regions, GBAO Autonomous Region, Districts of Republican Subordination & Dushanbe)"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "טג'יקיסטן — ממשלתי / משרד",
+          "body": "דושנבה (2021-12-01)"
+        }
+      ]
+    },
+    "TL": {
+      "name": "מזרח טימור",
+      "capital": "דילי",
+      "emb_name": "מזרח טימור — ועדה עצמאית",
+      "emb_native": "Comissão Nacional de Eleições",
+      "chamber_name": "הפרלמנט הלאומי",
+      "legal_citation": "חוקה (מזרח טימור), סעיף 65",
+      "legal_summary": "מזרח טימור — ועדה עצמאית פועלת כועדה עצמאית שבסיסה בדילי. בסיס משפטי: חוקה (מזרח טימור), סעיף 65.",
+      "elections_conducted": "מנהלת הליכי בחירות עבור הפרלמנט הלאומי (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל 17 על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "חוקה (מזרח טימור), סעיף 65 · דילי",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של מזרח טימור.",
+      "chamber_sub": "65 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · בסיס חוקתי",
+          "detail": "מזרח טימור — ועדה עצמאית (דילי)"
+        },
+        {
+          "year": "Charter",
+          "title": "מסמך חוקי מרכזי",
+          "detail": "חוקה (מזרח טימור), סעיף 65"
+        },
+        {
+          "year": "2023",
+          "title": "בחירות מנוהלות",
+          "detail": "2023-05-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2007-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "17",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל 17 על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "בחירות מנוהלות",
+          "title": "List Proportional Representation",
+          "body": "מנהלת הליכי בחירות עבור הפרלמנט הלאומי (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Unicameral",
+          "body": "14 (13 Municipalities & Oecusse Special Region)"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "מזרח טימור — ועדה עצמאית",
+          "body": "דילי (2007-06-01)"
+        }
+      ]
+    },
+    "TM": {
+      "name": "טורקמניסטן",
+      "capital": "אשגבאט",
+      "emb_name": "טורקמניסטן — ממשלתי / משרד",
+      "emb_native": "Türkmenistanda saýlawlary we sala salşyklary geçirmek boýunça merkezi topar",
+      "chamber_name": "המועצה הלאומית של טורקמניסטן",
+      "legal_citation": "חוקה (טורקמניסטן)",
+      "legal_summary": "טורקמניסטן — ממשלתי / משרד פועלת כממשלתי / משרד שבסיסה באשגבאט. בסיס משפטי: חוקה (טורקמניסטן).",
+      "elections_conducted": "מנהלת הליכי בחירות עבור המועצה הלאומית של טורקמניסטן (Unicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "חוקה (טורקמניסטן) · אשגבאט",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של טורקמניסטן.",
+      "chamber_sub": "125 · Central Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · בסיס חוקתי",
+          "detail": "טורקמניסטן — ממשלתי / משרד (אשגבאט)"
+        },
+        {
+          "year": "Charter",
+          "title": "מסמך חוקי מרכזי",
+          "detail": "חוקה (טורקמניסטן)"
+        },
+        {
+          "year": "2023",
+          "title": "בחירות מנוהלות",
+          "detail": "2023-03-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "18",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "בחירות מנוהלות",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "מנהלת הליכי בחירות עבור המועצה הלאומית של טורקמניסטן (Unicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Unicameral",
+          "body": "6 (5 Welayats & Ashgabat Capital City)"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "טורקמניסטן — ממשלתי / משרד",
+          "body": "אשגבאט (2005-01-01)"
+        }
+      ]
+    },
+    "TR": {
+      "name": "טורקיה",
+      "capital": "אנקרה",
+      "emb_name": "טורקיה — ועדה עצמאית",
+      "emb_native": "Yüksek Seçim Kurulu",
+      "chamber_name": "האספה הלאומית הגדולה של טורקיה",
+      "legal_citation": "חוקה (רפובליקה טורקיה) (1982), סעיף 79",
+      "legal_summary": "טורקיה — ועדה עצמאית פועלת כועדה עצמאית שבסיסה באנקרה. בסיס משפטי: חוקה (רפובליקה טורקיה) (1982), סעיף 79.",
+      "elections_conducted": "מנהלת הליכי בחירות עבור האספה הלאומית הגדולה של טורקיה (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "חוקה (רפובליקה טורקיה) (1982), סעיף 79 · אנקרה",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של טורקיה.",
+      "chamber_sub": "600 · West Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · בסיס חוקתי",
+          "detail": "טורקיה — ועדה עצמאית (אנקרה)"
+        },
+        {
+          "year": "Charter",
+          "title": "מסמך חוקי מרכזי",
+          "detail": "חוקה (רפובליקה טורקיה) (1982), סעיף 79"
+        },
+        {
+          "year": "2023",
+          "title": "בחירות מנוהלות",
+          "detail": "2023-05-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2018-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "18",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "בחירות מנוהלות",
+          "title": "List Proportional Representation",
+          "body": "מנהלת הליכי בחירות עבור האספה הלאומית הגדולה של טורקיה (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Unicameral",
+          "body": "81 Provinces"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "טורקיה — ועדה עצמאית",
+          "body": "אנקרה (2018-06-01)"
+        }
+      ]
+    },
+    "UZ": {
+      "name": "אוזבקיסטן",
+      "capital": "טשקנט",
+      "emb_name": "אוזבקיסטן — ועדה עצמאית",
+      "emb_native": "Oʻzbekiston Respublikasi Markaziy saylov komissiyasi",
+      "chamber_name": "אולי מג'לס",
+      "legal_citation": "חוקה (אוזבקיסטן) (2023 מתוקן)",
+      "legal_summary": "אוזבקיסטן — ועדה עצמאית פועלת כועדה עצמאית שבסיסה בטשקנט. בסיס משפטי: חוקה (אוזבקיסטן) (2023 מתוקן).",
+      "elections_conducted": "מנהלת הליכי בחירות עבור אולי מג'לס (Bicameral, Parallel / Mixed Dual-Ballot).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "חוקה (אוזבקיסטן) (2023 מתוקן) · טשקנט",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של אוזבקיסטן.",
+      "chamber_sub": "150 · Central Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · בסיס חוקתי",
+          "detail": "אוזבקיסטן — ועדה עצמאית (טשקנט)"
+        },
+        {
+          "year": "Charter",
+          "title": "מסמך חוקי מרכזי",
+          "detail": "חוקה (אוזבקיסטן) (2023 מתוקן)"
+        },
+        {
+          "year": "2024",
+          "title": "בחירות מנוהלות",
+          "detail": "2024-10-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2024-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "18",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "בחירות מנוהלות",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "מנהלת הליכי בחירות עבור אולי מג'לס (Bicameral, Parallel / Mixed Dual-Ballot)."
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Bicameral",
+          "body": "14 (12 Regions, Karakalpakstan Autonomous Republic & Tashkent City)"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "אוזבקיסטן — ועדה עצמאית",
+          "body": "טשקנט (2024-11-01)"
+        }
+      ]
+    },
+    "VN": {
+      "name": "וייטנאם",
+      "capital": "האנוי",
+      "emb_name": "וייטנאם — ממשלתי / משרד",
+      "emb_native": "Hội đồng Bầu cử Quốc gia",
+      "chamber_name": "האספה הלאומית של וייטנאם",
+      "legal_citation": "2013 חוקה (וייטנאם), סעיף 117",
+      "legal_summary": "וייטנאם — ממשלתי / משרד פועלת כממשלתי / משרד שבסיסה בהאנוי. בסיס משפטי: 2013 חוקה (וייטנאם), סעיף 117.",
+      "elections_conducted": "מנהלת הליכי בחירות עבור האספה הלאומית של וייטנאם (Unicameral, Two-Round Majority).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "2013 חוקה (וייטנאם), סעיף 117 · האנוי",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של וייטנאם.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1946",
+          "title": "בחירות מנוהלות",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2013",
+          "title": "בחירות מנוהלות",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2025",
+          "title": "בחירות מנוהלות",
+          "detail": "2026-03-15"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "18",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "בחירות מנוהלות",
+          "title": "Two-Round Majority",
+          "body": "מנהלת הליכי בחירות עבור האספה הלאומית של וייטנאם (Unicameral, Two-Round Majority)."
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Unicameral",
+          "body": "34 (28 Provinces & 6 Centrally Governed Cities)"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "וייטנאם — ממשלתי / משרד",
+          "body": "האנוי (2021-03-01)"
+        }
+      ]
+    },
+    "YE": {
+      "name": "תימן",
+      "capital": "צנעא",
+      "emb_name": "תימן — ועדה עצמאית",
+      "emb_native": "اللجنة العليا للانتخابات والاستفتاء",
+      "chamber_name": "הפרלמנט של תימן",
+      "legal_citation": "חוקה (תימן) (1991, מתוקן 2001)",
+      "legal_summary": "תימן — ועדה עצמאית פועלת כועדה עצמאית שבסיסה בצנעא. בסיס משפטי: חוקה (תימן) (1991, מתוקן 2001).",
+      "elections_conducted": "מנהלת הליכי בחירות עבור הפרלמנט של תימן (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי.",
+      "leadership_and_tenure": "חוקה (תימן) (1991, מתוקן 2001) · צנעא",
+      "dispute_adjudication": "עתירות בחירות נדונות בערכאות המשפטיות המוסמכות במסגרת החוקתית של תימן.",
+      "chamber_sub": "301 · West Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · בסיס חוקתי",
+          "detail": "תימן — ועדה עצמאית (צנעא)"
+        },
+        {
+          "year": "Charter",
+          "title": "מסמך חוקי מרכזי",
+          "detail": "חוקה (תימן) (1991, מתוקן 2001)"
+        },
+        {
+          "year": "2003",
+          "title": "בחירות מנוהלות",
+          "detail": "2003-04-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · אבני דרך היסטוריות",
+          "detail": "IPU Parline / Wikidata (2019-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "מודל רישום בוחרים",
+          "title": "18",
+          "body": "פנקס בוחרים רשמי לאזרחים בגיל 18 על פי חוק הבחירות הלאומי."
+        },
+        {
+          "kicker": "בחירות מנוהלות",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "מנהלת הליכי בחירות עבור הפרלמנט של תימן (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "חלוקה מנהלית",
+          "title": "Bicameral",
+          "body": "22 (21 Governorates & Amanat Al Asimah / Sana'a Municipality)"
+        },
+        {
+          "kicker": "רשות לאומית רשמית",
+          "title": "תימן — ועדה עצמאית",
+          "body": "צנעא (2019-03-01)"
+        }
+      ]
+    }
+  }
+}

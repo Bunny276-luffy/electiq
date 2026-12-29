@@ -1,0 +1,2860 @@
+{
+  "locale": "ceb",
+  "ui": {
+    "nav_atlas": "Atlas",
+    "nav_knowledge": "Kat-oni ug Quiz",
+    "nav_search": "Pangitaa",
+    "nav_countries": "Mga Nasod",
+    "hero_kicker": "ELECTIQ // SOVEREIGN 48",
+    "hero_sub": "48 ka nasod sa Asya. Usa ka civic atlas.",
+    "hero_enter": "Sulod sa Eksibisyon",
+    "hero_vector": "2D nga Mapa",
+    "globe_label": "3D nga Globo",
+    "globe_pause": "Hunong",
+    "globe_rotate": "Tuyoka",
+    "legend_all": "Tanan",
+    "scroll_explore": "I-scroll paubos",
+    "replay_intro": "Balika",
+    "view_civic": "Parlamento →",
+    "native_toggle_label": "Opisyal nga Sinulatan",
+    "locale_toggle_label": "Pinulongan",
+    "act02_eyebrow": "BAHIN 02 · DOKUMENTONG LEGAL UG KOMISYON",
+    "act03_eyebrow": "BAHIN 03 · TERITORYO UG PARLAMENTO",
+    "act04_eyebrow": "BAHIN 04 · KATUNGOD SA PAGBOTAR",
+    "act04_title": "Gikan sa Talaan sa Botante ngadto sa Lingkoranan",
+    "act04_title_consult": "Gikan sa Talaan sa Botante ngadto sa Lingkoranan",
+    "tab_charter": "01 · Basihang Konstitusyonal",
+    "tab_powers": "02 · Gahom ug Talaan",
+    "tab_timeline": "03 · Kasaysayan",
+    "field_legal_citation": "Pangunang Balaod",
+    "field_elections_conducted": "Piniliay nga Gidumala",
+    "field_voter_registry": "Rehistro sa Botante",
+    "field_leadership": "Pagpangulo ug Pagtudlo",
+    "field_dispute": "Pagsulbad sa Lantugi",
+    "field_admin_territory": "Dibisyong Administratibo",
+    "field_simple_majority": "Simpleng Mayorya (50%+1)",
+    "field_two_thirds": "Duha ka Ikatulo",
+    "field_full_chamber": "Tibuok Kamara",
+    "source_reference": "Tinubdan",
+    "official_portal_btn": "Opisyal nga Portal",
+    "world_heritage": "Kultural nga Panulondon",
+    "official_authority": "Opisyal nga Awtoridad",
+    "archival_plates_title": "Arkibo nga Hulagway",
+    "archival_plates_sub": "Arkibo nga Hulagway",
+    "close_lightbox": "Sirhi",
+    "role_civic_seat": "Opisyal nga Awtoridad",
+    "role_judicial_or_chamber": "Ubos nga Kamara",
+    "role_cultural_monument": "Kultural nga Panulondon",
+    "lower_chamber": "Ubos nga Kamara",
+    "upper_chamber": "Taas nga Kamara",
+    "est": "GITUKOD",
+    "age_label": "Age",
+    "open_btn": "Open",
+    "enter_btn": "Enter",
+    "non_electoral_badge": "Konsultatibo / Lokal",
+    "non_electoral_note": "Konsultatibo / Lokal",
+    "models": {
+      "Independent Commission": "Gawasnong Komisyon",
+      "Governmental / Ministry": "Gobyerno / Ministri",
+      "Mixed Supervisory": "Sinagol nga Pagdumala",
+      "Consultative / Municipal Framework": "Konsultatibo / Lokal"
+    },
+    "models_short": {
+      "Independent Commission": "Gawasnong Komisyon",
+      "Governmental / Ministry": "Gobyerno",
+      "Mixed Supervisory": "Sinagol nga Pagdumala",
+      "Consultative / Municipal Framework": "Konsultatibo"
+    },
+    "across_5_subregions": "Mga Nasod (48)",
+    "continue_atlas": "Atlas →",
+    "all_48_states": "Tanan 48 Mga Nasod",
+    "footer_tagline": "Atlas",
+    "footer_about": "48 ka nasod sa Asya. Usa ka civic atlas.",
+    "footer_verify": "Opisyal nga Awtoridad",
+    "footer_nav_atlas": "Atlas Entrance (48 Nations)",
+    "footer_nav_knowledge": "Kat-oni ug Quiz (48)",
+    "gallery_eyebrow": "Plate III · Civic Architecture & Heritage",
+    "gallery_title": "Mga Nasod (48)",
+    "gallery_sub": "Swipe or scrub across every sovereign Asian state's verified parliament or heritage landmark.",
+    "gallery_cluster_cta": "Explore 48-Flag Cluster",
+    "map_eyebrow": "Explore the Map",
+    "map_title": "2D nga Mapa (48)",
+    "map_sub": "Hover or tap any country (or small-state pin below) to see who runs elections and open its visual story.",
+    "map_small_states": "Small States:",
+    "dir_eyebrow": "Complete Collection",
+    "dir_title": "Tanan 48 Mga Nasod",
+    "dir_all_models": "All Models",
+    "dir_search_ph": "Search country, EMB, capital...",
+    "dir_empty": "No sovereign Asian state matches your current filters.",
+    "dir_reset": "Reset filters",
+    "heritage_prefix": "Kultural nga Panulondon",
+    "ribbon_aria": "Dual continuous strips of all 48 Asian flags and cultural heritage monuments",
+    "search_ph": "Pangitaa (48)…",
+    "search_empty": "No country matches",
+    "search_quiz_cta": "48-Flag Cluster & Quiz",
+    "knowledge_kicker": "Kat-oni ug Quiz · 48",
+    "knowledge_title": "Kat-oni ug Quiz",
+    "knowledge_sub": "48 ka nasod sa Asya. Usa ka civic atlas.",
+    "tab_cluster": "48 Countries",
+    "tab_quiz": "Quick Quiz",
+    "tab_handbook": "Ask & Search",
+    "sr_South Asia": "Mga Nasod I",
+    "sr_East Asia": "Mga Nasod II",
+    "sr_Southeast Asia": "Mga Nasod III",
+    "sr_Central Asia": "Mga Nasod IV",
+    "sr_West Asia": "Mga Nasod V",
+    "verified_label": "2026-12",
+    "sources_heading": "Tinubdan"
+  },
+  "countries": {
+    "AE": {
+      "name": "Hiniusang Emiratong Arabo",
+      "capital": "Abu Dhabi",
+      "emb_name": "Hiniusang Emiratong Arabo — Konsultatibo / Lokal",
+      "emb_native": "اللجنة الوطنية للانتخابات",
+      "chamber_name": "Majlis Watani Itihadi (Federal National Council)",
+      "legal_citation": "Konstitusyon (Hiniusang Emiratong Arabo), Mga Artikulo 68–92",
+      "legal_summary": "Ang Hiniusang Emiratong Arabo — Konsultatibo / Lokal usa ka Konsultatibo / Lokal nga nakabase sa Abu Dhabi. Basihang legal: Konstitusyon (Hiniusang Emiratong Arabo), Mga Artikulo 68–92.",
+      "elections_conducted": "Nagdumala sa piniliay para sa Majlis Watani Itihadi (Federal National Council) (Unicameral, Single Non-Transferable Vote (SNTV)).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad 25 ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "Konstitusyon (Hiniusang Emiratong Arabo), Mga Artikulo 68–92 · Abu Dhabi",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Hiniusang Emiratong Arabo.",
+      "chamber_sub": "Konsultatibo / Lokal",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Basihang Konstitusyonal",
+          "detail": "Hiniusang Emiratong Arabo — Konsultatibo / Lokal (Abu Dhabi)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunang Balaod",
+          "detail": "Konstitusyon (Hiniusang Emiratong Arabo), Mga Artikulo 68–92"
+        },
+        {
+          "year": "2023",
+          "title": "Piniliay nga Gidumala",
+          "detail": "2023-10-07"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2019-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "Konsultatibo / Lokal",
+          "body": "Opisyal nga talaan sa mga botanteng edad 25 ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Pagpangulo ug Pagtudlo",
+          "title": "Konstitusyon (Hiniusang Emiratong Arabo), Mga Artikulo 68–92",
+          "body": "Abu Dhabi"
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "7 Emirates"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Hiniusang Emiratong Arabo — Konsultatibo / Lokal",
+          "body": "Abu Dhabi (2019-11-01)"
+        }
+      ]
+    },
+    "AF": {
+      "name": "Afghanistan",
+      "capital": "Kabul",
+      "emb_name": "Afghanistan — Konsultatibo / Lokal",
+      "emb_native": "د افغانستان د ټاکنو خپلواک کمیسیون",
+      "chamber_name": "Wolesi Jirga (House of the People)",
+      "legal_citation": "2004 Konstitusyon (gisuspinde (2021))",
+      "legal_summary": "Ang Afghanistan — Konsultatibo / Lokal usa ka Konsultatibo / Lokal nga nakabase sa Kabul. Basihang legal: 2004 Konstitusyon (gisuspinde (2021)).",
+      "elections_conducted": "Nagdumala sa piniliay para sa Wolesi Jirga (House of the People) (Bicameral, Not applicable).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad N/A ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "2004 Konstitusyon (gisuspinde (2021)) · Kabul",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Afghanistan.",
+      "chamber_sub": "Konsultatibo / Lokal",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · Basihang Konstitusyonal",
+          "detail": "Afghanistan — Konsultatibo / Lokal (Kabul)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunang Balaod",
+          "detail": "2004 Konstitusyon (gisuspinde (2021))"
+        },
+        {
+          "year": "2018",
+          "title": "Piniliay nga Gidumala",
+          "detail": "2018-10-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "Konsultatibo / Lokal",
+          "body": "Opisyal nga talaan sa mga botanteng edad N/A ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Pagpangulo ug Pagtudlo",
+          "title": "2004 Konstitusyon (gisuspinde (2021))",
+          "body": "Kabul"
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Bicameral",
+          "body": "34 Provinces"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Afghanistan — Konsultatibo / Lokal",
+          "body": "Kabul (2018-10-01)"
+        }
+      ]
+    },
+    "AM": {
+      "name": "Armenya",
+      "capital": "Yerevan",
+      "emb_name": "Armenya — Gawasnong Komisyon",
+      "emb_native": "Հայաստանի Հանրապետության կենտրոնական ընտրական հանձնաժողով",
+      "chamber_name": "Azgayin Zhoghov (National Assembly)",
+      "legal_citation": "Konstitusyon (Armenya) (2015), Artikulo 194",
+      "legal_summary": "Ang Armenya — Gawasnong Komisyon usa ka Gawasnong Komisyon nga nakabase sa Yerevan. Basihang legal: Konstitusyon (Armenya) (2015), Artikulo 194.",
+      "elections_conducted": "Nagdumala sa piniliay para sa Azgayin Zhoghov (National Assembly) (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "Konstitusyon (Armenya) (2015), Artikulo 194 · Yerevan",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Armenya.",
+      "chamber_sub": "105 · West Asia",
+      "timeline": [
+        {
+          "year": "1995",
+          "title": "01 · Basihang Konstitusyonal",
+          "detail": "Armenya — Gawasnong Komisyon (Yerevan)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunang Balaod",
+          "detail": "Konstitusyon (Armenya) (2015), Artikulo 194"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "18",
+          "body": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Piniliay nga Gidumala",
+          "title": "List Proportional Representation",
+          "body": "Nagdumala sa piniliay para sa Azgayin Zhoghov (National Assembly) (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "11 (10 Marzer & Yerevan Capital)"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Armenya — Gawasnong Komisyon",
+          "body": "Yerevan (2026-06-07)"
+        }
+      ]
+    },
+    "AZ": {
+      "name": "Azärbaydzan",
+      "capital": "Baku City",
+      "emb_name": "Azärbaydzan — Gawasnong Komisyon",
+      "emb_native": "Azərbaycan Respublikasının Mərkəzi Seçki Komissiyası",
+      "chamber_name": "Milli Majlis (National Assembly)",
+      "legal_citation": "Konstitusyon (Azärbaydzan)",
+      "legal_summary": "Ang Azärbaydzan — Gawasnong Komisyon usa ka Gawasnong Komisyon nga nakabase sa Baku City. Basihang legal: Konstitusyon (Azärbaydzan).",
+      "elections_conducted": "Nagdumala sa piniliay para sa Milli Majlis (National Assembly) (Unicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "Konstitusyon (Azärbaydzan) · Baku City",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Azärbaydzan.",
+      "chamber_sub": "125 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · Basihang Konstitusyonal",
+          "detail": "Azärbaydzan — Gawasnong Komisyon (Baku City)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunang Balaod",
+          "detail": "Konstitusyon (Azärbaydzan)"
+        },
+        {
+          "year": "2024",
+          "title": "Piniliay nga Gidumala",
+          "detail": "2024-09-01"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "18",
+          "body": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Piniliay nga Gidumala",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Nagdumala sa piniliay para sa Milli Majlis (National Assembly) (Unicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "66 Districts, 12 Cities & 1 Autonomous Republic (Nakhchivan)"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Azärbaydzan — Gawasnong Komisyon",
+          "body": "Baku City (2005-01-01)"
+        }
+      ]
+    },
+    "BD": {
+      "name": "Bangladesh",
+      "capital": "Dhaka",
+      "emb_name": "Bangladesh — Gawasnong Komisyon",
+      "emb_native": "বাংলাদেশ নির্বাচন কমিশন",
+      "chamber_name": "Jatiya Sangsad (Parliament)",
+      "legal_citation": "Konstitusyon (Bangladesh), Mga Artikulo 118–126",
+      "legal_summary": "Ang Bangladesh — Gawasnong Komisyon usa ka Gawasnong Komisyon nga nakabase sa Dhaka. Basihang legal: Konstitusyon (Bangladesh), Mga Artikulo 118–126.",
+      "elections_conducted": "Nagdumala sa piniliay para sa Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "Konstitusyon (Bangladesh), Mga Artikulo 118–126 · Dhaka",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Bangladesh.",
+      "chamber_sub": "350 · South Asia",
+      "timeline": [
+        {
+          "year": "1972",
+          "title": "01 · Basihang Konstitusyonal",
+          "detail": "Bangladesh — Gawasnong Komisyon (Dhaka)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunang Balaod",
+          "detail": "Konstitusyon (Bangladesh), Mga Artikulo 118–126"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "18",
+          "body": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Piniliay nga Gidumala",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Nagdumala sa piniliay para sa Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "8 Divisions (64 Districts)"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Bangladesh — Gawasnong Komisyon",
+          "body": "Dhaka (2026-02-12)"
+        }
+      ]
+    },
+    "BH": {
+      "name": "Bahrayn",
+      "capital": "Manama",
+      "emb_name": "Bahrayn — Gobyerno / Ministri",
+      "emb_native": "اللجنة العليا للإشراف على سلامة الانتخاب",
+      "chamber_name": "Majlis Al-Nuwab (Council of Representatives)",
+      "legal_citation": "2002 Konstitusyon (Bahrayn)",
+      "legal_summary": "Ang Bahrayn — Gobyerno / Ministri usa ka Gobyerno / Ministri nga nakabase sa Manama. Basihang legal: 2002 Konstitusyon (Bahrayn).",
+      "elections_conducted": "Nagdumala sa piniliay para sa Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad 20 ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "2002 Konstitusyon (Bahrayn) · Manama",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Bahrayn.",
+      "chamber_sub": "40 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · Basihang Konstitusyonal",
+          "detail": "Bahrayn — Gobyerno / Ministri (Manama)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunang Balaod",
+          "detail": "2002 Konstitusyon (Bahrayn)"
+        },
+        {
+          "year": "2022",
+          "title": "Piniliay nga Gidumala",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2022-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "20",
+          "body": "Opisyal nga talaan sa mga botanteng edad 20 ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Piniliay nga Gidumala",
+          "title": "Two-Round Majority",
+          "body": "Nagdumala sa piniliay para sa Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority)."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Bicameral",
+          "body": "4 Governorates"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Bahrayn — Gobyerno / Ministri",
+          "body": "Manama (2022-11-01)"
+        }
+      ]
+    },
+    "BN": {
+      "name": "Bruney",
+      "capital": "Bandar Seri Begawan",
+      "emb_name": "Bruney — Konsultatibo / Lokal",
+      "emb_native": "Majlis Mesyuarat Negeri",
+      "chamber_name": "Majlis Mesyuarat Negara (Legislative Council)",
+      "legal_citation": "1959 Konstitusyon (gisuspinde (1962))",
+      "legal_summary": "Ang Bruney — Konsultatibo / Lokal usa ka Konsultatibo / Lokal nga nakabase sa Bandar Seri Begawan. Basihang legal: 1959 Konstitusyon (gisuspinde (1962)).",
+      "elections_conducted": "Nagdumala sa piniliay para sa Majlis Mesyuarat Negara (Legislative Council) (Unicameral, Consultative (Appointed Council)).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad N/A ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "1959 Konstitusyon (gisuspinde (1962)) · Bandar Seri Begawan",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Bruney.",
+      "chamber_sub": "Konsultatibo / Lokal",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Pangunang Balaod",
+          "detail": "1959 Konstitusyon (gisuspinde (1962))"
+        },
+        {
+          "year": "2023",
+          "title": "Piniliay nga Gidumala",
+          "detail": "2023-01-20"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2023-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "Konsultatibo / Lokal",
+          "body": "Opisyal nga talaan sa mga botanteng edad N/A ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Pagpangulo ug Pagtudlo",
+          "title": "1959 Konstitusyon (gisuspinde (1962))",
+          "body": "Bandar Seri Begawan"
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "4 Districts (Daerah)"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Bruney — Konsultatibo / Lokal",
+          "body": "Bandar Seri Begawan (2023-05-01)"
+        }
+      ]
+    },
+    "BT": {
+      "name": "Bhutan",
+      "capital": "Thimphu",
+      "emb_name": "Bhutan — Gawasnong Komisyon",
+      "emb_native": "རྒྱལ་ཡོངས་འོས་བསྡུའི་ལྷན་ཚོགས།",
+      "chamber_name": "Tshogdu (National Assembly)",
+      "legal_citation": "Konstitusyon (Gingharian Bhutan), Artikulo 24",
+      "legal_summary": "Ang Bhutan — Gawasnong Komisyon usa ka Gawasnong Komisyon nga nakabase sa Thimphu. Basihang legal: Konstitusyon (Gingharian Bhutan), Artikulo 24.",
+      "elections_conducted": "Nagdumala sa piniliay para sa Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "Konstitusyon (Gingharian Bhutan), Artikulo 24 · Thimphu",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Bhutan.",
+      "chamber_sub": "47 · South Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Basihang Konstitusyonal",
+          "detail": "Bhutan — Gawasnong Komisyon (Thimphu)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunang Balaod",
+          "detail": "Konstitusyon (Gingharian Bhutan), Artikulo 24"
+        },
+        {
+          "year": "2024",
+          "title": "Piniliay nga Gidumala",
+          "detail": "2024-01-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "18",
+          "body": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Piniliay nga Gidumala",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Nagdumala sa piniliay para sa Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Bicameral",
+          "body": "20 Dzongkhags (Districts)"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Bhutan — Gawasnong Komisyon",
+          "body": "Thimphu (2018-10-01)"
+        }
+      ]
+    },
+    "CN": {
+      "name": "Tsina",
+      "capital": "Beijing",
+      "emb_name": "Tsina — Gobyerno / Ministri",
+      "emb_native": "全国人民代表大会常务委员会",
+      "chamber_name": "Quanguo Renmin Daibiao Dahui (National People's Congress)",
+      "legal_citation": "Konstitusyon (Republika sa Katawhan Tsina) (1982)",
+      "legal_summary": "Ang Tsina — Gobyerno / Ministri usa ka Gobyerno / Ministri nga nakabase sa Beijing. Basihang legal: Konstitusyon (Republika sa Katawhan Tsina) (1982).",
+      "elections_conducted": "Nagdumala sa piniliay para sa Quanguo Renmin Daibiao Dahui (National People's Congress) (Unicameral, Indirect Tiered Congress).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "Konstitusyon (Republika sa Katawhan Tsina) (1982) · Beijing",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Tsina.",
+      "chamber_sub": "2,977 · East Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · Basihang Konstitusyonal",
+          "detail": "Tsina — Gobyerno / Ministri (Beijing)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunang Balaod",
+          "detail": "Konstitusyon (Republika sa Katawhan Tsina) (1982)"
+        },
+        {
+          "year": "2023",
+          "title": "Piniliay nga Gidumala",
+          "detail": "2023-03-05"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "18",
+          "body": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Piniliay nga Gidumala",
+          "title": "Indirect Tiered Congress",
+          "body": "Nagdumala sa piniliay para sa Quanguo Renmin Daibiao Dahui (National People's Congress) (Unicameral, Indirect Tiered Congress)."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "34 (23 Provinces, 5 Autonomous Regions, 4 Municipalities & 2 SARs)"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Tsina — Gobyerno / Ministri",
+          "body": "Beijing (2020-01-01)"
+        }
+      ]
+    },
+    "CY": {
+      "name": "Cyprus",
+      "capital": "Nicosia",
+      "emb_name": "Cyprus — Gobyerno / Ministri",
+      "emb_native": "Κεντρική Υπηρεσία Εκλογών",
+      "chamber_name": "Vouli Antiprosopon (House of Representatives)",
+      "legal_citation": "Konstitusyon (Republika Cyprus) (1960), Artikulo 62",
+      "legal_summary": "Ang Cyprus — Gobyerno / Ministri usa ka Gobyerno / Ministri nga nakabase sa Nicosia. Basihang legal: Konstitusyon (Republika Cyprus) (1960), Artikulo 62.",
+      "elections_conducted": "Nagdumala sa piniliay para sa Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "Konstitusyon (Republika Cyprus) (1960), Artikulo 62 · Nicosia",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Cyprus.",
+      "chamber_sub": "56 · West Asia",
+      "timeline": [
+        {
+          "year": "1960",
+          "title": "01 · Basihang Konstitusyonal",
+          "detail": "Cyprus — Gobyerno / Ministri (Nicosia)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunang Balaod",
+          "detail": "Konstitusyon (Republika Cyprus) (1960), Artikulo 62"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "18",
+          "body": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Piniliay nga Gidumala",
+          "title": "List Proportional Representation",
+          "body": "Nagdumala sa piniliay para sa Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Cyprus — Gobyerno / Ministri",
+          "body": "Nicosia (2021-06-01)"
+        }
+      ]
+    },
+    "GE": {
+      "name": "Georgia",
+      "capital": "K'alak'i T'bilisi",
+      "emb_name": "Georgia — Gawasnong Komisyon",
+      "emb_native": "საქართველოს ცენტრალური საარჩევნო კომისია",
+      "chamber_name": "Sakartvelos Parlamenti (Parliament)",
+      "legal_citation": "Konstitusyon (Georgia)",
+      "legal_summary": "Ang Georgia — Gawasnong Komisyon usa ka Gawasnong Komisyon nga nakabase sa K'alak'i T'bilisi. Basihang legal: Konstitusyon (Georgia).",
+      "elections_conducted": "Nagdumala sa piniliay para sa Sakartvelos Parlamenti (Parliament) (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "Konstitusyon (Georgia) · K'alak'i T'bilisi",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Georgia.",
+      "chamber_sub": "150 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · Basihang Konstitusyonal",
+          "detail": "Georgia — Gawasnong Komisyon (K'alak'i T'bilisi)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunang Balaod",
+          "detail": "Konstitusyon (Georgia)"
+        },
+        {
+          "year": "2024",
+          "title": "Piniliay nga Gidumala",
+          "detail": "2024-10-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "18",
+          "body": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Piniliay nga Gidumala",
+          "title": "List Proportional Representation",
+          "body": "Nagdumala sa piniliay para sa Sakartvelos Parlamenti (Parliament) (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "12 (9 Regions, 2 Autonomous Republics & Tbilisi Capital)"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Georgia — Gawasnong Komisyon",
+          "body": "K'alak'i T'bilisi (2005-01-01)"
+        }
+      ]
+    },
+    "ID": {
+      "name": "Indonesya",
+      "capital": "Dzëyëkërta",
+      "emb_name": "Indonesya — Gawasnong Komisyon",
+      "emb_native": "Komisi Pemilihan Umum Republik Indonesia",
+      "chamber_name": "Dewan Perwakilan Rakyat (House of Representatives)",
+      "legal_citation": "1945 Konstitusyon (Artikulo 22E)",
+      "legal_summary": "Ang Indonesya — Gawasnong Komisyon usa ka Gawasnong Komisyon nga nakabase sa Dzëyëkërta. Basihang legal: 1945 Konstitusyon (Artikulo 22E).",
+      "elections_conducted": "Nagdumala sa piniliay para sa Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad 17 ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "1945 Konstitusyon (Artikulo 22E) · Dzëyëkërta",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Indonesya.",
+      "chamber_sub": "580 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · Basihang Konstitusyonal",
+          "detail": "Indonesya — Gawasnong Komisyon (Dzëyëkërta)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunang Balaod",
+          "detail": "1945 Konstitusyon (Artikulo 22E)"
+        },
+        {
+          "year": "2024",
+          "title": "Piniliay nga Gidumala",
+          "detail": "2024-02-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "17",
+          "body": "Opisyal nga talaan sa mga botanteng edad 17 ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Piniliay nga Gidumala",
+          "title": "List Proportional Representation",
+          "body": "Nagdumala sa piniliay para sa Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "38 Provinces (including Special Regions)"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Indonesya — Gawasnong Komisyon",
+          "body": "Dzëyëkërta (2024-02-01)"
+        }
+      ]
+    },
+    "IL": {
+      "name": "Israel",
+      "capital": "Herusalen",
+      "emb_name": "Israel — Sinagol nga Pagdumala",
+      "emb_native": "ועדת הבחירות המרכזית",
+      "chamber_name": "Knesset (Parliament)",
+      "legal_citation": "Batakang Balaod: Knesset (1958)",
+      "legal_summary": "Ang Israel — Sinagol nga Pagdumala usa ka Sinagol nga Pagdumala nga nakabase sa Herusalen. Basihang legal: Batakang Balaod: Knesset (1958).",
+      "elections_conducted": "Nagdumala sa piniliay para sa Knesset (Parliament) (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "Batakang Balaod: Knesset (1958) · Herusalen",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Israel.",
+      "chamber_sub": "120 · West Asia",
+      "timeline": [
+        {
+          "year": "1949",
+          "title": "01 · Basihang Konstitusyonal",
+          "detail": "Israel — Sinagol nga Pagdumala (Herusalen)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunang Balaod",
+          "detail": "Batakang Balaod: Knesset (1958)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "18",
+          "body": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Piniliay nga Gidumala",
+          "title": "List Proportional Representation",
+          "body": "Nagdumala sa piniliay para sa Knesset (Parliament) (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Israel — Sinagol nga Pagdumala",
+          "body": "Herusalen (2005-01-01)"
+        }
+      ]
+    },
+    "IN": {
+      "name": "Indiya",
+      "capital": "New Delhi",
+      "emb_name": "Indiya — Gawasnong Komisyon",
+      "emb_native": "भारत निर्वाचन आयोग",
+      "chamber_name": "Lok Sabha (House of the People)",
+      "legal_citation": "Konstitusyon (Indiya), Artikulo 324",
+      "legal_summary": "Ang Indiya — Gawasnong Komisyon usa ka Gawasnong Komisyon nga nakabase sa New Delhi. Basihang legal: Konstitusyon (Indiya), Artikulo 324.",
+      "elections_conducted": "Nagdumala sa piniliay para sa Lok Sabha (House of the People) (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "Konstitusyon (Indiya), Artikulo 324 · New Delhi",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Indiya.",
+      "chamber_sub": "543 · South Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · Basihang Konstitusyonal",
+          "detail": "Konstitusyon (Indiya), Artikulo 324 · 1950"
+        },
+        {
+          "year": "1951",
+          "title": "Pangunang Balaod",
+          "detail": "Indiya — Gawasnong Komisyon · 1951"
+        },
+        {
+          "year": "2013",
+          "title": "EVM + VVPAT",
+          "detail": "EVM + VVPAT · 2013"
+        },
+        {
+          "year": "2023",
+          "title": "Pagpangulo ug Pagtudlo",
+          "detail": "Indiya — Gawasnong Komisyon · 2023"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "18",
+          "body": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Piniliay nga Gidumala",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Nagdumala sa piniliay para sa Lok Sabha (House of the People) (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Bicameral",
+          "body": "36 (28 States & 8 Union Territories)"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Indiya — Gawasnong Komisyon",
+          "body": "New Delhi (2022-08-01)"
+        }
+      ]
+    },
+    "IQ": {
+      "name": "Erak",
+      "capital": "Baghdad",
+      "emb_name": "Erak — Gawasnong Komisyon",
+      "emb_native": "المفوضية العليا المستقلة للانتخابات",
+      "chamber_name": "Council of Representatives of Iraq",
+      "legal_citation": "2005 Konstitusyon (Erak), Artikulo 102",
+      "legal_summary": "Ang Erak — Gawasnong Komisyon usa ka Gawasnong Komisyon nga nakabase sa Baghdad. Basihang legal: 2005 Konstitusyon (Erak), Artikulo 102.",
+      "elections_conducted": "Nagdumala sa piniliay para sa Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "2005 Konstitusyon (Erak), Artikulo 102 · Baghdad",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Erak.",
+      "chamber_sub": "329 · West Asia",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · Basihang Konstitusyonal",
+          "detail": "Erak — Gawasnong Komisyon (Baghdad)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunang Balaod",
+          "detail": "2005 Konstitusyon (Erak), Artikulo 102"
+        },
+        {
+          "year": "2025",
+          "title": "Piniliay nga Gidumala",
+          "detail": "2025-11-11"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2022-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "18",
+          "body": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Piniliay nga Gidumala",
+          "title": "Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)",
+          "body": "Nagdumala sa piniliay para sa Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7))."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "19 Governorates (including 4 in Kurdistan Region)"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Erak — Gawasnong Komisyon",
+          "body": "Baghdad (2022-01-01)"
+        }
+      ]
+    },
+    "IR": {
+      "name": "Iran",
+      "capital": "Tehrān",
+      "emb_name": "Konseho sa mga Magbalantay",
+      "emb_native": "شورای نگهبان و ستاد انتخابات کشور",
+      "chamber_name": "Asambleyang Konsultibong Islamiko",
+      "legal_citation": "Konstitusyon (Islamikong Republika Iran), Artikulo 99",
+      "legal_summary": "Ang Konseho sa mga Magbalantay usa ka Sinagol nga Pagdumala nga nakabase sa Tehrān. Basihang legal: Konstitusyon (Islamikong Republika Iran), Artikulo 99.",
+      "elections_conducted": "Nagdumala sa piniliay para sa Asambleyang Konsultibong Islamiko (Unicameral, Two-Round Majority).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "Konstitusyon (Islamikong Republika Iran), Artikulo 99 · Tehrān",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Iran.",
+      "chamber_sub": "290 · South Asia",
+      "timeline": [
+        {
+          "year": "1979",
+          "title": "01 · Basihang Konstitusyonal",
+          "detail": "Konseho sa mga Magbalantay (Tehrān)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunang Balaod",
+          "detail": "Konstitusyon (Islamikong Republika Iran), Artikulo 99"
+        },
+        {
+          "year": "2024",
+          "title": "Piniliay nga Gidumala",
+          "detail": "2024-05-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2022-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "18",
+          "body": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Piniliay nga Gidumala",
+          "title": "Two-Round Majority",
+          "body": "Nagdumala sa piniliay para sa Asambleyang Konsultibong Islamiko (Unicameral, Two-Round Majority)."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "31 Provinces"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Konseho sa mga Magbalantay",
+          "body": "Tehrān (2022-05-01)"
+        }
+      ]
+    },
+    "JO": {
+      "name": "Hordanya",
+      "capital": "Amman",
+      "emb_name": "Hordanya — Gawasnong Komisyon",
+      "emb_native": "الهيئة المستقلة للانتخاب",
+      "chamber_name": "Majlis Al-Nuwaab (House of Representatives)",
+      "legal_citation": "Konstitusyon (Hordanya) (2011 Mga Pag-amendar), Artikulo 67",
+      "legal_summary": "Ang Hordanya — Gawasnong Komisyon usa ka Gawasnong Komisyon nga nakabase sa Amman. Basihang legal: Konstitusyon (Hordanya) (2011 Mga Pag-amendar), Artikulo 67.",
+      "elections_conducted": "Nagdumala sa piniliay para sa Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "Konstitusyon (Hordanya) (2011 Mga Pag-amendar), Artikulo 67 · Amman",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Hordanya.",
+      "chamber_sub": "138 · West Asia",
+      "timeline": [
+        {
+          "year": "2012",
+          "title": "01 · Basihang Konstitusyonal",
+          "detail": "Hordanya — Gawasnong Komisyon (Amman)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunang Balaod",
+          "detail": "Konstitusyon (Hordanya) (2011 Mga Pag-amendar), Artikulo 67"
+        },
+        {
+          "year": "2024",
+          "title": "Piniliay nga Gidumala",
+          "detail": "2024-09-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2024-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "18",
+          "body": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Piniliay nga Gidumala",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Nagdumala sa piniliay para sa Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot)."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Bicameral",
+          "body": "12 Governorates"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Hordanya — Gawasnong Komisyon",
+          "body": "Amman (2024-10-01)"
+        }
+      ]
+    },
+    "JP": {
+      "name": "Hapon",
+      "capital": "Tokyo",
+      "emb_name": "Hapon — Gobyerno / Ministri",
+      "emb_native": "中央選挙管理会",
+      "chamber_name": "Shugiin (House of Representatives)",
+      "legal_citation": "Konstitusyon (Hapon) (1947), Mga Artikulo 43–47",
+      "legal_summary": "Ang Hapon — Gobyerno / Ministri usa ka Gobyerno / Ministri nga nakabase sa Tokyo. Basihang legal: Konstitusyon (Hapon) (1947), Mga Artikulo 43–47.",
+      "elections_conducted": "Nagdumala sa piniliay para sa Shugiin (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "Konstitusyon (Hapon) (1947), Mga Artikulo 43–47 · Tokyo",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Hapon.",
+      "chamber_sub": "465 · East Asia",
+      "timeline": [
+        {
+          "year": "1952",
+          "title": "01 · Basihang Konstitusyonal",
+          "detail": "Hapon — Gobyerno / Ministri (Tokyo)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunang Balaod",
+          "detail": "Konstitusyon (Hapon) (1947), Mga Artikulo 43–47"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "18",
+          "body": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Piniliay nga Gidumala",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Nagdumala sa piniliay para sa Shugiin (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot)."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Bicameral",
+          "body": "47 Prefectures"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Hapon — Gobyerno / Ministri",
+          "body": "Tokyo (2022-07-01)"
+        }
+      ]
+    },
+    "KG": {
+      "name": "Kyrgyzstan",
+      "capital": "Bishkek",
+      "emb_name": "Kyrgyzstan — Gawasnong Komisyon",
+      "emb_native": "Кыргыз Республикасынын Борбордук шайлоо комиссиясы",
+      "chamber_name": "Jogorku Kenesh (Supreme Council)",
+      "legal_citation": "Konstitusyon (Kyrgyzstan) (2021), Mga Artikulo 2 & 107",
+      "legal_summary": "Ang Kyrgyzstan — Gawasnong Komisyon usa ka Gawasnong Komisyon nga nakabase sa Bishkek. Basihang legal: Konstitusyon (Kyrgyzstan) (2021), Mga Artikulo 2 & 107.",
+      "elections_conducted": "Nagdumala sa piniliay para sa Jogorku Kenesh (Supreme Council) (Unicameral, Single Non-Transferable Vote (SNTV)).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "Konstitusyon (Kyrgyzstan) (2021), Mga Artikulo 2 & 107 · Bishkek",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Kyrgyzstan.",
+      "chamber_sub": "90 · Central Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · Basihang Konstitusyonal",
+          "detail": "Kyrgyzstan — Gawasnong Komisyon (Bishkek)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunang Balaod",
+          "detail": "Konstitusyon (Kyrgyzstan) (2021), Mga Artikulo 2 & 107"
+        },
+        {
+          "year": "2025",
+          "title": "Piniliay nga Gidumala",
+          "detail": "2025-11-30"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2021-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "18",
+          "body": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Piniliay nga Gidumala",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Nagdumala sa piniliay para sa Jogorku Kenesh (Supreme Council) (Unicameral, Single Non-Transferable Vote (SNTV))."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "9 (7 Regions & 2 Cities: Bishkek, Osh)"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Kyrgyzstan — Gawasnong Komisyon",
+          "body": "Bishkek (2021-11-01)"
+        }
+      ]
+    },
+    "KH": {
+      "name": "Kamboya",
+      "capital": "Phnom Penh",
+      "emb_name": "Kamboya — Gawasnong Komisyon",
+      "emb_native": "គណៈកម្មាធិការជាតិរៀបចំការបោះឆ្នោត",
+      "chamber_name": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly)",
+      "legal_citation": "Konstitusyon (Kamboya) (Artikulo 150 Bag-o)",
+      "legal_summary": "Ang Kamboya — Gawasnong Komisyon usa ka Gawasnong Komisyon nga nakabase sa Phnom Penh. Basihang legal: Konstitusyon (Kamboya) (Artikulo 150 Bag-o).",
+      "elections_conducted": "Nagdumala sa piniliay para sa Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "Konstitusyon (Kamboya) (Artikulo 150 Bag-o) · Phnom Penh",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Kamboya.",
+      "chamber_sub": "125 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1997",
+          "title": "01 · Basihang Konstitusyonal",
+          "detail": "Kamboya — Gawasnong Komisyon (Phnom Penh)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunang Balaod",
+          "detail": "Konstitusyon (Kamboya) (Artikulo 150 Bag-o)"
+        },
+        {
+          "year": "2023",
+          "title": "Piniliay nga Gidumala",
+          "detail": "2023-07-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2019-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "18",
+          "body": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Piniliay nga Gidumala",
+          "title": "List Proportional Representation",
+          "body": "Nagdumala sa piniliay para sa Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Bicameral",
+          "body": "25 (24 Provinces & Phnom Penh Municipality)"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Kamboya — Gawasnong Komisyon",
+          "body": "Phnom Penh (2019-12-01)"
+        }
+      ]
+    },
+    "KP": {
+      "name": "Amihanang Korea",
+      "capital": "Pyongyang",
+      "emb_name": "Amihanang Korea — Gobyerno / Ministri",
+      "emb_native": "조선민주주의인민공화국 중앙선거지도위원회",
+      "chamber_name": "Choe Go In Min Hoe Ui (Supreme People's Assembly)",
+      "legal_citation": "Sosyalistang Konstitusyon (Amihanang Korea)",
+      "legal_summary": "Ang Amihanang Korea — Gobyerno / Ministri usa ka Gobyerno / Ministri nga nakabase sa Pyongyang. Basihang legal: Sosyalistang Konstitusyon (Amihanang Korea).",
+      "elections_conducted": "Nagdumala sa piniliay para sa Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided)).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad 17 ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "Sosyalistang Konstitusyon (Amihanang Korea) · Pyongyang",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Amihanang Korea.",
+      "chamber_sub": "687 · East Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Pangunang Balaod",
+          "detail": "Sosyalistang Konstitusyon (Amihanang Korea)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "17",
+          "body": "Opisyal nga talaan sa mga botanteng edad 17 ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Piniliay nga Gidumala",
+          "title": "Single-Candidate Constituency (State-Guided)",
+          "body": "Nagdumala sa piniliay para sa Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided))."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "9 Provinces & 4 Special Cities"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Amihanang Korea — Gobyerno / Ministri",
+          "body": "Pyongyang (2005-01-01)"
+        }
+      ]
+    },
+    "KR": {
+      "name": "Habagatang Korea",
+      "capital": "Seoul",
+      "emb_name": "Habagatang Korea — Gawasnong Komisyon",
+      "emb_native": "중앙선거관리위원회",
+      "chamber_name": "Kuk Hoe (National Assembly)",
+      "legal_citation": "Konstitusyon Republika Korea, Mga Artikulo 114–116",
+      "legal_summary": "Ang Habagatang Korea — Gawasnong Komisyon usa ka Gawasnong Komisyon nga nakabase sa Seoul. Basihang legal: Konstitusyon Republika Korea, Mga Artikulo 114–116.",
+      "elections_conducted": "Nagdumala sa piniliay para sa Kuk Hoe (National Assembly) (Unicameral, Semi-Mixed-Member Proportional).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "Konstitusyon Republika Korea, Mga Artikulo 114–116 · Seoul",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Habagatang Korea.",
+      "chamber_sub": "300 · East Asia",
+      "timeline": [
+        {
+          "year": "1963",
+          "title": "01 · Basihang Konstitusyonal",
+          "detail": "Habagatang Korea — Gawasnong Komisyon (Seoul)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunang Balaod",
+          "detail": "Konstitusyon Republika Korea, Mga Artikulo 114–116"
+        },
+        {
+          "year": "2024",
+          "title": "Piniliay nga Gidumala",
+          "detail": "2024-04-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "18",
+          "body": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Piniliay nga Gidumala",
+          "title": "Semi-Mixed-Member Proportional",
+          "body": "Nagdumala sa piniliay para sa Kuk Hoe (National Assembly) (Unicameral, Semi-Mixed-Member Proportional)."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "17 (9 Provinces, 6 Metropolitan Cities, 1 Special City & 1 Self-Governing City)"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Habagatang Korea — Gawasnong Komisyon",
+          "body": "Seoul (2005-01-01)"
+        }
+      ]
+    },
+    "KW": {
+      "name": "Kuwait",
+      "capital": "Kuwait City",
+      "emb_name": "Kuwait — Gobyerno / Ministri",
+      "emb_native": "إدارة شؤون الانتخابات",
+      "chamber_name": "Majles Al-Ommah (National Assembly)",
+      "legal_citation": "1962 Konstitusyon (Kuwait) (gisuspinde (2024))",
+      "legal_summary": "Ang Kuwait — Gobyerno / Ministri usa ka Gobyerno / Ministri nga nakabase sa Kuwait City. Basihang legal: 1962 Konstitusyon (Kuwait) (gisuspinde (2024)).",
+      "elections_conducted": "Nagdumala sa piniliay para sa Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV)).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad 21 ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "1962 Konstitusyon (Kuwait) (gisuspinde (2024)) · Kuwait City",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Kuwait.",
+      "chamber_sub": "65 · West Asia",
+      "timeline": [
+        {
+          "year": "1962",
+          "title": "01 · Basihang Konstitusyonal",
+          "detail": "Kuwait — Gobyerno / Ministri (Kuwait City)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunang Balaod",
+          "detail": "1962 Konstitusyon (Kuwait) (gisuspinde (2024))"
+        },
+        {
+          "year": "2024",
+          "title": "Piniliay nga Gidumala",
+          "detail": "2024-04-04"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "21",
+          "body": "Opisyal nga talaan sa mga botanteng edad 21 ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Piniliay nga Gidumala",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Nagdumala sa piniliay para sa Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV))."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "6 Governorates"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Kuwait — Gobyerno / Ministri",
+          "body": "Kuwait City (2024-02-01)"
+        }
+      ]
+    },
+    "KZ": {
+      "name": "Kazakhstan",
+      "capital": "Astana",
+      "emb_name": "Kazakhstan — Gawasnong Komisyon",
+      "emb_native": "Қазақстан Республикасы Орталық сайлау комиссиясы",
+      "chamber_name": "Kurultai",
+      "legal_citation": "2026 giusab Konstitusyon (Kazakhstan)",
+      "legal_summary": "Ang Kazakhstan — Gawasnong Komisyon usa ka Gawasnong Komisyon nga nakabase sa Astana. Basihang legal: 2026 giusab Konstitusyon (Kazakhstan).",
+      "elections_conducted": "Nagdumala sa piniliay para sa Kurultai (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "2026 giusab Konstitusyon (Kazakhstan) · Astana",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Kazakhstan.",
+      "chamber_sub": "145 · Central Asia",
+      "timeline": [
+        {
+          "year": "1993",
+          "title": "Piniliay nga Gidumala",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "1995",
+          "title": "01 · Basihang Konstitusyonal",
+          "detail": "Kazakhstan — Gawasnong Komisyon (Astana)"
+        },
+        {
+          "year": "2023",
+          "title": "Piniliay nga Gidumala",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2026-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "18",
+          "body": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Piniliay nga Gidumala",
+          "title": "List Proportional Representation",
+          "body": "Nagdumala sa piniliay para sa Kurultai (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "20 (17 Regions & 3 Cities: Astana, Almaty, Shymkent)"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Kazakhstan — Gawasnong Komisyon",
+          "body": "Astana (2026-07-01)"
+        }
+      ]
+    },
+    "LA": {
+      "name": "Lungsodlaw",
+      "capital": "Biyentiyan",
+      "emb_name": "Lungsodlaw — Gobyerno / Ministri",
+      "emb_native": "ຄະນະກຳມະການເລືອກຕັ້ງລະດັບຊາດ",
+      "chamber_name": "Sapha Heng Xat (National Assembly)",
+      "legal_citation": "Konstitusyon (Lungsodlaw)",
+      "legal_summary": "Ang Lungsodlaw — Gobyerno / Ministri usa ka Gobyerno / Ministri nga nakabase sa Biyentiyan. Basihang legal: Konstitusyon (Lungsodlaw).",
+      "elections_conducted": "Nagdumala sa piniliay para sa Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "Konstitusyon (Lungsodlaw) · Biyentiyan",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Lungsodlaw.",
+      "chamber_sub": "175 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Pangunang Balaod",
+          "detail": "Konstitusyon (Lungsodlaw)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "18",
+          "body": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Piniliay nga Gidumala",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Nagdumala sa piniliay para sa Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "18 (17 Provinces & Vientiane Prefecture)"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Lungsodlaw — Gobyerno / Ministri",
+          "body": "Biyentiyan (2026-02-22)"
+        }
+      ]
+    },
+    "LB": {
+      "name": "Lebanon",
+      "capital": "Beirut",
+      "emb_name": "Lebanon — Sinagol nga Pagdumala",
+      "emb_native": "هيئة الإشراف على الانتخابات",
+      "chamber_name": "Majlis Al-Nuwwab (National Assembly)",
+      "legal_citation": "Konstitusyon (Lebanon)",
+      "legal_summary": "Ang Lebanon — Sinagol nga Pagdumala usa ka Sinagol nga Pagdumala nga nakabase sa Beirut. Basihang legal: Konstitusyon (Lebanon).",
+      "elections_conducted": "Nagdumala sa piniliay para sa Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad 21 ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "Konstitusyon (Lebanon) · Beirut",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Lebanon.",
+      "chamber_sub": "128 · West Asia",
+      "timeline": [
+        {
+          "year": "2017",
+          "title": "01 · Basihang Konstitusyonal",
+          "detail": "Lebanon — Sinagol nga Pagdumala (Beirut)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunang Balaod",
+          "detail": "Konstitusyon (Lebanon)"
+        },
+        {
+          "year": "2022",
+          "title": "Piniliay nga Gidumala",
+          "detail": "2022-05-15"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "21",
+          "body": "Opisyal nga talaan sa mga botanteng edad 21 ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Piniliay nga Gidumala",
+          "title": "List Proportional Representation",
+          "body": "Nagdumala sa piniliay para sa Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "9 Governorates"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Lebanon — Sinagol nga Pagdumala",
+          "body": "Beirut (2020-01-01)"
+        }
+      ]
+    },
+    "LK": {
+      "name": "Esrilangka",
+      "capital": "Colombo (ulohang dakbayan)",
+      "emb_name": "Esrilangka — Gawasnong Komisyon",
+      "emb_native": "මැතිවරණ කොමිෂන් සභාව",
+      "chamber_name": "Parliament",
+      "legal_citation": "Konstitusyon (Esrilangka), Kapitulo XIV A (19th & 21st Mga Pag-amendar)",
+      "legal_summary": "Ang Esrilangka — Gawasnong Komisyon usa ka Gawasnong Komisyon nga nakabase sa Colombo (ulohang dakbayan). Basihang legal: Konstitusyon (Esrilangka), Kapitulo XIV A (19th & 21st Mga Pag-amendar).",
+      "elections_conducted": "Nagdumala sa piniliay para sa Parliament (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "Konstitusyon (Esrilangka), Kapitulo XIV A (19th & 21st Mga Pag-amendar) · Colombo (ulohang dakbayan)",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Esrilangka.",
+      "chamber_sub": "225 · South Asia",
+      "timeline": [
+        {
+          "year": "2015",
+          "title": "01 · Basihang Konstitusyonal",
+          "detail": "Esrilangka — Gawasnong Komisyon (Colombo (ulohang dakbayan))"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunang Balaod",
+          "detail": "Konstitusyon (Esrilangka), Kapitulo XIV A (19th & 21st Mga Pag-amendar)"
+        },
+        {
+          "year": "2024",
+          "title": "Piniliay nga Gidumala",
+          "detail": "2024-11-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "18",
+          "body": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Piniliay nga Gidumala",
+          "title": "List Proportional Representation",
+          "body": "Nagdumala sa piniliay para sa Parliament (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "9 Provinces (25 Districts)"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Esrilangka — Gawasnong Komisyon",
+          "body": "Colombo (ulohang dakbayan) (2005-01-01)"
+        }
+      ]
+    },
+    "MM": {
+      "name": "Miyangma",
+      "capital": "Nepyido",
+      "emb_name": "Miyangma — Gobyerno / Ministri",
+      "emb_native": "ပြည်ထောင်စု ရွေးကောက်ပွဲ ကော်မရှင်",
+      "chamber_name": "Pyithu Hluttaw (House of Representatives)",
+      "legal_citation": "2008 Konstitusyon (Mga Artikulo 398–403)",
+      "legal_summary": "Ang Miyangma — Gobyerno / Ministri usa ka Gobyerno / Ministri nga nakabase sa Nepyido. Basihang legal: 2008 Konstitusyon (Mga Artikulo 398–403).",
+      "elections_conducted": "Nagdumala sa piniliay para sa Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "2008 Konstitusyon (Mga Artikulo 398–403) · Nepyido",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Miyangma.",
+      "chamber_sub": "440 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2010",
+          "title": "01 · Basihang Konstitusyonal",
+          "detail": "Miyangma — Gobyerno / Ministri (Nepyido)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunang Balaod",
+          "detail": "2008 Konstitusyon (Mga Artikulo 398–403)"
+        },
+        {
+          "year": "2020",
+          "title": "Piniliay nga Gidumala",
+          "detail": "2020-11-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2022-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "18",
+          "body": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Piniliay nga Gidumala",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Nagdumala sa piniliay para sa Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Bicameral",
+          "body": "15 (7 Regions, 7 States & Naypyidaw Union Territory)"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Miyangma — Gobyerno / Ministri",
+          "body": "Nepyido (2022-03-01)"
+        }
+      ]
+    },
+    "MN": {
+      "name": "Monggolya",
+      "capital": "Ulaanbaatar Hot",
+      "emb_name": "Monggolya — Gawasnong Komisyon",
+      "emb_native": "Монгол Улсын Сонгуулийн Ерөнхий Хороо",
+      "chamber_name": "Ulsiin Ih Hural (State Great Hural)",
+      "legal_citation": "Konstitusyon (Monggolya) (1992)",
+      "legal_summary": "Ang Monggolya — Gawasnong Komisyon usa ka Gawasnong Komisyon nga nakabase sa Ulaanbaatar Hot. Basihang legal: Konstitusyon (Monggolya) (1992).",
+      "elections_conducted": "Nagdumala sa piniliay para sa Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "Konstitusyon (Monggolya) (1992) · Ulaanbaatar Hot",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Monggolya.",
+      "chamber_sub": "126 · East Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Basihang Konstitusyonal",
+          "detail": "Monggolya — Gawasnong Komisyon (Ulaanbaatar Hot)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunang Balaod",
+          "detail": "Konstitusyon (Monggolya) (1992)"
+        },
+        {
+          "year": "2024",
+          "title": "Piniliay nga Gidumala",
+          "detail": "2024-06-28"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2024-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "18",
+          "body": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Piniliay nga Gidumala",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Nagdumala sa piniliay para sa Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot)."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "22 (21 Aimags & Ulaanbaatar Capital City)"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Monggolya — Gawasnong Komisyon",
+          "body": "Ulaanbaatar Hot (2024-06-01)"
+        }
+      ]
+    },
+    "MV": {
+      "name": "Maldives",
+      "capital": "Male",
+      "emb_name": "Maldives — Gawasnong Komisyon",
+      "emb_native": "އިލެކްޝަންސް ކޮމިޝަން",
+      "chamber_name": "Majlis (People's Majlis)",
+      "legal_citation": "Konstitusyon (Republika Maldives) (2008), Mga Artikulo 167–178",
+      "legal_summary": "Ang Maldives — Gawasnong Komisyon usa ka Gawasnong Komisyon nga nakabase sa Male. Basihang legal: Konstitusyon (Republika Maldives) (2008), Mga Artikulo 167–178.",
+      "elections_conducted": "Nagdumala sa piniliay para sa Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "Konstitusyon (Republika Maldives) (2008), Mga Artikulo 167–178 · Male",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Maldives.",
+      "chamber_sub": "93 · South Asia",
+      "timeline": [
+        {
+          "year": "2008",
+          "title": "01 · Basihang Konstitusyonal",
+          "detail": "Maldives — Gawasnong Komisyon (Male)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunang Balaod",
+          "detail": "Konstitusyon (Republika Maldives) (2008), Mga Artikulo 167–178"
+        },
+        {
+          "year": "2024",
+          "title": "Piniliay nga Gidumala",
+          "detail": "2024-04-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "18",
+          "body": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Piniliay nga Gidumala",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Nagdumala sa piniliay para sa Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "20 Atolls & 5 Cities"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Maldives — Gawasnong Komisyon",
+          "body": "Male (2024-04-01)"
+        }
+      ]
+    },
+    "MY": {
+      "name": "Malasya",
+      "capital": "Kuala Lumpur",
+      "emb_name": "Malasya — Gawasnong Komisyon",
+      "emb_native": "Suruhanjaya Pilihan Raya Malaysia",
+      "chamber_name": "Dewan Rakyat (House of Representatives)",
+      "legal_citation": "Pederal nga Konstitusyon (Malasya), Mga Artikulo 113–120",
+      "legal_summary": "Ang Malasya — Gawasnong Komisyon usa ka Gawasnong Komisyon nga nakabase sa Kuala Lumpur. Basihang legal: Pederal nga Konstitusyon (Malasya), Mga Artikulo 113–120.",
+      "elections_conducted": "Nagdumala sa piniliay para sa Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "Pederal nga Konstitusyon (Malasya), Mga Artikulo 113–120 · Kuala Lumpur",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Malasya.",
+      "chamber_sub": "223 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1957",
+          "title": "01 · Basihang Konstitusyonal",
+          "detail": "Malasya — Gawasnong Komisyon (Kuala Lumpur)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunang Balaod",
+          "detail": "Pederal nga Konstitusyon (Malasya), Mga Artikulo 113–120"
+        },
+        {
+          "year": "2022",
+          "title": "Piniliay nga Gidumala",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2022-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "18",
+          "body": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Piniliay nga Gidumala",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Nagdumala sa piniliay para sa Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Bicameral",
+          "body": "16 (13 States & 3 Federal Territories)"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Malasya — Gawasnong Komisyon",
+          "body": "Kuala Lumpur (2022-12-01)"
+        }
+      ]
+    },
+    "NP": {
+      "name": "Nepal",
+      "capital": "Kathmandu",
+      "emb_name": "Nepal — Gawasnong Komisyon",
+      "emb_native": "निर्वाचन आयोग, नेपाल",
+      "chamber_name": "Pratinidhi Sabha (House of Representatives)",
+      "legal_citation": "Konstitusyon (Nepal) (2015), Bahin 24 (Mga Artikulo 245–247)",
+      "legal_summary": "Ang Nepal — Gawasnong Komisyon usa ka Gawasnong Komisyon nga nakabase sa Kathmandu. Basihang legal: Konstitusyon (Nepal) (2015), Bahin 24 (Mga Artikulo 245–247).",
+      "elections_conducted": "Nagdumala sa piniliay para sa Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "Konstitusyon (Nepal) (2015), Bahin 24 (Mga Artikulo 245–247) · Kathmandu",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Nepal.",
+      "chamber_sub": "275 · South Asia",
+      "timeline": [
+        {
+          "year": "1951",
+          "title": "01 · Basihang Konstitusyonal",
+          "detail": "Nepal — Gawasnong Komisyon (Kathmandu)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunang Balaod",
+          "detail": "Konstitusyon (Nepal) (2015), Bahin 24 (Mga Artikulo 245–247)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "18",
+          "body": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Piniliay nga Gidumala",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Nagdumala sa piniliay para sa Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR))."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Bicameral",
+          "body": "7 Provinces (77 Districts)"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Nepal — Gawasnong Komisyon",
+          "body": "Kathmandu (2026-01-25)"
+        }
+      ]
+    },
+    "OM": {
+      "name": "Oman",
+      "capital": "Muscat",
+      "emb_name": "Oman — Gobyerno / Ministri",
+      "emb_native": "اللجنة الرئيسية للانتخابات",
+      "chamber_name": "Majles A'Shura (Shura Council)",
+      "legal_citation": "Batakang Lagda (Estado) (2021 Maharlikang Dekreto)",
+      "legal_summary": "Ang Oman — Gobyerno / Ministri usa ka Gobyerno / Ministri nga nakabase sa Muscat. Basihang legal: Batakang Lagda (Estado) (2021 Maharlikang Dekreto).",
+      "elections_conducted": "Nagdumala sa piniliay para sa Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad 21 ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "Batakang Lagda (Estado) (2021 Maharlikang Dekreto) · Muscat",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Oman.",
+      "chamber_sub": "90 · West Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · Basihang Konstitusyonal",
+          "detail": "Oman — Gobyerno / Ministri (Muscat)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunang Balaod",
+          "detail": "Batakang Lagda (Estado) (2021 Maharlikang Dekreto)"
+        },
+        {
+          "year": "2023",
+          "title": "Piniliay nga Gidumala",
+          "detail": "2023-10-29"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2023-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "21",
+          "body": "Opisyal nga talaan sa mga botanteng edad 21 ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Piniliay nga Gidumala",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Nagdumala sa piniliay para sa Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV))."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Bicameral",
+          "body": "11 Governorates"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Oman — Gobyerno / Ministri",
+          "body": "Muscat (2023-11-01)"
+        }
+      ]
+    },
+    "PH": {
+      "name": "Pilipinas",
+      "capital": "Manila",
+      "emb_name": "Komisyon sa Piliay",
+      "emb_native": "Komisyon sa Halalan",
+      "chamber_name": "Konggreso sa Filipinas",
+      "legal_citation": "1987 Konstitusyon Pilipinas, Artikulo IX-C",
+      "legal_summary": "Ang Komisyon sa Piliay usa ka Gawasnong Komisyon nga nakabase sa Manila. Basihang legal: 1987 Konstitusyon Pilipinas, Artikulo IX-C.",
+      "elections_conducted": "Nagdumala sa piniliay para sa Konggreso sa Filipinas (Bicameral, Parallel / Mixed Dual-Ballot).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "1987 Konstitusyon Pilipinas, Artikulo IX-C · Manila",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Pilipinas.",
+      "chamber_sub": "317 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1940",
+          "title": "01 · Basihang Konstitusyonal",
+          "detail": "Komisyon sa Piliay (Manila)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunang Balaod",
+          "detail": "1987 Konstitusyon Pilipinas, Artikulo IX-C"
+        },
+        {
+          "year": "2025",
+          "title": "Piniliay nga Gidumala",
+          "detail": "2025-05-12"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2025-05-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "18",
+          "body": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Piniliay nga Gidumala",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Nagdumala sa piniliay para sa Konggreso sa Filipinas (Bicameral, Parallel / Mixed Dual-Ballot)."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Bicameral",
+          "body": "18 Regions (82 Provinces)"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Komisyon sa Piliay",
+          "body": "Manila (2025-05-12)"
+        }
+      ]
+    },
+    "PK": {
+      "name": "Pakestan",
+      "capital": "Eslamabad",
+      "emb_name": "Pakestan — Gawasnong Komisyon",
+      "emb_native": "الیکشن کمیشن آف پاکستان",
+      "chamber_name": "National Assembly",
+      "legal_citation": "Konstitusyon (Pakestan), Bahin VIII (Mga Artikulo 213–226)",
+      "legal_summary": "Ang Pakestan — Gawasnong Komisyon usa ka Gawasnong Komisyon nga nakabase sa Eslamabad. Basihang legal: Konstitusyon (Pakestan), Bahin VIII (Mga Artikulo 213–226).",
+      "elections_conducted": "Nagdumala sa piniliay para sa National Assembly (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "Konstitusyon (Pakestan), Bahin VIII (Mga Artikulo 213–226) · Eslamabad",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Pakestan.",
+      "chamber_sub": "266 · South Asia",
+      "timeline": [
+        {
+          "year": "1956",
+          "title": "01 · Basihang Konstitusyonal",
+          "detail": "Pakestan — Gawasnong Komisyon (Eslamabad)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunang Balaod",
+          "detail": "Konstitusyon (Pakestan), Bahin VIII (Mga Artikulo 213–226)"
+        },
+        {
+          "year": "2024",
+          "title": "Piniliay nga Gidumala",
+          "detail": "2024-02-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "18",
+          "body": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Piniliay nga Gidumala",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Nagdumala sa piniliay para sa National Assembly (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Bicameral",
+          "body": "4 Provinces & 1 Federal Territory (ICT)"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Pakestan — Gawasnong Komisyon",
+          "body": "Eslamabad (2024-04-01)"
+        }
+      ]
+    },
+    "PS": {
+      "name": "Palestina",
+      "capital": "Ramallah",
+      "emb_name": "Palestina — Gawasnong Komisyon",
+      "emb_native": "لجنة الانتخابات المركزية الفلسطينية",
+      "chamber_name": "Palestina",
+      "legal_citation": "Batakang Balaod sa Palestina",
+      "legal_summary": "Ang Palestina — Gawasnong Komisyon usa ka Gawasnong Komisyon nga nakabase sa Ramallah. Basihang legal: Batakang Balaod sa Palestina.",
+      "elections_conducted": "Nagdumala sa piniliay para sa Palestina (not_applicable, Not applicable).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad — ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "Batakang Balaod sa Palestina · Ramallah",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Palestina.",
+      "chamber_sub": "0 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · Basihang Konstitusyonal",
+          "detail": "Palestina — Gawasnong Komisyon (Ramallah)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunang Balaod",
+          "detail": "Batakang Balaod sa Palestina"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2026-12-27)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "—",
+          "body": "Opisyal nga talaan sa mga botanteng edad — ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Piniliay nga Gidumala",
+          "title": "Not applicable",
+          "body": "Nagdumala sa piniliay para sa Palestina (not_applicable, Not applicable)."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "not_applicable",
+          "body": "16 Governorates (11 West Bank, 5 Gaza Strip)"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Palestina — Gawasnong Komisyon",
+          "body": "Ramallah (2026-12-27)"
+        }
+      ]
+    },
+    "QA": {
+      "name": "Kätär",
+      "capital": "Doha",
+      "emb_name": "Kätär — Konsultatibo / Lokal",
+      "emb_native": "اللجنة الإشرافية على انتخابات مجلس الشورى",
+      "chamber_name": "Majlis Al-Shura (Shura Council)",
+      "legal_citation": "Konstitusyon (Kätär) (giamendahan · 2024 reperendum)",
+      "legal_summary": "Ang Kätär — Konsultatibo / Lokal usa ka Konsultatibo / Lokal nga nakabase sa Doha. Basihang legal: Konstitusyon (Kätär) (giamendahan · 2024 reperendum).",
+      "elections_conducted": "Nagdumala sa piniliay para sa Majlis Al-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "Konstitusyon (Kätär) (giamendahan · 2024 reperendum) · Doha",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Kätär.",
+      "chamber_sub": "Konsultatibo / Lokal",
+      "timeline": [
+        {
+          "year": "2021",
+          "title": "01 · Basihang Konstitusyonal",
+          "detail": "Kätär — Konsultatibo / Lokal (Doha)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunang Balaod",
+          "detail": "Konstitusyon (Kätär) (giamendahan · 2024 reperendum)"
+        },
+        {
+          "year": "2025",
+          "title": "Piniliay nga Gidumala",
+          "detail": "2025-10-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2025-11-13)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "Konsultatibo / Lokal",
+          "body": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Pagpangulo ug Pagtudlo",
+          "title": "Konstitusyon (Kätär) (giamendahan · 2024 reperendum)",
+          "body": "Doha"
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "8 Municipalities"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Kätär — Konsultatibo / Lokal",
+          "body": "Doha (2025-11-13)"
+        }
+      ]
+    },
+    "SA": {
+      "name": "Kaäräbihang Soudi",
+      "capital": "Riyadh",
+      "emb_name": "Kaäräbihang Soudi — Konsultatibo / Lokal",
+      "emb_native": "اللجنة العامة للانتخابات البلدية",
+      "chamber_name": "Majlis Ash-Shura (Shura Council)",
+      "legal_citation": "Batakang Balaod (Pagdumala) (1992)",
+      "legal_summary": "Ang Kaäräbihang Soudi — Konsultatibo / Lokal usa ka Konsultatibo / Lokal nga nakabase sa Riyadh. Basihang legal: Batakang Balaod (Pagdumala) (1992).",
+      "elections_conducted": "Nagdumala sa piniliay para sa Majlis Ash-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad N/A ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "Batakang Balaod (Pagdumala) (1992) · Riyadh",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Kaäräbihang Soudi.",
+      "chamber_sub": "Konsultatibo / Lokal",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "Piniliay nga Gidumala",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2005",
+          "title": "Piniliay nga Gidumala",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2015",
+          "title": "Piniliay nga Gidumala",
+          "detail": "2024-09-02"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "Konsultatibo / Lokal",
+          "body": "Opisyal nga talaan sa mga botanteng edad N/A ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Pagpangulo ug Pagtudlo",
+          "title": "Batakang Balaod (Pagdumala) (1992)",
+          "body": "Riyadh"
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "13 Administrative Regions"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Kaäräbihang Soudi — Konsultatibo / Lokal",
+          "body": "Riyadh (2020-10-01)"
+        }
+      ]
+    },
+    "SG": {
+      "name": "Singgapura",
+      "capital": "Singgapura",
+      "emb_name": "Singgapura — Gobyerno / Ministri",
+      "emb_native": "Jabatan Pilihan Raya Singapura",
+      "chamber_name": "Parliament",
+      "legal_citation": "Konstitusyon (Singgapura), Bahin VI",
+      "legal_summary": "Ang Singgapura — Gobyerno / Ministri usa ka Gobyerno / Ministri nga nakabase sa Singgapura. Basihang legal: Konstitusyon (Singgapura), Bahin VI.",
+      "elections_conducted": "Nagdumala sa piniliay para sa Parliament (Unicameral, Multi-Member GRC & SMC (FPTP)).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad 21 ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "Konstitusyon (Singgapura), Bahin VI · Singgapura",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Singgapura.",
+      "chamber_sub": "108 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · Basihang Konstitusyonal",
+          "detail": "Singgapura — Gobyerno / Ministri (Singgapura)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunang Balaod",
+          "detail": "Konstitusyon (Singgapura), Bahin VI"
+        },
+        {
+          "year": "2025",
+          "title": "Piniliay nga Gidumala",
+          "detail": "2025-05-03"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2025-05-03)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "21",
+          "body": "Opisyal nga talaan sa mga botanteng edad 21 ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Piniliay nga Gidumala",
+          "title": "Multi-Member GRC & SMC (FPTP)",
+          "body": "Nagdumala sa piniliay para sa Parliament (Unicameral, Multi-Member GRC & SMC (FPTP))."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "City-State (5 CDC Districts; dynamic SMCs & GRCs)"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Singgapura — Gobyerno / Ministri",
+          "body": "Singgapura (2025-05-03)"
+        }
+      ]
+    },
+    "SY": {
+      "name": "Siria",
+      "capital": "Damascus",
+      "emb_name": "Siria — Konsultatibo / Lokal",
+      "emb_native": "اللجنة القضائية العليا للانتخابات",
+      "chamber_name": "Majlis ash-Sha'ab (People's Assembly)",
+      "legal_citation": "2025 Transisyonal nga Deklarasyong Konstitusyonal (2024)",
+      "legal_summary": "Ang Siria — Konsultatibo / Lokal usa ka Konsultatibo / Lokal nga nakabase sa Damascus. Basihang legal: 2025 Transisyonal nga Deklarasyong Konstitusyonal (2024).",
+      "elections_conducted": "Nagdumala sa piniliay para sa Majlis ash-Sha'ab (People's Assembly) (Unicameral, Transitional (2025 Constitutional Declaration)).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "2025 Transisyonal nga Deklarasyong Konstitusyonal (2024) · Damascus",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Siria.",
+      "chamber_sub": "Konsultatibo / Lokal",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "Piniliay nga Gidumala",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2024",
+          "title": "Piniliay nga Gidumala",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2025",
+          "title": "Piniliay nga Gidumala",
+          "detail": "2025-10-05"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "Konsultatibo / Lokal",
+          "body": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Pagpangulo ug Pagtudlo",
+          "title": "2025 Transisyonal nga Deklarasyong Konstitusyonal (2024)",
+          "body": "Damascus"
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "14 Governorates"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Siria — Konsultatibo / Lokal",
+          "body": "Damascus (2025-12-18)"
+        }
+      ]
+    },
+    "TH": {
+      "name": "Taylandiya",
+      "capital": "Bangkok",
+      "emb_name": "Taylandiya — Gawasnong Komisyon",
+      "emb_native": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "chamber_name": "Saphaphuthan Ratsadon (House of Representatives)",
+      "legal_citation": "2017 Konstitusyon (Taylandiya), Kapitulo XII (Mga Seksyon 222–227)",
+      "legal_summary": "Ang Taylandiya — Gawasnong Komisyon usa ka Gawasnong Komisyon nga nakabase sa Bangkok. Basihang legal: 2017 Konstitusyon (Taylandiya), Kapitulo XII (Mga Seksyon 222–227).",
+      "elections_conducted": "Nagdumala sa piniliay para sa Saphaphuthan Ratsadon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "2017 Konstitusyon (Taylandiya), Kapitulo XII (Mga Seksyon 222–227) · Bangkok",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Taylandiya.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · Basihang Konstitusyonal",
+          "detail": "Taylandiya — Gawasnong Komisyon (Bangkok)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunang Balaod",
+          "detail": "2017 Konstitusyon (Taylandiya), Kapitulo XII (Mga Seksyon 222–227)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "18",
+          "body": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Piniliay nga Gidumala",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Nagdumala sa piniliay para sa Saphaphuthan Ratsadon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR))."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Bicameral",
+          "body": "77 (76 Provinces & Bangkok Special Administrative Area)"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Taylandiya — Gawasnong Komisyon",
+          "body": "Bangkok (2024-07-26)"
+        }
+      ]
+    },
+    "TJ": {
+      "name": "Tadzikestan",
+      "capital": "Dushanbe",
+      "emb_name": "Tadzikestan — Gobyerno / Ministri",
+      "emb_native": "Комиссияи марказии интихобот ва раъйпурсӣ",
+      "chamber_name": "Majlisi namoyandogon (House of Representatives)",
+      "legal_citation": "Konstitusyon (Tadzikestan)",
+      "legal_summary": "Ang Tadzikestan — Gobyerno / Ministri usa ka Gobyerno / Ministri nga nakabase sa Dushanbe. Basihang legal: Konstitusyon (Tadzikestan).",
+      "elections_conducted": "Nagdumala sa piniliay para sa Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "Konstitusyon (Tadzikestan) · Dushanbe",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Tadzikestan.",
+      "chamber_sub": "63 · Central Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · Basihang Konstitusyonal",
+          "detail": "Tadzikestan — Gobyerno / Ministri (Dushanbe)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunang Balaod",
+          "detail": "Konstitusyon (Tadzikestan)"
+        },
+        {
+          "year": "2025",
+          "title": "Piniliay nga Gidumala",
+          "detail": "2025-03-02"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2021-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "18",
+          "body": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Piniliay nga Gidumala",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Nagdumala sa piniliay para sa Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR))."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Bicameral",
+          "body": "5 (2 Regions, GBAO Autonomous Region, Districts of Republican Subordination & Dushanbe)"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Tadzikestan — Gobyerno / Ministri",
+          "body": "Dushanbe (2021-12-01)"
+        }
+      ]
+    },
+    "TL": {
+      "name": "Sidlakang Timor",
+      "capital": "Dili",
+      "emb_name": "Sidlakang Timor — Gawasnong Komisyon",
+      "emb_native": "Comissão Nacional de Eleições",
+      "chamber_name": "National Parliament",
+      "legal_citation": "Konstitusyon (Sidlakang Timor), Seksyon 65",
+      "legal_summary": "Ang Sidlakang Timor — Gawasnong Komisyon usa ka Gawasnong Komisyon nga nakabase sa Dili. Basihang legal: Konstitusyon (Sidlakang Timor), Seksyon 65.",
+      "elections_conducted": "Nagdumala sa piniliay para sa National Parliament (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad 17 ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "Konstitusyon (Sidlakang Timor), Seksyon 65 · Dili",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Sidlakang Timor.",
+      "chamber_sub": "65 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Basihang Konstitusyonal",
+          "detail": "Sidlakang Timor — Gawasnong Komisyon (Dili)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunang Balaod",
+          "detail": "Konstitusyon (Sidlakang Timor), Seksyon 65"
+        },
+        {
+          "year": "2023",
+          "title": "Piniliay nga Gidumala",
+          "detail": "2023-05-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2007-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "17",
+          "body": "Opisyal nga talaan sa mga botanteng edad 17 ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Piniliay nga Gidumala",
+          "title": "List Proportional Representation",
+          "body": "Nagdumala sa piniliay para sa National Parliament (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "14 (13 Municipalities & Oecusse Special Region)"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Sidlakang Timor — Gawasnong Komisyon",
+          "body": "Dili (2007-06-01)"
+        }
+      ]
+    },
+    "TM": {
+      "name": "Turkmenistan",
+      "capital": "Aşgabat Şäheri",
+      "emb_name": "Turkmenistan — Gobyerno / Ministri",
+      "emb_native": "Türkmenistanda saýlawlary we sala salşyklary geçirmek boýunça merkezi topar",
+      "chamber_name": "Mejlis (Assembly)",
+      "legal_citation": "Konstitusyon (Turkmenistan)",
+      "legal_summary": "Ang Turkmenistan — Gobyerno / Ministri usa ka Gobyerno / Ministri nga nakabase sa Aşgabat Şäheri. Basihang legal: Konstitusyon (Turkmenistan).",
+      "elections_conducted": "Nagdumala sa piniliay para sa Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "Konstitusyon (Turkmenistan) · Aşgabat Şäheri",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Turkmenistan.",
+      "chamber_sub": "125 · Central Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Basihang Konstitusyonal",
+          "detail": "Turkmenistan — Gobyerno / Ministri (Aşgabat Şäheri)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunang Balaod",
+          "detail": "Konstitusyon (Turkmenistan)"
+        },
+        {
+          "year": "2023",
+          "title": "Piniliay nga Gidumala",
+          "detail": "2023-03-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "18",
+          "body": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Piniliay nga Gidumala",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Nagdumala sa piniliay para sa Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "6 (5 Welayats & Ashgabat Capital City)"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Turkmenistan — Gobyerno / Ministri",
+          "body": "Aşgabat Şäheri (2005-01-01)"
+        }
+      ]
+    },
+    "TR": {
+      "name": "Turkiya",
+      "capital": "Ankara",
+      "emb_name": "Turkiya — Gawasnong Komisyon",
+      "emb_native": "Yüksek Seçim Kurulu",
+      "chamber_name": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye)",
+      "legal_citation": "Konstitusyon (Republika Turkiya) (1982), Artikulo 79",
+      "legal_summary": "Ang Turkiya — Gawasnong Komisyon usa ka Gawasnong Komisyon nga nakabase sa Ankara. Basihang legal: Konstitusyon (Republika Turkiya) (1982), Artikulo 79.",
+      "elections_conducted": "Nagdumala sa piniliay para sa Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "Konstitusyon (Republika Turkiya) (1982), Artikulo 79 · Ankara",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Turkiya.",
+      "chamber_sub": "600 · West Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · Basihang Konstitusyonal",
+          "detail": "Turkiya — Gawasnong Komisyon (Ankara)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunang Balaod",
+          "detail": "Konstitusyon (Republika Turkiya) (1982), Artikulo 79"
+        },
+        {
+          "year": "2023",
+          "title": "Piniliay nga Gidumala",
+          "detail": "2023-05-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2018-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "18",
+          "body": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Piniliay nga Gidumala",
+          "title": "List Proportional Representation",
+          "body": "Nagdumala sa piniliay para sa Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "81 Provinces"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Turkiya — Gawasnong Komisyon",
+          "body": "Ankara (2018-06-01)"
+        }
+      ]
+    },
+    "UZ": {
+      "name": "Ozbekestan",
+      "capital": "Toşkent",
+      "emb_name": "Ozbekestan — Gawasnong Komisyon",
+      "emb_native": "Oʻzbekiston Respublikasi Markaziy saylov komissiyasi",
+      "chamber_name": "Qonunchilik palatasi (Legislative Chamber)",
+      "legal_citation": "Konstitusyon (Ozbekestan) (2023 giusab)",
+      "legal_summary": "Ang Ozbekestan — Gawasnong Komisyon usa ka Gawasnong Komisyon nga nakabase sa Toşkent. Basihang legal: Konstitusyon (Ozbekestan) (2023 giusab).",
+      "elections_conducted": "Nagdumala sa piniliay para sa Qonunchilik palatasi (Legislative Chamber) (Bicameral, Parallel / Mixed Dual-Ballot).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "Konstitusyon (Ozbekestan) (2023 giusab) · Toşkent",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Ozbekestan.",
+      "chamber_sub": "150 · Central Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · Basihang Konstitusyonal",
+          "detail": "Ozbekestan — Gawasnong Komisyon (Toşkent)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunang Balaod",
+          "detail": "Konstitusyon (Ozbekestan) (2023 giusab)"
+        },
+        {
+          "year": "2024",
+          "title": "Piniliay nga Gidumala",
+          "detail": "2024-10-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2024-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "18",
+          "body": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Piniliay nga Gidumala",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Nagdumala sa piniliay para sa Qonunchilik palatasi (Legislative Chamber) (Bicameral, Parallel / Mixed Dual-Ballot)."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Bicameral",
+          "body": "14 (12 Regions, Karakalpakstan Autonomous Republic & Tashkent City)"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Ozbekestan — Gawasnong Komisyon",
+          "body": "Toşkent (2024-11-01)"
+        }
+      ]
+    },
+    "VN": {
+      "name": "Biyetnam",
+      "capital": "Hanoi",
+      "emb_name": "Biyetnam — Gobyerno / Ministri",
+      "emb_native": "Hội đồng Bầu cử Quốc gia",
+      "chamber_name": "Quoc-Hoi (National Assembly)",
+      "legal_citation": "2013 Konstitusyon (Biyetnam), Artikulo 117",
+      "legal_summary": "Ang Biyetnam — Gobyerno / Ministri usa ka Gobyerno / Ministri nga nakabase sa Hanoi. Basihang legal: 2013 Konstitusyon (Biyetnam), Artikulo 117.",
+      "elections_conducted": "Nagdumala sa piniliay para sa Quoc-Hoi (National Assembly) (Unicameral, Two-Round Majority).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "2013 Konstitusyon (Biyetnam), Artikulo 117 · Hanoi",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Biyetnam.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1946",
+          "title": "Piniliay nga Gidumala",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2013",
+          "title": "Piniliay nga Gidumala",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2025",
+          "title": "Piniliay nga Gidumala",
+          "detail": "2026-03-15"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "18",
+          "body": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Piniliay nga Gidumala",
+          "title": "Two-Round Majority",
+          "body": "Nagdumala sa piniliay para sa Quoc-Hoi (National Assembly) (Unicameral, Two-Round Majority)."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "34 (28 Provinces & 6 Centrally Governed Cities)"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Biyetnam — Gobyerno / Ministri",
+          "body": "Hanoi (2021-03-01)"
+        }
+      ]
+    },
+    "YE": {
+      "name": "Yämän",
+      "capital": "Sën·â",
+      "emb_name": "Yämän — Gawasnong Komisyon",
+      "emb_native": "اللجنة العليا للانتخابات والاستفتاء",
+      "chamber_name": "Majlis Annowab (House of Representatives)",
+      "legal_citation": "Konstitusyon (Yämän) (1991, giamendahan 2001)",
+      "legal_summary": "Ang Yämän — Gawasnong Komisyon usa ka Gawasnong Komisyon nga nakabase sa Sën·â. Basihang legal: Konstitusyon (Yämän) (1991, giamendahan 2001).",
+      "elections_conducted": "Nagdumala sa piniliay para sa Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod.",
+      "leadership_and_tenure": "Konstitusyon (Yämän) (1991, giamendahan 2001) · Sën·â",
+      "dispute_adjudication": "Ang mga lantugi sa piniliay sulbaron sa mga korte sa Yämän.",
+      "chamber_sub": "301 · West Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Basihang Konstitusyonal",
+          "detail": "Yämän — Gawasnong Komisyon (Sën·â)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunang Balaod",
+          "detail": "Konstitusyon (Yämän) (1991, giamendahan 2001)"
+        },
+        {
+          "year": "2003",
+          "title": "Piniliay nga Gidumala",
+          "detail": "2003-04-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2019-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro sa Botante",
+          "title": "18",
+          "body": "Opisyal nga talaan sa mga botanteng edad 18 ubos sa nasudnong balaod."
+        },
+        {
+          "kicker": "Piniliay nga Gidumala",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Nagdumala sa piniliay para sa Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Bicameral",
+          "body": "22 (21 Governorates & Amanat Al Asimah / Sana'a Municipality)"
+        },
+        {
+          "kicker": "Opisyal nga Awtoridad",
+          "title": "Yämän — Gawasnong Komisyon",
+          "body": "Sën·â (2019-03-01)"
+        }
+      ]
+    }
+  }
+}

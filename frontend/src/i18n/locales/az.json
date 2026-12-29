@@ -1,0 +1,2860 @@
+{
+  "locale": "az",
+  "ui": {
+    "nav_atlas": "Atlas",
+    "nav_knowledge": "Öyrən və Test",
+    "nav_search": "Axtar",
+    "nav_countries": "Ölkələr",
+    "hero_kicker": "ELECTIQ // SOVEREIGN 48",
+    "hero_sub": "48 Asiya ölkəsi. Tək məkan vətəndaşlıq atlası.",
+    "hero_enter": "Sərgiyə keç",
+    "hero_vector": "2D Vektor Xəritə",
+    "globe_label": "3D Fırlanan Qlobus",
+    "globe_pause": "Dayandır",
+    "globe_rotate": "Fırlat",
+    "legend_all": "Hamısı",
+    "scroll_explore": "Kəşf etmək üçün sürüşdürün",
+    "replay_intro": "Təkrar izlə",
+    "view_civic": "Parlament binası →",
+    "native_toggle_label": "Rəsmi milli yazı",
+    "locale_toggle_label": "Dil",
+    "act02_eyebrow": "FƏSİL 02 · HÜQUQİ DOSYE VƏ KOMİSSİYA",
+    "act03_eyebrow": "FƏSİL 03 · ƏRAZİ VƏ QANUNVERİCİLİK MİQYASI",
+    "act04_eyebrow": "FƏSİL 04 · VƏTƏNDAŞ SEÇKİ HÜQUQU",
+    "act04_title": "Seçici siyahısından təsdiqlənmiş mandata",
+    "act04_title_consult": "Seçici siyahısından təsdiqlənmiş mandata",
+    "tab_charter": "01 · Konstitusiya əsası",
+    "tab_powers": "02 · Səlahiyyətlər və reyestr",
+    "tab_timeline": "03 · Tarixi mərhələlər",
+    "field_legal_citation": "Əsas hüquqi sənəd",
+    "field_elections_conducted": "Keçirilən seçkilər",
+    "field_voter_registry": "Seçici qeydiyyatı modeli",
+    "field_leadership": "Rəhbərlik və təyinat",
+    "field_dispute": "Mübahisələrin həlli",
+    "field_admin_territory": "İnzibati ərazi",
+    "field_simple_majority": "Sadə çoxluq (50%+1)",
+    "field_two_thirds": "Üçdə iki həddi",
+    "field_full_chamber": "Tam palata",
+    "source_reference": "Mənbə istinadı",
+    "official_portal_btn": "Rəsmi portal",
+    "world_heritage": "Mədəni irs",
+    "official_authority": "Rəsmi milli qurum",
+    "archival_plates_title": "Arxiv və irs fotoşəkilləri",
+    "archival_plates_sub": "Arxiv və irs fotoşəkilləri",
+    "close_lightbox": "Bağla",
+    "role_civic_seat": "Rəsmi milli qurum",
+    "role_judicial_or_chamber": "Aşağı palata",
+    "role_cultural_monument": "Mədəni irs",
+    "lower_chamber": "Aşağı palata",
+    "upper_chamber": "Yuxarı palata",
+    "est": "TƏSİS",
+    "age_label": "Age",
+    "open_btn": "Open",
+    "enter_btn": "Enter",
+    "non_electoral_badge": "Məşvərət / Bələdiyyə çərçivəsi",
+    "non_electoral_note": "Məşvərət / Bələdiyyə çərçivəsi",
+    "models": {
+      "Independent Commission": "Müstəqil komissiya",
+      "Governmental / Ministry": "Hökumət / Nazirlik",
+      "Mixed Supervisory": "Qarışıq nəzarət",
+      "Consultative / Municipal Framework": "Məşvərət / Bələdiyyə çərçivəsi"
+    },
+    "models_short": {
+      "Independent Commission": "Müstəqil komissiya",
+      "Governmental / Ministry": "Hökumət",
+      "Mixed Supervisory": "Qarışıq nəzarət",
+      "Consultative / Municipal Framework": "Məşvərət"
+    },
+    "across_5_subregions": "BÜTÜN 5 ALT REGİONDA",
+    "continue_atlas": "Atlası davam etdir",
+    "all_48_states": "Bütün 48 suveren dövlət",
+    "footer_tagline": "Canlı Atlas",
+    "footer_about": "Asiyanın bütün 48 suveren dövlətini əhatə edən rəqəmsal muzey və konstitusiya atlası.",
+    "footer_verify": "Səsvermə qaydalarını həmişə rəsmi seçki orqanlarında yoxlayın.",
+    "footer_nav_atlas": "Atlas Entrance (48 Nations)",
+    "footer_nav_knowledge": "Öyrən və Test (48)",
+    "gallery_eyebrow": "Plate III · Civic Architecture & Heritage",
+    "gallery_title": "Bütün 48 palata və abidə",
+    "gallery_sub": "Swipe or scrub across every sovereign Asian state's verified parliament or heritage landmark.",
+    "gallery_cluster_cta": "Explore 48-Flag Cluster",
+    "map_eyebrow": "Explore the Map",
+    "map_title": "48 Asiya ölkəsinin interaktiv 2D xəritəsi",
+    "map_sub": "Hover or tap any country (or small-state pin below) to see who runs elections and open its visual story.",
+    "map_small_states": "Small States:",
+    "dir_eyebrow": "Complete Collection",
+    "dir_title": "Bütün 48 suveren Asiya dövləti",
+    "dir_all_models": "All Models",
+    "dir_search_ph": "Search country, EMB, capital...",
+    "dir_empty": "No sovereign Asian state matches your current filters.",
+    "dir_reset": "Reset filters",
+    "heritage_prefix": "İrs",
+    "ribbon_aria": "Dual continuous strips of all 48 Asian flags and cultural heritage monuments",
+    "search_ph": "48 ölkə və ya komissiya axtar…",
+    "search_empty": "No country matches",
+    "search_quiz_cta": "48-Flag Cluster & Quiz",
+    "knowledge_kicker": "Öyrən və Test · 48",
+    "knowledge_title": "Öyrən və Test",
+    "knowledge_sub": "Asiyanın bütün 48 suveren dövlətini əhatə edən rəqəmsal muzey və konstitusiya atlası.",
+    "tab_cluster": "48 Countries",
+    "tab_quiz": "Quick Quiz",
+    "tab_handbook": "Ask & Search",
+    "sr_South Asia": "Cənubi Asiya",
+    "sr_East Asia": "Şərqi Asiya",
+    "sr_Southeast Asia": "Cənub-Şərqi Asiya",
+    "sr_Central Asia": "Mərkəzi Asiya",
+    "sr_West Asia": "Qərbi Asiya",
+    "verified_label": "Dekabr 2026 təsdiqləndi",
+    "sources_heading": "Əsas mənbələr"
+  },
+  "countries": {
+    "AE": {
+      "name": "Birləşmiş Ərəb Əmirlikləri",
+      "capital": "Əbu-Dabi",
+      "emb_name": "Birləşmiş Ərəb Əmirlikləri — Məşvərət / Bələdiyyə çərçivəsi",
+      "emb_native": "اللجنة الوطنية للانتخابات",
+      "chamber_name": "Majlis Watani Itihadi (Federal National Council)",
+      "legal_citation": "Konstitusiya (Birləşmiş Ərəb Əmirlikləri), Maddələr 68–92",
+      "legal_summary": "Birləşmiş Ərəb Əmirlikləri — Məşvərət / Bələdiyyə çərçivəsi mərkəzi Əbu-Dabi şəhərində yerləşən Məşvərət / Bələdiyyə çərçivəsi qurumudur. Hüquqi əsas: Konstitusiya (Birləşmiş Ərəb Əmirlikləri), Maddələr 68–92.",
+      "elections_conducted": "Majlis Watani Itihadi (Federal National Council) (Unicameral, Single Non-Transferable Vote (SNTV)) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq 25 yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "Konstitusiya (Birləşmiş Ərəb Əmirlikləri), Maddələr 68–92 · Əbu-Dabi",
+      "dispute_adjudication": "Seçki şikayətləri Birləşmiş Ərəb Əmirlikləri konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "Məşvərət / Bələdiyyə çərçivəsi",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Konstitusiya əsası",
+          "detail": "Birləşmiş Ərəb Əmirlikləri — Məşvərət / Bələdiyyə çərçivəsi (Əbu-Dabi)"
+        },
+        {
+          "year": "Charter",
+          "title": "Əsas hüquqi sənəd",
+          "detail": "Konstitusiya (Birləşmiş Ərəb Əmirlikləri), Maddələr 68–92"
+        },
+        {
+          "year": "2023",
+          "title": "Keçirilən seçkilər",
+          "detail": "2023-10-07"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2019-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "Məşvərət / Bələdiyyə çərçivəsi",
+          "body": "Milli seçki qanununa uyğun olaraq 25 yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Rəhbərlik və təyinat",
+          "title": "Konstitusiya (Birləşmiş Ərəb Əmirlikləri), Maddələr 68–92",
+          "body": "Əbu-Dabi"
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Unicameral",
+          "body": "7 Emirates"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "Birləşmiş Ərəb Əmirlikləri — Məşvərət / Bələdiyyə çərçivəsi",
+          "body": "Əbu-Dabi (2019-11-01)"
+        }
+      ]
+    },
+    "AF": {
+      "name": "Əfqanıstan",
+      "capital": "Kabil",
+      "emb_name": "Əfqanıstan — Məşvərət / Bələdiyyə çərçivəsi",
+      "emb_native": "د افغانستان د ټاکنو خپلواک کمیسیون",
+      "chamber_name": "Wolesi Jirga (House of the People)",
+      "legal_citation": "2004 Konstitusiya (dayandırılmış (2021))",
+      "legal_summary": "Əfqanıstan — Məşvərət / Bələdiyyə çərçivəsi mərkəzi Kabil şəhərində yerləşən Məşvərət / Bələdiyyə çərçivəsi qurumudur. Hüquqi əsas: 2004 Konstitusiya (dayandırılmış (2021)).",
+      "elections_conducted": "Wolesi Jirga (House of the People) (Bicameral, Not applicable) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq N/A yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "2004 Konstitusiya (dayandırılmış (2021)) · Kabil",
+      "dispute_adjudication": "Seçki şikayətləri Əfqanıstan konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "Məşvərət / Bələdiyyə çərçivəsi",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · Konstitusiya əsası",
+          "detail": "Əfqanıstan — Məşvərət / Bələdiyyə çərçivəsi (Kabil)"
+        },
+        {
+          "year": "Charter",
+          "title": "Əsas hüquqi sənəd",
+          "detail": "2004 Konstitusiya (dayandırılmış (2021))"
+        },
+        {
+          "year": "2018",
+          "title": "Keçirilən seçkilər",
+          "detail": "2018-10-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "Məşvərət / Bələdiyyə çərçivəsi",
+          "body": "Milli seçki qanununa uyğun olaraq N/A yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Rəhbərlik və təyinat",
+          "title": "2004 Konstitusiya (dayandırılmış (2021))",
+          "body": "Kabil"
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Bicameral",
+          "body": "34 Provinces"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "Əfqanıstan — Məşvərət / Bələdiyyə çərçivəsi",
+          "body": "Kabil (2018-10-01)"
+        }
+      ]
+    },
+    "AM": {
+      "name": "Ermənistan",
+      "capital": "İrəvan",
+      "emb_name": "Ermənistan — Müstəqil komissiya",
+      "emb_native": "Հայաստանի Հանրապետության կենտրոնական ընտրական հանձնաժողով",
+      "chamber_name": "Ermənistan Respublikasının Milli Məclisi",
+      "legal_citation": "Konstitusiya (Ermənistan) (2015), Maddə 194",
+      "legal_summary": "Ermənistan — Müstəqil komissiya mərkəzi İrəvan şəhərində yerləşən Müstəqil komissiya qurumudur. Hüquqi əsas: Konstitusiya (Ermənistan) (2015), Maddə 194.",
+      "elections_conducted": "Ermənistan Respublikasının Milli Məclisi (Unicameral, List Proportional Representation) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "Konstitusiya (Ermənistan) (2015), Maddə 194 · İrəvan",
+      "dispute_adjudication": "Seçki şikayətləri Ermənistan konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "105 · West Asia",
+      "timeline": [
+        {
+          "year": "1995",
+          "title": "01 · Konstitusiya əsası",
+          "detail": "Ermənistan — Müstəqil komissiya (İrəvan)"
+        },
+        {
+          "year": "Charter",
+          "title": "Əsas hüquqi sənəd",
+          "detail": "Konstitusiya (Ermənistan) (2015), Maddə 194"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "18",
+          "body": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Keçirilən seçkilər",
+          "title": "List Proportional Representation",
+          "body": "Ermənistan Respublikasının Milli Məclisi (Unicameral, List Proportional Representation) seçki prosedurlarını həyata keçirir."
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Unicameral",
+          "body": "11 (10 Marzer & Yerevan Capital)"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "Ermənistan — Müstəqil komissiya",
+          "body": "İrəvan (2026-06-07)"
+        }
+      ]
+    },
+    "AZ": {
+      "name": "Azərbaycan",
+      "capital": "Bakı",
+      "emb_name": "Azərbaycan Respublikası Mərkəzi Seçki Komissiyası",
+      "emb_native": "Azərbaycan Respublikasının Mərkəzi Seçki Komissiyası",
+      "chamber_name": "Azərbaycan Respublikasının Milli Məclisi",
+      "legal_citation": "Konstitusiya (Azərbaycan)",
+      "legal_summary": "Azərbaycan Respublikası Mərkəzi Seçki Komissiyası mərkəzi Bakı şəhərində yerləşən Müstəqil komissiya qurumudur. Hüquqi əsas: Konstitusiya (Azərbaycan).",
+      "elections_conducted": "Azərbaycan Respublikasının Milli Məclisi (Unicameral, First-Past-the-Post (FPTP)) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "Konstitusiya (Azərbaycan) · Bakı",
+      "dispute_adjudication": "Seçki şikayətləri Azərbaycan konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "125 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · Konstitusiya əsası",
+          "detail": "Azərbaycan Respublikası Mərkəzi Seçki Komissiyası (Bakı)"
+        },
+        {
+          "year": "Charter",
+          "title": "Əsas hüquqi sənəd",
+          "detail": "Konstitusiya (Azərbaycan)"
+        },
+        {
+          "year": "2024",
+          "title": "Keçirilən seçkilər",
+          "detail": "2024-09-01"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "18",
+          "body": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Keçirilən seçkilər",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Azərbaycan Respublikasının Milli Məclisi (Unicameral, First-Past-the-Post (FPTP)) seçki prosedurlarını həyata keçirir."
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Unicameral",
+          "body": "66 Districts, 12 Cities & 1 Autonomous Republic (Nakhchivan)"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "Azərbaycan Respublikası Mərkəzi Seçki Komissiyası",
+          "body": "Bakı (2005-01-01)"
+        }
+      ]
+    },
+    "BD": {
+      "name": "Banqladeş",
+      "capital": "Dəkkə",
+      "emb_name": "Banqladeş — Müstəqil komissiya",
+      "emb_native": "বাংলাদেশ নির্বাচন কমিশন",
+      "chamber_name": "Jatiya Sangsad (Parliament)",
+      "legal_citation": "Konstitusiya (Banqladeş), Maddələr 118–126",
+      "legal_summary": "Banqladeş — Müstəqil komissiya mərkəzi Dəkkə şəhərində yerləşən Müstəqil komissiya qurumudur. Hüquqi əsas: Konstitusiya (Banqladeş), Maddələr 118–126.",
+      "elections_conducted": "Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP)) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "Konstitusiya (Banqladeş), Maddələr 118–126 · Dəkkə",
+      "dispute_adjudication": "Seçki şikayətləri Banqladeş konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "350 · South Asia",
+      "timeline": [
+        {
+          "year": "1972",
+          "title": "01 · Konstitusiya əsası",
+          "detail": "Banqladeş — Müstəqil komissiya (Dəkkə)"
+        },
+        {
+          "year": "Charter",
+          "title": "Əsas hüquqi sənəd",
+          "detail": "Konstitusiya (Banqladeş), Maddələr 118–126"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "18",
+          "body": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Keçirilən seçkilər",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP)) seçki prosedurlarını həyata keçirir."
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Unicameral",
+          "body": "8 Divisions (64 Districts)"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "Banqladeş — Müstəqil komissiya",
+          "body": "Dəkkə (2026-02-12)"
+        }
+      ]
+    },
+    "BH": {
+      "name": "Bəhreyn",
+      "capital": "Manama",
+      "emb_name": "Bəhreyn — Hökumət / Nazirlik",
+      "emb_native": "اللجنة العليا للإشراف على سلامة الانتخاب",
+      "chamber_name": "Majlis Al-Nuwab (Council of Representatives)",
+      "legal_citation": "2002 Konstitusiya (Bəhreyn)",
+      "legal_summary": "Bəhreyn — Hökumət / Nazirlik mərkəzi Manama şəhərində yerləşən Hökumət / Nazirlik qurumudur. Hüquqi əsas: 2002 Konstitusiya (Bəhreyn).",
+      "elections_conducted": "Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq 20 yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "2002 Konstitusiya (Bəhreyn) · Manama",
+      "dispute_adjudication": "Seçki şikayətləri Bəhreyn konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "40 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · Konstitusiya əsası",
+          "detail": "Bəhreyn — Hökumət / Nazirlik (Manama)"
+        },
+        {
+          "year": "Charter",
+          "title": "Əsas hüquqi sənəd",
+          "detail": "2002 Konstitusiya (Bəhreyn)"
+        },
+        {
+          "year": "2022",
+          "title": "Keçirilən seçkilər",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2022-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "20",
+          "body": "Milli seçki qanununa uyğun olaraq 20 yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Keçirilən seçkilər",
+          "title": "Two-Round Majority",
+          "body": "Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority) seçki prosedurlarını həyata keçirir."
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Bicameral",
+          "body": "4 Governorates"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "Bəhreyn — Hökumət / Nazirlik",
+          "body": "Manama (2022-11-01)"
+        }
+      ]
+    },
+    "BN": {
+      "name": "Bruney",
+      "capital": "Bandar Seri Begavan",
+      "emb_name": "Bruney — Məşvərət / Bələdiyyə çərçivəsi",
+      "emb_native": "Majlis Mesyuarat Negeri",
+      "chamber_name": "Majlis Mesyuarat Negara (Legislative Council)",
+      "legal_citation": "1959 Konstitusiya (dayandırılmış (1962))",
+      "legal_summary": "Bruney — Məşvərət / Bələdiyyə çərçivəsi mərkəzi Bandar Seri Begavan şəhərində yerləşən Məşvərət / Bələdiyyə çərçivəsi qurumudur. Hüquqi əsas: 1959 Konstitusiya (dayandırılmış (1962)).",
+      "elections_conducted": "Majlis Mesyuarat Negara (Legislative Council) (Unicameral, Consultative (Appointed Council)) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq N/A yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "1959 Konstitusiya (dayandırılmış (1962)) · Bandar Seri Begavan",
+      "dispute_adjudication": "Seçki şikayətləri Bruney konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "Məşvərət / Bələdiyyə çərçivəsi",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Əsas hüquqi sənəd",
+          "detail": "1959 Konstitusiya (dayandırılmış (1962))"
+        },
+        {
+          "year": "2023",
+          "title": "Keçirilən seçkilər",
+          "detail": "2023-01-20"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2023-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "Məşvərət / Bələdiyyə çərçivəsi",
+          "body": "Milli seçki qanununa uyğun olaraq N/A yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Rəhbərlik və təyinat",
+          "title": "1959 Konstitusiya (dayandırılmış (1962))",
+          "body": "Bandar Seri Begavan"
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Unicameral",
+          "body": "4 Districts (Daerah)"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "Bruney — Məşvərət / Bələdiyyə çərçivəsi",
+          "body": "Bandar Seri Begavan (2023-05-01)"
+        }
+      ]
+    },
+    "BT": {
+      "name": "Butan",
+      "capital": "Thimphu",
+      "emb_name": "Butan — Müstəqil komissiya",
+      "emb_native": "རྒྱལ་ཡོངས་འོས་བསྡུའི་ལྷན་ཚོགས།",
+      "chamber_name": "Tshogdu (National Assembly)",
+      "legal_citation": "Konstitusiya (Krallıq Butan), Maddə 24",
+      "legal_summary": "Butan — Müstəqil komissiya mərkəzi Thimphu şəhərində yerləşən Müstəqil komissiya qurumudur. Hüquqi əsas: Konstitusiya (Krallıq Butan), Maddə 24.",
+      "elections_conducted": "Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP)) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "Konstitusiya (Krallıq Butan), Maddə 24 · Thimphu",
+      "dispute_adjudication": "Seçki şikayətləri Butan konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "47 · South Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Konstitusiya əsası",
+          "detail": "Butan — Müstəqil komissiya (Thimphu)"
+        },
+        {
+          "year": "Charter",
+          "title": "Əsas hüquqi sənəd",
+          "detail": "Konstitusiya (Krallıq Butan), Maddə 24"
+        },
+        {
+          "year": "2024",
+          "title": "Keçirilən seçkilər",
+          "detail": "2024-01-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "18",
+          "body": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Keçirilən seçkilər",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP)) seçki prosedurlarını həyata keçirir."
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Bicameral",
+          "body": "20 Dzongkhags (Districts)"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "Butan — Müstəqil komissiya",
+          "body": "Thimphu (2018-10-01)"
+        }
+      ]
+    },
+    "CN": {
+      "name": "Çin",
+      "capital": "Pekin",
+      "emb_name": "Çin — Hökumət / Nazirlik",
+      "emb_native": "全国人民代表大会常务委员会",
+      "chamber_name": "Ümumçin Xalq Nümayəndələri Məclisi",
+      "legal_citation": "Konstitusiya (Xalq Respublikası Çin) (1982)",
+      "legal_summary": "Çin — Hökumət / Nazirlik mərkəzi Pekin şəhərində yerləşən Hökumət / Nazirlik qurumudur. Hüquqi əsas: Konstitusiya (Xalq Respublikası Çin) (1982).",
+      "elections_conducted": "Ümumçin Xalq Nümayəndələri Məclisi (Unicameral, Indirect Tiered Congress) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "Konstitusiya (Xalq Respublikası Çin) (1982) · Pekin",
+      "dispute_adjudication": "Seçki şikayətləri Çin konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "2,977 · East Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · Konstitusiya əsası",
+          "detail": "Çin — Hökumət / Nazirlik (Pekin)"
+        },
+        {
+          "year": "Charter",
+          "title": "Əsas hüquqi sənəd",
+          "detail": "Konstitusiya (Xalq Respublikası Çin) (1982)"
+        },
+        {
+          "year": "2023",
+          "title": "Keçirilən seçkilər",
+          "detail": "2023-03-05"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "18",
+          "body": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Keçirilən seçkilər",
+          "title": "Indirect Tiered Congress",
+          "body": "Ümumçin Xalq Nümayəndələri Məclisi (Unicameral, Indirect Tiered Congress) seçki prosedurlarını həyata keçirir."
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Unicameral",
+          "body": "34 (23 Provinces, 5 Autonomous Regions, 4 Municipalities & 2 SARs)"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "Çin — Hökumət / Nazirlik",
+          "body": "Pekin (2020-01-01)"
+        }
+      ]
+    },
+    "CY": {
+      "name": "Kipr Respublikası",
+      "capital": "Nikosiya",
+      "emb_name": "Kipr Respublikası — Hökumət / Nazirlik",
+      "emb_native": "Κεντρική Υπηρεσία Εκλογών",
+      "chamber_name": "Vouli Antiprosopon (House of Representatives)",
+      "legal_citation": "Konstitusiya (Respublika Kipr Respublikası) (1960), Maddə 62",
+      "legal_summary": "Kipr Respublikası — Hökumət / Nazirlik mərkəzi Nikosiya şəhərində yerləşən Hökumət / Nazirlik qurumudur. Hüquqi əsas: Konstitusiya (Respublika Kipr Respublikası) (1960), Maddə 62.",
+      "elections_conducted": "Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "Konstitusiya (Respublika Kipr Respublikası) (1960), Maddə 62 · Nikosiya",
+      "dispute_adjudication": "Seçki şikayətləri Kipr Respublikası konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "56 · West Asia",
+      "timeline": [
+        {
+          "year": "1960",
+          "title": "01 · Konstitusiya əsası",
+          "detail": "Kipr Respublikası — Hökumət / Nazirlik (Nikosiya)"
+        },
+        {
+          "year": "Charter",
+          "title": "Əsas hüquqi sənəd",
+          "detail": "Konstitusiya (Respublika Kipr Respublikası) (1960), Maddə 62"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "18",
+          "body": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Keçirilən seçkilər",
+          "title": "List Proportional Representation",
+          "body": "Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation) seçki prosedurlarını həyata keçirir."
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "Kipr Respublikası — Hökumət / Nazirlik",
+          "body": "Nikosiya (2021-06-01)"
+        }
+      ]
+    },
+    "GE": {
+      "name": "Gürcüstan",
+      "capital": "Tbilisi",
+      "emb_name": "Gürcüstan Mərkəzi Seçki Komissiyası",
+      "emb_native": "საქართველოს ცენტრალური საარჩევნო კომისია",
+      "chamber_name": "Gürcüstan Parlamenti",
+      "legal_citation": "Konstitusiya (Gürcüstan)",
+      "legal_summary": "Gürcüstan Mərkəzi Seçki Komissiyası mərkəzi Tbilisi şəhərində yerləşən Müstəqil komissiya qurumudur. Hüquqi əsas: Konstitusiya (Gürcüstan).",
+      "elections_conducted": "Gürcüstan Parlamenti (Unicameral, List Proportional Representation) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "Konstitusiya (Gürcüstan) · Tbilisi",
+      "dispute_adjudication": "Seçki şikayətləri Gürcüstan konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "150 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · Konstitusiya əsası",
+          "detail": "Gürcüstan Mərkəzi Seçki Komissiyası (Tbilisi)"
+        },
+        {
+          "year": "Charter",
+          "title": "Əsas hüquqi sənəd",
+          "detail": "Konstitusiya (Gürcüstan)"
+        },
+        {
+          "year": "2024",
+          "title": "Keçirilən seçkilər",
+          "detail": "2024-10-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "18",
+          "body": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Keçirilən seçkilər",
+          "title": "List Proportional Representation",
+          "body": "Gürcüstan Parlamenti (Unicameral, List Proportional Representation) seçki prosedurlarını həyata keçirir."
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Unicameral",
+          "body": "12 (9 Regions, 2 Autonomous Republics & Tbilisi Capital)"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "Gürcüstan Mərkəzi Seçki Komissiyası",
+          "body": "Tbilisi (2005-01-01)"
+        }
+      ]
+    },
+    "ID": {
+      "name": "İndoneziya",
+      "capital": "Cakarta",
+      "emb_name": "İndoneziya — Müstəqil komissiya",
+      "emb_native": "Komisi Pemilihan Umum Republik Indonesia",
+      "chamber_name": "Dewan Perwakilan Rakyat (House of Representatives)",
+      "legal_citation": "1945 Konstitusiya (Maddə 22E)",
+      "legal_summary": "İndoneziya — Müstəqil komissiya mərkəzi Cakarta şəhərində yerləşən Müstəqil komissiya qurumudur. Hüquqi əsas: 1945 Konstitusiya (Maddə 22E).",
+      "elections_conducted": "Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq 17 yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "1945 Konstitusiya (Maddə 22E) · Cakarta",
+      "dispute_adjudication": "Seçki şikayətləri İndoneziya konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "580 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · Konstitusiya əsası",
+          "detail": "İndoneziya — Müstəqil komissiya (Cakarta)"
+        },
+        {
+          "year": "Charter",
+          "title": "Əsas hüquqi sənəd",
+          "detail": "1945 Konstitusiya (Maddə 22E)"
+        },
+        {
+          "year": "2024",
+          "title": "Keçirilən seçkilər",
+          "detail": "2024-02-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "17",
+          "body": "Milli seçki qanununa uyğun olaraq 17 yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Keçirilən seçkilər",
+          "title": "List Proportional Representation",
+          "body": "Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation) seçki prosedurlarını həyata keçirir."
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Unicameral",
+          "body": "38 Provinces (including Special Regions)"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "İndoneziya — Müstəqil komissiya",
+          "body": "Cakarta (2024-02-01)"
+        }
+      ]
+    },
+    "IL": {
+      "name": "İsrail",
+      "capital": "Qüds",
+      "emb_name": "İsrail — Qarışıq nəzarət",
+      "emb_native": "ועדת הבחירות המרכזית",
+      "chamber_name": "Knesset",
+      "legal_citation": "Əsas Qanun: Knesset (1958)",
+      "legal_summary": "İsrail — Qarışıq nəzarət mərkəzi Qüds şəhərində yerləşən Qarışıq nəzarət qurumudur. Hüquqi əsas: Əsas Qanun: Knesset (1958).",
+      "elections_conducted": "Knesset (Unicameral, List Proportional Representation) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "Əsas Qanun: Knesset (1958) · Qüds",
+      "dispute_adjudication": "Seçki şikayətləri İsrail konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "120 · West Asia",
+      "timeline": [
+        {
+          "year": "1949",
+          "title": "01 · Konstitusiya əsası",
+          "detail": "İsrail — Qarışıq nəzarət (Qüds)"
+        },
+        {
+          "year": "Charter",
+          "title": "Əsas hüquqi sənəd",
+          "detail": "Əsas Qanun: Knesset (1958)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "18",
+          "body": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Keçirilən seçkilər",
+          "title": "List Proportional Representation",
+          "body": "Knesset (Unicameral, List Proportional Representation) seçki prosedurlarını həyata keçirir."
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "İsrail — Qarışıq nəzarət",
+          "body": "Qüds (2005-01-01)"
+        }
+      ]
+    },
+    "IN": {
+      "name": "Hindistan",
+      "capital": "Yeni Dehli",
+      "emb_name": "Hindistan — Müstəqil komissiya",
+      "emb_native": "भारत निर्वाचन आयोग",
+      "chamber_name": "Hindistan Parlamenti",
+      "legal_citation": "Konstitusiya (Hindistan), Maddə 324",
+      "legal_summary": "Hindistan — Müstəqil komissiya mərkəzi Yeni Dehli şəhərində yerləşən Müstəqil komissiya qurumudur. Hüquqi əsas: Konstitusiya (Hindistan), Maddə 324.",
+      "elections_conducted": "Hindistan Parlamenti (Bicameral, First-Past-the-Post (FPTP)) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "Konstitusiya (Hindistan), Maddə 324 · Yeni Dehli",
+      "dispute_adjudication": "Seçki şikayətləri Hindistan konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "543 · South Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · Konstitusiya əsası",
+          "detail": "Konstitusiya (Hindistan), Maddə 324 · 1950"
+        },
+        {
+          "year": "1951",
+          "title": "Əsas hüquqi sənəd",
+          "detail": "Hindistan — Müstəqil komissiya · 1951"
+        },
+        {
+          "year": "2013",
+          "title": "EVM + VVPAT",
+          "detail": "EVM + VVPAT · 2013"
+        },
+        {
+          "year": "2023",
+          "title": "Rəhbərlik və təyinat",
+          "detail": "Hindistan — Müstəqil komissiya · 2023"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "18",
+          "body": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Keçirilən seçkilər",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Hindistan Parlamenti (Bicameral, First-Past-the-Post (FPTP)) seçki prosedurlarını həyata keçirir."
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Bicameral",
+          "body": "36 (28 States & 8 Union Territories)"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "Hindistan — Müstəqil komissiya",
+          "body": "Yeni Dehli (2022-08-01)"
+        }
+      ]
+    },
+    "IQ": {
+      "name": "İraq",
+      "capital": "Bağdad",
+      "emb_name": "İraq — Müstəqil komissiya",
+      "emb_native": "المفوضية العليا المستقلة للانتخابات",
+      "chamber_name": "Council of Representatives of Iraq",
+      "legal_citation": "2005 Konstitusiya (İraq), Maddə 102",
+      "legal_summary": "İraq — Müstəqil komissiya mərkəzi Bağdad şəhərində yerləşən Müstəqil komissiya qurumudur. Hüquqi əsas: 2005 Konstitusiya (İraq), Maddə 102.",
+      "elections_conducted": "Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "2005 Konstitusiya (İraq), Maddə 102 · Bağdad",
+      "dispute_adjudication": "Seçki şikayətləri İraq konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "329 · West Asia",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · Konstitusiya əsası",
+          "detail": "İraq — Müstəqil komissiya (Bağdad)"
+        },
+        {
+          "year": "Charter",
+          "title": "Əsas hüquqi sənəd",
+          "detail": "2005 Konstitusiya (İraq), Maddə 102"
+        },
+        {
+          "year": "2025",
+          "title": "Keçirilən seçkilər",
+          "detail": "2025-11-11"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2022-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "18",
+          "body": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Keçirilən seçkilər",
+          "title": "Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)",
+          "body": "Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) seçki prosedurlarını həyata keçirir."
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Unicameral",
+          "body": "19 Governorates (including 4 in Kurdistan Region)"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "İraq — Müstəqil komissiya",
+          "body": "Bağdad (2022-01-01)"
+        }
+      ]
+    },
+    "IR": {
+      "name": "İran",
+      "capital": "Tehran",
+      "emb_name": "Konstitusiyanın Müdafiəsi Şurası",
+      "emb_native": "شورای نگهبان و ستاد انتخابات کشور",
+      "chamber_name": "İslam Şurası Məclisi",
+      "legal_citation": "Konstitusiya (İslam Respublikası İran), Maddə 99",
+      "legal_summary": "Konstitusiyanın Müdafiəsi Şurası mərkəzi Tehran şəhərində yerləşən Qarışıq nəzarət qurumudur. Hüquqi əsas: Konstitusiya (İslam Respublikası İran), Maddə 99.",
+      "elections_conducted": "İslam Şurası Məclisi (Unicameral, Two-Round Majority) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "Konstitusiya (İslam Respublikası İran), Maddə 99 · Tehran",
+      "dispute_adjudication": "Seçki şikayətləri İran konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "290 · South Asia",
+      "timeline": [
+        {
+          "year": "1979",
+          "title": "01 · Konstitusiya əsası",
+          "detail": "Konstitusiyanın Müdafiəsi Şurası (Tehran)"
+        },
+        {
+          "year": "Charter",
+          "title": "Əsas hüquqi sənəd",
+          "detail": "Konstitusiya (İslam Respublikası İran), Maddə 99"
+        },
+        {
+          "year": "2024",
+          "title": "Keçirilən seçkilər",
+          "detail": "2024-05-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2022-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "18",
+          "body": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Keçirilən seçkilər",
+          "title": "Two-Round Majority",
+          "body": "İslam Şurası Məclisi (Unicameral, Two-Round Majority) seçki prosedurlarını həyata keçirir."
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Unicameral",
+          "body": "31 Provinces"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "Konstitusiyanın Müdafiəsi Şurası",
+          "body": "Tehran (2022-05-01)"
+        }
+      ]
+    },
+    "JO": {
+      "name": "İordaniya",
+      "capital": "Amman",
+      "emb_name": "İordaniya — Müstəqil komissiya",
+      "emb_native": "الهيئة المستقلة للانتخاب",
+      "chamber_name": "Majlis Al-Nuwaab (House of Representatives)",
+      "legal_citation": "Konstitusiya (İordaniya) (2011 Düzəlişlər), Maddə 67",
+      "legal_summary": "İordaniya — Müstəqil komissiya mərkəzi Amman şəhərində yerləşən Müstəqil komissiya qurumudur. Hüquqi əsas: Konstitusiya (İordaniya) (2011 Düzəlişlər), Maddə 67.",
+      "elections_conducted": "Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "Konstitusiya (İordaniya) (2011 Düzəlişlər), Maddə 67 · Amman",
+      "dispute_adjudication": "Seçki şikayətləri İordaniya konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "138 · West Asia",
+      "timeline": [
+        {
+          "year": "2012",
+          "title": "01 · Konstitusiya əsası",
+          "detail": "İordaniya — Müstəqil komissiya (Amman)"
+        },
+        {
+          "year": "Charter",
+          "title": "Əsas hüquqi sənəd",
+          "detail": "Konstitusiya (İordaniya) (2011 Düzəlişlər), Maddə 67"
+        },
+        {
+          "year": "2024",
+          "title": "Keçirilən seçkilər",
+          "detail": "2024-09-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2024-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "18",
+          "body": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Keçirilən seçkilər",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) seçki prosedurlarını həyata keçirir."
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Bicameral",
+          "body": "12 Governorates"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "İordaniya — Müstəqil komissiya",
+          "body": "Amman (2024-10-01)"
+        }
+      ]
+    },
+    "JP": {
+      "name": "Yaponiya",
+      "capital": "Tokio",
+      "emb_name": "Yaponiya — Hökumət / Nazirlik",
+      "emb_native": "中央選挙管理会",
+      "chamber_name": "Yaponiya parlamenti",
+      "legal_citation": "Konstitusiya (Yaponiya) (1947), Maddələr 43–47",
+      "legal_summary": "Yaponiya — Hökumət / Nazirlik mərkəzi Tokio şəhərində yerləşən Hökumət / Nazirlik qurumudur. Hüquqi əsas: Konstitusiya (Yaponiya) (1947), Maddələr 43–47.",
+      "elections_conducted": "Yaponiya parlamenti (Bicameral, Parallel / Mixed Dual-Ballot) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "Konstitusiya (Yaponiya) (1947), Maddələr 43–47 · Tokio",
+      "dispute_adjudication": "Seçki şikayətləri Yaponiya konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "465 · East Asia",
+      "timeline": [
+        {
+          "year": "1952",
+          "title": "01 · Konstitusiya əsası",
+          "detail": "Yaponiya — Hökumət / Nazirlik (Tokio)"
+        },
+        {
+          "year": "Charter",
+          "title": "Əsas hüquqi sənəd",
+          "detail": "Konstitusiya (Yaponiya) (1947), Maddələr 43–47"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "18",
+          "body": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Keçirilən seçkilər",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Yaponiya parlamenti (Bicameral, Parallel / Mixed Dual-Ballot) seçki prosedurlarını həyata keçirir."
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Bicameral",
+          "body": "47 Prefectures"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "Yaponiya — Hökumət / Nazirlik",
+          "body": "Tokio (2022-07-01)"
+        }
+      ]
+    },
+    "KG": {
+      "name": "Qırğızıstan",
+      "capital": "Bişkek",
+      "emb_name": "Qırğızıstan — Müstəqil komissiya",
+      "emb_native": "Кыргыз Республикасынын Борбордук шайлоо комиссиясы",
+      "chamber_name": "Qırğızıstan Respublikasının Joqorku Keneşi",
+      "legal_citation": "Konstitusiya (Qırğızıstan) (2021), Maddələr 2 & 107",
+      "legal_summary": "Qırğızıstan — Müstəqil komissiya mərkəzi Bişkek şəhərində yerləşən Müstəqil komissiya qurumudur. Hüquqi əsas: Konstitusiya (Qırğızıstan) (2021), Maddələr 2 & 107.",
+      "elections_conducted": "Qırğızıstan Respublikasının Joqorku Keneşi (Unicameral, Single Non-Transferable Vote (SNTV)) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "Konstitusiya (Qırğızıstan) (2021), Maddələr 2 & 107 · Bişkek",
+      "dispute_adjudication": "Seçki şikayətləri Qırğızıstan konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "90 · Central Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · Konstitusiya əsası",
+          "detail": "Qırğızıstan — Müstəqil komissiya (Bişkek)"
+        },
+        {
+          "year": "Charter",
+          "title": "Əsas hüquqi sənəd",
+          "detail": "Konstitusiya (Qırğızıstan) (2021), Maddələr 2 & 107"
+        },
+        {
+          "year": "2025",
+          "title": "Keçirilən seçkilər",
+          "detail": "2025-11-30"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2021-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "18",
+          "body": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Keçirilən seçkilər",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Qırğızıstan Respublikasının Joqorku Keneşi (Unicameral, Single Non-Transferable Vote (SNTV)) seçki prosedurlarını həyata keçirir."
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Unicameral",
+          "body": "9 (7 Regions & 2 Cities: Bishkek, Osh)"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "Qırğızıstan — Müstəqil komissiya",
+          "body": "Bişkek (2021-11-01)"
+        }
+      ]
+    },
+    "KH": {
+      "name": "Kamboca",
+      "capital": "Pnompen",
+      "emb_name": "Kamboca — Müstəqil komissiya",
+      "emb_native": "គណៈកម្មាធិការជាតិរៀបចំការបោះឆ្នោត",
+      "chamber_name": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly)",
+      "legal_citation": "Konstitusiya (Kamboca) (Maddə 150 Yeni)",
+      "legal_summary": "Kamboca — Müstəqil komissiya mərkəzi Pnompen şəhərində yerləşən Müstəqil komissiya qurumudur. Hüquqi əsas: Konstitusiya (Kamboca) (Maddə 150 Yeni).",
+      "elections_conducted": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "Konstitusiya (Kamboca) (Maddə 150 Yeni) · Pnompen",
+      "dispute_adjudication": "Seçki şikayətləri Kamboca konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "125 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1997",
+          "title": "01 · Konstitusiya əsası",
+          "detail": "Kamboca — Müstəqil komissiya (Pnompen)"
+        },
+        {
+          "year": "Charter",
+          "title": "Əsas hüquqi sənəd",
+          "detail": "Konstitusiya (Kamboca) (Maddə 150 Yeni)"
+        },
+        {
+          "year": "2023",
+          "title": "Keçirilən seçkilər",
+          "detail": "2023-07-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2019-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "18",
+          "body": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Keçirilən seçkilər",
+          "title": "List Proportional Representation",
+          "body": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation) seçki prosedurlarını həyata keçirir."
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Bicameral",
+          "body": "25 (24 Provinces & Phnom Penh Municipality)"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "Kamboca — Müstəqil komissiya",
+          "body": "Pnompen (2019-12-01)"
+        }
+      ]
+    },
+    "KP": {
+      "name": "Şimali Koreya",
+      "capital": "Pxenyan",
+      "emb_name": "Şimali Koreya — Hökumət / Nazirlik",
+      "emb_native": "조선민주주의인민공화국 중앙선거지도위원회",
+      "chamber_name": "Choe Go In Min Hoe Ui (Supreme People's Assembly)",
+      "legal_citation": "Sosialist Konstitusiyası (Şimali Koreya)",
+      "legal_summary": "Şimali Koreya — Hökumət / Nazirlik mərkəzi Pxenyan şəhərində yerləşən Hökumət / Nazirlik qurumudur. Hüquqi əsas: Sosialist Konstitusiyası (Şimali Koreya).",
+      "elections_conducted": "Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided)) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq 17 yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "Sosialist Konstitusiyası (Şimali Koreya) · Pxenyan",
+      "dispute_adjudication": "Seçki şikayətləri Şimali Koreya konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "687 · East Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Əsas hüquqi sənəd",
+          "detail": "Sosialist Konstitusiyası (Şimali Koreya)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "17",
+          "body": "Milli seçki qanununa uyğun olaraq 17 yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Keçirilən seçkilər",
+          "title": "Single-Candidate Constituency (State-Guided)",
+          "body": "Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided)) seçki prosedurlarını həyata keçirir."
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Unicameral",
+          "body": "9 Provinces & 4 Special Cities"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "Şimali Koreya — Hökumət / Nazirlik",
+          "body": "Pxenyan (2005-01-01)"
+        }
+      ]
+    },
+    "KR": {
+      "name": "Cənubi Koreya",
+      "capital": "Seul",
+      "emb_name": "Cənubi Koreya — Müstəqil komissiya",
+      "emb_native": "중앙선거관리위원회",
+      "chamber_name": "Milli Məclis",
+      "legal_citation": "Konstitusiya Respublika Korea, Maddələr 114–116",
+      "legal_summary": "Cənubi Koreya — Müstəqil komissiya mərkəzi Seul şəhərində yerləşən Müstəqil komissiya qurumudur. Hüquqi əsas: Konstitusiya Respublika Korea, Maddələr 114–116.",
+      "elections_conducted": "Milli Məclis (Unicameral, Semi-Mixed-Member Proportional) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "Konstitusiya Respublika Korea, Maddələr 114–116 · Seul",
+      "dispute_adjudication": "Seçki şikayətləri Cənubi Koreya konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "300 · East Asia",
+      "timeline": [
+        {
+          "year": "1963",
+          "title": "01 · Konstitusiya əsası",
+          "detail": "Cənubi Koreya — Müstəqil komissiya (Seul)"
+        },
+        {
+          "year": "Charter",
+          "title": "Əsas hüquqi sənəd",
+          "detail": "Konstitusiya Respublika Korea, Maddələr 114–116"
+        },
+        {
+          "year": "2024",
+          "title": "Keçirilən seçkilər",
+          "detail": "2024-04-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "18",
+          "body": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Keçirilən seçkilər",
+          "title": "Semi-Mixed-Member Proportional",
+          "body": "Milli Məclis (Unicameral, Semi-Mixed-Member Proportional) seçki prosedurlarını həyata keçirir."
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Unicameral",
+          "body": "17 (9 Provinces, 6 Metropolitan Cities, 1 Special City & 1 Self-Governing City)"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "Cənubi Koreya — Müstəqil komissiya",
+          "body": "Seul (2005-01-01)"
+        }
+      ]
+    },
+    "KW": {
+      "name": "Küveyt",
+      "capital": "Küveyt",
+      "emb_name": "Küveyt — Hökumət / Nazirlik",
+      "emb_native": "إدارة شؤون الانتخابات",
+      "chamber_name": "Majles Al-Ommah (National Assembly)",
+      "legal_citation": "1962 Konstitusiya (Küveyt) (dayandırılmış (2024))",
+      "legal_summary": "Küveyt — Hökumət / Nazirlik mərkəzi Küveyt şəhərində yerləşən Hökumət / Nazirlik qurumudur. Hüquqi əsas: 1962 Konstitusiya (Küveyt) (dayandırılmış (2024)).",
+      "elections_conducted": "Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV)) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq 21 yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "1962 Konstitusiya (Küveyt) (dayandırılmış (2024)) · Küveyt",
+      "dispute_adjudication": "Seçki şikayətləri Küveyt konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "65 · West Asia",
+      "timeline": [
+        {
+          "year": "1962",
+          "title": "01 · Konstitusiya əsası",
+          "detail": "Küveyt — Hökumət / Nazirlik (Küveyt)"
+        },
+        {
+          "year": "Charter",
+          "title": "Əsas hüquqi sənəd",
+          "detail": "1962 Konstitusiya (Küveyt) (dayandırılmış (2024))"
+        },
+        {
+          "year": "2024",
+          "title": "Keçirilən seçkilər",
+          "detail": "2024-04-04"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "21",
+          "body": "Milli seçki qanununa uyğun olaraq 21 yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Keçirilən seçkilər",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV)) seçki prosedurlarını həyata keçirir."
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Unicameral",
+          "body": "6 Governorates"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "Küveyt — Hökumət / Nazirlik",
+          "body": "Küveyt (2024-02-01)"
+        }
+      ]
+    },
+    "KZ": {
+      "name": "Qazaxıstan",
+      "capital": "Astana",
+      "emb_name": "Mərkəzi Seçki Komissiyası (Qazaxıstan)",
+      "emb_native": "Қазақстан Республикасы Орталық сайлау комиссиясы",
+      "chamber_name": "Qazaxıstan parlamenti",
+      "legal_citation": "2026 yenilənmiş Konstitusiya (Qazaxıstan)",
+      "legal_summary": "Mərkəzi Seçki Komissiyası (Qazaxıstan) mərkəzi Astana şəhərində yerləşən Müstəqil komissiya qurumudur. Hüquqi əsas: 2026 yenilənmiş Konstitusiya (Qazaxıstan).",
+      "elections_conducted": "Qazaxıstan parlamenti (Unicameral, List Proportional Representation) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "2026 yenilənmiş Konstitusiya (Qazaxıstan) · Astana",
+      "dispute_adjudication": "Seçki şikayətləri Qazaxıstan konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "145 · Central Asia",
+      "timeline": [
+        {
+          "year": "1993",
+          "title": "Keçirilən seçkilər",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "1995",
+          "title": "01 · Konstitusiya əsası",
+          "detail": "Mərkəzi Seçki Komissiyası (Qazaxıstan) (Astana)"
+        },
+        {
+          "year": "2023",
+          "title": "Keçirilən seçkilər",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2026-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "18",
+          "body": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Keçirilən seçkilər",
+          "title": "List Proportional Representation",
+          "body": "Qazaxıstan parlamenti (Unicameral, List Proportional Representation) seçki prosedurlarını həyata keçirir."
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Unicameral",
+          "body": "20 (17 Regions & 3 Cities: Astana, Almaty, Shymkent)"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "Mərkəzi Seçki Komissiyası (Qazaxıstan)",
+          "body": "Astana (2026-07-01)"
+        }
+      ]
+    },
+    "LA": {
+      "name": "Laos",
+      "capital": "Vyentyan",
+      "emb_name": "Laos — Hökumət / Nazirlik",
+      "emb_native": "ຄະນະກຳມະການເລືອກຕັ້ງລະດັບຊາດ",
+      "chamber_name": "Sapha Heng Xat (National Assembly)",
+      "legal_citation": "Konstitusiya (Laos)",
+      "legal_summary": "Laos — Hökumət / Nazirlik mərkəzi Vyentyan şəhərində yerləşən Hökumət / Nazirlik qurumudur. Hüquqi əsas: Konstitusiya (Laos).",
+      "elections_conducted": "Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "Konstitusiya (Laos) · Vyentyan",
+      "dispute_adjudication": "Seçki şikayətləri Laos konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "175 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Əsas hüquqi sənəd",
+          "detail": "Konstitusiya (Laos)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "18",
+          "body": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Keçirilən seçkilər",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) seçki prosedurlarını həyata keçirir."
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Unicameral",
+          "body": "18 (17 Provinces & Vientiane Prefecture)"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "Laos — Hökumət / Nazirlik",
+          "body": "Vyentyan (2026-02-22)"
+        }
+      ]
+    },
+    "LB": {
+      "name": "Livan",
+      "capital": "Beyrut",
+      "emb_name": "Livan — Qarışıq nəzarət",
+      "emb_native": "هيئة الإشراف على الانتخابات",
+      "chamber_name": "Livan Nümayəndələr Palatası",
+      "legal_citation": "Konstitusiya (Livan)",
+      "legal_summary": "Livan — Qarışıq nəzarət mərkəzi Beyrut şəhərində yerləşən Qarışıq nəzarət qurumudur. Hüquqi əsas: Konstitusiya (Livan).",
+      "elections_conducted": "Livan Nümayəndələr Palatası (Unicameral, List Proportional Representation) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq 21 yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "Konstitusiya (Livan) · Beyrut",
+      "dispute_adjudication": "Seçki şikayətləri Livan konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "128 · West Asia",
+      "timeline": [
+        {
+          "year": "2017",
+          "title": "01 · Konstitusiya əsası",
+          "detail": "Livan — Qarışıq nəzarət (Beyrut)"
+        },
+        {
+          "year": "Charter",
+          "title": "Əsas hüquqi sənəd",
+          "detail": "Konstitusiya (Livan)"
+        },
+        {
+          "year": "2022",
+          "title": "Keçirilən seçkilər",
+          "detail": "2022-05-15"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "21",
+          "body": "Milli seçki qanununa uyğun olaraq 21 yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Keçirilən seçkilər",
+          "title": "List Proportional Representation",
+          "body": "Livan Nümayəndələr Palatası (Unicameral, List Proportional Representation) seçki prosedurlarını həyata keçirir."
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Unicameral",
+          "body": "9 Governorates"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "Livan — Qarışıq nəzarət",
+          "body": "Beyrut (2020-01-01)"
+        }
+      ]
+    },
+    "LK": {
+      "name": "Şri-Lanka",
+      "capital": "Kolombo",
+      "emb_name": "Şri-Lanka — Müstəqil komissiya",
+      "emb_native": "මැතිවරණ කොමිෂන් සභාව",
+      "chamber_name": "Parliament",
+      "legal_citation": "Konstitusiya (Şri-Lanka), Fəsil XIV A (19th & 21st Düzəlişlər)",
+      "legal_summary": "Şri-Lanka — Müstəqil komissiya mərkəzi Kolombo şəhərində yerləşən Müstəqil komissiya qurumudur. Hüquqi əsas: Konstitusiya (Şri-Lanka), Fəsil XIV A (19th & 21st Düzəlişlər).",
+      "elections_conducted": "Parliament (Unicameral, List Proportional Representation) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "Konstitusiya (Şri-Lanka), Fəsil XIV A (19th & 21st Düzəlişlər) · Kolombo",
+      "dispute_adjudication": "Seçki şikayətləri Şri-Lanka konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "225 · South Asia",
+      "timeline": [
+        {
+          "year": "2015",
+          "title": "01 · Konstitusiya əsası",
+          "detail": "Şri-Lanka — Müstəqil komissiya (Kolombo)"
+        },
+        {
+          "year": "Charter",
+          "title": "Əsas hüquqi sənəd",
+          "detail": "Konstitusiya (Şri-Lanka), Fəsil XIV A (19th & 21st Düzəlişlər)"
+        },
+        {
+          "year": "2024",
+          "title": "Keçirilən seçkilər",
+          "detail": "2024-11-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "18",
+          "body": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Keçirilən seçkilər",
+          "title": "List Proportional Representation",
+          "body": "Parliament (Unicameral, List Proportional Representation) seçki prosedurlarını həyata keçirir."
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Unicameral",
+          "body": "9 Provinces (25 Districts)"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "Şri-Lanka — Müstəqil komissiya",
+          "body": "Kolombo (2005-01-01)"
+        }
+      ]
+    },
+    "MM": {
+      "name": "Myanma",
+      "capital": "Naypyida",
+      "emb_name": "Myanma — Hökumət / Nazirlik",
+      "emb_native": "ပြည်ထောင်စု ရွေးကောက်ပွဲ ကော်မရှင်",
+      "chamber_name": "Pyithu Hluttaw (House of Representatives)",
+      "legal_citation": "2008 Konstitusiya (Maddələr 398–403)",
+      "legal_summary": "Myanma — Hökumət / Nazirlik mərkəzi Naypyida şəhərində yerləşən Hökumət / Nazirlik qurumudur. Hüquqi əsas: 2008 Konstitusiya (Maddələr 398–403).",
+      "elections_conducted": "Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "2008 Konstitusiya (Maddələr 398–403) · Naypyida",
+      "dispute_adjudication": "Seçki şikayətləri Myanma konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "440 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2010",
+          "title": "01 · Konstitusiya əsası",
+          "detail": "Myanma — Hökumət / Nazirlik (Naypyida)"
+        },
+        {
+          "year": "Charter",
+          "title": "Əsas hüquqi sənəd",
+          "detail": "2008 Konstitusiya (Maddələr 398–403)"
+        },
+        {
+          "year": "2020",
+          "title": "Keçirilən seçkilər",
+          "detail": "2020-11-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2022-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "18",
+          "body": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Keçirilən seçkilər",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) seçki prosedurlarını həyata keçirir."
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Bicameral",
+          "body": "15 (7 Regions, 7 States & Naypyidaw Union Territory)"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "Myanma — Hökumət / Nazirlik",
+          "body": "Naypyida (2022-03-01)"
+        }
+      ]
+    },
+    "MN": {
+      "name": "Monqolustan",
+      "capital": "Ulan-Bator",
+      "emb_name": "Monqolustan — Müstəqil komissiya",
+      "emb_native": "Монгол Улсын Сонгуулийн Ерөнхий Хороо",
+      "chamber_name": "Ulsiin Ih Hural (State Great Hural)",
+      "legal_citation": "Konstitusiya (Monqolustan) (1992)",
+      "legal_summary": "Monqolustan — Müstəqil komissiya mərkəzi Ulan-Bator şəhərində yerləşən Müstəqil komissiya qurumudur. Hüquqi əsas: Konstitusiya (Monqolustan) (1992).",
+      "elections_conducted": "Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "Konstitusiya (Monqolustan) (1992) · Ulan-Bator",
+      "dispute_adjudication": "Seçki şikayətləri Monqolustan konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "126 · East Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Konstitusiya əsası",
+          "detail": "Monqolustan — Müstəqil komissiya (Ulan-Bator)"
+        },
+        {
+          "year": "Charter",
+          "title": "Əsas hüquqi sənəd",
+          "detail": "Konstitusiya (Monqolustan) (1992)"
+        },
+        {
+          "year": "2024",
+          "title": "Keçirilən seçkilər",
+          "detail": "2024-06-28"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2024-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "18",
+          "body": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Keçirilən seçkilər",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot) seçki prosedurlarını həyata keçirir."
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Unicameral",
+          "body": "22 (21 Aimags & Ulaanbaatar Capital City)"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "Monqolustan — Müstəqil komissiya",
+          "body": "Ulan-Bator (2024-06-01)"
+        }
+      ]
+    },
+    "MV": {
+      "name": "Maldiv adaları",
+      "capital": "Male",
+      "emb_name": "Maldiv adaları — Müstəqil komissiya",
+      "emb_native": "އިލެކްޝަންސް ކޮމިޝަން",
+      "chamber_name": "Majlis (People's Majlis)",
+      "legal_citation": "Konstitusiya (Respublika Maldiv adaları) (2008), Maddələr 167–178",
+      "legal_summary": "Maldiv adaları — Müstəqil komissiya mərkəzi Male şəhərində yerləşən Müstəqil komissiya qurumudur. Hüquqi əsas: Konstitusiya (Respublika Maldiv adaları) (2008), Maddələr 167–178.",
+      "elections_conducted": "Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "Konstitusiya (Respublika Maldiv adaları) (2008), Maddələr 167–178 · Male",
+      "dispute_adjudication": "Seçki şikayətləri Maldiv adaları konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "93 · South Asia",
+      "timeline": [
+        {
+          "year": "2008",
+          "title": "01 · Konstitusiya əsası",
+          "detail": "Maldiv adaları — Müstəqil komissiya (Male)"
+        },
+        {
+          "year": "Charter",
+          "title": "Əsas hüquqi sənəd",
+          "detail": "Konstitusiya (Respublika Maldiv adaları) (2008), Maddələr 167–178"
+        },
+        {
+          "year": "2024",
+          "title": "Keçirilən seçkilər",
+          "detail": "2024-04-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "18",
+          "body": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Keçirilən seçkilər",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)) seçki prosedurlarını həyata keçirir."
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Unicameral",
+          "body": "20 Atolls & 5 Cities"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "Maldiv adaları — Müstəqil komissiya",
+          "body": "Male (2024-04-01)"
+        }
+      ]
+    },
+    "MY": {
+      "name": "Malayziya",
+      "capital": "Kuala Lumpur",
+      "emb_name": "Malayziya — Müstəqil komissiya",
+      "emb_native": "Suruhanjaya Pilihan Raya Malaysia",
+      "chamber_name": "Dewan Rakyat (House of Representatives)",
+      "legal_citation": "Federal Konstitusiya (Malayziya), Maddələr 113–120",
+      "legal_summary": "Malayziya — Müstəqil komissiya mərkəzi Kuala Lumpur şəhərində yerləşən Müstəqil komissiya qurumudur. Hüquqi əsas: Federal Konstitusiya (Malayziya), Maddələr 113–120.",
+      "elections_conducted": "Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "Federal Konstitusiya (Malayziya), Maddələr 113–120 · Kuala Lumpur",
+      "dispute_adjudication": "Seçki şikayətləri Malayziya konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "223 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1957",
+          "title": "01 · Konstitusiya əsası",
+          "detail": "Malayziya — Müstəqil komissiya (Kuala Lumpur)"
+        },
+        {
+          "year": "Charter",
+          "title": "Əsas hüquqi sənəd",
+          "detail": "Federal Konstitusiya (Malayziya), Maddələr 113–120"
+        },
+        {
+          "year": "2022",
+          "title": "Keçirilən seçkilər",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2022-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "18",
+          "body": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Keçirilən seçkilər",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) seçki prosedurlarını həyata keçirir."
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Bicameral",
+          "body": "16 (13 States & 3 Federal Territories)"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "Malayziya — Müstəqil komissiya",
+          "body": "Kuala Lumpur (2022-12-01)"
+        }
+      ]
+    },
+    "NP": {
+      "name": "Nepal",
+      "capital": "Katmandu",
+      "emb_name": "Nepal — Müstəqil komissiya",
+      "emb_native": "निर्वाचन आयोग, नेपाल",
+      "chamber_name": "Pratinidhi Sabha (House of Representatives)",
+      "legal_citation": "Konstitusiya (Nepal) (2015), Hissə 24 (Maddələr 245–247)",
+      "legal_summary": "Nepal — Müstəqil komissiya mərkəzi Katmandu şəhərində yerləşən Müstəqil komissiya qurumudur. Hüquqi əsas: Konstitusiya (Nepal) (2015), Hissə 24 (Maddələr 245–247).",
+      "elections_conducted": "Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "Konstitusiya (Nepal) (2015), Hissə 24 (Maddələr 245–247) · Katmandu",
+      "dispute_adjudication": "Seçki şikayətləri Nepal konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "275 · South Asia",
+      "timeline": [
+        {
+          "year": "1951",
+          "title": "01 · Konstitusiya əsası",
+          "detail": "Nepal — Müstəqil komissiya (Katmandu)"
+        },
+        {
+          "year": "Charter",
+          "title": "Əsas hüquqi sənəd",
+          "detail": "Konstitusiya (Nepal) (2015), Hissə 24 (Maddələr 245–247)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "18",
+          "body": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Keçirilən seçkilər",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) seçki prosedurlarını həyata keçirir."
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Bicameral",
+          "body": "7 Provinces (77 Districts)"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "Nepal — Müstəqil komissiya",
+          "body": "Katmandu (2026-01-25)"
+        }
+      ]
+    },
+    "OM": {
+      "name": "Oman",
+      "capital": "Maskat",
+      "emb_name": "Oman — Hökumət / Nazirlik",
+      "emb_native": "اللجنة الرئيسية للانتخابات",
+      "chamber_name": "Majles A'Shura (Shura Council)",
+      "legal_citation": "Əsas Nizamnamə (Dövlət) (2021 Kral Fərmanı)",
+      "legal_summary": "Oman — Hökumət / Nazirlik mərkəzi Maskat şəhərində yerləşən Hökumət / Nazirlik qurumudur. Hüquqi əsas: Əsas Nizamnamə (Dövlət) (2021 Kral Fərmanı).",
+      "elections_conducted": "Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq 21 yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "Əsas Nizamnamə (Dövlət) (2021 Kral Fərmanı) · Maskat",
+      "dispute_adjudication": "Seçki şikayətləri Oman konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "90 · West Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · Konstitusiya əsası",
+          "detail": "Oman — Hökumət / Nazirlik (Maskat)"
+        },
+        {
+          "year": "Charter",
+          "title": "Əsas hüquqi sənəd",
+          "detail": "Əsas Nizamnamə (Dövlət) (2021 Kral Fərmanı)"
+        },
+        {
+          "year": "2023",
+          "title": "Keçirilən seçkilər",
+          "detail": "2023-10-29"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2023-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "21",
+          "body": "Milli seçki qanununa uyğun olaraq 21 yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Keçirilən seçkilər",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)) seçki prosedurlarını həyata keçirir."
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Bicameral",
+          "body": "11 Governorates"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "Oman — Hökumət / Nazirlik",
+          "body": "Maskat (2023-11-01)"
+        }
+      ]
+    },
+    "PH": {
+      "name": "Filippin",
+      "capital": "Manila",
+      "emb_name": "Filippin — Müstəqil komissiya",
+      "emb_native": "Komisyon sa Halalan",
+      "chamber_name": "Kapulungan Ng Mga Kinatawan (House of Representatives)",
+      "legal_citation": "1987 Konstitusiya Filippin, Maddə IX-C",
+      "legal_summary": "Filippin — Müstəqil komissiya mərkəzi Manila şəhərində yerləşən Müstəqil komissiya qurumudur. Hüquqi əsas: 1987 Konstitusiya Filippin, Maddə IX-C.",
+      "elections_conducted": "Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "1987 Konstitusiya Filippin, Maddə IX-C · Manila",
+      "dispute_adjudication": "Seçki şikayətləri Filippin konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "317 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1940",
+          "title": "01 · Konstitusiya əsası",
+          "detail": "Filippin — Müstəqil komissiya (Manila)"
+        },
+        {
+          "year": "Charter",
+          "title": "Əsas hüquqi sənəd",
+          "detail": "1987 Konstitusiya Filippin, Maddə IX-C"
+        },
+        {
+          "year": "2025",
+          "title": "Keçirilən seçkilər",
+          "detail": "2025-05-12"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2025-05-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "18",
+          "body": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Keçirilən seçkilər",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) seçki prosedurlarını həyata keçirir."
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Bicameral",
+          "body": "18 Regions (82 Provinces)"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "Filippin — Müstəqil komissiya",
+          "body": "Manila (2025-05-12)"
+        }
+      ]
+    },
+    "PK": {
+      "name": "Pakistan",
+      "capital": "İslamabad",
+      "emb_name": "Pakistan — Müstəqil komissiya",
+      "emb_native": "الیکشن کمیشن آف پاکستان",
+      "chamber_name": "National Assembly",
+      "legal_citation": "Konstitusiya (Pakistan), Hissə VIII (Maddələr 213–226)",
+      "legal_summary": "Pakistan — Müstəqil komissiya mərkəzi İslamabad şəhərində yerləşən Müstəqil komissiya qurumudur. Hüquqi əsas: Konstitusiya (Pakistan), Hissə VIII (Maddələr 213–226).",
+      "elections_conducted": "National Assembly (Bicameral, First-Past-the-Post (FPTP)) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "Konstitusiya (Pakistan), Hissə VIII (Maddələr 213–226) · İslamabad",
+      "dispute_adjudication": "Seçki şikayətləri Pakistan konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "266 · South Asia",
+      "timeline": [
+        {
+          "year": "1956",
+          "title": "01 · Konstitusiya əsası",
+          "detail": "Pakistan — Müstəqil komissiya (İslamabad)"
+        },
+        {
+          "year": "Charter",
+          "title": "Əsas hüquqi sənəd",
+          "detail": "Konstitusiya (Pakistan), Hissə VIII (Maddələr 213–226)"
+        },
+        {
+          "year": "2024",
+          "title": "Keçirilən seçkilər",
+          "detail": "2024-02-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "18",
+          "body": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Keçirilən seçkilər",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "National Assembly (Bicameral, First-Past-the-Post (FPTP)) seçki prosedurlarını həyata keçirir."
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Bicameral",
+          "body": "4 Provinces & 1 Federal Territory (ICT)"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "Pakistan — Müstəqil komissiya",
+          "body": "İslamabad (2024-04-01)"
+        }
+      ]
+    },
+    "PS": {
+      "name": "Fələstin Dövləti",
+      "capital": "Ramallah",
+      "emb_name": "Fələstin Dövləti — Müstəqil komissiya",
+      "emb_native": "لجنة الانتخابات المركزية الفلسطينية",
+      "chamber_name": "Fələstin Dövləti",
+      "legal_citation": "Fələstin Əsas Qanunu",
+      "legal_summary": "Fələstin Dövləti — Müstəqil komissiya mərkəzi Ramallah şəhərində yerləşən Müstəqil komissiya qurumudur. Hüquqi əsas: Fələstin Əsas Qanunu.",
+      "elections_conducted": "Fələstin Dövləti (not_applicable, Not applicable) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq — yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "Fələstin Əsas Qanunu · Ramallah",
+      "dispute_adjudication": "Seçki şikayətləri Fələstin Dövləti konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "0 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · Konstitusiya əsası",
+          "detail": "Fələstin Dövləti — Müstəqil komissiya (Ramallah)"
+        },
+        {
+          "year": "Charter",
+          "title": "Əsas hüquqi sənəd",
+          "detail": "Fələstin Əsas Qanunu"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2026-12-27)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "—",
+          "body": "Milli seçki qanununa uyğun olaraq — yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Keçirilən seçkilər",
+          "title": "Not applicable",
+          "body": "Fələstin Dövləti (not_applicable, Not applicable) seçki prosedurlarını həyata keçirir."
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "not_applicable",
+          "body": "16 Governorates (11 West Bank, 5 Gaza Strip)"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "Fələstin Dövləti — Müstəqil komissiya",
+          "body": "Ramallah (2026-12-27)"
+        }
+      ]
+    },
+    "QA": {
+      "name": "Qətər",
+      "capital": "Doha",
+      "emb_name": "Qətər — Məşvərət / Bələdiyyə çərçivəsi",
+      "emb_native": "اللجنة الإشرافية على انتخابات مجلس الشورى",
+      "chamber_name": "Majlis Al-Shura (Shura Council)",
+      "legal_citation": "Konstitusiya (Qətər) (dəyişdirilmiş · 2024 referendum)",
+      "legal_summary": "Qətər — Məşvərət / Bələdiyyə çərçivəsi mərkəzi Doha şəhərində yerləşən Məşvərət / Bələdiyyə çərçivəsi qurumudur. Hüquqi əsas: Konstitusiya (Qətər) (dəyişdirilmiş · 2024 referendum).",
+      "elections_conducted": "Majlis Al-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "Konstitusiya (Qətər) (dəyişdirilmiş · 2024 referendum) · Doha",
+      "dispute_adjudication": "Seçki şikayətləri Qətər konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "Məşvərət / Bələdiyyə çərçivəsi",
+      "timeline": [
+        {
+          "year": "2021",
+          "title": "01 · Konstitusiya əsası",
+          "detail": "Qətər — Məşvərət / Bələdiyyə çərçivəsi (Doha)"
+        },
+        {
+          "year": "Charter",
+          "title": "Əsas hüquqi sənəd",
+          "detail": "Konstitusiya (Qətər) (dəyişdirilmiş · 2024 referendum)"
+        },
+        {
+          "year": "2025",
+          "title": "Keçirilən seçkilər",
+          "detail": "2025-10-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2025-11-13)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "Məşvərət / Bələdiyyə çərçivəsi",
+          "body": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Rəhbərlik və təyinat",
+          "title": "Konstitusiya (Qətər) (dəyişdirilmiş · 2024 referendum)",
+          "body": "Doha"
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Unicameral",
+          "body": "8 Municipalities"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "Qətər — Məşvərət / Bələdiyyə çərçivəsi",
+          "body": "Doha (2025-11-13)"
+        }
+      ]
+    },
+    "SA": {
+      "name": "Səudiyyə Ərəbistanı",
+      "capital": "Ər-Riyad",
+      "emb_name": "Səudiyyə Ərəbistanı — Məşvərət / Bələdiyyə çərçivəsi",
+      "emb_native": "اللجنة العامة للانتخابات البلدية",
+      "chamber_name": "Majlis Ash-Shura (Shura Council)",
+      "legal_citation": "Əsas Qanun (İdarəçilik) (1992)",
+      "legal_summary": "Səudiyyə Ərəbistanı — Məşvərət / Bələdiyyə çərçivəsi mərkəzi Ər-Riyad şəhərində yerləşən Məşvərət / Bələdiyyə çərçivəsi qurumudur. Hüquqi əsas: Əsas Qanun (İdarəçilik) (1992).",
+      "elections_conducted": "Majlis Ash-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq N/A yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "Əsas Qanun (İdarəçilik) (1992) · Ər-Riyad",
+      "dispute_adjudication": "Seçki şikayətləri Səudiyyə Ərəbistanı konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "Məşvərət / Bələdiyyə çərçivəsi",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "Keçirilən seçkilər",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2005",
+          "title": "Keçirilən seçkilər",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2015",
+          "title": "Keçirilən seçkilər",
+          "detail": "2024-09-02"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "Məşvərət / Bələdiyyə çərçivəsi",
+          "body": "Milli seçki qanununa uyğun olaraq N/A yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Rəhbərlik və təyinat",
+          "title": "Əsas Qanun (İdarəçilik) (1992)",
+          "body": "Ər-Riyad"
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Unicameral",
+          "body": "13 Administrative Regions"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "Səudiyyə Ərəbistanı — Məşvərət / Bələdiyyə çərçivəsi",
+          "body": "Ər-Riyad (2020-10-01)"
+        }
+      ]
+    },
+    "SG": {
+      "name": "Sinqapur",
+      "capital": "Sinqapur",
+      "emb_name": "Sinqapur — Hökumət / Nazirlik",
+      "emb_native": "Jabatan Pilihan Raya Singapura",
+      "chamber_name": "Parliament",
+      "legal_citation": "Konstitusiya (Sinqapur), Hissə VI",
+      "legal_summary": "Sinqapur — Hökumət / Nazirlik mərkəzi Sinqapur şəhərində yerləşən Hökumət / Nazirlik qurumudur. Hüquqi əsas: Konstitusiya (Sinqapur), Hissə VI.",
+      "elections_conducted": "Parliament (Unicameral, Multi-Member GRC & SMC (FPTP)) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq 21 yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "Konstitusiya (Sinqapur), Hissə VI · Sinqapur",
+      "dispute_adjudication": "Seçki şikayətləri Sinqapur konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "108 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · Konstitusiya əsası",
+          "detail": "Sinqapur — Hökumət / Nazirlik (Sinqapur)"
+        },
+        {
+          "year": "Charter",
+          "title": "Əsas hüquqi sənəd",
+          "detail": "Konstitusiya (Sinqapur), Hissə VI"
+        },
+        {
+          "year": "2025",
+          "title": "Keçirilən seçkilər",
+          "detail": "2025-05-03"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2025-05-03)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "21",
+          "body": "Milli seçki qanununa uyğun olaraq 21 yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Keçirilən seçkilər",
+          "title": "Multi-Member GRC & SMC (FPTP)",
+          "body": "Parliament (Unicameral, Multi-Member GRC & SMC (FPTP)) seçki prosedurlarını həyata keçirir."
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Unicameral",
+          "body": "City-State (5 CDC Districts; dynamic SMCs & GRCs)"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "Sinqapur — Hökumət / Nazirlik",
+          "body": "Sinqapur (2025-05-03)"
+        }
+      ]
+    },
+    "SY": {
+      "name": "Suriya",
+      "capital": "Dəməşq",
+      "emb_name": "Suriya — Məşvərət / Bələdiyyə çərçivəsi",
+      "emb_native": "اللجنة القضائية العليا للانتخابات",
+      "chamber_name": "Suriya Xalq Məclisi",
+      "legal_citation": "2025 Keçid Konstitusiya Bəyannaməsi (2024)",
+      "legal_summary": "Suriya — Məşvərət / Bələdiyyə çərçivəsi mərkəzi Dəməşq şəhərində yerləşən Məşvərət / Bələdiyyə çərçivəsi qurumudur. Hüquqi əsas: 2025 Keçid Konstitusiya Bəyannaməsi (2024).",
+      "elections_conducted": "Suriya Xalq Məclisi (Unicameral, Transitional (2025 Constitutional Declaration)) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "2025 Keçid Konstitusiya Bəyannaməsi (2024) · Dəməşq",
+      "dispute_adjudication": "Seçki şikayətləri Suriya konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "Məşvərət / Bələdiyyə çərçivəsi",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "Keçirilən seçkilər",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2024",
+          "title": "Keçirilən seçkilər",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2025",
+          "title": "Keçirilən seçkilər",
+          "detail": "2025-10-05"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "Məşvərət / Bələdiyyə çərçivəsi",
+          "body": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Rəhbərlik və təyinat",
+          "title": "2025 Keçid Konstitusiya Bəyannaməsi (2024)",
+          "body": "Dəməşq"
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Unicameral",
+          "body": "14 Governorates"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "Suriya — Məşvərət / Bələdiyyə çərçivəsi",
+          "body": "Dəməşq (2025-12-18)"
+        }
+      ]
+    },
+    "TH": {
+      "name": "Tailand",
+      "capital": "Banqkok",
+      "emb_name": "Tailand — Müstəqil komissiya",
+      "emb_native": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "chamber_name": "Tailand Milli Assambleyası",
+      "legal_citation": "2017 Konstitusiya (Tailand), Fəsil XII (Bölmələr 222–227)",
+      "legal_summary": "Tailand — Müstəqil komissiya mərkəzi Banqkok şəhərində yerləşən Müstəqil komissiya qurumudur. Hüquqi əsas: 2017 Konstitusiya (Tailand), Fəsil XII (Bölmələr 222–227).",
+      "elections_conducted": "Tailand Milli Assambleyası (Bicameral, Parallel Mixed (FPTP + List PR)) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "2017 Konstitusiya (Tailand), Fəsil XII (Bölmələr 222–227) · Banqkok",
+      "dispute_adjudication": "Seçki şikayətləri Tailand konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · Konstitusiya əsası",
+          "detail": "Tailand — Müstəqil komissiya (Banqkok)"
+        },
+        {
+          "year": "Charter",
+          "title": "Əsas hüquqi sənəd",
+          "detail": "2017 Konstitusiya (Tailand), Fəsil XII (Bölmələr 222–227)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "18",
+          "body": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Keçirilən seçkilər",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Tailand Milli Assambleyası (Bicameral, Parallel Mixed (FPTP + List PR)) seçki prosedurlarını həyata keçirir."
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Bicameral",
+          "body": "77 (76 Provinces & Bangkok Special Administrative Area)"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "Tailand — Müstəqil komissiya",
+          "body": "Banqkok (2024-07-26)"
+        }
+      ]
+    },
+    "TJ": {
+      "name": "Tacikistan",
+      "capital": "Düşənbə",
+      "emb_name": "Tacikistan — Hökumət / Nazirlik",
+      "emb_native": "Комиссияи марказии интихобот ва раъйпурсӣ",
+      "chamber_name": "Tacikistanın Ali Məclisi",
+      "legal_citation": "Konstitusiya (Tacikistan)",
+      "legal_summary": "Tacikistan — Hökumət / Nazirlik mərkəzi Düşənbə şəhərində yerləşən Hökumət / Nazirlik qurumudur. Hüquqi əsas: Konstitusiya (Tacikistan).",
+      "elections_conducted": "Tacikistanın Ali Məclisi (Bicameral, Parallel Mixed (FPTP + List PR)) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "Konstitusiya (Tacikistan) · Düşənbə",
+      "dispute_adjudication": "Seçki şikayətləri Tacikistan konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "63 · Central Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · Konstitusiya əsası",
+          "detail": "Tacikistan — Hökumət / Nazirlik (Düşənbə)"
+        },
+        {
+          "year": "Charter",
+          "title": "Əsas hüquqi sənəd",
+          "detail": "Konstitusiya (Tacikistan)"
+        },
+        {
+          "year": "2025",
+          "title": "Keçirilən seçkilər",
+          "detail": "2025-03-02"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2021-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "18",
+          "body": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Keçirilən seçkilər",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Tacikistanın Ali Məclisi (Bicameral, Parallel Mixed (FPTP + List PR)) seçki prosedurlarını həyata keçirir."
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Bicameral",
+          "body": "5 (2 Regions, GBAO Autonomous Region, Districts of Republican Subordination & Dushanbe)"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "Tacikistan — Hökumət / Nazirlik",
+          "body": "Düşənbə (2021-12-01)"
+        }
+      ]
+    },
+    "TL": {
+      "name": "Şərqi Timor",
+      "capital": "Dili",
+      "emb_name": "Şərqi Timor — Müstəqil komissiya",
+      "emb_native": "Comissão Nacional de Eleições",
+      "chamber_name": "National Parliament",
+      "legal_citation": "Konstitusiya (Şərqi Timor), Bölmə 65",
+      "legal_summary": "Şərqi Timor — Müstəqil komissiya mərkəzi Dili şəhərində yerləşən Müstəqil komissiya qurumudur. Hüquqi əsas: Konstitusiya (Şərqi Timor), Bölmə 65.",
+      "elections_conducted": "National Parliament (Unicameral, List Proportional Representation) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq 17 yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "Konstitusiya (Şərqi Timor), Bölmə 65 · Dili",
+      "dispute_adjudication": "Seçki şikayətləri Şərqi Timor konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "65 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Konstitusiya əsası",
+          "detail": "Şərqi Timor — Müstəqil komissiya (Dili)"
+        },
+        {
+          "year": "Charter",
+          "title": "Əsas hüquqi sənəd",
+          "detail": "Konstitusiya (Şərqi Timor), Bölmə 65"
+        },
+        {
+          "year": "2023",
+          "title": "Keçirilən seçkilər",
+          "detail": "2023-05-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2007-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "17",
+          "body": "Milli seçki qanununa uyğun olaraq 17 yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Keçirilən seçkilər",
+          "title": "List Proportional Representation",
+          "body": "National Parliament (Unicameral, List Proportional Representation) seçki prosedurlarını həyata keçirir."
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Unicameral",
+          "body": "14 (13 Municipalities & Oecusse Special Region)"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "Şərqi Timor — Müstəqil komissiya",
+          "body": "Dili (2007-06-01)"
+        }
+      ]
+    },
+    "TM": {
+      "name": "Türkmənistan",
+      "capital": "Aşqabad",
+      "emb_name": "Türkmənistan — Hökumət / Nazirlik",
+      "emb_native": "Türkmenistanda saýlawlary we sala salşyklary geçirmek boýunça merkezi topar",
+      "chamber_name": "Türkmənistan parlamenti",
+      "legal_citation": "Konstitusiya (Türkmənistan)",
+      "legal_summary": "Türkmənistan — Hökumət / Nazirlik mərkəzi Aşqabad şəhərində yerləşən Hökumət / Nazirlik qurumudur. Hüquqi əsas: Konstitusiya (Türkmənistan).",
+      "elections_conducted": "Türkmənistan parlamenti (Unicameral, First-Past-the-Post (FPTP)) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "Konstitusiya (Türkmənistan) · Aşqabad",
+      "dispute_adjudication": "Seçki şikayətləri Türkmənistan konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "125 · Central Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Konstitusiya əsası",
+          "detail": "Türkmənistan — Hökumət / Nazirlik (Aşqabad)"
+        },
+        {
+          "year": "Charter",
+          "title": "Əsas hüquqi sənəd",
+          "detail": "Konstitusiya (Türkmənistan)"
+        },
+        {
+          "year": "2023",
+          "title": "Keçirilən seçkilər",
+          "detail": "2023-03-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "18",
+          "body": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Keçirilən seçkilər",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Türkmənistan parlamenti (Unicameral, First-Past-the-Post (FPTP)) seçki prosedurlarını həyata keçirir."
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Unicameral",
+          "body": "6 (5 Welayats & Ashgabat Capital City)"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "Türkmənistan — Hökumət / Nazirlik",
+          "body": "Aşqabad (2005-01-01)"
+        }
+      ]
+    },
+    "TR": {
+      "name": "Türkiyə",
+      "capital": "Ankara",
+      "emb_name": "Türkiyə — Müstəqil komissiya",
+      "emb_native": "Yüksek Seçim Kurulu",
+      "chamber_name": "Türkiyə Böyük Millət Məclisi",
+      "legal_citation": "Konstitusiya (Respublika Türkiyə) (1982), Maddə 79",
+      "legal_summary": "Türkiyə — Müstəqil komissiya mərkəzi Ankara şəhərində yerləşən Müstəqil komissiya qurumudur. Hüquqi əsas: Konstitusiya (Respublika Türkiyə) (1982), Maddə 79.",
+      "elections_conducted": "Türkiyə Böyük Millət Məclisi (Unicameral, List Proportional Representation) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "Konstitusiya (Respublika Türkiyə) (1982), Maddə 79 · Ankara",
+      "dispute_adjudication": "Seçki şikayətləri Türkiyə konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "600 · West Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · Konstitusiya əsası",
+          "detail": "Türkiyə — Müstəqil komissiya (Ankara)"
+        },
+        {
+          "year": "Charter",
+          "title": "Əsas hüquqi sənəd",
+          "detail": "Konstitusiya (Respublika Türkiyə) (1982), Maddə 79"
+        },
+        {
+          "year": "2023",
+          "title": "Keçirilən seçkilər",
+          "detail": "2023-05-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2018-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "18",
+          "body": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Keçirilən seçkilər",
+          "title": "List Proportional Representation",
+          "body": "Türkiyə Böyük Millət Məclisi (Unicameral, List Proportional Representation) seçki prosedurlarını həyata keçirir."
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Unicameral",
+          "body": "81 Provinces"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "Türkiyə — Müstəqil komissiya",
+          "body": "Ankara (2018-06-01)"
+        }
+      ]
+    },
+    "UZ": {
+      "name": "Özbəkistan",
+      "capital": "Daşkənd",
+      "emb_name": "Özbəkistan — Müstəqil komissiya",
+      "emb_native": "Oʻzbekiston Respublikasi Markaziy saylov komissiyasi",
+      "chamber_name": "Özbəkistan Respublikasının Ali Məclisi",
+      "legal_citation": "Konstitusiya (Özbəkistan) (2023 yenilənmiş)",
+      "legal_summary": "Özbəkistan — Müstəqil komissiya mərkəzi Daşkənd şəhərində yerləşən Müstəqil komissiya qurumudur. Hüquqi əsas: Konstitusiya (Özbəkistan) (2023 yenilənmiş).",
+      "elections_conducted": "Özbəkistan Respublikasının Ali Məclisi (Bicameral, Parallel / Mixed Dual-Ballot) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "Konstitusiya (Özbəkistan) (2023 yenilənmiş) · Daşkənd",
+      "dispute_adjudication": "Seçki şikayətləri Özbəkistan konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "150 · Central Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · Konstitusiya əsası",
+          "detail": "Özbəkistan — Müstəqil komissiya (Daşkənd)"
+        },
+        {
+          "year": "Charter",
+          "title": "Əsas hüquqi sənəd",
+          "detail": "Konstitusiya (Özbəkistan) (2023 yenilənmiş)"
+        },
+        {
+          "year": "2024",
+          "title": "Keçirilən seçkilər",
+          "detail": "2024-10-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2024-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "18",
+          "body": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Keçirilən seçkilər",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Özbəkistan Respublikasının Ali Məclisi (Bicameral, Parallel / Mixed Dual-Ballot) seçki prosedurlarını həyata keçirir."
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Bicameral",
+          "body": "14 (12 Regions, Karakalpakstan Autonomous Republic & Tashkent City)"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "Özbəkistan — Müstəqil komissiya",
+          "body": "Daşkənd (2024-11-01)"
+        }
+      ]
+    },
+    "VN": {
+      "name": "Vyetnam",
+      "capital": "Hanoy",
+      "emb_name": "Vyetnam — Hökumət / Nazirlik",
+      "emb_native": "Hội đồng Bầu cử Quốc gia",
+      "chamber_name": "Vyetnam Milli Məclisi",
+      "legal_citation": "2013 Konstitusiya (Vyetnam), Maddə 117",
+      "legal_summary": "Vyetnam — Hökumət / Nazirlik mərkəzi Hanoy şəhərində yerləşən Hökumət / Nazirlik qurumudur. Hüquqi əsas: 2013 Konstitusiya (Vyetnam), Maddə 117.",
+      "elections_conducted": "Vyetnam Milli Məclisi (Unicameral, Two-Round Majority) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "2013 Konstitusiya (Vyetnam), Maddə 117 · Hanoy",
+      "dispute_adjudication": "Seçki şikayətləri Vyetnam konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1946",
+          "title": "Keçirilən seçkilər",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2013",
+          "title": "Keçirilən seçkilər",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2025",
+          "title": "Keçirilən seçkilər",
+          "detail": "2026-03-15"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "18",
+          "body": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Keçirilən seçkilər",
+          "title": "Two-Round Majority",
+          "body": "Vyetnam Milli Məclisi (Unicameral, Two-Round Majority) seçki prosedurlarını həyata keçirir."
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Unicameral",
+          "body": "34 (28 Provinces & 6 Centrally Governed Cities)"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "Vyetnam — Hökumət / Nazirlik",
+          "body": "Hanoy (2021-03-01)"
+        }
+      ]
+    },
+    "YE": {
+      "name": "Yəmən",
+      "capital": "Səna",
+      "emb_name": "Yəmən — Müstəqil komissiya",
+      "emb_native": "اللجنة العليا للانتخابات والاستفتاء",
+      "chamber_name": "Majlis Annowab (House of Representatives)",
+      "legal_citation": "Konstitusiya (Yəmən) (1991, dəyişdirilmiş 2001)",
+      "legal_summary": "Yəmən — Müstəqil komissiya mərkəzi Səna şəhərində yerləşən Müstəqil komissiya qurumudur. Hüquqi əsas: Konstitusiya (Yəmən) (1991, dəyişdirilmiş 2001).",
+      "elections_conducted": "Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) seçki prosedurlarını həyata keçirir.",
+      "voter_registry_model": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı.",
+      "leadership_and_tenure": "Konstitusiya (Yəmən) (1991, dəyişdirilmiş 2001) · Səna",
+      "dispute_adjudication": "Seçki şikayətləri Yəmən konstitusiya çərçivəsində səlahiyyətli məhkəmələr tərəfindən həll edilir.",
+      "chamber_sub": "301 · West Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Konstitusiya əsası",
+          "detail": "Yəmən — Müstəqil komissiya (Səna)"
+        },
+        {
+          "year": "Charter",
+          "title": "Əsas hüquqi sənəd",
+          "detail": "Konstitusiya (Yəmən) (1991, dəyişdirilmiş 2001)"
+        },
+        {
+          "year": "2003",
+          "title": "Keçirilən seçkilər",
+          "detail": "2003-04-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarixi mərhələlər",
+          "detail": "IPU Parline / Wikidata (2019-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçici qeydiyyatı modeli",
+          "title": "18",
+          "body": "Milli seçki qanununa uyğun olaraq 18 yaşlı vətəndaşların rəsmi seçici siyahısı."
+        },
+        {
+          "kicker": "Keçirilən seçkilər",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) seçki prosedurlarını həyata keçirir."
+        },
+        {
+          "kicker": "İnzibati ərazi",
+          "title": "Bicameral",
+          "body": "22 (21 Governorates & Amanat Al Asimah / Sana'a Municipality)"
+        },
+        {
+          "kicker": "Rəsmi milli qurum",
+          "title": "Yəmən — Müstəqil komissiya",
+          "body": "Səna (2019-03-01)"
+        }
+      ]
+    }
+  }
+}

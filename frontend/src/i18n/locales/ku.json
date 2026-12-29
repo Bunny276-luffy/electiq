@@ -1,0 +1,2860 @@
+{
+  "locale": "ku",
+  "ui": {
+    "nav_atlas": "Atlas",
+    "nav_knowledge": "Fêrbûn & Test",
+    "nav_search": "Lêgerîn",
+    "nav_countries": "Welat",
+    "hero_kicker": "ELECTIQ // SOVEREIGN 48",
+    "hero_sub": "48 welatên Asyayê. Atlasekî sivîk yê yekgirtî.",
+    "hero_enter": "Bikeve Pêşangehê",
+    "hero_vector": "Nexşeya 2D",
+    "globe_label": "Globeya 3D",
+    "globe_pause": "Rawestîne",
+    "globe_rotate": "Bizivirîne",
+    "legend_all": "Hemî",
+    "scroll_explore": "Ber bi jêr",
+    "replay_intro": "Dubare bike",
+    "view_civic": "Parleman →",
+    "native_toggle_label": "Nivîsa Fermî",
+    "locale_toggle_label": "Ziman",
+    "act02_eyebrow": "BEŞA 02 · DOSYEYA QANÛNÎ Û KOMÎSYON",
+    "act03_eyebrow": "BEŞA 03 · AX Û MEZINAHIYA PARLEMANÊ",
+    "act04_eyebrow": "BEŞA 04 · MAFÊ DENGDANÊ",
+    "act04_title": "Ji Lîsteya Dengdêran heta Kursiya Fermî",
+    "act04_title_consult": "Ji Lîsteya Dengdêran heta Kursiya Fermî",
+    "tab_charter": "01 · Bingeha Destûrî",
+    "tab_powers": "02 · Desthilat û Lîste",
+    "tab_timeline": "03 · Qonaxên Dîrokî",
+    "field_legal_citation": "Çavkaniya Qanûnî",
+    "field_elections_conducted": "Hilbijartin",
+    "field_voter_registry": "Qeydkirina Dengdêran",
+    "field_leadership": "Rêveberî û Destnîşankirin",
+    "field_dispute": "Çareserkirina Nakokiyan",
+    "field_admin_territory": "Dabeşkirina İdarî",
+    "field_simple_majority": "Piraniya Sade (50%+1)",
+    "field_two_thirds": "Du Ji Sêyan",
+    "field_full_chamber": "Tevahiya Meclîsê",
+    "source_reference": "Çavkanî",
+    "official_portal_btn": "Portala Fermî",
+    "world_heritage": "Mîrata Çandî",
+    "official_authority": "Saziya Fermî",
+    "archival_plates_title": "Arşîva Wêneyan",
+    "archival_plates_sub": "Arşîva Wêneyan",
+    "close_lightbox": "Bigire",
+    "role_civic_seat": "Saziya Fermî",
+    "role_judicial_or_chamber": "Meclîsa Jêrîn",
+    "role_cultural_monument": "Mîrata Çandî",
+    "lower_chamber": "Meclîsa Jêrîn",
+    "upper_chamber": "Meclîsa Jorîn",
+    "est": "DAMEZIRÎ",
+    "age_label": "Age",
+    "open_btn": "Open",
+    "enter_btn": "Enter",
+    "non_electoral_badge": "Şêwirmendî / Şaredarî",
+    "non_electoral_note": "Şêwirmendî / Şaredarî",
+    "models": {
+      "Independent Commission": "Komîsyona Serbixwe",
+      "Governmental / Ministry": "Hikûmet / Wezaret",
+      "Mixed Supervisory": "Çavdêriya Têkel",
+      "Consultative / Municipal Framework": "Şêwirmendî / Şaredarî"
+    },
+    "models_short": {
+      "Independent Commission": "Komîsyona Serbixwe",
+      "Governmental / Ministry": "Hikûmet",
+      "Mixed Supervisory": "Çavdêriya Têkel",
+      "Consultative / Municipal Framework": "Şêwirmendî"
+    },
+    "across_5_subregions": "Welat (48)",
+    "continue_atlas": "Atlas →",
+    "all_48_states": "Hemî 48 Welat",
+    "footer_tagline": "Atlas",
+    "footer_about": "48 welatên Asyayê. Atlasekî sivîk yê yekgirtî.",
+    "footer_verify": "Saziya Fermî",
+    "footer_nav_atlas": "Atlas Entrance (48 Nations)",
+    "footer_nav_knowledge": "Fêrbûn & Test (48)",
+    "gallery_eyebrow": "Plate III · Civic Architecture & Heritage",
+    "gallery_title": "Welat (48)",
+    "gallery_sub": "Swipe or scrub across every sovereign Asian state's verified parliament or heritage landmark.",
+    "gallery_cluster_cta": "Explore 48-Flag Cluster",
+    "map_eyebrow": "Explore the Map",
+    "map_title": "Nexşeya 2D (48)",
+    "map_sub": "Hover or tap any country (or small-state pin below) to see who runs elections and open its visual story.",
+    "map_small_states": "Small States:",
+    "dir_eyebrow": "Complete Collection",
+    "dir_title": "Hemî 48 Welat",
+    "dir_all_models": "All Models",
+    "dir_search_ph": "Search country, EMB, capital...",
+    "dir_empty": "No sovereign Asian state matches your current filters.",
+    "dir_reset": "Reset filters",
+    "heritage_prefix": "Mîrata Çandî",
+    "ribbon_aria": "Dual continuous strips of all 48 Asian flags and cultural heritage monuments",
+    "search_ph": "Lêgerîn (48)…",
+    "search_empty": "No country matches",
+    "search_quiz_cta": "48-Flag Cluster & Quiz",
+    "knowledge_kicker": "Fêrbûn & Test · 48",
+    "knowledge_title": "Fêrbûn & Test",
+    "knowledge_sub": "48 welatên Asyayê. Atlasekî sivîk yê yekgirtî.",
+    "tab_cluster": "48 Countries",
+    "tab_quiz": "Quick Quiz",
+    "tab_handbook": "Ask & Search",
+    "sr_South Asia": "Welat I",
+    "sr_East Asia": "Welat II",
+    "sr_Southeast Asia": "Welat III",
+    "sr_Central Asia": "Welat IV",
+    "sr_West Asia": "Welat V",
+    "verified_label": "2026-12",
+    "sources_heading": "Çavkanî"
+  },
+  "countries": {
+    "AE": {
+      "name": "Mîrgehên Yekbûyî yên Ereban",
+      "capital": "Abû Zebî",
+      "emb_name": "Mîrgehên Yekbûyî yên Ereban — Şêwirmendî / Şaredarî",
+      "emb_native": "اللجنة الوطنية للانتخابات",
+      "chamber_name": "Majlis Watani Itihadi (Federal National Council)",
+      "legal_citation": "Destûr (Mîrgehên Yekbûyî yên Ereban), Xalên 68–92",
+      "legal_summary": "Mîrgehên Yekbûyî yên Ereban — Şêwirmendî / Şaredarî wekî Şêwirmendî / Şaredarî li Abû Zebî kar dike. Bingeha qanûnî: Destûr (Mîrgehên Yekbûyî yên Ereban), Xalên 68–92.",
+      "elections_conducted": "Hilbijartinên Majlis Watani Itihadi (Federal National Council) (Unicameral, Single Non-Transferable Vote (SNTV)) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên 25 salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "Destûr (Mîrgehên Yekbûyî yên Ereban), Xalên 68–92 · Abû Zebî",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Mîrgehên Yekbûyî yên Ereban tên çareserkirin.",
+      "chamber_sub": "Şêwirmendî / Şaredarî",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Bingeha Destûrî",
+          "detail": "Mîrgehên Yekbûyî yên Ereban — Şêwirmendî / Şaredarî (Abû Zebî)"
+        },
+        {
+          "year": "Charter",
+          "title": "Çavkaniya Qanûnî",
+          "detail": "Destûr (Mîrgehên Yekbûyî yên Ereban), Xalên 68–92"
+        },
+        {
+          "year": "2023",
+          "title": "Hilbijartin",
+          "detail": "2023-10-07"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2019-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "Şêwirmendî / Şaredarî",
+          "body": "Lîsteya fermî ya welatiyên 25 salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Rêveberî û Destnîşankirin",
+          "title": "Destûr (Mîrgehên Yekbûyî yên Ereban), Xalên 68–92",
+          "body": "Abû Zebî"
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Unicameral",
+          "body": "7 Emirates"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Mîrgehên Yekbûyî yên Ereban — Şêwirmendî / Şaredarî",
+          "body": "Abû Zebî (2019-11-01)"
+        }
+      ]
+    },
+    "AF": {
+      "name": "Efxanistan",
+      "capital": "Kabûl",
+      "emb_name": "Efxanistan — Şêwirmendî / Şaredarî",
+      "emb_native": "د افغانستان د ټاکنو خپلواک کمیسیون",
+      "chamber_name": "Wolesi Jirga (House of the People)",
+      "legal_citation": "2004 Destûr (rawestandî (2021))",
+      "legal_summary": "Efxanistan — Şêwirmendî / Şaredarî wekî Şêwirmendî / Şaredarî li Kabûl kar dike. Bingeha qanûnî: 2004 Destûr (rawestandî (2021)).",
+      "elections_conducted": "Hilbijartinên Wolesi Jirga (House of the People) (Bicameral, Not applicable) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên N/A salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "2004 Destûr (rawestandî (2021)) · Kabûl",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Efxanistan tên çareserkirin.",
+      "chamber_sub": "Şêwirmendî / Şaredarî",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · Bingeha Destûrî",
+          "detail": "Efxanistan — Şêwirmendî / Şaredarî (Kabûl)"
+        },
+        {
+          "year": "Charter",
+          "title": "Çavkaniya Qanûnî",
+          "detail": "2004 Destûr (rawestandî (2021))"
+        },
+        {
+          "year": "2018",
+          "title": "Hilbijartin",
+          "detail": "2018-10-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "Şêwirmendî / Şaredarî",
+          "body": "Lîsteya fermî ya welatiyên N/A salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Rêveberî û Destnîşankirin",
+          "title": "2004 Destûr (rawestandî (2021))",
+          "body": "Kabûl"
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Bicameral",
+          "body": "34 Provinces"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Efxanistan — Şêwirmendî / Şaredarî",
+          "body": "Kabûl (2018-10-01)"
+        }
+      ]
+    },
+    "AM": {
+      "name": "Ermenistan",
+      "capital": "Êrîvan",
+      "emb_name": "Ermenistan — Komîsyona Serbixwe",
+      "emb_native": "Հայաստանի Հանրապետության կենտրոնական ընտրական հանձնաժողով",
+      "chamber_name": "Parlamena Neteweyî ya Ermenistanê",
+      "legal_citation": "Destûr (Ermenistan) (2015), Xal 194",
+      "legal_summary": "Ermenistan — Komîsyona Serbixwe wekî Komîsyona Serbixwe li Êrîvan kar dike. Bingeha qanûnî: Destûr (Ermenistan) (2015), Xal 194.",
+      "elections_conducted": "Hilbijartinên Parlamena Neteweyî ya Ermenistanê (Unicameral, List Proportional Representation) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "Destûr (Ermenistan) (2015), Xal 194 · Êrîvan",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Ermenistan tên çareserkirin.",
+      "chamber_sub": "105 · West Asia",
+      "timeline": [
+        {
+          "year": "1995",
+          "title": "01 · Bingeha Destûrî",
+          "detail": "Ermenistan — Komîsyona Serbixwe (Êrîvan)"
+        },
+        {
+          "year": "Charter",
+          "title": "Çavkaniya Qanûnî",
+          "detail": "Destûr (Ermenistan) (2015), Xal 194"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "18",
+          "body": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Hilbijartin",
+          "title": "List Proportional Representation",
+          "body": "Hilbijartinên Parlamena Neteweyî ya Ermenistanê (Unicameral, List Proportional Representation) birêve dibe."
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Unicameral",
+          "body": "11 (10 Marzer & Yerevan Capital)"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Ermenistan — Komîsyona Serbixwe",
+          "body": "Êrîvan (2026-06-07)"
+        }
+      ]
+    },
+    "AZ": {
+      "name": "Azerbaycan",
+      "capital": "Bakû",
+      "emb_name": "Azerbaycan — Komîsyona Serbixwe",
+      "emb_native": "Azərbaycan Respublikasının Mərkəzi Seçki Komissiyası",
+      "chamber_name": "Milli Majlis (National Assembly)",
+      "legal_citation": "Destûr (Azerbaycan)",
+      "legal_summary": "Azerbaycan — Komîsyona Serbixwe wekî Komîsyona Serbixwe li Bakû kar dike. Bingeha qanûnî: Destûr (Azerbaycan).",
+      "elections_conducted": "Hilbijartinên Milli Majlis (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "Destûr (Azerbaycan) · Bakû",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Azerbaycan tên çareserkirin.",
+      "chamber_sub": "125 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · Bingeha Destûrî",
+          "detail": "Azerbaycan — Komîsyona Serbixwe (Bakû)"
+        },
+        {
+          "year": "Charter",
+          "title": "Çavkaniya Qanûnî",
+          "detail": "Destûr (Azerbaycan)"
+        },
+        {
+          "year": "2024",
+          "title": "Hilbijartin",
+          "detail": "2024-09-01"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "18",
+          "body": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Hilbijartin",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Hilbijartinên Milli Majlis (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) birêve dibe."
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Unicameral",
+          "body": "66 Districts, 12 Cities & 1 Autonomous Republic (Nakhchivan)"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Azerbaycan — Komîsyona Serbixwe",
+          "body": "Bakû (2005-01-01)"
+        }
+      ]
+    },
+    "BD": {
+      "name": "Bengladeş",
+      "capital": "Daka",
+      "emb_name": "Bengladeş — Komîsyona Serbixwe",
+      "emb_native": "বাংলাদেশ নির্বাচন কমিশন",
+      "chamber_name": "Jatiya Sangsad (Parliament)",
+      "legal_citation": "Destûr (Bengladeş), Xalên 118–126",
+      "legal_summary": "Bengladeş — Komîsyona Serbixwe wekî Komîsyona Serbixwe li Daka kar dike. Bingeha qanûnî: Destûr (Bengladeş), Xalên 118–126.",
+      "elections_conducted": "Hilbijartinên Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP)) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "Destûr (Bengladeş), Xalên 118–126 · Daka",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Bengladeş tên çareserkirin.",
+      "chamber_sub": "350 · South Asia",
+      "timeline": [
+        {
+          "year": "1972",
+          "title": "01 · Bingeha Destûrî",
+          "detail": "Bengladeş — Komîsyona Serbixwe (Daka)"
+        },
+        {
+          "year": "Charter",
+          "title": "Çavkaniya Qanûnî",
+          "detail": "Destûr (Bengladeş), Xalên 118–126"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "18",
+          "body": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Hilbijartin",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Hilbijartinên Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP)) birêve dibe."
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Unicameral",
+          "body": "8 Divisions (64 Districts)"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Bengladeş — Komîsyona Serbixwe",
+          "body": "Daka (2026-02-12)"
+        }
+      ]
+    },
+    "BH": {
+      "name": "Behreyn",
+      "capital": "Mename",
+      "emb_name": "Behreyn — Hikûmet / Wezaret",
+      "emb_native": "اللجنة العليا للإشراف على سلامة الانتخاب",
+      "chamber_name": "Majlis Al-Nuwab (Council of Representatives)",
+      "legal_citation": "2002 Destûr (Behreyn)",
+      "legal_summary": "Behreyn — Hikûmet / Wezaret wekî Hikûmet / Wezaret li Mename kar dike. Bingeha qanûnî: 2002 Destûr (Behreyn).",
+      "elections_conducted": "Hilbijartinên Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên 20 salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "2002 Destûr (Behreyn) · Mename",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Behreyn tên çareserkirin.",
+      "chamber_sub": "40 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · Bingeha Destûrî",
+          "detail": "Behreyn — Hikûmet / Wezaret (Mename)"
+        },
+        {
+          "year": "Charter",
+          "title": "Çavkaniya Qanûnî",
+          "detail": "2002 Destûr (Behreyn)"
+        },
+        {
+          "year": "2022",
+          "title": "Hilbijartin",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2022-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "20",
+          "body": "Lîsteya fermî ya welatiyên 20 salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Hilbijartin",
+          "title": "Two-Round Majority",
+          "body": "Hilbijartinên Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority) birêve dibe."
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Bicameral",
+          "body": "4 Governorates"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Behreyn — Hikûmet / Wezaret",
+          "body": "Mename (2022-11-01)"
+        }
+      ]
+    },
+    "BN": {
+      "name": "Brûney",
+      "capital": "Bandar Seri Begawan",
+      "emb_name": "Brûney — Şêwirmendî / Şaredarî",
+      "emb_native": "Majlis Mesyuarat Negeri",
+      "chamber_name": "Majlis Mesyuarat Negara (Legislative Council)",
+      "legal_citation": "1959 Destûr (rawestandî (1962))",
+      "legal_summary": "Brûney — Şêwirmendî / Şaredarî wekî Şêwirmendî / Şaredarî li Bandar Seri Begawan kar dike. Bingeha qanûnî: 1959 Destûr (rawestandî (1962)).",
+      "elections_conducted": "Hilbijartinên Majlis Mesyuarat Negara (Legislative Council) (Unicameral, Consultative (Appointed Council)) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên N/A salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "1959 Destûr (rawestandî (1962)) · Bandar Seri Begawan",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Brûney tên çareserkirin.",
+      "chamber_sub": "Şêwirmendî / Şaredarî",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Çavkaniya Qanûnî",
+          "detail": "1959 Destûr (rawestandî (1962))"
+        },
+        {
+          "year": "2023",
+          "title": "Hilbijartin",
+          "detail": "2023-01-20"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2023-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "Şêwirmendî / Şaredarî",
+          "body": "Lîsteya fermî ya welatiyên N/A salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Rêveberî û Destnîşankirin",
+          "title": "1959 Destûr (rawestandî (1962))",
+          "body": "Bandar Seri Begawan"
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Unicameral",
+          "body": "4 Districts (Daerah)"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Brûney — Şêwirmendî / Şaredarî",
+          "body": "Bandar Seri Begawan (2023-05-01)"
+        }
+      ]
+    },
+    "BT": {
+      "name": "Bûtan",
+      "capital": "Thimphu",
+      "emb_name": "Bûtan — Komîsyona Serbixwe",
+      "emb_native": "རྒྱལ་ཡོངས་འོས་བསྡུའི་ལྷན་ཚོགས།",
+      "chamber_name": "Tshogdu (National Assembly)",
+      "legal_citation": "Destûr (Keyîtî Bûtan), Xal 24",
+      "legal_summary": "Bûtan — Komîsyona Serbixwe wekî Komîsyona Serbixwe li Thimphu kar dike. Bingeha qanûnî: Destûr (Keyîtî Bûtan), Xal 24.",
+      "elections_conducted": "Hilbijartinên Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP)) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "Destûr (Keyîtî Bûtan), Xal 24 · Thimphu",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Bûtan tên çareserkirin.",
+      "chamber_sub": "47 · South Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Bingeha Destûrî",
+          "detail": "Bûtan — Komîsyona Serbixwe (Thimphu)"
+        },
+        {
+          "year": "Charter",
+          "title": "Çavkaniya Qanûnî",
+          "detail": "Destûr (Keyîtî Bûtan), Xal 24"
+        },
+        {
+          "year": "2024",
+          "title": "Hilbijartin",
+          "detail": "2024-01-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "18",
+          "body": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Hilbijartin",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Hilbijartinên Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP)) birêve dibe."
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Bicameral",
+          "body": "20 Dzongkhags (Districts)"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Bûtan — Komîsyona Serbixwe",
+          "body": "Thimphu (2018-10-01)"
+        }
+      ]
+    },
+    "CN": {
+      "name": "Çîn",
+      "capital": "Beijing",
+      "emb_name": "Çîn — Hikûmet / Wezaret",
+      "emb_native": "全国人民代表大会常务委员会",
+      "chamber_name": "Quanguo Renmin Daibiao Dahui (National People's Congress)",
+      "legal_citation": "Destûr (Komara Gel Çîn) (1982)",
+      "legal_summary": "Çîn — Hikûmet / Wezaret wekî Hikûmet / Wezaret li Beijing kar dike. Bingeha qanûnî: Destûr (Komara Gel Çîn) (1982).",
+      "elections_conducted": "Hilbijartinên Quanguo Renmin Daibiao Dahui (National People's Congress) (Unicameral, Indirect Tiered Congress) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "Destûr (Komara Gel Çîn) (1982) · Beijing",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Çîn tên çareserkirin.",
+      "chamber_sub": "2,977 · East Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · Bingeha Destûrî",
+          "detail": "Çîn — Hikûmet / Wezaret (Beijing)"
+        },
+        {
+          "year": "Charter",
+          "title": "Çavkaniya Qanûnî",
+          "detail": "Destûr (Komara Gel Çîn) (1982)"
+        },
+        {
+          "year": "2023",
+          "title": "Hilbijartin",
+          "detail": "2023-03-05"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "18",
+          "body": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Hilbijartin",
+          "title": "Indirect Tiered Congress",
+          "body": "Hilbijartinên Quanguo Renmin Daibiao Dahui (National People's Congress) (Unicameral, Indirect Tiered Congress) birêve dibe."
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Unicameral",
+          "body": "34 (23 Provinces, 5 Autonomous Regions, 4 Municipalities & 2 SARs)"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Çîn — Hikûmet / Wezaret",
+          "body": "Beijing (2020-01-01)"
+        }
+      ]
+    },
+    "CY": {
+      "name": "Qibris",
+      "capital": "Nîkosya",
+      "emb_name": "Qibris — Hikûmet / Wezaret",
+      "emb_native": "Κεντρική Υπηρεσία Εκλογών",
+      "chamber_name": "Parlamena Kîprosê",
+      "legal_citation": "Destûr (Komar Qibris) (1960), Xal 62",
+      "legal_summary": "Qibris — Hikûmet / Wezaret wekî Hikûmet / Wezaret li Nîkosya kar dike. Bingeha qanûnî: Destûr (Komar Qibris) (1960), Xal 62.",
+      "elections_conducted": "Hilbijartinên Parlamena Kîprosê (Unicameral, List Proportional Representation) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "Destûr (Komar Qibris) (1960), Xal 62 · Nîkosya",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Qibris tên çareserkirin.",
+      "chamber_sub": "56 · West Asia",
+      "timeline": [
+        {
+          "year": "1960",
+          "title": "01 · Bingeha Destûrî",
+          "detail": "Qibris — Hikûmet / Wezaret (Nîkosya)"
+        },
+        {
+          "year": "Charter",
+          "title": "Çavkaniya Qanûnî",
+          "detail": "Destûr (Komar Qibris) (1960), Xal 62"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "18",
+          "body": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Hilbijartin",
+          "title": "List Proportional Representation",
+          "body": "Hilbijartinên Parlamena Kîprosê (Unicameral, List Proportional Representation) birêve dibe."
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Qibris — Hikûmet / Wezaret",
+          "body": "Nîkosya (2021-06-01)"
+        }
+      ]
+    },
+    "GE": {
+      "name": "Gurcistan",
+      "capital": "Tibîlîsî",
+      "emb_name": "Gurcistan — Komîsyona Serbixwe",
+      "emb_native": "საქართველოს ცენტრალური საარჩევნო კომისია",
+      "chamber_name": "Sakartvelos Parlamenti (Parliament)",
+      "legal_citation": "Destûr (Gurcistan)",
+      "legal_summary": "Gurcistan — Komîsyona Serbixwe wekî Komîsyona Serbixwe li Tibîlîsî kar dike. Bingeha qanûnî: Destûr (Gurcistan).",
+      "elections_conducted": "Hilbijartinên Sakartvelos Parlamenti (Parliament) (Unicameral, List Proportional Representation) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "Destûr (Gurcistan) · Tibîlîsî",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Gurcistan tên çareserkirin.",
+      "chamber_sub": "150 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · Bingeha Destûrî",
+          "detail": "Gurcistan — Komîsyona Serbixwe (Tibîlîsî)"
+        },
+        {
+          "year": "Charter",
+          "title": "Çavkaniya Qanûnî",
+          "detail": "Destûr (Gurcistan)"
+        },
+        {
+          "year": "2024",
+          "title": "Hilbijartin",
+          "detail": "2024-10-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "18",
+          "body": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Hilbijartin",
+          "title": "List Proportional Representation",
+          "body": "Hilbijartinên Sakartvelos Parlamenti (Parliament) (Unicameral, List Proportional Representation) birêve dibe."
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Unicameral",
+          "body": "12 (9 Regions, 2 Autonomous Republics & Tbilisi Capital)"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Gurcistan — Komîsyona Serbixwe",
+          "body": "Tibîlîsî (2005-01-01)"
+        }
+      ]
+    },
+    "ID": {
+      "name": "Îndonezya",
+      "capital": "Cakarta",
+      "emb_name": "Îndonezya — Komîsyona Serbixwe",
+      "emb_native": "Komisi Pemilihan Umum Republik Indonesia",
+      "chamber_name": "Dewan Perwakilan Rakyat (House of Representatives)",
+      "legal_citation": "1945 Destûr (Xal 22E)",
+      "legal_summary": "Îndonezya — Komîsyona Serbixwe wekî Komîsyona Serbixwe li Cakarta kar dike. Bingeha qanûnî: 1945 Destûr (Xal 22E).",
+      "elections_conducted": "Hilbijartinên Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên 17 salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "1945 Destûr (Xal 22E) · Cakarta",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Îndonezya tên çareserkirin.",
+      "chamber_sub": "580 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · Bingeha Destûrî",
+          "detail": "Îndonezya — Komîsyona Serbixwe (Cakarta)"
+        },
+        {
+          "year": "Charter",
+          "title": "Çavkaniya Qanûnî",
+          "detail": "1945 Destûr (Xal 22E)"
+        },
+        {
+          "year": "2024",
+          "title": "Hilbijartin",
+          "detail": "2024-02-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "17",
+          "body": "Lîsteya fermî ya welatiyên 17 salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Hilbijartin",
+          "title": "List Proportional Representation",
+          "body": "Hilbijartinên Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation) birêve dibe."
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Unicameral",
+          "body": "38 Provinces (including Special Regions)"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Îndonezya — Komîsyona Serbixwe",
+          "body": "Cakarta (2024-02-01)"
+        }
+      ]
+    },
+    "IL": {
+      "name": "Îsraîl",
+      "capital": "Quds",
+      "emb_name": "Îsraîl — Çavdêriya Têkel",
+      "emb_native": "ועדת הבחירות המרכזית",
+      "chamber_name": "Knesset",
+      "legal_citation": "Qanûna Bingehîn: Knesset (1958)",
+      "legal_summary": "Îsraîl — Çavdêriya Têkel wekî Çavdêriya Têkel li Quds kar dike. Bingeha qanûnî: Qanûna Bingehîn: Knesset (1958).",
+      "elections_conducted": "Hilbijartinên Knesset (Unicameral, List Proportional Representation) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "Qanûna Bingehîn: Knesset (1958) · Quds",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Îsraîl tên çareserkirin.",
+      "chamber_sub": "120 · West Asia",
+      "timeline": [
+        {
+          "year": "1949",
+          "title": "01 · Bingeha Destûrî",
+          "detail": "Îsraîl — Çavdêriya Têkel (Quds)"
+        },
+        {
+          "year": "Charter",
+          "title": "Çavkaniya Qanûnî",
+          "detail": "Qanûna Bingehîn: Knesset (1958)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "18",
+          "body": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Hilbijartin",
+          "title": "List Proportional Representation",
+          "body": "Hilbijartinên Knesset (Unicameral, List Proportional Representation) birêve dibe."
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Îsraîl — Çavdêriya Têkel",
+          "body": "Quds (2005-01-01)"
+        }
+      ]
+    },
+    "IN": {
+      "name": "Hindistan",
+      "capital": "Delhiya Nû",
+      "emb_name": "Hindistan — Komîsyona Serbixwe",
+      "emb_native": "भारत निर्वाचन आयोग",
+      "chamber_name": "Parlamena Hindistanê",
+      "legal_citation": "Destûr (Hindistan), Xal 324",
+      "legal_summary": "Hindistan — Komîsyona Serbixwe wekî Komîsyona Serbixwe li Delhiya Nû kar dike. Bingeha qanûnî: Destûr (Hindistan), Xal 324.",
+      "elections_conducted": "Hilbijartinên Parlamena Hindistanê (Bicameral, First-Past-the-Post (FPTP)) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "Destûr (Hindistan), Xal 324 · Delhiya Nû",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Hindistan tên çareserkirin.",
+      "chamber_sub": "543 · South Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · Bingeha Destûrî",
+          "detail": "Destûr (Hindistan), Xal 324 · 1950"
+        },
+        {
+          "year": "1951",
+          "title": "Çavkaniya Qanûnî",
+          "detail": "Hindistan — Komîsyona Serbixwe · 1951"
+        },
+        {
+          "year": "2013",
+          "title": "EVM + VVPAT",
+          "detail": "EVM + VVPAT · 2013"
+        },
+        {
+          "year": "2023",
+          "title": "Rêveberî û Destnîşankirin",
+          "detail": "Hindistan — Komîsyona Serbixwe · 2023"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "18",
+          "body": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Hilbijartin",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Hilbijartinên Parlamena Hindistanê (Bicameral, First-Past-the-Post (FPTP)) birêve dibe."
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Bicameral",
+          "body": "36 (28 States & 8 Union Territories)"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Hindistan — Komîsyona Serbixwe",
+          "body": "Delhiya Nû (2022-08-01)"
+        }
+      ]
+    },
+    "IQ": {
+      "name": "Iraq",
+      "capital": "Bexda",
+      "emb_name": "Iraq — Komîsyona Serbixwe",
+      "emb_native": "المفوضية العليا المستقلة للانتخابات",
+      "chamber_name": "Council of Representatives of Iraq",
+      "legal_citation": "2005 Destûr (Iraq), Xal 102",
+      "legal_summary": "Iraq — Komîsyona Serbixwe wekî Komîsyona Serbixwe li Bexda kar dike. Bingeha qanûnî: 2005 Destûr (Iraq), Xal 102.",
+      "elections_conducted": "Hilbijartinên Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "2005 Destûr (Iraq), Xal 102 · Bexda",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Iraq tên çareserkirin.",
+      "chamber_sub": "329 · West Asia",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · Bingeha Destûrî",
+          "detail": "Iraq — Komîsyona Serbixwe (Bexda)"
+        },
+        {
+          "year": "Charter",
+          "title": "Çavkaniya Qanûnî",
+          "detail": "2005 Destûr (Iraq), Xal 102"
+        },
+        {
+          "year": "2025",
+          "title": "Hilbijartin",
+          "detail": "2025-11-11"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2022-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "18",
+          "body": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Hilbijartin",
+          "title": "Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)",
+          "body": "Hilbijartinên Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) birêve dibe."
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Unicameral",
+          "body": "19 Governorates (including 4 in Kurdistan Region)"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Iraq — Komîsyona Serbixwe",
+          "body": "Bexda (2022-01-01)"
+        }
+      ]
+    },
+    "IR": {
+      "name": "Îran",
+      "capital": "Tehran",
+      "emb_name": "Îran — Çavdêriya Têkel",
+      "emb_native": "شورای نگهبان و ستاد انتخابات کشور",
+      "chamber_name": "Majles Shoraye Eslami (Islamic Parliament of Iran)",
+      "legal_citation": "Destûr (Komara Îslamî Îran), Xal 99",
+      "legal_summary": "Îran — Çavdêriya Têkel wekî Çavdêriya Têkel li Tehran kar dike. Bingeha qanûnî: Destûr (Komara Îslamî Îran), Xal 99.",
+      "elections_conducted": "Hilbijartinên Majles Shoraye Eslami (Islamic Parliament of Iran) (Unicameral, Two-Round Majority) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "Destûr (Komara Îslamî Îran), Xal 99 · Tehran",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Îran tên çareserkirin.",
+      "chamber_sub": "290 · South Asia",
+      "timeline": [
+        {
+          "year": "1979",
+          "title": "01 · Bingeha Destûrî",
+          "detail": "Îran — Çavdêriya Têkel (Tehran)"
+        },
+        {
+          "year": "Charter",
+          "title": "Çavkaniya Qanûnî",
+          "detail": "Destûr (Komara Îslamî Îran), Xal 99"
+        },
+        {
+          "year": "2024",
+          "title": "Hilbijartin",
+          "detail": "2024-05-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2022-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "18",
+          "body": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Hilbijartin",
+          "title": "Two-Round Majority",
+          "body": "Hilbijartinên Majles Shoraye Eslami (Islamic Parliament of Iran) (Unicameral, Two-Round Majority) birêve dibe."
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Unicameral",
+          "body": "31 Provinces"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Îran — Çavdêriya Têkel",
+          "body": "Tehran (2022-05-01)"
+        }
+      ]
+    },
+    "JO": {
+      "name": "Urdun",
+      "capital": "Eman",
+      "emb_name": "Urdun — Komîsyona Serbixwe",
+      "emb_native": "الهيئة المستقلة للانتخاب",
+      "chamber_name": "Majlis Al-Nuwaab (House of Representatives)",
+      "legal_citation": "Destûr (Urdun) (2011 Guhertin), Xal 67",
+      "legal_summary": "Urdun — Komîsyona Serbixwe wekî Komîsyona Serbixwe li Eman kar dike. Bingeha qanûnî: Destûr (Urdun) (2011 Guhertin), Xal 67.",
+      "elections_conducted": "Hilbijartinên Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "Destûr (Urdun) (2011 Guhertin), Xal 67 · Eman",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Urdun tên çareserkirin.",
+      "chamber_sub": "138 · West Asia",
+      "timeline": [
+        {
+          "year": "2012",
+          "title": "01 · Bingeha Destûrî",
+          "detail": "Urdun — Komîsyona Serbixwe (Eman)"
+        },
+        {
+          "year": "Charter",
+          "title": "Çavkaniya Qanûnî",
+          "detail": "Destûr (Urdun) (2011 Guhertin), Xal 67"
+        },
+        {
+          "year": "2024",
+          "title": "Hilbijartin",
+          "detail": "2024-09-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2024-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "18",
+          "body": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Hilbijartin",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Hilbijartinên Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) birêve dibe."
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Bicameral",
+          "body": "12 Governorates"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Urdun — Komîsyona Serbixwe",
+          "body": "Eman (2024-10-01)"
+        }
+      ]
+    },
+    "JP": {
+      "name": "Japon",
+      "capital": "Tokyo",
+      "emb_name": "Japon — Hikûmet / Wezaret",
+      "emb_native": "中央選挙管理会",
+      "chamber_name": "Shugiin (House of Representatives)",
+      "legal_citation": "Destûr (Japon) (1947), Xalên 43–47",
+      "legal_summary": "Japon — Hikûmet / Wezaret wekî Hikûmet / Wezaret li Tokyo kar dike. Bingeha qanûnî: Destûr (Japon) (1947), Xalên 43–47.",
+      "elections_conducted": "Hilbijartinên Shugiin (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "Destûr (Japon) (1947), Xalên 43–47 · Tokyo",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Japon tên çareserkirin.",
+      "chamber_sub": "465 · East Asia",
+      "timeline": [
+        {
+          "year": "1952",
+          "title": "01 · Bingeha Destûrî",
+          "detail": "Japon — Hikûmet / Wezaret (Tokyo)"
+        },
+        {
+          "year": "Charter",
+          "title": "Çavkaniya Qanûnî",
+          "detail": "Destûr (Japon) (1947), Xalên 43–47"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "18",
+          "body": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Hilbijartin",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Hilbijartinên Shugiin (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) birêve dibe."
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Bicameral",
+          "body": "47 Prefectures"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Japon — Hikûmet / Wezaret",
+          "body": "Tokyo (2022-07-01)"
+        }
+      ]
+    },
+    "KG": {
+      "name": "Qirgizistan",
+      "capital": "Bîşkek",
+      "emb_name": "Qirgizistan — Komîsyona Serbixwe",
+      "emb_native": "Кыргыз Республикасынын Борбордук шайлоо комиссиясы",
+      "chamber_name": "Jogorku Kenesh (Supreme Council)",
+      "legal_citation": "Destûr (Qirgizistan) (2021), Xalên 2 & 107",
+      "legal_summary": "Qirgizistan — Komîsyona Serbixwe wekî Komîsyona Serbixwe li Bîşkek kar dike. Bingeha qanûnî: Destûr (Qirgizistan) (2021), Xalên 2 & 107.",
+      "elections_conducted": "Hilbijartinên Jogorku Kenesh (Supreme Council) (Unicameral, Single Non-Transferable Vote (SNTV)) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "Destûr (Qirgizistan) (2021), Xalên 2 & 107 · Bîşkek",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Qirgizistan tên çareserkirin.",
+      "chamber_sub": "90 · Central Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · Bingeha Destûrî",
+          "detail": "Qirgizistan — Komîsyona Serbixwe (Bîşkek)"
+        },
+        {
+          "year": "Charter",
+          "title": "Çavkaniya Qanûnî",
+          "detail": "Destûr (Qirgizistan) (2021), Xalên 2 & 107"
+        },
+        {
+          "year": "2025",
+          "title": "Hilbijartin",
+          "detail": "2025-11-30"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2021-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "18",
+          "body": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Hilbijartin",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Hilbijartinên Jogorku Kenesh (Supreme Council) (Unicameral, Single Non-Transferable Vote (SNTV)) birêve dibe."
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Unicameral",
+          "body": "9 (7 Regions & 2 Cities: Bishkek, Osh)"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Qirgizistan — Komîsyona Serbixwe",
+          "body": "Bîşkek (2021-11-01)"
+        }
+      ]
+    },
+    "KH": {
+      "name": "Kamboca",
+      "capital": "Phnom Penh",
+      "emb_name": "Kamboca — Komîsyona Serbixwe",
+      "emb_native": "គណៈកម្មាធិការជាតិរៀបចំការបោះឆ្នោត",
+      "chamber_name": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly)",
+      "legal_citation": "Destûr (Kamboca) (Xal 150 Nû)",
+      "legal_summary": "Kamboca — Komîsyona Serbixwe wekî Komîsyona Serbixwe li Phnom Penh kar dike. Bingeha qanûnî: Destûr (Kamboca) (Xal 150 Nû).",
+      "elections_conducted": "Hilbijartinên Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "Destûr (Kamboca) (Xal 150 Nû) · Phnom Penh",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Kamboca tên çareserkirin.",
+      "chamber_sub": "125 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1997",
+          "title": "01 · Bingeha Destûrî",
+          "detail": "Kamboca — Komîsyona Serbixwe (Phnom Penh)"
+        },
+        {
+          "year": "Charter",
+          "title": "Çavkaniya Qanûnî",
+          "detail": "Destûr (Kamboca) (Xal 150 Nû)"
+        },
+        {
+          "year": "2023",
+          "title": "Hilbijartin",
+          "detail": "2023-07-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2019-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "18",
+          "body": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Hilbijartin",
+          "title": "List Proportional Representation",
+          "body": "Hilbijartinên Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation) birêve dibe."
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Bicameral",
+          "body": "25 (24 Provinces & Phnom Penh Municipality)"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Kamboca — Komîsyona Serbixwe",
+          "body": "Phnom Penh (2019-12-01)"
+        }
+      ]
+    },
+    "KP": {
+      "name": "Korêya Bakur",
+      "capital": "Pyongyang",
+      "emb_name": "Korêya Bakur — Hikûmet / Wezaret",
+      "emb_native": "조선민주주의인민공화국 중앙선거지도위원회",
+      "chamber_name": "Choe Go In Min Hoe Ui (Supreme People's Assembly)",
+      "legal_citation": "Destûra Sosyalîst (Korêya Bakur)",
+      "legal_summary": "Korêya Bakur — Hikûmet / Wezaret wekî Hikûmet / Wezaret li Pyongyang kar dike. Bingeha qanûnî: Destûra Sosyalîst (Korêya Bakur).",
+      "elections_conducted": "Hilbijartinên Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided)) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên 17 salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "Destûra Sosyalîst (Korêya Bakur) · Pyongyang",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Korêya Bakur tên çareserkirin.",
+      "chamber_sub": "687 · East Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Çavkaniya Qanûnî",
+          "detail": "Destûra Sosyalîst (Korêya Bakur)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "17",
+          "body": "Lîsteya fermî ya welatiyên 17 salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Hilbijartin",
+          "title": "Single-Candidate Constituency (State-Guided)",
+          "body": "Hilbijartinên Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided)) birêve dibe."
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Unicameral",
+          "body": "9 Provinces & 4 Special Cities"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Korêya Bakur — Hikûmet / Wezaret",
+          "body": "Pyongyang (2005-01-01)"
+        }
+      ]
+    },
+    "KR": {
+      "name": "Komara Korêyê",
+      "capital": "Sêûl",
+      "emb_name": "Komara Korêyê — Komîsyona Serbixwe",
+      "emb_native": "중앙선거관리위원회",
+      "chamber_name": "Kuk Hoe (National Assembly)",
+      "legal_citation": "Destûr Komar Korea, Xalên 114–116",
+      "legal_summary": "Komara Korêyê — Komîsyona Serbixwe wekî Komîsyona Serbixwe li Sêûl kar dike. Bingeha qanûnî: Destûr Komar Korea, Xalên 114–116.",
+      "elections_conducted": "Hilbijartinên Kuk Hoe (National Assembly) (Unicameral, Semi-Mixed-Member Proportional) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "Destûr Komar Korea, Xalên 114–116 · Sêûl",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Komara Korêyê tên çareserkirin.",
+      "chamber_sub": "300 · East Asia",
+      "timeline": [
+        {
+          "year": "1963",
+          "title": "01 · Bingeha Destûrî",
+          "detail": "Komara Korêyê — Komîsyona Serbixwe (Sêûl)"
+        },
+        {
+          "year": "Charter",
+          "title": "Çavkaniya Qanûnî",
+          "detail": "Destûr Komar Korea, Xalên 114–116"
+        },
+        {
+          "year": "2024",
+          "title": "Hilbijartin",
+          "detail": "2024-04-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "18",
+          "body": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Hilbijartin",
+          "title": "Semi-Mixed-Member Proportional",
+          "body": "Hilbijartinên Kuk Hoe (National Assembly) (Unicameral, Semi-Mixed-Member Proportional) birêve dibe."
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Unicameral",
+          "body": "17 (9 Provinces, 6 Metropolitan Cities, 1 Special City & 1 Self-Governing City)"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Komara Korêyê — Komîsyona Serbixwe",
+          "body": "Sêûl (2005-01-01)"
+        }
+      ]
+    },
+    "KW": {
+      "name": "Kuweyt",
+      "capital": "Kuweyt",
+      "emb_name": "Kuweyt — Hikûmet / Wezaret",
+      "emb_native": "إدارة شؤون الانتخابات",
+      "chamber_name": "Majles Al-Ommah (National Assembly)",
+      "legal_citation": "1962 Destûr (Kuweyt) (rawestandî (2024))",
+      "legal_summary": "Kuweyt — Hikûmet / Wezaret wekî Hikûmet / Wezaret li Kuweyt kar dike. Bingeha qanûnî: 1962 Destûr (Kuweyt) (rawestandî (2024)).",
+      "elections_conducted": "Hilbijartinên Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV)) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên 21 salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "1962 Destûr (Kuweyt) (rawestandî (2024)) · Kuweyt",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Kuweyt tên çareserkirin.",
+      "chamber_sub": "65 · West Asia",
+      "timeline": [
+        {
+          "year": "1962",
+          "title": "01 · Bingeha Destûrî",
+          "detail": "Kuweyt — Hikûmet / Wezaret (Kuweyt)"
+        },
+        {
+          "year": "Charter",
+          "title": "Çavkaniya Qanûnî",
+          "detail": "1962 Destûr (Kuweyt) (rawestandî (2024))"
+        },
+        {
+          "year": "2024",
+          "title": "Hilbijartin",
+          "detail": "2024-04-04"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "21",
+          "body": "Lîsteya fermî ya welatiyên 21 salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Hilbijartin",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Hilbijartinên Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV)) birêve dibe."
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Unicameral",
+          "body": "6 Governorates"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Kuweyt — Hikûmet / Wezaret",
+          "body": "Kuweyt (2024-02-01)"
+        }
+      ]
+    },
+    "KZ": {
+      "name": "Qazaxistan",
+      "capital": "Astana",
+      "emb_name": "Qazaxistan — Komîsyona Serbixwe",
+      "emb_native": "Қазақстан Республикасы Орталық сайлау комиссиясы",
+      "chamber_name": "Kurultai",
+      "legal_citation": "2026 nûkirî Destûr (Qazaxistan)",
+      "legal_summary": "Qazaxistan — Komîsyona Serbixwe wekî Komîsyona Serbixwe li Astana kar dike. Bingeha qanûnî: 2026 nûkirî Destûr (Qazaxistan).",
+      "elections_conducted": "Hilbijartinên Kurultai (Unicameral, List Proportional Representation) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "2026 nûkirî Destûr (Qazaxistan) · Astana",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Qazaxistan tên çareserkirin.",
+      "chamber_sub": "145 · Central Asia",
+      "timeline": [
+        {
+          "year": "1993",
+          "title": "Hilbijartin",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "1995",
+          "title": "01 · Bingeha Destûrî",
+          "detail": "Qazaxistan — Komîsyona Serbixwe (Astana)"
+        },
+        {
+          "year": "2023",
+          "title": "Hilbijartin",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2026-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "18",
+          "body": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Hilbijartin",
+          "title": "List Proportional Representation",
+          "body": "Hilbijartinên Kurultai (Unicameral, List Proportional Representation) birêve dibe."
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Unicameral",
+          "body": "20 (17 Regions & 3 Cities: Astana, Almaty, Shymkent)"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Qazaxistan — Komîsyona Serbixwe",
+          "body": "Astana (2026-07-01)"
+        }
+      ]
+    },
+    "LA": {
+      "name": "Laos",
+      "capital": "Vientiane",
+      "emb_name": "Laos — Hikûmet / Wezaret",
+      "emb_native": "ຄະນະກຳມະການເລືອກຕັ້ງລະດັບຊາດ",
+      "chamber_name": "Sapha Heng Xat (National Assembly)",
+      "legal_citation": "Destûr (Laos)",
+      "legal_summary": "Laos — Hikûmet / Wezaret wekî Hikûmet / Wezaret li Vientiane kar dike. Bingeha qanûnî: Destûr (Laos).",
+      "elections_conducted": "Hilbijartinên Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "Destûr (Laos) · Vientiane",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Laos tên çareserkirin.",
+      "chamber_sub": "175 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Çavkaniya Qanûnî",
+          "detail": "Destûr (Laos)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "18",
+          "body": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Hilbijartin",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Hilbijartinên Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) birêve dibe."
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Unicameral",
+          "body": "18 (17 Provinces & Vientiane Prefecture)"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Laos — Hikûmet / Wezaret",
+          "body": "Vientiane (2026-02-22)"
+        }
+      ]
+    },
+    "LB": {
+      "name": "Libnan",
+      "capital": "Bêrût",
+      "emb_name": "Libnan — Çavdêriya Têkel",
+      "emb_native": "هيئة الإشراف على الانتخابات",
+      "chamber_name": "Majlis Al-Nuwwab (National Assembly)",
+      "legal_citation": "Destûr (Libnan)",
+      "legal_summary": "Libnan — Çavdêriya Têkel wekî Çavdêriya Têkel li Bêrût kar dike. Bingeha qanûnî: Destûr (Libnan).",
+      "elections_conducted": "Hilbijartinên Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên 21 salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "Destûr (Libnan) · Bêrût",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Libnan tên çareserkirin.",
+      "chamber_sub": "128 · West Asia",
+      "timeline": [
+        {
+          "year": "2017",
+          "title": "01 · Bingeha Destûrî",
+          "detail": "Libnan — Çavdêriya Têkel (Bêrût)"
+        },
+        {
+          "year": "Charter",
+          "title": "Çavkaniya Qanûnî",
+          "detail": "Destûr (Libnan)"
+        },
+        {
+          "year": "2022",
+          "title": "Hilbijartin",
+          "detail": "2022-05-15"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "21",
+          "body": "Lîsteya fermî ya welatiyên 21 salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Hilbijartin",
+          "title": "List Proportional Representation",
+          "body": "Hilbijartinên Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation) birêve dibe."
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Unicameral",
+          "body": "9 Governorates"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Libnan — Çavdêriya Têkel",
+          "body": "Bêrût (2020-01-01)"
+        }
+      ]
+    },
+    "LK": {
+      "name": "Srî Lanka",
+      "capital": "Sri Jayawardenepura Kotte",
+      "emb_name": "Srî Lanka — Komîsyona Serbixwe",
+      "emb_native": "මැතිවරණ කොමිෂන් සභාව",
+      "chamber_name": "Parliament",
+      "legal_citation": "Destûr (Srî Lanka), Beş XIV A (19th & 21st Guhertin)",
+      "legal_summary": "Srî Lanka — Komîsyona Serbixwe wekî Komîsyona Serbixwe li Sri Jayawardenepura Kotte kar dike. Bingeha qanûnî: Destûr (Srî Lanka), Beş XIV A (19th & 21st Guhertin).",
+      "elections_conducted": "Hilbijartinên Parliament (Unicameral, List Proportional Representation) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "Destûr (Srî Lanka), Beş XIV A (19th & 21st Guhertin) · Sri Jayawardenepura Kotte",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Srî Lanka tên çareserkirin.",
+      "chamber_sub": "225 · South Asia",
+      "timeline": [
+        {
+          "year": "2015",
+          "title": "01 · Bingeha Destûrî",
+          "detail": "Srî Lanka — Komîsyona Serbixwe (Sri Jayawardenepura Kotte)"
+        },
+        {
+          "year": "Charter",
+          "title": "Çavkaniya Qanûnî",
+          "detail": "Destûr (Srî Lanka), Beş XIV A (19th & 21st Guhertin)"
+        },
+        {
+          "year": "2024",
+          "title": "Hilbijartin",
+          "detail": "2024-11-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "18",
+          "body": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Hilbijartin",
+          "title": "List Proportional Representation",
+          "body": "Hilbijartinên Parliament (Unicameral, List Proportional Representation) birêve dibe."
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Unicameral",
+          "body": "9 Provinces (25 Districts)"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Srî Lanka — Komîsyona Serbixwe",
+          "body": "Sri Jayawardenepura Kotte (2005-01-01)"
+        }
+      ]
+    },
+    "MM": {
+      "name": "Myanmar",
+      "capital": "Naypyidaw",
+      "emb_name": "Myanmar — Hikûmet / Wezaret",
+      "emb_native": "ပြည်ထောင်စု ရွေးကောက်ပွဲ ကော်မရှင်",
+      "chamber_name": "Pyithu Hluttaw (House of Representatives)",
+      "legal_citation": "2008 Destûr (Xalên 398–403)",
+      "legal_summary": "Myanmar — Hikûmet / Wezaret wekî Hikûmet / Wezaret li Naypyidaw kar dike. Bingeha qanûnî: 2008 Destûr (Xalên 398–403).",
+      "elections_conducted": "Hilbijartinên Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "2008 Destûr (Xalên 398–403) · Naypyidaw",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Myanmar tên çareserkirin.",
+      "chamber_sub": "440 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2010",
+          "title": "01 · Bingeha Destûrî",
+          "detail": "Myanmar — Hikûmet / Wezaret (Naypyidaw)"
+        },
+        {
+          "year": "Charter",
+          "title": "Çavkaniya Qanûnî",
+          "detail": "2008 Destûr (Xalên 398–403)"
+        },
+        {
+          "year": "2020",
+          "title": "Hilbijartin",
+          "detail": "2020-11-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2022-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "18",
+          "body": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Hilbijartin",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Hilbijartinên Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) birêve dibe."
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Bicameral",
+          "body": "15 (7 Regions, 7 States & Naypyidaw Union Territory)"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Myanmar — Hikûmet / Wezaret",
+          "body": "Naypyidaw (2022-03-01)"
+        }
+      ]
+    },
+    "MN": {
+      "name": "Mongolya",
+      "capital": "Ûlan Bator",
+      "emb_name": "Mongolya — Komîsyona Serbixwe",
+      "emb_native": "Монгол Улсын Сонгуулийн Ерөнхий Хороо",
+      "chamber_name": "Ulsiin Ih Hural (State Great Hural)",
+      "legal_citation": "Destûr (Mongolya) (1992)",
+      "legal_summary": "Mongolya — Komîsyona Serbixwe wekî Komîsyona Serbixwe li Ûlan Bator kar dike. Bingeha qanûnî: Destûr (Mongolya) (1992).",
+      "elections_conducted": "Hilbijartinên Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "Destûr (Mongolya) (1992) · Ûlan Bator",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Mongolya tên çareserkirin.",
+      "chamber_sub": "126 · East Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Bingeha Destûrî",
+          "detail": "Mongolya — Komîsyona Serbixwe (Ûlan Bator)"
+        },
+        {
+          "year": "Charter",
+          "title": "Çavkaniya Qanûnî",
+          "detail": "Destûr (Mongolya) (1992)"
+        },
+        {
+          "year": "2024",
+          "title": "Hilbijartin",
+          "detail": "2024-06-28"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2024-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "18",
+          "body": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Hilbijartin",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Hilbijartinên Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot) birêve dibe."
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Unicameral",
+          "body": "22 (21 Aimags & Ulaanbaatar Capital City)"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Mongolya — Komîsyona Serbixwe",
+          "body": "Ûlan Bator (2024-06-01)"
+        }
+      ]
+    },
+    "MV": {
+      "name": "Maldîv",
+      "capital": "Malé",
+      "emb_name": "Maldîv — Komîsyona Serbixwe",
+      "emb_native": "އިލެކްޝަންސް ކޮމިޝަން",
+      "chamber_name": "Majlis (People's Majlis)",
+      "legal_citation": "Destûr (Komar Maldîv) (2008), Xalên 167–178",
+      "legal_summary": "Maldîv — Komîsyona Serbixwe wekî Komîsyona Serbixwe li Malé kar dike. Bingeha qanûnî: Destûr (Komar Maldîv) (2008), Xalên 167–178.",
+      "elections_conducted": "Hilbijartinên Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "Destûr (Komar Maldîv) (2008), Xalên 167–178 · Malé",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Maldîv tên çareserkirin.",
+      "chamber_sub": "93 · South Asia",
+      "timeline": [
+        {
+          "year": "2008",
+          "title": "01 · Bingeha Destûrî",
+          "detail": "Maldîv — Komîsyona Serbixwe (Malé)"
+        },
+        {
+          "year": "Charter",
+          "title": "Çavkaniya Qanûnî",
+          "detail": "Destûr (Komar Maldîv) (2008), Xalên 167–178"
+        },
+        {
+          "year": "2024",
+          "title": "Hilbijartin",
+          "detail": "2024-04-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "18",
+          "body": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Hilbijartin",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Hilbijartinên Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)) birêve dibe."
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Unicameral",
+          "body": "20 Atolls & 5 Cities"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Maldîv — Komîsyona Serbixwe",
+          "body": "Malé (2024-04-01)"
+        }
+      ]
+    },
+    "MY": {
+      "name": "Malezya",
+      "capital": "Kuala Lumpur",
+      "emb_name": "Malezya — Komîsyona Serbixwe",
+      "emb_native": "Suruhanjaya Pilihan Raya Malaysia",
+      "chamber_name": "Dewan Rakyat (House of Representatives)",
+      "legal_citation": "Destûra Federal (Malezya), Xalên 113–120",
+      "legal_summary": "Malezya — Komîsyona Serbixwe wekî Komîsyona Serbixwe li Kuala Lumpur kar dike. Bingeha qanûnî: Destûra Federal (Malezya), Xalên 113–120.",
+      "elections_conducted": "Hilbijartinên Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "Destûra Federal (Malezya), Xalên 113–120 · Kuala Lumpur",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Malezya tên çareserkirin.",
+      "chamber_sub": "223 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1957",
+          "title": "01 · Bingeha Destûrî",
+          "detail": "Malezya — Komîsyona Serbixwe (Kuala Lumpur)"
+        },
+        {
+          "year": "Charter",
+          "title": "Çavkaniya Qanûnî",
+          "detail": "Destûra Federal (Malezya), Xalên 113–120"
+        },
+        {
+          "year": "2022",
+          "title": "Hilbijartin",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2022-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "18",
+          "body": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Hilbijartin",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Hilbijartinên Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) birêve dibe."
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Bicameral",
+          "body": "16 (13 States & 3 Federal Territories)"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Malezya — Komîsyona Serbixwe",
+          "body": "Kuala Lumpur (2022-12-01)"
+        }
+      ]
+    },
+    "NP": {
+      "name": "Nepal",
+      "capital": "Kathmandu",
+      "emb_name": "Nepal — Komîsyona Serbixwe",
+      "emb_native": "निर्वाचन आयोग, नेपाल",
+      "chamber_name": "Pratinidhi Sabha (House of Representatives)",
+      "legal_citation": "Destûr (Nepal) (2015), Par 24 (Xalên 245–247)",
+      "legal_summary": "Nepal — Komîsyona Serbixwe wekî Komîsyona Serbixwe li Kathmandu kar dike. Bingeha qanûnî: Destûr (Nepal) (2015), Par 24 (Xalên 245–247).",
+      "elections_conducted": "Hilbijartinên Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "Destûr (Nepal) (2015), Par 24 (Xalên 245–247) · Kathmandu",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Nepal tên çareserkirin.",
+      "chamber_sub": "275 · South Asia",
+      "timeline": [
+        {
+          "year": "1951",
+          "title": "01 · Bingeha Destûrî",
+          "detail": "Nepal — Komîsyona Serbixwe (Kathmandu)"
+        },
+        {
+          "year": "Charter",
+          "title": "Çavkaniya Qanûnî",
+          "detail": "Destûr (Nepal) (2015), Par 24 (Xalên 245–247)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "18",
+          "body": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Hilbijartin",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Hilbijartinên Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) birêve dibe."
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Bicameral",
+          "body": "7 Provinces (77 Districts)"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Nepal — Komîsyona Serbixwe",
+          "body": "Kathmandu (2026-01-25)"
+        }
+      ]
+    },
+    "OM": {
+      "name": "Oman",
+      "capital": "Mesqet",
+      "emb_name": "Oman — Hikûmet / Wezaret",
+      "emb_native": "اللجنة الرئيسية للانتخابات",
+      "chamber_name": "Majles A'Shura (Shura Council)",
+      "legal_citation": "Statuya Bingehîn (Dewlet) (2021 Fermana Qraliyetê)",
+      "legal_summary": "Oman — Hikûmet / Wezaret wekî Hikûmet / Wezaret li Mesqet kar dike. Bingeha qanûnî: Statuya Bingehîn (Dewlet) (2021 Fermana Qraliyetê).",
+      "elections_conducted": "Hilbijartinên Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên 21 salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "Statuya Bingehîn (Dewlet) (2021 Fermana Qraliyetê) · Mesqet",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Oman tên çareserkirin.",
+      "chamber_sub": "90 · West Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · Bingeha Destûrî",
+          "detail": "Oman — Hikûmet / Wezaret (Mesqet)"
+        },
+        {
+          "year": "Charter",
+          "title": "Çavkaniya Qanûnî",
+          "detail": "Statuya Bingehîn (Dewlet) (2021 Fermana Qraliyetê)"
+        },
+        {
+          "year": "2023",
+          "title": "Hilbijartin",
+          "detail": "2023-10-29"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2023-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "21",
+          "body": "Lîsteya fermî ya welatiyên 21 salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Hilbijartin",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Hilbijartinên Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)) birêve dibe."
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Bicameral",
+          "body": "11 Governorates"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Oman — Hikûmet / Wezaret",
+          "body": "Mesqet (2023-11-01)"
+        }
+      ]
+    },
+    "PH": {
+      "name": "Filîpîn",
+      "capital": "Manîla",
+      "emb_name": "Filîpîn — Komîsyona Serbixwe",
+      "emb_native": "Komisyon sa Halalan",
+      "chamber_name": "Kapulungan Ng Mga Kinatawan (House of Representatives)",
+      "legal_citation": "1987 Destûr Filîpîn, Xal IX-C",
+      "legal_summary": "Filîpîn — Komîsyona Serbixwe wekî Komîsyona Serbixwe li Manîla kar dike. Bingeha qanûnî: 1987 Destûr Filîpîn, Xal IX-C.",
+      "elections_conducted": "Hilbijartinên Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "1987 Destûr Filîpîn, Xal IX-C · Manîla",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Filîpîn tên çareserkirin.",
+      "chamber_sub": "317 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1940",
+          "title": "01 · Bingeha Destûrî",
+          "detail": "Filîpîn — Komîsyona Serbixwe (Manîla)"
+        },
+        {
+          "year": "Charter",
+          "title": "Çavkaniya Qanûnî",
+          "detail": "1987 Destûr Filîpîn, Xal IX-C"
+        },
+        {
+          "year": "2025",
+          "title": "Hilbijartin",
+          "detail": "2025-05-12"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2025-05-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "18",
+          "body": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Hilbijartin",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Hilbijartinên Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) birêve dibe."
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Bicameral",
+          "body": "18 Regions (82 Provinces)"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Filîpîn — Komîsyona Serbixwe",
+          "body": "Manîla (2025-05-12)"
+        }
+      ]
+    },
+    "PK": {
+      "name": "Pakistan",
+      "capital": "Îslamabad",
+      "emb_name": "Pakistan — Komîsyona Serbixwe",
+      "emb_native": "الیکشن کمیشن آف پاکستان",
+      "chamber_name": "National Assembly",
+      "legal_citation": "Destûr (Pakistan), Par VIII (Xalên 213–226)",
+      "legal_summary": "Pakistan — Komîsyona Serbixwe wekî Komîsyona Serbixwe li Îslamabad kar dike. Bingeha qanûnî: Destûr (Pakistan), Par VIII (Xalên 213–226).",
+      "elections_conducted": "Hilbijartinên National Assembly (Bicameral, First-Past-the-Post (FPTP)) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "Destûr (Pakistan), Par VIII (Xalên 213–226) · Îslamabad",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Pakistan tên çareserkirin.",
+      "chamber_sub": "266 · South Asia",
+      "timeline": [
+        {
+          "year": "1956",
+          "title": "01 · Bingeha Destûrî",
+          "detail": "Pakistan — Komîsyona Serbixwe (Îslamabad)"
+        },
+        {
+          "year": "Charter",
+          "title": "Çavkaniya Qanûnî",
+          "detail": "Destûr (Pakistan), Par VIII (Xalên 213–226)"
+        },
+        {
+          "year": "2024",
+          "title": "Hilbijartin",
+          "detail": "2024-02-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "18",
+          "body": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Hilbijartin",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Hilbijartinên National Assembly (Bicameral, First-Past-the-Post (FPTP)) birêve dibe."
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Bicameral",
+          "body": "4 Provinces & 1 Federal Territory (ICT)"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Pakistan — Komîsyona Serbixwe",
+          "body": "Îslamabad (2024-04-01)"
+        }
+      ]
+    },
+    "PS": {
+      "name": "Dewleta Filistînê",
+      "capital": "Ramella",
+      "emb_name": "Dewleta Filistînê — Komîsyona Serbixwe",
+      "emb_native": "لجنة الانتخابات المركزية الفلسطينية",
+      "chamber_name": "Dewleta Filistînê",
+      "legal_citation": "Qanûna Bingehîn a Filistînê",
+      "legal_summary": "Dewleta Filistînê — Komîsyona Serbixwe wekî Komîsyona Serbixwe li Ramella kar dike. Bingeha qanûnî: Qanûna Bingehîn a Filistînê.",
+      "elections_conducted": "Hilbijartinên Dewleta Filistînê (not_applicable, Not applicable) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên — salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "Qanûna Bingehîn a Filistînê · Ramella",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Dewleta Filistînê tên çareserkirin.",
+      "chamber_sub": "0 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · Bingeha Destûrî",
+          "detail": "Dewleta Filistînê — Komîsyona Serbixwe (Ramella)"
+        },
+        {
+          "year": "Charter",
+          "title": "Çavkaniya Qanûnî",
+          "detail": "Qanûna Bingehîn a Filistînê"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2026-12-27)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "—",
+          "body": "Lîsteya fermî ya welatiyên — salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Hilbijartin",
+          "title": "Not applicable",
+          "body": "Hilbijartinên Dewleta Filistînê (not_applicable, Not applicable) birêve dibe."
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "not_applicable",
+          "body": "16 Governorates (11 West Bank, 5 Gaza Strip)"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Dewleta Filistînê — Komîsyona Serbixwe",
+          "body": "Ramella (2026-12-27)"
+        }
+      ]
+    },
+    "QA": {
+      "name": "Qeter",
+      "capital": "Doha",
+      "emb_name": "Qeter — Şêwirmendî / Şaredarî",
+      "emb_native": "اللجنة الإشرافية على انتخابات مجلس الشورى",
+      "chamber_name": "Majlis Al-Shura (Shura Council)",
+      "legal_citation": "Destûr (Qeter) (guhertî · 2024 referandûm)",
+      "legal_summary": "Qeter — Şêwirmendî / Şaredarî wekî Şêwirmendî / Şaredarî li Doha kar dike. Bingeha qanûnî: Destûr (Qeter) (guhertî · 2024 referandûm).",
+      "elections_conducted": "Hilbijartinên Majlis Al-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "Destûr (Qeter) (guhertî · 2024 referandûm) · Doha",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Qeter tên çareserkirin.",
+      "chamber_sub": "Şêwirmendî / Şaredarî",
+      "timeline": [
+        {
+          "year": "2021",
+          "title": "01 · Bingeha Destûrî",
+          "detail": "Qeter — Şêwirmendî / Şaredarî (Doha)"
+        },
+        {
+          "year": "Charter",
+          "title": "Çavkaniya Qanûnî",
+          "detail": "Destûr (Qeter) (guhertî · 2024 referandûm)"
+        },
+        {
+          "year": "2025",
+          "title": "Hilbijartin",
+          "detail": "2025-10-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2025-11-13)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "Şêwirmendî / Şaredarî",
+          "body": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Rêveberî û Destnîşankirin",
+          "title": "Destûr (Qeter) (guhertî · 2024 referandûm)",
+          "body": "Doha"
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Unicameral",
+          "body": "8 Municipalities"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Qeter — Şêwirmendî / Şaredarî",
+          "body": "Doha (2025-11-13)"
+        }
+      ]
+    },
+    "SA": {
+      "name": "Erebistana Siûdî",
+      "capital": "Riyad",
+      "emb_name": "Erebistana Siûdî — Şêwirmendî / Şaredarî",
+      "emb_native": "اللجنة العامة للانتخابات البلدية",
+      "chamber_name": "Majlis Ash-Shura (Shura Council)",
+      "legal_citation": "Qanûna Bingehîn (Rêveberî) (1992)",
+      "legal_summary": "Erebistana Siûdî — Şêwirmendî / Şaredarî wekî Şêwirmendî / Şaredarî li Riyad kar dike. Bingeha qanûnî: Qanûna Bingehîn (Rêveberî) (1992).",
+      "elections_conducted": "Hilbijartinên Majlis Ash-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên N/A salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "Qanûna Bingehîn (Rêveberî) (1992) · Riyad",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Erebistana Siûdî tên çareserkirin.",
+      "chamber_sub": "Şêwirmendî / Şaredarî",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "Hilbijartin",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2005",
+          "title": "Hilbijartin",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2015",
+          "title": "Hilbijartin",
+          "detail": "2024-09-02"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "Şêwirmendî / Şaredarî",
+          "body": "Lîsteya fermî ya welatiyên N/A salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Rêveberî û Destnîşankirin",
+          "title": "Qanûna Bingehîn (Rêveberî) (1992)",
+          "body": "Riyad"
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Unicameral",
+          "body": "13 Administrative Regions"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Erebistana Siûdî — Şêwirmendî / Şaredarî",
+          "body": "Riyad (2020-10-01)"
+        }
+      ]
+    },
+    "SG": {
+      "name": "Singapûr",
+      "capital": "Singapûr",
+      "emb_name": "Singapûr — Hikûmet / Wezaret",
+      "emb_native": "Jabatan Pilihan Raya Singapura",
+      "chamber_name": "Parliament",
+      "legal_citation": "Destûr (Singapûr), Par VI",
+      "legal_summary": "Singapûr — Hikûmet / Wezaret wekî Hikûmet / Wezaret li Singapûr kar dike. Bingeha qanûnî: Destûr (Singapûr), Par VI.",
+      "elections_conducted": "Hilbijartinên Parliament (Unicameral, Multi-Member GRC & SMC (FPTP)) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên 21 salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "Destûr (Singapûr), Par VI · Singapûr",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Singapûr tên çareserkirin.",
+      "chamber_sub": "108 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · Bingeha Destûrî",
+          "detail": "Singapûr — Hikûmet / Wezaret (Singapûr)"
+        },
+        {
+          "year": "Charter",
+          "title": "Çavkaniya Qanûnî",
+          "detail": "Destûr (Singapûr), Par VI"
+        },
+        {
+          "year": "2025",
+          "title": "Hilbijartin",
+          "detail": "2025-05-03"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2025-05-03)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "21",
+          "body": "Lîsteya fermî ya welatiyên 21 salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Hilbijartin",
+          "title": "Multi-Member GRC & SMC (FPTP)",
+          "body": "Hilbijartinên Parliament (Unicameral, Multi-Member GRC & SMC (FPTP)) birêve dibe."
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Unicameral",
+          "body": "City-State (5 CDC Districts; dynamic SMCs & GRCs)"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Singapûr — Hikûmet / Wezaret",
+          "body": "Singapûr (2025-05-03)"
+        }
+      ]
+    },
+    "SY": {
+      "name": "Sûrî",
+      "capital": "Şam",
+      "emb_name": "Sûrî — Şêwirmendî / Şaredarî",
+      "emb_native": "اللجنة القضائية العليا للانتخابات",
+      "chamber_name": "Majlis ash-Sha'ab (People's Assembly)",
+      "legal_citation": "2025 Danezana Destûrî ya Demkî (2024)",
+      "legal_summary": "Sûrî — Şêwirmendî / Şaredarî wekî Şêwirmendî / Şaredarî li Şam kar dike. Bingeha qanûnî: 2025 Danezana Destûrî ya Demkî (2024).",
+      "elections_conducted": "Hilbijartinên Majlis ash-Sha'ab (People's Assembly) (Unicameral, Transitional (2025 Constitutional Declaration)) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "2025 Danezana Destûrî ya Demkî (2024) · Şam",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Sûrî tên çareserkirin.",
+      "chamber_sub": "Şêwirmendî / Şaredarî",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "Hilbijartin",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2024",
+          "title": "Hilbijartin",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2025",
+          "title": "Hilbijartin",
+          "detail": "2025-10-05"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "Şêwirmendî / Şaredarî",
+          "body": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Rêveberî û Destnîşankirin",
+          "title": "2025 Danezana Destûrî ya Demkî (2024)",
+          "body": "Şam"
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Unicameral",
+          "body": "14 Governorates"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Sûrî — Şêwirmendî / Şaredarî",
+          "body": "Şam (2025-12-18)"
+        }
+      ]
+    },
+    "TH": {
+      "name": "Taylenda",
+      "capital": "Bangkok",
+      "emb_name": "Taylenda — Komîsyona Serbixwe",
+      "emb_native": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "chamber_name": "Saphaphuthan Ratsadon (House of Representatives)",
+      "legal_citation": "2017 Destûr (Taylenda), Beş XII (Bendên 222–227)",
+      "legal_summary": "Taylenda — Komîsyona Serbixwe wekî Komîsyona Serbixwe li Bangkok kar dike. Bingeha qanûnî: 2017 Destûr (Taylenda), Beş XII (Bendên 222–227).",
+      "elections_conducted": "Hilbijartinên Saphaphuthan Ratsadon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "2017 Destûr (Taylenda), Beş XII (Bendên 222–227) · Bangkok",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Taylenda tên çareserkirin.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · Bingeha Destûrî",
+          "detail": "Taylenda — Komîsyona Serbixwe (Bangkok)"
+        },
+        {
+          "year": "Charter",
+          "title": "Çavkaniya Qanûnî",
+          "detail": "2017 Destûr (Taylenda), Beş XII (Bendên 222–227)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "18",
+          "body": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Hilbijartin",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Hilbijartinên Saphaphuthan Ratsadon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) birêve dibe."
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Bicameral",
+          "body": "77 (76 Provinces & Bangkok Special Administrative Area)"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Taylenda — Komîsyona Serbixwe",
+          "body": "Bangkok (2024-07-26)"
+        }
+      ]
+    },
+    "TJ": {
+      "name": "Tacîkistan",
+      "capital": "Duşenbe",
+      "emb_name": "Tacîkistan — Hikûmet / Wezaret",
+      "emb_native": "Комиссияи марказии интихобот ва раъйпурсӣ",
+      "chamber_name": "Majlisi namoyandogon (House of Representatives)",
+      "legal_citation": "Destûr (Tacîkistan)",
+      "legal_summary": "Tacîkistan — Hikûmet / Wezaret wekî Hikûmet / Wezaret li Duşenbe kar dike. Bingeha qanûnî: Destûr (Tacîkistan).",
+      "elections_conducted": "Hilbijartinên Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "Destûr (Tacîkistan) · Duşenbe",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Tacîkistan tên çareserkirin.",
+      "chamber_sub": "63 · Central Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · Bingeha Destûrî",
+          "detail": "Tacîkistan — Hikûmet / Wezaret (Duşenbe)"
+        },
+        {
+          "year": "Charter",
+          "title": "Çavkaniya Qanûnî",
+          "detail": "Destûr (Tacîkistan)"
+        },
+        {
+          "year": "2025",
+          "title": "Hilbijartin",
+          "detail": "2025-03-02"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2021-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "18",
+          "body": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Hilbijartin",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Hilbijartinên Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) birêve dibe."
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Bicameral",
+          "body": "5 (2 Regions, GBAO Autonomous Region, Districts of Republican Subordination & Dushanbe)"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Tacîkistan — Hikûmet / Wezaret",
+          "body": "Duşenbe (2021-12-01)"
+        }
+      ]
+    },
+    "TL": {
+      "name": "Tîmora Rojhilat",
+      "capital": "Dili",
+      "emb_name": "Tîmora Rojhilat — Komîsyona Serbixwe",
+      "emb_native": "Comissão Nacional de Eleições",
+      "chamber_name": "National Parliament",
+      "legal_citation": "Destûr (Tîmora Rojhilat), Benda 65",
+      "legal_summary": "Tîmora Rojhilat — Komîsyona Serbixwe wekî Komîsyona Serbixwe li Dili kar dike. Bingeha qanûnî: Destûr (Tîmora Rojhilat), Benda 65.",
+      "elections_conducted": "Hilbijartinên National Parliament (Unicameral, List Proportional Representation) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên 17 salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "Destûr (Tîmora Rojhilat), Benda 65 · Dili",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Tîmora Rojhilat tên çareserkirin.",
+      "chamber_sub": "65 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Bingeha Destûrî",
+          "detail": "Tîmora Rojhilat — Komîsyona Serbixwe (Dili)"
+        },
+        {
+          "year": "Charter",
+          "title": "Çavkaniya Qanûnî",
+          "detail": "Destûr (Tîmora Rojhilat), Benda 65"
+        },
+        {
+          "year": "2023",
+          "title": "Hilbijartin",
+          "detail": "2023-05-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2007-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "17",
+          "body": "Lîsteya fermî ya welatiyên 17 salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Hilbijartin",
+          "title": "List Proportional Representation",
+          "body": "Hilbijartinên National Parliament (Unicameral, List Proportional Representation) birêve dibe."
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Unicameral",
+          "body": "14 (13 Municipalities & Oecusse Special Region)"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Tîmora Rojhilat — Komîsyona Serbixwe",
+          "body": "Dili (2007-06-01)"
+        }
+      ]
+    },
+    "TM": {
+      "name": "Tirkmenistan",
+      "capital": "Aşgabad",
+      "emb_name": "Tirkmenistan — Hikûmet / Wezaret",
+      "emb_native": "Türkmenistanda saýlawlary we sala salşyklary geçirmek boýunça merkezi topar",
+      "chamber_name": "Mejlis (Assembly)",
+      "legal_citation": "Destûr (Tirkmenistan)",
+      "legal_summary": "Tirkmenistan — Hikûmet / Wezaret wekî Hikûmet / Wezaret li Aşgabad kar dike. Bingeha qanûnî: Destûr (Tirkmenistan).",
+      "elections_conducted": "Hilbijartinên Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP)) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "Destûr (Tirkmenistan) · Aşgabad",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Tirkmenistan tên çareserkirin.",
+      "chamber_sub": "125 · Central Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Bingeha Destûrî",
+          "detail": "Tirkmenistan — Hikûmet / Wezaret (Aşgabad)"
+        },
+        {
+          "year": "Charter",
+          "title": "Çavkaniya Qanûnî",
+          "detail": "Destûr (Tirkmenistan)"
+        },
+        {
+          "year": "2023",
+          "title": "Hilbijartin",
+          "detail": "2023-03-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "18",
+          "body": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Hilbijartin",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Hilbijartinên Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP)) birêve dibe."
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Unicameral",
+          "body": "6 (5 Welayats & Ashgabat Capital City)"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Tirkmenistan — Hikûmet / Wezaret",
+          "body": "Aşgabad (2005-01-01)"
+        }
+      ]
+    },
+    "TR": {
+      "name": "Tirkiye",
+      "capital": "Enqere",
+      "emb_name": "Lijneya Bilind a Hilbijartinê",
+      "emb_native": "Yüksek Seçim Kurulu",
+      "chamber_name": "Meclîsa Mezin a Newengeran a Tirkiyeyê",
+      "legal_citation": "Destûr (Komar Tirkiye) (1982), Xal 79",
+      "legal_summary": "Lijneya Bilind a Hilbijartinê wekî Komîsyona Serbixwe li Enqere kar dike. Bingeha qanûnî: Destûr (Komar Tirkiye) (1982), Xal 79.",
+      "elections_conducted": "Hilbijartinên Meclîsa Mezin a Newengeran a Tirkiyeyê (Unicameral, List Proportional Representation) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "Destûr (Komar Tirkiye) (1982), Xal 79 · Enqere",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Tirkiye tên çareserkirin.",
+      "chamber_sub": "600 · West Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · Bingeha Destûrî",
+          "detail": "Lijneya Bilind a Hilbijartinê (Enqere)"
+        },
+        {
+          "year": "Charter",
+          "title": "Çavkaniya Qanûnî",
+          "detail": "Destûr (Komar Tirkiye) (1982), Xal 79"
+        },
+        {
+          "year": "2023",
+          "title": "Hilbijartin",
+          "detail": "2023-05-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2018-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "18",
+          "body": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Hilbijartin",
+          "title": "List Proportional Representation",
+          "body": "Hilbijartinên Meclîsa Mezin a Newengeran a Tirkiyeyê (Unicameral, List Proportional Representation) birêve dibe."
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Unicameral",
+          "body": "81 Provinces"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Lijneya Bilind a Hilbijartinê",
+          "body": "Enqere (2018-06-01)"
+        }
+      ]
+    },
+    "UZ": {
+      "name": "Ûzbêkistan",
+      "capital": "Taşkend",
+      "emb_name": "Ûzbêkistan — Komîsyona Serbixwe",
+      "emb_native": "Oʻzbekiston Respublikasi Markaziy saylov komissiyasi",
+      "chamber_name": "Qonunchilik palatasi (Legislative Chamber)",
+      "legal_citation": "Destûr (Ûzbêkistan) (2023 nûkirî)",
+      "legal_summary": "Ûzbêkistan — Komîsyona Serbixwe wekî Komîsyona Serbixwe li Taşkend kar dike. Bingeha qanûnî: Destûr (Ûzbêkistan) (2023 nûkirî).",
+      "elections_conducted": "Hilbijartinên Qonunchilik palatasi (Legislative Chamber) (Bicameral, Parallel / Mixed Dual-Ballot) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "Destûr (Ûzbêkistan) (2023 nûkirî) · Taşkend",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Ûzbêkistan tên çareserkirin.",
+      "chamber_sub": "150 · Central Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · Bingeha Destûrî",
+          "detail": "Ûzbêkistan — Komîsyona Serbixwe (Taşkend)"
+        },
+        {
+          "year": "Charter",
+          "title": "Çavkaniya Qanûnî",
+          "detail": "Destûr (Ûzbêkistan) (2023 nûkirî)"
+        },
+        {
+          "year": "2024",
+          "title": "Hilbijartin",
+          "detail": "2024-10-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2024-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "18",
+          "body": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Hilbijartin",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Hilbijartinên Qonunchilik palatasi (Legislative Chamber) (Bicameral, Parallel / Mixed Dual-Ballot) birêve dibe."
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Bicameral",
+          "body": "14 (12 Regions, Karakalpakstan Autonomous Republic & Tashkent City)"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Ûzbêkistan — Komîsyona Serbixwe",
+          "body": "Taşkend (2024-11-01)"
+        }
+      ]
+    },
+    "VN": {
+      "name": "Viyetnam",
+      "capital": "Hanoi",
+      "emb_name": "Viyetnam — Hikûmet / Wezaret",
+      "emb_native": "Hội đồng Bầu cử Quốc gia",
+      "chamber_name": "Quoc-Hoi (National Assembly)",
+      "legal_citation": "2013 Destûr (Viyetnam), Xal 117",
+      "legal_summary": "Viyetnam — Hikûmet / Wezaret wekî Hikûmet / Wezaret li Hanoi kar dike. Bingeha qanûnî: 2013 Destûr (Viyetnam), Xal 117.",
+      "elections_conducted": "Hilbijartinên Quoc-Hoi (National Assembly) (Unicameral, Two-Round Majority) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "2013 Destûr (Viyetnam), Xal 117 · Hanoi",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Viyetnam tên çareserkirin.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1946",
+          "title": "Hilbijartin",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2013",
+          "title": "Hilbijartin",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2025",
+          "title": "Hilbijartin",
+          "detail": "2026-03-15"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "18",
+          "body": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Hilbijartin",
+          "title": "Two-Round Majority",
+          "body": "Hilbijartinên Quoc-Hoi (National Assembly) (Unicameral, Two-Round Majority) birêve dibe."
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Unicameral",
+          "body": "34 (28 Provinces & 6 Centrally Governed Cities)"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Viyetnam — Hikûmet / Wezaret",
+          "body": "Hanoi (2021-03-01)"
+        }
+      ]
+    },
+    "YE": {
+      "name": "Yemen",
+      "capital": "Sanaa",
+      "emb_name": "Yemen — Komîsyona Serbixwe",
+      "emb_native": "اللجنة العليا للانتخابات والاستفتاء",
+      "chamber_name": "Majlis Annowab (House of Representatives)",
+      "legal_citation": "Destûr (Yemen) (1991, guhertî 2001)",
+      "legal_summary": "Yemen — Komîsyona Serbixwe wekî Komîsyona Serbixwe li Sanaa kar dike. Bingeha qanûnî: Destûr (Yemen) (1991, guhertî 2001).",
+      "elections_conducted": "Hilbijartinên Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) birêve dibe.",
+      "voter_registry_model": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê.",
+      "leadership_and_tenure": "Destûr (Yemen) (1991, guhertî 2001) · Sanaa",
+      "dispute_adjudication": "Nakokiyên hilbijartinê li dadgehên Yemen tên çareserkirin.",
+      "chamber_sub": "301 · West Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Bingeha Destûrî",
+          "detail": "Yemen — Komîsyona Serbixwe (Sanaa)"
+        },
+        {
+          "year": "Charter",
+          "title": "Çavkaniya Qanûnî",
+          "detail": "Destûr (Yemen) (1991, guhertî 2001)"
+        },
+        {
+          "year": "2003",
+          "title": "Hilbijartin",
+          "detail": "2003-04-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Qonaxên Dîrokî",
+          "detail": "IPU Parline / Wikidata (2019-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Qeydkirina Dengdêran",
+          "title": "18",
+          "body": "Lîsteya fermî ya welatiyên 18 salî li gorî qanûna hilbijartinê."
+        },
+        {
+          "kicker": "Hilbijartin",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Hilbijartinên Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) birêve dibe."
+        },
+        {
+          "kicker": "Dabeşkirina İdarî",
+          "title": "Bicameral",
+          "body": "22 (21 Governorates & Amanat Al Asimah / Sana'a Municipality)"
+        },
+        {
+          "kicker": "Saziya Fermî",
+          "title": "Yemen — Komîsyona Serbixwe",
+          "body": "Sanaa (2019-03-01)"
+        }
+      ]
+    }
+  }
+}

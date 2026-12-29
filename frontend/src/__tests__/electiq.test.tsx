@@ -5,7 +5,7 @@ import { ThemeProvider } from '../context/ThemeContext'
 import { MotionProvider } from '../context/MotionContext'
 import { App } from '../App'
 import { ALL_COUNTRIES, EMB_MODELS, formatCleanAdminSentence, getCleanAdminPair, wcagContrast } from '../data/electoralData'
-import { ASIA_GEO, MODEL_PALETTE } from '../data/asiaGeoData'
+import { ASIA_GEO, EMB_MODEL_COLORS, MODEL_PALETTE } from '../data/asiaGeoData'
 import { generateDeterministicQuiz } from '../data/quizEngine'
 import { ALL_ART_ISO2, getCountryArt, TOPOLOGY_LIST } from '../data/countryArtManifest'
 import { classifyScriptDirection, interpolatePolygons, resamplePolygonPoints } from '../utils/pathMorph'
@@ -81,12 +81,35 @@ describe('ElectIQ // SOVEREIGN 48 — Architectural Scrollytelling & Zero-Animal
     }
   })
 
-  it('renders unobstructed Living Atlas hero, ALL 48 countries in gallery slider, zero Fauna text, and mobile nav drawer on /', () => {
+  it('renders unobstructed Living Atlas hero, ALL 48 countries, 4-color EMB legend, zero dot-box modes, zero native select in TopNav', () => {
     const { container } = renderAt('/')
     expect(screen.getByRole('heading', { level: 1, name: /The Living Atlas/i })).toBeInTheDocument()
     expect(container.querySelectorAll('.gallery-placard').length).toBe(48)
     expect(container.textContent).not.toMatch(/\bFauna:\b|\bRoyal Bengal Tiger\b|\bGiant Panda\b/i)
+    expect(container.textContent).not.toMatch(/5 SUB-REGIONS|4 EMB CLUSTERS/i)
     expect(container.querySelectorAll('.asia-map-country').length).toBe(48)
+
+    // Exact 4 canonical EMB_MODEL_COLORS hex codes rendered on filter legend
+    const legendColors = Array.from(container.querySelectorAll('.legend-pill[data-model-color]')).map((el) =>
+      el.getAttribute('data-model-color')
+    )
+    expect(new Set(legendColors)).toEqual(new Set(Object.values(EMB_MODEL_COLORS)))
+
+    // Zero native <select> elements in TopNav; custom glass LanguageMenuPopover lists ALL 70 languages
+    const header = container.querySelector('header.top-nav')!
+    expect(header.querySelector('select')).toBeNull()
+    expect(header.textContent).not.toMatch(/\bPresentation\b/i)
+    const langTrigger = screen.getByRole('button', { name: /Select UI language/i })
+    fireEvent.click(langTrigger)
+    const options = container.querySelectorAll('[data-locale-option]')
+    expect(options.length).toBe(70)
+    expect(container.querySelector('[data-locale-option="sat"]')).not.toBeNull()
+    expect(container.querySelector('[data-locale-option="mni"]')).not.toBeNull()
+    expect(container.querySelector('[data-locale-option="ckb"]')).not.toBeNull()
+    expect(container.querySelector('[data-locale-option="tet"]')).not.toBeNull()
+    expect(container.querySelector('[data-locale-option="yue"]')).not.toBeNull()
+    expect(container.querySelector('[data-locale-option="bal"]')).not.toBeNull()
+    fireEvent.click(langTrigger)
 
     // Responsive hamburger drawer works
     const menuBtn = screen.getByRole('button', { name: /Open navigation menu/i })
@@ -95,10 +118,15 @@ describe('ElectIQ // SOVEREIGN 48 — Architectural Scrollytelling & Zero-Animal
     fireEvent.click(screen.getByRole('button', { name: /Close navigation menu/i }))
 
     // Gallery sub-region filter works dynamically
-    fireEvent.click(screen.getByRole('tab', { name: /^South \(9\)$/i }))
+    fireEvent.click(screen.getAllByRole('tab', { name: /^South Asia \(9\)$/i })[0])
     expect(container.querySelectorAll('.gallery-placard').length).toBe(9)
     fireEvent.click(screen.getAllByRole('tab', { name: /^All 48$/i })[0])
     expect(container.querySelectorAll('.gallery-placard').length).toBe(48)
+  })
+
+  it('redirects /presentation cleanly to /', async () => {
+    renderAt('/presentation')
+    expect(await screen.findByRole('heading', { level: 1, name: /The Living Atlas/i })).toBeInTheDocument()
   })
 
   it('renders the 3 Option-A full-bleed scrollytelling acts on /country/IN with zero hallucinated metrics or sci-fi copy', async () => {
@@ -111,20 +139,175 @@ describe('ElectIQ // SOVEREIGN 48 — Architectural Scrollytelling & Zero-Animal
     expect(container.querySelector('.strata-glass-slab')).toBeNull()
     expect(container.querySelector('.conduit-beam-rail')).toBeNull()
 
-    // Option-A Act 02: CulturalMandateBackdrop
+    // Option-A Act 02: CulturalMandateBackdrop (uses distinct media_vault[0] scene!)
     expect(container.querySelector('.cmb-stage')).not.toBeNull()
-    expect(screen.getByText(/ACT 02 · ARCHITECTURAL SOUL & CONSTITUTIONAL REFEREE/i)).toBeInTheDocument()
-    expect(container.textContent).toMatch(/Taj Mahal/i)
+    expect(screen.getByText(/ACT 02 · STATUTORY DOSSIER & CONSTITUTIONAL REFEREE/i)).toBeInTheDocument()
+    const inRec = ALL_COUNTRIES.find((c) => c.iso2 === 'IN')!
+    const curtainImg = container.querySelector('.cinema-portal-img')?.getAttribute('src')
+    const act1Img = container.querySelector('.huxley-hero-photo')?.getAttribute('src')
+    const act2Img = container.querySelector('.cmb-bg-photo')?.getAttribute('src')
+    expect(curtainImg).toBe(inRec.specialty!.photo_url)
+    expect(act1Img).toBe(inRec.images.landmark.url)
+    expect(act2Img).toBe(inRec.media_vault![0].url)
+    expect(new Set([curtainImg, act1Img, act2Img]).size).toBe(3)
+    fireEvent.click(screen.getByRole('tab', { name: /02 · Commission Powers & Roll/i }))
+    expect(await screen.findByText(/Voter Registry Model/i)).toBeInTheDocument()
+    fireEvent.click(screen.getByRole('tab', { name: /03 · Historical Milestones/i }))
+    expect(await screen.findByText(/EVM \+ VVPAT Rollout/i)).toBeInTheDocument()
+    // CountryLanguageBar allows 1-click Hindi switching right inside the dossier header
+    fireEvent.click(container.querySelector('.country-lang-bar.is-dossier [data-clb-locale="hi"]') as HTMLElement)
+    expect(await screen.findByRole('heading', { level: 2, name: /भारत निर्वाचन आयोग/ })).toBeInTheDocument()
+    fireEvent.click(container.querySelector('.country-lang-bar.is-dossier [data-clb-locale="en"]') as HTMLElement)
+    await waitFor(() => expect(document.documentElement.lang).toBe('en'))
 
-    // Option-A Act 03: SovereignGeographyStage (GeoJSON silhouette + 543 / 272 / 362)
+    // Option-A Act 03: SovereignGeographyStage (GeoJSON silhouette LTR isolated + 543 / 272 / 362)
+    const geoWrap = container.querySelector('.sgs-geo-ltr-wrap')
+    expect(geoWrap).not.toBeNull()
+    expect(geoWrap?.getAttribute('dir')).toBe('ltr')
     expect(container.querySelector('.sgs-geo-svg path')).not.toBeNull()
     expect(container.querySelector('.sgs-colossal-num')?.textContent).toBe('543')
     expect(screen.getByText('272')).toBeInTheDocument()
     expect(screen.getByText('362')).toBeInTheDocument()
 
-    // Option-A Act 04: CivicBallotFilmstrip (4 Roman-numeral frames I–IV)
+    // Option-A Act 04: CivicBallotFilmstrip (4 Roman-numeral frames I–IV + MediaVault Lightbox)
     expect(container.querySelectorAll('.cbf-frame').length).toBe(4)
+    const vaultCards = container.querySelectorAll('.mv-card')
+    expect(vaultCards.length).toBe(3)
+    fireEvent.click(vaultCards[0])
+    expect(container.querySelector('.mv-lightbox-backdrop')).not.toBeNull()
+    fireEvent.click(screen.getByRole('button', { name: /Close archive viewer/i }))
   })
+
+  it('switches /country/IN to hi, te, and ar via custom LanguageMenuPopover with 100% translated dossier and LTR-isolated map', async () => {
+    const { container } = renderAt('/country/IN')
+    expect(await screen.findByRole('heading', { level: 1, name: 'India' })).toBeInTheDocument()
+
+    const switchTo = async (code: string) => {
+      fireEvent.click(screen.getByRole('button', { name: /Select UI language/i }))
+      const opt = await screen.findByRole('option', { name: new RegExp(`^${code}$`, 'i') }).catch(() =>
+        container.querySelector(`[data-locale-option="${code}"]`) as HTMLElement
+      )
+      fireEvent.click(opt)
+    }
+
+    // Hindi (hi)
+    await switchTo('hi')
+    expect(await screen.findByRole('heading', { level: 2, name: /भारत निर्वाचन आयोग/ })).toBeInTheDocument()
+    expect(document.documentElement.lang).toBe('hi')
+    expect(document.documentElement.dir).toBe('ltr')
+    expect(document.documentElement.dataset.nonLatin).toBe('true')
+    expect(container.textContent).toMatch(/अनुच्छेद 324|324/)
+    expect(container.textContent).toMatch(/स्रोत संदर्भ/)
+    expect(container.textContent).not.toMatch(/Election Commission of India operates as/i)
+
+    // Telugu (te)
+    await switchTo('te')
+    expect(await screen.findByRole('heading', { level: 2, name: /భారత ఎన్నికల సంఘం/ })).toBeInTheDocument()
+    expect(document.documentElement.lang).toBe('te')
+    expect(container.textContent).toMatch(/అధికరణ 324|324/)
+    expect(container.textContent).toMatch(/మూల ఆధారం/)
+    expect(container.textContent).not.toMatch(/Election Commission of India operates as/i)
+
+    // Arabic (ar — RTL)
+    await switchTo('ar')
+    expect(await screen.findByRole('heading', { level: 2, name: /لجنة الانتخابات الهندية/ })).toBeInTheDocument()
+    expect(document.documentElement.lang).toBe('ar')
+    expect(document.documentElement.dir).toBe('rtl')
+    expect(container.querySelector('.sgs-geo-ltr-wrap')?.getAttribute('dir')).toBe('ltr')
+    expect(container.textContent).toMatch(/المادة 324|324/)
+    expect(container.textContent).toMatch(/مرجع المصدر/)
+    expect(container.textContent).not.toMatch(/Election Commission of India operates as/i)
+
+    // Verify 0 untranslated English sentence leaks in milestones tab
+    fireEvent.click(container.querySelector('.cmb-dossier-tabs [role="tab"]:nth-child(3)') as HTMLElement)
+    expect(await screen.findByText(/التأسيس الدستوري/)).toBeInTheDocument()
+    expect(container.textContent).toMatch(/1950/)
+
+    // Reset to English for clean isolation
+    await switchTo('en')
+    await waitFor(() => expect(document.documentElement.dir).toBe('ltr'))
+    window.localStorage.setItem('electiq_ui_locale', 'en')
+  }, 15000)
+
+  it('localizes /country/BT (mn), /country/JP (ja), and Pashto (ps RTL) with zero English legal/footer leaks', async () => {
+    const switchTo = async (container: HTMLElement, code: string) => {
+      fireEvent.click(screen.getByRole('button', { name: /Select UI language/i }))
+      const opt = await waitFor(() => {
+        const el = container.querySelector(`[data-locale-option="${code}"]`) as HTMLElement | null
+        if (!el) throw new Error(`missing option ${code}`)
+        return el
+      })
+      fireEvent.click(opt)
+    }
+
+    // Bhutan in Mongolian (mn)
+    const bt = renderAt('/country/BT')
+    try {
+      await switchTo(bt.container, 'mn')
+      expect((await screen.findAllByText(/Үндсэн хууль/)).length).toBeGreaterThan(0)
+      expect(bt.container.textContent).toMatch(/БАЙГУУЛСАН/)
+      expect(bt.container.textContent).toMatch(/Атласаа үргэлжлүүлэх/)
+      expect(bt.container.textContent).toMatch(/Амьд Атлас/)
+      expect(bt.container.textContent).not.toMatch(/Constitution of |, Article |EST\.|Continue the Atlas|All 48 Sovereign States/)
+      bt.unmount()
+
+      // Japan in Japanese (ja)
+      const jp = renderAt('/country/JP')
+      await switchTo(jp.container, 'ja')
+      expect(await screen.findByText(/アトラスを続ける/)).toBeInTheDocument()
+      expect(jp.container.textContent).toMatch(/リビング・アトラス/)
+      expect(jp.container.textContent).not.toMatch(/Constitution of |, Article |EST\.|Continue the Atlas/)
+      jp.unmount()
+
+      // Afghanistan in Pashto (ps — RTL)
+      const af = renderAt('/country/AF')
+      await switchTo(af.container, 'ps')
+      await waitFor(() => {
+        expect(document.documentElement.lang).toBe('ps')
+        expect(document.documentElement.dir).toBe('rtl')
+      })
+      expect((await screen.findAllByText(/اساسي قانون/)).length).toBeGreaterThan(0)
+      af.unmount()
+
+      // South Korea: 1-click English <-> 한국어 in CountryLanguageBar
+      const kr = renderAt('/country/KR')
+      fireEvent.click(kr.container.querySelector('.country-lang-bar.is-hero [data-clb-locale="ko"]') as HTMLElement)
+      await waitFor(() => expect(document.documentElement.lang).toBe('ko'))
+      expect((await screen.findAllByText(/대한민국|한국어/)).length).toBeGreaterThan(0)
+      fireEvent.click(kr.container.querySelector('.country-lang-bar.is-hero [data-clb-locale="en"]') as HTMLElement)
+      await waitFor(() => expect(document.documentElement.lang).toBe('en'))
+      kr.unmount()
+
+      // India: +19 Regional drawer exposes Santali (sat), Manipuri (mni), etc. + pinned TopNav header
+      const inView = renderAt('/country/IN')
+      fireEvent.click(inView.container.querySelector('.country-lang-bar.is-hero .clb-more-btn') as HTMLElement)
+      expect(inView.container.querySelectorAll('[data-clb-option]').length).toBe(19)
+      expect(inView.container.querySelector('[data-clb-option="sat"]')).not.toBeNull()
+      fireEvent.click(screen.getByRole('button', { name: /Select UI language/i }))
+      expect(inView.container.querySelector('[data-pinned-header="IN"]')).not.toBeNull()
+      inView.unmount()
+
+      // Timor-Leste: Tetum (tet) + Português (pt) inline pills
+      const tl = renderAt('/country/TL')
+      expect(tl.container.querySelector('.country-lang-bar.is-hero [data-clb-locale="tet"]')).not.toBeNull()
+      expect(tl.container.querySelector('.country-lang-bar.is-hero [data-clb-locale="pt"]')).not.toBeNull()
+      tl.unmount()
+
+      // Iraq: Kurdish Sorani (ckb — RTL)
+      const iq = renderAt('/country/IQ')
+      fireEvent.click(iq.container.querySelector('.country-lang-bar.is-hero [data-clb-locale="ckb"]') as HTMLElement)
+      await waitFor(() => {
+        expect(document.documentElement.lang).toBe('ckb')
+        expect(document.documentElement.dir).toBe('rtl')
+      })
+      expect((await screen.findAllByText(/دەستوور/)).length).toBeGreaterThan(0)
+      fireEvent.click(iq.container.querySelector('.country-lang-bar.is-hero [data-clb-locale="en"]') as HTMLElement)
+      await waitFor(() => expect(document.documentElement.dir).toBe('ltr'))
+      iq.unmount()
+    } finally {
+      window.localStorage.setItem('electiq_ui_locale', 'en')
+    }
+  }, 15000)
 
   it('renders Kazakhstan 2026 typographic & dual-horizon Kurultai morph (148 -> 145)', async () => {
     renderAt('/country/KZ/divisions')
@@ -152,11 +335,15 @@ describe('ElectIQ // SOVEREIGN 48 — Architectural Scrollytelling & Zero-Animal
     })
   })
 
-  it('keeps Meridian Split Comparator clean (zero semi-circles) and deterministic quiz', async () => {
+  it('keeps /knowledge strictly neutral ("Learn & Quiz" with 3 tabs, ZERO country-vs-country comparator) and deterministic quiz', async () => {
     const { container } = renderAt('/knowledge')
-    fireEvent.click(await screen.findByRole('tab', { name: /Compare Countries/i }))
-    expect(container.querySelector('.meridian-mini-hemi')).toBeNull()
-    expect(container.querySelectorAll('.meridian-power-crest').length).toBe(2)
+    expect(await screen.findByRole('heading', { level: 1, name: /Learn & Quiz/i })).toBeInTheDocument()
+    expect(screen.queryByRole('tab', { name: /Compare Countries/i })).toBeNull()
+    expect(container.textContent).not.toMatch(/Compare & Quiz|Collide two nations|Side-by-Side Country Comparator/i)
+    expect(container.querySelector('.meridian-stage')).toBeNull()
+    expect(screen.getByRole('tab', { name: /48 Countries/i })).toBeInTheDocument()
+    expect(screen.getByRole('tab', { name: /Quick Quiz/i })).toBeInTheDocument()
+    expect(screen.getByRole('tab', { name: /Ask & Search/i })).toBeInTheDocument()
 
     const q1 = generateDeterministicQuiz({ type: 'all' }, 15)
     const q2 = generateDeterministicQuiz({ type: 'all' }, 15)

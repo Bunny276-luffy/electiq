@@ -1,0 +1,2860 @@
+{
+  "locale": "tr",
+  "ui": {
+    "nav_atlas": "Atlas",
+    "nav_knowledge": "Öğren ve Test",
+    "nav_search": "Ara",
+    "nav_countries": "Ülkeler",
+    "hero_kicker": "ELECTIQ // SOVEREIGN 48",
+    "hero_sub": "48 Asya ülkesi. Tek bir mekânsal yurttaşlık atlası.",
+    "hero_enter": "Sergiye Gir",
+    "hero_vector": "2B Vektör Harita",
+    "globe_label": "3B Dönen Küre",
+    "globe_pause": "Duraklat",
+    "globe_rotate": "Döndür",
+    "legend_all": "Tümü",
+    "scroll_explore": "Keşfetmek için kaydırın",
+    "replay_intro": "Tekrar oynat",
+    "view_civic": "Meclis Binası →",
+    "native_toggle_label": "Resmi Yerel Yazı",
+    "locale_toggle_label": "Dil",
+    "act02_eyebrow": "BÖLÜM 02 · YASAL DOSYA VE ANAYASAL KURUM",
+    "act03_eyebrow": "BÖLÜM 03 · TOPRAKLAR VE YASAMA ÖLÇEĞİ",
+    "act04_eyebrow": "BÖLÜM 04 · YURTTAŞ SEÇME HAKKI",
+    "act04_title": "Seçmen Kütüğünden Onaylı Koltuğa",
+    "act04_title_consult": "Seçmen Kütüğünden Onaylı Koltuğa",
+    "tab_charter": "01 · Anayasal Dayanak",
+    "tab_powers": "02 · Kurum Yetkileri ve Kütük",
+    "tab_timeline": "03 · Tarihsel Dönüm Noktaları",
+    "field_legal_citation": "Temel Yasal Belge",
+    "field_elections_conducted": "Yürütülen Seçimler",
+    "field_voter_registry": "Seçmen Kayıt Modeli",
+    "field_leadership": "Yönetim ve Atama",
+    "field_dispute": "İtiraz ve Uyuşmazlık",
+    "field_admin_territory": "İdari Bölümler",
+    "field_simple_majority": "Salt Çoğunluk (50%+1)",
+    "field_two_thirds": "Üçte İki Eşiği",
+    "field_full_chamber": "Tam Meclis",
+    "source_reference": "Kaynak Referansı",
+    "official_portal_btn": "Resmi Portali Aç",
+    "world_heritage": "Kültürel Miras",
+    "official_authority": "Resmi Ulusal Kurum",
+    "archival_plates_title": "Arşiv ve Miras Fotoğrafları",
+    "archival_plates_sub": "Arşiv ve Miras Fotoğrafları",
+    "close_lightbox": "Kapat",
+    "role_civic_seat": "Resmi Ulusal Kurum",
+    "role_judicial_or_chamber": "Alt Meclis",
+    "role_cultural_monument": "Kültürel Miras",
+    "lower_chamber": "Alt Meclis",
+    "upper_chamber": "Üst Meclis",
+    "est": "KURULUŞ",
+    "age_label": "Age",
+    "open_btn": "Open",
+    "enter_btn": "Enter",
+    "non_electoral_badge": "Danışma / Belediye Çerçevesi",
+    "non_electoral_note": "Danışma / Belediye Çerçevesi",
+    "models": {
+      "Independent Commission": "Bağımsız Komisyon",
+      "Governmental / Ministry": "Hükümet / Bakanlık",
+      "Mixed Supervisory": "Karma Denetim",
+      "Consultative / Municipal Framework": "Danışma / Belediye Çerçevesi"
+    },
+    "models_short": {
+      "Independent Commission": "Bağımsız Komisyon",
+      "Governmental / Ministry": "Hükümet",
+      "Mixed Supervisory": "Karma Denetim",
+      "Consultative / Municipal Framework": "Danışma"
+    },
+    "across_5_subregions": "5 ALT BÖLGENİN TAMAMINDA",
+    "continue_atlas": "Atlasa Devam Et",
+    "all_48_states": "Tüm 48 Egemen Devlet",
+    "footer_tagline": "Yaşayan Atlas",
+    "footer_about": "Asya'daki 48 egemen devletin tamamını kapsayan dijital müze ve anayasal atlas.",
+    "footer_verify": "Oy kullanma prosedürlerini her zaman resmi ulusal seçim makamlarından doğrulayın.",
+    "footer_nav_atlas": "Atlas Entrance (48 Nations)",
+    "footer_nav_knowledge": "Öğren ve Test (48)",
+    "gallery_eyebrow": "Plate III · Civic Architecture & Heritage",
+    "gallery_title": "Tüm 48 Meclis ve Anıt",
+    "gallery_sub": "Swipe or scrub across every sovereign Asian state's verified parliament or heritage landmark.",
+    "gallery_cluster_cta": "Explore 48-Flag Cluster",
+    "map_eyebrow": "Explore the Map",
+    "map_title": "48 Asya Ülkesinin Etkileşimli 2B Haritası",
+    "map_sub": "Hover or tap any country (or small-state pin below) to see who runs elections and open its visual story.",
+    "map_small_states": "Small States:",
+    "dir_eyebrow": "Complete Collection",
+    "dir_title": "Tüm 48 Egemen Asya Devleti",
+    "dir_all_models": "All Models",
+    "dir_search_ph": "Search country, EMB, capital...",
+    "dir_empty": "No sovereign Asian state matches your current filters.",
+    "dir_reset": "Reset filters",
+    "heritage_prefix": "Miras",
+    "ribbon_aria": "Dual continuous strips of all 48 Asian flags and cultural heritage monuments",
+    "search_ph": "48 ülke, kurum veya başkent ara…",
+    "search_empty": "No country matches",
+    "search_quiz_cta": "48-Flag Cluster & Quiz",
+    "knowledge_kicker": "Öğren ve Test · 48",
+    "knowledge_title": "Öğren ve Test",
+    "knowledge_sub": "Asya'daki 48 egemen devletin tamamını kapsayan dijital müze ve anayasal atlas.",
+    "tab_cluster": "48 Countries",
+    "tab_quiz": "Quick Quiz",
+    "tab_handbook": "Ask & Search",
+    "sr_South Asia": "Güney Asya",
+    "sr_East Asia": "Doğu Asya",
+    "sr_Southeast Asia": "Güneydoğu Asya",
+    "sr_Central Asia": "Orta Asya",
+    "sr_West Asia": "Batı Asya",
+    "verified_label": "Aralık 2026 Doğrulandı",
+    "sources_heading": "Birincil Kaynaklar ve Notlar"
+  },
+  "countries": {
+    "AE": {
+      "name": "Birleşik Arap Emirlikleri",
+      "capital": "Abu Dabi",
+      "emb_name": "Birleşik Arap Emirlikleri — Danışma / Belediye Çerçevesi",
+      "emb_native": "اللجنة الوطنية للانتخابات",
+      "chamber_name": "Majlis Watani Itihadi (Federal National Council)",
+      "legal_citation": "Anayasa (Birleşik Arap Emirlikleri), Maddeler 68–92",
+      "legal_summary": "Birleşik Arap Emirlikleri — Danışma / Belediye Çerçevesi, merkezi Abu Dabi şehrinde bulunan bir Danışma / Belediye Çerçevesi kurumudur. Yasal dayanak: Anayasa (Birleşik Arap Emirlikleri), Maddeler 68–92.",
+      "elections_conducted": "Majlis Watani Itihadi (Federal National Council) (Unicameral, Single Non-Transferable Vote (SNTV)) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca 25 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "Anayasa (Birleşik Arap Emirlikleri), Maddeler 68–92 · Abu Dabi",
+      "dispute_adjudication": "Seçim itirazları Birleşik Arap Emirlikleri anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "Danışma / Belediye Çerçevesi",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Anayasal Dayanak",
+          "detail": "Birleşik Arap Emirlikleri — Danışma / Belediye Çerçevesi (Abu Dabi)"
+        },
+        {
+          "year": "Charter",
+          "title": "Temel Yasal Belge",
+          "detail": "Anayasa (Birleşik Arap Emirlikleri), Maddeler 68–92"
+        },
+        {
+          "year": "2023",
+          "title": "Yürütülen Seçimler",
+          "detail": "2023-10-07"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2019-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "Danışma / Belediye Çerçevesi",
+          "body": "Ulusal seçim kanunu uyarınca 25 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yönetim ve Atama",
+          "title": "Anayasa (Birleşik Arap Emirlikleri), Maddeler 68–92",
+          "body": "Abu Dabi"
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Unicameral",
+          "body": "7 Emirates"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Birleşik Arap Emirlikleri — Danışma / Belediye Çerçevesi",
+          "body": "Abu Dabi (2019-11-01)"
+        }
+      ]
+    },
+    "AF": {
+      "name": "Afganistan",
+      "capital": "Kabil",
+      "emb_name": "Afganistan — Danışma / Belediye Çerçevesi",
+      "emb_native": "د افغانستان د ټاکنو خپلواک کمیسیون",
+      "chamber_name": "Wolesi Jirga (House of the People)",
+      "legal_citation": "2004 Anayasa (askıya alındı (2021))",
+      "legal_summary": "Afganistan — Danışma / Belediye Çerçevesi, merkezi Kabil şehrinde bulunan bir Danışma / Belediye Çerçevesi kurumudur. Yasal dayanak: 2004 Anayasa (askıya alındı (2021)).",
+      "elections_conducted": "Wolesi Jirga (House of the People) (Bicameral, Not applicable) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca N/A yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "2004 Anayasa (askıya alındı (2021)) · Kabil",
+      "dispute_adjudication": "Seçim itirazları Afganistan anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "Danışma / Belediye Çerçevesi",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · Anayasal Dayanak",
+          "detail": "Afganistan — Danışma / Belediye Çerçevesi (Kabil)"
+        },
+        {
+          "year": "Charter",
+          "title": "Temel Yasal Belge",
+          "detail": "2004 Anayasa (askıya alındı (2021))"
+        },
+        {
+          "year": "2018",
+          "title": "Yürütülen Seçimler",
+          "detail": "2018-10-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "Danışma / Belediye Çerçevesi",
+          "body": "Ulusal seçim kanunu uyarınca N/A yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yönetim ve Atama",
+          "title": "2004 Anayasa (askıya alındı (2021))",
+          "body": "Kabil"
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Bicameral",
+          "body": "34 Provinces"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Afganistan — Danışma / Belediye Çerçevesi",
+          "body": "Kabil (2018-10-01)"
+        }
+      ]
+    },
+    "AM": {
+      "name": "Ermenistan",
+      "capital": "Erivan",
+      "emb_name": "Ermenistan — Bağımsız Komisyon",
+      "emb_native": "Հայաստանի Հանրապետության կենտրոնական ընտրական հանձնաժողով",
+      "chamber_name": "Ermenistan Parlamentosu",
+      "legal_citation": "Anayasa (Ermenistan) (2015), Madde 194",
+      "legal_summary": "Ermenistan — Bağımsız Komisyon, merkezi Erivan şehrinde bulunan bir Bağımsız Komisyon kurumudur. Yasal dayanak: Anayasa (Ermenistan) (2015), Madde 194.",
+      "elections_conducted": "Ermenistan Parlamentosu (Unicameral, List Proportional Representation) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "Anayasa (Ermenistan) (2015), Madde 194 · Erivan",
+      "dispute_adjudication": "Seçim itirazları Ermenistan anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "105 · West Asia",
+      "timeline": [
+        {
+          "year": "1995",
+          "title": "01 · Anayasal Dayanak",
+          "detail": "Ermenistan — Bağımsız Komisyon (Erivan)"
+        },
+        {
+          "year": "Charter",
+          "title": "Temel Yasal Belge",
+          "detail": "Anayasa (Ermenistan) (2015), Madde 194"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "18",
+          "body": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yürütülen Seçimler",
+          "title": "List Proportional Representation",
+          "body": "Ermenistan Parlamentosu (Unicameral, List Proportional Representation) seçim süreçlerini yönetir."
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Unicameral",
+          "body": "11 (10 Marzer & Yerevan Capital)"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Ermenistan — Bağımsız Komisyon",
+          "body": "Erivan (2026-06-07)"
+        }
+      ]
+    },
+    "AZ": {
+      "name": "Azerbaycan",
+      "capital": "Bakü",
+      "emb_name": "Merkezi Seçim Komisyonu (Azerbaycan)",
+      "emb_native": "Azərbaycan Respublikasının Mərkəzi Seçki Komissiyası",
+      "chamber_name": "Azerbaycan Millî Meclisi",
+      "legal_citation": "Anayasa (Azerbaycan)",
+      "legal_summary": "Merkezi Seçim Komisyonu (Azerbaycan), merkezi Bakü şehrinde bulunan bir Bağımsız Komisyon kurumudur. Yasal dayanak: Anayasa (Azerbaycan).",
+      "elections_conducted": "Azerbaycan Millî Meclisi (Unicameral, First-Past-the-Post (FPTP)) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "Anayasa (Azerbaycan) · Bakü",
+      "dispute_adjudication": "Seçim itirazları Azerbaycan anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "125 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · Anayasal Dayanak",
+          "detail": "Merkezi Seçim Komisyonu (Azerbaycan) (Bakü)"
+        },
+        {
+          "year": "Charter",
+          "title": "Temel Yasal Belge",
+          "detail": "Anayasa (Azerbaycan)"
+        },
+        {
+          "year": "2024",
+          "title": "Yürütülen Seçimler",
+          "detail": "2024-09-01"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "18",
+          "body": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yürütülen Seçimler",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Azerbaycan Millî Meclisi (Unicameral, First-Past-the-Post (FPTP)) seçim süreçlerini yönetir."
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Unicameral",
+          "body": "66 Districts, 12 Cities & 1 Autonomous Republic (Nakhchivan)"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Merkezi Seçim Komisyonu (Azerbaycan)",
+          "body": "Bakü (2005-01-01)"
+        }
+      ]
+    },
+    "BD": {
+      "name": "Bangladeş",
+      "capital": "Dakka",
+      "emb_name": "Bangladeş — Bağımsız Komisyon",
+      "emb_native": "বাংলাদেশ নির্বাচন কমিশন",
+      "chamber_name": "Ulusal Meclis",
+      "legal_citation": "Anayasa (Bangladeş), Maddeler 118–126",
+      "legal_summary": "Bangladeş — Bağımsız Komisyon, merkezi Dakka şehrinde bulunan bir Bağımsız Komisyon kurumudur. Yasal dayanak: Anayasa (Bangladeş), Maddeler 118–126.",
+      "elections_conducted": "Ulusal Meclis (Unicameral, First-Past-the-Post (FPTP)) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "Anayasa (Bangladeş), Maddeler 118–126 · Dakka",
+      "dispute_adjudication": "Seçim itirazları Bangladeş anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "350 · South Asia",
+      "timeline": [
+        {
+          "year": "1972",
+          "title": "01 · Anayasal Dayanak",
+          "detail": "Bangladeş — Bağımsız Komisyon (Dakka)"
+        },
+        {
+          "year": "Charter",
+          "title": "Temel Yasal Belge",
+          "detail": "Anayasa (Bangladeş), Maddeler 118–126"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "18",
+          "body": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yürütülen Seçimler",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Ulusal Meclis (Unicameral, First-Past-the-Post (FPTP)) seçim süreçlerini yönetir."
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Unicameral",
+          "body": "8 Divisions (64 Districts)"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Bangladeş — Bağımsız Komisyon",
+          "body": "Dakka (2026-02-12)"
+        }
+      ]
+    },
+    "BH": {
+      "name": "Bahreyn",
+      "capital": "Mename",
+      "emb_name": "Bahreyn — Hükümet / Bakanlık",
+      "emb_native": "اللجنة العليا للإشراف على سلامة الانتخاب",
+      "chamber_name": "Majlis Al-Nuwab (Council of Representatives)",
+      "legal_citation": "2002 Anayasa (Bahreyn)",
+      "legal_summary": "Bahreyn — Hükümet / Bakanlık, merkezi Mename şehrinde bulunan bir Hükümet / Bakanlık kurumudur. Yasal dayanak: 2002 Anayasa (Bahreyn).",
+      "elections_conducted": "Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca 20 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "2002 Anayasa (Bahreyn) · Mename",
+      "dispute_adjudication": "Seçim itirazları Bahreyn anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "40 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · Anayasal Dayanak",
+          "detail": "Bahreyn — Hükümet / Bakanlık (Mename)"
+        },
+        {
+          "year": "Charter",
+          "title": "Temel Yasal Belge",
+          "detail": "2002 Anayasa (Bahreyn)"
+        },
+        {
+          "year": "2022",
+          "title": "Yürütülen Seçimler",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2022-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "20",
+          "body": "Ulusal seçim kanunu uyarınca 20 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yürütülen Seçimler",
+          "title": "Two-Round Majority",
+          "body": "Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority) seçim süreçlerini yönetir."
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Bicameral",
+          "body": "4 Governorates"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Bahreyn — Hükümet / Bakanlık",
+          "body": "Mename (2022-11-01)"
+        }
+      ]
+    },
+    "BN": {
+      "name": "Brunei",
+      "capital": "Bandar Seri Begavan",
+      "emb_name": "Brunei — Danışma / Belediye Çerçevesi",
+      "emb_native": "Majlis Mesyuarat Negeri",
+      "chamber_name": "Majlis Mesyuarat Negara (Legislative Council)",
+      "legal_citation": "1959 Anayasa (askıya alındı (1962))",
+      "legal_summary": "Brunei — Danışma / Belediye Çerçevesi, merkezi Bandar Seri Begavan şehrinde bulunan bir Danışma / Belediye Çerçevesi kurumudur. Yasal dayanak: 1959 Anayasa (askıya alındı (1962)).",
+      "elections_conducted": "Majlis Mesyuarat Negara (Legislative Council) (Unicameral, Consultative (Appointed Council)) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca N/A yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "1959 Anayasa (askıya alındı (1962)) · Bandar Seri Begavan",
+      "dispute_adjudication": "Seçim itirazları Brunei anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "Danışma / Belediye Çerçevesi",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Temel Yasal Belge",
+          "detail": "1959 Anayasa (askıya alındı (1962))"
+        },
+        {
+          "year": "2023",
+          "title": "Yürütülen Seçimler",
+          "detail": "2023-01-20"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2023-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "Danışma / Belediye Çerçevesi",
+          "body": "Ulusal seçim kanunu uyarınca N/A yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yönetim ve Atama",
+          "title": "1959 Anayasa (askıya alındı (1962))",
+          "body": "Bandar Seri Begavan"
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Unicameral",
+          "body": "4 Districts (Daerah)"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Brunei — Danışma / Belediye Çerçevesi",
+          "body": "Bandar Seri Begavan (2023-05-01)"
+        }
+      ]
+    },
+    "BT": {
+      "name": "Butan",
+      "capital": "Thimphu",
+      "emb_name": "Butan — Bağımsız Komisyon",
+      "emb_native": "རྒྱལ་ཡོངས་འོས་བསྡུའི་ལྷན་ཚོགས།",
+      "chamber_name": "Tshogdu (National Assembly)",
+      "legal_citation": "Anayasa (Krallık Butan), Madde 24",
+      "legal_summary": "Butan — Bağımsız Komisyon, merkezi Thimphu şehrinde bulunan bir Bağımsız Komisyon kurumudur. Yasal dayanak: Anayasa (Krallık Butan), Madde 24.",
+      "elections_conducted": "Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP)) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "Anayasa (Krallık Butan), Madde 24 · Thimphu",
+      "dispute_adjudication": "Seçim itirazları Butan anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "47 · South Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Anayasal Dayanak",
+          "detail": "Butan — Bağımsız Komisyon (Thimphu)"
+        },
+        {
+          "year": "Charter",
+          "title": "Temel Yasal Belge",
+          "detail": "Anayasa (Krallık Butan), Madde 24"
+        },
+        {
+          "year": "2024",
+          "title": "Yürütülen Seçimler",
+          "detail": "2024-01-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "18",
+          "body": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yürütülen Seçimler",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP)) seçim süreçlerini yönetir."
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Bicameral",
+          "body": "20 Dzongkhags (Districts)"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Butan — Bağımsız Komisyon",
+          "body": "Thimphu (2018-10-01)"
+        }
+      ]
+    },
+    "CN": {
+      "name": "Çin Halk Cumhuriyeti",
+      "capital": "Pekin",
+      "emb_name": "Çin Halk Cumhuriyeti — Hükümet / Bakanlık",
+      "emb_native": "全国人民代表大会常务委员会",
+      "chamber_name": "Ulusal Halk Kongresi",
+      "legal_citation": "Anayasa (Halk Cumhuriyeti Çin Halk Cumhuriyeti) (1982)",
+      "legal_summary": "Çin Halk Cumhuriyeti — Hükümet / Bakanlık, merkezi Pekin şehrinde bulunan bir Hükümet / Bakanlık kurumudur. Yasal dayanak: Anayasa (Halk Cumhuriyeti Çin Halk Cumhuriyeti) (1982).",
+      "elections_conducted": "Ulusal Halk Kongresi (Unicameral, Indirect Tiered Congress) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "Anayasa (Halk Cumhuriyeti Çin Halk Cumhuriyeti) (1982) · Pekin",
+      "dispute_adjudication": "Seçim itirazları Çin Halk Cumhuriyeti anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "2,977 · East Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · Anayasal Dayanak",
+          "detail": "Çin Halk Cumhuriyeti — Hükümet / Bakanlık (Pekin)"
+        },
+        {
+          "year": "Charter",
+          "title": "Temel Yasal Belge",
+          "detail": "Anayasa (Halk Cumhuriyeti Çin Halk Cumhuriyeti) (1982)"
+        },
+        {
+          "year": "2023",
+          "title": "Yürütülen Seçimler",
+          "detail": "2023-03-05"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "18",
+          "body": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yürütülen Seçimler",
+          "title": "Indirect Tiered Congress",
+          "body": "Ulusal Halk Kongresi (Unicameral, Indirect Tiered Congress) seçim süreçlerini yönetir."
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Unicameral",
+          "body": "34 (23 Provinces, 5 Autonomous Regions, 4 Municipalities & 2 SARs)"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Çin Halk Cumhuriyeti — Hükümet / Bakanlık",
+          "body": "Pekin (2020-01-01)"
+        }
+      ]
+    },
+    "CY": {
+      "name": "Kıbrıs",
+      "capital": "Lefkoşa",
+      "emb_name": "Kıbrıs — Hükümet / Bakanlık",
+      "emb_native": "Κεντρική Υπηρεσία Εκλογών",
+      "chamber_name": "Temsilciler Meclisi",
+      "legal_citation": "Anayasa (Cumhuriyet Kıbrıs) (1960), Madde 62",
+      "legal_summary": "Kıbrıs — Hükümet / Bakanlık, merkezi Lefkoşa şehrinde bulunan bir Hükümet / Bakanlık kurumudur. Yasal dayanak: Anayasa (Cumhuriyet Kıbrıs) (1960), Madde 62.",
+      "elections_conducted": "Temsilciler Meclisi (Unicameral, List Proportional Representation) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "Anayasa (Cumhuriyet Kıbrıs) (1960), Madde 62 · Lefkoşa",
+      "dispute_adjudication": "Seçim itirazları Kıbrıs anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "56 · West Asia",
+      "timeline": [
+        {
+          "year": "1960",
+          "title": "01 · Anayasal Dayanak",
+          "detail": "Kıbrıs — Hükümet / Bakanlık (Lefkoşa)"
+        },
+        {
+          "year": "Charter",
+          "title": "Temel Yasal Belge",
+          "detail": "Anayasa (Cumhuriyet Kıbrıs) (1960), Madde 62"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "18",
+          "body": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yürütülen Seçimler",
+          "title": "List Proportional Representation",
+          "body": "Temsilciler Meclisi (Unicameral, List Proportional Representation) seçim süreçlerini yönetir."
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Kıbrıs — Hükümet / Bakanlık",
+          "body": "Lefkoşa (2021-06-01)"
+        }
+      ]
+    },
+    "GE": {
+      "name": "Gürcistan",
+      "capital": "Tiflis",
+      "emb_name": "Gürcistan — Bağımsız Komisyon",
+      "emb_native": "საქართველოს ცენტრალური საარჩევნო კომისია",
+      "chamber_name": "Gürcistan Parlamentosu",
+      "legal_citation": "Anayasa (Gürcistan)",
+      "legal_summary": "Gürcistan — Bağımsız Komisyon, merkezi Tiflis şehrinde bulunan bir Bağımsız Komisyon kurumudur. Yasal dayanak: Anayasa (Gürcistan).",
+      "elections_conducted": "Gürcistan Parlamentosu (Unicameral, List Proportional Representation) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "Anayasa (Gürcistan) · Tiflis",
+      "dispute_adjudication": "Seçim itirazları Gürcistan anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "150 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · Anayasal Dayanak",
+          "detail": "Gürcistan — Bağımsız Komisyon (Tiflis)"
+        },
+        {
+          "year": "Charter",
+          "title": "Temel Yasal Belge",
+          "detail": "Anayasa (Gürcistan)"
+        },
+        {
+          "year": "2024",
+          "title": "Yürütülen Seçimler",
+          "detail": "2024-10-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "18",
+          "body": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yürütülen Seçimler",
+          "title": "List Proportional Representation",
+          "body": "Gürcistan Parlamentosu (Unicameral, List Proportional Representation) seçim süreçlerini yönetir."
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Unicameral",
+          "body": "12 (9 Regions, 2 Autonomous Republics & Tbilisi Capital)"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Gürcistan — Bağımsız Komisyon",
+          "body": "Tiflis (2005-01-01)"
+        }
+      ]
+    },
+    "ID": {
+      "name": "Endonezya",
+      "capital": "Cakarta",
+      "emb_name": "Endonezya — Bağımsız Komisyon",
+      "emb_native": "Komisi Pemilihan Umum Republik Indonesia",
+      "chamber_name": "Dewan Perwakilan Rakyat (House of Representatives)",
+      "legal_citation": "1945 Anayasa (Madde 22E)",
+      "legal_summary": "Endonezya — Bağımsız Komisyon, merkezi Cakarta şehrinde bulunan bir Bağımsız Komisyon kurumudur. Yasal dayanak: 1945 Anayasa (Madde 22E).",
+      "elections_conducted": "Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca 17 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "1945 Anayasa (Madde 22E) · Cakarta",
+      "dispute_adjudication": "Seçim itirazları Endonezya anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "580 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · Anayasal Dayanak",
+          "detail": "Endonezya — Bağımsız Komisyon (Cakarta)"
+        },
+        {
+          "year": "Charter",
+          "title": "Temel Yasal Belge",
+          "detail": "1945 Anayasa (Madde 22E)"
+        },
+        {
+          "year": "2024",
+          "title": "Yürütülen Seçimler",
+          "detail": "2024-02-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "17",
+          "body": "Ulusal seçim kanunu uyarınca 17 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yürütülen Seçimler",
+          "title": "List Proportional Representation",
+          "body": "Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation) seçim süreçlerini yönetir."
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Unicameral",
+          "body": "38 Provinces (including Special Regions)"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Endonezya — Bağımsız Komisyon",
+          "body": "Cakarta (2024-02-01)"
+        }
+      ]
+    },
+    "IL": {
+      "name": "İsrail",
+      "capital": "Kudüs",
+      "emb_name": "İsrail — Karma Denetim",
+      "emb_native": "ועדת הבחירות המרכזית",
+      "chamber_name": "Knesset",
+      "legal_citation": "Temel Yasa: Knesset (1958)",
+      "legal_summary": "İsrail — Karma Denetim, merkezi Kudüs şehrinde bulunan bir Karma Denetim kurumudur. Yasal dayanak: Temel Yasa: Knesset (1958).",
+      "elections_conducted": "Knesset (Unicameral, List Proportional Representation) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "Temel Yasa: Knesset (1958) · Kudüs",
+      "dispute_adjudication": "Seçim itirazları İsrail anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "120 · West Asia",
+      "timeline": [
+        {
+          "year": "1949",
+          "title": "01 · Anayasal Dayanak",
+          "detail": "İsrail — Karma Denetim (Kudüs)"
+        },
+        {
+          "year": "Charter",
+          "title": "Temel Yasal Belge",
+          "detail": "Temel Yasa: Knesset (1958)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "18",
+          "body": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yürütülen Seçimler",
+          "title": "List Proportional Representation",
+          "body": "Knesset (Unicameral, List Proportional Representation) seçim süreçlerini yönetir."
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "İsrail — Karma Denetim",
+          "body": "Kudüs (2005-01-01)"
+        }
+      ]
+    },
+    "IN": {
+      "name": "Hindistan",
+      "capital": "Yeni Delhi",
+      "emb_name": "Hindistan Seçim Komisyonu",
+      "emb_native": "भारत निर्वाचन आयोग",
+      "chamber_name": "Hindistan Parlamentosu",
+      "legal_citation": "Anayasa (Hindistan), Madde 324",
+      "legal_summary": "Hindistan Seçim Komisyonu, merkezi Yeni Delhi şehrinde bulunan bir Bağımsız Komisyon kurumudur. Yasal dayanak: Anayasa (Hindistan), Madde 324.",
+      "elections_conducted": "Hindistan Parlamentosu (Bicameral, First-Past-the-Post (FPTP)) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "Anayasa (Hindistan), Madde 324 · Yeni Delhi",
+      "dispute_adjudication": "Seçim itirazları Hindistan anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "543 · South Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · Anayasal Dayanak",
+          "detail": "Anayasa (Hindistan), Madde 324 · 1950"
+        },
+        {
+          "year": "1951",
+          "title": "Temel Yasal Belge",
+          "detail": "Hindistan Seçim Komisyonu · 1951"
+        },
+        {
+          "year": "2013",
+          "title": "EVM + VVPAT",
+          "detail": "EVM + VVPAT · 2013"
+        },
+        {
+          "year": "2023",
+          "title": "Yönetim ve Atama",
+          "detail": "Hindistan Seçim Komisyonu · 2023"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "18",
+          "body": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yürütülen Seçimler",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Hindistan Parlamentosu (Bicameral, First-Past-the-Post (FPTP)) seçim süreçlerini yönetir."
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Bicameral",
+          "body": "36 (28 States & 8 Union Territories)"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Hindistan Seçim Komisyonu",
+          "body": "Yeni Delhi (2022-08-01)"
+        }
+      ]
+    },
+    "IQ": {
+      "name": "Irak",
+      "capital": "Bağdat",
+      "emb_name": "Irak — Bağımsız Komisyon",
+      "emb_native": "المفوضية العليا المستقلة للانتخابات",
+      "chamber_name": "Irak Temsilciler Konseyi",
+      "legal_citation": "2005 Anayasa (Irak), Madde 102",
+      "legal_summary": "Irak — Bağımsız Komisyon, merkezi Bağdat şehrinde bulunan bir Bağımsız Komisyon kurumudur. Yasal dayanak: 2005 Anayasa (Irak), Madde 102.",
+      "elections_conducted": "Irak Temsilciler Konseyi (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "2005 Anayasa (Irak), Madde 102 · Bağdat",
+      "dispute_adjudication": "Seçim itirazları Irak anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "329 · West Asia",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · Anayasal Dayanak",
+          "detail": "Irak — Bağımsız Komisyon (Bağdat)"
+        },
+        {
+          "year": "Charter",
+          "title": "Temel Yasal Belge",
+          "detail": "2005 Anayasa (Irak), Madde 102"
+        },
+        {
+          "year": "2025",
+          "title": "Yürütülen Seçimler",
+          "detail": "2025-11-11"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2022-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "18",
+          "body": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yürütülen Seçimler",
+          "title": "Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)",
+          "body": "Irak Temsilciler Konseyi (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) seçim süreçlerini yönetir."
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Unicameral",
+          "body": "19 Governorates (including 4 in Kurdistan Region)"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Irak — Bağımsız Komisyon",
+          "body": "Bağdat (2022-01-01)"
+        }
+      ]
+    },
+    "IR": {
+      "name": "İran",
+      "capital": "Tahran",
+      "emb_name": "Anayasa Koruma Konseyi",
+      "emb_native": "شورای نگهبان و ستاد انتخابات کشور",
+      "chamber_name": "İslami Şûra Meclisi",
+      "legal_citation": "Anayasa (İslam Cumhuriyeti İran), Madde 99",
+      "legal_summary": "Anayasa Koruma Konseyi, merkezi Tahran şehrinde bulunan bir Karma Denetim kurumudur. Yasal dayanak: Anayasa (İslam Cumhuriyeti İran), Madde 99.",
+      "elections_conducted": "İslami Şûra Meclisi (Unicameral, Two-Round Majority) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "Anayasa (İslam Cumhuriyeti İran), Madde 99 · Tahran",
+      "dispute_adjudication": "Seçim itirazları İran anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "290 · South Asia",
+      "timeline": [
+        {
+          "year": "1979",
+          "title": "01 · Anayasal Dayanak",
+          "detail": "Anayasa Koruma Konseyi (Tahran)"
+        },
+        {
+          "year": "Charter",
+          "title": "Temel Yasal Belge",
+          "detail": "Anayasa (İslam Cumhuriyeti İran), Madde 99"
+        },
+        {
+          "year": "2024",
+          "title": "Yürütülen Seçimler",
+          "detail": "2024-05-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2022-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "18",
+          "body": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yürütülen Seçimler",
+          "title": "Two-Round Majority",
+          "body": "İslami Şûra Meclisi (Unicameral, Two-Round Majority) seçim süreçlerini yönetir."
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Unicameral",
+          "body": "31 Provinces"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Anayasa Koruma Konseyi",
+          "body": "Tahran (2022-05-01)"
+        }
+      ]
+    },
+    "JO": {
+      "name": "Ürdün",
+      "capital": "Amman",
+      "emb_name": "Ürdün — Bağımsız Komisyon",
+      "emb_native": "الهيئة المستقلة للانتخاب",
+      "chamber_name": "Ürdün Meclisi",
+      "legal_citation": "Anayasa (Ürdün) (2011 Değişiklikler), Madde 67",
+      "legal_summary": "Ürdün — Bağımsız Komisyon, merkezi Amman şehrinde bulunan bir Bağımsız Komisyon kurumudur. Yasal dayanak: Anayasa (Ürdün) (2011 Değişiklikler), Madde 67.",
+      "elections_conducted": "Ürdün Meclisi (Bicameral, Parallel / Mixed Dual-Ballot) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "Anayasa (Ürdün) (2011 Değişiklikler), Madde 67 · Amman",
+      "dispute_adjudication": "Seçim itirazları Ürdün anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "138 · West Asia",
+      "timeline": [
+        {
+          "year": "2012",
+          "title": "01 · Anayasal Dayanak",
+          "detail": "Ürdün — Bağımsız Komisyon (Amman)"
+        },
+        {
+          "year": "Charter",
+          "title": "Temel Yasal Belge",
+          "detail": "Anayasa (Ürdün) (2011 Değişiklikler), Madde 67"
+        },
+        {
+          "year": "2024",
+          "title": "Yürütülen Seçimler",
+          "detail": "2024-09-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2024-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "18",
+          "body": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yürütülen Seçimler",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Ürdün Meclisi (Bicameral, Parallel / Mixed Dual-Ballot) seçim süreçlerini yönetir."
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Bicameral",
+          "body": "12 Governorates"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Ürdün — Bağımsız Komisyon",
+          "body": "Amman (2024-10-01)"
+        }
+      ]
+    },
+    "JP": {
+      "name": "Japonya",
+      "capital": "Tokyo",
+      "emb_name": "Japonya — Hükümet / Bakanlık",
+      "emb_native": "中央選挙管理会",
+      "chamber_name": "Japonya Ulusal Dieti",
+      "legal_citation": "Anayasa (Japonya) (1947), Maddeler 43–47",
+      "legal_summary": "Japonya — Hükümet / Bakanlık, merkezi Tokyo şehrinde bulunan bir Hükümet / Bakanlık kurumudur. Yasal dayanak: Anayasa (Japonya) (1947), Maddeler 43–47.",
+      "elections_conducted": "Japonya Ulusal Dieti (Bicameral, Parallel / Mixed Dual-Ballot) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "Anayasa (Japonya) (1947), Maddeler 43–47 · Tokyo",
+      "dispute_adjudication": "Seçim itirazları Japonya anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "465 · East Asia",
+      "timeline": [
+        {
+          "year": "1952",
+          "title": "01 · Anayasal Dayanak",
+          "detail": "Japonya — Hükümet / Bakanlık (Tokyo)"
+        },
+        {
+          "year": "Charter",
+          "title": "Temel Yasal Belge",
+          "detail": "Anayasa (Japonya) (1947), Maddeler 43–47"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "18",
+          "body": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yürütülen Seçimler",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Japonya Ulusal Dieti (Bicameral, Parallel / Mixed Dual-Ballot) seçim süreçlerini yönetir."
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Bicameral",
+          "body": "47 Prefectures"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Japonya — Hükümet / Bakanlık",
+          "body": "Tokyo (2022-07-01)"
+        }
+      ]
+    },
+    "KG": {
+      "name": "Kırgızistan",
+      "capital": "Bişkek",
+      "emb_name": "Kırgızistan — Bağımsız Komisyon",
+      "emb_native": "Кыргыз Республикасынын Борбордук шайлоо комиссиясы",
+      "chamber_name": "Yüksek Meclis",
+      "legal_citation": "Anayasa (Kırgızistan) (2021), Maddeler 2 & 107",
+      "legal_summary": "Kırgızistan — Bağımsız Komisyon, merkezi Bişkek şehrinde bulunan bir Bağımsız Komisyon kurumudur. Yasal dayanak: Anayasa (Kırgızistan) (2021), Maddeler 2 & 107.",
+      "elections_conducted": "Yüksek Meclis (Unicameral, Single Non-Transferable Vote (SNTV)) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "Anayasa (Kırgızistan) (2021), Maddeler 2 & 107 · Bişkek",
+      "dispute_adjudication": "Seçim itirazları Kırgızistan anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "90 · Central Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · Anayasal Dayanak",
+          "detail": "Kırgızistan — Bağımsız Komisyon (Bişkek)"
+        },
+        {
+          "year": "Charter",
+          "title": "Temel Yasal Belge",
+          "detail": "Anayasa (Kırgızistan) (2021), Maddeler 2 & 107"
+        },
+        {
+          "year": "2025",
+          "title": "Yürütülen Seçimler",
+          "detail": "2025-11-30"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2021-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "18",
+          "body": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yürütülen Seçimler",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Yüksek Meclis (Unicameral, Single Non-Transferable Vote (SNTV)) seçim süreçlerini yönetir."
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Unicameral",
+          "body": "9 (7 Regions & 2 Cities: Bishkek, Osh)"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Kırgızistan — Bağımsız Komisyon",
+          "body": "Bişkek (2021-11-01)"
+        }
+      ]
+    },
+    "KH": {
+      "name": "Kamboçya",
+      "capital": "Phnom Penh",
+      "emb_name": "Kamboçya — Bağımsız Komisyon",
+      "emb_native": "គណៈកម្មាធិការជាតិរៀបចំការបោះឆ្នោត",
+      "chamber_name": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly)",
+      "legal_citation": "Anayasa (Kamboçya) (Madde 150 Yeni)",
+      "legal_summary": "Kamboçya — Bağımsız Komisyon, merkezi Phnom Penh şehrinde bulunan bir Bağımsız Komisyon kurumudur. Yasal dayanak: Anayasa (Kamboçya) (Madde 150 Yeni).",
+      "elections_conducted": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "Anayasa (Kamboçya) (Madde 150 Yeni) · Phnom Penh",
+      "dispute_adjudication": "Seçim itirazları Kamboçya anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "125 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1997",
+          "title": "01 · Anayasal Dayanak",
+          "detail": "Kamboçya — Bağımsız Komisyon (Phnom Penh)"
+        },
+        {
+          "year": "Charter",
+          "title": "Temel Yasal Belge",
+          "detail": "Anayasa (Kamboçya) (Madde 150 Yeni)"
+        },
+        {
+          "year": "2023",
+          "title": "Yürütülen Seçimler",
+          "detail": "2023-07-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2019-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "18",
+          "body": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yürütülen Seçimler",
+          "title": "List Proportional Representation",
+          "body": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation) seçim süreçlerini yönetir."
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Bicameral",
+          "body": "25 (24 Provinces & Phnom Penh Municipality)"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Kamboçya — Bağımsız Komisyon",
+          "body": "Phnom Penh (2019-12-01)"
+        }
+      ]
+    },
+    "KP": {
+      "name": "Kuzey Kore",
+      "capital": "Pyongyang",
+      "emb_name": "Kuzey Kore — Hükümet / Bakanlık",
+      "emb_native": "조선민주주의인민공화국 중앙선거지도위원회",
+      "chamber_name": "Yüksek Halk Meclisi",
+      "legal_citation": "Sosyalist Anayasa (Kuzey Kore)",
+      "legal_summary": "Kuzey Kore — Hükümet / Bakanlık, merkezi Pyongyang şehrinde bulunan bir Hükümet / Bakanlık kurumudur. Yasal dayanak: Sosyalist Anayasa (Kuzey Kore).",
+      "elections_conducted": "Yüksek Halk Meclisi (Unicameral, Single-Candidate Constituency (State-Guided)) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca 17 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "Sosyalist Anayasa (Kuzey Kore) · Pyongyang",
+      "dispute_adjudication": "Seçim itirazları Kuzey Kore anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "687 · East Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Temel Yasal Belge",
+          "detail": "Sosyalist Anayasa (Kuzey Kore)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "17",
+          "body": "Ulusal seçim kanunu uyarınca 17 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yürütülen Seçimler",
+          "title": "Single-Candidate Constituency (State-Guided)",
+          "body": "Yüksek Halk Meclisi (Unicameral, Single-Candidate Constituency (State-Guided)) seçim süreçlerini yönetir."
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Unicameral",
+          "body": "9 Provinces & 4 Special Cities"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Kuzey Kore — Hükümet / Bakanlık",
+          "body": "Pyongyang (2005-01-01)"
+        }
+      ]
+    },
+    "KR": {
+      "name": "Güney Kore",
+      "capital": "Seul",
+      "emb_name": "Güney Kore — Bağımsız Komisyon",
+      "emb_native": "중앙선거관리위원회",
+      "chamber_name": "Kore Cumhuriyeti Ulusal Meclisi",
+      "legal_citation": "Anayasa Cumhuriyet Korea, Maddeler 114–116",
+      "legal_summary": "Güney Kore — Bağımsız Komisyon, merkezi Seul şehrinde bulunan bir Bağımsız Komisyon kurumudur. Yasal dayanak: Anayasa Cumhuriyet Korea, Maddeler 114–116.",
+      "elections_conducted": "Kore Cumhuriyeti Ulusal Meclisi (Unicameral, Semi-Mixed-Member Proportional) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "Anayasa Cumhuriyet Korea, Maddeler 114–116 · Seul",
+      "dispute_adjudication": "Seçim itirazları Güney Kore anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "300 · East Asia",
+      "timeline": [
+        {
+          "year": "1963",
+          "title": "01 · Anayasal Dayanak",
+          "detail": "Güney Kore — Bağımsız Komisyon (Seul)"
+        },
+        {
+          "year": "Charter",
+          "title": "Temel Yasal Belge",
+          "detail": "Anayasa Cumhuriyet Korea, Maddeler 114–116"
+        },
+        {
+          "year": "2024",
+          "title": "Yürütülen Seçimler",
+          "detail": "2024-04-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "18",
+          "body": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yürütülen Seçimler",
+          "title": "Semi-Mixed-Member Proportional",
+          "body": "Kore Cumhuriyeti Ulusal Meclisi (Unicameral, Semi-Mixed-Member Proportional) seçim süreçlerini yönetir."
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Unicameral",
+          "body": "17 (9 Provinces, 6 Metropolitan Cities, 1 Special City & 1 Self-Governing City)"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Güney Kore — Bağımsız Komisyon",
+          "body": "Seul (2005-01-01)"
+        }
+      ]
+    },
+    "KW": {
+      "name": "Kuveyt",
+      "capital": "Kuveyt",
+      "emb_name": "Kuveyt — Hükümet / Bakanlık",
+      "emb_native": "إدارة شؤون الانتخابات",
+      "chamber_name": "Kuveyt Ulusal Kongresi",
+      "legal_citation": "1962 Anayasa (Kuveyt) (askıya alındı (2024))",
+      "legal_summary": "Kuveyt — Hükümet / Bakanlık, merkezi Kuveyt şehrinde bulunan bir Hükümet / Bakanlık kurumudur. Yasal dayanak: 1962 Anayasa (Kuveyt) (askıya alındı (2024)).",
+      "elections_conducted": "Kuveyt Ulusal Kongresi (Unicameral, Single Non-Transferable Vote (SNTV)) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca 21 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "1962 Anayasa (Kuveyt) (askıya alındı (2024)) · Kuveyt",
+      "dispute_adjudication": "Seçim itirazları Kuveyt anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "65 · West Asia",
+      "timeline": [
+        {
+          "year": "1962",
+          "title": "01 · Anayasal Dayanak",
+          "detail": "Kuveyt — Hükümet / Bakanlık (Kuveyt)"
+        },
+        {
+          "year": "Charter",
+          "title": "Temel Yasal Belge",
+          "detail": "1962 Anayasa (Kuveyt) (askıya alındı (2024))"
+        },
+        {
+          "year": "2024",
+          "title": "Yürütülen Seçimler",
+          "detail": "2024-04-04"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "21",
+          "body": "Ulusal seçim kanunu uyarınca 21 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yürütülen Seçimler",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Kuveyt Ulusal Kongresi (Unicameral, Single Non-Transferable Vote (SNTV)) seçim süreçlerini yönetir."
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Unicameral",
+          "body": "6 Governorates"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Kuveyt — Hükümet / Bakanlık",
+          "body": "Kuveyt (2024-02-01)"
+        }
+      ]
+    },
+    "KZ": {
+      "name": "Kazakistan",
+      "capital": "Astana",
+      "emb_name": "Kazakistan — Bağımsız Komisyon",
+      "emb_native": "Қазақстан Республикасы Орталық сайлау комиссиясы",
+      "chamber_name": "Kazakistan Cumhuriyeti Parlamentosu",
+      "legal_citation": "2026 revize Anayasa (Kazakistan)",
+      "legal_summary": "Kazakistan — Bağımsız Komisyon, merkezi Astana şehrinde bulunan bir Bağımsız Komisyon kurumudur. Yasal dayanak: 2026 revize Anayasa (Kazakistan).",
+      "elections_conducted": "Kazakistan Cumhuriyeti Parlamentosu (Unicameral, List Proportional Representation) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "2026 revize Anayasa (Kazakistan) · Astana",
+      "dispute_adjudication": "Seçim itirazları Kazakistan anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "145 · Central Asia",
+      "timeline": [
+        {
+          "year": "1993",
+          "title": "Yürütülen Seçimler",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "1995",
+          "title": "01 · Anayasal Dayanak",
+          "detail": "Kazakistan — Bağımsız Komisyon (Astana)"
+        },
+        {
+          "year": "2023",
+          "title": "Yürütülen Seçimler",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2026-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "18",
+          "body": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yürütülen Seçimler",
+          "title": "List Proportional Representation",
+          "body": "Kazakistan Cumhuriyeti Parlamentosu (Unicameral, List Proportional Representation) seçim süreçlerini yönetir."
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Unicameral",
+          "body": "20 (17 Regions & 3 Cities: Astana, Almaty, Shymkent)"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Kazakistan — Bağımsız Komisyon",
+          "body": "Astana (2026-07-01)"
+        }
+      ]
+    },
+    "LA": {
+      "name": "Laos",
+      "capital": "Vientiane",
+      "emb_name": "Laos — Hükümet / Bakanlık",
+      "emb_native": "ຄະນະກຳມະການເລືອກຕັ້ງລະດັບຊາດ",
+      "chamber_name": "Sapha Heng Xat (National Assembly)",
+      "legal_citation": "Anayasa (Laos)",
+      "legal_summary": "Laos — Hükümet / Bakanlık, merkezi Vientiane şehrinde bulunan bir Hükümet / Bakanlık kurumudur. Yasal dayanak: Anayasa (Laos).",
+      "elections_conducted": "Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "Anayasa (Laos) · Vientiane",
+      "dispute_adjudication": "Seçim itirazları Laos anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "175 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Temel Yasal Belge",
+          "detail": "Anayasa (Laos)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "18",
+          "body": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yürütülen Seçimler",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) seçim süreçlerini yönetir."
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Unicameral",
+          "body": "18 (17 Provinces & Vientiane Prefecture)"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Laos — Hükümet / Bakanlık",
+          "body": "Vientiane (2026-02-22)"
+        }
+      ]
+    },
+    "LB": {
+      "name": "Lübnan",
+      "capital": "Beyrut",
+      "emb_name": "Lübnan — Karma Denetim",
+      "emb_native": "هيئة الإشراف على الانتخابات",
+      "chamber_name": "Lübnan Parlamentosu",
+      "legal_citation": "Anayasa (Lübnan)",
+      "legal_summary": "Lübnan — Karma Denetim, merkezi Beyrut şehrinde bulunan bir Karma Denetim kurumudur. Yasal dayanak: Anayasa (Lübnan).",
+      "elections_conducted": "Lübnan Parlamentosu (Unicameral, List Proportional Representation) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca 21 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "Anayasa (Lübnan) · Beyrut",
+      "dispute_adjudication": "Seçim itirazları Lübnan anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "128 · West Asia",
+      "timeline": [
+        {
+          "year": "2017",
+          "title": "01 · Anayasal Dayanak",
+          "detail": "Lübnan — Karma Denetim (Beyrut)"
+        },
+        {
+          "year": "Charter",
+          "title": "Temel Yasal Belge",
+          "detail": "Anayasa (Lübnan)"
+        },
+        {
+          "year": "2022",
+          "title": "Yürütülen Seçimler",
+          "detail": "2022-05-15"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "21",
+          "body": "Ulusal seçim kanunu uyarınca 21 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yürütülen Seçimler",
+          "title": "List Proportional Representation",
+          "body": "Lübnan Parlamentosu (Unicameral, List Proportional Representation) seçim süreçlerini yönetir."
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Unicameral",
+          "body": "9 Governorates"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Lübnan — Karma Denetim",
+          "body": "Beyrut (2020-01-01)"
+        }
+      ]
+    },
+    "LK": {
+      "name": "Sri Lanka",
+      "capital": "Kolombo",
+      "emb_name": "Sri Lanka — Bağımsız Komisyon",
+      "emb_native": "මැතිවරණ කොමිෂන් සභාව",
+      "chamber_name": "Sri Lanka Parlamentosu",
+      "legal_citation": "Anayasa (Sri Lanka), Bölüm XIV A (19th & 21st Değişiklikler)",
+      "legal_summary": "Sri Lanka — Bağımsız Komisyon, merkezi Kolombo şehrinde bulunan bir Bağımsız Komisyon kurumudur. Yasal dayanak: Anayasa (Sri Lanka), Bölüm XIV A (19th & 21st Değişiklikler).",
+      "elections_conducted": "Sri Lanka Parlamentosu (Unicameral, List Proportional Representation) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "Anayasa (Sri Lanka), Bölüm XIV A (19th & 21st Değişiklikler) · Kolombo",
+      "dispute_adjudication": "Seçim itirazları Sri Lanka anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "225 · South Asia",
+      "timeline": [
+        {
+          "year": "2015",
+          "title": "01 · Anayasal Dayanak",
+          "detail": "Sri Lanka — Bağımsız Komisyon (Kolombo)"
+        },
+        {
+          "year": "Charter",
+          "title": "Temel Yasal Belge",
+          "detail": "Anayasa (Sri Lanka), Bölüm XIV A (19th & 21st Değişiklikler)"
+        },
+        {
+          "year": "2024",
+          "title": "Yürütülen Seçimler",
+          "detail": "2024-11-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "18",
+          "body": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yürütülen Seçimler",
+          "title": "List Proportional Representation",
+          "body": "Sri Lanka Parlamentosu (Unicameral, List Proportional Representation) seçim süreçlerini yönetir."
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Unicameral",
+          "body": "9 Provinces (25 Districts)"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Sri Lanka — Bağımsız Komisyon",
+          "body": "Kolombo (2005-01-01)"
+        }
+      ]
+    },
+    "MM": {
+      "name": "Myanmar",
+      "capital": "Naypyidaw",
+      "emb_name": "Myanmar — Hükümet / Bakanlık",
+      "emb_native": "ပြည်ထောင်စု ရွေးကောက်ပွဲ ကော်မရှင်",
+      "chamber_name": "Pyithu Hluttaw (House of Representatives)",
+      "legal_citation": "2008 Anayasa (Maddeler 398–403)",
+      "legal_summary": "Myanmar — Hükümet / Bakanlık, merkezi Naypyidaw şehrinde bulunan bir Hükümet / Bakanlık kurumudur. Yasal dayanak: 2008 Anayasa (Maddeler 398–403).",
+      "elections_conducted": "Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "2008 Anayasa (Maddeler 398–403) · Naypyidaw",
+      "dispute_adjudication": "Seçim itirazları Myanmar anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "440 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2010",
+          "title": "01 · Anayasal Dayanak",
+          "detail": "Myanmar — Hükümet / Bakanlık (Naypyidaw)"
+        },
+        {
+          "year": "Charter",
+          "title": "Temel Yasal Belge",
+          "detail": "2008 Anayasa (Maddeler 398–403)"
+        },
+        {
+          "year": "2020",
+          "title": "Yürütülen Seçimler",
+          "detail": "2020-11-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2022-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "18",
+          "body": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yürütülen Seçimler",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) seçim süreçlerini yönetir."
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Bicameral",
+          "body": "15 (7 Regions, 7 States & Naypyidaw Union Territory)"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Myanmar — Hükümet / Bakanlık",
+          "body": "Naypyidaw (2022-03-01)"
+        }
+      ]
+    },
+    "MN": {
+      "name": "Moğolistan",
+      "capital": "Ulan Batur",
+      "emb_name": "Moğolistan — Bağımsız Komisyon",
+      "emb_native": "Монгол Улсын Сонгуулийн Ерөнхий Хороо",
+      "chamber_name": "Büyük Devlet Khural",
+      "legal_citation": "Anayasa (Moğolistan) (1992)",
+      "legal_summary": "Moğolistan — Bağımsız Komisyon, merkezi Ulan Batur şehrinde bulunan bir Bağımsız Komisyon kurumudur. Yasal dayanak: Anayasa (Moğolistan) (1992).",
+      "elections_conducted": "Büyük Devlet Khural (Unicameral, Parallel / Mixed Dual-Ballot) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "Anayasa (Moğolistan) (1992) · Ulan Batur",
+      "dispute_adjudication": "Seçim itirazları Moğolistan anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "126 · East Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Anayasal Dayanak",
+          "detail": "Moğolistan — Bağımsız Komisyon (Ulan Batur)"
+        },
+        {
+          "year": "Charter",
+          "title": "Temel Yasal Belge",
+          "detail": "Anayasa (Moğolistan) (1992)"
+        },
+        {
+          "year": "2024",
+          "title": "Yürütülen Seçimler",
+          "detail": "2024-06-28"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2024-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "18",
+          "body": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yürütülen Seçimler",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Büyük Devlet Khural (Unicameral, Parallel / Mixed Dual-Ballot) seçim süreçlerini yönetir."
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Unicameral",
+          "body": "22 (21 Aimags & Ulaanbaatar Capital City)"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Moğolistan — Bağımsız Komisyon",
+          "body": "Ulan Batur (2024-06-01)"
+        }
+      ]
+    },
+    "MV": {
+      "name": "Maldivler",
+      "capital": "Malé",
+      "emb_name": "Maldivler — Bağımsız Komisyon",
+      "emb_native": "އިލެކްޝަންސް ކޮމިޝަން",
+      "chamber_name": "Majlis (People's Majlis)",
+      "legal_citation": "Anayasa (Cumhuriyet Maldivler) (2008), Maddeler 167–178",
+      "legal_summary": "Maldivler — Bağımsız Komisyon, merkezi Malé şehrinde bulunan bir Bağımsız Komisyon kurumudur. Yasal dayanak: Anayasa (Cumhuriyet Maldivler) (2008), Maddeler 167–178.",
+      "elections_conducted": "Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "Anayasa (Cumhuriyet Maldivler) (2008), Maddeler 167–178 · Malé",
+      "dispute_adjudication": "Seçim itirazları Maldivler anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "93 · South Asia",
+      "timeline": [
+        {
+          "year": "2008",
+          "title": "01 · Anayasal Dayanak",
+          "detail": "Maldivler — Bağımsız Komisyon (Malé)"
+        },
+        {
+          "year": "Charter",
+          "title": "Temel Yasal Belge",
+          "detail": "Anayasa (Cumhuriyet Maldivler) (2008), Maddeler 167–178"
+        },
+        {
+          "year": "2024",
+          "title": "Yürütülen Seçimler",
+          "detail": "2024-04-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "18",
+          "body": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yürütülen Seçimler",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)) seçim süreçlerini yönetir."
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Unicameral",
+          "body": "20 Atolls & 5 Cities"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Maldivler — Bağımsız Komisyon",
+          "body": "Malé (2024-04-01)"
+        }
+      ]
+    },
+    "MY": {
+      "name": "Malezya",
+      "capital": "Kuala Lumpur",
+      "emb_name": "Malezya — Bağımsız Komisyon",
+      "emb_native": "Suruhanjaya Pilihan Raya Malaysia",
+      "chamber_name": "Malezya Parlamentosu",
+      "legal_citation": "Federal Anayasa (Malezya), Maddeler 113–120",
+      "legal_summary": "Malezya — Bağımsız Komisyon, merkezi Kuala Lumpur şehrinde bulunan bir Bağımsız Komisyon kurumudur. Yasal dayanak: Federal Anayasa (Malezya), Maddeler 113–120.",
+      "elections_conducted": "Malezya Parlamentosu (Bicameral, First-Past-the-Post (FPTP)) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "Federal Anayasa (Malezya), Maddeler 113–120 · Kuala Lumpur",
+      "dispute_adjudication": "Seçim itirazları Malezya anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "223 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1957",
+          "title": "01 · Anayasal Dayanak",
+          "detail": "Malezya — Bağımsız Komisyon (Kuala Lumpur)"
+        },
+        {
+          "year": "Charter",
+          "title": "Temel Yasal Belge",
+          "detail": "Federal Anayasa (Malezya), Maddeler 113–120"
+        },
+        {
+          "year": "2022",
+          "title": "Yürütülen Seçimler",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2022-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "18",
+          "body": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yürütülen Seçimler",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Malezya Parlamentosu (Bicameral, First-Past-the-Post (FPTP)) seçim süreçlerini yönetir."
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Bicameral",
+          "body": "16 (13 States & 3 Federal Territories)"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Malezya — Bağımsız Komisyon",
+          "body": "Kuala Lumpur (2022-12-01)"
+        }
+      ]
+    },
+    "NP": {
+      "name": "Nepal",
+      "capital": "Katmandu",
+      "emb_name": "Nepal — Bağımsız Komisyon",
+      "emb_native": "निर्वाचन आयोग, नेपाल",
+      "chamber_name": "Pratinidhi Sabha (House of Representatives)",
+      "legal_citation": "Anayasa (Nepal) (2015), Kısım 24 (Maddeler 245–247)",
+      "legal_summary": "Nepal — Bağımsız Komisyon, merkezi Katmandu şehrinde bulunan bir Bağımsız Komisyon kurumudur. Yasal dayanak: Anayasa (Nepal) (2015), Kısım 24 (Maddeler 245–247).",
+      "elections_conducted": "Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "Anayasa (Nepal) (2015), Kısım 24 (Maddeler 245–247) · Katmandu",
+      "dispute_adjudication": "Seçim itirazları Nepal anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "275 · South Asia",
+      "timeline": [
+        {
+          "year": "1951",
+          "title": "01 · Anayasal Dayanak",
+          "detail": "Nepal — Bağımsız Komisyon (Katmandu)"
+        },
+        {
+          "year": "Charter",
+          "title": "Temel Yasal Belge",
+          "detail": "Anayasa (Nepal) (2015), Kısım 24 (Maddeler 245–247)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "18",
+          "body": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yürütülen Seçimler",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) seçim süreçlerini yönetir."
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Bicameral",
+          "body": "7 Provinces (77 Districts)"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Nepal — Bağımsız Komisyon",
+          "body": "Katmandu (2026-01-25)"
+        }
+      ]
+    },
+    "OM": {
+      "name": "Umman",
+      "capital": "Maskat",
+      "emb_name": "Umman — Hükümet / Bakanlık",
+      "emb_native": "اللجنة الرئيسية للانتخابات",
+      "chamber_name": "Majles A'Shura (Shura Council)",
+      "legal_citation": "Temel Tüzük (Devlet) (2021 Kraliyet Kararnamesi)",
+      "legal_summary": "Umman — Hükümet / Bakanlık, merkezi Maskat şehrinde bulunan bir Hükümet / Bakanlık kurumudur. Yasal dayanak: Temel Tüzük (Devlet) (2021 Kraliyet Kararnamesi).",
+      "elections_conducted": "Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca 21 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "Temel Tüzük (Devlet) (2021 Kraliyet Kararnamesi) · Maskat",
+      "dispute_adjudication": "Seçim itirazları Umman anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "90 · West Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · Anayasal Dayanak",
+          "detail": "Umman — Hükümet / Bakanlık (Maskat)"
+        },
+        {
+          "year": "Charter",
+          "title": "Temel Yasal Belge",
+          "detail": "Temel Tüzük (Devlet) (2021 Kraliyet Kararnamesi)"
+        },
+        {
+          "year": "2023",
+          "title": "Yürütülen Seçimler",
+          "detail": "2023-10-29"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2023-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "21",
+          "body": "Ulusal seçim kanunu uyarınca 21 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yürütülen Seçimler",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)) seçim süreçlerini yönetir."
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Bicameral",
+          "body": "11 Governorates"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Umman — Hükümet / Bakanlık",
+          "body": "Maskat (2023-11-01)"
+        }
+      ]
+    },
+    "PH": {
+      "name": "Filipinler",
+      "capital": "Manila",
+      "emb_name": "Filipinler — Bağımsız Komisyon",
+      "emb_native": "Komisyon sa Halalan",
+      "chamber_name": "Kapulungan Ng Mga Kinatawan (House of Representatives)",
+      "legal_citation": "1987 Anayasa Filipinler, Madde IX-C",
+      "legal_summary": "Filipinler — Bağımsız Komisyon, merkezi Manila şehrinde bulunan bir Bağımsız Komisyon kurumudur. Yasal dayanak: 1987 Anayasa Filipinler, Madde IX-C.",
+      "elections_conducted": "Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "1987 Anayasa Filipinler, Madde IX-C · Manila",
+      "dispute_adjudication": "Seçim itirazları Filipinler anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "317 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1940",
+          "title": "01 · Anayasal Dayanak",
+          "detail": "Filipinler — Bağımsız Komisyon (Manila)"
+        },
+        {
+          "year": "Charter",
+          "title": "Temel Yasal Belge",
+          "detail": "1987 Anayasa Filipinler, Madde IX-C"
+        },
+        {
+          "year": "2025",
+          "title": "Yürütülen Seçimler",
+          "detail": "2025-05-12"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2025-05-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "18",
+          "body": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yürütülen Seçimler",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) seçim süreçlerini yönetir."
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Bicameral",
+          "body": "18 Regions (82 Provinces)"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Filipinler — Bağımsız Komisyon",
+          "body": "Manila (2025-05-12)"
+        }
+      ]
+    },
+    "PK": {
+      "name": "Pakistan",
+      "capital": "İslamabad",
+      "emb_name": "Pakistan — Bağımsız Komisyon",
+      "emb_native": "الیکشن کمیشن آف پاکستان",
+      "chamber_name": "Şûra Meclisi",
+      "legal_citation": "Anayasa (Pakistan), Kısım VIII (Maddeler 213–226)",
+      "legal_summary": "Pakistan — Bağımsız Komisyon, merkezi İslamabad şehrinde bulunan bir Bağımsız Komisyon kurumudur. Yasal dayanak: Anayasa (Pakistan), Kısım VIII (Maddeler 213–226).",
+      "elections_conducted": "Şûra Meclisi (Bicameral, First-Past-the-Post (FPTP)) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "Anayasa (Pakistan), Kısım VIII (Maddeler 213–226) · İslamabad",
+      "dispute_adjudication": "Seçim itirazları Pakistan anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "266 · South Asia",
+      "timeline": [
+        {
+          "year": "1956",
+          "title": "01 · Anayasal Dayanak",
+          "detail": "Pakistan — Bağımsız Komisyon (İslamabad)"
+        },
+        {
+          "year": "Charter",
+          "title": "Temel Yasal Belge",
+          "detail": "Anayasa (Pakistan), Kısım VIII (Maddeler 213–226)"
+        },
+        {
+          "year": "2024",
+          "title": "Yürütülen Seçimler",
+          "detail": "2024-02-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "18",
+          "body": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yürütülen Seçimler",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Şûra Meclisi (Bicameral, First-Past-the-Post (FPTP)) seçim süreçlerini yönetir."
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Bicameral",
+          "body": "4 Provinces & 1 Federal Territory (ICT)"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Pakistan — Bağımsız Komisyon",
+          "body": "İslamabad (2024-04-01)"
+        }
+      ]
+    },
+    "PS": {
+      "name": "Filistin",
+      "capital": "Ramallah",
+      "emb_name": "Filistin — Bağımsız Komisyon",
+      "emb_native": "لجنة الانتخابات المركزية الفلسطينية",
+      "chamber_name": "Filistin Yasama Meclisi",
+      "legal_citation": "Filistin Temel Yasası",
+      "legal_summary": "Filistin — Bağımsız Komisyon, merkezi Ramallah şehrinde bulunan bir Bağımsız Komisyon kurumudur. Yasal dayanak: Filistin Temel Yasası.",
+      "elections_conducted": "Filistin Yasama Meclisi (not_applicable, Not applicable) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca — yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "Filistin Temel Yasası · Ramallah",
+      "dispute_adjudication": "Seçim itirazları Filistin anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "0 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · Anayasal Dayanak",
+          "detail": "Filistin — Bağımsız Komisyon (Ramallah)"
+        },
+        {
+          "year": "Charter",
+          "title": "Temel Yasal Belge",
+          "detail": "Filistin Temel Yasası"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2026-12-27)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "—",
+          "body": "Ulusal seçim kanunu uyarınca — yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yürütülen Seçimler",
+          "title": "Not applicable",
+          "body": "Filistin Yasama Meclisi (not_applicable, Not applicable) seçim süreçlerini yönetir."
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "not_applicable",
+          "body": "16 Governorates (11 West Bank, 5 Gaza Strip)"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Filistin — Bağımsız Komisyon",
+          "body": "Ramallah (2026-12-27)"
+        }
+      ]
+    },
+    "QA": {
+      "name": "Katar",
+      "capital": "Doha",
+      "emb_name": "Katar — Danışma / Belediye Çerçevesi",
+      "emb_native": "اللجنة الإشرافية على انتخابات مجلس الشورى",
+      "chamber_name": "Majlis Al-Shura (Shura Council)",
+      "legal_citation": "Anayasa (Katar) (değiştirildi · 2024 referandum)",
+      "legal_summary": "Katar — Danışma / Belediye Çerçevesi, merkezi Doha şehrinde bulunan bir Danışma / Belediye Çerçevesi kurumudur. Yasal dayanak: Anayasa (Katar) (değiştirildi · 2024 referandum).",
+      "elections_conducted": "Majlis Al-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "Anayasa (Katar) (değiştirildi · 2024 referandum) · Doha",
+      "dispute_adjudication": "Seçim itirazları Katar anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "Danışma / Belediye Çerçevesi",
+      "timeline": [
+        {
+          "year": "2021",
+          "title": "01 · Anayasal Dayanak",
+          "detail": "Katar — Danışma / Belediye Çerçevesi (Doha)"
+        },
+        {
+          "year": "Charter",
+          "title": "Temel Yasal Belge",
+          "detail": "Anayasa (Katar) (değiştirildi · 2024 referandum)"
+        },
+        {
+          "year": "2025",
+          "title": "Yürütülen Seçimler",
+          "detail": "2025-10-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2025-11-13)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "Danışma / Belediye Çerçevesi",
+          "body": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yönetim ve Atama",
+          "title": "Anayasa (Katar) (değiştirildi · 2024 referandum)",
+          "body": "Doha"
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Unicameral",
+          "body": "8 Municipalities"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Katar — Danışma / Belediye Çerçevesi",
+          "body": "Doha (2025-11-13)"
+        }
+      ]
+    },
+    "SA": {
+      "name": "Suudi Arabistan",
+      "capital": "Riyad",
+      "emb_name": "Suudi Arabistan — Danışma / Belediye Çerçevesi",
+      "emb_native": "اللجنة العامة للانتخابات البلدية",
+      "chamber_name": "Suudi Arabistan Şûra Meclisi",
+      "legal_citation": "Temel Yasa (Yönetim) (1992)",
+      "legal_summary": "Suudi Arabistan — Danışma / Belediye Çerçevesi, merkezi Riyad şehrinde bulunan bir Danışma / Belediye Çerçevesi kurumudur. Yasal dayanak: Temel Yasa (Yönetim) (1992).",
+      "elections_conducted": "Suudi Arabistan Şûra Meclisi (Unicameral, Consultative (Appointed Council)) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca N/A yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "Temel Yasa (Yönetim) (1992) · Riyad",
+      "dispute_adjudication": "Seçim itirazları Suudi Arabistan anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "Danışma / Belediye Çerçevesi",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "Yürütülen Seçimler",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2005",
+          "title": "Yürütülen Seçimler",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2015",
+          "title": "Yürütülen Seçimler",
+          "detail": "2024-09-02"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "Danışma / Belediye Çerçevesi",
+          "body": "Ulusal seçim kanunu uyarınca N/A yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yönetim ve Atama",
+          "title": "Temel Yasa (Yönetim) (1992)",
+          "body": "Riyad"
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Unicameral",
+          "body": "13 Administrative Regions"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Suudi Arabistan — Danışma / Belediye Çerçevesi",
+          "body": "Riyad (2020-10-01)"
+        }
+      ]
+    },
+    "SG": {
+      "name": "Singapur",
+      "capital": "Singapur",
+      "emb_name": "Singapur — Hükümet / Bakanlık",
+      "emb_native": "Jabatan Pilihan Raya Singapura",
+      "chamber_name": "Singapur Parlamentosu",
+      "legal_citation": "Anayasa (Singapur), Kısım VI",
+      "legal_summary": "Singapur — Hükümet / Bakanlık, merkezi Singapur şehrinde bulunan bir Hükümet / Bakanlık kurumudur. Yasal dayanak: Anayasa (Singapur), Kısım VI.",
+      "elections_conducted": "Singapur Parlamentosu (Unicameral, Multi-Member GRC & SMC (FPTP)) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca 21 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "Anayasa (Singapur), Kısım VI · Singapur",
+      "dispute_adjudication": "Seçim itirazları Singapur anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "108 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · Anayasal Dayanak",
+          "detail": "Singapur — Hükümet / Bakanlık (Singapur)"
+        },
+        {
+          "year": "Charter",
+          "title": "Temel Yasal Belge",
+          "detail": "Anayasa (Singapur), Kısım VI"
+        },
+        {
+          "year": "2025",
+          "title": "Yürütülen Seçimler",
+          "detail": "2025-05-03"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2025-05-03)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "21",
+          "body": "Ulusal seçim kanunu uyarınca 21 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yürütülen Seçimler",
+          "title": "Multi-Member GRC & SMC (FPTP)",
+          "body": "Singapur Parlamentosu (Unicameral, Multi-Member GRC & SMC (FPTP)) seçim süreçlerini yönetir."
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Unicameral",
+          "body": "City-State (5 CDC Districts; dynamic SMCs & GRCs)"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Singapur — Hükümet / Bakanlık",
+          "body": "Singapur (2025-05-03)"
+        }
+      ]
+    },
+    "SY": {
+      "name": "Suriye",
+      "capital": "Şam",
+      "emb_name": "Suriye — Danışma / Belediye Çerçevesi",
+      "emb_native": "اللجنة القضائية العليا للانتخابات",
+      "chamber_name": "Halk Meclisi",
+      "legal_citation": "2025 Geçici Anayasal Bildirge (2024)",
+      "legal_summary": "Suriye — Danışma / Belediye Çerçevesi, merkezi Şam şehrinde bulunan bir Danışma / Belediye Çerçevesi kurumudur. Yasal dayanak: 2025 Geçici Anayasal Bildirge (2024).",
+      "elections_conducted": "Halk Meclisi (Unicameral, Transitional (2025 Constitutional Declaration)) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "2025 Geçici Anayasal Bildirge (2024) · Şam",
+      "dispute_adjudication": "Seçim itirazları Suriye anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "Danışma / Belediye Çerçevesi",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "Yürütülen Seçimler",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2024",
+          "title": "Yürütülen Seçimler",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2025",
+          "title": "Yürütülen Seçimler",
+          "detail": "2025-10-05"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "Danışma / Belediye Çerçevesi",
+          "body": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yönetim ve Atama",
+          "title": "2025 Geçici Anayasal Bildirge (2024)",
+          "body": "Şam"
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Unicameral",
+          "body": "14 Governorates"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Suriye — Danışma / Belediye Çerçevesi",
+          "body": "Şam (2025-12-18)"
+        }
+      ]
+    },
+    "TH": {
+      "name": "Tayland",
+      "capital": "Bangkok",
+      "emb_name": "Tayland — Bağımsız Komisyon",
+      "emb_native": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "chamber_name": "Tayland Parlamentosu",
+      "legal_citation": "2017 Anayasa (Tayland), Bölüm XII (Fıkralar 222–227)",
+      "legal_summary": "Tayland — Bağımsız Komisyon, merkezi Bangkok şehrinde bulunan bir Bağımsız Komisyon kurumudur. Yasal dayanak: 2017 Anayasa (Tayland), Bölüm XII (Fıkralar 222–227).",
+      "elections_conducted": "Tayland Parlamentosu (Bicameral, Parallel Mixed (FPTP + List PR)) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "2017 Anayasa (Tayland), Bölüm XII (Fıkralar 222–227) · Bangkok",
+      "dispute_adjudication": "Seçim itirazları Tayland anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · Anayasal Dayanak",
+          "detail": "Tayland — Bağımsız Komisyon (Bangkok)"
+        },
+        {
+          "year": "Charter",
+          "title": "Temel Yasal Belge",
+          "detail": "2017 Anayasa (Tayland), Bölüm XII (Fıkralar 222–227)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "18",
+          "body": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yürütülen Seçimler",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Tayland Parlamentosu (Bicameral, Parallel Mixed (FPTP + List PR)) seçim süreçlerini yönetir."
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Bicameral",
+          "body": "77 (76 Provinces & Bangkok Special Administrative Area)"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Tayland — Bağımsız Komisyon",
+          "body": "Bangkok (2024-07-26)"
+        }
+      ]
+    },
+    "TJ": {
+      "name": "Tacikistan",
+      "capital": "Duşanbe",
+      "emb_name": "Tacikistan — Hükümet / Bakanlık",
+      "emb_native": "Комиссияи марказии интихобот ва раъйпурсӣ",
+      "chamber_name": "Majlisi namoyandogon (House of Representatives)",
+      "legal_citation": "Anayasa (Tacikistan)",
+      "legal_summary": "Tacikistan — Hükümet / Bakanlık, merkezi Duşanbe şehrinde bulunan bir Hükümet / Bakanlık kurumudur. Yasal dayanak: Anayasa (Tacikistan).",
+      "elections_conducted": "Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "Anayasa (Tacikistan) · Duşanbe",
+      "dispute_adjudication": "Seçim itirazları Tacikistan anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "63 · Central Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · Anayasal Dayanak",
+          "detail": "Tacikistan — Hükümet / Bakanlık (Duşanbe)"
+        },
+        {
+          "year": "Charter",
+          "title": "Temel Yasal Belge",
+          "detail": "Anayasa (Tacikistan)"
+        },
+        {
+          "year": "2025",
+          "title": "Yürütülen Seçimler",
+          "detail": "2025-03-02"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2021-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "18",
+          "body": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yürütülen Seçimler",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) seçim süreçlerini yönetir."
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Bicameral",
+          "body": "5 (2 Regions, GBAO Autonomous Region, Districts of Republican Subordination & Dushanbe)"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Tacikistan — Hükümet / Bakanlık",
+          "body": "Duşanbe (2021-12-01)"
+        }
+      ]
+    },
+    "TL": {
+      "name": "Doğu Timor",
+      "capital": "Dili",
+      "emb_name": "Doğu Timor — Bağımsız Komisyon",
+      "emb_native": "Comissão Nacional de Eleições",
+      "chamber_name": "National Parliament",
+      "legal_citation": "Anayasa (Doğu Timor), Fıkra 65",
+      "legal_summary": "Doğu Timor — Bağımsız Komisyon, merkezi Dili şehrinde bulunan bir Bağımsız Komisyon kurumudur. Yasal dayanak: Anayasa (Doğu Timor), Fıkra 65.",
+      "elections_conducted": "National Parliament (Unicameral, List Proportional Representation) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca 17 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "Anayasa (Doğu Timor), Fıkra 65 · Dili",
+      "dispute_adjudication": "Seçim itirazları Doğu Timor anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "65 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Anayasal Dayanak",
+          "detail": "Doğu Timor — Bağımsız Komisyon (Dili)"
+        },
+        {
+          "year": "Charter",
+          "title": "Temel Yasal Belge",
+          "detail": "Anayasa (Doğu Timor), Fıkra 65"
+        },
+        {
+          "year": "2023",
+          "title": "Yürütülen Seçimler",
+          "detail": "2023-05-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2007-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "17",
+          "body": "Ulusal seçim kanunu uyarınca 17 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yürütülen Seçimler",
+          "title": "List Proportional Representation",
+          "body": "National Parliament (Unicameral, List Proportional Representation) seçim süreçlerini yönetir."
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Unicameral",
+          "body": "14 (13 Municipalities & Oecusse Special Region)"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Doğu Timor — Bağımsız Komisyon",
+          "body": "Dili (2007-06-01)"
+        }
+      ]
+    },
+    "TM": {
+      "name": "Türkmenistan",
+      "capital": "Aşkabat",
+      "emb_name": "Türkmenistan — Hükümet / Bakanlık",
+      "emb_native": "Türkmenistanda saýlawlary we sala salşyklary geçirmek boýunça merkezi topar",
+      "chamber_name": "Mejlis (Assembly)",
+      "legal_citation": "Anayasa (Türkmenistan)",
+      "legal_summary": "Türkmenistan — Hükümet / Bakanlık, merkezi Aşkabat şehrinde bulunan bir Hükümet / Bakanlık kurumudur. Yasal dayanak: Anayasa (Türkmenistan).",
+      "elections_conducted": "Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP)) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "Anayasa (Türkmenistan) · Aşkabat",
+      "dispute_adjudication": "Seçim itirazları Türkmenistan anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "125 · Central Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Anayasal Dayanak",
+          "detail": "Türkmenistan — Hükümet / Bakanlık (Aşkabat)"
+        },
+        {
+          "year": "Charter",
+          "title": "Temel Yasal Belge",
+          "detail": "Anayasa (Türkmenistan)"
+        },
+        {
+          "year": "2023",
+          "title": "Yürütülen Seçimler",
+          "detail": "2023-03-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "18",
+          "body": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yürütülen Seçimler",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP)) seçim süreçlerini yönetir."
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Unicameral",
+          "body": "6 (5 Welayats & Ashgabat Capital City)"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Türkmenistan — Hükümet / Bakanlık",
+          "body": "Aşkabat (2005-01-01)"
+        }
+      ]
+    },
+    "TR": {
+      "name": "Türkiye",
+      "capital": "Ankara",
+      "emb_name": "Yüksek Seçim Kurulu",
+      "emb_native": "Yüksek Seçim Kurulu",
+      "chamber_name": "Türkiye Büyük Millet Meclisi",
+      "legal_citation": "Anayasa (Cumhuriyet Türkiye) (1982), Madde 79",
+      "legal_summary": "Yüksek Seçim Kurulu, merkezi Ankara şehrinde bulunan bir Bağımsız Komisyon kurumudur. Yasal dayanak: Anayasa (Cumhuriyet Türkiye) (1982), Madde 79.",
+      "elections_conducted": "Türkiye Büyük Millet Meclisi (Unicameral, List Proportional Representation) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "Anayasa (Cumhuriyet Türkiye) (1982), Madde 79 · Ankara",
+      "dispute_adjudication": "Seçim itirazları Türkiye anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "600 · West Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · Anayasal Dayanak",
+          "detail": "Yüksek Seçim Kurulu (Ankara)"
+        },
+        {
+          "year": "Charter",
+          "title": "Temel Yasal Belge",
+          "detail": "Anayasa (Cumhuriyet Türkiye) (1982), Madde 79"
+        },
+        {
+          "year": "2023",
+          "title": "Yürütülen Seçimler",
+          "detail": "2023-05-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2018-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "18",
+          "body": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yürütülen Seçimler",
+          "title": "List Proportional Representation",
+          "body": "Türkiye Büyük Millet Meclisi (Unicameral, List Proportional Representation) seçim süreçlerini yönetir."
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Unicameral",
+          "body": "81 Provinces"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Yüksek Seçim Kurulu",
+          "body": "Ankara (2018-06-01)"
+        }
+      ]
+    },
+    "UZ": {
+      "name": "Özbekistan",
+      "capital": "Taşkent",
+      "emb_name": "Özbekistan — Bağımsız Komisyon",
+      "emb_native": "Oʻzbekiston Respublikasi Markaziy saylov komissiyasi",
+      "chamber_name": "Âli Meclis",
+      "legal_citation": "Anayasa (Özbekistan) (2023 revize)",
+      "legal_summary": "Özbekistan — Bağımsız Komisyon, merkezi Taşkent şehrinde bulunan bir Bağımsız Komisyon kurumudur. Yasal dayanak: Anayasa (Özbekistan) (2023 revize).",
+      "elections_conducted": "Âli Meclis (Bicameral, Parallel / Mixed Dual-Ballot) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "Anayasa (Özbekistan) (2023 revize) · Taşkent",
+      "dispute_adjudication": "Seçim itirazları Özbekistan anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "150 · Central Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · Anayasal Dayanak",
+          "detail": "Özbekistan — Bağımsız Komisyon (Taşkent)"
+        },
+        {
+          "year": "Charter",
+          "title": "Temel Yasal Belge",
+          "detail": "Anayasa (Özbekistan) (2023 revize)"
+        },
+        {
+          "year": "2024",
+          "title": "Yürütülen Seçimler",
+          "detail": "2024-10-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2024-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "18",
+          "body": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yürütülen Seçimler",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Âli Meclis (Bicameral, Parallel / Mixed Dual-Ballot) seçim süreçlerini yönetir."
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Bicameral",
+          "body": "14 (12 Regions, Karakalpakstan Autonomous Republic & Tashkent City)"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Özbekistan — Bağımsız Komisyon",
+          "body": "Taşkent (2024-11-01)"
+        }
+      ]
+    },
+    "VN": {
+      "name": "Vietnam",
+      "capital": "Hanoi",
+      "emb_name": "Vietnam — Hükümet / Bakanlık",
+      "emb_native": "Hội đồng Bầu cử Quốc gia",
+      "chamber_name": "Ulusal Meclis",
+      "legal_citation": "2013 Anayasa (Vietnam), Madde 117",
+      "legal_summary": "Vietnam — Hükümet / Bakanlık, merkezi Hanoi şehrinde bulunan bir Hükümet / Bakanlık kurumudur. Yasal dayanak: 2013 Anayasa (Vietnam), Madde 117.",
+      "elections_conducted": "Ulusal Meclis (Unicameral, Two-Round Majority) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "2013 Anayasa (Vietnam), Madde 117 · Hanoi",
+      "dispute_adjudication": "Seçim itirazları Vietnam anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1946",
+          "title": "Yürütülen Seçimler",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2013",
+          "title": "Yürütülen Seçimler",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2025",
+          "title": "Yürütülen Seçimler",
+          "detail": "2026-03-15"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "18",
+          "body": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yürütülen Seçimler",
+          "title": "Two-Round Majority",
+          "body": "Ulusal Meclis (Unicameral, Two-Round Majority) seçim süreçlerini yönetir."
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Unicameral",
+          "body": "34 (28 Provinces & 6 Centrally Governed Cities)"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Vietnam — Hükümet / Bakanlık",
+          "body": "Hanoi (2021-03-01)"
+        }
+      ]
+    },
+    "YE": {
+      "name": "Yemen",
+      "capital": "Sana'a",
+      "emb_name": "Yemen — Bağımsız Komisyon",
+      "emb_native": "اللجنة العليا للانتخابات والاستفتاء",
+      "chamber_name": "Majlis Annowab (House of Representatives)",
+      "legal_citation": "Anayasa (Yemen) (1991, değiştirildi 2001)",
+      "legal_summary": "Yemen — Bağımsız Komisyon, merkezi Sana'a şehrinde bulunan bir Bağımsız Komisyon kurumudur. Yasal dayanak: Anayasa (Yemen) (1991, değiştirildi 2001).",
+      "elections_conducted": "Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) seçim süreçlerini yönetir.",
+      "voter_registry_model": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü.",
+      "leadership_and_tenure": "Anayasa (Yemen) (1991, değiştirildi 2001) · Sana'a",
+      "dispute_adjudication": "Seçim itirazları Yemen anayasal çerçevesinde yetkili yargı mercilerince karara bağlanır.",
+      "chamber_sub": "301 · West Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Anayasal Dayanak",
+          "detail": "Yemen — Bağımsız Komisyon (Sana'a)"
+        },
+        {
+          "year": "Charter",
+          "title": "Temel Yasal Belge",
+          "detail": "Anayasa (Yemen) (1991, değiştirildi 2001)"
+        },
+        {
+          "year": "2003",
+          "title": "Yürütülen Seçimler",
+          "detail": "2003-04-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tarihsel Dönüm Noktaları",
+          "detail": "IPU Parline / Wikidata (2019-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Seçmen Kayıt Modeli",
+          "title": "18",
+          "body": "Ulusal seçim kanunu uyarınca 18 yaşındaki uygun yurttaşları kapsayan resmi seçmen kütüğü."
+        },
+        {
+          "kicker": "Yürütülen Seçimler",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) seçim süreçlerini yönetir."
+        },
+        {
+          "kicker": "İdari Bölümler",
+          "title": "Bicameral",
+          "body": "22 (21 Governorates & Amanat Al Asimah / Sana'a Municipality)"
+        },
+        {
+          "kicker": "Resmi Ulusal Kurum",
+          "title": "Yemen — Bağımsız Komisyon",
+          "body": "Sana'a (2019-03-01)"
+        }
+      ]
+    }
+  }
+}

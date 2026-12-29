@@ -3,7 +3,6 @@ import { Link, useLocation, useNavigate, useParams } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
 import { ArrowLeft } from 'lucide-react'
 import {
-  formatVerifiedDate,
   getCountryByIso2,
   getLatestIpuSnapshotDate,
   getPalette,
@@ -11,6 +10,7 @@ import {
 import { getCountryArt } from '../data/countryArtManifest'
 import { useTheme } from '../context/ThemeContext'
 import { useMotion } from '../context/MotionContext'
+import { useI18n } from '../i18n/I18nContext'
 import { CountryOvertureHero } from '../components/CountryOvertureHero'
 import { CountryTheaterCurtain } from '../components/CountryTheaterCurtain'
 import { FilmProgressRail } from '../components/FilmProgressRail'
@@ -42,6 +42,7 @@ export function CountryExhibitionPage() {
   const navigate = useNavigate()
   const { mode } = useTheme()
   const { reduced } = useMotion()
+  const { t } = useI18n()
   const country = getCountryByIso2(iso2)
   const initialChapter = routeToChapter(location.pathname)
   const [activeChapter, setActiveChapter] = useState<ChapterId>(initialChapter)
@@ -165,7 +166,7 @@ export function CountryExhibitionPage() {
   }
 
   const art = getCountryArt(country)
-  const verifiedLabel = formatVerifiedDate()
+  const verifiedLabel = t('verified_label')
   const ipuSnapshotDate = getLatestIpuSnapshotDate(country)
   const readablePrimary = mode === 'dark' ? art.accentDark : art.accentLight
 
@@ -288,7 +289,7 @@ export function CountryExhibitionPage() {
                 ipuSnapshotDate={ipuSnapshotDate}
               />
               <p style={{ marginTop: 18, fontSize: '0.75rem', color: 'var(--text-muted)', fontStyle: 'italic' }}>
-                {country.theme.motif_caption} · {verifiedLabel}
+                {verifiedLabel}
               </p>
             </div>
           </div>

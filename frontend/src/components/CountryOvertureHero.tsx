@@ -4,6 +4,8 @@ import { ArrowDown, Play } from 'lucide-react'
 import { formatFoundedYear } from '../data/electoralData'
 import { getCountryArt } from '../data/countryArtManifest'
 import { useMotion } from '../context/MotionContext'
+import { useI18n } from '../i18n/I18nContext'
+import { CountryLanguageBar } from './CountryLanguageBar'
 import { PryzmOpticalStage } from './PryzmOpticalStage'
 import { classifyScriptDirection } from '../utils/pathMorph'
 import type { CountryRecord } from '../types/electiq'
@@ -33,6 +35,8 @@ export function CountryOvertureHero({
   onReplayCurtain,
 }: CountryOvertureHeroProps) {
   const { reduced } = useMotion()
+  const { t, tCountry } = useI18n()
+  const loc = tCountry(country)
   const animate = !reduced && !skipEntrance
   const art = getCountryArt(country)
   const scriptDir = classifyScriptDirection(country.iso2, country.native_name)
@@ -84,6 +88,8 @@ export function CountryOvertureHero({
           alt={activeCaption}
           className="huxley-hero-photo"
           loading="eager"
+          decoding="async"
+          {...({ fetchpriority: 'high' } as Record<string, string>)}
           initial={animate ? { opacity: 0.65, scale: 1.05 } : undefined}
           animate={reduced ? { opacity: 0.94, scale: 1 } : { opacity: 0.94, scale: [1, 1.045, 1] }}
           transition={
@@ -126,7 +132,7 @@ export function CountryOvertureHero({
           animate={animate ? { opacity: 1, y: 0 } : undefined}
           transition={{ duration: 0.78, delay: animate ? 0.1 : 0, ease: [0.22, 1, 0.36, 1] }}
         >
-          {country.name}
+          {loc.name}
         </motion.h1>
 
         <motion.p
@@ -135,8 +141,12 @@ export function CountryOvertureHero({
           animate={animate ? { opacity: 1, y: 0 } : undefined}
           transition={{ duration: 0.65, delay: animate ? 0.25 : 0 }}
         >
-          {country.emb.name} · Est. {formatFoundedYear(country.emb.founded_year)}
+          {loc.emb_name} · {t('est')} {formatFoundedYear(country.emb.founded_year)}
         </motion.p>
+
+        <div className="huxley-hero-lang-wrap">
+          <CountryLanguageBar iso2={country.iso2} countryName={loc.name} variant="hero" />
+        </div>
       </motion.div>
 
       <div className="huxley-hero-footer">
@@ -145,7 +155,7 @@ export function CountryOvertureHero({
         </div>
 
         <button type="button" className="ll-scroll-cue huxley-hero-scroll-col" onClick={onExploreDossier}>
-          <span>Scroll to Explore</span>
+          <span>{t('scroll_explore')}</span>
           <ArrowDown size={13} aria-hidden="true" />
         </button>
 
@@ -157,7 +167,7 @@ export function CountryOvertureHero({
               onClick={() => setMediaMode((m) => (m === 'architecture' ? 'heritage' : 'architecture'))}
               aria-label={`Toggle between ${country.name} parliament architecture and ${secondaryLabel}`}
             >
-              {mediaMode === 'architecture' ? `View ${secondaryLabel} →` : 'View Civic Seat →'}
+              {mediaMode === 'architecture' ? `${secondaryLabel} →` : t('view_civic')}
             </button>
           )}
           {onReplayCurtain && (
@@ -167,7 +177,7 @@ export function CountryOvertureHero({
               onClick={onReplayCurtain}
               aria-label={`Replay ${country.name} opening curtain`}
             >
-              <Play size={11} aria-hidden="true" /> Replay Intro
+              <Play size={11} aria-hidden="true" /> {t('replay_intro')}
             </button>
           )}
         </div>

@@ -4,6 +4,8 @@ import { ExternalLink, FileCheck2, Scale, Users, Vote } from 'lucide-react'
 import { formatVerifiedDate } from '../../data/electoralData'
 import { getCountryArt } from '../../data/countryArtManifest'
 import { useMotion } from '../../context/MotionContext'
+import { useI18n } from '../../i18n/I18nContext'
+import { MediaVaultLightbox } from './MediaVaultLightbox'
 import type { CountryRecord } from '../../types/electiq'
 
 interface CivicBallotFilmstripProps {
@@ -21,6 +23,8 @@ const TRANSITIONAL_ISOS = new Set(['SY', 'MM'])
  */
 export function CivicBallotFilmstrip({ country }: CivicBallotFilmstripProps) {
   const { reduced } = useMotion()
+  const { t, tCountry } = useI18n()
+  const loc = tCountry(country)
   const art = getCountryArt(country)
   const wrapRef = useRef<HTMLElement>(null)
 
@@ -50,129 +54,140 @@ export function CivicBallotFilmstrip({ country }: CivicBallotFilmstripProps) {
         ? 'Voluntary participation'
         : 'No national ballot requirement'
 
-  const frames = isConsultative
-    ? [
-        {
-          roman: 'I',
-          icon: Users,
-          kicker: 'Citizen Status',
-          title: 'Franchise & Participation',
-          body: `${country.name} operates a consultative or municipal framework without active direct national parliamentary voting. National council eligibility: ${votingAge}.`,
-        },
-        {
-          roman: 'II',
-          icon: Vote,
-          kicker: 'Selection Process',
-          title: 'How Members Are Chosen',
-          body: country.emb.commissioner_appointment,
-        },
-        {
-          roman: 'III',
-          icon: Scale,
-          kicker: 'Council Structure',
-          title: 'Advisory & Legal Mandate',
-          body: `${country.legislature.structure} council framework anchored in ${country.emb.constitutional_basis.split(';')[0].trim()}.`,
-        },
-        {
-          roman: 'IV',
-          icon: FileCheck2,
-          kicker: 'Official Record',
-          title: 'Certification & Portal',
-          body: `Oversight records are maintained by ${country.emb.name} in ${country.capital}. Always verify current decrees with the official portal below.`,
-        },
-      ]
-    : isTransitional
-      ? [
-          {
-            roman: 'I',
-            icon: Users,
-            kicker: 'Franchise Status',
-            title: 'Electoral Roll & Age',
-            body: `Statutory franchise threshold recorded at ${votingAge} (${compulsoryLabel}). Current national arrangements remain under transitional governance.`,
-          },
-          {
-            roman: 'II',
-            icon: Vote,
-            kicker: 'Polling Framework',
-            title: 'Inside the Polling Place',
-            body: `Recorded ballot method: ${country.legislature.voting_method}. Direct scheduling depends on constitutional transition milestones.`,
-          },
-          {
-            roman: 'III',
-            icon: Scale,
-            kicker: 'Seat Formula',
-            title: country.legislature.electoral_system_type,
-            body: `Historical and statutory architecture records a ${country.legislature.structure} system supervised from ${country.capital}.`,
-          },
-          {
-            roman: 'IV',
-            icon: FileCheck2,
-            kicker: 'Official Record',
-            title: 'Verification & Portal',
-            body: `Statutory records reflect ${formatVerifiedDate()} under ${country.emb.name}.`,
-          },
-        ]
-      : isIndirect
+  const icons = [Users, Vote, Scale, FileCheck2]
+  const romans = ['I', 'II', 'III', 'IV']
+  const frames =
+    loc.frames && loc.frames.length >= 4
+      ? loc.frames.slice(0, 4).map((fr, idx) => ({
+          roman: romans[idx],
+          icon: icons[idx],
+          kicker: fr.kicker,
+          title: fr.title,
+          body: fr.body,
+        }))
+      : isConsultative
         ? [
             {
               roman: 'I',
               icon: Users,
-              kicker: 'Franchise & Roll',
-              title: `Local Vote at ${votingAge}`,
-              body: `Citizens aged ${votingAge} (${compulsoryLabel}) participate directly in local-level congress elections rather than a direct national ballot.`,
+              kicker: 'Citizen Status',
+              title: 'Franchise & Participation',
+              body: `${loc.name} — ${votingAge}.`,
             },
             {
               roman: 'II',
               icon: Vote,
-              kicker: 'Indirect Tiers',
-              title: 'Multi-Tier Delegation',
-              body: `Local people's congresses elect higher-tier delegates sequentially up to the provincial level before seating the national congress.`,
+              kicker: 'Selection Process',
+              title: 'How Members Are Chosen',
+              body: loc.leadership_and_tenure,
             },
             {
               roman: 'III',
               icon: Scale,
-              kicker: 'Seat Architecture',
-              title: country.legislature.electoral_system_type,
-              body: `${country.legislature.structure} national congress governed under ${country.emb.constitutional_basis.split(';')[0].trim()}.`,
+              kicker: 'Council Structure',
+              title: 'Advisory & Legal Mandate',
+              body: loc.legal_citation,
             },
             {
               roman: 'IV',
               icon: FileCheck2,
               kicker: 'Official Record',
               title: 'Certification & Portal',
-              body: `Legislative credential supervision is administered in ${country.capital} through ${country.emb.name}.`,
+              body: `${loc.emb_name} · ${loc.capital}.`,
             },
           ]
-        : [
-            {
-              roman: 'I',
-              icon: Users,
-              kicker: 'Franchise & Roll',
-              title: `Eligible at ${votingAge}`,
-              body: `Citizens aged ${votingAge} participate under ${compulsoryLabel.toLowerCase()} rules on official electoral rolls maintained for ${country.name}.`,
-            },
-            {
-              roman: 'II',
-              icon: Vote,
-              kicker: 'Inside the Polling Place',
-              title: 'Ballot & Secret Casting',
-              body: `Voting method: ${country.legislature.voting_method}. Polling stations verify voter eligibility and record ballots under secret-ballot safeguards.`,
-            },
-            {
-              roman: 'III',
-              icon: Scale,
-              kicker: 'Seat Formula',
-              title: country.legislature.electoral_system_type,
-              body: `Validated votes are translated into ${country.legislature.structure} seats using ${country.legislature.electoral_system_type} rules across ${country.admin_divisions_count}.`,
-            },
-            {
-              roman: 'IV',
-              icon: FileCheck2,
-              kicker: 'Certification & Portal',
-              title: 'Final Count & Official Sources',
-              body: `Final counts and winning credentials are certified by ${country.emb.name} in ${country.capital}. Verified snapshot: ${formatVerifiedDate()}.`,
-            },
-          ]
+        : isTransitional
+          ? [
+              {
+                roman: 'I',
+                icon: Users,
+                kicker: 'Franchise Status',
+                title: 'Electoral Roll & Age',
+                body: `${votingAge} (${compulsoryLabel})`,
+              },
+              {
+                roman: 'II',
+                icon: Vote,
+                kicker: 'Polling Framework',
+                title: 'Inside the Polling Place',
+                body: country.legislature.voting_method,
+              },
+              {
+                roman: 'III',
+                icon: Scale,
+                kicker: 'Seat Formula',
+                title: country.legislature.electoral_system_type,
+                body: `${country.legislature.structure} · ${loc.capital}`,
+              },
+              {
+                roman: 'IV',
+                icon: FileCheck2,
+                kicker: 'Official Record',
+                title: 'Verification & Portal',
+                body: `${formatVerifiedDate()} · ${loc.emb_name}`,
+              },
+            ]
+          : isIndirect
+            ? [
+                {
+                  roman: 'I',
+                  icon: Users,
+                  kicker: 'Franchise & Roll',
+                  title: `${votingAge}`,
+                  body: `${votingAge} (${compulsoryLabel})`,
+                },
+                {
+                  roman: 'II',
+                  icon: Vote,
+                  kicker: 'Indirect Tiers',
+                  title: 'Multi-Tier Delegation',
+                  body: loc.elections_conducted,
+                },
+                {
+                  roman: 'III',
+                  icon: Scale,
+                  kicker: 'Seat Architecture',
+                  title: country.legislature.electoral_system_type,
+                  body: loc.legal_citation,
+                },
+                {
+                  roman: 'IV',
+                  icon: FileCheck2,
+                  kicker: 'Official Record',
+                  title: 'Certification & Portal',
+                  body: `${loc.emb_name} · ${loc.capital}`,
+                },
+              ]
+            : [
+                {
+                  roman: 'I',
+                  icon: Users,
+                  kicker: 'Franchise & Roll',
+                  title: `${votingAge}`,
+                  body: loc.voter_registry_model,
+                },
+                {
+                  roman: 'II',
+                  icon: Vote,
+                  kicker: 'Inside the Polling Place',
+                  title: country.legislature.voting_method,
+                  body: loc.elections_conducted,
+                },
+                {
+                  roman: 'III',
+                  icon: Scale,
+                  kicker: 'Seat Formula',
+                  title: country.legislature.electoral_system_type,
+                  body: `${country.legislature.structure} · ${country.admin_divisions_count}`,
+                },
+                {
+                  roman: 'IV',
+                  icon: FileCheck2,
+                  kicker: 'Certification & Portal',
+                  title: loc.emb_name,
+                  body: `${loc.emb_name} · ${loc.capital} · ${formatVerifiedDate()}`,
+                },
+              ]
 
   const portalUrl =
     country.emb.official_website_url ||
@@ -186,11 +201,9 @@ export function CivicBallotFilmstrip({ country }: CivicBallotFilmstripProps) {
       aria-label={`The Citizen Franchise 4-Frame Story for ${country.name}`}
     >
       <div className="cbf-header">
-        <span className="cin-eyebrow">ACT 04 · THE CITIZEN FRANCHISE</span>
+        <span className="cin-eyebrow">{t('act04_eyebrow')}</span>
         <h2 className="cin-heading">
-          {isConsultative
-            ? 'Institutional Representation in Four Frames'
-            : 'From Voter Roll to Certified Seat'}
+          {isConsultative ? t('act04_title_consult') : t('act04_title')}
         </h2>
       </div>
 
@@ -225,11 +238,14 @@ export function CivicBallotFilmstrip({ country }: CivicBallotFilmstripProps) {
         })}
       </div>
 
+      {/* Archival Civic & Heritage Plates (media_vault 3-photo strip + keyboard Lightbox) */}
+      <MediaVaultLightbox country={country} />
+
       {portalUrl && (
         <div className="cbf-portal-row">
           <div>
-            <div className="cbf-frame-kicker">OFFICIAL NATIONAL AUTHORITY</div>
-            <div className="cbf-portal-name">{country.emb.name}</div>
+            <div className="cbf-frame-kicker">{t('official_authority')}</div>
+            <div className="cbf-portal-name">{loc.emb_name}</div>
           </div>
           <a
             href={portalUrl}
@@ -238,7 +254,7 @@ export function CivicBallotFilmstrip({ country }: CivicBallotFilmstripProps) {
             className="cbf-portal-btn"
             style={{ borderColor: art.accentDark, color: art.accentDark }}
           >
-            Open Official Portal <ExternalLink size={13} aria-hidden="true" />
+            {t('official_portal_btn')} <ExternalLink size={13} aria-hidden="true" />
           </a>
         </div>
       )}

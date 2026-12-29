@@ -1,0 +1,2860 @@
+{
+  "locale": "ilo",
+  "ui": {
+    "nav_atlas": "Atlas",
+    "nav_knowledge": "Agadal ken Quiz",
+    "nav_search": "Biroken",
+    "nav_countries": "Pagilian",
+    "hero_kicker": "ELECTIQ // SOVEREIGN 48",
+    "hero_sub": "48 a pagilian iti Asia. Maysa a civic atlas.",
+    "hero_enter": "Sumrek iti Eksibision",
+    "hero_vector": "2D a Mapa",
+    "globe_label": "3D a Globo",
+    "globe_pause": "Agpatingga",
+    "globe_rotate": "Agpusipos",
+    "legend_all": "Amin",
+    "scroll_explore": "Ag-scroll pababa",
+    "replay_intro": "Uliten",
+    "view_civic": "Parlamento →",
+    "native_toggle_label": "Opisial a Surat",
+    "locale_toggle_label": "Pagsasao",
+    "act02_eyebrow": "PASPAS 02 · LEGAL A DOKUMENTO KEN KOMISION",
+    "act03_eyebrow": "PASPAS 03 · TERITORIO KEN PARLAMENTO",
+    "act04_eyebrow": "PASPAS 04 · KARBENAGAN NGA AGBOTOS",
+    "act04_title": "Manipud Listaan ti Botante agingga iti Tugaw",
+    "act04_title_consult": "Manipud Listaan ti Botante agingga iti Tugaw",
+    "tab_charter": "01 · Konstitusional a Batayan",
+    "tab_powers": "02 · Bileg ken Listaan",
+    "tab_timeline": "03 · Pakasaritaan",
+    "field_legal_citation": "Kangrunaan a Linteg",
+    "field_elections_conducted": "Eleksion nga Iwanwan",
+    "field_voter_registry": "Rehistro ti Botante",
+    "field_leadership": "Panangidaulo ken Pannakatuding",
+    "field_dispute": "Panagsolbar ti Supiat",
+    "field_admin_territory": "Administratibo a Pannakabingay",
+    "field_simple_majority": "Simple a Mayoria (50%+1)",
+    "field_two_thirds": "Dua a Kakatlo",
+    "field_full_chamber": "Tibukel a Kamara",
+    "source_reference": "Gubuayan",
+    "official_portal_btn": "Opisial a Portal",
+    "world_heritage": "Tawid a Kultura",
+    "official_authority": "Opisial nga Awtoridad",
+    "archival_plates_title": "Arkibo a Ladawan",
+    "archival_plates_sub": "Arkibo a Ladawan",
+    "close_lightbox": "Irikep",
+    "role_civic_seat": "Opisial nga Awtoridad",
+    "role_judicial_or_chamber": "Nababa a Kamara",
+    "role_cultural_monument": "Tawid a Kultura",
+    "lower_chamber": "Nababa a Kamara",
+    "upper_chamber": "Nangato a Kamara",
+    "est": "NAIPATAP",
+    "age_label": "Age",
+    "open_btn": "Open",
+    "enter_btn": "Enter",
+    "non_electoral_badge": "Konsultatibo / Lokal",
+    "non_electoral_note": "Konsultatibo / Lokal",
+    "models": {
+      "Independent Commission": "Nawaya a Komision",
+      "Governmental / Ministry": "Gobierno / Ministri",
+      "Mixed Supervisory": "Nailalaok a Panangiwanwan",
+      "Consultative / Municipal Framework": "Konsultatibo / Lokal"
+    },
+    "models_short": {
+      "Independent Commission": "Nawaya a Komision",
+      "Governmental / Ministry": "Gobierno",
+      "Mixed Supervisory": "Nailalaok a Panangiwanwan",
+      "Consultative / Municipal Framework": "Konsultatibo"
+    },
+    "across_5_subregions": "Pagilian (48)",
+    "continue_atlas": "Atlas →",
+    "all_48_states": "Amin 48 Pagilian",
+    "footer_tagline": "Atlas",
+    "footer_about": "48 a pagilian iti Asia. Maysa a civic atlas.",
+    "footer_verify": "Opisial nga Awtoridad",
+    "footer_nav_atlas": "Atlas Entrance (48 Nations)",
+    "footer_nav_knowledge": "Agadal ken Quiz (48)",
+    "gallery_eyebrow": "Plate III · Civic Architecture & Heritage",
+    "gallery_title": "Pagilian (48)",
+    "gallery_sub": "Swipe or scrub across every sovereign Asian state's verified parliament or heritage landmark.",
+    "gallery_cluster_cta": "Explore 48-Flag Cluster",
+    "map_eyebrow": "Explore the Map",
+    "map_title": "2D a Mapa (48)",
+    "map_sub": "Hover or tap any country (or small-state pin below) to see who runs elections and open its visual story.",
+    "map_small_states": "Small States:",
+    "dir_eyebrow": "Complete Collection",
+    "dir_title": "Amin 48 Pagilian",
+    "dir_all_models": "All Models",
+    "dir_search_ph": "Search country, EMB, capital...",
+    "dir_empty": "No sovereign Asian state matches your current filters.",
+    "dir_reset": "Reset filters",
+    "heritage_prefix": "Tawid a Kultura",
+    "ribbon_aria": "Dual continuous strips of all 48 Asian flags and cultural heritage monuments",
+    "search_ph": "Biroken (48)…",
+    "search_empty": "No country matches",
+    "search_quiz_cta": "48-Flag Cluster & Quiz",
+    "knowledge_kicker": "Agadal ken Quiz · 48",
+    "knowledge_title": "Agadal ken Quiz",
+    "knowledge_sub": "48 a pagilian iti Asia. Maysa a civic atlas.",
+    "tab_cluster": "48 Countries",
+    "tab_quiz": "Quick Quiz",
+    "tab_handbook": "Ask & Search",
+    "sr_South Asia": "Pagilian I",
+    "sr_East Asia": "Pagilian II",
+    "sr_Southeast Asia": "Pagilian III",
+    "sr_Central Asia": "Pagilian IV",
+    "sr_West Asia": "Pagilian V",
+    "verified_label": "2026-12",
+    "sources_heading": "Gubuayan"
+  },
+  "countries": {
+    "AE": {
+      "name": "Dagiti Nagkaykaysa nga Emirato nga Arabo",
+      "capital": "Abu Dhabi",
+      "emb_name": "Dagiti Nagkaykaysa nga Emirato nga Arabo — Konsultatibo / Lokal",
+      "emb_native": "اللجنة الوطنية للانتخابات",
+      "chamber_name": "Majlis Watani Itihadi (Federal National Council)",
+      "legal_citation": "Konstitusion (Dagiti Nagkaykaysa nga Emirato nga Arabo), Dagiti Artikulo 68–92",
+      "legal_summary": "Ti Dagiti Nagkaykaysa nga Emirato nga Arabo — Konsultatibo / Lokal ket maysa a Konsultatibo / Lokal iti Abu Dhabi. Batayan a linteg: Konstitusion (Dagiti Nagkaykaysa nga Emirato nga Arabo), Dagiti Artikulo 68–92.",
+      "elections_conducted": "Iwanwanna ti eleksion para iti Majlis Watani Itihadi (Federal National Council) (Unicameral, Single Non-Transferable Vote (SNTV)).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen 25 iti babaen ti linteg.",
+      "leadership_and_tenure": "Konstitusion (Dagiti Nagkaykaysa nga Emirato nga Arabo), Dagiti Artikulo 68–92 · Abu Dhabi",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Dagiti Nagkaykaysa nga Emirato nga Arabo.",
+      "chamber_sub": "Konsultatibo / Lokal",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Konstitusional a Batayan",
+          "detail": "Dagiti Nagkaykaysa nga Emirato nga Arabo — Konsultatibo / Lokal (Abu Dhabi)"
+        },
+        {
+          "year": "Charter",
+          "title": "Kangrunaan a Linteg",
+          "detail": "Konstitusion (Dagiti Nagkaykaysa nga Emirato nga Arabo), Dagiti Artikulo 68–92"
+        },
+        {
+          "year": "2023",
+          "title": "Eleksion nga Iwanwan",
+          "detail": "2023-10-07"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2019-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "Konsultatibo / Lokal",
+          "body": "Opisial a listaan dagiti botante nga agtawen 25 iti babaen ti linteg."
+        },
+        {
+          "kicker": "Panangidaulo ken Pannakatuding",
+          "title": "Konstitusion (Dagiti Nagkaykaysa nga Emirato nga Arabo), Dagiti Artikulo 68–92",
+          "body": "Abu Dhabi"
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Unicameral",
+          "body": "7 Emirates"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Dagiti Nagkaykaysa nga Emirato nga Arabo — Konsultatibo / Lokal",
+          "body": "Abu Dhabi (2019-11-01)"
+        }
+      ]
+    },
+    "AF": {
+      "name": "Apganistan",
+      "capital": "Kabul",
+      "emb_name": "Apganistan — Konsultatibo / Lokal",
+      "emb_native": "د افغانستان د ټاکنو خپلواک کمیسیون",
+      "chamber_name": "Wolesi Jirga (House of the People)",
+      "legal_citation": "2004 Konstitusion (nasuspinde (2021))",
+      "legal_summary": "Ti Apganistan — Konsultatibo / Lokal ket maysa a Konsultatibo / Lokal iti Kabul. Batayan a linteg: 2004 Konstitusion (nasuspinde (2021)).",
+      "elections_conducted": "Iwanwanna ti eleksion para iti Wolesi Jirga (House of the People) (Bicameral, Not applicable).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen N/A iti babaen ti linteg.",
+      "leadership_and_tenure": "2004 Konstitusion (nasuspinde (2021)) · Kabul",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Apganistan.",
+      "chamber_sub": "Konsultatibo / Lokal",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · Konstitusional a Batayan",
+          "detail": "Apganistan — Konsultatibo / Lokal (Kabul)"
+        },
+        {
+          "year": "Charter",
+          "title": "Kangrunaan a Linteg",
+          "detail": "2004 Konstitusion (nasuspinde (2021))"
+        },
+        {
+          "year": "2018",
+          "title": "Eleksion nga Iwanwan",
+          "detail": "2018-10-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "Konsultatibo / Lokal",
+          "body": "Opisial a listaan dagiti botante nga agtawen N/A iti babaen ti linteg."
+        },
+        {
+          "kicker": "Panangidaulo ken Pannakatuding",
+          "title": "2004 Konstitusion (nasuspinde (2021))",
+          "body": "Kabul"
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Bicameral",
+          "body": "34 Provinces"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Apganistan — Konsultatibo / Lokal",
+          "body": "Kabul (2018-10-01)"
+        }
+      ]
+    },
+    "AM": {
+      "name": "Armenia",
+      "capital": "Yerevan",
+      "emb_name": "Armenia — Nawaya a Komision",
+      "emb_native": "Հայաստանի Հանրապետության կենտրոնական ընտրական հանձնաժողով",
+      "chamber_name": "Azgayin Zhoghov (National Assembly)",
+      "legal_citation": "Konstitusion (Armenia) (2015), Artikulo 194",
+      "legal_summary": "Ti Armenia — Nawaya a Komision ket maysa a Nawaya a Komision iti Yerevan. Batayan a linteg: Konstitusion (Armenia) (2015), Artikulo 194.",
+      "elections_conducted": "Iwanwanna ti eleksion para iti Azgayin Zhoghov (National Assembly) (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg.",
+      "leadership_and_tenure": "Konstitusion (Armenia) (2015), Artikulo 194 · Yerevan",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Armenia.",
+      "chamber_sub": "105 · West Asia",
+      "timeline": [
+        {
+          "year": "1995",
+          "title": "01 · Konstitusional a Batayan",
+          "detail": "Armenia — Nawaya a Komision (Yerevan)"
+        },
+        {
+          "year": "Charter",
+          "title": "Kangrunaan a Linteg",
+          "detail": "Konstitusion (Armenia) (2015), Artikulo 194"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "18",
+          "body": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg."
+        },
+        {
+          "kicker": "Eleksion nga Iwanwan",
+          "title": "List Proportional Representation",
+          "body": "Iwanwanna ti eleksion para iti Azgayin Zhoghov (National Assembly) (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Unicameral",
+          "body": "11 (10 Marzer & Yerevan Capital)"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Armenia — Nawaya a Komision",
+          "body": "Yerevan (2026-06-07)"
+        }
+      ]
+    },
+    "AZ": {
+      "name": "Aserbayyan",
+      "capital": "Baku",
+      "emb_name": "Aserbayyan — Nawaya a Komision",
+      "emb_native": "Azərbaycan Respublikasının Mərkəzi Seçki Komissiyası",
+      "chamber_name": "Milli Majlis (National Assembly)",
+      "legal_citation": "Konstitusion (Aserbayyan)",
+      "legal_summary": "Ti Aserbayyan — Nawaya a Komision ket maysa a Nawaya a Komision iti Baku. Batayan a linteg: Konstitusion (Aserbayyan).",
+      "elections_conducted": "Iwanwanna ti eleksion para iti Milli Majlis (National Assembly) (Unicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg.",
+      "leadership_and_tenure": "Konstitusion (Aserbayyan) · Baku",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Aserbayyan.",
+      "chamber_sub": "125 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · Konstitusional a Batayan",
+          "detail": "Aserbayyan — Nawaya a Komision (Baku)"
+        },
+        {
+          "year": "Charter",
+          "title": "Kangrunaan a Linteg",
+          "detail": "Konstitusion (Aserbayyan)"
+        },
+        {
+          "year": "2024",
+          "title": "Eleksion nga Iwanwan",
+          "detail": "2024-09-01"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "18",
+          "body": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg."
+        },
+        {
+          "kicker": "Eleksion nga Iwanwan",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Iwanwanna ti eleksion para iti Milli Majlis (National Assembly) (Unicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Unicameral",
+          "body": "66 Districts, 12 Cities & 1 Autonomous Republic (Nakhchivan)"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Aserbayyan — Nawaya a Komision",
+          "body": "Baku (2005-01-01)"
+        }
+      ]
+    },
+    "BD": {
+      "name": "Banglades",
+      "capital": "Dhaka",
+      "emb_name": "Banglades — Nawaya a Komision",
+      "emb_native": "বাংলাদেশ নির্বাচন কমিশন",
+      "chamber_name": "Jatiya Sangsad (Parliament)",
+      "legal_citation": "Konstitusion (Banglades), Dagiti Artikulo 118–126",
+      "legal_summary": "Ti Banglades — Nawaya a Komision ket maysa a Nawaya a Komision iti Dhaka. Batayan a linteg: Konstitusion (Banglades), Dagiti Artikulo 118–126.",
+      "elections_conducted": "Iwanwanna ti eleksion para iti Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg.",
+      "leadership_and_tenure": "Konstitusion (Banglades), Dagiti Artikulo 118–126 · Dhaka",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Banglades.",
+      "chamber_sub": "350 · South Asia",
+      "timeline": [
+        {
+          "year": "1972",
+          "title": "01 · Konstitusional a Batayan",
+          "detail": "Banglades — Nawaya a Komision (Dhaka)"
+        },
+        {
+          "year": "Charter",
+          "title": "Kangrunaan a Linteg",
+          "detail": "Konstitusion (Banglades), Dagiti Artikulo 118–126"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "18",
+          "body": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg."
+        },
+        {
+          "kicker": "Eleksion nga Iwanwan",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Iwanwanna ti eleksion para iti Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Unicameral",
+          "body": "8 Divisions (64 Districts)"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Banglades — Nawaya a Komision",
+          "body": "Dhaka (2026-02-12)"
+        }
+      ]
+    },
+    "BH": {
+      "name": "Bahrain",
+      "capital": "Manama",
+      "emb_name": "Bahrain — Gobierno / Ministri",
+      "emb_native": "اللجنة العليا للإشراف على سلامة الانتخاب",
+      "chamber_name": "Majlis Al-Nuwab (Council of Representatives)",
+      "legal_citation": "2002 Konstitusion (Bahrain)",
+      "legal_summary": "Ti Bahrain — Gobierno / Ministri ket maysa a Gobierno / Ministri iti Manama. Batayan a linteg: 2002 Konstitusion (Bahrain).",
+      "elections_conducted": "Iwanwanna ti eleksion para iti Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen 20 iti babaen ti linteg.",
+      "leadership_and_tenure": "2002 Konstitusion (Bahrain) · Manama",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Bahrain.",
+      "chamber_sub": "40 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · Konstitusional a Batayan",
+          "detail": "Bahrain — Gobierno / Ministri (Manama)"
+        },
+        {
+          "year": "Charter",
+          "title": "Kangrunaan a Linteg",
+          "detail": "2002 Konstitusion (Bahrain)"
+        },
+        {
+          "year": "2022",
+          "title": "Eleksion nga Iwanwan",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2022-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "20",
+          "body": "Opisial a listaan dagiti botante nga agtawen 20 iti babaen ti linteg."
+        },
+        {
+          "kicker": "Eleksion nga Iwanwan",
+          "title": "Two-Round Majority",
+          "body": "Iwanwanna ti eleksion para iti Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority)."
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Bicameral",
+          "body": "4 Governorates"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Bahrain — Gobierno / Ministri",
+          "body": "Manama (2022-11-01)"
+        }
+      ]
+    },
+    "BN": {
+      "name": "Brunei",
+      "capital": "Bandar Seri Begawan",
+      "emb_name": "Brunei — Konsultatibo / Lokal",
+      "emb_native": "Majlis Mesyuarat Negeri",
+      "chamber_name": "Majlis Mesyuarat Negara (Legislative Council)",
+      "legal_citation": "1959 Konstitusion (nasuspinde (1962))",
+      "legal_summary": "Ti Brunei — Konsultatibo / Lokal ket maysa a Konsultatibo / Lokal iti Bandar Seri Begawan. Batayan a linteg: 1959 Konstitusion (nasuspinde (1962)).",
+      "elections_conducted": "Iwanwanna ti eleksion para iti Majlis Mesyuarat Negara (Legislative Council) (Unicameral, Consultative (Appointed Council)).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen N/A iti babaen ti linteg.",
+      "leadership_and_tenure": "1959 Konstitusion (nasuspinde (1962)) · Bandar Seri Begawan",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Brunei.",
+      "chamber_sub": "Konsultatibo / Lokal",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Kangrunaan a Linteg",
+          "detail": "1959 Konstitusion (nasuspinde (1962))"
+        },
+        {
+          "year": "2023",
+          "title": "Eleksion nga Iwanwan",
+          "detail": "2023-01-20"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2023-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "Konsultatibo / Lokal",
+          "body": "Opisial a listaan dagiti botante nga agtawen N/A iti babaen ti linteg."
+        },
+        {
+          "kicker": "Panangidaulo ken Pannakatuding",
+          "title": "1959 Konstitusion (nasuspinde (1962))",
+          "body": "Bandar Seri Begawan"
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Unicameral",
+          "body": "4 Districts (Daerah)"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Brunei — Konsultatibo / Lokal",
+          "body": "Bandar Seri Begawan (2023-05-01)"
+        }
+      ]
+    },
+    "BT": {
+      "name": "Butan",
+      "capital": "Thimphu",
+      "emb_name": "Butan — Nawaya a Komision",
+      "emb_native": "རྒྱལ་ཡོངས་འོས་བསྡུའི་ལྷན་ཚོགས།",
+      "chamber_name": "Tshogdu (National Assembly)",
+      "legal_citation": "Konstitusion (Pagarian Butan), Artikulo 24",
+      "legal_summary": "Ti Butan — Nawaya a Komision ket maysa a Nawaya a Komision iti Thimphu. Batayan a linteg: Konstitusion (Pagarian Butan), Artikulo 24.",
+      "elections_conducted": "Iwanwanna ti eleksion para iti Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg.",
+      "leadership_and_tenure": "Konstitusion (Pagarian Butan), Artikulo 24 · Thimphu",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Butan.",
+      "chamber_sub": "47 · South Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Konstitusional a Batayan",
+          "detail": "Butan — Nawaya a Komision (Thimphu)"
+        },
+        {
+          "year": "Charter",
+          "title": "Kangrunaan a Linteg",
+          "detail": "Konstitusion (Pagarian Butan), Artikulo 24"
+        },
+        {
+          "year": "2024",
+          "title": "Eleksion nga Iwanwan",
+          "detail": "2024-01-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "18",
+          "body": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg."
+        },
+        {
+          "kicker": "Eleksion nga Iwanwan",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Iwanwanna ti eleksion para iti Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Bicameral",
+          "body": "20 Dzongkhags (Districts)"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Butan — Nawaya a Komision",
+          "body": "Thimphu (2018-10-01)"
+        }
+      ]
+    },
+    "CN": {
+      "name": "Tsina",
+      "capital": "Beijing",
+      "emb_name": "Tsina — Gobierno / Ministri",
+      "emb_native": "全国人民代表大会常务委员会",
+      "chamber_name": "Quanguo Renmin Daibiao Dahui (National People's Congress)",
+      "legal_citation": "Konstitusion (Republika ti Umili Tsina) (1982)",
+      "legal_summary": "Ti Tsina — Gobierno / Ministri ket maysa a Gobierno / Ministri iti Beijing. Batayan a linteg: Konstitusion (Republika ti Umili Tsina) (1982).",
+      "elections_conducted": "Iwanwanna ti eleksion para iti Quanguo Renmin Daibiao Dahui (National People's Congress) (Unicameral, Indirect Tiered Congress).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg.",
+      "leadership_and_tenure": "Konstitusion (Republika ti Umili Tsina) (1982) · Beijing",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Tsina.",
+      "chamber_sub": "2,977 · East Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · Konstitusional a Batayan",
+          "detail": "Tsina — Gobierno / Ministri (Beijing)"
+        },
+        {
+          "year": "Charter",
+          "title": "Kangrunaan a Linteg",
+          "detail": "Konstitusion (Republika ti Umili Tsina) (1982)"
+        },
+        {
+          "year": "2023",
+          "title": "Eleksion nga Iwanwan",
+          "detail": "2023-03-05"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "18",
+          "body": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg."
+        },
+        {
+          "kicker": "Eleksion nga Iwanwan",
+          "title": "Indirect Tiered Congress",
+          "body": "Iwanwanna ti eleksion para iti Quanguo Renmin Daibiao Dahui (National People's Congress) (Unicameral, Indirect Tiered Congress)."
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Unicameral",
+          "body": "34 (23 Provinces, 5 Autonomous Regions, 4 Municipalities & 2 SARs)"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Tsina — Gobierno / Ministri",
+          "body": "Beijing (2020-01-01)"
+        }
+      ]
+    },
+    "CY": {
+      "name": "Cyprus",
+      "capital": "Nicosia",
+      "emb_name": "Cyprus — Gobierno / Ministri",
+      "emb_native": "Κεντρική Υπηρεσία Εκλογών",
+      "chamber_name": "Vouli Antiprosopon (House of Representatives)",
+      "legal_citation": "Konstitusion (Republika Cyprus) (1960), Artikulo 62",
+      "legal_summary": "Ti Cyprus — Gobierno / Ministri ket maysa a Gobierno / Ministri iti Nicosia. Batayan a linteg: Konstitusion (Republika Cyprus) (1960), Artikulo 62.",
+      "elections_conducted": "Iwanwanna ti eleksion para iti Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg.",
+      "leadership_and_tenure": "Konstitusion (Republika Cyprus) (1960), Artikulo 62 · Nicosia",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Cyprus.",
+      "chamber_sub": "56 · West Asia",
+      "timeline": [
+        {
+          "year": "1960",
+          "title": "01 · Konstitusional a Batayan",
+          "detail": "Cyprus — Gobierno / Ministri (Nicosia)"
+        },
+        {
+          "year": "Charter",
+          "title": "Kangrunaan a Linteg",
+          "detail": "Konstitusion (Republika Cyprus) (1960), Artikulo 62"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "18",
+          "body": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg."
+        },
+        {
+          "kicker": "Eleksion nga Iwanwan",
+          "title": "List Proportional Representation",
+          "body": "Iwanwanna ti eleksion para iti Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Cyprus — Gobierno / Ministri",
+          "body": "Nicosia (2021-06-01)"
+        }
+      ]
+    },
+    "GE": {
+      "name": "Georgia",
+      "capital": "Tbilisi",
+      "emb_name": "Georgia — Nawaya a Komision",
+      "emb_native": "საქართველოს ცენტრალური საარჩევნო კომისია",
+      "chamber_name": "Sakartvelos Parlamenti (Parliament)",
+      "legal_citation": "Konstitusion (Georgia)",
+      "legal_summary": "Ti Georgia — Nawaya a Komision ket maysa a Nawaya a Komision iti Tbilisi. Batayan a linteg: Konstitusion (Georgia).",
+      "elections_conducted": "Iwanwanna ti eleksion para iti Sakartvelos Parlamenti (Parliament) (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg.",
+      "leadership_and_tenure": "Konstitusion (Georgia) · Tbilisi",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Georgia.",
+      "chamber_sub": "150 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · Konstitusional a Batayan",
+          "detail": "Georgia — Nawaya a Komision (Tbilisi)"
+        },
+        {
+          "year": "Charter",
+          "title": "Kangrunaan a Linteg",
+          "detail": "Konstitusion (Georgia)"
+        },
+        {
+          "year": "2024",
+          "title": "Eleksion nga Iwanwan",
+          "detail": "2024-10-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "18",
+          "body": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg."
+        },
+        {
+          "kicker": "Eleksion nga Iwanwan",
+          "title": "List Proportional Representation",
+          "body": "Iwanwanna ti eleksion para iti Sakartvelos Parlamenti (Parliament) (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Unicameral",
+          "body": "12 (9 Regions, 2 Autonomous Republics & Tbilisi Capital)"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Georgia — Nawaya a Komision",
+          "body": "Tbilisi (2005-01-01)"
+        }
+      ]
+    },
+    "ID": {
+      "name": "Indonesia",
+      "capital": "Jakarta",
+      "emb_name": "Indonesia — Nawaya a Komision",
+      "emb_native": "Komisi Pemilihan Umum Republik Indonesia",
+      "chamber_name": "Dewan Perwakilan Rakyat (House of Representatives)",
+      "legal_citation": "1945 Konstitusion (Artikulo 22E)",
+      "legal_summary": "Ti Indonesia — Nawaya a Komision ket maysa a Nawaya a Komision iti Jakarta. Batayan a linteg: 1945 Konstitusion (Artikulo 22E).",
+      "elections_conducted": "Iwanwanna ti eleksion para iti Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen 17 iti babaen ti linteg.",
+      "leadership_and_tenure": "1945 Konstitusion (Artikulo 22E) · Jakarta",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Indonesia.",
+      "chamber_sub": "580 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · Konstitusional a Batayan",
+          "detail": "Indonesia — Nawaya a Komision (Jakarta)"
+        },
+        {
+          "year": "Charter",
+          "title": "Kangrunaan a Linteg",
+          "detail": "1945 Konstitusion (Artikulo 22E)"
+        },
+        {
+          "year": "2024",
+          "title": "Eleksion nga Iwanwan",
+          "detail": "2024-02-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "17",
+          "body": "Opisial a listaan dagiti botante nga agtawen 17 iti babaen ti linteg."
+        },
+        {
+          "kicker": "Eleksion nga Iwanwan",
+          "title": "List Proportional Representation",
+          "body": "Iwanwanna ti eleksion para iti Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Unicameral",
+          "body": "38 Provinces (including Special Regions)"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Indonesia — Nawaya a Komision",
+          "body": "Jakarta (2024-02-01)"
+        }
+      ]
+    },
+    "IL": {
+      "name": "Israel",
+      "capital": "Herusalem",
+      "emb_name": "Israel — Nailalaok a Panangiwanwan",
+      "emb_native": "ועדת הבחירות המרכזית",
+      "chamber_name": "Knesset (Parliament)",
+      "legal_citation": "Batayan a Linteg: Knesset (1958)",
+      "legal_summary": "Ti Israel — Nailalaok a Panangiwanwan ket maysa a Nailalaok a Panangiwanwan iti Herusalem. Batayan a linteg: Batayan a Linteg: Knesset (1958).",
+      "elections_conducted": "Iwanwanna ti eleksion para iti Knesset (Parliament) (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg.",
+      "leadership_and_tenure": "Batayan a Linteg: Knesset (1958) · Herusalem",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Israel.",
+      "chamber_sub": "120 · West Asia",
+      "timeline": [
+        {
+          "year": "1949",
+          "title": "01 · Konstitusional a Batayan",
+          "detail": "Israel — Nailalaok a Panangiwanwan (Herusalem)"
+        },
+        {
+          "year": "Charter",
+          "title": "Kangrunaan a Linteg",
+          "detail": "Batayan a Linteg: Knesset (1958)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "18",
+          "body": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg."
+        },
+        {
+          "kicker": "Eleksion nga Iwanwan",
+          "title": "List Proportional Representation",
+          "body": "Iwanwanna ti eleksion para iti Knesset (Parliament) (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Israel — Nailalaok a Panangiwanwan",
+          "body": "Herusalem (2005-01-01)"
+        }
+      ]
+    },
+    "IN": {
+      "name": "India",
+      "capital": "New Delhi",
+      "emb_name": "India — Nawaya a Komision",
+      "emb_native": "भारत निर्वाचन आयोग",
+      "chamber_name": "Lok Sabha (House of the People)",
+      "legal_citation": "Konstitusion (India), Artikulo 324",
+      "legal_summary": "Ti India — Nawaya a Komision ket maysa a Nawaya a Komision iti New Delhi. Batayan a linteg: Konstitusion (India), Artikulo 324.",
+      "elections_conducted": "Iwanwanna ti eleksion para iti Lok Sabha (House of the People) (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg.",
+      "leadership_and_tenure": "Konstitusion (India), Artikulo 324 · New Delhi",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti India.",
+      "chamber_sub": "543 · South Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · Konstitusional a Batayan",
+          "detail": "Konstitusion (India), Artikulo 324 · 1950"
+        },
+        {
+          "year": "1951",
+          "title": "Kangrunaan a Linteg",
+          "detail": "India — Nawaya a Komision · 1951"
+        },
+        {
+          "year": "2013",
+          "title": "EVM + VVPAT",
+          "detail": "EVM + VVPAT · 2013"
+        },
+        {
+          "year": "2023",
+          "title": "Panangidaulo ken Pannakatuding",
+          "detail": "India — Nawaya a Komision · 2023"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "18",
+          "body": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg."
+        },
+        {
+          "kicker": "Eleksion nga Iwanwan",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Iwanwanna ti eleksion para iti Lok Sabha (House of the People) (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Bicameral",
+          "body": "36 (28 States & 8 Union Territories)"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "India — Nawaya a Komision",
+          "body": "New Delhi (2022-08-01)"
+        }
+      ]
+    },
+    "IQ": {
+      "name": "Irak",
+      "capital": "Baghdad",
+      "emb_name": "Irak — Nawaya a Komision",
+      "emb_native": "المفوضية العليا المستقلة للانتخابات",
+      "chamber_name": "Council of Representatives of Iraq",
+      "legal_citation": "2005 Konstitusion (Irak), Artikulo 102",
+      "legal_summary": "Ti Irak — Nawaya a Komision ket maysa a Nawaya a Komision iti Baghdad. Batayan a linteg: 2005 Konstitusion (Irak), Artikulo 102.",
+      "elections_conducted": "Iwanwanna ti eleksion para iti Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg.",
+      "leadership_and_tenure": "2005 Konstitusion (Irak), Artikulo 102 · Baghdad",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Irak.",
+      "chamber_sub": "329 · West Asia",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · Konstitusional a Batayan",
+          "detail": "Irak — Nawaya a Komision (Baghdad)"
+        },
+        {
+          "year": "Charter",
+          "title": "Kangrunaan a Linteg",
+          "detail": "2005 Konstitusion (Irak), Artikulo 102"
+        },
+        {
+          "year": "2025",
+          "title": "Eleksion nga Iwanwan",
+          "detail": "2025-11-11"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2022-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "18",
+          "body": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg."
+        },
+        {
+          "kicker": "Eleksion nga Iwanwan",
+          "title": "Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)",
+          "body": "Iwanwanna ti eleksion para iti Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7))."
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Unicameral",
+          "body": "19 Governorates (including 4 in Kurdistan Region)"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Irak — Nawaya a Komision",
+          "body": "Baghdad (2022-01-01)"
+        }
+      ]
+    },
+    "IR": {
+      "name": "Iran",
+      "capital": "Tehran",
+      "emb_name": "Iran — Nailalaok a Panangiwanwan",
+      "emb_native": "شورای نگهبان و ستاد انتخابات کشور",
+      "chamber_name": "Majles Shoraye Eslami (Islamic Parliament of Iran)",
+      "legal_citation": "Konstitusion (Islamiko a Republika Iran), Artikulo 99",
+      "legal_summary": "Ti Iran — Nailalaok a Panangiwanwan ket maysa a Nailalaok a Panangiwanwan iti Tehran. Batayan a linteg: Konstitusion (Islamiko a Republika Iran), Artikulo 99.",
+      "elections_conducted": "Iwanwanna ti eleksion para iti Majles Shoraye Eslami (Islamic Parliament of Iran) (Unicameral, Two-Round Majority).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg.",
+      "leadership_and_tenure": "Konstitusion (Islamiko a Republika Iran), Artikulo 99 · Tehran",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Iran.",
+      "chamber_sub": "290 · South Asia",
+      "timeline": [
+        {
+          "year": "1979",
+          "title": "01 · Konstitusional a Batayan",
+          "detail": "Iran — Nailalaok a Panangiwanwan (Tehran)"
+        },
+        {
+          "year": "Charter",
+          "title": "Kangrunaan a Linteg",
+          "detail": "Konstitusion (Islamiko a Republika Iran), Artikulo 99"
+        },
+        {
+          "year": "2024",
+          "title": "Eleksion nga Iwanwan",
+          "detail": "2024-05-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2022-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "18",
+          "body": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg."
+        },
+        {
+          "kicker": "Eleksion nga Iwanwan",
+          "title": "Two-Round Majority",
+          "body": "Iwanwanna ti eleksion para iti Majles Shoraye Eslami (Islamic Parliament of Iran) (Unicameral, Two-Round Majority)."
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Unicameral",
+          "body": "31 Provinces"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Iran — Nailalaok a Panangiwanwan",
+          "body": "Tehran (2022-05-01)"
+        }
+      ]
+    },
+    "JO": {
+      "name": "Hordania",
+      "capital": "Amman",
+      "emb_name": "Hordania — Nawaya a Komision",
+      "emb_native": "الهيئة المستقلة للانتخاب",
+      "chamber_name": "Majlis Al-Nuwaab (House of Representatives)",
+      "legal_citation": "Konstitusion (Hordania) (2011 Dagiti Panagbalbaliw), Artikulo 67",
+      "legal_summary": "Ti Hordania — Nawaya a Komision ket maysa a Nawaya a Komision iti Amman. Batayan a linteg: Konstitusion (Hordania) (2011 Dagiti Panagbalbaliw), Artikulo 67.",
+      "elections_conducted": "Iwanwanna ti eleksion para iti Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg.",
+      "leadership_and_tenure": "Konstitusion (Hordania) (2011 Dagiti Panagbalbaliw), Artikulo 67 · Amman",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Hordania.",
+      "chamber_sub": "138 · West Asia",
+      "timeline": [
+        {
+          "year": "2012",
+          "title": "01 · Konstitusional a Batayan",
+          "detail": "Hordania — Nawaya a Komision (Amman)"
+        },
+        {
+          "year": "Charter",
+          "title": "Kangrunaan a Linteg",
+          "detail": "Konstitusion (Hordania) (2011 Dagiti Panagbalbaliw), Artikulo 67"
+        },
+        {
+          "year": "2024",
+          "title": "Eleksion nga Iwanwan",
+          "detail": "2024-09-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2024-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "18",
+          "body": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg."
+        },
+        {
+          "kicker": "Eleksion nga Iwanwan",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Iwanwanna ti eleksion para iti Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot)."
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Bicameral",
+          "body": "12 Governorates"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Hordania — Nawaya a Komision",
+          "body": "Amman (2024-10-01)"
+        }
+      ]
+    },
+    "JP": {
+      "name": "Hapon",
+      "capital": "Tokyo",
+      "emb_name": "Hapon — Gobierno / Ministri",
+      "emb_native": "中央選挙管理会",
+      "chamber_name": "Shugiin (House of Representatives)",
+      "legal_citation": "Konstitusion (Hapon) (1947), Dagiti Artikulo 43–47",
+      "legal_summary": "Ti Hapon — Gobierno / Ministri ket maysa a Gobierno / Ministri iti Tokyo. Batayan a linteg: Konstitusion (Hapon) (1947), Dagiti Artikulo 43–47.",
+      "elections_conducted": "Iwanwanna ti eleksion para iti Shugiin (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg.",
+      "leadership_and_tenure": "Konstitusion (Hapon) (1947), Dagiti Artikulo 43–47 · Tokyo",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Hapon.",
+      "chamber_sub": "465 · East Asia",
+      "timeline": [
+        {
+          "year": "1952",
+          "title": "01 · Konstitusional a Batayan",
+          "detail": "Hapon — Gobierno / Ministri (Tokyo)"
+        },
+        {
+          "year": "Charter",
+          "title": "Kangrunaan a Linteg",
+          "detail": "Konstitusion (Hapon) (1947), Dagiti Artikulo 43–47"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "18",
+          "body": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg."
+        },
+        {
+          "kicker": "Eleksion nga Iwanwan",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Iwanwanna ti eleksion para iti Shugiin (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot)."
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Bicameral",
+          "body": "47 Prefectures"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Hapon — Gobierno / Ministri",
+          "body": "Tokyo (2022-07-01)"
+        }
+      ]
+    },
+    "KG": {
+      "name": "Kirgistan",
+      "capital": "Bishkek",
+      "emb_name": "Kirgistan — Nawaya a Komision",
+      "emb_native": "Кыргыз Республикасынын Борбордук шайлоо комиссиясы",
+      "chamber_name": "Jogorku Kenesh (Supreme Council)",
+      "legal_citation": "Konstitusion (Kirgistan) (2021), Dagiti Artikulo 2 & 107",
+      "legal_summary": "Ti Kirgistan — Nawaya a Komision ket maysa a Nawaya a Komision iti Bishkek. Batayan a linteg: Konstitusion (Kirgistan) (2021), Dagiti Artikulo 2 & 107.",
+      "elections_conducted": "Iwanwanna ti eleksion para iti Jogorku Kenesh (Supreme Council) (Unicameral, Single Non-Transferable Vote (SNTV)).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg.",
+      "leadership_and_tenure": "Konstitusion (Kirgistan) (2021), Dagiti Artikulo 2 & 107 · Bishkek",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Kirgistan.",
+      "chamber_sub": "90 · Central Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · Konstitusional a Batayan",
+          "detail": "Kirgistan — Nawaya a Komision (Bishkek)"
+        },
+        {
+          "year": "Charter",
+          "title": "Kangrunaan a Linteg",
+          "detail": "Konstitusion (Kirgistan) (2021), Dagiti Artikulo 2 & 107"
+        },
+        {
+          "year": "2025",
+          "title": "Eleksion nga Iwanwan",
+          "detail": "2025-11-30"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2021-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "18",
+          "body": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg."
+        },
+        {
+          "kicker": "Eleksion nga Iwanwan",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Iwanwanna ti eleksion para iti Jogorku Kenesh (Supreme Council) (Unicameral, Single Non-Transferable Vote (SNTV))."
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Unicameral",
+          "body": "9 (7 Regions & 2 Cities: Bishkek, Osh)"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Kirgistan — Nawaya a Komision",
+          "body": "Bishkek (2021-11-01)"
+        }
+      ]
+    },
+    "KH": {
+      "name": "Kamboya",
+      "capital": "Phnom Penh",
+      "emb_name": "Kamboya — Nawaya a Komision",
+      "emb_native": "គណៈកម្មាធិការជាតិរៀបចំការបោះឆ្នោត",
+      "chamber_name": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly)",
+      "legal_citation": "Konstitusion (Kamboya) (Artikulo 150 Baro)",
+      "legal_summary": "Ti Kamboya — Nawaya a Komision ket maysa a Nawaya a Komision iti Phnom Penh. Batayan a linteg: Konstitusion (Kamboya) (Artikulo 150 Baro).",
+      "elections_conducted": "Iwanwanna ti eleksion para iti Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg.",
+      "leadership_and_tenure": "Konstitusion (Kamboya) (Artikulo 150 Baro) · Phnom Penh",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Kamboya.",
+      "chamber_sub": "125 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1997",
+          "title": "01 · Konstitusional a Batayan",
+          "detail": "Kamboya — Nawaya a Komision (Phnom Penh)"
+        },
+        {
+          "year": "Charter",
+          "title": "Kangrunaan a Linteg",
+          "detail": "Konstitusion (Kamboya) (Artikulo 150 Baro)"
+        },
+        {
+          "year": "2023",
+          "title": "Eleksion nga Iwanwan",
+          "detail": "2023-07-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2019-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "18",
+          "body": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg."
+        },
+        {
+          "kicker": "Eleksion nga Iwanwan",
+          "title": "List Proportional Representation",
+          "body": "Iwanwanna ti eleksion para iti Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Bicameral",
+          "body": "25 (24 Provinces & Phnom Penh Municipality)"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Kamboya — Nawaya a Komision",
+          "body": "Phnom Penh (2019-12-01)"
+        }
+      ]
+    },
+    "KP": {
+      "name": "Amianan a Korea",
+      "capital": "Pyongyang",
+      "emb_name": "Amianan a Korea — Gobierno / Ministri",
+      "emb_native": "조선민주주의인민공화국 중앙선거지도위원회",
+      "chamber_name": "Choe Go In Min Hoe Ui (Supreme People's Assembly)",
+      "legal_citation": "Sosialista a Konstitusion (Amianan a Korea)",
+      "legal_summary": "Ti Amianan a Korea — Gobierno / Ministri ket maysa a Gobierno / Ministri iti Pyongyang. Batayan a linteg: Sosialista a Konstitusion (Amianan a Korea).",
+      "elections_conducted": "Iwanwanna ti eleksion para iti Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided)).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen 17 iti babaen ti linteg.",
+      "leadership_and_tenure": "Sosialista a Konstitusion (Amianan a Korea) · Pyongyang",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Amianan a Korea.",
+      "chamber_sub": "687 · East Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Kangrunaan a Linteg",
+          "detail": "Sosialista a Konstitusion (Amianan a Korea)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "17",
+          "body": "Opisial a listaan dagiti botante nga agtawen 17 iti babaen ti linteg."
+        },
+        {
+          "kicker": "Eleksion nga Iwanwan",
+          "title": "Single-Candidate Constituency (State-Guided)",
+          "body": "Iwanwanna ti eleksion para iti Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided))."
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Unicameral",
+          "body": "9 Provinces & 4 Special Cities"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Amianan a Korea — Gobierno / Ministri",
+          "body": "Pyongyang (2005-01-01)"
+        }
+      ]
+    },
+    "KR": {
+      "name": "Abagatan a Korea",
+      "capital": "Seoul",
+      "emb_name": "Abagatan a Korea — Nawaya a Komision",
+      "emb_native": "중앙선거관리위원회",
+      "chamber_name": "Kuk Hoe (National Assembly)",
+      "legal_citation": "Konstitusion Republika Korea, Dagiti Artikulo 114–116",
+      "legal_summary": "Ti Abagatan a Korea — Nawaya a Komision ket maysa a Nawaya a Komision iti Seoul. Batayan a linteg: Konstitusion Republika Korea, Dagiti Artikulo 114–116.",
+      "elections_conducted": "Iwanwanna ti eleksion para iti Kuk Hoe (National Assembly) (Unicameral, Semi-Mixed-Member Proportional).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg.",
+      "leadership_and_tenure": "Konstitusion Republika Korea, Dagiti Artikulo 114–116 · Seoul",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Abagatan a Korea.",
+      "chamber_sub": "300 · East Asia",
+      "timeline": [
+        {
+          "year": "1963",
+          "title": "01 · Konstitusional a Batayan",
+          "detail": "Abagatan a Korea — Nawaya a Komision (Seoul)"
+        },
+        {
+          "year": "Charter",
+          "title": "Kangrunaan a Linteg",
+          "detail": "Konstitusion Republika Korea, Dagiti Artikulo 114–116"
+        },
+        {
+          "year": "2024",
+          "title": "Eleksion nga Iwanwan",
+          "detail": "2024-04-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "18",
+          "body": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg."
+        },
+        {
+          "kicker": "Eleksion nga Iwanwan",
+          "title": "Semi-Mixed-Member Proportional",
+          "body": "Iwanwanna ti eleksion para iti Kuk Hoe (National Assembly) (Unicameral, Semi-Mixed-Member Proportional)."
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Unicameral",
+          "body": "17 (9 Provinces, 6 Metropolitan Cities, 1 Special City & 1 Self-Governing City)"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Abagatan a Korea — Nawaya a Komision",
+          "body": "Seoul (2005-01-01)"
+        }
+      ]
+    },
+    "KW": {
+      "name": "Kuwait",
+      "capital": "Siudad ti Kuwait",
+      "emb_name": "Kuwait — Gobierno / Ministri",
+      "emb_native": "إدارة شؤون الانتخابات",
+      "chamber_name": "Majles Al-Ommah (National Assembly)",
+      "legal_citation": "1962 Konstitusion (Kuwait) (nasuspinde (2024))",
+      "legal_summary": "Ti Kuwait — Gobierno / Ministri ket maysa a Gobierno / Ministri iti Siudad ti Kuwait. Batayan a linteg: 1962 Konstitusion (Kuwait) (nasuspinde (2024)).",
+      "elections_conducted": "Iwanwanna ti eleksion para iti Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV)).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen 21 iti babaen ti linteg.",
+      "leadership_and_tenure": "1962 Konstitusion (Kuwait) (nasuspinde (2024)) · Siudad ti Kuwait",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Kuwait.",
+      "chamber_sub": "65 · West Asia",
+      "timeline": [
+        {
+          "year": "1962",
+          "title": "01 · Konstitusional a Batayan",
+          "detail": "Kuwait — Gobierno / Ministri (Siudad ti Kuwait)"
+        },
+        {
+          "year": "Charter",
+          "title": "Kangrunaan a Linteg",
+          "detail": "1962 Konstitusion (Kuwait) (nasuspinde (2024))"
+        },
+        {
+          "year": "2024",
+          "title": "Eleksion nga Iwanwan",
+          "detail": "2024-04-04"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "21",
+          "body": "Opisial a listaan dagiti botante nga agtawen 21 iti babaen ti linteg."
+        },
+        {
+          "kicker": "Eleksion nga Iwanwan",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Iwanwanna ti eleksion para iti Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV))."
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Unicameral",
+          "body": "6 Governorates"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Kuwait — Gobierno / Ministri",
+          "body": "Siudad ti Kuwait (2024-02-01)"
+        }
+      ]
+    },
+    "KZ": {
+      "name": "Kazakhstan",
+      "capital": "Astana",
+      "emb_name": "Kazakhstan — Nawaya a Komision",
+      "emb_native": "Қазақстан Республикасы Орталық сайлау комиссиясы",
+      "chamber_name": "Kurultai",
+      "legal_citation": "2026 nabaliwan Konstitusion (Kazakhstan)",
+      "legal_summary": "Ti Kazakhstan — Nawaya a Komision ket maysa a Nawaya a Komision iti Astana. Batayan a linteg: 2026 nabaliwan Konstitusion (Kazakhstan).",
+      "elections_conducted": "Iwanwanna ti eleksion para iti Kurultai (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg.",
+      "leadership_and_tenure": "2026 nabaliwan Konstitusion (Kazakhstan) · Astana",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Kazakhstan.",
+      "chamber_sub": "145 · Central Asia",
+      "timeline": [
+        {
+          "year": "1993",
+          "title": "Eleksion nga Iwanwan",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "1995",
+          "title": "01 · Konstitusional a Batayan",
+          "detail": "Kazakhstan — Nawaya a Komision (Astana)"
+        },
+        {
+          "year": "2023",
+          "title": "Eleksion nga Iwanwan",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2026-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "18",
+          "body": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg."
+        },
+        {
+          "kicker": "Eleksion nga Iwanwan",
+          "title": "List Proportional Representation",
+          "body": "Iwanwanna ti eleksion para iti Kurultai (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Unicameral",
+          "body": "20 (17 Regions & 3 Cities: Astana, Almaty, Shymkent)"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Kazakhstan — Nawaya a Komision",
+          "body": "Astana (2026-07-01)"
+        }
+      ]
+    },
+    "LA": {
+      "name": "Laos",
+      "capital": "Bientian",
+      "emb_name": "Laos — Gobierno / Ministri",
+      "emb_native": "ຄະນະກຳມະການເລືອກຕັ້ງລະດັບຊາດ",
+      "chamber_name": "Sapha Heng Xat (National Assembly)",
+      "legal_citation": "Konstitusion (Laos)",
+      "legal_summary": "Ti Laos — Gobierno / Ministri ket maysa a Gobierno / Ministri iti Bientian. Batayan a linteg: Konstitusion (Laos).",
+      "elections_conducted": "Iwanwanna ti eleksion para iti Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg.",
+      "leadership_and_tenure": "Konstitusion (Laos) · Bientian",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Laos.",
+      "chamber_sub": "175 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Kangrunaan a Linteg",
+          "detail": "Konstitusion (Laos)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "18",
+          "body": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg."
+        },
+        {
+          "kicker": "Eleksion nga Iwanwan",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Iwanwanna ti eleksion para iti Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Unicameral",
+          "body": "18 (17 Provinces & Vientiane Prefecture)"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Laos — Gobierno / Ministri",
+          "body": "Bientian (2026-02-22)"
+        }
+      ]
+    },
+    "LB": {
+      "name": "Lebanon",
+      "capital": "Beirut",
+      "emb_name": "Lebanon — Nailalaok a Panangiwanwan",
+      "emb_native": "هيئة الإشراف على الانتخابات",
+      "chamber_name": "Majlis Al-Nuwwab (National Assembly)",
+      "legal_citation": "Konstitusion (Lebanon)",
+      "legal_summary": "Ti Lebanon — Nailalaok a Panangiwanwan ket maysa a Nailalaok a Panangiwanwan iti Beirut. Batayan a linteg: Konstitusion (Lebanon).",
+      "elections_conducted": "Iwanwanna ti eleksion para iti Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen 21 iti babaen ti linteg.",
+      "leadership_and_tenure": "Konstitusion (Lebanon) · Beirut",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Lebanon.",
+      "chamber_sub": "128 · West Asia",
+      "timeline": [
+        {
+          "year": "2017",
+          "title": "01 · Konstitusional a Batayan",
+          "detail": "Lebanon — Nailalaok a Panangiwanwan (Beirut)"
+        },
+        {
+          "year": "Charter",
+          "title": "Kangrunaan a Linteg",
+          "detail": "Konstitusion (Lebanon)"
+        },
+        {
+          "year": "2022",
+          "title": "Eleksion nga Iwanwan",
+          "detail": "2022-05-15"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "21",
+          "body": "Opisial a listaan dagiti botante nga agtawen 21 iti babaen ti linteg."
+        },
+        {
+          "kicker": "Eleksion nga Iwanwan",
+          "title": "List Proportional Representation",
+          "body": "Iwanwanna ti eleksion para iti Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Unicameral",
+          "body": "9 Governorates"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Lebanon — Nailalaok a Panangiwanwan",
+          "body": "Beirut (2020-01-01)"
+        }
+      ]
+    },
+    "LK": {
+      "name": "Sri Lanka",
+      "capital": "Sri Jayawardenepura Kotte",
+      "emb_name": "Sri Lanka — Nawaya a Komision",
+      "emb_native": "මැතිවරණ කොමිෂන් සභාව",
+      "chamber_name": "Parliament",
+      "legal_citation": "Konstitusion (Sri Lanka), Kapitulo XIV A (19th & 21st Dagiti Panagbalbaliw)",
+      "legal_summary": "Ti Sri Lanka — Nawaya a Komision ket maysa a Nawaya a Komision iti Sri Jayawardenepura Kotte. Batayan a linteg: Konstitusion (Sri Lanka), Kapitulo XIV A (19th & 21st Dagiti Panagbalbaliw).",
+      "elections_conducted": "Iwanwanna ti eleksion para iti Parliament (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg.",
+      "leadership_and_tenure": "Konstitusion (Sri Lanka), Kapitulo XIV A (19th & 21st Dagiti Panagbalbaliw) · Sri Jayawardenepura Kotte",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Sri Lanka.",
+      "chamber_sub": "225 · South Asia",
+      "timeline": [
+        {
+          "year": "2015",
+          "title": "01 · Konstitusional a Batayan",
+          "detail": "Sri Lanka — Nawaya a Komision (Sri Jayawardenepura Kotte)"
+        },
+        {
+          "year": "Charter",
+          "title": "Kangrunaan a Linteg",
+          "detail": "Konstitusion (Sri Lanka), Kapitulo XIV A (19th & 21st Dagiti Panagbalbaliw)"
+        },
+        {
+          "year": "2024",
+          "title": "Eleksion nga Iwanwan",
+          "detail": "2024-11-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "18",
+          "body": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg."
+        },
+        {
+          "kicker": "Eleksion nga Iwanwan",
+          "title": "List Proportional Representation",
+          "body": "Iwanwanna ti eleksion para iti Parliament (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Unicameral",
+          "body": "9 Provinces (25 Districts)"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Sri Lanka — Nawaya a Komision",
+          "body": "Sri Jayawardenepura Kotte (2005-01-01)"
+        }
+      ]
+    },
+    "MM": {
+      "name": "Myanmar",
+      "capital": "Nepido",
+      "emb_name": "Myanmar — Gobierno / Ministri",
+      "emb_native": "ပြည်ထောင်စု ရွေးကောက်ပွဲ ကော်မရှင်",
+      "chamber_name": "Pyithu Hluttaw (House of Representatives)",
+      "legal_citation": "2008 Konstitusion (Dagiti Artikulo 398–403)",
+      "legal_summary": "Ti Myanmar — Gobierno / Ministri ket maysa a Gobierno / Ministri iti Nepido. Batayan a linteg: 2008 Konstitusion (Dagiti Artikulo 398–403).",
+      "elections_conducted": "Iwanwanna ti eleksion para iti Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg.",
+      "leadership_and_tenure": "2008 Konstitusion (Dagiti Artikulo 398–403) · Nepido",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Myanmar.",
+      "chamber_sub": "440 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2010",
+          "title": "01 · Konstitusional a Batayan",
+          "detail": "Myanmar — Gobierno / Ministri (Nepido)"
+        },
+        {
+          "year": "Charter",
+          "title": "Kangrunaan a Linteg",
+          "detail": "2008 Konstitusion (Dagiti Artikulo 398–403)"
+        },
+        {
+          "year": "2020",
+          "title": "Eleksion nga Iwanwan",
+          "detail": "2020-11-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2022-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "18",
+          "body": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg."
+        },
+        {
+          "kicker": "Eleksion nga Iwanwan",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Iwanwanna ti eleksion para iti Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Bicameral",
+          "body": "15 (7 Regions, 7 States & Naypyidaw Union Territory)"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Myanmar — Gobierno / Ministri",
+          "body": "Nepido (2022-03-01)"
+        }
+      ]
+    },
+    "MN": {
+      "name": "Monggolia",
+      "capital": "Ulaanbaatar",
+      "emb_name": "Monggolia — Nawaya a Komision",
+      "emb_native": "Монгол Улсын Сонгуулийн Ерөнхий Хороо",
+      "chamber_name": "Ulsiin Ih Hural (State Great Hural)",
+      "legal_citation": "Konstitusion (Monggolia) (1992)",
+      "legal_summary": "Ti Monggolia — Nawaya a Komision ket maysa a Nawaya a Komision iti Ulaanbaatar. Batayan a linteg: Konstitusion (Monggolia) (1992).",
+      "elections_conducted": "Iwanwanna ti eleksion para iti Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg.",
+      "leadership_and_tenure": "Konstitusion (Monggolia) (1992) · Ulaanbaatar",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Monggolia.",
+      "chamber_sub": "126 · East Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Konstitusional a Batayan",
+          "detail": "Monggolia — Nawaya a Komision (Ulaanbaatar)"
+        },
+        {
+          "year": "Charter",
+          "title": "Kangrunaan a Linteg",
+          "detail": "Konstitusion (Monggolia) (1992)"
+        },
+        {
+          "year": "2024",
+          "title": "Eleksion nga Iwanwan",
+          "detail": "2024-06-28"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2024-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "18",
+          "body": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg."
+        },
+        {
+          "kicker": "Eleksion nga Iwanwan",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Iwanwanna ti eleksion para iti Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot)."
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Unicameral",
+          "body": "22 (21 Aimags & Ulaanbaatar Capital City)"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Monggolia — Nawaya a Komision",
+          "body": "Ulaanbaatar (2024-06-01)"
+        }
+      ]
+    },
+    "MV": {
+      "name": "Maldibas",
+      "capital": "Malé",
+      "emb_name": "Maldibas — Nawaya a Komision",
+      "emb_native": "އިލެކްޝަންސް ކޮމިޝަން",
+      "chamber_name": "Majlis (People's Majlis)",
+      "legal_citation": "Konstitusion (Republika Maldibas) (2008), Dagiti Artikulo 167–178",
+      "legal_summary": "Ti Maldibas — Nawaya a Komision ket maysa a Nawaya a Komision iti Malé. Batayan a linteg: Konstitusion (Republika Maldibas) (2008), Dagiti Artikulo 167–178.",
+      "elections_conducted": "Iwanwanna ti eleksion para iti Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg.",
+      "leadership_and_tenure": "Konstitusion (Republika Maldibas) (2008), Dagiti Artikulo 167–178 · Malé",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Maldibas.",
+      "chamber_sub": "93 · South Asia",
+      "timeline": [
+        {
+          "year": "2008",
+          "title": "01 · Konstitusional a Batayan",
+          "detail": "Maldibas — Nawaya a Komision (Malé)"
+        },
+        {
+          "year": "Charter",
+          "title": "Kangrunaan a Linteg",
+          "detail": "Konstitusion (Republika Maldibas) (2008), Dagiti Artikulo 167–178"
+        },
+        {
+          "year": "2024",
+          "title": "Eleksion nga Iwanwan",
+          "detail": "2024-04-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "18",
+          "body": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg."
+        },
+        {
+          "kicker": "Eleksion nga Iwanwan",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Iwanwanna ti eleksion para iti Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Unicameral",
+          "body": "20 Atolls & 5 Cities"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Maldibas — Nawaya a Komision",
+          "body": "Malé (2024-04-01)"
+        }
+      ]
+    },
+    "MY": {
+      "name": "Malaysia",
+      "capital": "Kuala Lumpur",
+      "emb_name": "Malaysia — Nawaya a Komision",
+      "emb_native": "Suruhanjaya Pilihan Raya Malaysia",
+      "chamber_name": "Dewan Rakyat (House of Representatives)",
+      "legal_citation": "Pederal a Konstitusion (Malaysia), Dagiti Artikulo 113–120",
+      "legal_summary": "Ti Malaysia — Nawaya a Komision ket maysa a Nawaya a Komision iti Kuala Lumpur. Batayan a linteg: Pederal a Konstitusion (Malaysia), Dagiti Artikulo 113–120.",
+      "elections_conducted": "Iwanwanna ti eleksion para iti Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg.",
+      "leadership_and_tenure": "Pederal a Konstitusion (Malaysia), Dagiti Artikulo 113–120 · Kuala Lumpur",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Malaysia.",
+      "chamber_sub": "223 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1957",
+          "title": "01 · Konstitusional a Batayan",
+          "detail": "Malaysia — Nawaya a Komision (Kuala Lumpur)"
+        },
+        {
+          "year": "Charter",
+          "title": "Kangrunaan a Linteg",
+          "detail": "Pederal a Konstitusion (Malaysia), Dagiti Artikulo 113–120"
+        },
+        {
+          "year": "2022",
+          "title": "Eleksion nga Iwanwan",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2022-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "18",
+          "body": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg."
+        },
+        {
+          "kicker": "Eleksion nga Iwanwan",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Iwanwanna ti eleksion para iti Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Bicameral",
+          "body": "16 (13 States & 3 Federal Territories)"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Malaysia — Nawaya a Komision",
+          "body": "Kuala Lumpur (2022-12-01)"
+        }
+      ]
+    },
+    "NP": {
+      "name": "Nepal",
+      "capital": "Katmandu",
+      "emb_name": "Nepal — Nawaya a Komision",
+      "emb_native": "निर्वाचन आयोग, नेपाल",
+      "chamber_name": "Pratinidhi Sabha (House of Representatives)",
+      "legal_citation": "Konstitusion (Nepal) (2015), Paset 24 (Dagiti Artikulo 245–247)",
+      "legal_summary": "Ti Nepal — Nawaya a Komision ket maysa a Nawaya a Komision iti Katmandu. Batayan a linteg: Konstitusion (Nepal) (2015), Paset 24 (Dagiti Artikulo 245–247).",
+      "elections_conducted": "Iwanwanna ti eleksion para iti Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg.",
+      "leadership_and_tenure": "Konstitusion (Nepal) (2015), Paset 24 (Dagiti Artikulo 245–247) · Katmandu",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Nepal.",
+      "chamber_sub": "275 · South Asia",
+      "timeline": [
+        {
+          "year": "1951",
+          "title": "01 · Konstitusional a Batayan",
+          "detail": "Nepal — Nawaya a Komision (Katmandu)"
+        },
+        {
+          "year": "Charter",
+          "title": "Kangrunaan a Linteg",
+          "detail": "Konstitusion (Nepal) (2015), Paset 24 (Dagiti Artikulo 245–247)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "18",
+          "body": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg."
+        },
+        {
+          "kicker": "Eleksion nga Iwanwan",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Iwanwanna ti eleksion para iti Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR))."
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Bicameral",
+          "body": "7 Provinces (77 Districts)"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Nepal — Nawaya a Komision",
+          "body": "Katmandu (2026-01-25)"
+        }
+      ]
+    },
+    "OM": {
+      "name": "Oman",
+      "capital": "Muscat",
+      "emb_name": "Oman — Gobierno / Ministri",
+      "emb_native": "اللجنة الرئيسية للانتخابات",
+      "chamber_name": "Majles A'Shura (Shura Council)",
+      "legal_citation": "Batayan a Pagannurotan (Estado) (2021 Naarian a Dekreto)",
+      "legal_summary": "Ti Oman — Gobierno / Ministri ket maysa a Gobierno / Ministri iti Muscat. Batayan a linteg: Batayan a Pagannurotan (Estado) (2021 Naarian a Dekreto).",
+      "elections_conducted": "Iwanwanna ti eleksion para iti Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen 21 iti babaen ti linteg.",
+      "leadership_and_tenure": "Batayan a Pagannurotan (Estado) (2021 Naarian a Dekreto) · Muscat",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Oman.",
+      "chamber_sub": "90 · West Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · Konstitusional a Batayan",
+          "detail": "Oman — Gobierno / Ministri (Muscat)"
+        },
+        {
+          "year": "Charter",
+          "title": "Kangrunaan a Linteg",
+          "detail": "Batayan a Pagannurotan (Estado) (2021 Naarian a Dekreto)"
+        },
+        {
+          "year": "2023",
+          "title": "Eleksion nga Iwanwan",
+          "detail": "2023-10-29"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2023-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "21",
+          "body": "Opisial a listaan dagiti botante nga agtawen 21 iti babaen ti linteg."
+        },
+        {
+          "kicker": "Eleksion nga Iwanwan",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Iwanwanna ti eleksion para iti Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV))."
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Bicameral",
+          "body": "11 Governorates"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Oman — Gobierno / Ministri",
+          "body": "Muscat (2023-11-01)"
+        }
+      ]
+    },
+    "PH": {
+      "name": "Filipinas",
+      "capital": "Manila",
+      "emb_name": "Filipinas — Nawaya a Komision",
+      "emb_native": "Komisyon sa Halalan",
+      "chamber_name": "Kongreso ti Filipinas",
+      "legal_citation": "1987 Konstitusion Filipinas, Artikulo IX-C",
+      "legal_summary": "Ti Filipinas — Nawaya a Komision ket maysa a Nawaya a Komision iti Manila. Batayan a linteg: 1987 Konstitusion Filipinas, Artikulo IX-C.",
+      "elections_conducted": "Iwanwanna ti eleksion para iti Kongreso ti Filipinas (Bicameral, Parallel / Mixed Dual-Ballot).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg.",
+      "leadership_and_tenure": "1987 Konstitusion Filipinas, Artikulo IX-C · Manila",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Filipinas.",
+      "chamber_sub": "317 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1940",
+          "title": "01 · Konstitusional a Batayan",
+          "detail": "Filipinas — Nawaya a Komision (Manila)"
+        },
+        {
+          "year": "Charter",
+          "title": "Kangrunaan a Linteg",
+          "detail": "1987 Konstitusion Filipinas, Artikulo IX-C"
+        },
+        {
+          "year": "2025",
+          "title": "Eleksion nga Iwanwan",
+          "detail": "2025-05-12"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2025-05-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "18",
+          "body": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg."
+        },
+        {
+          "kicker": "Eleksion nga Iwanwan",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Iwanwanna ti eleksion para iti Kongreso ti Filipinas (Bicameral, Parallel / Mixed Dual-Ballot)."
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Bicameral",
+          "body": "18 Regions (82 Provinces)"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Filipinas — Nawaya a Komision",
+          "body": "Manila (2025-05-12)"
+        }
+      ]
+    },
+    "PK": {
+      "name": "Pakistan",
+      "capital": "Islamabad",
+      "emb_name": "Pakistan — Nawaya a Komision",
+      "emb_native": "الیکشن کمیشن آف پاکستان",
+      "chamber_name": "National Assembly",
+      "legal_citation": "Konstitusion (Pakistan), Paset VIII (Dagiti Artikulo 213–226)",
+      "legal_summary": "Ti Pakistan — Nawaya a Komision ket maysa a Nawaya a Komision iti Islamabad. Batayan a linteg: Konstitusion (Pakistan), Paset VIII (Dagiti Artikulo 213–226).",
+      "elections_conducted": "Iwanwanna ti eleksion para iti National Assembly (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg.",
+      "leadership_and_tenure": "Konstitusion (Pakistan), Paset VIII (Dagiti Artikulo 213–226) · Islamabad",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Pakistan.",
+      "chamber_sub": "266 · South Asia",
+      "timeline": [
+        {
+          "year": "1956",
+          "title": "01 · Konstitusional a Batayan",
+          "detail": "Pakistan — Nawaya a Komision (Islamabad)"
+        },
+        {
+          "year": "Charter",
+          "title": "Kangrunaan a Linteg",
+          "detail": "Konstitusion (Pakistan), Paset VIII (Dagiti Artikulo 213–226)"
+        },
+        {
+          "year": "2024",
+          "title": "Eleksion nga Iwanwan",
+          "detail": "2024-02-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "18",
+          "body": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg."
+        },
+        {
+          "kicker": "Eleksion nga Iwanwan",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Iwanwanna ti eleksion para iti National Assembly (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Bicameral",
+          "body": "4 Provinces & 1 Federal Territory (ICT)"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Pakistan — Nawaya a Komision",
+          "body": "Islamabad (2024-04-01)"
+        }
+      ]
+    },
+    "PS": {
+      "name": "Estado ti Palestina",
+      "capital": "Ramallah",
+      "emb_name": "Estado ti Palestina — Nawaya a Komision",
+      "emb_native": "لجنة الانتخابات المركزية الفلسطينية",
+      "chamber_name": "Estado ti Palestina",
+      "legal_citation": "Batayan a Linteg ti Palestina",
+      "legal_summary": "Ti Estado ti Palestina — Nawaya a Komision ket maysa a Nawaya a Komision iti Ramallah. Batayan a linteg: Batayan a Linteg ti Palestina.",
+      "elections_conducted": "Iwanwanna ti eleksion para iti Estado ti Palestina (not_applicable, Not applicable).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen — iti babaen ti linteg.",
+      "leadership_and_tenure": "Batayan a Linteg ti Palestina · Ramallah",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Estado ti Palestina.",
+      "chamber_sub": "0 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · Konstitusional a Batayan",
+          "detail": "Estado ti Palestina — Nawaya a Komision (Ramallah)"
+        },
+        {
+          "year": "Charter",
+          "title": "Kangrunaan a Linteg",
+          "detail": "Batayan a Linteg ti Palestina"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2026-12-27)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "—",
+          "body": "Opisial a listaan dagiti botante nga agtawen — iti babaen ti linteg."
+        },
+        {
+          "kicker": "Eleksion nga Iwanwan",
+          "title": "Not applicable",
+          "body": "Iwanwanna ti eleksion para iti Estado ti Palestina (not_applicable, Not applicable)."
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "not_applicable",
+          "body": "16 Governorates (11 West Bank, 5 Gaza Strip)"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Estado ti Palestina — Nawaya a Komision",
+          "body": "Ramallah (2026-12-27)"
+        }
+      ]
+    },
+    "QA": {
+      "name": "Katar",
+      "capital": "Doha",
+      "emb_name": "Katar — Konsultatibo / Lokal",
+      "emb_native": "اللجنة الإشرافية على انتخابات مجلس الشورى",
+      "chamber_name": "Majlis Al-Shura (Shura Council)",
+      "legal_citation": "Konstitusion (Katar) (nasukatan · 2024 reperendum)",
+      "legal_summary": "Ti Katar — Konsultatibo / Lokal ket maysa a Konsultatibo / Lokal iti Doha. Batayan a linteg: Konstitusion (Katar) (nasukatan · 2024 reperendum).",
+      "elections_conducted": "Iwanwanna ti eleksion para iti Majlis Al-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg.",
+      "leadership_and_tenure": "Konstitusion (Katar) (nasukatan · 2024 reperendum) · Doha",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Katar.",
+      "chamber_sub": "Konsultatibo / Lokal",
+      "timeline": [
+        {
+          "year": "2021",
+          "title": "01 · Konstitusional a Batayan",
+          "detail": "Katar — Konsultatibo / Lokal (Doha)"
+        },
+        {
+          "year": "Charter",
+          "title": "Kangrunaan a Linteg",
+          "detail": "Konstitusion (Katar) (nasukatan · 2024 reperendum)"
+        },
+        {
+          "year": "2025",
+          "title": "Eleksion nga Iwanwan",
+          "detail": "2025-10-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2025-11-13)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "Konsultatibo / Lokal",
+          "body": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg."
+        },
+        {
+          "kicker": "Panangidaulo ken Pannakatuding",
+          "title": "Konstitusion (Katar) (nasukatan · 2024 reperendum)",
+          "body": "Doha"
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Unicameral",
+          "body": "8 Municipalities"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Katar — Konsultatibo / Lokal",
+          "body": "Doha (2025-11-13)"
+        }
+      ]
+    },
+    "SA": {
+      "name": "Saudi Arabia",
+      "capital": "Riyadh",
+      "emb_name": "Saudi Arabia — Konsultatibo / Lokal",
+      "emb_native": "اللجنة العامة للانتخابات البلدية",
+      "chamber_name": "Majlis Ash-Shura (Shura Council)",
+      "legal_citation": "Batayan a Linteg (Turay) (1992)",
+      "legal_summary": "Ti Saudi Arabia — Konsultatibo / Lokal ket maysa a Konsultatibo / Lokal iti Riyadh. Batayan a linteg: Batayan a Linteg (Turay) (1992).",
+      "elections_conducted": "Iwanwanna ti eleksion para iti Majlis Ash-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen N/A iti babaen ti linteg.",
+      "leadership_and_tenure": "Batayan a Linteg (Turay) (1992) · Riyadh",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Saudi Arabia.",
+      "chamber_sub": "Konsultatibo / Lokal",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "Eleksion nga Iwanwan",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2005",
+          "title": "Eleksion nga Iwanwan",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2015",
+          "title": "Eleksion nga Iwanwan",
+          "detail": "2024-09-02"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "Konsultatibo / Lokal",
+          "body": "Opisial a listaan dagiti botante nga agtawen N/A iti babaen ti linteg."
+        },
+        {
+          "kicker": "Panangidaulo ken Pannakatuding",
+          "title": "Batayan a Linteg (Turay) (1992)",
+          "body": "Riyadh"
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Unicameral",
+          "body": "13 Administrative Regions"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Saudi Arabia — Konsultatibo / Lokal",
+          "body": "Riyadh (2020-10-01)"
+        }
+      ]
+    },
+    "SG": {
+      "name": "Singapur",
+      "capital": "Singapur",
+      "emb_name": "Singapur — Gobierno / Ministri",
+      "emb_native": "Jabatan Pilihan Raya Singapura",
+      "chamber_name": "Parliament",
+      "legal_citation": "Konstitusion (Singapur), Paset VI",
+      "legal_summary": "Ti Singapur — Gobierno / Ministri ket maysa a Gobierno / Ministri iti Singapur. Batayan a linteg: Konstitusion (Singapur), Paset VI.",
+      "elections_conducted": "Iwanwanna ti eleksion para iti Parliament (Unicameral, Multi-Member GRC & SMC (FPTP)).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen 21 iti babaen ti linteg.",
+      "leadership_and_tenure": "Konstitusion (Singapur), Paset VI · Singapur",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Singapur.",
+      "chamber_sub": "108 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · Konstitusional a Batayan",
+          "detail": "Singapur — Gobierno / Ministri (Singapur)"
+        },
+        {
+          "year": "Charter",
+          "title": "Kangrunaan a Linteg",
+          "detail": "Konstitusion (Singapur), Paset VI"
+        },
+        {
+          "year": "2025",
+          "title": "Eleksion nga Iwanwan",
+          "detail": "2025-05-03"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2025-05-03)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "21",
+          "body": "Opisial a listaan dagiti botante nga agtawen 21 iti babaen ti linteg."
+        },
+        {
+          "kicker": "Eleksion nga Iwanwan",
+          "title": "Multi-Member GRC & SMC (FPTP)",
+          "body": "Iwanwanna ti eleksion para iti Parliament (Unicameral, Multi-Member GRC & SMC (FPTP))."
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Unicameral",
+          "body": "City-State (5 CDC Districts; dynamic SMCs & GRCs)"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Singapur — Gobierno / Ministri",
+          "body": "Singapur (2025-05-03)"
+        }
+      ]
+    },
+    "SY": {
+      "name": "Siria",
+      "capital": "Damascus",
+      "emb_name": "Siria — Konsultatibo / Lokal",
+      "emb_native": "اللجنة القضائية العليا للانتخابات",
+      "chamber_name": "Majlis ash-Sha'ab (People's Assembly)",
+      "legal_citation": "2025 Transisional a Deklarasion (2024)",
+      "legal_summary": "Ti Siria — Konsultatibo / Lokal ket maysa a Konsultatibo / Lokal iti Damascus. Batayan a linteg: 2025 Transisional a Deklarasion (2024).",
+      "elections_conducted": "Iwanwanna ti eleksion para iti Majlis ash-Sha'ab (People's Assembly) (Unicameral, Transitional (2025 Constitutional Declaration)).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg.",
+      "leadership_and_tenure": "2025 Transisional a Deklarasion (2024) · Damascus",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Siria.",
+      "chamber_sub": "Konsultatibo / Lokal",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "Eleksion nga Iwanwan",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2024",
+          "title": "Eleksion nga Iwanwan",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2025",
+          "title": "Eleksion nga Iwanwan",
+          "detail": "2025-10-05"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "Konsultatibo / Lokal",
+          "body": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg."
+        },
+        {
+          "kicker": "Panangidaulo ken Pannakatuding",
+          "title": "2025 Transisional a Deklarasion (2024)",
+          "body": "Damascus"
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Unicameral",
+          "body": "14 Governorates"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Siria — Konsultatibo / Lokal",
+          "body": "Damascus (2025-12-18)"
+        }
+      ]
+    },
+    "TH": {
+      "name": "Tailandia",
+      "capital": "Bangkok",
+      "emb_name": "Tailandia — Nawaya a Komision",
+      "emb_native": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "chamber_name": "Saphaphuthan Ratsadon (House of Representatives)",
+      "legal_citation": "2017 Konstitusion (Tailandia), Kapitulo XII (Dagiti Seksion 222–227)",
+      "legal_summary": "Ti Tailandia — Nawaya a Komision ket maysa a Nawaya a Komision iti Bangkok. Batayan a linteg: 2017 Konstitusion (Tailandia), Kapitulo XII (Dagiti Seksion 222–227).",
+      "elections_conducted": "Iwanwanna ti eleksion para iti Saphaphuthan Ratsadon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg.",
+      "leadership_and_tenure": "2017 Konstitusion (Tailandia), Kapitulo XII (Dagiti Seksion 222–227) · Bangkok",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Tailandia.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · Konstitusional a Batayan",
+          "detail": "Tailandia — Nawaya a Komision (Bangkok)"
+        },
+        {
+          "year": "Charter",
+          "title": "Kangrunaan a Linteg",
+          "detail": "2017 Konstitusion (Tailandia), Kapitulo XII (Dagiti Seksion 222–227)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "18",
+          "body": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg."
+        },
+        {
+          "kicker": "Eleksion nga Iwanwan",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Iwanwanna ti eleksion para iti Saphaphuthan Ratsadon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR))."
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Bicameral",
+          "body": "77 (76 Provinces & Bangkok Special Administrative Area)"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Tailandia — Nawaya a Komision",
+          "body": "Bangkok (2024-07-26)"
+        }
+      ]
+    },
+    "TJ": {
+      "name": "Tayikistan",
+      "capital": "Dushanbe",
+      "emb_name": "Tayikistan — Gobierno / Ministri",
+      "emb_native": "Комиссияи марказии интихобот ва раъйпурсӣ",
+      "chamber_name": "Majlisi namoyandogon (House of Representatives)",
+      "legal_citation": "Konstitusion (Tayikistan)",
+      "legal_summary": "Ti Tayikistan — Gobierno / Ministri ket maysa a Gobierno / Ministri iti Dushanbe. Batayan a linteg: Konstitusion (Tayikistan).",
+      "elections_conducted": "Iwanwanna ti eleksion para iti Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg.",
+      "leadership_and_tenure": "Konstitusion (Tayikistan) · Dushanbe",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Tayikistan.",
+      "chamber_sub": "63 · Central Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · Konstitusional a Batayan",
+          "detail": "Tayikistan — Gobierno / Ministri (Dushanbe)"
+        },
+        {
+          "year": "Charter",
+          "title": "Kangrunaan a Linteg",
+          "detail": "Konstitusion (Tayikistan)"
+        },
+        {
+          "year": "2025",
+          "title": "Eleksion nga Iwanwan",
+          "detail": "2025-03-02"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2021-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "18",
+          "body": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg."
+        },
+        {
+          "kicker": "Eleksion nga Iwanwan",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Iwanwanna ti eleksion para iti Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR))."
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Bicameral",
+          "body": "5 (2 Regions, GBAO Autonomous Region, Districts of Republican Subordination & Dushanbe)"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Tayikistan — Gobierno / Ministri",
+          "body": "Dushanbe (2021-12-01)"
+        }
+      ]
+    },
+    "TL": {
+      "name": "Daya a Timor",
+      "capital": "Dili",
+      "emb_name": "Daya a Timor — Nawaya a Komision",
+      "emb_native": "Comissão Nacional de Eleições",
+      "chamber_name": "National Parliament",
+      "legal_citation": "Konstitusion (Daya a Timor), Seksion 65",
+      "legal_summary": "Ti Daya a Timor — Nawaya a Komision ket maysa a Nawaya a Komision iti Dili. Batayan a linteg: Konstitusion (Daya a Timor), Seksion 65.",
+      "elections_conducted": "Iwanwanna ti eleksion para iti National Parliament (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen 17 iti babaen ti linteg.",
+      "leadership_and_tenure": "Konstitusion (Daya a Timor), Seksion 65 · Dili",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Daya a Timor.",
+      "chamber_sub": "65 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Konstitusional a Batayan",
+          "detail": "Daya a Timor — Nawaya a Komision (Dili)"
+        },
+        {
+          "year": "Charter",
+          "title": "Kangrunaan a Linteg",
+          "detail": "Konstitusion (Daya a Timor), Seksion 65"
+        },
+        {
+          "year": "2023",
+          "title": "Eleksion nga Iwanwan",
+          "detail": "2023-05-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2007-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "17",
+          "body": "Opisial a listaan dagiti botante nga agtawen 17 iti babaen ti linteg."
+        },
+        {
+          "kicker": "Eleksion nga Iwanwan",
+          "title": "List Proportional Representation",
+          "body": "Iwanwanna ti eleksion para iti National Parliament (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Unicameral",
+          "body": "14 (13 Municipalities & Oecusse Special Region)"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Daya a Timor — Nawaya a Komision",
+          "body": "Dili (2007-06-01)"
+        }
+      ]
+    },
+    "TM": {
+      "name": "Turkmenistan",
+      "capital": "Ashgabat",
+      "emb_name": "Turkmenistan — Gobierno / Ministri",
+      "emb_native": "Türkmenistanda saýlawlary we sala salşyklary geçirmek boýunça merkezi topar",
+      "chamber_name": "Mejlis (Assembly)",
+      "legal_citation": "Konstitusion (Turkmenistan)",
+      "legal_summary": "Ti Turkmenistan — Gobierno / Ministri ket maysa a Gobierno / Ministri iti Ashgabat. Batayan a linteg: Konstitusion (Turkmenistan).",
+      "elections_conducted": "Iwanwanna ti eleksion para iti Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg.",
+      "leadership_and_tenure": "Konstitusion (Turkmenistan) · Ashgabat",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Turkmenistan.",
+      "chamber_sub": "125 · Central Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Konstitusional a Batayan",
+          "detail": "Turkmenistan — Gobierno / Ministri (Ashgabat)"
+        },
+        {
+          "year": "Charter",
+          "title": "Kangrunaan a Linteg",
+          "detail": "Konstitusion (Turkmenistan)"
+        },
+        {
+          "year": "2023",
+          "title": "Eleksion nga Iwanwan",
+          "detail": "2023-03-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "18",
+          "body": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg."
+        },
+        {
+          "kicker": "Eleksion nga Iwanwan",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Iwanwanna ti eleksion para iti Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Unicameral",
+          "body": "6 (5 Welayats & Ashgabat Capital City)"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Turkmenistan — Gobierno / Ministri",
+          "body": "Ashgabat (2005-01-01)"
+        }
+      ]
+    },
+    "TR": {
+      "name": "Turkia",
+      "capital": "Ankara",
+      "emb_name": "Turkia — Nawaya a Komision",
+      "emb_native": "Yüksek Seçim Kurulu",
+      "chamber_name": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye)",
+      "legal_citation": "Konstitusion (Republika Turkia) (1982), Artikulo 79",
+      "legal_summary": "Ti Turkia — Nawaya a Komision ket maysa a Nawaya a Komision iti Ankara. Batayan a linteg: Konstitusion (Republika Turkia) (1982), Artikulo 79.",
+      "elections_conducted": "Iwanwanna ti eleksion para iti Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg.",
+      "leadership_and_tenure": "Konstitusion (Republika Turkia) (1982), Artikulo 79 · Ankara",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Turkia.",
+      "chamber_sub": "600 · West Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · Konstitusional a Batayan",
+          "detail": "Turkia — Nawaya a Komision (Ankara)"
+        },
+        {
+          "year": "Charter",
+          "title": "Kangrunaan a Linteg",
+          "detail": "Konstitusion (Republika Turkia) (1982), Artikulo 79"
+        },
+        {
+          "year": "2023",
+          "title": "Eleksion nga Iwanwan",
+          "detail": "2023-05-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2018-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "18",
+          "body": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg."
+        },
+        {
+          "kicker": "Eleksion nga Iwanwan",
+          "title": "List Proportional Representation",
+          "body": "Iwanwanna ti eleksion para iti Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Unicameral",
+          "body": "81 Provinces"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Turkia — Nawaya a Komision",
+          "body": "Ankara (2018-06-01)"
+        }
+      ]
+    },
+    "UZ": {
+      "name": "Uzbekistan",
+      "capital": "Tashkent",
+      "emb_name": "Uzbekistan — Nawaya a Komision",
+      "emb_native": "Oʻzbekiston Respublikasi Markaziy saylov komissiyasi",
+      "chamber_name": "Qonunchilik palatasi (Legislative Chamber)",
+      "legal_citation": "Konstitusion (Uzbekistan) (2023 nabaliwan)",
+      "legal_summary": "Ti Uzbekistan — Nawaya a Komision ket maysa a Nawaya a Komision iti Tashkent. Batayan a linteg: Konstitusion (Uzbekistan) (2023 nabaliwan).",
+      "elections_conducted": "Iwanwanna ti eleksion para iti Qonunchilik palatasi (Legislative Chamber) (Bicameral, Parallel / Mixed Dual-Ballot).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg.",
+      "leadership_and_tenure": "Konstitusion (Uzbekistan) (2023 nabaliwan) · Tashkent",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Uzbekistan.",
+      "chamber_sub": "150 · Central Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · Konstitusional a Batayan",
+          "detail": "Uzbekistan — Nawaya a Komision (Tashkent)"
+        },
+        {
+          "year": "Charter",
+          "title": "Kangrunaan a Linteg",
+          "detail": "Konstitusion (Uzbekistan) (2023 nabaliwan)"
+        },
+        {
+          "year": "2024",
+          "title": "Eleksion nga Iwanwan",
+          "detail": "2024-10-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2024-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "18",
+          "body": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg."
+        },
+        {
+          "kicker": "Eleksion nga Iwanwan",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Iwanwanna ti eleksion para iti Qonunchilik palatasi (Legislative Chamber) (Bicameral, Parallel / Mixed Dual-Ballot)."
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Bicameral",
+          "body": "14 (12 Regions, Karakalpakstan Autonomous Republic & Tashkent City)"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Uzbekistan — Nawaya a Komision",
+          "body": "Tashkent (2024-11-01)"
+        }
+      ]
+    },
+    "VN": {
+      "name": "Bietnam",
+      "capital": "Hanoi",
+      "emb_name": "Bietnam — Gobierno / Ministri",
+      "emb_native": "Hội đồng Bầu cử Quốc gia",
+      "chamber_name": "Quoc-Hoi (National Assembly)",
+      "legal_citation": "2013 Konstitusion (Bietnam), Artikulo 117",
+      "legal_summary": "Ti Bietnam — Gobierno / Ministri ket maysa a Gobierno / Ministri iti Hanoi. Batayan a linteg: 2013 Konstitusion (Bietnam), Artikulo 117.",
+      "elections_conducted": "Iwanwanna ti eleksion para iti Quoc-Hoi (National Assembly) (Unicameral, Two-Round Majority).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg.",
+      "leadership_and_tenure": "2013 Konstitusion (Bietnam), Artikulo 117 · Hanoi",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Bietnam.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1946",
+          "title": "Eleksion nga Iwanwan",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2013",
+          "title": "Eleksion nga Iwanwan",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2025",
+          "title": "Eleksion nga Iwanwan",
+          "detail": "2026-03-15"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "18",
+          "body": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg."
+        },
+        {
+          "kicker": "Eleksion nga Iwanwan",
+          "title": "Two-Round Majority",
+          "body": "Iwanwanna ti eleksion para iti Quoc-Hoi (National Assembly) (Unicameral, Two-Round Majority)."
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Unicameral",
+          "body": "34 (28 Provinces & 6 Centrally Governed Cities)"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Bietnam — Gobierno / Ministri",
+          "body": "Hanoi (2021-03-01)"
+        }
+      ]
+    },
+    "YE": {
+      "name": "Yemen",
+      "capital": "Sana'a",
+      "emb_name": "Yemen — Nawaya a Komision",
+      "emb_native": "اللجنة العليا للانتخابات والاستفتاء",
+      "chamber_name": "Majlis Annowab (House of Representatives)",
+      "legal_citation": "Konstitusion (Yemen) (1991, nasukatan 2001)",
+      "legal_summary": "Ti Yemen — Nawaya a Komision ket maysa a Nawaya a Komision iti Sana'a. Batayan a linteg: Konstitusion (Yemen) (1991, nasukatan 2001).",
+      "elections_conducted": "Iwanwanna ti eleksion para iti Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg.",
+      "leadership_and_tenure": "Konstitusion (Yemen) (1991, nasukatan 2001) · Sana'a",
+      "dispute_adjudication": "Dagiti supiat iti eleksion ket solbaren dagiti korte ti Yemen.",
+      "chamber_sub": "301 · West Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Konstitusional a Batayan",
+          "detail": "Yemen — Nawaya a Komision (Sana'a)"
+        },
+        {
+          "year": "Charter",
+          "title": "Kangrunaan a Linteg",
+          "detail": "Konstitusion (Yemen) (1991, nasukatan 2001)"
+        },
+        {
+          "year": "2003",
+          "title": "Eleksion nga Iwanwan",
+          "detail": "2003-04-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Pakasaritaan",
+          "detail": "IPU Parline / Wikidata (2019-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Rehistro ti Botante",
+          "title": "18",
+          "body": "Opisial a listaan dagiti botante nga agtawen 18 iti babaen ti linteg."
+        },
+        {
+          "kicker": "Eleksion nga Iwanwan",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Iwanwanna ti eleksion para iti Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Administratibo a Pannakabingay",
+          "title": "Bicameral",
+          "body": "22 (21 Governorates & Amanat Al Asimah / Sana'a Municipality)"
+        },
+        {
+          "kicker": "Opisial nga Awtoridad",
+          "title": "Yemen — Nawaya a Komision",
+          "body": "Sana'a (2019-03-01)"
+        }
+      ]
+    }
+  }
+}

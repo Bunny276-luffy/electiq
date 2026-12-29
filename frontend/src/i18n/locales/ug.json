@@ -1,0 +1,2860 @@
+{
+  "locale": "ug",
+  "ui": {
+    "nav_atlas": "خەرىتە",
+    "nav_knowledge": "ئۆگىنىش ۋە سىناق",
+    "nav_search": "ئىزدەش",
+    "nav_countries": "دۆلەتلەر",
+    "hero_kicker": "ELECTIQ // SOVEREIGN 48",
+    "hero_sub": "ئاسىيادىكى 48 دۆلەت. بىر بوشلۇق پۇقرالار ئاتلاسى.",
+    "hero_enter": "كۆرگەزمىگە كىرىش",
+    "hero_vector": "2D خەرىتە",
+    "globe_label": "3D يەر شارى",
+    "globe_pause": "توختىتىش",
+    "globe_rotate": "ئايلاندۇرۇش",
+    "legend_all": "ھەممىسى",
+    "scroll_explore": "تۆۋەنگە",
+    "replay_intro": "قايتا كۆرۈش",
+    "view_civic": "پارلامېنت ←",
+    "native_toggle_label": "رەسمىي ئەسلى يېزىق",
+    "locale_toggle_label": "تىل",
+    "act02_eyebrow": "02-بۆلۈم · قانۇنىي ھۆججەت ۋە سايلام ئورگىنى",
+    "act03_eyebrow": "03-بۆلۈم · زېمىن ۋە پارلامېنت كۆلىمى",
+    "act04_eyebrow": "04-بۆلۈم · پۇقرالار سايلام ھوقۇقى",
+    "act04_title": "سايلىغۇچىلار تىزىمىدىن رەسمىي ئورۇنغىچە",
+    "act04_title_consult": "سايلىغۇچىلار تىزىمىدىن رەسمىي ئورۇنغىچە",
+    "tab_charter": "01 · ئاساسىي قانۇن ئاساسى",
+    "tab_powers": "02 · ھوقۇق ۋە تىزىم",
+    "tab_timeline": "03 · تارىخىي باسقۇچلار",
+    "field_legal_citation": "ئاساسلىق قانۇنىي ھۆججەت",
+    "field_elections_conducted": "ئۆتكۈزۈلىدىغان سايلام",
+    "field_voter_registry": "سايلىغۇچىلار تىزىملاش",
+    "field_leadership": "رەھبەرلىك ۋە تەيىنلەش",
+    "field_dispute": "تارازا ھەل قىلىش",
+    "field_admin_territory": "مەمۇرىي بۆلۈنۈش",
+    "field_simple_majority": "ئاددىي كۆپ سانلىق (50%+1)",
+    "field_two_thirds": "ئۈچتىن ئىككى",
+    "field_full_chamber": "پۈتۈن پالاتا",
+    "source_reference": "مەنبە",
+    "official_portal_btn": "رەسمىي تور بېكەت",
+    "world_heritage": "مەدەنىيەت مىراسى",
+    "official_authority": "رەسمىي دۆلەت ئورگىنى",
+    "archival_plates_title": "ئارخىپ سۈرەتلىرى",
+    "archival_plates_sub": "ئارخىپ سۈرەتلىرى",
+    "close_lightbox": "تاقاش",
+    "role_civic_seat": "رەسمىي دۆلەت ئورگىنى",
+    "role_judicial_or_chamber": "تۆۋەنكى پالاتا",
+    "role_cultural_monument": "مەدەنىيەت مىراسى",
+    "lower_chamber": "تۆۋەنكى پالاتا",
+    "upper_chamber": "يۇقىرىقى پالاتا",
+    "est": "قۇرۇلغان",
+    "age_label": "Age",
+    "open_btn": "Open",
+    "enter_btn": "Enter",
+    "non_electoral_badge": "مەسلىھەت / شەھەر رامكىسى",
+    "non_electoral_note": "مەسلىھەت / شەھەر رامكىسى",
+    "models": {
+      "Independent Commission": "مۇستەقىل كومىتېت",
+      "Governmental / Ministry": "ھۆكۈمەت / مىنىستىرلىك",
+      "Mixed Supervisory": "ئارىلاش نازارەت",
+      "Consultative / Municipal Framework": "مەسلىھەت / شەھەر رامكىسى"
+    },
+    "models_short": {
+      "Independent Commission": "مۇستەقىل كومىتېت",
+      "Governmental / Ministry": "ھۆكۈمەت",
+      "Mixed Supervisory": "ئارىلاش نازارەت",
+      "Consultative / Municipal Framework": "مەسلىھەت"
+    },
+    "across_5_subregions": "دۆلەتلەر (48)",
+    "continue_atlas": "خەرىتە →",
+    "all_48_states": "ھەممىسى 48 دۆلەتلەر",
+    "footer_tagline": "خەرىتە",
+    "footer_about": "ئاسىيادىكى 48 دۆلەت. بىر بوشلۇق پۇقرالار ئاتلاسى.",
+    "footer_verify": "رەسمىي دۆلەت ئورگىنى",
+    "footer_nav_atlas": "Atlas Entrance (48 Nations)",
+    "footer_nav_knowledge": "ئۆگىنىش ۋە سىناق (48)",
+    "gallery_eyebrow": "Plate III · Civic Architecture & Heritage",
+    "gallery_title": "دۆلەتلەر (48)",
+    "gallery_sub": "Swipe or scrub across every sovereign Asian state's verified parliament or heritage landmark.",
+    "gallery_cluster_cta": "Explore 48-Flag Cluster",
+    "map_eyebrow": "Explore the Map",
+    "map_title": "2D خەرىتە (48)",
+    "map_sub": "Hover or tap any country (or small-state pin below) to see who runs elections and open its visual story.",
+    "map_small_states": "Small States:",
+    "dir_eyebrow": "Complete Collection",
+    "dir_title": "ھەممىسى 48 دۆلەتلەر",
+    "dir_all_models": "All Models",
+    "dir_search_ph": "Search country, EMB, capital...",
+    "dir_empty": "No sovereign Asian state matches your current filters.",
+    "dir_reset": "Reset filters",
+    "heritage_prefix": "مەدەنىيەت مىراسى",
+    "ribbon_aria": "Dual continuous strips of all 48 Asian flags and cultural heritage monuments",
+    "search_ph": "ئىزدەش (48)…",
+    "search_empty": "No country matches",
+    "search_quiz_cta": "48-Flag Cluster & Quiz",
+    "knowledge_kicker": "ئۆگىنىش ۋە سىناق · 48",
+    "knowledge_title": "ئۆگىنىش ۋە سىناق",
+    "knowledge_sub": "ئاسىيادىكى 48 دۆلەت. بىر بوشلۇق پۇقرالار ئاتلاسى.",
+    "tab_cluster": "48 Countries",
+    "tab_quiz": "Quick Quiz",
+    "tab_handbook": "Ask & Search",
+    "sr_South Asia": "دۆلەتلەر I",
+    "sr_East Asia": "دۆلەتلەر II",
+    "sr_Southeast Asia": "دۆلەتلەر III",
+    "sr_Central Asia": "دۆلەتلەر IV",
+    "sr_West Asia": "دۆلەتلەر V",
+    "verified_label": "2026-12",
+    "sources_heading": "مەنبە"
+  },
+  "countries": {
+    "AE": {
+      "name": "بىرلەشمە ئەرەب ئەمىرلىكلىرى",
+      "capital": "ئەبۇ زەبى",
+      "emb_name": "بىرلەشمە ئەرەب ئەمىرلىكلىرى — مەسلىھەت / شەھەر رامكىسى",
+      "emb_native": "اللجنة الوطنية للانتخابات",
+      "chamber_name": "Majlis Watani Itihadi (Federal National Council)",
+      "legal_citation": "ئاساسىي قانۇن (بىرلەشمە ئەرەب ئەمىرلىكلىرى), ماددىلار 68–92",
+      "legal_summary": "بىرلەشمە ئەرەب ئەمىرلىكلىرى — مەسلىھەت / شەھەر رامكىسى ئەبۇ زەبى دىكى مەسلىھەت / شەھەر رامكىسى بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: ئاساسىي قانۇن (بىرلەشمە ئەرەب ئەمىرلىكلىرى), ماددىلار 68–92.",
+      "elections_conducted": "Majlis Watani Itihadi (Federal National Council) (Unicameral، Single Non-Transferable Vote (SNTV)) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە 25 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "ئاساسىي قانۇن (بىرلەشمە ئەرەب ئەمىرلىكلىرى), ماددىلار 68–92 · ئەبۇ زەبى",
+      "dispute_adjudication": "سايلام داۋالىرى بىرلەشمە ئەرەب ئەمىرلىكلىرى سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "مەسلىھەت / شەھەر رامكىسى",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · ئاساسىي قانۇن ئاساسى",
+          "detail": "بىرلەشمە ئەرەب ئەمىرلىكلىرى — مەسلىھەت / شەھەر رامكىسى (ئەبۇ زەبى)"
+        },
+        {
+          "year": "Charter",
+          "title": "ئاساسلىق قانۇنىي ھۆججەت",
+          "detail": "ئاساسىي قانۇن (بىرلەشمە ئەرەب ئەمىرلىكلىرى), ماددىلار 68–92"
+        },
+        {
+          "year": "2023",
+          "title": "ئۆتكۈزۈلىدىغان سايلام",
+          "detail": "2023-10-07"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2019-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "مەسلىھەت / شەھەر رامكىسى",
+          "body": "دۆلەت قانۇنى بويىچە 25 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "رەھبەرلىك ۋە تەيىنلەش",
+          "title": "ئاساسىي قانۇن (بىرلەشمە ئەرەب ئەمىرلىكلىرى), ماددىلار 68–92",
+          "body": "ئەبۇ زەبى"
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Unicameral",
+          "body": "7 Emirates"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "بىرلەشمە ئەرەب ئەمىرلىكلىرى — مەسلىھەت / شەھەر رامكىسى",
+          "body": "ئەبۇ زەبى (2019-11-01)"
+        }
+      ]
+    },
+    "AF": {
+      "name": "ئافغانىستان",
+      "capital": "كابۇل",
+      "emb_name": "ئافغانىستان — مەسلىھەت / شەھەر رامكىسى",
+      "emb_native": "د افغانستان د ټاکنو خپلواک کمیسیون",
+      "chamber_name": "Wolesi Jirga (House of the People)",
+      "legal_citation": "2004 ئاساسىي قانۇن (توختىتىلغان (2021))",
+      "legal_summary": "ئافغانىستان — مەسلىھەت / شەھەر رامكىسى كابۇل دىكى مەسلىھەت / شەھەر رامكىسى بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: 2004 ئاساسىي قانۇن (توختىتىلغان (2021)).",
+      "elections_conducted": "Wolesi Jirga (House of the People) (Bicameral، Not applicable) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە N/A ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "2004 ئاساسىي قانۇن (توختىتىلغان (2021)) · كابۇل",
+      "dispute_adjudication": "سايلام داۋالىرى ئافغانىستان سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "مەسلىھەت / شەھەر رامكىسى",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · ئاساسىي قانۇن ئاساسى",
+          "detail": "ئافغانىستان — مەسلىھەت / شەھەر رامكىسى (كابۇل)"
+        },
+        {
+          "year": "Charter",
+          "title": "ئاساسلىق قانۇنىي ھۆججەت",
+          "detail": "2004 ئاساسىي قانۇن (توختىتىلغان (2021))"
+        },
+        {
+          "year": "2018",
+          "title": "ئۆتكۈزۈلىدىغان سايلام",
+          "detail": "2018-10-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "مەسلىھەت / شەھەر رامكىسى",
+          "body": "دۆلەت قانۇنى بويىچە N/A ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "رەھبەرلىك ۋە تەيىنلەش",
+          "title": "2004 ئاساسىي قانۇن (توختىتىلغان (2021))",
+          "body": "كابۇل"
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Bicameral",
+          "body": "34 Provinces"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "ئافغانىستان — مەسلىھەت / شەھەر رامكىسى",
+          "body": "كابۇل (2018-10-01)"
+        }
+      ]
+    },
+    "AM": {
+      "name": "ئەرمېنىيە",
+      "capital": "يېرېۋان",
+      "emb_name": "ئەرمېنىيە — مۇستەقىل كومىتېت",
+      "emb_native": "Հայաստանի Հանրապետության կենտրոնական ընտրական հանձնաժողով",
+      "chamber_name": "Azgayin Zhoghov (National Assembly)",
+      "legal_citation": "ئاساسىي قانۇن (ئەرمېنىيە) (2015), ماددا 194",
+      "legal_summary": "ئەرمېنىيە — مۇستەقىل كومىتېت يېرېۋان دىكى مۇستەقىل كومىتېت بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: ئاساسىي قانۇن (ئەرمېنىيە) (2015), ماددا 194.",
+      "elections_conducted": "Azgayin Zhoghov (National Assembly) (Unicameral، List Proportional Representation) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "ئاساسىي قانۇن (ئەرمېنىيە) (2015), ماددا 194 · يېرېۋان",
+      "dispute_adjudication": "سايلام داۋالىرى ئەرمېنىيە سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "105 · West Asia",
+      "timeline": [
+        {
+          "year": "1995",
+          "title": "01 · ئاساسىي قانۇن ئاساسى",
+          "detail": "ئەرمېنىيە — مۇستەقىل كومىتېت (يېرېۋان)"
+        },
+        {
+          "year": "Charter",
+          "title": "ئاساسلىق قانۇنىي ھۆججەت",
+          "detail": "ئاساسىي قانۇن (ئەرمېنىيە) (2015), ماددا 194"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "18",
+          "body": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "ئۆتكۈزۈلىدىغان سايلام",
+          "title": "List Proportional Representation",
+          "body": "Azgayin Zhoghov (National Assembly) (Unicameral، List Proportional Representation) سايلىمىنى باشقۇرىدۇ."
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Unicameral",
+          "body": "11 (10 Marzer & Yerevan Capital)"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "ئەرمېنىيە — مۇستەقىل كومىتېت",
+          "body": "يېرېۋان (2026-06-07)"
+        }
+      ]
+    },
+    "AZ": {
+      "name": "ئەزەربەيجان",
+      "capital": "Baku",
+      "emb_name": "ئەزەربەيجان — مۇستەقىل كومىتېت",
+      "emb_native": "Azərbaycan Respublikasının Mərkəzi Seçki Komissiyası",
+      "chamber_name": "Milli Majlis (National Assembly)",
+      "legal_citation": "ئاساسىي قانۇن (ئەزەربەيجان)",
+      "legal_summary": "ئەزەربەيجان — مۇستەقىل كومىتېت Baku دىكى مۇستەقىل كومىتېت بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: ئاساسىي قانۇن (ئەزەربەيجان).",
+      "elections_conducted": "Milli Majlis (National Assembly) (Unicameral، First-Past-the-Post (FPTP)) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "ئاساسىي قانۇن (ئەزەربەيجان) · Baku",
+      "dispute_adjudication": "سايلام داۋالىرى ئەزەربەيجان سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "125 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · ئاساسىي قانۇن ئاساسى",
+          "detail": "ئەزەربەيجان — مۇستەقىل كومىتېت (Baku)"
+        },
+        {
+          "year": "Charter",
+          "title": "ئاساسلىق قانۇنىي ھۆججەت",
+          "detail": "ئاساسىي قانۇن (ئەزەربەيجان)"
+        },
+        {
+          "year": "2024",
+          "title": "ئۆتكۈزۈلىدىغان سايلام",
+          "detail": "2024-09-01"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "18",
+          "body": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "ئۆتكۈزۈلىدىغان سايلام",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Milli Majlis (National Assembly) (Unicameral، First-Past-the-Post (FPTP)) سايلىمىنى باشقۇرىدۇ."
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Unicameral",
+          "body": "66 Districts, 12 Cities & 1 Autonomous Republic (Nakhchivan)"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "ئەزەربەيجان — مۇستەقىل كومىتېت",
+          "body": "Baku (2005-01-01)"
+        }
+      ]
+    },
+    "BD": {
+      "name": "بانگلادېش",
+      "capital": "داككا",
+      "emb_name": "بانگلادېش — مۇستەقىل كومىتېت",
+      "emb_native": "বাংলাদেশ নির্বাচন কমিশন",
+      "chamber_name": "Jatiya Sangsad (Parliament)",
+      "legal_citation": "ئاساسىي قانۇن (بانگلادېش), ماددىلار 118–126",
+      "legal_summary": "بانگلادېش — مۇستەقىل كومىتېت داككا دىكى مۇستەقىل كومىتېت بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: ئاساسىي قانۇن (بانگلادېش), ماددىلار 118–126.",
+      "elections_conducted": "Jatiya Sangsad (Parliament) (Unicameral، First-Past-the-Post (FPTP)) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "ئاساسىي قانۇن (بانگلادېش), ماددىلار 118–126 · داككا",
+      "dispute_adjudication": "سايلام داۋالىرى بانگلادېش سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "350 · South Asia",
+      "timeline": [
+        {
+          "year": "1972",
+          "title": "01 · ئاساسىي قانۇن ئاساسى",
+          "detail": "بانگلادېش — مۇستەقىل كومىتېت (داككا)"
+        },
+        {
+          "year": "Charter",
+          "title": "ئاساسلىق قانۇنىي ھۆججەت",
+          "detail": "ئاساسىي قانۇن (بانگلادېش), ماددىلار 118–126"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "18",
+          "body": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "ئۆتكۈزۈلىدىغان سايلام",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Jatiya Sangsad (Parliament) (Unicameral، First-Past-the-Post (FPTP)) سايلىمىنى باشقۇرىدۇ."
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Unicameral",
+          "body": "8 Divisions (64 Districts)"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "بانگلادېش — مۇستەقىل كومىتېت",
+          "body": "داككا (2026-02-12)"
+        }
+      ]
+    },
+    "BH": {
+      "name": "بەھرېيىن",
+      "capital": "Manama",
+      "emb_name": "بەھرېيىن — ھۆكۈمەت / مىنىستىرلىك",
+      "emb_native": "اللجنة العليا للإشراف على سلامة الانتخاب",
+      "chamber_name": "Majlis Al-Nuwab (Council of Representatives)",
+      "legal_citation": "2002 ئاساسىي قانۇن (بەھرېيىن)",
+      "legal_summary": "بەھرېيىن — ھۆكۈمەت / مىنىستىرلىك Manama دىكى ھۆكۈمەت / مىنىستىرلىك بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: 2002 ئاساسىي قانۇن (بەھرېيىن).",
+      "elections_conducted": "Majlis Al-Nuwab (Council of Representatives) (Bicameral، Two-Round Majority) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە 20 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "2002 ئاساسىي قانۇن (بەھرېيىن) · Manama",
+      "dispute_adjudication": "سايلام داۋالىرى بەھرېيىن سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "40 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · ئاساسىي قانۇن ئاساسى",
+          "detail": "بەھرېيىن — ھۆكۈمەت / مىنىستىرلىك (Manama)"
+        },
+        {
+          "year": "Charter",
+          "title": "ئاساسلىق قانۇنىي ھۆججەت",
+          "detail": "2002 ئاساسىي قانۇن (بەھرېيىن)"
+        },
+        {
+          "year": "2022",
+          "title": "ئۆتكۈزۈلىدىغان سايلام",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2022-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "20",
+          "body": "دۆلەت قانۇنى بويىچە 20 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "ئۆتكۈزۈلىدىغان سايلام",
+          "title": "Two-Round Majority",
+          "body": "Majlis Al-Nuwab (Council of Representatives) (Bicameral، Two-Round Majority) سايلىمىنى باشقۇرىدۇ."
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Bicameral",
+          "body": "4 Governorates"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "بەھرېيىن — ھۆكۈمەت / مىنىستىرلىك",
+          "body": "Manama (2022-11-01)"
+        }
+      ]
+    },
+    "BN": {
+      "name": "برۇنېي",
+      "capital": "باندار سەرى بەگاۋان",
+      "emb_name": "برۇنېي — مەسلىھەت / شەھەر رامكىسى",
+      "emb_native": "Majlis Mesyuarat Negeri",
+      "chamber_name": "Majlis Mesyuarat Negara (Legislative Council)",
+      "legal_citation": "1959 ئاساسىي قانۇن (توختىتىلغان (1962))",
+      "legal_summary": "برۇنېي — مەسلىھەت / شەھەر رامكىسى باندار سەرى بەگاۋان دىكى مەسلىھەت / شەھەر رامكىسى بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: 1959 ئاساسىي قانۇن (توختىتىلغان (1962)).",
+      "elections_conducted": "Majlis Mesyuarat Negara (Legislative Council) (Unicameral، Consultative (Appointed Council)) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە N/A ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "1959 ئاساسىي قانۇن (توختىتىلغان (1962)) · باندار سەرى بەگاۋان",
+      "dispute_adjudication": "سايلام داۋالىرى برۇنېي سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "مەسلىھەت / شەھەر رامكىسى",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "ئاساسلىق قانۇنىي ھۆججەت",
+          "detail": "1959 ئاساسىي قانۇن (توختىتىلغان (1962))"
+        },
+        {
+          "year": "2023",
+          "title": "ئۆتكۈزۈلىدىغان سايلام",
+          "detail": "2023-01-20"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2023-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "مەسلىھەت / شەھەر رامكىسى",
+          "body": "دۆلەت قانۇنى بويىچە N/A ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "رەھبەرلىك ۋە تەيىنلەش",
+          "title": "1959 ئاساسىي قانۇن (توختىتىلغان (1962))",
+          "body": "باندار سەرى بەگاۋان"
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Unicameral",
+          "body": "4 Districts (Daerah)"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "برۇنېي — مەسلىھەت / شەھەر رامكىسى",
+          "body": "باندار سەرى بەگاۋان (2023-05-01)"
+        }
+      ]
+    },
+    "BT": {
+      "name": "بۇتان",
+      "capital": "تىمپۇ",
+      "emb_name": "بۇتان — مۇستەقىل كومىتېت",
+      "emb_native": "རྒྱལ་ཡོངས་འོས་བསྡུའི་ལྷན་ཚོགས།",
+      "chamber_name": "Tshogdu (National Assembly)",
+      "legal_citation": "ئاساسىي قانۇن (پادىشاھلىق بۇتان), ماددا 24",
+      "legal_summary": "بۇتان — مۇستەقىل كومىتېت تىمپۇ دىكى مۇستەقىل كومىتېت بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: ئاساسىي قانۇن (پادىشاھلىق بۇتان), ماددا 24.",
+      "elections_conducted": "Tshogdu (National Assembly) (Bicameral، First-Past-the-Post (FPTP)) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "ئاساسىي قانۇن (پادىشاھلىق بۇتان), ماددا 24 · تىمپۇ",
+      "dispute_adjudication": "سايلام داۋالىرى بۇتان سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "47 · South Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · ئاساسىي قانۇن ئاساسى",
+          "detail": "بۇتان — مۇستەقىل كومىتېت (تىمپۇ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ئاساسلىق قانۇنىي ھۆججەت",
+          "detail": "ئاساسىي قانۇن (پادىشاھلىق بۇتان), ماددا 24"
+        },
+        {
+          "year": "2024",
+          "title": "ئۆتكۈزۈلىدىغان سايلام",
+          "detail": "2024-01-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "18",
+          "body": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "ئۆتكۈزۈلىدىغان سايلام",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Tshogdu (National Assembly) (Bicameral، First-Past-the-Post (FPTP)) سايلىمىنى باشقۇرىدۇ."
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Bicameral",
+          "body": "20 Dzongkhags (Districts)"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "بۇتان — مۇستەقىل كومىتېت",
+          "body": "تىمپۇ (2018-10-01)"
+        }
+      ]
+    },
+    "CN": {
+      "name": "جۇڭخۇا خەلق جۇمھۇرىيىتى",
+      "capital": "بېيجىڭ شەھىرى",
+      "emb_name": "مەملىكەتلىك خەلق قۇرۇلتىيى",
+      "emb_native": "全国人民代表大会常务委员会",
+      "chamber_name": "مەملىكەتلىك خەلق قۇرۇلتىيى",
+      "legal_citation": "ئاساسىي قانۇن (خەلق جۇمھۇرىيىتى جۇڭخۇا خەلق جۇمھۇرىيىتى) (1982)",
+      "legal_summary": "مەملىكەتلىك خەلق قۇرۇلتىيى بېيجىڭ شەھىرى دىكى ھۆكۈمەت / مىنىستىرلىك بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: ئاساسىي قانۇن (خەلق جۇمھۇرىيىتى جۇڭخۇا خەلق جۇمھۇرىيىتى) (1982).",
+      "elections_conducted": "مەملىكەتلىك خەلق قۇرۇلتىيى (Unicameral، Indirect Tiered Congress) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "ئاساسىي قانۇن (خەلق جۇمھۇرىيىتى جۇڭخۇا خەلق جۇمھۇرىيىتى) (1982) · بېيجىڭ شەھىرى",
+      "dispute_adjudication": "سايلام داۋالىرى جۇڭخۇا خەلق جۇمھۇرىيىتى سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "2,977 · East Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · ئاساسىي قانۇن ئاساسى",
+          "detail": "مەملىكەتلىك خەلق قۇرۇلتىيى (بېيجىڭ شەھىرى)"
+        },
+        {
+          "year": "Charter",
+          "title": "ئاساسلىق قانۇنىي ھۆججەت",
+          "detail": "ئاساسىي قانۇن (خەلق جۇمھۇرىيىتى جۇڭخۇا خەلق جۇمھۇرىيىتى) (1982)"
+        },
+        {
+          "year": "2023",
+          "title": "ئۆتكۈزۈلىدىغان سايلام",
+          "detail": "2023-03-05"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "18",
+          "body": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "ئۆتكۈزۈلىدىغان سايلام",
+          "title": "Indirect Tiered Congress",
+          "body": "مەملىكەتلىك خەلق قۇرۇلتىيى (Unicameral، Indirect Tiered Congress) سايلىمىنى باشقۇرىدۇ."
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Unicameral",
+          "body": "34 (23 Provinces, 5 Autonomous Regions, 4 Municipalities & 2 SARs)"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "مەملىكەتلىك خەلق قۇرۇلتىيى",
+          "body": "بېيجىڭ شەھىرى (2020-01-01)"
+        }
+      ]
+    },
+    "CY": {
+      "name": "سىپرۇس",
+      "capital": "نىكوسىيە",
+      "emb_name": "سىپرۇس — ھۆكۈمەت / مىنىستىرلىك",
+      "emb_native": "Κεντρική Υπηρεσία Εκλογών",
+      "chamber_name": "Vouli Antiprosopon (House of Representatives)",
+      "legal_citation": "ئاساسىي قانۇن (جۇمھۇرىيەت سىپرۇس) (1960), ماددا 62",
+      "legal_summary": "سىپرۇس — ھۆكۈمەت / مىنىستىرلىك نىكوسىيە دىكى ھۆكۈمەت / مىنىستىرلىك بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: ئاساسىي قانۇن (جۇمھۇرىيەت سىپرۇس) (1960), ماددا 62.",
+      "elections_conducted": "Vouli Antiprosopon (House of Representatives) (Unicameral، List Proportional Representation) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "ئاساسىي قانۇن (جۇمھۇرىيەت سىپرۇس) (1960), ماددا 62 · نىكوسىيە",
+      "dispute_adjudication": "سايلام داۋالىرى سىپرۇس سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "56 · West Asia",
+      "timeline": [
+        {
+          "year": "1960",
+          "title": "01 · ئاساسىي قانۇن ئاساسى",
+          "detail": "سىپرۇس — ھۆكۈمەت / مىنىستىرلىك (نىكوسىيە)"
+        },
+        {
+          "year": "Charter",
+          "title": "ئاساسلىق قانۇنىي ھۆججەت",
+          "detail": "ئاساسىي قانۇن (جۇمھۇرىيەت سىپرۇس) (1960), ماددا 62"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "18",
+          "body": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "ئۆتكۈزۈلىدىغان سايلام",
+          "title": "List Proportional Representation",
+          "body": "Vouli Antiprosopon (House of Representatives) (Unicameral، List Proportional Representation) سايلىمىنى باشقۇرىدۇ."
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "سىپرۇس — ھۆكۈمەت / مىنىستىرلىك",
+          "body": "نىكوسىيە (2021-06-01)"
+        }
+      ]
+    },
+    "GE": {
+      "name": "گرۇزىيە",
+      "capital": "تبىلىسى",
+      "emb_name": "گرۇزىيە — مۇستەقىل كومىتېت",
+      "emb_native": "საქართველოს ცენტრალური საარჩევნო კომისია",
+      "chamber_name": "Sakartvelos Parlamenti (Parliament)",
+      "legal_citation": "ئاساسىي قانۇن (گرۇزىيە)",
+      "legal_summary": "گرۇزىيە — مۇستەقىل كومىتېت تبىلىسى دىكى مۇستەقىل كومىتېت بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: ئاساسىي قانۇن (گرۇزىيە).",
+      "elections_conducted": "Sakartvelos Parlamenti (Parliament) (Unicameral، List Proportional Representation) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "ئاساسىي قانۇن (گرۇزىيە) · تبىلىسى",
+      "dispute_adjudication": "سايلام داۋالىرى گرۇزىيە سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "150 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · ئاساسىي قانۇن ئاساسى",
+          "detail": "گرۇزىيە — مۇستەقىل كومىتېت (تبىلىسى)"
+        },
+        {
+          "year": "Charter",
+          "title": "ئاساسلىق قانۇنىي ھۆججەت",
+          "detail": "ئاساسىي قانۇن (گرۇزىيە)"
+        },
+        {
+          "year": "2024",
+          "title": "ئۆتكۈزۈلىدىغان سايلام",
+          "detail": "2024-10-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "18",
+          "body": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "ئۆتكۈزۈلىدىغان سايلام",
+          "title": "List Proportional Representation",
+          "body": "Sakartvelos Parlamenti (Parliament) (Unicameral، List Proportional Representation) سايلىمىنى باشقۇرىدۇ."
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Unicameral",
+          "body": "12 (9 Regions, 2 Autonomous Republics & Tbilisi Capital)"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "گرۇزىيە — مۇستەقىل كومىتېت",
+          "body": "تبىلىسى (2005-01-01)"
+        }
+      ]
+    },
+    "ID": {
+      "name": "ھىندونېزىيە",
+      "capital": "جاكارتا",
+      "emb_name": "ھىندونېزىيە — مۇستەقىل كومىتېت",
+      "emb_native": "Komisi Pemilihan Umum Republik Indonesia",
+      "chamber_name": "Dewan Perwakilan Rakyat (House of Representatives)",
+      "legal_citation": "1945 ئاساسىي قانۇن (ماددا 22E)",
+      "legal_summary": "ھىندونېزىيە — مۇستەقىل كومىتېت جاكارتا دىكى مۇستەقىل كومىتېت بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: 1945 ئاساسىي قانۇن (ماددا 22E).",
+      "elections_conducted": "Dewan Perwakilan Rakyat (House of Representatives) (Unicameral، List Proportional Representation) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە 17 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "1945 ئاساسىي قانۇن (ماددا 22E) · جاكارتا",
+      "dispute_adjudication": "سايلام داۋالىرى ھىندونېزىيە سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "580 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · ئاساسىي قانۇن ئاساسى",
+          "detail": "ھىندونېزىيە — مۇستەقىل كومىتېت (جاكارتا)"
+        },
+        {
+          "year": "Charter",
+          "title": "ئاساسلىق قانۇنىي ھۆججەت",
+          "detail": "1945 ئاساسىي قانۇن (ماددا 22E)"
+        },
+        {
+          "year": "2024",
+          "title": "ئۆتكۈزۈلىدىغان سايلام",
+          "detail": "2024-02-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "17",
+          "body": "دۆلەت قانۇنى بويىچە 17 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "ئۆتكۈزۈلىدىغان سايلام",
+          "title": "List Proportional Representation",
+          "body": "Dewan Perwakilan Rakyat (House of Representatives) (Unicameral، List Proportional Representation) سايلىمىنى باشقۇرىدۇ."
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Unicameral",
+          "body": "38 Provinces (including Special Regions)"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "ھىندونېزىيە — مۇستەقىل كومىتېت",
+          "body": "جاكارتا (2024-02-01)"
+        }
+      ]
+    },
+    "IL": {
+      "name": "ئىسرائىلىيە",
+      "capital": "يېرۇسالېم",
+      "emb_name": "ئىسرائىلىيە — ئارىلاش نازارەت",
+      "emb_native": "ועדת הבחירות המרכזית",
+      "chamber_name": "Knesset (Parliament)",
+      "legal_citation": "ئاساسلىق قانۇن: كنېسسېت (1958)",
+      "legal_summary": "ئىسرائىلىيە — ئارىلاش نازارەت يېرۇسالېم دىكى ئارىلاش نازارەت بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: ئاساسلىق قانۇن: كنېسسېت (1958).",
+      "elections_conducted": "Knesset (Parliament) (Unicameral، List Proportional Representation) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "ئاساسلىق قانۇن: كنېسسېت (1958) · يېرۇسالېم",
+      "dispute_adjudication": "سايلام داۋالىرى ئىسرائىلىيە سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "120 · West Asia",
+      "timeline": [
+        {
+          "year": "1949",
+          "title": "01 · ئاساسىي قانۇن ئاساسى",
+          "detail": "ئىسرائىلىيە — ئارىلاش نازارەت (يېرۇسالېم)"
+        },
+        {
+          "year": "Charter",
+          "title": "ئاساسلىق قانۇنىي ھۆججەت",
+          "detail": "ئاساسلىق قانۇن: كنېسسېت (1958)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "18",
+          "body": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "ئۆتكۈزۈلىدىغان سايلام",
+          "title": "List Proportional Representation",
+          "body": "Knesset (Parliament) (Unicameral، List Proportional Representation) سايلىمىنى باشقۇرىدۇ."
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "ئىسرائىلىيە — ئارىلاش نازارەت",
+          "body": "يېرۇسالېم (2005-01-01)"
+        }
+      ]
+    },
+    "IN": {
+      "name": "ھىندىستان",
+      "capital": "Yéngi Déhli",
+      "emb_name": "ھىندىستان — مۇستەقىل كومىتېت",
+      "emb_native": "भारत निर्वाचन आयोग",
+      "chamber_name": "Lok Sabha (House of the People)",
+      "legal_citation": "ئاساسىي قانۇن (ھىندىستان), ماددا 324",
+      "legal_summary": "ھىندىستان — مۇستەقىل كومىتېت Yéngi Déhli دىكى مۇستەقىل كومىتېت بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: ئاساسىي قانۇن (ھىندىستان), ماددا 324.",
+      "elections_conducted": "Lok Sabha (House of the People) (Bicameral، First-Past-the-Post (FPTP)) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "ئاساسىي قانۇن (ھىندىستان), ماددا 324 · Yéngi Déhli",
+      "dispute_adjudication": "سايلام داۋالىرى ھىندىستان سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "543 · South Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · ئاساسىي قانۇن ئاساسى",
+          "detail": "ئاساسىي قانۇن (ھىندىستان), ماددا 324 · 1950"
+        },
+        {
+          "year": "1951",
+          "title": "ئاساسلىق قانۇنىي ھۆججەت",
+          "detail": "ھىندىستان — مۇستەقىل كومىتېت · 1951"
+        },
+        {
+          "year": "2013",
+          "title": "EVM + VVPAT",
+          "detail": "EVM + VVPAT · 2013"
+        },
+        {
+          "year": "2023",
+          "title": "رەھبەرلىك ۋە تەيىنلەش",
+          "detail": "ھىندىستان — مۇستەقىل كومىتېت · 2023"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "18",
+          "body": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "ئۆتكۈزۈلىدىغان سايلام",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Lok Sabha (House of the People) (Bicameral، First-Past-the-Post (FPTP)) سايلىمىنى باشقۇرىدۇ."
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Bicameral",
+          "body": "36 (28 States & 8 Union Territories)"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "ھىندىستان — مۇستەقىل كومىتېت",
+          "body": "Yéngi Déhli (2022-08-01)"
+        }
+      ]
+    },
+    "IQ": {
+      "name": "ئىراق",
+      "capital": "باغداد",
+      "emb_name": "ئىراق — مۇستەقىل كومىتېت",
+      "emb_native": "المفوضية العليا المستقلة للانتخابات",
+      "chamber_name": "Council of Representatives of Iraq",
+      "legal_citation": "2005 ئاساسىي قانۇن (ئىراق), ماددا 102",
+      "legal_summary": "ئىراق — مۇستەقىل كومىتېت باغداد دىكى مۇستەقىل كومىتېت بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: 2005 ئاساسىي قانۇن (ئىراق), ماددا 102.",
+      "elections_conducted": "Council of Representatives of Iraq (Unicameral، Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "2005 ئاساسىي قانۇن (ئىراق), ماددا 102 · باغداد",
+      "dispute_adjudication": "سايلام داۋالىرى ئىراق سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "329 · West Asia",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · ئاساسىي قانۇن ئاساسى",
+          "detail": "ئىراق — مۇستەقىل كومىتېت (باغداد)"
+        },
+        {
+          "year": "Charter",
+          "title": "ئاساسلىق قانۇنىي ھۆججەت",
+          "detail": "2005 ئاساسىي قانۇن (ئىراق), ماددا 102"
+        },
+        {
+          "year": "2025",
+          "title": "ئۆتكۈزۈلىدىغان سايلام",
+          "detail": "2025-11-11"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2022-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "18",
+          "body": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "ئۆتكۈزۈلىدىغان سايلام",
+          "title": "Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)",
+          "body": "Council of Representatives of Iraq (Unicameral، Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) سايلىمىنى باشقۇرىدۇ."
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Unicameral",
+          "body": "19 Governorates (including 4 in Kurdistan Region)"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "ئىراق — مۇستەقىل كومىتېت",
+          "body": "باغداد (2022-01-01)"
+        }
+      ]
+    },
+    "IR": {
+      "name": "ئىران",
+      "capital": "تېھران",
+      "emb_name": "ئىران — ئارىلاش نازارەت",
+      "emb_native": "شورای نگهبان و ستاد انتخابات کشور",
+      "chamber_name": "Majles Shoraye Eslami (Islamic Parliament of Iran)",
+      "legal_citation": "ئاساسىي قانۇن (ئىسلام جۇمھۇرىيىتى ئىران), ماددا 99",
+      "legal_summary": "ئىران — ئارىلاش نازارەت تېھران دىكى ئارىلاش نازارەت بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: ئاساسىي قانۇن (ئىسلام جۇمھۇرىيىتى ئىران), ماددا 99.",
+      "elections_conducted": "Majles Shoraye Eslami (Islamic Parliament of Iran) (Unicameral، Two-Round Majority) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "ئاساسىي قانۇن (ئىسلام جۇمھۇرىيىتى ئىران), ماددا 99 · تېھران",
+      "dispute_adjudication": "سايلام داۋالىرى ئىران سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "290 · South Asia",
+      "timeline": [
+        {
+          "year": "1979",
+          "title": "01 · ئاساسىي قانۇن ئاساسى",
+          "detail": "ئىران — ئارىلاش نازارەت (تېھران)"
+        },
+        {
+          "year": "Charter",
+          "title": "ئاساسلىق قانۇنىي ھۆججەت",
+          "detail": "ئاساسىي قانۇن (ئىسلام جۇمھۇرىيىتى ئىران), ماددا 99"
+        },
+        {
+          "year": "2024",
+          "title": "ئۆتكۈزۈلىدىغان سايلام",
+          "detail": "2024-05-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2022-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "18",
+          "body": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "ئۆتكۈزۈلىدىغان سايلام",
+          "title": "Two-Round Majority",
+          "body": "Majles Shoraye Eslami (Islamic Parliament of Iran) (Unicameral، Two-Round Majority) سايلىمىنى باشقۇرىدۇ."
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Unicameral",
+          "body": "31 Provinces"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "ئىران — ئارىلاش نازارەت",
+          "body": "تېھران (2022-05-01)"
+        }
+      ]
+    },
+    "JO": {
+      "name": "ئىئوردانىيە",
+      "capital": "ئاممان",
+      "emb_name": "ئىئوردانىيە — مۇستەقىل كومىتېت",
+      "emb_native": "الهيئة المستقلة للانتخاب",
+      "chamber_name": "Majlis Al-Nuwaab (House of Representatives)",
+      "legal_citation": "ئاساسىي قانۇن (ئىئوردانىيە) (2011 تۈزىتىشلەر), ماددا 67",
+      "legal_summary": "ئىئوردانىيە — مۇستەقىل كومىتېت ئاممان دىكى مۇستەقىل كومىتېت بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: ئاساسىي قانۇن (ئىئوردانىيە) (2011 تۈزىتىشلەر), ماددا 67.",
+      "elections_conducted": "Majlis Al-Nuwaab (House of Representatives) (Bicameral، Parallel / Mixed Dual-Ballot) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "ئاساسىي قانۇن (ئىئوردانىيە) (2011 تۈزىتىشلەر), ماددا 67 · ئاممان",
+      "dispute_adjudication": "سايلام داۋالىرى ئىئوردانىيە سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "138 · West Asia",
+      "timeline": [
+        {
+          "year": "2012",
+          "title": "01 · ئاساسىي قانۇن ئاساسى",
+          "detail": "ئىئوردانىيە — مۇستەقىل كومىتېت (ئاممان)"
+        },
+        {
+          "year": "Charter",
+          "title": "ئاساسلىق قانۇنىي ھۆججەت",
+          "detail": "ئاساسىي قانۇن (ئىئوردانىيە) (2011 تۈزىتىشلەر), ماددا 67"
+        },
+        {
+          "year": "2024",
+          "title": "ئۆتكۈزۈلىدىغان سايلام",
+          "detail": "2024-09-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2024-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "18",
+          "body": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "ئۆتكۈزۈلىدىغان سايلام",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Majlis Al-Nuwaab (House of Representatives) (Bicameral، Parallel / Mixed Dual-Ballot) سايلىمىنى باشقۇرىدۇ."
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Bicameral",
+          "body": "12 Governorates"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "ئىئوردانىيە — مۇستەقىل كومىتېت",
+          "body": "ئاممان (2024-10-01)"
+        }
+      ]
+    },
+    "JP": {
+      "name": "ياپونىيە",
+      "capital": "توكيو",
+      "emb_name": "ياپونىيە — ھۆكۈمەت / مىنىستىرلىك",
+      "emb_native": "中央選挙管理会",
+      "chamber_name": "Shugiin (House of Representatives)",
+      "legal_citation": "ئاساسىي قانۇن (ياپونىيە) (1947), ماددىلار 43–47",
+      "legal_summary": "ياپونىيە — ھۆكۈمەت / مىنىستىرلىك توكيو دىكى ھۆكۈمەت / مىنىستىرلىك بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: ئاساسىي قانۇن (ياپونىيە) (1947), ماددىلار 43–47.",
+      "elections_conducted": "Shugiin (House of Representatives) (Bicameral، Parallel / Mixed Dual-Ballot) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "ئاساسىي قانۇن (ياپونىيە) (1947), ماددىلار 43–47 · توكيو",
+      "dispute_adjudication": "سايلام داۋالىرى ياپونىيە سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "465 · East Asia",
+      "timeline": [
+        {
+          "year": "1952",
+          "title": "01 · ئاساسىي قانۇن ئاساسى",
+          "detail": "ياپونىيە — ھۆكۈمەت / مىنىستىرلىك (توكيو)"
+        },
+        {
+          "year": "Charter",
+          "title": "ئاساسلىق قانۇنىي ھۆججەت",
+          "detail": "ئاساسىي قانۇن (ياپونىيە) (1947), ماددىلار 43–47"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "18",
+          "body": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "ئۆتكۈزۈلىدىغان سايلام",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Shugiin (House of Representatives) (Bicameral، Parallel / Mixed Dual-Ballot) سايلىمىنى باشقۇرىدۇ."
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Bicameral",
+          "body": "47 Prefectures"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "ياپونىيە — ھۆكۈمەت / مىنىستىرلىك",
+          "body": "توكيو (2022-07-01)"
+        }
+      ]
+    },
+    "KG": {
+      "name": "قىرغىزىستان",
+      "capital": "Bishkek",
+      "emb_name": "قىرغىزىستان — مۇستەقىل كومىتېت",
+      "emb_native": "Кыргыз Республикасынын Борбордук шайлоо комиссиясы",
+      "chamber_name": "Jogorku Kenesh (Supreme Council)",
+      "legal_citation": "ئاساسىي قانۇن (قىرغىزىستان) (2021), ماددىلار 2 & 107",
+      "legal_summary": "قىرغىزىستان — مۇستەقىل كومىتېت Bishkek دىكى مۇستەقىل كومىتېت بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: ئاساسىي قانۇن (قىرغىزىستان) (2021), ماددىلار 2 & 107.",
+      "elections_conducted": "Jogorku Kenesh (Supreme Council) (Unicameral، Single Non-Transferable Vote (SNTV)) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "ئاساسىي قانۇن (قىرغىزىستان) (2021), ماددىلار 2 & 107 · Bishkek",
+      "dispute_adjudication": "سايلام داۋالىرى قىرغىزىستان سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "90 · Central Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · ئاساسىي قانۇن ئاساسى",
+          "detail": "قىرغىزىستان — مۇستەقىل كومىتېت (Bishkek)"
+        },
+        {
+          "year": "Charter",
+          "title": "ئاساسلىق قانۇنىي ھۆججەت",
+          "detail": "ئاساسىي قانۇن (قىرغىزىستان) (2021), ماددىلار 2 & 107"
+        },
+        {
+          "year": "2025",
+          "title": "ئۆتكۈزۈلىدىغان سايلام",
+          "detail": "2025-11-30"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2021-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "18",
+          "body": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "ئۆتكۈزۈلىدىغان سايلام",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Jogorku Kenesh (Supreme Council) (Unicameral، Single Non-Transferable Vote (SNTV)) سايلىمىنى باشقۇرىدۇ."
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Unicameral",
+          "body": "9 (7 Regions & 2 Cities: Bishkek, Osh)"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "قىرغىزىستان — مۇستەقىل كومىتېت",
+          "body": "Bishkek (2021-11-01)"
+        }
+      ]
+    },
+    "KH": {
+      "name": "كامبوجا",
+      "capital": "فنوم پېن",
+      "emb_name": "كامبوجا — مۇستەقىل كومىتېت",
+      "emb_native": "គណៈកម្មាធិការជាតិរៀបចំការបោះឆ្នោត",
+      "chamber_name": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly)",
+      "legal_citation": "ئاساسىي قانۇن (كامبوجا) (ماددا 150 يېڭى)",
+      "legal_summary": "كامبوجا — مۇستەقىل كومىتېت فنوم پېن دىكى مۇستەقىل كومىتېت بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: ئاساسىي قانۇن (كامبوجا) (ماددا 150 يېڭى).",
+      "elections_conducted": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral، List Proportional Representation) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "ئاساسىي قانۇن (كامبوجا) (ماددا 150 يېڭى) · فنوم پېن",
+      "dispute_adjudication": "سايلام داۋالىرى كامبوجا سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "125 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1997",
+          "title": "01 · ئاساسىي قانۇن ئاساسى",
+          "detail": "كامبوجا — مۇستەقىل كومىتېت (فنوم پېن)"
+        },
+        {
+          "year": "Charter",
+          "title": "ئاساسلىق قانۇنىي ھۆججەت",
+          "detail": "ئاساسىي قانۇن (كامبوجا) (ماددا 150 يېڭى)"
+        },
+        {
+          "year": "2023",
+          "title": "ئۆتكۈزۈلىدىغان سايلام",
+          "detail": "2023-07-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2019-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "18",
+          "body": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "ئۆتكۈزۈلىدىغان سايلام",
+          "title": "List Proportional Representation",
+          "body": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral، List Proportional Representation) سايلىمىنى باشقۇرىدۇ."
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Bicameral",
+          "body": "25 (24 Provinces & Phnom Penh Municipality)"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "كامبوجا — مۇستەقىل كومىتېت",
+          "body": "فنوم پېن (2019-12-01)"
+        }
+      ]
+    },
+    "KP": {
+      "name": "شىمالىي چاۋشيەن",
+      "capital": "Pyongyang",
+      "emb_name": "شىمالىي چاۋشيەن — ھۆكۈمەت / مىنىستىرلىك",
+      "emb_native": "조선민주주의인민공화국 중앙선거지도위원회",
+      "chamber_name": "Choe Go In Min Hoe Ui (Supreme People's Assembly)",
+      "legal_citation": "سوتسىيالىستىك قانۇن (شىمالىي چاۋشيەن)",
+      "legal_summary": "شىمالىي چاۋشيەن — ھۆكۈمەت / مىنىستىرلىك Pyongyang دىكى ھۆكۈمەت / مىنىستىرلىك بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: سوتسىيالىستىك قانۇن (شىمالىي چاۋشيەن).",
+      "elections_conducted": "Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral، Single-Candidate Constituency (State-Guided)) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە 17 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "سوتسىيالىستىك قانۇن (شىمالىي چاۋشيەن) · Pyongyang",
+      "dispute_adjudication": "سايلام داۋالىرى شىمالىي چاۋشيەن سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "687 · East Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "ئاساسلىق قانۇنىي ھۆججەت",
+          "detail": "سوتسىيالىستىك قانۇن (شىمالىي چاۋشيەن)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "17",
+          "body": "دۆلەت قانۇنى بويىچە 17 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "ئۆتكۈزۈلىدىغان سايلام",
+          "title": "Single-Candidate Constituency (State-Guided)",
+          "body": "Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral، Single-Candidate Constituency (State-Guided)) سايلىمىنى باشقۇرىدۇ."
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Unicameral",
+          "body": "9 Provinces & 4 Special Cities"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "شىمالىي چاۋشيەن — ھۆكۈمەت / مىنىستىرلىك",
+          "body": "Pyongyang (2005-01-01)"
+        }
+      ]
+    },
+    "KR": {
+      "name": "جەنۇبىي چاۋشيەن",
+      "capital": "Seoul",
+      "emb_name": "جەنۇبىي چاۋشيەن — مۇستەقىل كومىتېت",
+      "emb_native": "중앙선거관리위원회",
+      "chamber_name": "Kuk Hoe (National Assembly)",
+      "legal_citation": "ئاساسىي قانۇن جۇمھۇرىيەت Korea, ماددىلار 114–116",
+      "legal_summary": "جەنۇبىي چاۋشيەن — مۇستەقىل كومىتېت Seoul دىكى مۇستەقىل كومىتېت بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: ئاساسىي قانۇن جۇمھۇرىيەت Korea, ماددىلار 114–116.",
+      "elections_conducted": "Kuk Hoe (National Assembly) (Unicameral، Semi-Mixed-Member Proportional) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "ئاساسىي قانۇن جۇمھۇرىيەت Korea, ماددىلار 114–116 · Seoul",
+      "dispute_adjudication": "سايلام داۋالىرى جەنۇبىي چاۋشيەن سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "300 · East Asia",
+      "timeline": [
+        {
+          "year": "1963",
+          "title": "01 · ئاساسىي قانۇن ئاساسى",
+          "detail": "جەنۇبىي چاۋشيەن — مۇستەقىل كومىتېت (Seoul)"
+        },
+        {
+          "year": "Charter",
+          "title": "ئاساسلىق قانۇنىي ھۆججەت",
+          "detail": "ئاساسىي قانۇن جۇمھۇرىيەت Korea, ماددىلار 114–116"
+        },
+        {
+          "year": "2024",
+          "title": "ئۆتكۈزۈلىدىغان سايلام",
+          "detail": "2024-04-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "18",
+          "body": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "ئۆتكۈزۈلىدىغان سايلام",
+          "title": "Semi-Mixed-Member Proportional",
+          "body": "Kuk Hoe (National Assembly) (Unicameral، Semi-Mixed-Member Proportional) سايلىمىنى باشقۇرىدۇ."
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Unicameral",
+          "body": "17 (9 Provinces, 6 Metropolitan Cities, 1 Special City & 1 Self-Governing City)"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "جەنۇبىي چاۋشيەن — مۇستەقىل كومىتېت",
+          "body": "Seoul (2005-01-01)"
+        }
+      ]
+    },
+    "KW": {
+      "name": "كۇۋەيت",
+      "capital": "كۇۋەيت شەھىرى",
+      "emb_name": "كۇۋەيت — ھۆكۈمەت / مىنىستىرلىك",
+      "emb_native": "إدارة شؤون الانتخابات",
+      "chamber_name": "Majles Al-Ommah (National Assembly)",
+      "legal_citation": "1962 ئاساسىي قانۇن (كۇۋەيت) (توختىتىلغان (2024))",
+      "legal_summary": "كۇۋەيت — ھۆكۈمەت / مىنىستىرلىك كۇۋەيت شەھىرى دىكى ھۆكۈمەت / مىنىستىرلىك بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: 1962 ئاساسىي قانۇن (كۇۋەيت) (توختىتىلغان (2024)).",
+      "elections_conducted": "Majles Al-Ommah (National Assembly) (Unicameral، Single Non-Transferable Vote (SNTV)) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە 21 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "1962 ئاساسىي قانۇن (كۇۋەيت) (توختىتىلغان (2024)) · كۇۋەيت شەھىرى",
+      "dispute_adjudication": "سايلام داۋالىرى كۇۋەيت سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "65 · West Asia",
+      "timeline": [
+        {
+          "year": "1962",
+          "title": "01 · ئاساسىي قانۇن ئاساسى",
+          "detail": "كۇۋەيت — ھۆكۈمەت / مىنىستىرلىك (كۇۋەيت شەھىرى)"
+        },
+        {
+          "year": "Charter",
+          "title": "ئاساسلىق قانۇنىي ھۆججەت",
+          "detail": "1962 ئاساسىي قانۇن (كۇۋەيت) (توختىتىلغان (2024))"
+        },
+        {
+          "year": "2024",
+          "title": "ئۆتكۈزۈلىدىغان سايلام",
+          "detail": "2024-04-04"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "21",
+          "body": "دۆلەت قانۇنى بويىچە 21 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "ئۆتكۈزۈلىدىغان سايلام",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Majles Al-Ommah (National Assembly) (Unicameral، Single Non-Transferable Vote (SNTV)) سايلىمىنى باشقۇرىدۇ."
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Unicameral",
+          "body": "6 Governorates"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "كۇۋەيت — ھۆكۈمەت / مىنىستىرلىك",
+          "body": "كۇۋەيت شەھىرى (2024-02-01)"
+        }
+      ]
+    },
+    "KZ": {
+      "name": "قازاقىستان",
+      "capital": "ئاستانا",
+      "emb_name": "قازاقىستان — مۇستەقىل كومىتېت",
+      "emb_native": "Қазақстан Республикасы Орталық сайлау комиссиясы",
+      "chamber_name": "Kurultai",
+      "legal_citation": "2026 تۈزىتىلگەن ئاساسىي قانۇن (قازاقىستان)",
+      "legal_summary": "قازاقىستان — مۇستەقىل كومىتېت ئاستانا دىكى مۇستەقىل كومىتېت بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: 2026 تۈزىتىلگەن ئاساسىي قانۇن (قازاقىستان).",
+      "elections_conducted": "Kurultai (Unicameral، List Proportional Representation) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "2026 تۈزىتىلگەن ئاساسىي قانۇن (قازاقىستان) · ئاستانا",
+      "dispute_adjudication": "سايلام داۋالىرى قازاقىستان سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "145 · Central Asia",
+      "timeline": [
+        {
+          "year": "1993",
+          "title": "ئۆتكۈزۈلىدىغان سايلام",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "1995",
+          "title": "01 · ئاساسىي قانۇن ئاساسى",
+          "detail": "قازاقىستان — مۇستەقىل كومىتېت (ئاستانا)"
+        },
+        {
+          "year": "2023",
+          "title": "ئۆتكۈزۈلىدىغان سايلام",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2026-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "18",
+          "body": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "ئۆتكۈزۈلىدىغان سايلام",
+          "title": "List Proportional Representation",
+          "body": "Kurultai (Unicameral، List Proportional Representation) سايلىمىنى باشقۇرىدۇ."
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Unicameral",
+          "body": "20 (17 Regions & 3 Cities: Astana, Almaty, Shymkent)"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "قازاقىستان — مۇستەقىل كومىتېت",
+          "body": "ئاستانا (2026-07-01)"
+        }
+      ]
+    },
+    "LA": {
+      "name": "لائوس",
+      "capital": "Wyéntyan",
+      "emb_name": "لائوس — ھۆكۈمەت / مىنىستىرلىك",
+      "emb_native": "ຄະນະກຳມະການເລືອກຕັ້ງລະດັບຊາດ",
+      "chamber_name": "Sapha Heng Xat (National Assembly)",
+      "legal_citation": "ئاساسىي قانۇن (لائوس)",
+      "legal_summary": "لائوس — ھۆكۈمەت / مىنىستىرلىك Wyéntyan دىكى ھۆكۈمەت / مىنىستىرلىك بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: ئاساسىي قانۇن (لائوس).",
+      "elections_conducted": "Sapha Heng Xat (National Assembly) (Unicameral، First-Past-the-Post (FPTP)) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "ئاساسىي قانۇن (لائوس) · Wyéntyan",
+      "dispute_adjudication": "سايلام داۋالىرى لائوس سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "175 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "ئاساسلىق قانۇنىي ھۆججەت",
+          "detail": "ئاساسىي قانۇن (لائوس)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "18",
+          "body": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "ئۆتكۈزۈلىدىغان سايلام",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Sapha Heng Xat (National Assembly) (Unicameral، First-Past-the-Post (FPTP)) سايلىمىنى باشقۇرىدۇ."
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Unicameral",
+          "body": "18 (17 Provinces & Vientiane Prefecture)"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "لائوس — ھۆكۈمەت / مىنىستىرلىك",
+          "body": "Wyéntyan (2026-02-22)"
+        }
+      ]
+    },
+    "LB": {
+      "name": "لىۋان",
+      "capital": "بەيرۇت",
+      "emb_name": "لىۋان — ئارىلاش نازارەت",
+      "emb_native": "هيئة الإشراف على الانتخابات",
+      "chamber_name": "Majlis Al-Nuwwab (National Assembly)",
+      "legal_citation": "ئاساسىي قانۇن (لىۋان)",
+      "legal_summary": "لىۋان — ئارىلاش نازارەت بەيرۇت دىكى ئارىلاش نازارەت بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: ئاساسىي قانۇن (لىۋان).",
+      "elections_conducted": "Majlis Al-Nuwwab (National Assembly) (Unicameral، List Proportional Representation) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە 21 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "ئاساسىي قانۇن (لىۋان) · بەيرۇت",
+      "dispute_adjudication": "سايلام داۋالىرى لىۋان سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "128 · West Asia",
+      "timeline": [
+        {
+          "year": "2017",
+          "title": "01 · ئاساسىي قانۇن ئاساسى",
+          "detail": "لىۋان — ئارىلاش نازارەت (بەيرۇت)"
+        },
+        {
+          "year": "Charter",
+          "title": "ئاساسلىق قانۇنىي ھۆججەت",
+          "detail": "ئاساسىي قانۇن (لىۋان)"
+        },
+        {
+          "year": "2022",
+          "title": "ئۆتكۈزۈلىدىغان سايلام",
+          "detail": "2022-05-15"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "21",
+          "body": "دۆلەت قانۇنى بويىچە 21 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "ئۆتكۈزۈلىدىغان سايلام",
+          "title": "List Proportional Representation",
+          "body": "Majlis Al-Nuwwab (National Assembly) (Unicameral، List Proportional Representation) سايلىمىنى باشقۇرىدۇ."
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Unicameral",
+          "body": "9 Governorates"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "لىۋان — ئارىلاش نازارەت",
+          "body": "بەيرۇت (2020-01-01)"
+        }
+      ]
+    },
+    "LK": {
+      "name": "سرىلانكا",
+      "capital": "كولومبو",
+      "emb_name": "سرىلانكا — مۇستەقىل كومىتېت",
+      "emb_native": "මැතිවරණ කොමිෂන් සභාව",
+      "chamber_name": "Parliament",
+      "legal_citation": "ئاساسىي قانۇن (سرىلانكا), باب XIV A (19th & 21st تۈزىتىشلەر)",
+      "legal_summary": "سرىلانكا — مۇستەقىل كومىتېت كولومبو دىكى مۇستەقىل كومىتېت بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: ئاساسىي قانۇن (سرىلانكا), باب XIV A (19th & 21st تۈزىتىشلەر).",
+      "elections_conducted": "Parliament (Unicameral، List Proportional Representation) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "ئاساسىي قانۇن (سرىلانكا), باب XIV A (19th & 21st تۈزىتىشلەر) · كولومبو",
+      "dispute_adjudication": "سايلام داۋالىرى سرىلانكا سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "225 · South Asia",
+      "timeline": [
+        {
+          "year": "2015",
+          "title": "01 · ئاساسىي قانۇن ئاساسى",
+          "detail": "سرىلانكا — مۇستەقىل كومىتېت (كولومبو)"
+        },
+        {
+          "year": "Charter",
+          "title": "ئاساسلىق قانۇنىي ھۆججەت",
+          "detail": "ئاساسىي قانۇن (سرىلانكا), باب XIV A (19th & 21st تۈزىتىشلەر)"
+        },
+        {
+          "year": "2024",
+          "title": "ئۆتكۈزۈلىدىغان سايلام",
+          "detail": "2024-11-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "18",
+          "body": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "ئۆتكۈزۈلىدىغان سايلام",
+          "title": "List Proportional Representation",
+          "body": "Parliament (Unicameral، List Proportional Representation) سايلىمىنى باشقۇرىدۇ."
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Unicameral",
+          "body": "9 Provinces (25 Districts)"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "سرىلانكا — مۇستەقىل كومىتېت",
+          "body": "كولومبو (2005-01-01)"
+        }
+      ]
+    },
+    "MM": {
+      "name": "بىرما",
+      "capital": "ناپيىداۋ",
+      "emb_name": "بىرما — ھۆكۈمەت / مىنىستىرلىك",
+      "emb_native": "ပြည်ထောင်စု ရွေးကောက်ပွဲ ကော်မရှင်",
+      "chamber_name": "Pyithu Hluttaw (House of Representatives)",
+      "legal_citation": "2008 ئاساسىي قانۇن (ماددىلار 398–403)",
+      "legal_summary": "بىرما — ھۆكۈمەت / مىنىستىرلىك ناپيىداۋ دىكى ھۆكۈمەت / مىنىستىرلىك بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: 2008 ئاساسىي قانۇن (ماددىلار 398–403).",
+      "elections_conducted": "Pyithu Hluttaw (House of Representatives) (Bicameral، First-Past-the-Post (FPTP)) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "2008 ئاساسىي قانۇن (ماددىلار 398–403) · ناپيىداۋ",
+      "dispute_adjudication": "سايلام داۋالىرى بىرما سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "440 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2010",
+          "title": "01 · ئاساسىي قانۇن ئاساسى",
+          "detail": "بىرما — ھۆكۈمەت / مىنىستىرلىك (ناپيىداۋ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ئاساسلىق قانۇنىي ھۆججەت",
+          "detail": "2008 ئاساسىي قانۇن (ماددىلار 398–403)"
+        },
+        {
+          "year": "2020",
+          "title": "ئۆتكۈزۈلىدىغان سايلام",
+          "detail": "2020-11-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2022-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "18",
+          "body": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "ئۆتكۈزۈلىدىغان سايلام",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Pyithu Hluttaw (House of Representatives) (Bicameral، First-Past-the-Post (FPTP)) سايلىمىنى باشقۇرىدۇ."
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Bicameral",
+          "body": "15 (7 Regions, 7 States & Naypyidaw Union Territory)"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "بىرما — ھۆكۈمەت / مىنىستىرلىك",
+          "body": "ناپيىداۋ (2022-03-01)"
+        }
+      ]
+    },
+    "MN": {
+      "name": "موڭغۇلىيە",
+      "capital": "Ulanbatur",
+      "emb_name": "موڭغۇلىيە — مۇستەقىل كومىتېت",
+      "emb_native": "Монгол Улсын Сонгуулийн Ерөнхий Хороо",
+      "chamber_name": "Ulsiin Ih Hural (State Great Hural)",
+      "legal_citation": "ئاساسىي قانۇن (موڭغۇلىيە) (1992)",
+      "legal_summary": "موڭغۇلىيە — مۇستەقىل كومىتېت Ulanbatur دىكى مۇستەقىل كومىتېت بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: ئاساسىي قانۇن (موڭغۇلىيە) (1992).",
+      "elections_conducted": "Ulsiin Ih Hural (State Great Hural) (Unicameral، Parallel / Mixed Dual-Ballot) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "ئاساسىي قانۇن (موڭغۇلىيە) (1992) · Ulanbatur",
+      "dispute_adjudication": "سايلام داۋالىرى موڭغۇلىيە سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "126 · East Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · ئاساسىي قانۇن ئاساسى",
+          "detail": "موڭغۇلىيە — مۇستەقىل كومىتېت (Ulanbatur)"
+        },
+        {
+          "year": "Charter",
+          "title": "ئاساسلىق قانۇنىي ھۆججەت",
+          "detail": "ئاساسىي قانۇن (موڭغۇلىيە) (1992)"
+        },
+        {
+          "year": "2024",
+          "title": "ئۆتكۈزۈلىدىغان سايلام",
+          "detail": "2024-06-28"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2024-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "18",
+          "body": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "ئۆتكۈزۈلىدىغان سايلام",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Ulsiin Ih Hural (State Great Hural) (Unicameral، Parallel / Mixed Dual-Ballot) سايلىمىنى باشقۇرىدۇ."
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Unicameral",
+          "body": "22 (21 Aimags & Ulaanbaatar Capital City)"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "موڭغۇلىيە — مۇستەقىل كومىتېت",
+          "body": "Ulanbatur (2024-06-01)"
+        }
+      ]
+    },
+    "MV": {
+      "name": "مالدىۋ ئاراللىرى",
+      "capital": "مالې",
+      "emb_name": "مالدىۋ ئاراللىرى — مۇستەقىل كومىتېت",
+      "emb_native": "އިލެކްޝަންސް ކޮމިޝަން",
+      "chamber_name": "Majlis (People's Majlis)",
+      "legal_citation": "ئاساسىي قانۇن (جۇمھۇرىيەت مالدىۋ ئاراللىرى) (2008), ماددىلار 167–178",
+      "legal_summary": "مالدىۋ ئاراللىرى — مۇستەقىل كومىتېت مالې دىكى مۇستەقىل كومىتېت بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: ئاساسىي قانۇن (جۇمھۇرىيەت مالدىۋ ئاراللىرى) (2008), ماددىلار 167–178.",
+      "elections_conducted": "Majlis (People's Majlis) (Unicameral، First-Past-the-Post (FPTP)) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "ئاساسىي قانۇن (جۇمھۇرىيەت مالدىۋ ئاراللىرى) (2008), ماددىلار 167–178 · مالې",
+      "dispute_adjudication": "سايلام داۋالىرى مالدىۋ ئاراللىرى سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "93 · South Asia",
+      "timeline": [
+        {
+          "year": "2008",
+          "title": "01 · ئاساسىي قانۇن ئاساسى",
+          "detail": "مالدىۋ ئاراللىرى — مۇستەقىل كومىتېت (مالې)"
+        },
+        {
+          "year": "Charter",
+          "title": "ئاساسلىق قانۇنىي ھۆججەت",
+          "detail": "ئاساسىي قانۇن (جۇمھۇرىيەت مالدىۋ ئاراللىرى) (2008), ماددىلار 167–178"
+        },
+        {
+          "year": "2024",
+          "title": "ئۆتكۈزۈلىدىغان سايلام",
+          "detail": "2024-04-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "18",
+          "body": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "ئۆتكۈزۈلىدىغان سايلام",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Majlis (People's Majlis) (Unicameral، First-Past-the-Post (FPTP)) سايلىمىنى باشقۇرىدۇ."
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Unicameral",
+          "body": "20 Atolls & 5 Cities"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "مالدىۋ ئاراللىرى — مۇستەقىل كومىتېت",
+          "body": "مالې (2024-04-01)"
+        }
+      ]
+    },
+    "MY": {
+      "name": "مالايسىيا",
+      "capital": "كۇئالالۇمپۇر",
+      "emb_name": "مالايسىيا — مۇستەقىل كومىتېت",
+      "emb_native": "Suruhanjaya Pilihan Raya Malaysia",
+      "chamber_name": "Dewan Rakyat (House of Representatives)",
+      "legal_citation": "فېدېراتسىيە قانۇنى (مالايسىيا), ماددىلار 113–120",
+      "legal_summary": "مالايسىيا — مۇستەقىل كومىتېت كۇئالالۇمپۇر دىكى مۇستەقىل كومىتېت بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: فېدېراتسىيە قانۇنى (مالايسىيا), ماددىلار 113–120.",
+      "elections_conducted": "Dewan Rakyat (House of Representatives) (Bicameral، First-Past-the-Post (FPTP)) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "فېدېراتسىيە قانۇنى (مالايسىيا), ماددىلار 113–120 · كۇئالالۇمپۇر",
+      "dispute_adjudication": "سايلام داۋالىرى مالايسىيا سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "223 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1957",
+          "title": "01 · ئاساسىي قانۇن ئاساسى",
+          "detail": "مالايسىيا — مۇستەقىل كومىتېت (كۇئالالۇمپۇر)"
+        },
+        {
+          "year": "Charter",
+          "title": "ئاساسلىق قانۇنىي ھۆججەت",
+          "detail": "فېدېراتسىيە قانۇنى (مالايسىيا), ماددىلار 113–120"
+        },
+        {
+          "year": "2022",
+          "title": "ئۆتكۈزۈلىدىغان سايلام",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2022-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "18",
+          "body": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "ئۆتكۈزۈلىدىغان سايلام",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Dewan Rakyat (House of Representatives) (Bicameral، First-Past-the-Post (FPTP)) سايلىمىنى باشقۇرىدۇ."
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Bicameral",
+          "body": "16 (13 States & 3 Federal Territories)"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "مالايسىيا — مۇستەقىل كومىتېت",
+          "body": "كۇئالالۇمپۇر (2022-12-01)"
+        }
+      ]
+    },
+    "NP": {
+      "name": "نېپال",
+      "capital": "كاتماندۇ",
+      "emb_name": "نېپال — مۇستەقىل كومىتېت",
+      "emb_native": "निर्वाचन आयोग, नेपाल",
+      "chamber_name": "Pratinidhi Sabha (House of Representatives)",
+      "legal_citation": "ئاساسىي قانۇن (نېپال) (2015), قىسىم 24 (ماددىلار 245–247)",
+      "legal_summary": "نېپال — مۇستەقىل كومىتېت كاتماندۇ دىكى مۇستەقىل كومىتېت بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: ئاساسىي قانۇن (نېپال) (2015), قىسىم 24 (ماددىلار 245–247).",
+      "elections_conducted": "Pratinidhi Sabha (House of Representatives) (Bicameral، Parallel Mixed (FPTP + List PR)) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "ئاساسىي قانۇن (نېپال) (2015), قىسىم 24 (ماددىلار 245–247) · كاتماندۇ",
+      "dispute_adjudication": "سايلام داۋالىرى نېپال سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "275 · South Asia",
+      "timeline": [
+        {
+          "year": "1951",
+          "title": "01 · ئاساسىي قانۇن ئاساسى",
+          "detail": "نېپال — مۇستەقىل كومىتېت (كاتماندۇ)"
+        },
+        {
+          "year": "Charter",
+          "title": "ئاساسلىق قانۇنىي ھۆججەت",
+          "detail": "ئاساسىي قانۇن (نېپال) (2015), قىسىم 24 (ماددىلار 245–247)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "18",
+          "body": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "ئۆتكۈزۈلىدىغان سايلام",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Pratinidhi Sabha (House of Representatives) (Bicameral، Parallel Mixed (FPTP + List PR)) سايلىمىنى باشقۇرىدۇ."
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Bicameral",
+          "body": "7 Provinces (77 Districts)"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "نېپال — مۇستەقىل كومىتېت",
+          "body": "كاتماندۇ (2026-01-25)"
+        }
+      ]
+    },
+    "OM": {
+      "name": "ئومان",
+      "capital": "مۇسكات",
+      "emb_name": "ئومان — ھۆكۈمەت / مىنىستىرلىك",
+      "emb_native": "اللجنة الرئيسية للانتخابات",
+      "chamber_name": "Majles A'Shura (Shura Council)",
+      "legal_citation": "ئاساسىي نىزام (دۆلەت) (2021 پادىشاھ پەرمانى)",
+      "legal_summary": "ئومان — ھۆكۈمەت / مىنىستىرلىك مۇسكات دىكى ھۆكۈمەت / مىنىستىرلىك بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: ئاساسىي نىزام (دۆلەت) (2021 پادىشاھ پەرمانى).",
+      "elections_conducted": "Majles A'Shura (Shura Council) (Bicameral، Single Non-Transferable Vote (SNTV)) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە 21 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "ئاساسىي نىزام (دۆلەت) (2021 پادىشاھ پەرمانى) · مۇسكات",
+      "dispute_adjudication": "سايلام داۋالىرى ئومان سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "90 · West Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · ئاساسىي قانۇن ئاساسى",
+          "detail": "ئومان — ھۆكۈمەت / مىنىستىرلىك (مۇسكات)"
+        },
+        {
+          "year": "Charter",
+          "title": "ئاساسلىق قانۇنىي ھۆججەت",
+          "detail": "ئاساسىي نىزام (دۆلەت) (2021 پادىشاھ پەرمانى)"
+        },
+        {
+          "year": "2023",
+          "title": "ئۆتكۈزۈلىدىغان سايلام",
+          "detail": "2023-10-29"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2023-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "21",
+          "body": "دۆلەت قانۇنى بويىچە 21 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "ئۆتكۈزۈلىدىغان سايلام",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Majles A'Shura (Shura Council) (Bicameral، Single Non-Transferable Vote (SNTV)) سايلىمىنى باشقۇرىدۇ."
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Bicameral",
+          "body": "11 Governorates"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "ئومان — ھۆكۈمەت / مىنىستىرلىك",
+          "body": "مۇسكات (2023-11-01)"
+        }
+      ]
+    },
+    "PH": {
+      "name": "فىلىپپىن",
+      "capital": "مانىلا",
+      "emb_name": "فىلىپپىن — مۇستەقىل كومىتېت",
+      "emb_native": "Komisyon sa Halalan",
+      "chamber_name": "Kapulungan Ng Mga Kinatawan (House of Representatives)",
+      "legal_citation": "1987 ئاساسىي قانۇن فىلىپپىن, ماددا IX-C",
+      "legal_summary": "فىلىپپىن — مۇستەقىل كومىتېت مانىلا دىكى مۇستەقىل كومىتېت بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: 1987 ئاساسىي قانۇن فىلىپپىن, ماددا IX-C.",
+      "elections_conducted": "Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral، Parallel / Mixed Dual-Ballot) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "1987 ئاساسىي قانۇن فىلىپپىن, ماددا IX-C · مانىلا",
+      "dispute_adjudication": "سايلام داۋالىرى فىلىپپىن سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "317 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1940",
+          "title": "01 · ئاساسىي قانۇن ئاساسى",
+          "detail": "فىلىپپىن — مۇستەقىل كومىتېت (مانىلا)"
+        },
+        {
+          "year": "Charter",
+          "title": "ئاساسلىق قانۇنىي ھۆججەت",
+          "detail": "1987 ئاساسىي قانۇن فىلىپپىن, ماددا IX-C"
+        },
+        {
+          "year": "2025",
+          "title": "ئۆتكۈزۈلىدىغان سايلام",
+          "detail": "2025-05-12"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2025-05-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "18",
+          "body": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "ئۆتكۈزۈلىدىغان سايلام",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral، Parallel / Mixed Dual-Ballot) سايلىمىنى باشقۇرىدۇ."
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Bicameral",
+          "body": "18 Regions (82 Provinces)"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "فىلىپپىن — مۇستەقىل كومىتېت",
+          "body": "مانىلا (2025-05-12)"
+        }
+      ]
+    },
+    "PK": {
+      "name": "پاكىستان",
+      "capital": "ئىسلامئاباد",
+      "emb_name": "پاكىستان — مۇستەقىل كومىتېت",
+      "emb_native": "الیکشن کمیشن آف پاکستان",
+      "chamber_name": "National Assembly",
+      "legal_citation": "ئاساسىي قانۇن (پاكىستان), قىسىم VIII (ماددىلار 213–226)",
+      "legal_summary": "پاكىستان — مۇستەقىل كومىتېت ئىسلامئاباد دىكى مۇستەقىل كومىتېت بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: ئاساسىي قانۇن (پاكىستان), قىسىم VIII (ماددىلار 213–226).",
+      "elections_conducted": "National Assembly (Bicameral، First-Past-the-Post (FPTP)) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "ئاساسىي قانۇن (پاكىستان), قىسىم VIII (ماددىلار 213–226) · ئىسلامئاباد",
+      "dispute_adjudication": "سايلام داۋالىرى پاكىستان سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "266 · South Asia",
+      "timeline": [
+        {
+          "year": "1956",
+          "title": "01 · ئاساسىي قانۇن ئاساسى",
+          "detail": "پاكىستان — مۇستەقىل كومىتېت (ئىسلامئاباد)"
+        },
+        {
+          "year": "Charter",
+          "title": "ئاساسلىق قانۇنىي ھۆججەت",
+          "detail": "ئاساسىي قانۇن (پاكىستان), قىسىم VIII (ماددىلار 213–226)"
+        },
+        {
+          "year": "2024",
+          "title": "ئۆتكۈزۈلىدىغان سايلام",
+          "detail": "2024-02-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "18",
+          "body": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "ئۆتكۈزۈلىدىغان سايلام",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "National Assembly (Bicameral، First-Past-the-Post (FPTP)) سايلىمىنى باشقۇرىدۇ."
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Bicameral",
+          "body": "4 Provinces & 1 Federal Territory (ICT)"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "پاكىستان — مۇستەقىل كومىتېت",
+          "body": "ئىسلامئاباد (2024-04-01)"
+        }
+      ]
+    },
+    "PS": {
+      "name": "پەلەستىن",
+      "capital": "East Jerusalem",
+      "emb_name": "پەلەستىن — مۇستەقىل كومىتېت",
+      "emb_native": "لجنة الانتخابات المركزية الفلسطينية",
+      "chamber_name": "پەلەستىن",
+      "legal_citation": "پەلەستىن ئاساسىي قانۇنى",
+      "legal_summary": "پەلەستىن — مۇستەقىل كومىتېت East Jerusalem دىكى مۇستەقىل كومىتېت بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: پەلەستىن ئاساسىي قانۇنى.",
+      "elections_conducted": "پەلەستىن (not_applicable، Not applicable) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە — ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "پەلەستىن ئاساسىي قانۇنى · East Jerusalem",
+      "dispute_adjudication": "سايلام داۋالىرى پەلەستىن سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "0 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · ئاساسىي قانۇن ئاساسى",
+          "detail": "پەلەستىن — مۇستەقىل كومىتېت (East Jerusalem)"
+        },
+        {
+          "year": "Charter",
+          "title": "ئاساسلىق قانۇنىي ھۆججەت",
+          "detail": "پەلەستىن ئاساسىي قانۇنى"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2026-12-27)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "—",
+          "body": "دۆلەت قانۇنى بويىچە — ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "ئۆتكۈزۈلىدىغان سايلام",
+          "title": "Not applicable",
+          "body": "پەلەستىن (not_applicable، Not applicable) سايلىمىنى باشقۇرىدۇ."
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "not_applicable",
+          "body": "16 Governorates (11 West Bank, 5 Gaza Strip)"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "پەلەستىن — مۇستەقىل كومىتېت",
+          "body": "East Jerusalem (2026-12-27)"
+        }
+      ]
+    },
+    "QA": {
+      "name": "قاتار",
+      "capital": "دوھا",
+      "emb_name": "قاتار — مەسلىھەت / شەھەر رامكىسى",
+      "emb_native": "اللجنة الإشرافية على انتخابات مجلس الشورى",
+      "chamber_name": "Majlis Al-Shura (Shura Council)",
+      "legal_citation": "ئاساسىي قانۇن (قاتار) (تۈزىتىلگەن · 2024 رېفېرېندۇم)",
+      "legal_summary": "قاتار — مەسلىھەت / شەھەر رامكىسى دوھا دىكى مەسلىھەت / شەھەر رامكىسى بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: ئاساسىي قانۇن (قاتار) (تۈزىتىلگەن · 2024 رېفېرېندۇم).",
+      "elections_conducted": "Majlis Al-Shura (Shura Council) (Unicameral، Consultative (Appointed Council)) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "ئاساسىي قانۇن (قاتار) (تۈزىتىلگەن · 2024 رېفېرېندۇم) · دوھا",
+      "dispute_adjudication": "سايلام داۋالىرى قاتار سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "مەسلىھەت / شەھەر رامكىسى",
+      "timeline": [
+        {
+          "year": "2021",
+          "title": "01 · ئاساسىي قانۇن ئاساسى",
+          "detail": "قاتار — مەسلىھەت / شەھەر رامكىسى (دوھا)"
+        },
+        {
+          "year": "Charter",
+          "title": "ئاساسلىق قانۇنىي ھۆججەت",
+          "detail": "ئاساسىي قانۇن (قاتار) (تۈزىتىلگەن · 2024 رېفېرېندۇم)"
+        },
+        {
+          "year": "2025",
+          "title": "ئۆتكۈزۈلىدىغان سايلام",
+          "detail": "2025-10-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2025-11-13)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "مەسلىھەت / شەھەر رامكىسى",
+          "body": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "رەھبەرلىك ۋە تەيىنلەش",
+          "title": "ئاساسىي قانۇن (قاتار) (تۈزىتىلگەن · 2024 رېفېرېندۇم)",
+          "body": "دوھا"
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Unicameral",
+          "body": "8 Municipalities"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "قاتار — مەسلىھەت / شەھەر رامكىسى",
+          "body": "دوھا (2025-11-13)"
+        }
+      ]
+    },
+    "SA": {
+      "name": "سەئۇدى ئەرەبىستان",
+      "capital": "رىياد",
+      "emb_name": "سەئۇدى ئەرەبىستان — مەسلىھەت / شەھەر رامكىسى",
+      "emb_native": "اللجنة العامة للانتخابات البلدية",
+      "chamber_name": "Majlis Ash-Shura (Shura Council)",
+      "legal_citation": "ئاساسلىق قانۇن (باشقۇرۇش) (1992)",
+      "legal_summary": "سەئۇدى ئەرەبىستان — مەسلىھەت / شەھەر رامكىسى رىياد دىكى مەسلىھەت / شەھەر رامكىسى بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: ئاساسلىق قانۇن (باشقۇرۇش) (1992).",
+      "elections_conducted": "Majlis Ash-Shura (Shura Council) (Unicameral، Consultative (Appointed Council)) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە N/A ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "ئاساسلىق قانۇن (باشقۇرۇش) (1992) · رىياد",
+      "dispute_adjudication": "سايلام داۋالىرى سەئۇدى ئەرەبىستان سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "مەسلىھەت / شەھەر رامكىسى",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "ئۆتكۈزۈلىدىغان سايلام",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2005",
+          "title": "ئۆتكۈزۈلىدىغان سايلام",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2015",
+          "title": "ئۆتكۈزۈلىدىغان سايلام",
+          "detail": "2024-09-02"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "مەسلىھەت / شەھەر رامكىسى",
+          "body": "دۆلەت قانۇنى بويىچە N/A ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "رەھبەرلىك ۋە تەيىنلەش",
+          "title": "ئاساسلىق قانۇن (باشقۇرۇش) (1992)",
+          "body": "رىياد"
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Unicameral",
+          "body": "13 Administrative Regions"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "سەئۇدى ئەرەبىستان — مەسلىھەت / شەھەر رامكىسى",
+          "body": "رىياد (2020-10-01)"
+        }
+      ]
+    },
+    "SG": {
+      "name": "سىنگاپور",
+      "capital": "سىنگاپور",
+      "emb_name": "سىنگاپور — ھۆكۈمەت / مىنىستىرلىك",
+      "emb_native": "Jabatan Pilihan Raya Singapura",
+      "chamber_name": "Parliament",
+      "legal_citation": "ئاساسىي قانۇن (سىنگاپور), قىسىم VI",
+      "legal_summary": "سىنگاپور — ھۆكۈمەت / مىنىستىرلىك سىنگاپور دىكى ھۆكۈمەت / مىنىستىرلىك بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: ئاساسىي قانۇن (سىنگاپور), قىسىم VI.",
+      "elections_conducted": "Parliament (Unicameral، Multi-Member GRC & SMC (FPTP)) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە 21 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "ئاساسىي قانۇن (سىنگاپور), قىسىم VI · سىنگاپور",
+      "dispute_adjudication": "سايلام داۋالىرى سىنگاپور سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "108 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · ئاساسىي قانۇن ئاساسى",
+          "detail": "سىنگاپور — ھۆكۈمەت / مىنىستىرلىك (سىنگاپور)"
+        },
+        {
+          "year": "Charter",
+          "title": "ئاساسلىق قانۇنىي ھۆججەت",
+          "detail": "ئاساسىي قانۇن (سىنگاپور), قىسىم VI"
+        },
+        {
+          "year": "2025",
+          "title": "ئۆتكۈزۈلىدىغان سايلام",
+          "detail": "2025-05-03"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2025-05-03)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "21",
+          "body": "دۆلەت قانۇنى بويىچە 21 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "ئۆتكۈزۈلىدىغان سايلام",
+          "title": "Multi-Member GRC & SMC (FPTP)",
+          "body": "Parliament (Unicameral، Multi-Member GRC & SMC (FPTP)) سايلىمىنى باشقۇرىدۇ."
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Unicameral",
+          "body": "City-State (5 CDC Districts; dynamic SMCs & GRCs)"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "سىنگاپور — ھۆكۈمەت / مىنىستىرلىك",
+          "body": "سىنگاپور (2025-05-03)"
+        }
+      ]
+    },
+    "SY": {
+      "name": "سۇرىيە",
+      "capital": "دەمەشىق",
+      "emb_name": "سۇرىيە — مەسلىھەت / شەھەر رامكىسى",
+      "emb_native": "اللجنة القضائية العليا للانتخابات",
+      "chamber_name": "Majlis ash-Sha'ab (People's Assembly)",
+      "legal_citation": "2025 ئۆتكۈنچى ئاساسىي قانۇن خىتابنامىسى (2024)",
+      "legal_summary": "سۇرىيە — مەسلىھەت / شەھەر رامكىسى دەمەشىق دىكى مەسلىھەت / شەھەر رامكىسى بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: 2025 ئۆتكۈنچى ئاساسىي قانۇن خىتابنامىسى (2024).",
+      "elections_conducted": "Majlis ash-Sha'ab (People's Assembly) (Unicameral، Transitional (2025 Constitutional Declaration)) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "2025 ئۆتكۈنچى ئاساسىي قانۇن خىتابنامىسى (2024) · دەمەشىق",
+      "dispute_adjudication": "سايلام داۋالىرى سۇرىيە سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "مەسلىھەت / شەھەر رامكىسى",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "ئۆتكۈزۈلىدىغان سايلام",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2024",
+          "title": "ئۆتكۈزۈلىدىغان سايلام",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2025",
+          "title": "ئۆتكۈزۈلىدىغان سايلام",
+          "detail": "2025-10-05"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "مەسلىھەت / شەھەر رامكىسى",
+          "body": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "رەھبەرلىك ۋە تەيىنلەش",
+          "title": "2025 ئۆتكۈنچى ئاساسىي قانۇن خىتابنامىسى (2024)",
+          "body": "دەمەشىق"
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Unicameral",
+          "body": "14 Governorates"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "سۇرىيە — مەسلىھەت / شەھەر رامكىسى",
+          "body": "دەمەشىق (2025-12-18)"
+        }
+      ]
+    },
+    "TH": {
+      "name": "تايلاند",
+      "capital": "باڭكوك",
+      "emb_name": "تايلاند — مۇستەقىل كومىتېت",
+      "emb_native": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "chamber_name": "Saphaphuthan Ratsadon (House of Representatives)",
+      "legal_citation": "2017 ئاساسىي قانۇن (تايلاند), باب XII (بۆلۈملەر 222–227)",
+      "legal_summary": "تايلاند — مۇستەقىل كومىتېت باڭكوك دىكى مۇستەقىل كومىتېت بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: 2017 ئاساسىي قانۇن (تايلاند), باب XII (بۆلۈملەر 222–227).",
+      "elections_conducted": "Saphaphuthan Ratsadon (House of Representatives) (Bicameral، Parallel Mixed (FPTP + List PR)) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "2017 ئاساسىي قانۇن (تايلاند), باب XII (بۆلۈملەر 222–227) · باڭكوك",
+      "dispute_adjudication": "سايلام داۋالىرى تايلاند سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · ئاساسىي قانۇن ئاساسى",
+          "detail": "تايلاند — مۇستەقىل كومىتېت (باڭكوك)"
+        },
+        {
+          "year": "Charter",
+          "title": "ئاساسلىق قانۇنىي ھۆججەت",
+          "detail": "2017 ئاساسىي قانۇن (تايلاند), باب XII (بۆلۈملەر 222–227)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "18",
+          "body": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "ئۆتكۈزۈلىدىغان سايلام",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Saphaphuthan Ratsadon (House of Representatives) (Bicameral، Parallel Mixed (FPTP + List PR)) سايلىمىنى باشقۇرىدۇ."
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Bicameral",
+          "body": "77 (76 Provinces & Bangkok Special Administrative Area)"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "تايلاند — مۇستەقىل كومىتېت",
+          "body": "باڭكوك (2024-07-26)"
+        }
+      ]
+    },
+    "TJ": {
+      "name": "تاجىكىستان",
+      "capital": "دۈشەنبە",
+      "emb_name": "تاجىكىستان — ھۆكۈمەت / مىنىستىرلىك",
+      "emb_native": "Комиссияи марказии интихобот ва раъйпурсӣ",
+      "chamber_name": "Majlisi namoyandogon (House of Representatives)",
+      "legal_citation": "ئاساسىي قانۇن (تاجىكىستان)",
+      "legal_summary": "تاجىكىستان — ھۆكۈمەت / مىنىستىرلىك دۈشەنبە دىكى ھۆكۈمەت / مىنىستىرلىك بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: ئاساسىي قانۇن (تاجىكىستان).",
+      "elections_conducted": "Majlisi namoyandogon (House of Representatives) (Bicameral، Parallel Mixed (FPTP + List PR)) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "ئاساسىي قانۇن (تاجىكىستان) · دۈشەنبە",
+      "dispute_adjudication": "سايلام داۋالىرى تاجىكىستان سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "63 · Central Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · ئاساسىي قانۇن ئاساسى",
+          "detail": "تاجىكىستان — ھۆكۈمەت / مىنىستىرلىك (دۈشەنبە)"
+        },
+        {
+          "year": "Charter",
+          "title": "ئاساسلىق قانۇنىي ھۆججەت",
+          "detail": "ئاساسىي قانۇن (تاجىكىستان)"
+        },
+        {
+          "year": "2025",
+          "title": "ئۆتكۈزۈلىدىغان سايلام",
+          "detail": "2025-03-02"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2021-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "18",
+          "body": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "ئۆتكۈزۈلىدىغان سايلام",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Majlisi namoyandogon (House of Representatives) (Bicameral، Parallel Mixed (FPTP + List PR)) سايلىمىنى باشقۇرىدۇ."
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Bicameral",
+          "body": "5 (2 Regions, GBAO Autonomous Region, Districts of Republican Subordination & Dushanbe)"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "تاجىكىستان — ھۆكۈمەت / مىنىستىرلىك",
+          "body": "دۈشەنبە (2021-12-01)"
+        }
+      ]
+    },
+    "TL": {
+      "name": "شەرقىي تىمور",
+      "capital": "دىلى",
+      "emb_name": "شەرقىي تىمور — مۇستەقىل كومىتېت",
+      "emb_native": "Comissão Nacional de Eleições",
+      "chamber_name": "National Parliament",
+      "legal_citation": "ئاساسىي قانۇن (شەرقىي تىمور), بۆلۈم 65",
+      "legal_summary": "شەرقىي تىمور — مۇستەقىل كومىتېت دىلى دىكى مۇستەقىل كومىتېت بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: ئاساسىي قانۇن (شەرقىي تىمور), بۆلۈم 65.",
+      "elections_conducted": "National Parliament (Unicameral، List Proportional Representation) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە 17 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "ئاساسىي قانۇن (شەرقىي تىمور), بۆلۈم 65 · دىلى",
+      "dispute_adjudication": "سايلام داۋالىرى شەرقىي تىمور سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "65 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · ئاساسىي قانۇن ئاساسى",
+          "detail": "شەرقىي تىمور — مۇستەقىل كومىتېت (دىلى)"
+        },
+        {
+          "year": "Charter",
+          "title": "ئاساسلىق قانۇنىي ھۆججەت",
+          "detail": "ئاساسىي قانۇن (شەرقىي تىمور), بۆلۈم 65"
+        },
+        {
+          "year": "2023",
+          "title": "ئۆتكۈزۈلىدىغان سايلام",
+          "detail": "2023-05-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2007-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "17",
+          "body": "دۆلەت قانۇنى بويىچە 17 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "ئۆتكۈزۈلىدىغان سايلام",
+          "title": "List Proportional Representation",
+          "body": "National Parliament (Unicameral، List Proportional Representation) سايلىمىنى باشقۇرىدۇ."
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Unicameral",
+          "body": "14 (13 Municipalities & Oecusse Special Region)"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "شەرقىي تىمور — مۇستەقىل كومىتېت",
+          "body": "دىلى (2007-06-01)"
+        }
+      ]
+    },
+    "TM": {
+      "name": "تۈركمەنىستان",
+      "capital": "Ashxabad",
+      "emb_name": "تۈركمەنىستان — ھۆكۈمەت / مىنىستىرلىك",
+      "emb_native": "Türkmenistanda saýlawlary we sala salşyklary geçirmek boýunça merkezi topar",
+      "chamber_name": "Mejlis (Assembly)",
+      "legal_citation": "ئاساسىي قانۇن (تۈركمەنىستان)",
+      "legal_summary": "تۈركمەنىستان — ھۆكۈمەت / مىنىستىرلىك Ashxabad دىكى ھۆكۈمەت / مىنىستىرلىك بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: ئاساسىي قانۇن (تۈركمەنىستان).",
+      "elections_conducted": "Mejlis (Assembly) (Unicameral، First-Past-the-Post (FPTP)) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "ئاساسىي قانۇن (تۈركمەنىستان) · Ashxabad",
+      "dispute_adjudication": "سايلام داۋالىرى تۈركمەنىستان سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "125 · Central Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · ئاساسىي قانۇن ئاساسى",
+          "detail": "تۈركمەنىستان — ھۆكۈمەت / مىنىستىرلىك (Ashxabad)"
+        },
+        {
+          "year": "Charter",
+          "title": "ئاساسلىق قانۇنىي ھۆججەت",
+          "detail": "ئاساسىي قانۇن (تۈركمەنىستان)"
+        },
+        {
+          "year": "2023",
+          "title": "ئۆتكۈزۈلىدىغان سايلام",
+          "detail": "2023-03-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "18",
+          "body": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "ئۆتكۈزۈلىدىغان سايلام",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Mejlis (Assembly) (Unicameral، First-Past-the-Post (FPTP)) سايلىمىنى باشقۇرىدۇ."
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Unicameral",
+          "body": "6 (5 Welayats & Ashgabat Capital City)"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "تۈركمەنىستان — ھۆكۈمەت / مىنىستىرلىك",
+          "body": "Ashxabad (2005-01-01)"
+        }
+      ]
+    },
+    "TR": {
+      "name": "تۈركىيە جۇمھۇرىيىتى",
+      "capital": "Enqere",
+      "emb_name": "تۈركىيە جۇمھۇرىيىتى — مۇستەقىل كومىتېت",
+      "emb_native": "Yüksek Seçim Kurulu",
+      "chamber_name": "تۈركىيە بۈيۈك مىللەت مەجلىسى",
+      "legal_citation": "ئاساسىي قانۇن (جۇمھۇرىيەت تۈركىيە جۇمھۇرىيىتى) (1982), ماددا 79",
+      "legal_summary": "تۈركىيە جۇمھۇرىيىتى — مۇستەقىل كومىتېت Enqere دىكى مۇستەقىل كومىتېت بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: ئاساسىي قانۇن (جۇمھۇرىيەت تۈركىيە جۇمھۇرىيىتى) (1982), ماددا 79.",
+      "elections_conducted": "تۈركىيە بۈيۈك مىللەت مەجلىسى (Unicameral، List Proportional Representation) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "ئاساسىي قانۇن (جۇمھۇرىيەت تۈركىيە جۇمھۇرىيىتى) (1982), ماددا 79 · Enqere",
+      "dispute_adjudication": "سايلام داۋالىرى تۈركىيە جۇمھۇرىيىتى سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "600 · West Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · ئاساسىي قانۇن ئاساسى",
+          "detail": "تۈركىيە جۇمھۇرىيىتى — مۇستەقىل كومىتېت (Enqere)"
+        },
+        {
+          "year": "Charter",
+          "title": "ئاساسلىق قانۇنىي ھۆججەت",
+          "detail": "ئاساسىي قانۇن (جۇمھۇرىيەت تۈركىيە جۇمھۇرىيىتى) (1982), ماددا 79"
+        },
+        {
+          "year": "2023",
+          "title": "ئۆتكۈزۈلىدىغان سايلام",
+          "detail": "2023-05-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2018-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "18",
+          "body": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "ئۆتكۈزۈلىدىغان سايلام",
+          "title": "List Proportional Representation",
+          "body": "تۈركىيە بۈيۈك مىللەت مەجلىسى (Unicameral، List Proportional Representation) سايلىمىنى باشقۇرىدۇ."
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Unicameral",
+          "body": "81 Provinces"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "تۈركىيە جۇمھۇرىيىتى — مۇستەقىل كومىتېت",
+          "body": "Enqere (2018-06-01)"
+        }
+      ]
+    },
+    "UZ": {
+      "name": "ئۆزبېكىستان",
+      "capital": "Tashkent",
+      "emb_name": "ئۆزبېكىستان — مۇستەقىل كومىتېت",
+      "emb_native": "Oʻzbekiston Respublikasi Markaziy saylov komissiyasi",
+      "chamber_name": "Qonunchilik palatasi (Legislative Chamber)",
+      "legal_citation": "ئاساسىي قانۇن (ئۆزبېكىستان) (2023 تۈزىتىلگەن)",
+      "legal_summary": "ئۆزبېكىستان — مۇستەقىل كومىتېت Tashkent دىكى مۇستەقىل كومىتېت بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: ئاساسىي قانۇن (ئۆزبېكىستان) (2023 تۈزىتىلگەن).",
+      "elections_conducted": "Qonunchilik palatasi (Legislative Chamber) (Bicameral، Parallel / Mixed Dual-Ballot) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "ئاساسىي قانۇن (ئۆزبېكىستان) (2023 تۈزىتىلگەن) · Tashkent",
+      "dispute_adjudication": "سايلام داۋالىرى ئۆزبېكىستان سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "150 · Central Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · ئاساسىي قانۇن ئاساسى",
+          "detail": "ئۆزبېكىستان — مۇستەقىل كومىتېت (Tashkent)"
+        },
+        {
+          "year": "Charter",
+          "title": "ئاساسلىق قانۇنىي ھۆججەت",
+          "detail": "ئاساسىي قانۇن (ئۆزبېكىستان) (2023 تۈزىتىلگەن)"
+        },
+        {
+          "year": "2024",
+          "title": "ئۆتكۈزۈلىدىغان سايلام",
+          "detail": "2024-10-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2024-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "18",
+          "body": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "ئۆتكۈزۈلىدىغان سايلام",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Qonunchilik palatasi (Legislative Chamber) (Bicameral، Parallel / Mixed Dual-Ballot) سايلىمىنى باشقۇرىدۇ."
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Bicameral",
+          "body": "14 (12 Regions, Karakalpakstan Autonomous Republic & Tashkent City)"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "ئۆزبېكىستان — مۇستەقىل كومىتېت",
+          "body": "Tashkent (2024-11-01)"
+        }
+      ]
+    },
+    "VN": {
+      "name": "ۋيېتنام",
+      "capital": "خانوي",
+      "emb_name": "ۋيېتنام — ھۆكۈمەت / مىنىستىرلىك",
+      "emb_native": "Hội đồng Bầu cử Quốc gia",
+      "chamber_name": "Quoc-Hoi (National Assembly)",
+      "legal_citation": "2013 ئاساسىي قانۇن (ۋيېتنام), ماددا 117",
+      "legal_summary": "ۋيېتنام — ھۆكۈمەت / مىنىستىرلىك خانوي دىكى ھۆكۈمەت / مىنىستىرلىك بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: 2013 ئاساسىي قانۇن (ۋيېتنام), ماددا 117.",
+      "elections_conducted": "Quoc-Hoi (National Assembly) (Unicameral، Two-Round Majority) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "2013 ئاساسىي قانۇن (ۋيېتنام), ماددا 117 · خانوي",
+      "dispute_adjudication": "سايلام داۋالىرى ۋيېتنام سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1946",
+          "title": "ئۆتكۈزۈلىدىغان سايلام",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2013",
+          "title": "ئۆتكۈزۈلىدىغان سايلام",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2025",
+          "title": "ئۆتكۈزۈلىدىغان سايلام",
+          "detail": "2026-03-15"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "18",
+          "body": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "ئۆتكۈزۈلىدىغان سايلام",
+          "title": "Two-Round Majority",
+          "body": "Quoc-Hoi (National Assembly) (Unicameral، Two-Round Majority) سايلىمىنى باشقۇرىدۇ."
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Unicameral",
+          "body": "34 (28 Provinces & 6 Centrally Governed Cities)"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "ۋيېتنام — ھۆكۈمەت / مىنىستىرلىك",
+          "body": "خانوي (2021-03-01)"
+        }
+      ]
+    },
+    "YE": {
+      "name": "يەمەن",
+      "capital": "سەنئا",
+      "emb_name": "يەمەن — مۇستەقىل كومىتېت",
+      "emb_native": "اللجنة العليا للانتخابات والاستفتاء",
+      "chamber_name": "Majlis Annowab (House of Representatives)",
+      "legal_citation": "ئاساسىي قانۇن (يەمەن) (1991, تۈزىتىلگەن 2001)",
+      "legal_summary": "يەمەن — مۇستەقىل كومىتېت سەنئا دىكى مۇستەقىل كومىتېت بولۇپ ھېسابلىنىدۇ. قانۇنىي ئاساس: ئاساسىي قانۇن (يەمەن) (1991, تۈزىتىلگەن 2001).",
+      "elections_conducted": "Majlis Annowab (House of Representatives) (Bicameral، First-Past-the-Post (FPTP)) سايلىمىنى باشقۇرىدۇ.",
+      "voter_registry_model": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى.",
+      "leadership_and_tenure": "ئاساسىي قانۇن (يەمەن) (1991, تۈزىتىلگەن 2001) · سەنئا",
+      "dispute_adjudication": "سايلام داۋالىرى يەمەن سوتلىرىدا ھەل قىلىنىدۇ.",
+      "chamber_sub": "301 · West Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · ئاساسىي قانۇن ئاساسى",
+          "detail": "يەمەن — مۇستەقىل كومىتېت (سەنئا)"
+        },
+        {
+          "year": "Charter",
+          "title": "ئاساسلىق قانۇنىي ھۆججەت",
+          "detail": "ئاساسىي قانۇن (يەمەن) (1991, تۈزىتىلگەن 2001)"
+        },
+        {
+          "year": "2003",
+          "title": "ئۆتكۈزۈلىدىغان سايلام",
+          "detail": "2003-04-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · تارىخىي باسقۇچلار",
+          "detail": "IPU Parline / Wikidata (2019-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "سايلىغۇچىلار تىزىملاش",
+          "title": "18",
+          "body": "دۆلەت قانۇنى بويىچە 18 ياشتىن يۇقىرى پۇقرالارنىڭ رەسمىي تىزىمى."
+        },
+        {
+          "kicker": "ئۆتكۈزۈلىدىغان سايلام",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Majlis Annowab (House of Representatives) (Bicameral، First-Past-the-Post (FPTP)) سايلىمىنى باشقۇرىدۇ."
+        },
+        {
+          "kicker": "مەمۇرىي بۆلۈنۈش",
+          "title": "Bicameral",
+          "body": "22 (21 Governorates & Amanat Al Asimah / Sana'a Municipality)"
+        },
+        {
+          "kicker": "رەسمىي دۆلەت ئورگىنى",
+          "title": "يەمەن — مۇستەقىل كومىتېت",
+          "body": "سەنئا (2019-03-01)"
+        }
+      ]
+    }
+  }
+}

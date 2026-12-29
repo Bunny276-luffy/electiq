@@ -1,0 +1,2860 @@
+{
+  "locale": "tl",
+  "ui": {
+    "nav_atlas": "Atlas",
+    "nav_knowledge": "Matuto at Pagsusulit",
+    "nav_search": "Hanapin",
+    "nav_countries": "Mga Bansa",
+    "hero_kicker": "ELECTIQ // SOVEREIGN 48",
+    "hero_sub": "48 bansa sa Asya. Isang spatial na civic atlas.",
+    "hero_enter": "Pumasok",
+    "hero_vector": "2D Vector Map",
+    "globe_label": "3D Umiikot na Globo",
+    "globe_pause": "I-pause",
+    "globe_rotate": "Paikutin",
+    "legend_all": "Lahat",
+    "scroll_explore": "Mag-scroll pababa",
+    "replay_intro": "Ulitin ang Intro",
+    "view_civic": "Tingnan ang Parlamento →",
+    "native_toggle_label": "Opisyal na Sulat",
+    "locale_toggle_label": "Wika",
+    "act02_eyebrow": "KABANATA 02 · DOKUMENTONG PANG-BATAS",
+    "act03_eyebrow": "KABANATA 03 · TERITORYO AT LEHISLATURA",
+    "act04_eyebrow": "KABANATA 04 · KARAPATANG BUMOTO",
+    "act04_title": "Mula Talaan ng Botante Hanggang Opisyal na Puwesto",
+    "act04_title_consult": "Mula Talaan ng Botante Hanggang Opisyal na Puwesto",
+    "tab_charter": "01 · Batayang Konstitusyonal",
+    "tab_powers": "02 · Kapangyarihan at Talaan",
+    "tab_timeline": "03 · Mga Yugto ng Kasaysayan",
+    "field_legal_citation": "Pangunahing Batas",
+    "field_elections_conducted": "Pinamamahalaang Halalan",
+    "field_voter_registry": "Modelo ng Rehistro",
+    "field_leadership": "Pamumuno at Pagtatalaga",
+    "field_dispute": "Pagresolba ng Alitan",
+    "field_admin_territory": "Dibisyong Administratibo",
+    "field_simple_majority": "Simpleng Mayorya (50%+1)",
+    "field_two_thirds": "Dalawang-Katlo",
+    "field_full_chamber": "Buong Kamara",
+    "source_reference": "Sanggunian",
+    "official_portal_btn": "Opisyal na Portal",
+    "world_heritage": "Pamanang Kultura",
+    "official_authority": "Opisyal na Ahensiya",
+    "archival_plates_title": "Arkibo ng Arkitektura at Pamana",
+    "archival_plates_sub": "Arkibo ng Arkitektura at Pamana",
+    "close_lightbox": "Isara",
+    "role_civic_seat": "Opisyal na Ahensiya",
+    "role_judicial_or_chamber": "Mababang Kapulungan",
+    "role_cultural_monument": "Pamanang Kultura",
+    "lower_chamber": "Mababang Kapulungan",
+    "upper_chamber": "Mataas na Kapulungan",
+    "est": "ITATAG",
+    "age_label": "Age",
+    "open_btn": "Open",
+    "enter_btn": "Enter",
+    "non_electoral_badge": "Balangkas na Konsultatibo",
+    "non_electoral_note": "Balangkas na Konsultatibo",
+    "models": {
+      "Independent Commission": "Malayang Komisyon",
+      "Governmental / Ministry": "Pamahalaan / Ministri",
+      "Mixed Supervisory": "Halong Pangangasiwa",
+      "Consultative / Municipal Framework": "Balangkas na Konsultatibo"
+    },
+    "models_short": {
+      "Independent Commission": "Malayang Komisyon",
+      "Governmental / Ministry": "Pamahalaan",
+      "Mixed Supervisory": "Halong Pangangasiwa",
+      "Consultative / Municipal Framework": "Balangkas na Konsultatibo"
+    },
+    "across_5_subregions": "SA LAHAT NG 5 SUB-REHIYON",
+    "continue_atlas": "Magpatuloy sa Atlas",
+    "all_48_states": "Lahat ng 48 Soberanong Estado",
+    "footer_tagline": "Ang Buhay na Atlas",
+    "footer_about": "Digital na museo at konstitusyonal na atlas na sumasaklaw sa lahat ng 48 bansa sa Asya.",
+    "footer_verify": "Laging tiyakin ang proseso ng pagboto sa opisyal na awtoridad sa halalan.",
+    "footer_nav_atlas": "Atlas Entrance (48 Nations)",
+    "footer_nav_knowledge": "Matuto at Pagsusulit (48)",
+    "gallery_eyebrow": "Plate III · Civic Architecture & Heritage",
+    "gallery_title": "Lahat ng 48 Kapulungan at Monumento",
+    "gallery_sub": "Swipe or scrub across every sovereign Asian state's verified parliament or heritage landmark.",
+    "gallery_cluster_cta": "Explore 48-Flag Cluster",
+    "map_eyebrow": "Explore the Map",
+    "map_title": "Interaktibong 2D Mapa ng 48 Bansa sa Asya",
+    "map_sub": "Hover or tap any country (or small-state pin below) to see who runs elections and open its visual story.",
+    "map_small_states": "Small States:",
+    "dir_eyebrow": "Complete Collection",
+    "dir_title": "Lahat ng 48 Bansa sa Asya",
+    "dir_all_models": "All Models",
+    "dir_search_ph": "Search country, EMB, capital...",
+    "dir_empty": "No sovereign Asian state matches your current filters.",
+    "dir_reset": "Reset filters",
+    "heritage_prefix": "Pamana",
+    "ribbon_aria": "Dual continuous strips of all 48 Asian flags and cultural heritage monuments",
+    "search_ph": "Maghanap sa 48 bansa o komisyon…",
+    "search_empty": "No country matches",
+    "search_quiz_cta": "48-Flag Cluster & Quiz",
+    "knowledge_kicker": "Matuto at Pagsusulit · 48",
+    "knowledge_title": "Matuto at Pagsusulit",
+    "knowledge_sub": "Digital na museo at konstitusyonal na atlas na sumasaklaw sa lahat ng 48 bansa sa Asya.",
+    "tab_cluster": "48 Countries",
+    "tab_quiz": "Quick Quiz",
+    "tab_handbook": "Ask & Search",
+    "sr_South Asia": "Timog Asya",
+    "sr_East Asia": "Silangang Asya",
+    "sr_Southeast Asia": "Timog-Silangang Asya",
+    "sr_Central Asia": "Gitnang Asya",
+    "sr_West Asia": "Kanlurang Asya",
+    "verified_label": "Bineripika Dis 2026",
+    "sources_heading": "Pangunahing Sanggunian"
+  },
+  "countries": {
+    "AE": {
+      "name": "Mga Pinag-isang Arabong Emirado",
+      "capital": "Abu Dhabi",
+      "emb_name": "Mga Pinag-isang Arabong Emirado — Balangkas na Konsultatibo",
+      "emb_native": "اللجنة الوطنية للانتخابات",
+      "chamber_name": "Majlis Watani Itihadi (Federal National Council)",
+      "legal_citation": "Saligang Batas (Mga Pinag-isang Arabong Emirado), Mga Artikulo 68–92",
+      "legal_summary": "Ang Mga Pinag-isang Arabong Emirado — Balangkas na Konsultatibo ay isang Balangkas na Konsultatibo na nakabase sa Abu Dhabi. Batayang batas: Saligang Batas (Mga Pinag-isang Arabong Emirado), Mga Artikulo 68–92.",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa Majlis Watani Itihadi (Federal National Council) (Unicameral, Single Non-Transferable Vote (SNTV)).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad 25 ayon sa pambansang batas.",
+      "leadership_and_tenure": "Saligang Batas (Mga Pinag-isang Arabong Emirado), Mga Artikulo 68–92 · Abu Dhabi",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Mga Pinag-isang Arabong Emirado.",
+      "chamber_sub": "Balangkas na Konsultatibo",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Batayang Konstitusyonal",
+          "detail": "Mga Pinag-isang Arabong Emirado — Balangkas na Konsultatibo (Abu Dhabi)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunahing Batas",
+          "detail": "Saligang Batas (Mga Pinag-isang Arabong Emirado), Mga Artikulo 68–92"
+        },
+        {
+          "year": "2023",
+          "title": "Pinamamahalaang Halalan",
+          "detail": "2023-10-07"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2019-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "Balangkas na Konsultatibo",
+          "body": "Opisyal na talaan ng mga botanteng edad 25 ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pamumuno at Pagtatalaga",
+          "title": "Saligang Batas (Mga Pinag-isang Arabong Emirado), Mga Artikulo 68–92",
+          "body": "Abu Dhabi"
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "7 Emirates"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Mga Pinag-isang Arabong Emirado — Balangkas na Konsultatibo",
+          "body": "Abu Dhabi (2019-11-01)"
+        }
+      ]
+    },
+    "AF": {
+      "name": "Afghanistan",
+      "capital": "Kabul",
+      "emb_name": "Afghanistan — Balangkas na Konsultatibo",
+      "emb_native": "د افغانستان د ټاکنو خپلواک کمیسیون",
+      "chamber_name": "Wolesi Jirga (House of the People)",
+      "legal_citation": "2004 Saligang Batas (sinuspinde (2021))",
+      "legal_summary": "Ang Afghanistan — Balangkas na Konsultatibo ay isang Balangkas na Konsultatibo na nakabase sa Kabul. Batayang batas: 2004 Saligang Batas (sinuspinde (2021)).",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa Wolesi Jirga (House of the People) (Bicameral, Not applicable).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad N/A ayon sa pambansang batas.",
+      "leadership_and_tenure": "2004 Saligang Batas (sinuspinde (2021)) · Kabul",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Afghanistan.",
+      "chamber_sub": "Balangkas na Konsultatibo",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · Batayang Konstitusyonal",
+          "detail": "Afghanistan — Balangkas na Konsultatibo (Kabul)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunahing Batas",
+          "detail": "2004 Saligang Batas (sinuspinde (2021))"
+        },
+        {
+          "year": "2018",
+          "title": "Pinamamahalaang Halalan",
+          "detail": "2018-10-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "Balangkas na Konsultatibo",
+          "body": "Opisyal na talaan ng mga botanteng edad N/A ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pamumuno at Pagtatalaga",
+          "title": "2004 Saligang Batas (sinuspinde (2021))",
+          "body": "Kabul"
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Bicameral",
+          "body": "34 Provinces"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Afghanistan — Balangkas na Konsultatibo",
+          "body": "Kabul (2018-10-01)"
+        }
+      ]
+    },
+    "AM": {
+      "name": "Armenia",
+      "capital": "Yerevan",
+      "emb_name": "Armenia — Malayang Komisyon",
+      "emb_native": "Հայաստանի Հանրապետության կենտրոնական ընտրական հանձնաժողով",
+      "chamber_name": "Pambansang Asembleya ng Armenya",
+      "legal_citation": "Saligang Batas (Armenia) (2015), Artikulo 194",
+      "legal_summary": "Ang Armenia — Malayang Komisyon ay isang Malayang Komisyon na nakabase sa Yerevan. Batayang batas: Saligang Batas (Armenia) (2015), Artikulo 194.",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa Pambansang Asembleya ng Armenya (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas.",
+      "leadership_and_tenure": "Saligang Batas (Armenia) (2015), Artikulo 194 · Yerevan",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Armenia.",
+      "chamber_sub": "105 · West Asia",
+      "timeline": [
+        {
+          "year": "1995",
+          "title": "01 · Batayang Konstitusyonal",
+          "detail": "Armenia — Malayang Komisyon (Yerevan)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunahing Batas",
+          "detail": "Saligang Batas (Armenia) (2015), Artikulo 194"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "18",
+          "body": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pinamamahalaang Halalan",
+          "title": "List Proportional Representation",
+          "body": "Pinamamahalaan ang halalan para sa Pambansang Asembleya ng Armenya (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "11 (10 Marzer & Yerevan Capital)"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Armenia — Malayang Komisyon",
+          "body": "Yerevan (2026-06-07)"
+        }
+      ]
+    },
+    "AZ": {
+      "name": "Azerbaijan",
+      "capital": "Baku",
+      "emb_name": "Azerbaijan — Malayang Komisyon",
+      "emb_native": "Azərbaycan Respublikasının Mərkəzi Seçki Komissiyası",
+      "chamber_name": "Asembleyang Pambansa ng Aserbayan",
+      "legal_citation": "Saligang Batas (Azerbaijan)",
+      "legal_summary": "Ang Azerbaijan — Malayang Komisyon ay isang Malayang Komisyon na nakabase sa Baku. Batayang batas: Saligang Batas (Azerbaijan).",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa Asembleyang Pambansa ng Aserbayan (Unicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas.",
+      "leadership_and_tenure": "Saligang Batas (Azerbaijan) · Baku",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Azerbaijan.",
+      "chamber_sub": "125 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · Batayang Konstitusyonal",
+          "detail": "Azerbaijan — Malayang Komisyon (Baku)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunahing Batas",
+          "detail": "Saligang Batas (Azerbaijan)"
+        },
+        {
+          "year": "2024",
+          "title": "Pinamamahalaang Halalan",
+          "detail": "2024-09-01"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "18",
+          "body": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pinamamahalaang Halalan",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Pinamamahalaan ang halalan para sa Asembleyang Pambansa ng Aserbayan (Unicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "66 Districts, 12 Cities & 1 Autonomous Republic (Nakhchivan)"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Azerbaijan — Malayang Komisyon",
+          "body": "Baku (2005-01-01)"
+        }
+      ]
+    },
+    "BD": {
+      "name": "Bangladesh",
+      "capital": "Dhaka",
+      "emb_name": "Bangladesh — Malayang Komisyon",
+      "emb_native": "বাংলাদেশ নির্বাচন কমিশন",
+      "chamber_name": "Jatiya Sangsad (Parliament)",
+      "legal_citation": "Saligang Batas (Bangladesh), Mga Artikulo 118–126",
+      "legal_summary": "Ang Bangladesh — Malayang Komisyon ay isang Malayang Komisyon na nakabase sa Dhaka. Batayang batas: Saligang Batas (Bangladesh), Mga Artikulo 118–126.",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas.",
+      "leadership_and_tenure": "Saligang Batas (Bangladesh), Mga Artikulo 118–126 · Dhaka",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Bangladesh.",
+      "chamber_sub": "350 · South Asia",
+      "timeline": [
+        {
+          "year": "1972",
+          "title": "01 · Batayang Konstitusyonal",
+          "detail": "Bangladesh — Malayang Komisyon (Dhaka)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunahing Batas",
+          "detail": "Saligang Batas (Bangladesh), Mga Artikulo 118–126"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "18",
+          "body": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pinamamahalaang Halalan",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Pinamamahalaan ang halalan para sa Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "8 Divisions (64 Districts)"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Bangladesh — Malayang Komisyon",
+          "body": "Dhaka (2026-02-12)"
+        }
+      ]
+    },
+    "BH": {
+      "name": "Bahrain",
+      "capital": "Manama",
+      "emb_name": "Bahrain — Pamahalaan / Ministri",
+      "emb_native": "اللجنة العليا للإشراف على سلامة الانتخاب",
+      "chamber_name": "Majlis Al-Nuwab (Council of Representatives)",
+      "legal_citation": "2002 Saligang Batas (Bahrain)",
+      "legal_summary": "Ang Bahrain — Pamahalaan / Ministri ay isang Pamahalaan / Ministri na nakabase sa Manama. Batayang batas: 2002 Saligang Batas (Bahrain).",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad 20 ayon sa pambansang batas.",
+      "leadership_and_tenure": "2002 Saligang Batas (Bahrain) · Manama",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Bahrain.",
+      "chamber_sub": "40 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · Batayang Konstitusyonal",
+          "detail": "Bahrain — Pamahalaan / Ministri (Manama)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunahing Batas",
+          "detail": "2002 Saligang Batas (Bahrain)"
+        },
+        {
+          "year": "2022",
+          "title": "Pinamamahalaang Halalan",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2022-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "20",
+          "body": "Opisyal na talaan ng mga botanteng edad 20 ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pinamamahalaang Halalan",
+          "title": "Two-Round Majority",
+          "body": "Pinamamahalaan ang halalan para sa Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority)."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Bicameral",
+          "body": "4 Governorates"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Bahrain — Pamahalaan / Ministri",
+          "body": "Manama (2022-11-01)"
+        }
+      ]
+    },
+    "BN": {
+      "name": "Brunei",
+      "capital": "Bandar Seri Begawan",
+      "emb_name": "Brunei — Balangkas na Konsultatibo",
+      "emb_native": "Majlis Mesyuarat Negeri",
+      "chamber_name": "Majlis Mesyuarat Negara (Legislative Council)",
+      "legal_citation": "1959 Saligang Batas (sinuspinde (1962))",
+      "legal_summary": "Ang Brunei — Balangkas na Konsultatibo ay isang Balangkas na Konsultatibo na nakabase sa Bandar Seri Begawan. Batayang batas: 1959 Saligang Batas (sinuspinde (1962)).",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa Majlis Mesyuarat Negara (Legislative Council) (Unicameral, Consultative (Appointed Council)).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad N/A ayon sa pambansang batas.",
+      "leadership_and_tenure": "1959 Saligang Batas (sinuspinde (1962)) · Bandar Seri Begawan",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Brunei.",
+      "chamber_sub": "Balangkas na Konsultatibo",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Pangunahing Batas",
+          "detail": "1959 Saligang Batas (sinuspinde (1962))"
+        },
+        {
+          "year": "2023",
+          "title": "Pinamamahalaang Halalan",
+          "detail": "2023-01-20"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2023-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "Balangkas na Konsultatibo",
+          "body": "Opisyal na talaan ng mga botanteng edad N/A ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pamumuno at Pagtatalaga",
+          "title": "1959 Saligang Batas (sinuspinde (1962))",
+          "body": "Bandar Seri Begawan"
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "4 Districts (Daerah)"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Brunei — Balangkas na Konsultatibo",
+          "body": "Bandar Seri Begawan (2023-05-01)"
+        }
+      ]
+    },
+    "BT": {
+      "name": "Butan",
+      "capital": "Thimphu",
+      "emb_name": "Butan — Malayang Komisyon",
+      "emb_native": "རྒྱལ་ཡོངས་འོས་བསྡུའི་ལྷན་ཚོགས།",
+      "chamber_name": "Tshogdu (National Assembly)",
+      "legal_citation": "Saligang Batas (Kaharian Butan), Artikulo 24",
+      "legal_summary": "Ang Butan — Malayang Komisyon ay isang Malayang Komisyon na nakabase sa Thimphu. Batayang batas: Saligang Batas (Kaharian Butan), Artikulo 24.",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas.",
+      "leadership_and_tenure": "Saligang Batas (Kaharian Butan), Artikulo 24 · Thimphu",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Butan.",
+      "chamber_sub": "47 · South Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Batayang Konstitusyonal",
+          "detail": "Butan — Malayang Komisyon (Thimphu)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunahing Batas",
+          "detail": "Saligang Batas (Kaharian Butan), Artikulo 24"
+        },
+        {
+          "year": "2024",
+          "title": "Pinamamahalaang Halalan",
+          "detail": "2024-01-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "18",
+          "body": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pinamamahalaang Halalan",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Pinamamahalaan ang halalan para sa Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Bicameral",
+          "body": "20 Dzongkhags (Districts)"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Butan — Malayang Komisyon",
+          "body": "Thimphu (2018-10-01)"
+        }
+      ]
+    },
+    "CN": {
+      "name": "Republikang Bayan ng Tsina",
+      "capital": "Beijing",
+      "emb_name": "Republikang Bayan ng Tsina — Pamahalaan / Ministri",
+      "emb_native": "全国人民代表大会常务委员会",
+      "chamber_name": "Pambansang Kongreso ng Bayan",
+      "legal_citation": "Saligang Batas (Republikang Bayan Republikang Bayan ng Tsina) (1982)",
+      "legal_summary": "Ang Republikang Bayan ng Tsina — Pamahalaan / Ministri ay isang Pamahalaan / Ministri na nakabase sa Beijing. Batayang batas: Saligang Batas (Republikang Bayan Republikang Bayan ng Tsina) (1982).",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa Pambansang Kongreso ng Bayan (Unicameral, Indirect Tiered Congress).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas.",
+      "leadership_and_tenure": "Saligang Batas (Republikang Bayan Republikang Bayan ng Tsina) (1982) · Beijing",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Republikang Bayan ng Tsina.",
+      "chamber_sub": "2,977 · East Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · Batayang Konstitusyonal",
+          "detail": "Republikang Bayan ng Tsina — Pamahalaan / Ministri (Beijing)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunahing Batas",
+          "detail": "Saligang Batas (Republikang Bayan Republikang Bayan ng Tsina) (1982)"
+        },
+        {
+          "year": "2023",
+          "title": "Pinamamahalaang Halalan",
+          "detail": "2023-03-05"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "18",
+          "body": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pinamamahalaang Halalan",
+          "title": "Indirect Tiered Congress",
+          "body": "Pinamamahalaan ang halalan para sa Pambansang Kongreso ng Bayan (Unicameral, Indirect Tiered Congress)."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "34 (23 Provinces, 5 Autonomous Regions, 4 Municipalities & 2 SARs)"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Republikang Bayan ng Tsina — Pamahalaan / Ministri",
+          "body": "Beijing (2020-01-01)"
+        }
+      ]
+    },
+    "CY": {
+      "name": "Tsipre",
+      "capital": "Nicosia",
+      "emb_name": "Tsipre — Pamahalaan / Ministri",
+      "emb_native": "Κεντρική Υπηρεσία Εκλογών",
+      "chamber_name": "Vouli Antiprosopon (House of Representatives)",
+      "legal_citation": "Saligang Batas (Republika Tsipre) (1960), Artikulo 62",
+      "legal_summary": "Ang Tsipre — Pamahalaan / Ministri ay isang Pamahalaan / Ministri na nakabase sa Nicosia. Batayang batas: Saligang Batas (Republika Tsipre) (1960), Artikulo 62.",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas.",
+      "leadership_and_tenure": "Saligang Batas (Republika Tsipre) (1960), Artikulo 62 · Nicosia",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Tsipre.",
+      "chamber_sub": "56 · West Asia",
+      "timeline": [
+        {
+          "year": "1960",
+          "title": "01 · Batayang Konstitusyonal",
+          "detail": "Tsipre — Pamahalaan / Ministri (Nicosia)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunahing Batas",
+          "detail": "Saligang Batas (Republika Tsipre) (1960), Artikulo 62"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "18",
+          "body": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pinamamahalaang Halalan",
+          "title": "List Proportional Representation",
+          "body": "Pinamamahalaan ang halalan para sa Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Tsipre — Pamahalaan / Ministri",
+          "body": "Nicosia (2021-06-01)"
+        }
+      ]
+    },
+    "GE": {
+      "name": "Georgia",
+      "capital": "Tbilisi",
+      "emb_name": "Georgia — Malayang Komisyon",
+      "emb_native": "საქართველოს ცენტრალური საარჩევნო კომისია",
+      "chamber_name": "Parlamento ng Heorhiya",
+      "legal_citation": "Saligang Batas (Georgia)",
+      "legal_summary": "Ang Georgia — Malayang Komisyon ay isang Malayang Komisyon na nakabase sa Tbilisi. Batayang batas: Saligang Batas (Georgia).",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa Parlamento ng Heorhiya (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas.",
+      "leadership_and_tenure": "Saligang Batas (Georgia) · Tbilisi",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Georgia.",
+      "chamber_sub": "150 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · Batayang Konstitusyonal",
+          "detail": "Georgia — Malayang Komisyon (Tbilisi)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunahing Batas",
+          "detail": "Saligang Batas (Georgia)"
+        },
+        {
+          "year": "2024",
+          "title": "Pinamamahalaang Halalan",
+          "detail": "2024-10-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "18",
+          "body": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pinamamahalaang Halalan",
+          "title": "List Proportional Representation",
+          "body": "Pinamamahalaan ang halalan para sa Parlamento ng Heorhiya (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "12 (9 Regions, 2 Autonomous Republics & Tbilisi Capital)"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Georgia — Malayang Komisyon",
+          "body": "Tbilisi (2005-01-01)"
+        }
+      ]
+    },
+    "ID": {
+      "name": "Indonesia",
+      "capital": "Jakarta",
+      "emb_name": "Indonesia — Malayang Komisyon",
+      "emb_native": "Komisi Pemilihan Umum Republik Indonesia",
+      "chamber_name": "Dewan Perwakilan Rakyat (House of Representatives)",
+      "legal_citation": "1945 Saligang Batas (Artikulo 22E)",
+      "legal_summary": "Ang Indonesia — Malayang Komisyon ay isang Malayang Komisyon na nakabase sa Jakarta. Batayang batas: 1945 Saligang Batas (Artikulo 22E).",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad 17 ayon sa pambansang batas.",
+      "leadership_and_tenure": "1945 Saligang Batas (Artikulo 22E) · Jakarta",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Indonesia.",
+      "chamber_sub": "580 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · Batayang Konstitusyonal",
+          "detail": "Indonesia — Malayang Komisyon (Jakarta)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunahing Batas",
+          "detail": "1945 Saligang Batas (Artikulo 22E)"
+        },
+        {
+          "year": "2024",
+          "title": "Pinamamahalaang Halalan",
+          "detail": "2024-02-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "17",
+          "body": "Opisyal na talaan ng mga botanteng edad 17 ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pinamamahalaang Halalan",
+          "title": "List Proportional Representation",
+          "body": "Pinamamahalaan ang halalan para sa Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "38 Provinces (including Special Regions)"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Indonesia — Malayang Komisyon",
+          "body": "Jakarta (2024-02-01)"
+        }
+      ]
+    },
+    "IL": {
+      "name": "Israel",
+      "capital": "Herusalem",
+      "emb_name": "Israel — Halong Pangangasiwa",
+      "emb_native": "ועדת הבחירות המרכזית",
+      "chamber_name": "Knesset (Parliament)",
+      "legal_citation": "Batayang Batas: Knesset (1958)",
+      "legal_summary": "Ang Israel — Halong Pangangasiwa ay isang Halong Pangangasiwa na nakabase sa Herusalem. Batayang batas: Batayang Batas: Knesset (1958).",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa Knesset (Parliament) (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas.",
+      "leadership_and_tenure": "Batayang Batas: Knesset (1958) · Herusalem",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Israel.",
+      "chamber_sub": "120 · West Asia",
+      "timeline": [
+        {
+          "year": "1949",
+          "title": "01 · Batayang Konstitusyonal",
+          "detail": "Israel — Halong Pangangasiwa (Herusalem)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunahing Batas",
+          "detail": "Batayang Batas: Knesset (1958)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "18",
+          "body": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pinamamahalaang Halalan",
+          "title": "List Proportional Representation",
+          "body": "Pinamamahalaan ang halalan para sa Knesset (Parliament) (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Israel — Halong Pangangasiwa",
+          "body": "Herusalem (2005-01-01)"
+        }
+      ]
+    },
+    "IN": {
+      "name": "India",
+      "capital": "New Delhi",
+      "emb_name": "India — Malayang Komisyon",
+      "emb_native": "भारत निर्वाचन आयोग",
+      "chamber_name": "Lok Sabha (House of the People)",
+      "legal_citation": "Saligang Batas (India), Artikulo 324",
+      "legal_summary": "Ang India — Malayang Komisyon ay isang Malayang Komisyon na nakabase sa New Delhi. Batayang batas: Saligang Batas (India), Artikulo 324.",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa Lok Sabha (House of the People) (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas.",
+      "leadership_and_tenure": "Saligang Batas (India), Artikulo 324 · New Delhi",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng India.",
+      "chamber_sub": "543 · South Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · Batayang Konstitusyonal",
+          "detail": "Saligang Batas (India), Artikulo 324 · 1950"
+        },
+        {
+          "year": "1951",
+          "title": "Pangunahing Batas",
+          "detail": "India — Malayang Komisyon · 1951"
+        },
+        {
+          "year": "2013",
+          "title": "EVM + VVPAT",
+          "detail": "EVM + VVPAT · 2013"
+        },
+        {
+          "year": "2023",
+          "title": "Pamumuno at Pagtatalaga",
+          "detail": "India — Malayang Komisyon · 2023"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "18",
+          "body": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pinamamahalaang Halalan",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Pinamamahalaan ang halalan para sa Lok Sabha (House of the People) (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Bicameral",
+          "body": "36 (28 States & 8 Union Territories)"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "India — Malayang Komisyon",
+          "body": "New Delhi (2022-08-01)"
+        }
+      ]
+    },
+    "IQ": {
+      "name": "Iraq",
+      "capital": "Baghdad",
+      "emb_name": "Iraq — Malayang Komisyon",
+      "emb_native": "المفوضية العليا المستقلة للانتخابات",
+      "chamber_name": "Council of Representatives of Iraq",
+      "legal_citation": "2005 Saligang Batas (Iraq), Artikulo 102",
+      "legal_summary": "Ang Iraq — Malayang Komisyon ay isang Malayang Komisyon na nakabase sa Baghdad. Batayang batas: 2005 Saligang Batas (Iraq), Artikulo 102.",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas.",
+      "leadership_and_tenure": "2005 Saligang Batas (Iraq), Artikulo 102 · Baghdad",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Iraq.",
+      "chamber_sub": "329 · West Asia",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · Batayang Konstitusyonal",
+          "detail": "Iraq — Malayang Komisyon (Baghdad)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunahing Batas",
+          "detail": "2005 Saligang Batas (Iraq), Artikulo 102"
+        },
+        {
+          "year": "2025",
+          "title": "Pinamamahalaang Halalan",
+          "detail": "2025-11-11"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2022-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "18",
+          "body": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pinamamahalaang Halalan",
+          "title": "Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)",
+          "body": "Pinamamahalaan ang halalan para sa Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7))."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "19 Governorates (including 4 in Kurdistan Region)"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Iraq — Malayang Komisyon",
+          "body": "Baghdad (2022-01-01)"
+        }
+      ]
+    },
+    "IR": {
+      "name": "Iran",
+      "capital": "Tehrān",
+      "emb_name": "Kapulungan ng mga Tagapag-alaga",
+      "emb_native": "شورای نگهبان و ستاد انتخابات کشور",
+      "chamber_name": "Asambleang Konsultibong Islamiko",
+      "legal_citation": "Saligang Batas (Republikang Islamiko Iran), Artikulo 99",
+      "legal_summary": "Ang Kapulungan ng mga Tagapag-alaga ay isang Halong Pangangasiwa na nakabase sa Tehrān. Batayang batas: Saligang Batas (Republikang Islamiko Iran), Artikulo 99.",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa Asambleang Konsultibong Islamiko (Unicameral, Two-Round Majority).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas.",
+      "leadership_and_tenure": "Saligang Batas (Republikang Islamiko Iran), Artikulo 99 · Tehrān",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Iran.",
+      "chamber_sub": "290 · South Asia",
+      "timeline": [
+        {
+          "year": "1979",
+          "title": "01 · Batayang Konstitusyonal",
+          "detail": "Kapulungan ng mga Tagapag-alaga (Tehrān)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunahing Batas",
+          "detail": "Saligang Batas (Republikang Islamiko Iran), Artikulo 99"
+        },
+        {
+          "year": "2024",
+          "title": "Pinamamahalaang Halalan",
+          "detail": "2024-05-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2022-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "18",
+          "body": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pinamamahalaang Halalan",
+          "title": "Two-Round Majority",
+          "body": "Pinamamahalaan ang halalan para sa Asambleang Konsultibong Islamiko (Unicameral, Two-Round Majority)."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "31 Provinces"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Kapulungan ng mga Tagapag-alaga",
+          "body": "Tehrān (2022-05-01)"
+        }
+      ]
+    },
+    "JO": {
+      "name": "Jordan",
+      "capital": "Amman",
+      "emb_name": "Jordan — Malayang Komisyon",
+      "emb_native": "الهيئة المستقلة للانتخاب",
+      "chamber_name": "Majlis Al-Nuwaab (House of Representatives)",
+      "legal_citation": "Saligang Batas (Jordan) (2011 Mga Susog), Artikulo 67",
+      "legal_summary": "Ang Jordan — Malayang Komisyon ay isang Malayang Komisyon na nakabase sa Amman. Batayang batas: Saligang Batas (Jordan) (2011 Mga Susog), Artikulo 67.",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas.",
+      "leadership_and_tenure": "Saligang Batas (Jordan) (2011 Mga Susog), Artikulo 67 · Amman",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Jordan.",
+      "chamber_sub": "138 · West Asia",
+      "timeline": [
+        {
+          "year": "2012",
+          "title": "01 · Batayang Konstitusyonal",
+          "detail": "Jordan — Malayang Komisyon (Amman)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunahing Batas",
+          "detail": "Saligang Batas (Jordan) (2011 Mga Susog), Artikulo 67"
+        },
+        {
+          "year": "2024",
+          "title": "Pinamamahalaang Halalan",
+          "detail": "2024-09-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2024-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "18",
+          "body": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pinamamahalaang Halalan",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Pinamamahalaan ang halalan para sa Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot)."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Bicameral",
+          "body": "12 Governorates"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Jordan — Malayang Komisyon",
+          "body": "Amman (2024-10-01)"
+        }
+      ]
+    },
+    "JP": {
+      "name": "Hapon",
+      "capital": "Tokyo",
+      "emb_name": "Hapon — Pamahalaan / Ministri",
+      "emb_native": "中央選挙管理会",
+      "chamber_name": "Diet ng Hapon",
+      "legal_citation": "Saligang Batas (Hapon) (1947), Mga Artikulo 43–47",
+      "legal_summary": "Ang Hapon — Pamahalaan / Ministri ay isang Pamahalaan / Ministri na nakabase sa Tokyo. Batayang batas: Saligang Batas (Hapon) (1947), Mga Artikulo 43–47.",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa Diet ng Hapon (Bicameral, Parallel / Mixed Dual-Ballot).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas.",
+      "leadership_and_tenure": "Saligang Batas (Hapon) (1947), Mga Artikulo 43–47 · Tokyo",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Hapon.",
+      "chamber_sub": "465 · East Asia",
+      "timeline": [
+        {
+          "year": "1952",
+          "title": "01 · Batayang Konstitusyonal",
+          "detail": "Hapon — Pamahalaan / Ministri (Tokyo)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunahing Batas",
+          "detail": "Saligang Batas (Hapon) (1947), Mga Artikulo 43–47"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "18",
+          "body": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pinamamahalaang Halalan",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Pinamamahalaan ang halalan para sa Diet ng Hapon (Bicameral, Parallel / Mixed Dual-Ballot)."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Bicameral",
+          "body": "47 Prefectures"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Hapon — Pamahalaan / Ministri",
+          "body": "Tokyo (2022-07-01)"
+        }
+      ]
+    },
+    "KG": {
+      "name": "Kyrgyzstan",
+      "capital": "Bishkek",
+      "emb_name": "Kyrgyzstan — Malayang Komisyon",
+      "emb_native": "Кыргыз Республикасынын Борбордук шайлоо комиссиясы",
+      "chamber_name": "Kataas-taasang Konseho ng Kirgistan",
+      "legal_citation": "Saligang Batas (Kyrgyzstan) (2021), Mga Artikulo 2 & 107",
+      "legal_summary": "Ang Kyrgyzstan — Malayang Komisyon ay isang Malayang Komisyon na nakabase sa Bishkek. Batayang batas: Saligang Batas (Kyrgyzstan) (2021), Mga Artikulo 2 & 107.",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa Kataas-taasang Konseho ng Kirgistan (Unicameral, Single Non-Transferable Vote (SNTV)).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas.",
+      "leadership_and_tenure": "Saligang Batas (Kyrgyzstan) (2021), Mga Artikulo 2 & 107 · Bishkek",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Kyrgyzstan.",
+      "chamber_sub": "90 · Central Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · Batayang Konstitusyonal",
+          "detail": "Kyrgyzstan — Malayang Komisyon (Bishkek)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunahing Batas",
+          "detail": "Saligang Batas (Kyrgyzstan) (2021), Mga Artikulo 2 & 107"
+        },
+        {
+          "year": "2025",
+          "title": "Pinamamahalaang Halalan",
+          "detail": "2025-11-30"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2021-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "18",
+          "body": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pinamamahalaang Halalan",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Pinamamahalaan ang halalan para sa Kataas-taasang Konseho ng Kirgistan (Unicameral, Single Non-Transferable Vote (SNTV))."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "9 (7 Regions & 2 Cities: Bishkek, Osh)"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Kyrgyzstan — Malayang Komisyon",
+          "body": "Bishkek (2021-11-01)"
+        }
+      ]
+    },
+    "KH": {
+      "name": "Kamboya",
+      "capital": "Phnom Penh",
+      "emb_name": "Kamboya — Malayang Komisyon",
+      "emb_native": "គណៈកម្មាធិការជាតិរៀបចំការបោះឆ្នោត",
+      "chamber_name": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly)",
+      "legal_citation": "Saligang Batas (Kamboya) (Artikulo 150 Bago)",
+      "legal_summary": "Ang Kamboya — Malayang Komisyon ay isang Malayang Komisyon na nakabase sa Phnom Penh. Batayang batas: Saligang Batas (Kamboya) (Artikulo 150 Bago).",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas.",
+      "leadership_and_tenure": "Saligang Batas (Kamboya) (Artikulo 150 Bago) · Phnom Penh",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Kamboya.",
+      "chamber_sub": "125 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1997",
+          "title": "01 · Batayang Konstitusyonal",
+          "detail": "Kamboya — Malayang Komisyon (Phnom Penh)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunahing Batas",
+          "detail": "Saligang Batas (Kamboya) (Artikulo 150 Bago)"
+        },
+        {
+          "year": "2023",
+          "title": "Pinamamahalaang Halalan",
+          "detail": "2023-07-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2019-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "18",
+          "body": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pinamamahalaang Halalan",
+          "title": "List Proportional Representation",
+          "body": "Pinamamahalaan ang halalan para sa Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Bicameral",
+          "body": "25 (24 Provinces & Phnom Penh Municipality)"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Kamboya — Malayang Komisyon",
+          "body": "Phnom Penh (2019-12-01)"
+        }
+      ]
+    },
+    "KP": {
+      "name": "Hilagang Korea",
+      "capital": "Pyongyang",
+      "emb_name": "Hilagang Korea — Pamahalaan / Ministri",
+      "emb_native": "조선민주주의인민공화국 중앙선거지도위원회",
+      "chamber_name": "Choe Go In Min Hoe Ui (Supreme People's Assembly)",
+      "legal_citation": "Sosyalistang Saligang Batas (Hilagang Korea)",
+      "legal_summary": "Ang Hilagang Korea — Pamahalaan / Ministri ay isang Pamahalaan / Ministri na nakabase sa Pyongyang. Batayang batas: Sosyalistang Saligang Batas (Hilagang Korea).",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided)).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad 17 ayon sa pambansang batas.",
+      "leadership_and_tenure": "Sosyalistang Saligang Batas (Hilagang Korea) · Pyongyang",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Hilagang Korea.",
+      "chamber_sub": "687 · East Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Pangunahing Batas",
+          "detail": "Sosyalistang Saligang Batas (Hilagang Korea)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "17",
+          "body": "Opisyal na talaan ng mga botanteng edad 17 ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pinamamahalaang Halalan",
+          "title": "Single-Candidate Constituency (State-Guided)",
+          "body": "Pinamamahalaan ang halalan para sa Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided))."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "9 Provinces & 4 Special Cities"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Hilagang Korea — Pamahalaan / Ministri",
+          "body": "Pyongyang (2005-01-01)"
+        }
+      ]
+    },
+    "KR": {
+      "name": "Timog Korea",
+      "capital": "Seoul",
+      "emb_name": "Timog Korea — Malayang Komisyon",
+      "emb_native": "중앙선거관리위원회",
+      "chamber_name": "National Assembly of South Korea",
+      "legal_citation": "Saligang Batas Republika Korea, Mga Artikulo 114–116",
+      "legal_summary": "Ang Timog Korea — Malayang Komisyon ay isang Malayang Komisyon na nakabase sa Seoul. Batayang batas: Saligang Batas Republika Korea, Mga Artikulo 114–116.",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa National Assembly of South Korea (Unicameral, Semi-Mixed-Member Proportional).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas.",
+      "leadership_and_tenure": "Saligang Batas Republika Korea, Mga Artikulo 114–116 · Seoul",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Timog Korea.",
+      "chamber_sub": "300 · East Asia",
+      "timeline": [
+        {
+          "year": "1963",
+          "title": "01 · Batayang Konstitusyonal",
+          "detail": "Timog Korea — Malayang Komisyon (Seoul)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunahing Batas",
+          "detail": "Saligang Batas Republika Korea, Mga Artikulo 114–116"
+        },
+        {
+          "year": "2024",
+          "title": "Pinamamahalaang Halalan",
+          "detail": "2024-04-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "18",
+          "body": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pinamamahalaang Halalan",
+          "title": "Semi-Mixed-Member Proportional",
+          "body": "Pinamamahalaan ang halalan para sa National Assembly of South Korea (Unicameral, Semi-Mixed-Member Proportional)."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "17 (9 Provinces, 6 Metropolitan Cities, 1 Special City & 1 Self-Governing City)"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Timog Korea — Malayang Komisyon",
+          "body": "Seoul (2005-01-01)"
+        }
+      ]
+    },
+    "KW": {
+      "name": "Kuwait",
+      "capital": "Lungsod ng Kuwait",
+      "emb_name": "Kuwait — Pamahalaan / Ministri",
+      "emb_native": "إدارة شؤون الانتخابات",
+      "chamber_name": "Majles Al-Ommah (National Assembly)",
+      "legal_citation": "1962 Saligang Batas (Kuwait) (sinuspinde (2024))",
+      "legal_summary": "Ang Kuwait — Pamahalaan / Ministri ay isang Pamahalaan / Ministri na nakabase sa Lungsod ng Kuwait. Batayang batas: 1962 Saligang Batas (Kuwait) (sinuspinde (2024)).",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV)).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad 21 ayon sa pambansang batas.",
+      "leadership_and_tenure": "1962 Saligang Batas (Kuwait) (sinuspinde (2024)) · Lungsod ng Kuwait",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Kuwait.",
+      "chamber_sub": "65 · West Asia",
+      "timeline": [
+        {
+          "year": "1962",
+          "title": "01 · Batayang Konstitusyonal",
+          "detail": "Kuwait — Pamahalaan / Ministri (Lungsod ng Kuwait)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunahing Batas",
+          "detail": "1962 Saligang Batas (Kuwait) (sinuspinde (2024))"
+        },
+        {
+          "year": "2024",
+          "title": "Pinamamahalaang Halalan",
+          "detail": "2024-04-04"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "21",
+          "body": "Opisyal na talaan ng mga botanteng edad 21 ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pinamamahalaang Halalan",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Pinamamahalaan ang halalan para sa Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV))."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "6 Governorates"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Kuwait — Pamahalaan / Ministri",
+          "body": "Lungsod ng Kuwait (2024-02-01)"
+        }
+      ]
+    },
+    "KZ": {
+      "name": "Kazakhstan",
+      "capital": "Astana",
+      "emb_name": "Kazakhstan — Malayang Komisyon",
+      "emb_native": "Қазақстан Республикасы Орталық сайлау комиссиясы",
+      "chamber_name": "Parlamento ng Kasakistan",
+      "legal_citation": "2026 binago Saligang Batas (Kazakhstan)",
+      "legal_summary": "Ang Kazakhstan — Malayang Komisyon ay isang Malayang Komisyon na nakabase sa Astana. Batayang batas: 2026 binago Saligang Batas (Kazakhstan).",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa Parlamento ng Kasakistan (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas.",
+      "leadership_and_tenure": "2026 binago Saligang Batas (Kazakhstan) · Astana",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Kazakhstan.",
+      "chamber_sub": "145 · Central Asia",
+      "timeline": [
+        {
+          "year": "1993",
+          "title": "Pinamamahalaang Halalan",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "1995",
+          "title": "01 · Batayang Konstitusyonal",
+          "detail": "Kazakhstan — Malayang Komisyon (Astana)"
+        },
+        {
+          "year": "2023",
+          "title": "Pinamamahalaang Halalan",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2026-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "18",
+          "body": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pinamamahalaang Halalan",
+          "title": "List Proportional Representation",
+          "body": "Pinamamahalaan ang halalan para sa Parlamento ng Kasakistan (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "20 (17 Regions & 3 Cities: Astana, Almaty, Shymkent)"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Kazakhstan — Malayang Komisyon",
+          "body": "Astana (2026-07-01)"
+        }
+      ]
+    },
+    "LA": {
+      "name": "Kalawán",
+      "capital": "Biyentiyan",
+      "emb_name": "Kalawán — Pamahalaan / Ministri",
+      "emb_native": "ຄະນະກຳມະການເລືອກຕັ້ງລະດັບຊາດ",
+      "chamber_name": "Sapha Heng Xat (National Assembly)",
+      "legal_citation": "Saligang Batas (Kalawán)",
+      "legal_summary": "Ang Kalawán — Pamahalaan / Ministri ay isang Pamahalaan / Ministri na nakabase sa Biyentiyan. Batayang batas: Saligang Batas (Kalawán).",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas.",
+      "leadership_and_tenure": "Saligang Batas (Kalawán) · Biyentiyan",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Kalawán.",
+      "chamber_sub": "175 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Pangunahing Batas",
+          "detail": "Saligang Batas (Kalawán)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "18",
+          "body": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pinamamahalaang Halalan",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Pinamamahalaan ang halalan para sa Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "18 (17 Provinces & Vientiane Prefecture)"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Kalawán — Pamahalaan / Ministri",
+          "body": "Biyentiyan (2026-02-22)"
+        }
+      ]
+    },
+    "LB": {
+      "name": "Lebanon",
+      "capital": "Beirut",
+      "emb_name": "Lebanon — Halong Pangangasiwa",
+      "emb_native": "هيئة الإشراف على الانتخابات",
+      "chamber_name": "Majlis Al-Nuwwab (National Assembly)",
+      "legal_citation": "Saligang Batas (Lebanon)",
+      "legal_summary": "Ang Lebanon — Halong Pangangasiwa ay isang Halong Pangangasiwa na nakabase sa Beirut. Batayang batas: Saligang Batas (Lebanon).",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad 21 ayon sa pambansang batas.",
+      "leadership_and_tenure": "Saligang Batas (Lebanon) · Beirut",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Lebanon.",
+      "chamber_sub": "128 · West Asia",
+      "timeline": [
+        {
+          "year": "2017",
+          "title": "01 · Batayang Konstitusyonal",
+          "detail": "Lebanon — Halong Pangangasiwa (Beirut)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunahing Batas",
+          "detail": "Saligang Batas (Lebanon)"
+        },
+        {
+          "year": "2022",
+          "title": "Pinamamahalaang Halalan",
+          "detail": "2022-05-15"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "21",
+          "body": "Opisyal na talaan ng mga botanteng edad 21 ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pinamamahalaang Halalan",
+          "title": "List Proportional Representation",
+          "body": "Pinamamahalaan ang halalan para sa Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "9 Governorates"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Lebanon — Halong Pangangasiwa",
+          "body": "Beirut (2020-01-01)"
+        }
+      ]
+    },
+    "LK": {
+      "name": "Esrilangka",
+      "capital": "Colombo",
+      "emb_name": "Esrilangka — Malayang Komisyon",
+      "emb_native": "මැතිවරණ කොමිෂන් සභාව",
+      "chamber_name": "Parliament",
+      "legal_citation": "Saligang Batas (Esrilangka), Kabanata XIV A (19th & 21st Mga Susog)",
+      "legal_summary": "Ang Esrilangka — Malayang Komisyon ay isang Malayang Komisyon na nakabase sa Colombo. Batayang batas: Saligang Batas (Esrilangka), Kabanata XIV A (19th & 21st Mga Susog).",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa Parliament (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas.",
+      "leadership_and_tenure": "Saligang Batas (Esrilangka), Kabanata XIV A (19th & 21st Mga Susog) · Colombo",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Esrilangka.",
+      "chamber_sub": "225 · South Asia",
+      "timeline": [
+        {
+          "year": "2015",
+          "title": "01 · Batayang Konstitusyonal",
+          "detail": "Esrilangka — Malayang Komisyon (Colombo)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunahing Batas",
+          "detail": "Saligang Batas (Esrilangka), Kabanata XIV A (19th & 21st Mga Susog)"
+        },
+        {
+          "year": "2024",
+          "title": "Pinamamahalaang Halalan",
+          "detail": "2024-11-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "18",
+          "body": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pinamamahalaang Halalan",
+          "title": "List Proportional Representation",
+          "body": "Pinamamahalaan ang halalan para sa Parliament (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "9 Provinces (25 Districts)"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Esrilangka — Malayang Komisyon",
+          "body": "Colombo (2005-01-01)"
+        }
+      ]
+    },
+    "MM": {
+      "name": "Myanmar",
+      "capital": "Nepyido",
+      "emb_name": "Myanmar — Pamahalaan / Ministri",
+      "emb_native": "ပြည်ထောင်စု ရွေးကောက်ပွဲ ကော်မရှင်",
+      "chamber_name": "Pyithu Hluttaw (House of Representatives)",
+      "legal_citation": "2008 Saligang Batas (Mga Artikulo 398–403)",
+      "legal_summary": "Ang Myanmar — Pamahalaan / Ministri ay isang Pamahalaan / Ministri na nakabase sa Nepyido. Batayang batas: 2008 Saligang Batas (Mga Artikulo 398–403).",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas.",
+      "leadership_and_tenure": "2008 Saligang Batas (Mga Artikulo 398–403) · Nepyido",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Myanmar.",
+      "chamber_sub": "440 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2010",
+          "title": "01 · Batayang Konstitusyonal",
+          "detail": "Myanmar — Pamahalaan / Ministri (Nepyido)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunahing Batas",
+          "detail": "2008 Saligang Batas (Mga Artikulo 398–403)"
+        },
+        {
+          "year": "2020",
+          "title": "Pinamamahalaang Halalan",
+          "detail": "2020-11-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2022-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "18",
+          "body": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pinamamahalaang Halalan",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Pinamamahalaan ang halalan para sa Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Bicameral",
+          "body": "15 (7 Regions, 7 States & Naypyidaw Union Territory)"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Myanmar — Pamahalaan / Ministri",
+          "body": "Nepyido (2022-03-01)"
+        }
+      ]
+    },
+    "MN": {
+      "name": "Monggolya",
+      "capital": "Ulan Bator",
+      "emb_name": "Monggolya — Malayang Komisyon",
+      "emb_native": "Монгол Улсын Сонгуулийн Ерөнхий Хороо",
+      "chamber_name": "Ulsiin Ih Hural (State Great Hural)",
+      "legal_citation": "Saligang Batas (Monggolya) (1992)",
+      "legal_summary": "Ang Monggolya — Malayang Komisyon ay isang Malayang Komisyon na nakabase sa Ulan Bator. Batayang batas: Saligang Batas (Monggolya) (1992).",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas.",
+      "leadership_and_tenure": "Saligang Batas (Monggolya) (1992) · Ulan Bator",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Monggolya.",
+      "chamber_sub": "126 · East Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Batayang Konstitusyonal",
+          "detail": "Monggolya — Malayang Komisyon (Ulan Bator)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunahing Batas",
+          "detail": "Saligang Batas (Monggolya) (1992)"
+        },
+        {
+          "year": "2024",
+          "title": "Pinamamahalaang Halalan",
+          "detail": "2024-06-28"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2024-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "18",
+          "body": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pinamamahalaang Halalan",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Pinamamahalaan ang halalan para sa Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot)."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "22 (21 Aimags & Ulaanbaatar Capital City)"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Monggolya — Malayang Komisyon",
+          "body": "Ulan Bator (2024-06-01)"
+        }
+      ]
+    },
+    "MV": {
+      "name": "Maldibes",
+      "capital": "Malé",
+      "emb_name": "Maldibes — Malayang Komisyon",
+      "emb_native": "އިލެކްޝަންސް ކޮމިޝަން",
+      "chamber_name": "Majlis (People's Majlis)",
+      "legal_citation": "Saligang Batas (Republika Maldibes) (2008), Mga Artikulo 167–178",
+      "legal_summary": "Ang Maldibes — Malayang Komisyon ay isang Malayang Komisyon na nakabase sa Malé. Batayang batas: Saligang Batas (Republika Maldibes) (2008), Mga Artikulo 167–178.",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas.",
+      "leadership_and_tenure": "Saligang Batas (Republika Maldibes) (2008), Mga Artikulo 167–178 · Malé",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Maldibes.",
+      "chamber_sub": "93 · South Asia",
+      "timeline": [
+        {
+          "year": "2008",
+          "title": "01 · Batayang Konstitusyonal",
+          "detail": "Maldibes — Malayang Komisyon (Malé)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunahing Batas",
+          "detail": "Saligang Batas (Republika Maldibes) (2008), Mga Artikulo 167–178"
+        },
+        {
+          "year": "2024",
+          "title": "Pinamamahalaang Halalan",
+          "detail": "2024-04-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "18",
+          "body": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pinamamahalaang Halalan",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Pinamamahalaan ang halalan para sa Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "20 Atolls & 5 Cities"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Maldibes — Malayang Komisyon",
+          "body": "Malé (2024-04-01)"
+        }
+      ]
+    },
+    "MY": {
+      "name": "Malaysia",
+      "capital": "Kuala Lumpur",
+      "emb_name": "Malaysia — Malayang Komisyon",
+      "emb_native": "Suruhanjaya Pilihan Raya Malaysia",
+      "chamber_name": "Dewan Rakyat (House of Representatives)",
+      "legal_citation": "Pederal na Saligang Batas (Malaysia), Mga Artikulo 113–120",
+      "legal_summary": "Ang Malaysia — Malayang Komisyon ay isang Malayang Komisyon na nakabase sa Kuala Lumpur. Batayang batas: Pederal na Saligang Batas (Malaysia), Mga Artikulo 113–120.",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas.",
+      "leadership_and_tenure": "Pederal na Saligang Batas (Malaysia), Mga Artikulo 113–120 · Kuala Lumpur",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Malaysia.",
+      "chamber_sub": "223 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1957",
+          "title": "01 · Batayang Konstitusyonal",
+          "detail": "Malaysia — Malayang Komisyon (Kuala Lumpur)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunahing Batas",
+          "detail": "Pederal na Saligang Batas (Malaysia), Mga Artikulo 113–120"
+        },
+        {
+          "year": "2022",
+          "title": "Pinamamahalaang Halalan",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2022-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "18",
+          "body": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pinamamahalaang Halalan",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Pinamamahalaan ang halalan para sa Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Bicameral",
+          "body": "16 (13 States & 3 Federal Territories)"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Malaysia — Malayang Komisyon",
+          "body": "Kuala Lumpur (2022-12-01)"
+        }
+      ]
+    },
+    "NP": {
+      "name": "Nepal",
+      "capital": "Kathmandu",
+      "emb_name": "Nepal — Malayang Komisyon",
+      "emb_native": "निर्वाचन आयोग, नेपाल",
+      "chamber_name": "Pratinidhi Sabha (House of Representatives)",
+      "legal_citation": "Saligang Batas (Nepal) (2015), Bahagi 24 (Mga Artikulo 245–247)",
+      "legal_summary": "Ang Nepal — Malayang Komisyon ay isang Malayang Komisyon na nakabase sa Kathmandu. Batayang batas: Saligang Batas (Nepal) (2015), Bahagi 24 (Mga Artikulo 245–247).",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas.",
+      "leadership_and_tenure": "Saligang Batas (Nepal) (2015), Bahagi 24 (Mga Artikulo 245–247) · Kathmandu",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Nepal.",
+      "chamber_sub": "275 · South Asia",
+      "timeline": [
+        {
+          "year": "1951",
+          "title": "01 · Batayang Konstitusyonal",
+          "detail": "Nepal — Malayang Komisyon (Kathmandu)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunahing Batas",
+          "detail": "Saligang Batas (Nepal) (2015), Bahagi 24 (Mga Artikulo 245–247)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "18",
+          "body": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pinamamahalaang Halalan",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Pinamamahalaan ang halalan para sa Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR))."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Bicameral",
+          "body": "7 Provinces (77 Districts)"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Nepal — Malayang Komisyon",
+          "body": "Kathmandu (2026-01-25)"
+        }
+      ]
+    },
+    "OM": {
+      "name": "Oman",
+      "capital": "Muscat",
+      "emb_name": "Oman — Pamahalaan / Ministri",
+      "emb_native": "اللجنة الرئيسية للانتخابات",
+      "chamber_name": "Majles A'Shura (Shura Council)",
+      "legal_citation": "Batayang Alituntunin (Estado) (2021 Maharlikang Dekreto)",
+      "legal_summary": "Ang Oman — Pamahalaan / Ministri ay isang Pamahalaan / Ministri na nakabase sa Muscat. Batayang batas: Batayang Alituntunin (Estado) (2021 Maharlikang Dekreto).",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad 21 ayon sa pambansang batas.",
+      "leadership_and_tenure": "Batayang Alituntunin (Estado) (2021 Maharlikang Dekreto) · Muscat",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Oman.",
+      "chamber_sub": "90 · West Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · Batayang Konstitusyonal",
+          "detail": "Oman — Pamahalaan / Ministri (Muscat)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunahing Batas",
+          "detail": "Batayang Alituntunin (Estado) (2021 Maharlikang Dekreto)"
+        },
+        {
+          "year": "2023",
+          "title": "Pinamamahalaang Halalan",
+          "detail": "2023-10-29"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2023-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "21",
+          "body": "Opisyal na talaan ng mga botanteng edad 21 ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pinamamahalaang Halalan",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Pinamamahalaan ang halalan para sa Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV))."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Bicameral",
+          "body": "11 Governorates"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Oman — Pamahalaan / Ministri",
+          "body": "Muscat (2023-11-01)"
+        }
+      ]
+    },
+    "PH": {
+      "name": "Pilipinas",
+      "capital": "Maynila",
+      "emb_name": "Komisyon sa Halalan",
+      "emb_native": "Komisyon sa Halalan",
+      "chamber_name": "Kongreso ng Pilipinas",
+      "legal_citation": "1987 Saligang Batas Pilipinas, Artikulo IX-C",
+      "legal_summary": "Ang Komisyon sa Halalan ay isang Malayang Komisyon na nakabase sa Maynila. Batayang batas: 1987 Saligang Batas Pilipinas, Artikulo IX-C.",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa Kongreso ng Pilipinas (Bicameral, Parallel / Mixed Dual-Ballot).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas.",
+      "leadership_and_tenure": "1987 Saligang Batas Pilipinas, Artikulo IX-C · Maynila",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Pilipinas.",
+      "chamber_sub": "317 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1940",
+          "title": "01 · Batayang Konstitusyonal",
+          "detail": "Komisyon sa Halalan (Maynila)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunahing Batas",
+          "detail": "1987 Saligang Batas Pilipinas, Artikulo IX-C"
+        },
+        {
+          "year": "2025",
+          "title": "Pinamamahalaang Halalan",
+          "detail": "2025-05-12"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2025-05-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "18",
+          "body": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pinamamahalaang Halalan",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Pinamamahalaan ang halalan para sa Kongreso ng Pilipinas (Bicameral, Parallel / Mixed Dual-Ballot)."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Bicameral",
+          "body": "18 Regions (82 Provinces)"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Komisyon sa Halalan",
+          "body": "Maynila (2025-05-12)"
+        }
+      ]
+    },
+    "PK": {
+      "name": "Pakistan",
+      "capital": "Islamabad",
+      "emb_name": "Pakistan — Malayang Komisyon",
+      "emb_native": "الیکشن کمیشن آف پاکستان",
+      "chamber_name": "National Assembly",
+      "legal_citation": "Saligang Batas (Pakistan), Bahagi VIII (Mga Artikulo 213–226)",
+      "legal_summary": "Ang Pakistan — Malayang Komisyon ay isang Malayang Komisyon na nakabase sa Islamabad. Batayang batas: Saligang Batas (Pakistan), Bahagi VIII (Mga Artikulo 213–226).",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa National Assembly (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas.",
+      "leadership_and_tenure": "Saligang Batas (Pakistan), Bahagi VIII (Mga Artikulo 213–226) · Islamabad",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Pakistan.",
+      "chamber_sub": "266 · South Asia",
+      "timeline": [
+        {
+          "year": "1956",
+          "title": "01 · Batayang Konstitusyonal",
+          "detail": "Pakistan — Malayang Komisyon (Islamabad)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunahing Batas",
+          "detail": "Saligang Batas (Pakistan), Bahagi VIII (Mga Artikulo 213–226)"
+        },
+        {
+          "year": "2024",
+          "title": "Pinamamahalaang Halalan",
+          "detail": "2024-02-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "18",
+          "body": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pinamamahalaang Halalan",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Pinamamahalaan ang halalan para sa National Assembly (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Bicameral",
+          "body": "4 Provinces & 1 Federal Territory (ICT)"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Pakistan — Malayang Komisyon",
+          "body": "Islamabad (2024-04-01)"
+        }
+      ]
+    },
+    "PS": {
+      "name": "Palestina",
+      "capital": "East Jerusalem",
+      "emb_name": "Palestina — Malayang Komisyon",
+      "emb_native": "لجنة الانتخابات المركزية الفلسطينية",
+      "chamber_name": "Palestina",
+      "legal_citation": "Batayang Batas ng Palestina",
+      "legal_summary": "Ang Palestina — Malayang Komisyon ay isang Malayang Komisyon na nakabase sa East Jerusalem. Batayang batas: Batayang Batas ng Palestina.",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa Palestina (not_applicable, Not applicable).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad — ayon sa pambansang batas.",
+      "leadership_and_tenure": "Batayang Batas ng Palestina · East Jerusalem",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Palestina.",
+      "chamber_sub": "0 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · Batayang Konstitusyonal",
+          "detail": "Palestina — Malayang Komisyon (East Jerusalem)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunahing Batas",
+          "detail": "Batayang Batas ng Palestina"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2026-12-27)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "—",
+          "body": "Opisyal na talaan ng mga botanteng edad — ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pinamamahalaang Halalan",
+          "title": "Not applicable",
+          "body": "Pinamamahalaan ang halalan para sa Palestina (not_applicable, Not applicable)."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "not_applicable",
+          "body": "16 Governorates (11 West Bank, 5 Gaza Strip)"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Palestina — Malayang Komisyon",
+          "body": "East Jerusalem (2026-12-27)"
+        }
+      ]
+    },
+    "QA": {
+      "name": "Qatar",
+      "capital": "Doha",
+      "emb_name": "Qatar — Balangkas na Konsultatibo",
+      "emb_native": "اللجنة الإشرافية على انتخابات مجلس الشورى",
+      "chamber_name": "Majlis Al-Shura (Shura Council)",
+      "legal_citation": "Saligang Batas (Qatar) (sinusugan · 2024 reperendum)",
+      "legal_summary": "Ang Qatar — Balangkas na Konsultatibo ay isang Balangkas na Konsultatibo na nakabase sa Doha. Batayang batas: Saligang Batas (Qatar) (sinusugan · 2024 reperendum).",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa Majlis Al-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas.",
+      "leadership_and_tenure": "Saligang Batas (Qatar) (sinusugan · 2024 reperendum) · Doha",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Qatar.",
+      "chamber_sub": "Balangkas na Konsultatibo",
+      "timeline": [
+        {
+          "year": "2021",
+          "title": "01 · Batayang Konstitusyonal",
+          "detail": "Qatar — Balangkas na Konsultatibo (Doha)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunahing Batas",
+          "detail": "Saligang Batas (Qatar) (sinusugan · 2024 reperendum)"
+        },
+        {
+          "year": "2025",
+          "title": "Pinamamahalaang Halalan",
+          "detail": "2025-10-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2025-11-13)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "Balangkas na Konsultatibo",
+          "body": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pamumuno at Pagtatalaga",
+          "title": "Saligang Batas (Qatar) (sinusugan · 2024 reperendum)",
+          "body": "Doha"
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "8 Municipalities"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Qatar — Balangkas na Konsultatibo",
+          "body": "Doha (2025-11-13)"
+        }
+      ]
+    },
+    "SA": {
+      "name": "Saudi Arabia",
+      "capital": "Riyadh",
+      "emb_name": "Saudi Arabia — Balangkas na Konsultatibo",
+      "emb_native": "اللجنة العامة للانتخابات البلدية",
+      "chamber_name": "Majlis Ash-Shura (Shura Council)",
+      "legal_citation": "Batayang Batas (Pamamahala) (1992)",
+      "legal_summary": "Ang Saudi Arabia — Balangkas na Konsultatibo ay isang Balangkas na Konsultatibo na nakabase sa Riyadh. Batayang batas: Batayang Batas (Pamamahala) (1992).",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa Majlis Ash-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad N/A ayon sa pambansang batas.",
+      "leadership_and_tenure": "Batayang Batas (Pamamahala) (1992) · Riyadh",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Saudi Arabia.",
+      "chamber_sub": "Balangkas na Konsultatibo",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "Pinamamahalaang Halalan",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2005",
+          "title": "Pinamamahalaang Halalan",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2015",
+          "title": "Pinamamahalaang Halalan",
+          "detail": "2024-09-02"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "Balangkas na Konsultatibo",
+          "body": "Opisyal na talaan ng mga botanteng edad N/A ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pamumuno at Pagtatalaga",
+          "title": "Batayang Batas (Pamamahala) (1992)",
+          "body": "Riyadh"
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "13 Administrative Regions"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Saudi Arabia — Balangkas na Konsultatibo",
+          "body": "Riyadh (2020-10-01)"
+        }
+      ]
+    },
+    "SG": {
+      "name": "Singapore",
+      "capital": "Singapore",
+      "emb_name": "Singapore — Pamahalaan / Ministri",
+      "emb_native": "Jabatan Pilihan Raya Singapura",
+      "chamber_name": "Parlamento ng Singapore",
+      "legal_citation": "Saligang Batas (Singapore), Bahagi VI",
+      "legal_summary": "Ang Singapore — Pamahalaan / Ministri ay isang Pamahalaan / Ministri na nakabase sa Singapore. Batayang batas: Saligang Batas (Singapore), Bahagi VI.",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa Parlamento ng Singapore (Unicameral, Multi-Member GRC & SMC (FPTP)).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad 21 ayon sa pambansang batas.",
+      "leadership_and_tenure": "Saligang Batas (Singapore), Bahagi VI · Singapore",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Singapore.",
+      "chamber_sub": "108 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · Batayang Konstitusyonal",
+          "detail": "Singapore — Pamahalaan / Ministri (Singapore)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunahing Batas",
+          "detail": "Saligang Batas (Singapore), Bahagi VI"
+        },
+        {
+          "year": "2025",
+          "title": "Pinamamahalaang Halalan",
+          "detail": "2025-05-03"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2025-05-03)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "21",
+          "body": "Opisyal na talaan ng mga botanteng edad 21 ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pinamamahalaang Halalan",
+          "title": "Multi-Member GRC & SMC (FPTP)",
+          "body": "Pinamamahalaan ang halalan para sa Parlamento ng Singapore (Unicameral, Multi-Member GRC & SMC (FPTP))."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "City-State (5 CDC Districts; dynamic SMCs & GRCs)"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Singapore — Pamahalaan / Ministri",
+          "body": "Singapore (2025-05-03)"
+        }
+      ]
+    },
+    "SY": {
+      "name": "Syria",
+      "capital": "Damascus",
+      "emb_name": "Syria — Balangkas na Konsultatibo",
+      "emb_native": "اللجنة القضائية العليا للانتخابات",
+      "chamber_name": "Majlis ash-Sha'ab (People's Assembly)",
+      "legal_citation": "2025 Pansamantalang Pahayag Pang-konstitusyon (2024)",
+      "legal_summary": "Ang Syria — Balangkas na Konsultatibo ay isang Balangkas na Konsultatibo na nakabase sa Damascus. Batayang batas: 2025 Pansamantalang Pahayag Pang-konstitusyon (2024).",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa Majlis ash-Sha'ab (People's Assembly) (Unicameral, Transitional (2025 Constitutional Declaration)).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas.",
+      "leadership_and_tenure": "2025 Pansamantalang Pahayag Pang-konstitusyon (2024) · Damascus",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Syria.",
+      "chamber_sub": "Balangkas na Konsultatibo",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "Pinamamahalaang Halalan",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2024",
+          "title": "Pinamamahalaang Halalan",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2025",
+          "title": "Pinamamahalaang Halalan",
+          "detail": "2025-10-05"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "Balangkas na Konsultatibo",
+          "body": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pamumuno at Pagtatalaga",
+          "title": "2025 Pansamantalang Pahayag Pang-konstitusyon (2024)",
+          "body": "Damascus"
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "14 Governorates"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Syria — Balangkas na Konsultatibo",
+          "body": "Damascus (2025-12-18)"
+        }
+      ]
+    },
+    "TH": {
+      "name": "Thailand",
+      "capital": "Bangkok",
+      "emb_name": "Thailand — Malayang Komisyon",
+      "emb_native": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "chamber_name": "Saphaphuthan Ratsadon (House of Representatives)",
+      "legal_citation": "2017 Saligang Batas (Thailand), Kabanata XII (Mga Seksyon 222–227)",
+      "legal_summary": "Ang Thailand — Malayang Komisyon ay isang Malayang Komisyon na nakabase sa Bangkok. Batayang batas: 2017 Saligang Batas (Thailand), Kabanata XII (Mga Seksyon 222–227).",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa Saphaphuthan Ratsadon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas.",
+      "leadership_and_tenure": "2017 Saligang Batas (Thailand), Kabanata XII (Mga Seksyon 222–227) · Bangkok",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Thailand.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · Batayang Konstitusyonal",
+          "detail": "Thailand — Malayang Komisyon (Bangkok)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunahing Batas",
+          "detail": "2017 Saligang Batas (Thailand), Kabanata XII (Mga Seksyon 222–227)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "18",
+          "body": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pinamamahalaang Halalan",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Pinamamahalaan ang halalan para sa Saphaphuthan Ratsadon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR))."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Bicameral",
+          "body": "77 (76 Provinces & Bangkok Special Administrative Area)"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Thailand — Malayang Komisyon",
+          "body": "Bangkok (2024-07-26)"
+        }
+      ]
+    },
+    "TJ": {
+      "name": "Tayikistan",
+      "capital": "Dushanbe",
+      "emb_name": "Tayikistan — Pamahalaan / Ministri",
+      "emb_native": "Комиссияи марказии интихобот ва раъйпурсӣ",
+      "chamber_name": "Kataas-taasang Asembleya ng Tayikistan",
+      "legal_citation": "Saligang Batas (Tayikistan)",
+      "legal_summary": "Ang Tayikistan — Pamahalaan / Ministri ay isang Pamahalaan / Ministri na nakabase sa Dushanbe. Batayang batas: Saligang Batas (Tayikistan).",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa Kataas-taasang Asembleya ng Tayikistan (Bicameral, Parallel Mixed (FPTP + List PR)).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas.",
+      "leadership_and_tenure": "Saligang Batas (Tayikistan) · Dushanbe",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Tayikistan.",
+      "chamber_sub": "63 · Central Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · Batayang Konstitusyonal",
+          "detail": "Tayikistan — Pamahalaan / Ministri (Dushanbe)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunahing Batas",
+          "detail": "Saligang Batas (Tayikistan)"
+        },
+        {
+          "year": "2025",
+          "title": "Pinamamahalaang Halalan",
+          "detail": "2025-03-02"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2021-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "18",
+          "body": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pinamamahalaang Halalan",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Pinamamahalaan ang halalan para sa Kataas-taasang Asembleya ng Tayikistan (Bicameral, Parallel Mixed (FPTP + List PR))."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Bicameral",
+          "body": "5 (2 Regions, GBAO Autonomous Region, Districts of Republican Subordination & Dushanbe)"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Tayikistan — Pamahalaan / Ministri",
+          "body": "Dushanbe (2021-12-01)"
+        }
+      ]
+    },
+    "TL": {
+      "name": "Silangang Timor",
+      "capital": "Dili",
+      "emb_name": "Silangang Timor — Malayang Komisyon",
+      "emb_native": "Comissão Nacional de Eleições",
+      "chamber_name": "National Parliament",
+      "legal_citation": "Saligang Batas (Silangang Timor), Seksyon 65",
+      "legal_summary": "Ang Silangang Timor — Malayang Komisyon ay isang Malayang Komisyon na nakabase sa Dili. Batayang batas: Saligang Batas (Silangang Timor), Seksyon 65.",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa National Parliament (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad 17 ayon sa pambansang batas.",
+      "leadership_and_tenure": "Saligang Batas (Silangang Timor), Seksyon 65 · Dili",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Silangang Timor.",
+      "chamber_sub": "65 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Batayang Konstitusyonal",
+          "detail": "Silangang Timor — Malayang Komisyon (Dili)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunahing Batas",
+          "detail": "Saligang Batas (Silangang Timor), Seksyon 65"
+        },
+        {
+          "year": "2023",
+          "title": "Pinamamahalaang Halalan",
+          "detail": "2023-05-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2007-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "17",
+          "body": "Opisyal na talaan ng mga botanteng edad 17 ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pinamamahalaang Halalan",
+          "title": "List Proportional Representation",
+          "body": "Pinamamahalaan ang halalan para sa National Parliament (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "14 (13 Municipalities & Oecusse Special Region)"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Silangang Timor — Malayang Komisyon",
+          "body": "Dili (2007-06-01)"
+        }
+      ]
+    },
+    "TM": {
+      "name": "Turkmenistan",
+      "capital": "Ashgabat",
+      "emb_name": "Turkmenistan — Pamahalaan / Ministri",
+      "emb_native": "Türkmenistanda saýlawlary we sala salşyklary geçirmek boýunça merkezi topar",
+      "chamber_name": "Mejlis (Assembly)",
+      "legal_citation": "Saligang Batas (Turkmenistan)",
+      "legal_summary": "Ang Turkmenistan — Pamahalaan / Ministri ay isang Pamahalaan / Ministri na nakabase sa Ashgabat. Batayang batas: Saligang Batas (Turkmenistan).",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas.",
+      "leadership_and_tenure": "Saligang Batas (Turkmenistan) · Ashgabat",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Turkmenistan.",
+      "chamber_sub": "125 · Central Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Batayang Konstitusyonal",
+          "detail": "Turkmenistan — Pamahalaan / Ministri (Ashgabat)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunahing Batas",
+          "detail": "Saligang Batas (Turkmenistan)"
+        },
+        {
+          "year": "2023",
+          "title": "Pinamamahalaang Halalan",
+          "detail": "2023-03-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "18",
+          "body": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pinamamahalaang Halalan",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Pinamamahalaan ang halalan para sa Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "6 (5 Welayats & Ashgabat Capital City)"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Turkmenistan — Pamahalaan / Ministri",
+          "body": "Ashgabat (2005-01-01)"
+        }
+      ]
+    },
+    "TR": {
+      "name": "Turkiya",
+      "capital": "Ankara",
+      "emb_name": "Turkiya — Malayang Komisyon",
+      "emb_native": "Yüksek Seçim Kurulu",
+      "chamber_name": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye)",
+      "legal_citation": "Saligang Batas (Republika Turkiya) (1982), Artikulo 79",
+      "legal_summary": "Ang Turkiya — Malayang Komisyon ay isang Malayang Komisyon na nakabase sa Ankara. Batayang batas: Saligang Batas (Republika Turkiya) (1982), Artikulo 79.",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral, List Proportional Representation).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas.",
+      "leadership_and_tenure": "Saligang Batas (Republika Turkiya) (1982), Artikulo 79 · Ankara",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Turkiya.",
+      "chamber_sub": "600 · West Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · Batayang Konstitusyonal",
+          "detail": "Turkiya — Malayang Komisyon (Ankara)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunahing Batas",
+          "detail": "Saligang Batas (Republika Turkiya) (1982), Artikulo 79"
+        },
+        {
+          "year": "2023",
+          "title": "Pinamamahalaang Halalan",
+          "detail": "2023-05-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2018-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "18",
+          "body": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pinamamahalaang Halalan",
+          "title": "List Proportional Representation",
+          "body": "Pinamamahalaan ang halalan para sa Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral, List Proportional Representation)."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "81 Provinces"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Turkiya — Malayang Komisyon",
+          "body": "Ankara (2018-06-01)"
+        }
+      ]
+    },
+    "UZ": {
+      "name": "Uzbekistan",
+      "capital": "Tashkent",
+      "emb_name": "Uzbekistan — Malayang Komisyon",
+      "emb_native": "Oʻzbekiston Respublikasi Markaziy saylov komissiyasi",
+      "chamber_name": "Kataas-taasang Asembleya ng Usbekistan",
+      "legal_citation": "Saligang Batas (Uzbekistan) (2023 binago)",
+      "legal_summary": "Ang Uzbekistan — Malayang Komisyon ay isang Malayang Komisyon na nakabase sa Tashkent. Batayang batas: Saligang Batas (Uzbekistan) (2023 binago).",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa Kataas-taasang Asembleya ng Usbekistan (Bicameral, Parallel / Mixed Dual-Ballot).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas.",
+      "leadership_and_tenure": "Saligang Batas (Uzbekistan) (2023 binago) · Tashkent",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Uzbekistan.",
+      "chamber_sub": "150 · Central Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · Batayang Konstitusyonal",
+          "detail": "Uzbekistan — Malayang Komisyon (Tashkent)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunahing Batas",
+          "detail": "Saligang Batas (Uzbekistan) (2023 binago)"
+        },
+        {
+          "year": "2024",
+          "title": "Pinamamahalaang Halalan",
+          "detail": "2024-10-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2024-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "18",
+          "body": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pinamamahalaang Halalan",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Pinamamahalaan ang halalan para sa Kataas-taasang Asembleya ng Usbekistan (Bicameral, Parallel / Mixed Dual-Ballot)."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Bicameral",
+          "body": "14 (12 Regions, Karakalpakstan Autonomous Republic & Tashkent City)"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Uzbekistan — Malayang Komisyon",
+          "body": "Tashkent (2024-11-01)"
+        }
+      ]
+    },
+    "VN": {
+      "name": "Vietnam",
+      "capital": "Hanoi",
+      "emb_name": "Vietnam — Pamahalaan / Ministri",
+      "emb_native": "Hội đồng Bầu cử Quốc gia",
+      "chamber_name": "Pambansang Asembleya ng Vietnam",
+      "legal_citation": "2013 Saligang Batas (Vietnam), Artikulo 117",
+      "legal_summary": "Ang Vietnam — Pamahalaan / Ministri ay isang Pamahalaan / Ministri na nakabase sa Hanoi. Batayang batas: 2013 Saligang Batas (Vietnam), Artikulo 117.",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa Pambansang Asembleya ng Vietnam (Unicameral, Two-Round Majority).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas.",
+      "leadership_and_tenure": "2013 Saligang Batas (Vietnam), Artikulo 117 · Hanoi",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Vietnam.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1946",
+          "title": "Pinamamahalaang Halalan",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2013",
+          "title": "Pinamamahalaang Halalan",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2025",
+          "title": "Pinamamahalaang Halalan",
+          "detail": "2026-03-15"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "18",
+          "body": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pinamamahalaang Halalan",
+          "title": "Two-Round Majority",
+          "body": "Pinamamahalaan ang halalan para sa Pambansang Asembleya ng Vietnam (Unicameral, Two-Round Majority)."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Unicameral",
+          "body": "34 (28 Provinces & 6 Centrally Governed Cities)"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Vietnam — Pamahalaan / Ministri",
+          "body": "Hanoi (2021-03-01)"
+        }
+      ]
+    },
+    "YE": {
+      "name": "Yemen",
+      "capital": "Sanaa",
+      "emb_name": "Yemen — Malayang Komisyon",
+      "emb_native": "اللجنة العليا للانتخابات والاستفتاء",
+      "chamber_name": "Majlis Annowab (House of Representatives)",
+      "legal_citation": "Saligang Batas (Yemen) (1991, sinusugan 2001)",
+      "legal_summary": "Ang Yemen — Malayang Komisyon ay isang Malayang Komisyon na nakabase sa Sanaa. Batayang batas: Saligang Batas (Yemen) (1991, sinusugan 2001).",
+      "elections_conducted": "Pinamamahalaan ang halalan para sa Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)).",
+      "voter_registry_model": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas.",
+      "leadership_and_tenure": "Saligang Batas (Yemen) (1991, sinusugan 2001) · Sanaa",
+      "dispute_adjudication": "Ang mga protesta sa halalan ay nilulutas ng mga hukuman ng Yemen.",
+      "chamber_sub": "301 · West Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Batayang Konstitusyonal",
+          "detail": "Yemen — Malayang Komisyon (Sanaa)"
+        },
+        {
+          "year": "Charter",
+          "title": "Pangunahing Batas",
+          "detail": "Saligang Batas (Yemen) (1991, sinusugan 2001)"
+        },
+        {
+          "year": "2003",
+          "title": "Pinamamahalaang Halalan",
+          "detail": "2003-04-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Mga Yugto ng Kasaysayan",
+          "detail": "IPU Parline / Wikidata (2019-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Modelo ng Rehistro",
+          "title": "18",
+          "body": "Opisyal na talaan ng mga botanteng edad 18 ayon sa pambansang batas."
+        },
+        {
+          "kicker": "Pinamamahalaang Halalan",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Pinamamahalaan ang halalan para sa Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP))."
+        },
+        {
+          "kicker": "Dibisyong Administratibo",
+          "title": "Bicameral",
+          "body": "22 (21 Governorates & Amanat Al Asimah / Sana'a Municipality)"
+        },
+        {
+          "kicker": "Opisyal na Ahensiya",
+          "title": "Yemen — Malayang Komisyon",
+          "body": "Sanaa (2019-03-01)"
+        }
+      ]
+    }
+  }
+}

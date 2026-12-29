@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { ALL_COUNTRIES } from '../data/electoralData'
+import { useI18n } from '../i18n/I18nContext'
 
 interface FlagMarqueeRibbonProps {
   compact?: boolean
@@ -11,6 +12,7 @@ interface FlagMarqueeRibbonProps {
  * curated architectural monuments, palaces, temples, mosques & heritage places.
  */
 export function FlagMarqueeRibbon({ compact = false }: FlagMarqueeRibbonProps) {
+  const { t, tCountry } = useI18n()
   const doubledFlags = [...ALL_COUNTRIES, ...ALL_COUNTRIES]
   const heritageList = ALL_COUNTRIES.filter((c) => Boolean(c.specialty?.photo_url))
   const doubledHeritage = heritageList.length > 0 ? [...heritageList, ...heritageList] : []
@@ -18,28 +20,31 @@ export function FlagMarqueeRibbon({ compact = false }: FlagMarqueeRibbonProps) {
   return (
     <div
       className={`dual-ribbon ${compact ? 'is-compact' : ''}`}
-      aria-label="Dual continuous strips of all 48 Asian flags and cultural heritage monuments"
+      aria-label={t('ribbon_aria')}
     >
       <div className="flag-ribbon">
         <div className="flag-ribbon-track">
-          {doubledFlags.map((c, idx) => (
-            <Link
-              key={`fl-${c.iso2}-${idx}`}
-              to={`/country/${c.iso2}`}
-              className="flag-ribbon-chip"
-              title={`${c.name} (${c.native_name})`}
-            >
-              <img
-                src={c.images.flag.url}
-                alt=""
-                style={{ width: 20, height: 13, objectFit: 'cover', borderRadius: 2 }}
-                loading="eager"
-                decoding="async"
-              />
-              <span>{c.iso2}</span>
-              {!compact && <span style={{ opacity: 0.65 }}>{c.name}</span>}
-            </Link>
-          ))}
+          {doubledFlags.map((c, idx) => {
+            const loc = tCountry(c)
+            return (
+              <Link
+                key={`fl-${c.iso2}-${idx}`}
+                to={`/country/${c.iso2}`}
+                className="flag-ribbon-chip"
+                title={`${loc.name} (${c.native_name})`}
+              >
+                <img
+                  src={c.images.flag.url}
+                  alt=""
+                  style={{ width: 20, height: 13, objectFit: 'cover', borderRadius: 2 }}
+                  loading="eager"
+                  decoding="async"
+                />
+                <span>{c.iso2}</span>
+                {!compact && <span style={{ opacity: 0.65 }}>{loc.name}</span>}
+              </Link>
+            )
+          })}
         </div>
       </div>
 

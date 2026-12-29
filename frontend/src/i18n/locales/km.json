@@ -1,0 +1,2860 @@
+{
+  "locale": "km",
+  "ui": {
+    "nav_atlas": "ផែនទី",
+    "nav_knowledge": "រៀន និងសំណួរ",
+    "nav_search": "ស្វែងរក",
+    "nav_countries": "ប្រទេស",
+    "hero_kicker": "ELECTIQ // SOVEREIGN 48",
+    "hero_sub": "ប្រទេសអាស៊ីទាំង ៤៨ ក្នុងផែនទីពលរដ្ឋតែមួយ។",
+    "hero_enter": "ចូលទស្សនា",
+    "hero_vector": "ផែនទី 2D",
+    "globe_label": "ផែនដី 3D",
+    "globe_pause": "ផ្អាក",
+    "globe_rotate": "បង្វិល",
+    "legend_all": "ទាំងអស់",
+    "scroll_explore": "រំកិលចុះក្រោម",
+    "replay_intro": "ចាក់ឡើងវិញ",
+    "view_civic": "មើលរដ្ឋសភា →",
+    "native_toggle_label": "អក្សរជាតិផ្លូវការ",
+    "locale_toggle_label": "ភាសា",
+    "act02_eyebrow": "ជំពូក 02 · ឯកសារច្បាប់ និងអាជ្ញាធរ",
+    "act03_eyebrow": "ជំពូក 03 · ទឹកដី និងទំហំសភា",
+    "act04_eyebrow": "ជំពូក 04 · សិទ្ធិបោះឆ្នោត",
+    "act04_title": "ពីបញ្ជីឈ្មោះបោះឆ្នោតដល់អាសនៈផ្លូវការ",
+    "act04_title_consult": "ពីបញ្ជីឈ្មោះបោះឆ្នោតដល់អាសនៈផ្លូវការ",
+    "tab_charter": "01 · មូលដ្ឋានរដ្ឋធម្មនុញ្ញ",
+    "tab_powers": "02 · អំណាច និងបញ្ជីឈ្មោះ",
+    "tab_timeline": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+    "field_legal_citation": "លិខិតគតិយុត្តសំខាន់",
+    "field_elections_conducted": "ការបោះឆ្នោតដែលរៀបចំ",
+    "field_voter_registry": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+    "field_leadership": "ថ្នាក់ដឹកនាំ និងការតែងតាំង",
+    "field_dispute": "ការដោះស្រាយវិវាទ",
+    "field_admin_territory": "ការបែងចែករដ្ឋបាល",
+    "field_simple_majority": "សំឡេងភាគច្រើនធម្មតា (50%+1)",
+    "field_two_thirds": "ពីរភាគបី",
+    "field_full_chamber": "សភាទាំងមូល",
+    "source_reference": "ប្រភពយោង",
+    "official_portal_btn": "គេហទំព័រផ្លូវការ",
+    "world_heritage": "បេតិកភណ្ឌវប្បធម៌",
+    "official_authority": "អាជ្ញាធរជាតិផ្លូវការ",
+    "archival_plates_title": "បណ្ណសាររូបថត",
+    "archival_plates_sub": "បណ្ណសាររូបថត",
+    "close_lightbox": "បិទ",
+    "role_civic_seat": "អាជ្ញាធរជាតិផ្លូវការ",
+    "role_judicial_or_chamber": "រដ្ឋសភា",
+    "role_cultural_monument": "បេតិកភណ្ឌវប្បធម៌",
+    "lower_chamber": "រដ្ឋសភា",
+    "upper_chamber": "ព្រឹទ្ធសភា",
+    "est": "បង្កើត",
+    "age_label": "Age",
+    "open_btn": "Open",
+    "enter_btn": "Enter",
+    "non_electoral_badge": "ក្របខ័ណ្ឌពិគ្រោះយោបល់",
+    "non_electoral_note": "ក្របខ័ណ្ឌពិគ្រោះយោបល់",
+    "models": {
+      "Independent Commission": "គណៈកម្មាធិការឯករាជ្យ",
+      "Governmental / Ministry": "រដ្ឋាភិបាល / ក្រសួង",
+      "Mixed Supervisory": "ការត្រួតពិនិត្យចម្រុះ",
+      "Consultative / Municipal Framework": "ក្របខ័ណ្ឌពិគ្រោះយោបល់"
+    },
+    "models_short": {
+      "Independent Commission": "គណៈកម្មាធិការឯករាជ្យ",
+      "Governmental / Ministry": "រដ្ឋាភិបាល",
+      "Mixed Supervisory": "ការត្រួតពិនិត្យចម្រុះ",
+      "Consultative / Municipal Framework": "ក្របខ័ណ្ឌពិគ្រោះយោបល់"
+    },
+    "across_5_subregions": "ទូទាំងអនុតំបន់ទាំង ៥",
+    "continue_atlas": "បន្តទស្សនាអាត្លាស",
+    "all_48_states": "រដ្ឋអធិបតេយ្យទាំង ៤៨",
+    "footer_tagline": "អាត្លាសរស់",
+    "footer_about": "សារមន្ទីរឌីជីថល និងអាត្លាសរដ្ឋធម្មនុញ្ញគ្របដណ្តប់លើរដ្ឋអធិបតេយ្យទាំង ៤៨ នៅអាស៊ី។",
+    "footer_verify": "សូមផ្ទៀងផ្ទាត់នីតិវិធីបោះឆ្នោតជាមួយអាជ្ញាធរបោះឆ្នោតផ្លូវការជានិច្ច។",
+    "footer_nav_atlas": "Atlas Entrance (48 Nations)",
+    "footer_nav_knowledge": "រៀន និងសំណួរ (48)",
+    "gallery_eyebrow": "Plate III · Civic Architecture & Heritage",
+    "gallery_title": "សភា និងប្រាសាទទាំង ៤៨",
+    "gallery_sub": "Swipe or scrub across every sovereign Asian state's verified parliament or heritage landmark.",
+    "gallery_cluster_cta": "Explore 48-Flag Cluster",
+    "map_eyebrow": "Explore the Map",
+    "map_title": "ផែនទី 2D អន្តរកម្មនៃប្រទេសអាស៊ីទាំង ៤៨",
+    "map_sub": "Hover or tap any country (or small-state pin below) to see who runs elections and open its visual story.",
+    "map_small_states": "Small States:",
+    "dir_eyebrow": "Complete Collection",
+    "dir_title": "ប្រទេសអាស៊ីទាំង ៤៨",
+    "dir_all_models": "All Models",
+    "dir_search_ph": "Search country, EMB, capital...",
+    "dir_empty": "No sovereign Asian state matches your current filters.",
+    "dir_reset": "Reset filters",
+    "heritage_prefix": "បេតិកភណ្ឌ",
+    "ribbon_aria": "Dual continuous strips of all 48 Asian flags and cultural heritage monuments",
+    "search_ph": "ស្វែងរកក្នុង ៤៨ ប្រទេស…",
+    "search_empty": "No country matches",
+    "search_quiz_cta": "48-Flag Cluster & Quiz",
+    "knowledge_kicker": "រៀន និងសំណួរ · 48",
+    "knowledge_title": "រៀន និងសំណួរ",
+    "knowledge_sub": "សារមន្ទីរឌីជីថល និងអាត្លាសរដ្ឋធម្មនុញ្ញគ្របដណ្តប់លើរដ្ឋអធិបតេយ្យទាំង ៤៨ នៅអាស៊ី។",
+    "tab_cluster": "48 Countries",
+    "tab_quiz": "Quick Quiz",
+    "tab_handbook": "Ask & Search",
+    "sr_South Asia": "អាស៊ីខាងត្បូង",
+    "sr_East Asia": "អាស៊ីខាងកើត",
+    "sr_Southeast Asia": "អាស៊ីអាគ្នេយ៍",
+    "sr_Central Asia": "អាស៊ីកណ្តាល",
+    "sr_West Asia": "អាស៊ីខាងលិច",
+    "verified_label": "ផ្ទៀងផ្ទាត់ ធ្នូ ២០២៦",
+    "sources_heading": "ប្រភពសំខាន់ៗ"
+  },
+  "countries": {
+    "AE": {
+      "name": "សហព័ន្ធ​អារ៉ាប់រួម",
+      "capital": "អាប៊ូដាប៊ី",
+      "emb_name": "សហព័ន្ធ​អារ៉ាប់រួម — ក្របខ័ណ្ឌពិគ្រោះយោបល់",
+      "emb_native": "اللجنة الوطنية للانتخابات",
+      "chamber_name": "Majlis Watani Itihadi (Federal National Council)",
+      "legal_citation": "រដ្ឋធម្មនុញ្ញ (សហព័ន្ធ​អារ៉ាប់រួម), មាត្រា 68–92",
+      "legal_summary": "សហព័ន្ធ​អារ៉ាប់រួម — ក្របខ័ណ្ឌពិគ្រោះយោបល់ គឺជា ក្របខ័ណ្ឌពិគ្រោះយោបល់ ដែលមានទីស្នាក់ការនៅ អាប៊ូដាប៊ី។ មូលដ្ឋានច្បាប់: រដ្ឋធម្មនុញ្ញ (សហព័ន្ធ​អារ៉ាប់រួម), មាត្រា 68–92។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ Majlis Watani Itihadi (Federal National Council) (Unicameral, Single Non-Transferable Vote (SNTV))។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 25 តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "រដ្ឋធម្មនុញ្ញ (សហព័ន្ធ​អារ៉ាប់រួម), មាត្រា 68–92 · អាប៊ូដាប៊ី",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ សហព័ន្ធ​អារ៉ាប់រួម។",
+      "chamber_sub": "ក្របខ័ណ្ឌពិគ្រោះយោបល់",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · មូលដ្ឋានរដ្ឋធម្មនុញ្ញ",
+          "detail": "សហព័ន្ធ​អារ៉ាប់រួម — ក្របខ័ណ្ឌពិគ្រោះយោបល់ (អាប៊ូដាប៊ី)"
+        },
+        {
+          "year": "Charter",
+          "title": "លិខិតគតិយុត្តសំខាន់",
+          "detail": "រដ្ឋធម្មនុញ្ញ (សហព័ន្ធ​អារ៉ាប់រួម), មាត្រា 68–92"
+        },
+        {
+          "year": "2023",
+          "title": "ការបោះឆ្នោតដែលរៀបចំ",
+          "detail": "2023-10-07"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2019-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "ក្របខ័ណ្ឌពិគ្រោះយោបល់",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 25 តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ថ្នាក់ដឹកនាំ និងការតែងតាំង",
+          "title": "រដ្ឋធម្មនុញ្ញ (សហព័ន្ធ​អារ៉ាប់រួម), មាត្រា 68–92",
+          "body": "អាប៊ូដាប៊ី"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Unicameral",
+          "body": "7 Emirates"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "សហព័ន្ធ​អារ៉ាប់រួម — ក្របខ័ណ្ឌពិគ្រោះយោបល់",
+          "body": "អាប៊ូដាប៊ី (2019-11-01)"
+        }
+      ]
+    },
+    "AF": {
+      "name": "សាធារណរដ្ឋឥស្លាមអាហ្វហ្កានីស្ថាន",
+      "capital": "ទីក្រុងកាបូល",
+      "emb_name": "សាធារណរដ្ឋឥស្លាមអាហ្វហ្កានីស្ថាន — ក្របខ័ណ្ឌពិគ្រោះយោបល់",
+      "emb_native": "د افغانستان د ټاکنو خپلواک کمیسیون",
+      "chamber_name": "Wolesi Jirga (House of the People)",
+      "legal_citation": "2004 រដ្ឋធម្មនុញ្ញ (ផ្អាក (2021))",
+      "legal_summary": "សាធារណរដ្ឋឥស្លាមអាហ្វហ្កានីស្ថាន — ក្របខ័ណ្ឌពិគ្រោះយោបល់ គឺជា ក្របខ័ណ្ឌពិគ្រោះយោបល់ ដែលមានទីស្នាក់ការនៅ ទីក្រុងកាបូល។ មូលដ្ឋានច្បាប់: 2004 រដ្ឋធម្មនុញ្ញ (ផ្អាក (2021))។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ Wolesi Jirga (House of the People) (Bicameral, Not applicable)។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ N/A តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "2004 រដ្ឋធម្មនុញ្ញ (ផ្អាក (2021)) · ទីក្រុងកាបូល",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ សាធារណរដ្ឋឥស្លាមអាហ្វហ្កានីស្ថាន។",
+      "chamber_sub": "ក្របខ័ណ្ឌពិគ្រោះយោបល់",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · មូលដ្ឋានរដ្ឋធម្មនុញ្ញ",
+          "detail": "សាធារណរដ្ឋឥស្លាមអាហ្វហ្កានីស្ថាន — ក្របខ័ណ្ឌពិគ្រោះយោបល់ (ទីក្រុងកាបូល)"
+        },
+        {
+          "year": "Charter",
+          "title": "លិខិតគតិយុត្តសំខាន់",
+          "detail": "2004 រដ្ឋធម្មនុញ្ញ (ផ្អាក (2021))"
+        },
+        {
+          "year": "2018",
+          "title": "ការបោះឆ្នោតដែលរៀបចំ",
+          "detail": "2018-10-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "ក្របខ័ណ្ឌពិគ្រោះយោបល់",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ N/A តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ថ្នាក់ដឹកនាំ និងការតែងតាំង",
+          "title": "2004 រដ្ឋធម្មនុញ្ញ (ផ្អាក (2021))",
+          "body": "ទីក្រុងកាបូល"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Bicameral",
+          "body": "34 Provinces"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "សាធារណរដ្ឋឥស្លាមអាហ្វហ្កានីស្ថាន — ក្របខ័ណ្ឌពិគ្រោះយោបល់",
+          "body": "ទីក្រុងកាបូល (2018-10-01)"
+        }
+      ]
+    },
+    "AM": {
+      "name": "អាមេនី",
+      "capital": "យេរេវ៉ាន",
+      "emb_name": "អាមេនី — គណៈកម្មាធិការឯករាជ្យ",
+      "emb_native": "Հայաստանի Հանրապետության կենտրոնական ընտրական հանձնաժողով",
+      "chamber_name": "Azgayin Zhoghov (National Assembly)",
+      "legal_citation": "រដ្ឋធម្មនុញ្ញ (អាមេនី) (2015), មាត្រា 194",
+      "legal_summary": "អាមេនី — គណៈកម្មាធិការឯករាជ្យ គឺជា គណៈកម្មាធិការឯករាជ្យ ដែលមានទីស្នាក់ការនៅ យេរេវ៉ាន។ មូលដ្ឋានច្បាប់: រដ្ឋធម្មនុញ្ញ (អាមេនី) (2015), មាត្រា 194។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ Azgayin Zhoghov (National Assembly) (Unicameral, List Proportional Representation)។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "រដ្ឋធម្មនុញ្ញ (អាមេនី) (2015), មាត្រា 194 · យេរេវ៉ាន",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ អាមេនី។",
+      "chamber_sub": "105 · West Asia",
+      "timeline": [
+        {
+          "year": "1995",
+          "title": "01 · មូលដ្ឋានរដ្ឋធម្មនុញ្ញ",
+          "detail": "អាមេនី — គណៈកម្មាធិការឯករាជ្យ (យេរេវ៉ាន)"
+        },
+        {
+          "year": "Charter",
+          "title": "លិខិតគតិយុត្តសំខាន់",
+          "detail": "រដ្ឋធម្មនុញ្ញ (អាមេនី) (2015), មាត្រា 194"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "18",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ការបោះឆ្នោតដែលរៀបចំ",
+          "title": "List Proportional Representation",
+          "body": "រៀបចំការបោះឆ្នោតសម្រាប់ Azgayin Zhoghov (National Assembly) (Unicameral, List Proportional Representation)។"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Unicameral",
+          "body": "11 (10 Marzer & Yerevan Capital)"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "អាមេនី — គណៈកម្មាធិការឯករាជ្យ",
+          "body": "យេរេវ៉ាន (2026-06-07)"
+        }
+      ]
+    },
+    "AZ": {
+      "name": "អាស៊ែបៃហ្សង់",
+      "capital": "Baku",
+      "emb_name": "អាស៊ែបៃហ្សង់ — គណៈកម្មាធិការឯករាជ្យ",
+      "emb_native": "Azərbaycan Respublikasının Mərkəzi Seçki Komissiyası",
+      "chamber_name": "Milli Majlis (National Assembly)",
+      "legal_citation": "រដ្ឋធម្មនុញ្ញ (អាស៊ែបៃហ្សង់)",
+      "legal_summary": "អាស៊ែបៃហ្សង់ — គណៈកម្មាធិការឯករាជ្យ គឺជា គណៈកម្មាធិការឯករាជ្យ ដែលមានទីស្នាក់ការនៅ Baku។ មូលដ្ឋានច្បាប់: រដ្ឋធម្មនុញ្ញ (អាស៊ែបៃហ្សង់)។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ Milli Majlis (National Assembly) (Unicameral, First-Past-the-Post (FPTP))។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "រដ្ឋធម្មនុញ្ញ (អាស៊ែបៃហ្សង់) · Baku",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ អាស៊ែបៃហ្សង់។",
+      "chamber_sub": "125 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · មូលដ្ឋានរដ្ឋធម្មនុញ្ញ",
+          "detail": "អាស៊ែបៃហ្សង់ — គណៈកម្មាធិការឯករាជ្យ (Baku)"
+        },
+        {
+          "year": "Charter",
+          "title": "លិខិតគតិយុត្តសំខាន់",
+          "detail": "រដ្ឋធម្មនុញ្ញ (អាស៊ែបៃហ្សង់)"
+        },
+        {
+          "year": "2024",
+          "title": "ការបោះឆ្នោតដែលរៀបចំ",
+          "detail": "2024-09-01"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "18",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ការបោះឆ្នោតដែលរៀបចំ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "រៀបចំការបោះឆ្នោតសម្រាប់ Milli Majlis (National Assembly) (Unicameral, First-Past-the-Post (FPTP))។"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Unicameral",
+          "body": "66 Districts, 12 Cities & 1 Autonomous Republic (Nakhchivan)"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "អាស៊ែបៃហ្សង់ — គណៈកម្មាធិការឯករាជ្យ",
+          "body": "Baku (2005-01-01)"
+        }
+      ]
+    },
+    "BD": {
+      "name": "បង់ក្លាដែស្ស",
+      "capital": "ដាក្កា",
+      "emb_name": "បង់ក្លាដែស្ស — គណៈកម្មាធិការឯករាជ្យ",
+      "emb_native": "বাংলাদেশ নির্বাচন কমিশন",
+      "chamber_name": "Jatiya Sangsad (Parliament)",
+      "legal_citation": "រដ្ឋធម្មនុញ្ញ (បង់ក្លាដែស្ស), មាត្រា 118–126",
+      "legal_summary": "បង់ក្លាដែស្ស — គណៈកម្មាធិការឯករាជ្យ គឺជា គណៈកម្មាធិការឯករាជ្យ ដែលមានទីស្នាក់ការនៅ ដាក្កា។ មូលដ្ឋានច្បាប់: រដ្ឋធម្មនុញ្ញ (បង់ក្លាដែស្ស), មាត្រា 118–126។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP))។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "រដ្ឋធម្មនុញ្ញ (បង់ក្លាដែស្ស), មាត្រា 118–126 · ដាក្កា",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ បង់ក្លាដែស្ស។",
+      "chamber_sub": "350 · South Asia",
+      "timeline": [
+        {
+          "year": "1972",
+          "title": "01 · មូលដ្ឋានរដ្ឋធម្មនុញ្ញ",
+          "detail": "បង់ក្លាដែស្ស — គណៈកម្មាធិការឯករាជ្យ (ដាក្កា)"
+        },
+        {
+          "year": "Charter",
+          "title": "លិខិតគតិយុត្តសំខាន់",
+          "detail": "រដ្ឋធម្មនុញ្ញ (បង់ក្លាដែស្ស), មាត្រា 118–126"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "18",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ការបោះឆ្នោតដែលរៀបចំ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "រៀបចំការបោះឆ្នោតសម្រាប់ Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP))។"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Unicameral",
+          "body": "8 Divisions (64 Districts)"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "បង់ក្លាដែស្ស — គណៈកម្មាធិការឯករាជ្យ",
+          "body": "ដាក្កា (2026-02-12)"
+        }
+      ]
+    },
+    "BH": {
+      "name": "បារ៉ែន",
+      "capital": "Manama",
+      "emb_name": "បារ៉ែន — រដ្ឋាភិបាល / ក្រសួង",
+      "emb_native": "اللجنة العليا للإشراف على سلامة الانتخاب",
+      "chamber_name": "Majlis Al-Nuwab (Council of Representatives)",
+      "legal_citation": "2002 រដ្ឋធម្មនុញ្ញ (បារ៉ែន)",
+      "legal_summary": "បារ៉ែន — រដ្ឋាភិបាល / ក្រសួង គឺជា រដ្ឋាភិបាល / ក្រសួង ដែលមានទីស្នាក់ការនៅ Manama។ មូលដ្ឋានច្បាប់: 2002 រដ្ឋធម្មនុញ្ញ (បារ៉ែន)។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority)។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 20 តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "2002 រដ្ឋធម្មនុញ្ញ (បារ៉ែន) · Manama",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ បារ៉ែន។",
+      "chamber_sub": "40 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · មូលដ្ឋានរដ្ឋធម្មនុញ្ញ",
+          "detail": "បារ៉ែន — រដ្ឋាភិបាល / ក្រសួង (Manama)"
+        },
+        {
+          "year": "Charter",
+          "title": "លិខិតគតិយុត្តសំខាន់",
+          "detail": "2002 រដ្ឋធម្មនុញ្ញ (បារ៉ែន)"
+        },
+        {
+          "year": "2022",
+          "title": "ការបោះឆ្នោតដែលរៀបចំ",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2022-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "20",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 20 តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ការបោះឆ្នោតដែលរៀបចំ",
+          "title": "Two-Round Majority",
+          "body": "រៀបចំការបោះឆ្នោតសម្រាប់ Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority)។"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Bicameral",
+          "body": "4 Governorates"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "បារ៉ែន — រដ្ឋាភិបាល / ក្រសួង",
+          "body": "Manama (2022-11-01)"
+        }
+      ]
+    },
+    "BN": {
+      "name": "ប៊្រុយណេ",
+      "capital": "បានដាស៊េរី បេហ្គាវ៉ាន់",
+      "emb_name": "ប៊្រុយណេ — ក្របខ័ណ្ឌពិគ្រោះយោបល់",
+      "emb_native": "Majlis Mesyuarat Negeri",
+      "chamber_name": "Majlis Mesyuarat Negara (Legislative Council)",
+      "legal_citation": "1959 រដ្ឋធម្មនុញ្ញ (ផ្អាក (1962))",
+      "legal_summary": "ប៊្រុយណេ — ក្របខ័ណ្ឌពិគ្រោះយោបល់ គឺជា ក្របខ័ណ្ឌពិគ្រោះយោបល់ ដែលមានទីស្នាក់ការនៅ បានដាស៊េរី បេហ្គាវ៉ាន់។ មូលដ្ឋានច្បាប់: 1959 រដ្ឋធម្មនុញ្ញ (ផ្អាក (1962))។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ Majlis Mesyuarat Negara (Legislative Council) (Unicameral, Consultative (Appointed Council))។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ N/A តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "1959 រដ្ឋធម្មនុញ្ញ (ផ្អាក (1962)) · បានដាស៊េរី បេហ្គាវ៉ាន់",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ ប៊្រុយណេ។",
+      "chamber_sub": "ក្របខ័ណ្ឌពិគ្រោះយោបល់",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "លិខិតគតិយុត្តសំខាន់",
+          "detail": "1959 រដ្ឋធម្មនុញ្ញ (ផ្អាក (1962))"
+        },
+        {
+          "year": "2023",
+          "title": "ការបោះឆ្នោតដែលរៀបចំ",
+          "detail": "2023-01-20"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2023-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "ក្របខ័ណ្ឌពិគ្រោះយោបល់",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ N/A តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ថ្នាក់ដឹកនាំ និងការតែងតាំង",
+          "title": "1959 រដ្ឋធម្មនុញ្ញ (ផ្អាក (1962))",
+          "body": "បានដាស៊េរី បេហ្គាវ៉ាន់"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Unicameral",
+          "body": "4 Districts (Daerah)"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "ប៊្រុយណេ — ក្របខ័ណ្ឌពិគ្រោះយោបល់",
+          "body": "បានដាស៊េរី បេហ្គាវ៉ាន់ (2023-05-01)"
+        }
+      ]
+    },
+    "BT": {
+      "name": "ប៊ូតាន",
+      "capital": "ធីមប៊ូ",
+      "emb_name": "ប៊ូតាន — គណៈកម្មាធិការឯករាជ្យ",
+      "emb_native": "རྒྱལ་ཡོངས་འོས་བསྡུའི་ལྷན་ཚོགས།",
+      "chamber_name": "Tshogdu (National Assembly)",
+      "legal_citation": "រដ្ឋធម្មនុញ្ញ (ព្រះរាជាណាចក្រ ប៊ូតាន), មាត្រា 24",
+      "legal_summary": "ប៊ូតាន — គណៈកម្មាធិការឯករាជ្យ គឺជា គណៈកម្មាធិការឯករាជ្យ ដែលមានទីស្នាក់ការនៅ ធីមប៊ូ។ មូលដ្ឋានច្បាប់: រដ្ឋធម្មនុញ្ញ (ព្រះរាជាណាចក្រ ប៊ូតាន), មាត្រា 24។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP))។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "រដ្ឋធម្មនុញ្ញ (ព្រះរាជាណាចក្រ ប៊ូតាន), មាត្រា 24 · ធីមប៊ូ",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ ប៊ូតាន។",
+      "chamber_sub": "47 · South Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · មូលដ្ឋានរដ្ឋធម្មនុញ្ញ",
+          "detail": "ប៊ូតាន — គណៈកម្មាធិការឯករាជ្យ (ធីមប៊ូ)"
+        },
+        {
+          "year": "Charter",
+          "title": "លិខិតគតិយុត្តសំខាន់",
+          "detail": "រដ្ឋធម្មនុញ្ញ (ព្រះរាជាណាចក្រ ប៊ូតាន), មាត្រា 24"
+        },
+        {
+          "year": "2024",
+          "title": "ការបោះឆ្នោតដែលរៀបចំ",
+          "detail": "2024-01-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "18",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ការបោះឆ្នោតដែលរៀបចំ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "រៀបចំការបោះឆ្នោតសម្រាប់ Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP))។"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Bicameral",
+          "body": "20 Dzongkhags (Districts)"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "ប៊ូតាន — គណៈកម្មាធិការឯករាជ្យ",
+          "body": "ធីមប៊ូ (2018-10-01)"
+        }
+      ]
+    },
+    "CN": {
+      "name": "ចិន",
+      "capital": "ប៉េកាំង",
+      "emb_name": "ចិន — រដ្ឋាភិបាល / ក្រសួង",
+      "emb_native": "全国人民代表大会常务委员会",
+      "chamber_name": "Quanguo Renmin Daibiao Dahui (National People's Congress)",
+      "legal_citation": "រដ្ឋធម្មនុញ្ញ (សាធារណរដ្ឋប្រជាមានិត ចិន) (1982)",
+      "legal_summary": "ចិន — រដ្ឋាភិបាល / ក្រសួង គឺជា រដ្ឋាភិបាល / ក្រសួង ដែលមានទីស្នាក់ការនៅ ប៉េកាំង។ មូលដ្ឋានច្បាប់: រដ្ឋធម្មនុញ្ញ (សាធារណរដ្ឋប្រជាមានិត ចិន) (1982)។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ Quanguo Renmin Daibiao Dahui (National People's Congress) (Unicameral, Indirect Tiered Congress)។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "រដ្ឋធម្មនុញ្ញ (សាធារណរដ្ឋប្រជាមានិត ចិន) (1982) · ប៉េកាំង",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ ចិន។",
+      "chamber_sub": "2,977 · East Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · មូលដ្ឋានរដ្ឋធម្មនុញ្ញ",
+          "detail": "ចិន — រដ្ឋាភិបាល / ក្រសួង (ប៉េកាំង)"
+        },
+        {
+          "year": "Charter",
+          "title": "លិខិតគតិយុត្តសំខាន់",
+          "detail": "រដ្ឋធម្មនុញ្ញ (សាធារណរដ្ឋប្រជាមានិត ចិន) (1982)"
+        },
+        {
+          "year": "2023",
+          "title": "ការបោះឆ្នោតដែលរៀបចំ",
+          "detail": "2023-03-05"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "18",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ការបោះឆ្នោតដែលរៀបចំ",
+          "title": "Indirect Tiered Congress",
+          "body": "រៀបចំការបោះឆ្នោតសម្រាប់ Quanguo Renmin Daibiao Dahui (National People's Congress) (Unicameral, Indirect Tiered Congress)។"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Unicameral",
+          "body": "34 (23 Provinces, 5 Autonomous Regions, 4 Municipalities & 2 SARs)"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "ចិន — រដ្ឋាភិបាល / ក្រសួង",
+          "body": "ប៉េកាំង (2020-01-01)"
+        }
+      ]
+    },
+    "CY": {
+      "name": "ស៊ីប",
+      "capital": "Nicosia",
+      "emb_name": "ស៊ីប — រដ្ឋាភិបាល / ក្រសួង",
+      "emb_native": "Κεντρική Υπηρεσία Εκλογών",
+      "chamber_name": "Vouli Antiprosopon (House of Representatives)",
+      "legal_citation": "រដ្ឋធម្មនុញ្ញ (សាធារណរដ្ឋ ស៊ីប) (1960), មាត្រា 62",
+      "legal_summary": "ស៊ីប — រដ្ឋាភិបាល / ក្រសួង គឺជា រដ្ឋាភិបាល / ក្រសួង ដែលមានទីស្នាក់ការនៅ Nicosia។ មូលដ្ឋានច្បាប់: រដ្ឋធម្មនុញ្ញ (សាធារណរដ្ឋ ស៊ីប) (1960), មាត្រា 62។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation)។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "រដ្ឋធម្មនុញ្ញ (សាធារណរដ្ឋ ស៊ីប) (1960), មាត្រា 62 · Nicosia",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ ស៊ីប។",
+      "chamber_sub": "56 · West Asia",
+      "timeline": [
+        {
+          "year": "1960",
+          "title": "01 · មូលដ្ឋានរដ្ឋធម្មនុញ្ញ",
+          "detail": "ស៊ីប — រដ្ឋាភិបាល / ក្រសួង (Nicosia)"
+        },
+        {
+          "year": "Charter",
+          "title": "លិខិតគតិយុត្តសំខាន់",
+          "detail": "រដ្ឋធម្មនុញ្ញ (សាធារណរដ្ឋ ស៊ីប) (1960), មាត្រា 62"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "18",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ការបោះឆ្នោតដែលរៀបចំ",
+          "title": "List Proportional Representation",
+          "body": "រៀបចំការបោះឆ្នោតសម្រាប់ Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation)។"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "ស៊ីប — រដ្ឋាភិបាល / ក្រសួង",
+          "body": "Nicosia (2021-06-01)"
+        }
+      ]
+    },
+    "GE": {
+      "name": "ចចជី",
+      "capital": "ទីប៊ីលីស៊ី",
+      "emb_name": "ចចជី — គណៈកម្មាធិការឯករាជ្យ",
+      "emb_native": "საქართველოს ცენტრალური საარჩევნო კომისია",
+      "chamber_name": "Sakartvelos Parlamenti (Parliament)",
+      "legal_citation": "រដ្ឋធម្មនុញ្ញ (ចចជី)",
+      "legal_summary": "ចចជី — គណៈកម្មាធិការឯករាជ្យ គឺជា គណៈកម្មាធិការឯករាជ្យ ដែលមានទីស្នាក់ការនៅ ទីប៊ីលីស៊ី។ មូលដ្ឋានច្បាប់: រដ្ឋធម្មនុញ្ញ (ចចជី)។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ Sakartvelos Parlamenti (Parliament) (Unicameral, List Proportional Representation)។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "រដ្ឋធម្មនុញ្ញ (ចចជី) · ទីប៊ីលីស៊ី",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ ចចជី។",
+      "chamber_sub": "150 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · មូលដ្ឋានរដ្ឋធម្មនុញ្ញ",
+          "detail": "ចចជី — គណៈកម្មាធិការឯករាជ្យ (ទីប៊ីលីស៊ី)"
+        },
+        {
+          "year": "Charter",
+          "title": "លិខិតគតិយុត្តសំខាន់",
+          "detail": "រដ្ឋធម្មនុញ្ញ (ចចជី)"
+        },
+        {
+          "year": "2024",
+          "title": "ការបោះឆ្នោតដែលរៀបចំ",
+          "detail": "2024-10-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "18",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ការបោះឆ្នោតដែលរៀបចំ",
+          "title": "List Proportional Representation",
+          "body": "រៀបចំការបោះឆ្នោតសម្រាប់ Sakartvelos Parlamenti (Parliament) (Unicameral, List Proportional Representation)។"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Unicameral",
+          "body": "12 (9 Regions, 2 Autonomous Republics & Tbilisi Capital)"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "ចចជី — គណៈកម្មាធិការឯករាជ្យ",
+          "body": "ទីប៊ីលីស៊ី (2005-01-01)"
+        }
+      ]
+    },
+    "ID": {
+      "name": "ឥណ្ឌូណេស៊ី",
+      "capital": "ចាការតា",
+      "emb_name": "ឥណ្ឌូណេស៊ី — គណៈកម្មាធិការឯករាជ្យ",
+      "emb_native": "Komisi Pemilihan Umum Republik Indonesia",
+      "chamber_name": "Dewan Perwakilan Rakyat (House of Representatives)",
+      "legal_citation": "1945 រដ្ឋធម្មនុញ្ញ (មាត្រា 22E)",
+      "legal_summary": "ឥណ្ឌូណេស៊ី — គណៈកម្មាធិការឯករាជ្យ គឺជា គណៈកម្មាធិការឯករាជ្យ ដែលមានទីស្នាក់ការនៅ ចាការតា។ មូលដ្ឋានច្បាប់: 1945 រដ្ឋធម្មនុញ្ញ (មាត្រា 22E)។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation)។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 17 តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "1945 រដ្ឋធម្មនុញ្ញ (មាត្រា 22E) · ចាការតា",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ ឥណ្ឌូណេស៊ី។",
+      "chamber_sub": "580 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · មូលដ្ឋានរដ្ឋធម្មនុញ្ញ",
+          "detail": "ឥណ្ឌូណេស៊ី — គណៈកម្មាធិការឯករាជ្យ (ចាការតា)"
+        },
+        {
+          "year": "Charter",
+          "title": "លិខិតគតិយុត្តសំខាន់",
+          "detail": "1945 រដ្ឋធម្មនុញ្ញ (មាត្រា 22E)"
+        },
+        {
+          "year": "2024",
+          "title": "ការបោះឆ្នោតដែលរៀបចំ",
+          "detail": "2024-02-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "17",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 17 តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ការបោះឆ្នោតដែលរៀបចំ",
+          "title": "List Proportional Representation",
+          "body": "រៀបចំការបោះឆ្នោតសម្រាប់ Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation)។"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Unicameral",
+          "body": "38 Provinces (including Special Regions)"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "ឥណ្ឌូណេស៊ី — គណៈកម្មាធិការឯករាជ្យ",
+          "body": "ចាការតា (2024-02-01)"
+        }
+      ]
+    },
+    "IL": {
+      "name": "អ៊ីស្រាអែល",
+      "capital": "ເຢ​ຣູ​ຊາ​ເລັມ",
+      "emb_name": "អ៊ីស្រាអែល — ការត្រួតពិនិត្យចម្រុះ",
+      "emb_native": "ועדת הבחירות המרכזית",
+      "chamber_name": "Knesset (Parliament)",
+      "legal_citation": "ច្បាប់មូលដ្ឋាន: ក្សេនីត (1958)",
+      "legal_summary": "អ៊ីស្រាអែល — ការត្រួតពិនិត្យចម្រុះ គឺជា ការត្រួតពិនិត្យចម្រុះ ដែលមានទីស្នាក់ការនៅ ເຢ​ຣູ​ຊາ​ເລັມ។ មូលដ្ឋានច្បាប់: ច្បាប់មូលដ្ឋាន: ក្សេនីត (1958)។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ Knesset (Parliament) (Unicameral, List Proportional Representation)។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "ច្បាប់មូលដ្ឋាន: ក្សេនីត (1958) · ເຢ​ຣູ​ຊາ​ເລັມ",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ អ៊ីស្រាអែល។",
+      "chamber_sub": "120 · West Asia",
+      "timeline": [
+        {
+          "year": "1949",
+          "title": "01 · មូលដ្ឋានរដ្ឋធម្មនុញ្ញ",
+          "detail": "អ៊ីស្រាអែល — ការត្រួតពិនិត្យចម្រុះ (ເຢ​ຣູ​ຊາ​ເລັມ)"
+        },
+        {
+          "year": "Charter",
+          "title": "លិខិតគតិយុត្តសំខាន់",
+          "detail": "ច្បាប់មូលដ្ឋាន: ក្សេនីត (1958)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "18",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ការបោះឆ្នោតដែលរៀបចំ",
+          "title": "List Proportional Representation",
+          "body": "រៀបចំការបោះឆ្នោតសម្រាប់ Knesset (Parliament) (Unicameral, List Proportional Representation)។"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "អ៊ីស្រាអែល — ការត្រួតពិនិត្យចម្រុះ",
+          "body": "ເຢ​ຣູ​ຊາ​ເລັມ (2005-01-01)"
+        }
+      ]
+    },
+    "IN": {
+      "name": "ឥណ្ឌា",
+      "capital": "ញូវដេលី",
+      "emb_name": "ឥណ្ឌា — គណៈកម្មាធិការឯករាជ្យ",
+      "emb_native": "भारत निर्वाचन आयोग",
+      "chamber_name": "Lok Sabha (House of the People)",
+      "legal_citation": "រដ្ឋធម្មនុញ្ញ (ឥណ្ឌា), មាត្រា 324",
+      "legal_summary": "ឥណ្ឌា — គណៈកម្មាធិការឯករាជ្យ គឺជា គណៈកម្មាធិការឯករាជ្យ ដែលមានទីស្នាក់ការនៅ ញូវដេលី។ មូលដ្ឋានច្បាប់: រដ្ឋធម្មនុញ្ញ (ឥណ្ឌា), មាត្រា 324។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ Lok Sabha (House of the People) (Bicameral, First-Past-the-Post (FPTP))។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "រដ្ឋធម្មនុញ្ញ (ឥណ្ឌា), មាត្រា 324 · ញូវដេលី",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ ឥណ្ឌា។",
+      "chamber_sub": "543 · South Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · មូលដ្ឋានរដ្ឋធម្មនុញ្ញ",
+          "detail": "រដ្ឋធម្មនុញ្ញ (ឥណ្ឌា), មាត្រា 324 · 1950"
+        },
+        {
+          "year": "1951",
+          "title": "លិខិតគតិយុត្តសំខាន់",
+          "detail": "ឥណ្ឌា — គណៈកម្មាធិការឯករាជ្យ · 1951"
+        },
+        {
+          "year": "2013",
+          "title": "EVM + VVPAT",
+          "detail": "EVM + VVPAT · 2013"
+        },
+        {
+          "year": "2023",
+          "title": "ថ្នាក់ដឹកនាំ និងការតែងតាំង",
+          "detail": "ឥណ្ឌា — គណៈកម្មាធិការឯករាជ្យ · 2023"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "18",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ការបោះឆ្នោតដែលរៀបចំ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "រៀបចំការបោះឆ្នោតសម្រាប់ Lok Sabha (House of the People) (Bicameral, First-Past-the-Post (FPTP))។"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Bicameral",
+          "body": "36 (28 States & 8 Union Territories)"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "ឥណ្ឌា — គណៈកម្មាធិការឯករាជ្យ",
+          "body": "ញូវដេលី (2022-08-01)"
+        }
+      ]
+    },
+    "IQ": {
+      "name": "អ៊ីរ៉ាក់",
+      "capital": "Baghdad",
+      "emb_name": "អ៊ីរ៉ាក់ — គណៈកម្មាធិការឯករាជ្យ",
+      "emb_native": "المفوضية العليا المستقلة للانتخابات",
+      "chamber_name": "Council of Representatives of Iraq",
+      "legal_citation": "2005 រដ្ឋធម្មនុញ្ញ (អ៊ីរ៉ាក់), មាត្រា 102",
+      "legal_summary": "អ៊ីរ៉ាក់ — គណៈកម្មាធិការឯករាជ្យ គឺជា គណៈកម្មាធិការឯករាជ្យ ដែលមានទីស្នាក់ការនៅ Baghdad។ មូលដ្ឋានច្បាប់: 2005 រដ្ឋធម្មនុញ្ញ (អ៊ីរ៉ាក់), មាត្រា 102។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7))។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "2005 រដ្ឋធម្មនុញ្ញ (អ៊ីរ៉ាក់), មាត្រា 102 · Baghdad",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ អ៊ីរ៉ាក់។",
+      "chamber_sub": "329 · West Asia",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · មូលដ្ឋានរដ្ឋធម្មនុញ្ញ",
+          "detail": "អ៊ីរ៉ាក់ — គណៈកម្មាធិការឯករាជ្យ (Baghdad)"
+        },
+        {
+          "year": "Charter",
+          "title": "លិខិតគតិយុត្តសំខាន់",
+          "detail": "2005 រដ្ឋធម្មនុញ្ញ (អ៊ីរ៉ាក់), មាត្រា 102"
+        },
+        {
+          "year": "2025",
+          "title": "ការបោះឆ្នោតដែលរៀបចំ",
+          "detail": "2025-11-11"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2022-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "18",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ការបោះឆ្នោតដែលរៀបចំ",
+          "title": "Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)",
+          "body": "រៀបចំការបោះឆ្នោតសម្រាប់ Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7))។"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Unicameral",
+          "body": "19 Governorates (including 4 in Kurdistan Region)"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "អ៊ីរ៉ាក់ — គណៈកម្មាធិការឯករាជ្យ",
+          "body": "Baghdad (2022-01-01)"
+        }
+      ]
+    },
+    "IR": {
+      "name": "អ៊ីរ៉ង់",
+      "capital": "តេហេរ៉ង់",
+      "emb_name": "អ៊ីរ៉ង់ — ការត្រួតពិនិត្យចម្រុះ",
+      "emb_native": "شورای نگهبان و ستاد انتخابات کشور",
+      "chamber_name": "Majles Shoraye Eslami (Islamic Parliament of Iran)",
+      "legal_citation": "រដ្ឋធម្មនុញ្ញ (សាធារណរដ្ឋអ៊ីស្លាម អ៊ីរ៉ង់), មាត្រា 99",
+      "legal_summary": "អ៊ីរ៉ង់ — ការត្រួតពិនិត្យចម្រុះ គឺជា ការត្រួតពិនិត្យចម្រុះ ដែលមានទីស្នាក់ការនៅ តេហេរ៉ង់។ មូលដ្ឋានច្បាប់: រដ្ឋធម្មនុញ្ញ (សាធារណរដ្ឋអ៊ីស្លាម អ៊ីរ៉ង់), មាត្រា 99។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ Majles Shoraye Eslami (Islamic Parliament of Iran) (Unicameral, Two-Round Majority)។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "រដ្ឋធម្មនុញ្ញ (សាធារណរដ្ឋអ៊ីស្លាម អ៊ីរ៉ង់), មាត្រា 99 · តេហេរ៉ង់",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ អ៊ីរ៉ង់។",
+      "chamber_sub": "290 · South Asia",
+      "timeline": [
+        {
+          "year": "1979",
+          "title": "01 · មូលដ្ឋានរដ្ឋធម្មនុញ្ញ",
+          "detail": "អ៊ីរ៉ង់ — ការត្រួតពិនិត្យចម្រុះ (តេហេរ៉ង់)"
+        },
+        {
+          "year": "Charter",
+          "title": "លិខិតគតិយុត្តសំខាន់",
+          "detail": "រដ្ឋធម្មនុញ្ញ (សាធារណរដ្ឋអ៊ីស្លាម អ៊ីរ៉ង់), មាត្រា 99"
+        },
+        {
+          "year": "2024",
+          "title": "ការបោះឆ្នោតដែលរៀបចំ",
+          "detail": "2024-05-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2022-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "18",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ការបោះឆ្នោតដែលរៀបចំ",
+          "title": "Two-Round Majority",
+          "body": "រៀបចំការបោះឆ្នោតសម្រាប់ Majles Shoraye Eslami (Islamic Parliament of Iran) (Unicameral, Two-Round Majority)។"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Unicameral",
+          "body": "31 Provinces"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "អ៊ីរ៉ង់ — ការត្រួតពិនិត្យចម្រុះ",
+          "body": "តេហេរ៉ង់ (2022-05-01)"
+        }
+      ]
+    },
+    "JO": {
+      "name": "ហ្សកដង់",
+      "capital": "Amman",
+      "emb_name": "ហ្សកដង់ — គណៈកម្មាធិការឯករាជ្យ",
+      "emb_native": "الهيئة المستقلة للانتخاب",
+      "chamber_name": "Majlis Al-Nuwaab (House of Representatives)",
+      "legal_citation": "រដ្ឋធម្មនុញ្ញ (ហ្សកដង់) (2011 វិសោធនកម្ម), មាត្រា 67",
+      "legal_summary": "ហ្សកដង់ — គណៈកម្មាធិការឯករាជ្យ គឺជា គណៈកម្មាធិការឯករាជ្យ ដែលមានទីស្នាក់ការនៅ Amman។ មូលដ្ឋានច្បាប់: រដ្ឋធម្មនុញ្ញ (ហ្សកដង់) (2011 វិសោធនកម្ម), មាត្រា 67។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot)។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "រដ្ឋធម្មនុញ្ញ (ហ្សកដង់) (2011 វិសោធនកម្ម), មាត្រា 67 · Amman",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ ហ្សកដង់។",
+      "chamber_sub": "138 · West Asia",
+      "timeline": [
+        {
+          "year": "2012",
+          "title": "01 · មូលដ្ឋានរដ្ឋធម្មនុញ្ញ",
+          "detail": "ហ្សកដង់ — គណៈកម្មាធិការឯករាជ្យ (Amman)"
+        },
+        {
+          "year": "Charter",
+          "title": "លិខិតគតិយុត្តសំខាន់",
+          "detail": "រដ្ឋធម្មនុញ្ញ (ហ្សកដង់) (2011 វិសោធនកម្ម), មាត្រា 67"
+        },
+        {
+          "year": "2024",
+          "title": "ការបោះឆ្នោតដែលរៀបចំ",
+          "detail": "2024-09-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2024-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "18",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ការបោះឆ្នោតដែលរៀបចំ",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "រៀបចំការបោះឆ្នោតសម្រាប់ Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot)។"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Bicameral",
+          "body": "12 Governorates"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "ហ្សកដង់ — គណៈកម្មាធិការឯករាជ្យ",
+          "body": "Amman (2024-10-01)"
+        }
+      ]
+    },
+    "JP": {
+      "name": "ជប៉ុន",
+      "capital": "តូក្យូ",
+      "emb_name": "ជប៉ុន — រដ្ឋាភិបាល / ក្រសួង",
+      "emb_native": "中央選挙管理会",
+      "chamber_name": "Shugiin (House of Representatives)",
+      "legal_citation": "រដ្ឋធម្មនុញ្ញ (ជប៉ុន) (1947), មាត្រា 43–47",
+      "legal_summary": "ជប៉ុន — រដ្ឋាភិបាល / ក្រសួង គឺជា រដ្ឋាភិបាល / ក្រសួង ដែលមានទីស្នាក់ការនៅ តូក្យូ។ មូលដ្ឋានច្បាប់: រដ្ឋធម្មនុញ្ញ (ជប៉ុន) (1947), មាត្រា 43–47។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ Shugiin (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot)។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "រដ្ឋធម្មនុញ្ញ (ជប៉ុន) (1947), មាត្រា 43–47 · តូក្យូ",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ ជប៉ុន។",
+      "chamber_sub": "465 · East Asia",
+      "timeline": [
+        {
+          "year": "1952",
+          "title": "01 · មូលដ្ឋានរដ្ឋធម្មនុញ្ញ",
+          "detail": "ជប៉ុន — រដ្ឋាភិបាល / ក្រសួង (តូក្យូ)"
+        },
+        {
+          "year": "Charter",
+          "title": "លិខិតគតិយុត្តសំខាន់",
+          "detail": "រដ្ឋធម្មនុញ្ញ (ជប៉ុន) (1947), មាត្រា 43–47"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "18",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ការបោះឆ្នោតដែលរៀបចំ",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "រៀបចំការបោះឆ្នោតសម្រាប់ Shugiin (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot)។"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Bicameral",
+          "body": "47 Prefectures"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "ជប៉ុន — រដ្ឋាភិបាល / ក្រសួង",
+          "body": "តូក្យូ (2022-07-01)"
+        }
+      ]
+    },
+    "KG": {
+      "name": "កៀគីស្ថាន",
+      "capital": "Bishkek",
+      "emb_name": "កៀគីស្ថាន — គណៈកម្មាធិការឯករាជ្យ",
+      "emb_native": "Кыргыз Республикасынын Борбордук шайлоо комиссиясы",
+      "chamber_name": "Jogorku Kenesh (Supreme Council)",
+      "legal_citation": "រដ្ឋធម្មនុញ្ញ (កៀគីស្ថាន) (2021), មាត្រា 2 & 107",
+      "legal_summary": "កៀគីស្ថាន — គណៈកម្មាធិការឯករាជ្យ គឺជា គណៈកម្មាធិការឯករាជ្យ ដែលមានទីស្នាក់ការនៅ Bishkek។ មូលដ្ឋានច្បាប់: រដ្ឋធម្មនុញ្ញ (កៀគីស្ថាន) (2021), មាត្រា 2 & 107។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ Jogorku Kenesh (Supreme Council) (Unicameral, Single Non-Transferable Vote (SNTV))។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "រដ្ឋធម្មនុញ្ញ (កៀគីស្ថាន) (2021), មាត្រា 2 & 107 · Bishkek",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ កៀគីស្ថាន។",
+      "chamber_sub": "90 · Central Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · មូលដ្ឋានរដ្ឋធម្មនុញ្ញ",
+          "detail": "កៀគីស្ថាន — គណៈកម្មាធិការឯករាជ្យ (Bishkek)"
+        },
+        {
+          "year": "Charter",
+          "title": "លិខិតគតិយុត្តសំខាន់",
+          "detail": "រដ្ឋធម្មនុញ្ញ (កៀគីស្ថាន) (2021), មាត្រា 2 & 107"
+        },
+        {
+          "year": "2025",
+          "title": "ការបោះឆ្នោតដែលរៀបចំ",
+          "detail": "2025-11-30"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2021-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "18",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ការបោះឆ្នោតដែលរៀបចំ",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "រៀបចំការបោះឆ្នោតសម្រាប់ Jogorku Kenesh (Supreme Council) (Unicameral, Single Non-Transferable Vote (SNTV))។"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Unicameral",
+          "body": "9 (7 Regions & 2 Cities: Bishkek, Osh)"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "កៀគីស្ថាន — គណៈកម្មាធិការឯករាជ្យ",
+          "body": "Bishkek (2021-11-01)"
+        }
+      ]
+    },
+    "KH": {
+      "name": "កម្ពុជា",
+      "capital": "ភ្នំពេញ",
+      "emb_name": "កម្ពុជា — គណៈកម្មាធិការឯករាជ្យ",
+      "emb_native": "គណៈកម្មាធិការជាតិរៀបចំការបោះឆ្នោត",
+      "chamber_name": "សភាតំណាងរាស្ត្រ ព្រះរាជាណាចក្រកម្ពុជា",
+      "legal_citation": "រដ្ឋធម្មនុញ្ញ (កម្ពុជា) (មាត្រា 150 ថ្មី)",
+      "legal_summary": "កម្ពុជា — គណៈកម្មាធិការឯករាជ្យ គឺជា គណៈកម្មាធិការឯករាជ្យ ដែលមានទីស្នាក់ការនៅ ភ្នំពេញ។ មូលដ្ឋានច្បាប់: រដ្ឋធម្មនុញ្ញ (កម្ពុជា) (មាត្រា 150 ថ្មី)។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ សភាតំណាងរាស្ត្រ ព្រះរាជាណាចក្រកម្ពុជា (Bicameral, List Proportional Representation)។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "រដ្ឋធម្មនុញ្ញ (កម្ពុជា) (មាត្រា 150 ថ្មី) · ភ្នំពេញ",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ កម្ពុជា។",
+      "chamber_sub": "125 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1997",
+          "title": "01 · មូលដ្ឋានរដ្ឋធម្មនុញ្ញ",
+          "detail": "កម្ពុជា — គណៈកម្មាធិការឯករាជ្យ (ភ្នំពេញ)"
+        },
+        {
+          "year": "Charter",
+          "title": "លិខិតគតិយុត្តសំខាន់",
+          "detail": "រដ្ឋធម្មនុញ្ញ (កម្ពុជា) (មាត្រា 150 ថ្មី)"
+        },
+        {
+          "year": "2023",
+          "title": "ការបោះឆ្នោតដែលរៀបចំ",
+          "detail": "2023-07-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2019-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "18",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ការបោះឆ្នោតដែលរៀបចំ",
+          "title": "List Proportional Representation",
+          "body": "រៀបចំការបោះឆ្នោតសម្រាប់ សភាតំណាងរាស្ត្រ ព្រះរាជាណាចក្រកម្ពុជា (Bicameral, List Proportional Representation)។"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Bicameral",
+          "body": "25 (24 Provinces & Phnom Penh Municipality)"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "កម្ពុជា — គណៈកម្មាធិការឯករាជ្យ",
+          "body": "ភ្នំពេញ (2019-12-01)"
+        }
+      ]
+    },
+    "KP": {
+      "name": "កូរ៉េខាងជើង",
+      "capital": "ព្យុងយ៉ាង",
+      "emb_name": "កូរ៉េខាងជើង — រដ្ឋាភិបាល / ក្រសួង",
+      "emb_native": "조선민주주의인민공화국 중앙선거지도위원회",
+      "chamber_name": "Choe Go In Min Hoe Ui (Supreme People's Assembly)",
+      "legal_citation": "រដ្ឋធម្មនុញ្ញសង្គមនិយម (កូរ៉េខាងជើង)",
+      "legal_summary": "កូរ៉េខាងជើង — រដ្ឋាភិបាល / ក្រសួង គឺជា រដ្ឋាភិបាល / ក្រសួង ដែលមានទីស្នាក់ការនៅ ព្យុងយ៉ាង។ មូលដ្ឋានច្បាប់: រដ្ឋធម្មនុញ្ញសង្គមនិយម (កូរ៉េខាងជើង)។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided))។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 17 តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "រដ្ឋធម្មនុញ្ញសង្គមនិយម (កូរ៉េខាងជើង) · ព្យុងយ៉ាង",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ កូរ៉េខាងជើង។",
+      "chamber_sub": "687 · East Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "លិខិតគតិយុត្តសំខាន់",
+          "detail": "រដ្ឋធម្មនុញ្ញសង្គមនិយម (កូរ៉េខាងជើង)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "17",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 17 តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ការបោះឆ្នោតដែលរៀបចំ",
+          "title": "Single-Candidate Constituency (State-Guided)",
+          "body": "រៀបចំការបោះឆ្នោតសម្រាប់ Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided))។"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Unicameral",
+          "body": "9 Provinces & 4 Special Cities"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "កូរ៉េខាងជើង — រដ្ឋាភិបាល / ក្រសួង",
+          "body": "ព្យុងយ៉ាង (2005-01-01)"
+        }
+      ]
+    },
+    "KR": {
+      "name": "កូរ៉េខាងត្បូង",
+      "capital": "សេអ៊ូល",
+      "emb_name": "កូរ៉េខាងត្បូង — គណៈកម្មាធិការឯករាជ្យ",
+      "emb_native": "중앙선거관리위원회",
+      "chamber_name": "Kuk Hoe (National Assembly)",
+      "legal_citation": "រដ្ឋធម្មនុញ្ញ សាធារណរដ្ឋ Korea, មាត្រា 114–116",
+      "legal_summary": "កូរ៉េខាងត្បូង — គណៈកម្មាធិការឯករាជ្យ គឺជា គណៈកម្មាធិការឯករាជ្យ ដែលមានទីស្នាក់ការនៅ សេអ៊ូល។ មូលដ្ឋានច្បាប់: រដ្ឋធម្មនុញ្ញ សាធារណរដ្ឋ Korea, មាត្រា 114–116។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ Kuk Hoe (National Assembly) (Unicameral, Semi-Mixed-Member Proportional)។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "រដ្ឋធម្មនុញ្ញ សាធារណរដ្ឋ Korea, មាត្រា 114–116 · សេអ៊ូល",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ កូរ៉េខាងត្បូង។",
+      "chamber_sub": "300 · East Asia",
+      "timeline": [
+        {
+          "year": "1963",
+          "title": "01 · មូលដ្ឋានរដ្ឋធម្មនុញ្ញ",
+          "detail": "កូរ៉េខាងត្បូង — គណៈកម្មាធិការឯករាជ្យ (សេអ៊ូល)"
+        },
+        {
+          "year": "Charter",
+          "title": "លិខិតគតិយុត្តសំខាន់",
+          "detail": "រដ្ឋធម្មនុញ្ញ សាធារណរដ្ឋ Korea, មាត្រា 114–116"
+        },
+        {
+          "year": "2024",
+          "title": "ការបោះឆ្នោតដែលរៀបចំ",
+          "detail": "2024-04-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "18",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ការបោះឆ្នោតដែលរៀបចំ",
+          "title": "Semi-Mixed-Member Proportional",
+          "body": "រៀបចំការបោះឆ្នោតសម្រាប់ Kuk Hoe (National Assembly) (Unicameral, Semi-Mixed-Member Proportional)។"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Unicameral",
+          "body": "17 (9 Provinces, 6 Metropolitan Cities, 1 Special City & 1 Self-Governing City)"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "កូរ៉េខាងត្បូង — គណៈកម្មាធិការឯករាជ្យ",
+          "body": "សេអ៊ូល (2005-01-01)"
+        }
+      ]
+    },
+    "KW": {
+      "name": "គុយវ៉ែត",
+      "capital": "Kuwait City",
+      "emb_name": "គុយវ៉ែត — រដ្ឋាភិបាល / ក្រសួង",
+      "emb_native": "إدارة شؤون الانتخابات",
+      "chamber_name": "Majles Al-Ommah (National Assembly)",
+      "legal_citation": "1962 រដ្ឋធម្មនុញ្ញ (គុយវ៉ែត) (ផ្អាក (2024))",
+      "legal_summary": "គុយវ៉ែត — រដ្ឋាភិបាល / ក្រសួង គឺជា រដ្ឋាភិបាល / ក្រសួង ដែលមានទីស្នាក់ការនៅ Kuwait City។ មូលដ្ឋានច្បាប់: 1962 រដ្ឋធម្មនុញ្ញ (គុយវ៉ែត) (ផ្អាក (2024))។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV))។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 21 តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "1962 រដ្ឋធម្មនុញ្ញ (គុយវ៉ែត) (ផ្អាក (2024)) · Kuwait City",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ គុយវ៉ែត។",
+      "chamber_sub": "65 · West Asia",
+      "timeline": [
+        {
+          "year": "1962",
+          "title": "01 · មូលដ្ឋានរដ្ឋធម្មនុញ្ញ",
+          "detail": "គុយវ៉ែត — រដ្ឋាភិបាល / ក្រសួង (Kuwait City)"
+        },
+        {
+          "year": "Charter",
+          "title": "លិខិតគតិយុត្តសំខាន់",
+          "detail": "1962 រដ្ឋធម្មនុញ្ញ (គុយវ៉ែត) (ផ្អាក (2024))"
+        },
+        {
+          "year": "2024",
+          "title": "ការបោះឆ្នោតដែលរៀបចំ",
+          "detail": "2024-04-04"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "21",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 21 តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ការបោះឆ្នោតដែលរៀបចំ",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "រៀបចំការបោះឆ្នោតសម្រាប់ Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV))។"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Unicameral",
+          "body": "6 Governorates"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "គុយវ៉ែត — រដ្ឋាភិបាល / ក្រសួង",
+          "body": "Kuwait City (2024-02-01)"
+        }
+      ]
+    },
+    "KZ": {
+      "name": "កាហ្សាក់ស្ថាន",
+      "capital": "នុរស៊ុលតង់",
+      "emb_name": "កាហ្សាក់ស្ថាន — គណៈកម្មាធិការឯករាជ្យ",
+      "emb_native": "Қазақстан Республикасы Орталық сайлау комиссиясы",
+      "chamber_name": "Kurultai",
+      "legal_citation": "2026 កែប្រែ រដ្ឋធម្មនុញ្ញ (កាហ្សាក់ស្ថាន)",
+      "legal_summary": "កាហ្សាក់ស្ថាន — គណៈកម្មាធិការឯករាជ្យ គឺជា គណៈកម្មាធិការឯករាជ្យ ដែលមានទីស្នាក់ការនៅ នុរស៊ុលតង់។ មូលដ្ឋានច្បាប់: 2026 កែប្រែ រដ្ឋធម្មនុញ្ញ (កាហ្សាក់ស្ថាន)។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ Kurultai (Unicameral, List Proportional Representation)។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "2026 កែប្រែ រដ្ឋធម្មនុញ្ញ (កាហ្សាក់ស្ថាន) · នុរស៊ុលតង់",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ កាហ្សាក់ស្ថាន។",
+      "chamber_sub": "145 · Central Asia",
+      "timeline": [
+        {
+          "year": "1993",
+          "title": "ការបោះឆ្នោតដែលរៀបចំ",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "1995",
+          "title": "01 · មូលដ្ឋានរដ្ឋធម្មនុញ្ញ",
+          "detail": "កាហ្សាក់ស្ថាន — គណៈកម្មាធិការឯករាជ្យ (នុរស៊ុលតង់)"
+        },
+        {
+          "year": "2023",
+          "title": "ការបោះឆ្នោតដែលរៀបចំ",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2026-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "18",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ការបោះឆ្នោតដែលរៀបចំ",
+          "title": "List Proportional Representation",
+          "body": "រៀបចំការបោះឆ្នោតសម្រាប់ Kurultai (Unicameral, List Proportional Representation)។"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Unicameral",
+          "body": "20 (17 Regions & 3 Cities: Astana, Almaty, Shymkent)"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "កាហ្សាក់ស្ថាន — គណៈកម្មាធិការឯករាជ្យ",
+          "body": "នុរស៊ុលតង់ (2026-07-01)"
+        }
+      ]
+    },
+    "LA": {
+      "name": "ឡាវ",
+      "capital": "វៀងច័ន្ទន៍",
+      "emb_name": "ឡាវ — រដ្ឋាភិបាល / ក្រសួង",
+      "emb_native": "ຄະນະກຳມະການເລືອກຕັ້ງລະດັບຊາດ",
+      "chamber_name": "រដ្ឋសភាជាតិឡាវ",
+      "legal_citation": "រដ្ឋធម្មនុញ្ញ (ឡាវ)",
+      "legal_summary": "ឡាវ — រដ្ឋាភិបាល / ក្រសួង គឺជា រដ្ឋាភិបាល / ក្រសួង ដែលមានទីស្នាក់ការនៅ វៀងច័ន្ទន៍។ មូលដ្ឋានច្បាប់: រដ្ឋធម្មនុញ្ញ (ឡាវ)។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ រដ្ឋសភាជាតិឡាវ (Unicameral, First-Past-the-Post (FPTP))។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "រដ្ឋធម្មនុញ្ញ (ឡាវ) · វៀងច័ន្ទន៍",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ ឡាវ។",
+      "chamber_sub": "175 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "លិខិតគតិយុត្តសំខាន់",
+          "detail": "រដ្ឋធម្មនុញ្ញ (ឡាវ)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "18",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ការបោះឆ្នោតដែលរៀបចំ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "រៀបចំការបោះឆ្នោតសម្រាប់ រដ្ឋសភាជាតិឡាវ (Unicameral, First-Past-the-Post (FPTP))។"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Unicameral",
+          "body": "18 (17 Provinces & Vientiane Prefecture)"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "ឡាវ — រដ្ឋាភិបាល / ក្រសួង",
+          "body": "វៀងច័ន្ទន៍ (2026-02-22)"
+        }
+      ]
+    },
+    "LB": {
+      "name": "លីបង់",
+      "capital": "Beirut",
+      "emb_name": "លីបង់ — ការត្រួតពិនិត្យចម្រុះ",
+      "emb_native": "هيئة الإشراف على الانتخابات",
+      "chamber_name": "Majlis Al-Nuwwab (National Assembly)",
+      "legal_citation": "រដ្ឋធម្មនុញ្ញ (លីបង់)",
+      "legal_summary": "លីបង់ — ការត្រួតពិនិត្យចម្រុះ គឺជា ការត្រួតពិនិត្យចម្រុះ ដែលមានទីស្នាក់ការនៅ Beirut។ មូលដ្ឋានច្បាប់: រដ្ឋធម្មនុញ្ញ (លីបង់)។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation)។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 21 តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "រដ្ឋធម្មនុញ្ញ (លីបង់) · Beirut",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ លីបង់។",
+      "chamber_sub": "128 · West Asia",
+      "timeline": [
+        {
+          "year": "2017",
+          "title": "01 · មូលដ្ឋានរដ្ឋធម្មនុញ្ញ",
+          "detail": "លីបង់ — ការត្រួតពិនិត្យចម្រុះ (Beirut)"
+        },
+        {
+          "year": "Charter",
+          "title": "លិខិតគតិយុត្តសំខាន់",
+          "detail": "រដ្ឋធម្មនុញ្ញ (លីបង់)"
+        },
+        {
+          "year": "2022",
+          "title": "ការបោះឆ្នោតដែលរៀបចំ",
+          "detail": "2022-05-15"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "21",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 21 តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ការបោះឆ្នោតដែលរៀបចំ",
+          "title": "List Proportional Representation",
+          "body": "រៀបចំការបោះឆ្នោតសម្រាប់ Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation)។"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Unicameral",
+          "body": "9 Governorates"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "លីបង់ — ការត្រួតពិនិត្យចម្រុះ",
+          "body": "Beirut (2020-01-01)"
+        }
+      ]
+    },
+    "LK": {
+      "name": "ស្រីលង្កា",
+      "capital": "កូឡុំបូ",
+      "emb_name": "ស្រីលង្កា — គណៈកម្មាធិការឯករាជ្យ",
+      "emb_native": "මැතිවරණ කොමිෂන් සභාව",
+      "chamber_name": "Parliament",
+      "legal_citation": "រដ្ឋធម្មនុញ្ញ (ស្រីលង្កា), ជំពូក XIV A (19th & 21st វិសោធនកម្ម)",
+      "legal_summary": "ស្រីលង្កា — គណៈកម្មាធិការឯករាជ្យ គឺជា គណៈកម្មាធិការឯករាជ្យ ដែលមានទីស្នាក់ការនៅ កូឡុំបូ។ មូលដ្ឋានច្បាប់: រដ្ឋធម្មនុញ្ញ (ស្រីលង្កា), ជំពូក XIV A (19th & 21st វិសោធនកម្ម)។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ Parliament (Unicameral, List Proportional Representation)។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "រដ្ឋធម្មនុញ្ញ (ស្រីលង្កា), ជំពូក XIV A (19th & 21st វិសោធនកម្ម) · កូឡុំបូ",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ ស្រីលង្កា។",
+      "chamber_sub": "225 · South Asia",
+      "timeline": [
+        {
+          "year": "2015",
+          "title": "01 · មូលដ្ឋានរដ្ឋធម្មនុញ្ញ",
+          "detail": "ស្រីលង្កា — គណៈកម្មាធិការឯករាជ្យ (កូឡុំបូ)"
+        },
+        {
+          "year": "Charter",
+          "title": "លិខិតគតិយុត្តសំខាន់",
+          "detail": "រដ្ឋធម្មនុញ្ញ (ស្រីលង្កា), ជំពូក XIV A (19th & 21st វិសោធនកម្ម)"
+        },
+        {
+          "year": "2024",
+          "title": "ការបោះឆ្នោតដែលរៀបចំ",
+          "detail": "2024-11-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "18",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ការបោះឆ្នោតដែលរៀបចំ",
+          "title": "List Proportional Representation",
+          "body": "រៀបចំការបោះឆ្នោតសម្រាប់ Parliament (Unicameral, List Proportional Representation)។"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Unicameral",
+          "body": "9 Provinces (25 Districts)"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "ស្រីលង្កា — គណៈកម្មាធិការឯករាជ្យ",
+          "body": "កូឡុំបូ (2005-01-01)"
+        }
+      ]
+    },
+    "MM": {
+      "name": "មីយ៉ាន់ម៉ា",
+      "capital": "នេពយីដោ",
+      "emb_name": "មីយ៉ាន់ម៉ា — រដ្ឋាភិបាល / ក្រសួង",
+      "emb_native": "ပြည်ထောင်စု ရွေးကောက်ပွဲ ကော်မရှင်",
+      "chamber_name": "សភានៃសហភាព",
+      "legal_citation": "2008 រដ្ឋធម្មនុញ្ញ (មាត្រា 398–403)",
+      "legal_summary": "មីយ៉ាន់ម៉ា — រដ្ឋាភិបាល / ក្រសួង គឺជា រដ្ឋាភិបាល / ក្រសួង ដែលមានទីស្នាក់ការនៅ នេពយីដោ។ មូលដ្ឋានច្បាប់: 2008 រដ្ឋធម្មនុញ្ញ (មាត្រា 398–403)។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ សភានៃសហភាព (Bicameral, First-Past-the-Post (FPTP))។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "2008 រដ្ឋធម្មនុញ្ញ (មាត្រា 398–403) · នេពយីដោ",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ មីយ៉ាន់ម៉ា។",
+      "chamber_sub": "440 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2010",
+          "title": "01 · មូលដ្ឋានរដ្ឋធម្មនុញ្ញ",
+          "detail": "មីយ៉ាន់ម៉ា — រដ្ឋាភិបាល / ក្រសួង (នេពយីដោ)"
+        },
+        {
+          "year": "Charter",
+          "title": "លិខិតគតិយុត្តសំខាន់",
+          "detail": "2008 រដ្ឋធម្មនុញ្ញ (មាត្រា 398–403)"
+        },
+        {
+          "year": "2020",
+          "title": "ការបោះឆ្នោតដែលរៀបចំ",
+          "detail": "2020-11-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2022-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "18",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ការបោះឆ្នោតដែលរៀបចំ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "រៀបចំការបោះឆ្នោតសម្រាប់ សភានៃសហភាព (Bicameral, First-Past-the-Post (FPTP))។"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Bicameral",
+          "body": "15 (7 Regions, 7 States & Naypyidaw Union Territory)"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "មីយ៉ាន់ម៉ា — រដ្ឋាភិបាល / ក្រសួង",
+          "body": "នេពយីដោ (2022-03-01)"
+        }
+      ]
+    },
+    "MN": {
+      "name": "ម៉ុងហ្គោលី",
+      "capital": "អ៊ូលេនបាធរ",
+      "emb_name": "ម៉ុងហ្គោលី — គណៈកម្មាធិការឯករាជ្យ",
+      "emb_native": "Монгол Улсын Сонгуулийн Ерөнхий Хороо",
+      "chamber_name": "Ulsiin Ih Hural (State Great Hural)",
+      "legal_citation": "រដ្ឋធម្មនុញ្ញ (ម៉ុងហ្គោលី) (1992)",
+      "legal_summary": "ម៉ុងហ្គោលី — គណៈកម្មាធិការឯករាជ្យ គឺជា គណៈកម្មាធិការឯករាជ្យ ដែលមានទីស្នាក់ការនៅ អ៊ូលេនបាធរ។ មូលដ្ឋានច្បាប់: រដ្ឋធម្មនុញ្ញ (ម៉ុងហ្គោលី) (1992)។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot)។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "រដ្ឋធម្មនុញ្ញ (ម៉ុងហ្គោលី) (1992) · អ៊ូលេនបាធរ",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ ម៉ុងហ្គោលី។",
+      "chamber_sub": "126 · East Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · មូលដ្ឋានរដ្ឋធម្មនុញ្ញ",
+          "detail": "ម៉ុងហ្គោលី — គណៈកម្មាធិការឯករាជ្យ (អ៊ូលេនបាធរ)"
+        },
+        {
+          "year": "Charter",
+          "title": "លិខិតគតិយុត្តសំខាន់",
+          "detail": "រដ្ឋធម្មនុញ្ញ (ម៉ុងហ្គោលី) (1992)"
+        },
+        {
+          "year": "2024",
+          "title": "ការបោះឆ្នោតដែលរៀបចំ",
+          "detail": "2024-06-28"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2024-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "18",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ការបោះឆ្នោតដែលរៀបចំ",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "រៀបចំការបោះឆ្នោតសម្រាប់ Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot)។"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Unicameral",
+          "body": "22 (21 Aimags & Ulaanbaatar Capital City)"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "ម៉ុងហ្គោលី — គណៈកម្មាធិការឯករាជ្យ",
+          "body": "អ៊ូលេនបាធរ (2024-06-01)"
+        }
+      ]
+    },
+    "MV": {
+      "name": "ម៉ាល់ឌីវ",
+      "capital": "Malé",
+      "emb_name": "ម៉ាល់ឌីវ — គណៈកម្មាធិការឯករាជ្យ",
+      "emb_native": "އިލެކްޝަންސް ކޮމިޝަން",
+      "chamber_name": "Majlis (People's Majlis)",
+      "legal_citation": "រដ្ឋធម្មនុញ្ញ (សាធារណរដ្ឋ ម៉ាល់ឌីវ) (2008), មាត្រា 167–178",
+      "legal_summary": "ម៉ាល់ឌីវ — គណៈកម្មាធិការឯករាជ្យ គឺជា គណៈកម្មាធិការឯករាជ្យ ដែលមានទីស្នាក់ការនៅ Malé។ មូលដ្ឋានច្បាប់: រដ្ឋធម្មនុញ្ញ (សាធារណរដ្ឋ ម៉ាល់ឌីវ) (2008), មាត្រា 167–178។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP))។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "រដ្ឋធម្មនុញ្ញ (សាធារណរដ្ឋ ម៉ាល់ឌីវ) (2008), មាត្រា 167–178 · Malé",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ ម៉ាល់ឌីវ។",
+      "chamber_sub": "93 · South Asia",
+      "timeline": [
+        {
+          "year": "2008",
+          "title": "01 · មូលដ្ឋានរដ្ឋធម្មនុញ្ញ",
+          "detail": "ម៉ាល់ឌីវ — គណៈកម្មាធិការឯករាជ្យ (Malé)"
+        },
+        {
+          "year": "Charter",
+          "title": "លិខិតគតិយុត្តសំខាន់",
+          "detail": "រដ្ឋធម្មនុញ្ញ (សាធារណរដ្ឋ ម៉ាល់ឌីវ) (2008), មាត្រា 167–178"
+        },
+        {
+          "year": "2024",
+          "title": "ការបោះឆ្នោតដែលរៀបចំ",
+          "detail": "2024-04-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "18",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ការបោះឆ្នោតដែលរៀបចំ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "រៀបចំការបោះឆ្នោតសម្រាប់ Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP))។"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Unicameral",
+          "body": "20 Atolls & 5 Cities"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "ម៉ាល់ឌីវ — គណៈកម្មាធិការឯករាជ្យ",
+          "body": "Malé (2024-04-01)"
+        }
+      ]
+    },
+    "MY": {
+      "name": "ម៉ាឡេស៊ី",
+      "capital": "គូឡាឡាំពួ",
+      "emb_name": "ម៉ាឡេស៊ី — គណៈកម្មាធិការឯករាជ្យ",
+      "emb_native": "Suruhanjaya Pilihan Raya Malaysia",
+      "chamber_name": "Dewan Rakyat (House of Representatives)",
+      "legal_citation": "រដ្ឋធម្មនុញ្ញសហព័ន្ធ (ម៉ាឡេស៊ី), មាត្រា 113–120",
+      "legal_summary": "ម៉ាឡេស៊ី — គណៈកម្មាធិការឯករាជ្យ គឺជា គណៈកម្មាធិការឯករាជ្យ ដែលមានទីស្នាក់ការនៅ គូឡាឡាំពួ។ មូលដ្ឋានច្បាប់: រដ្ឋធម្មនុញ្ញសហព័ន្ធ (ម៉ាឡេស៊ី), មាត្រា 113–120។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP))។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "រដ្ឋធម្មនុញ្ញសហព័ន្ធ (ម៉ាឡេស៊ី), មាត្រា 113–120 · គូឡាឡាំពួ",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ ម៉ាឡេស៊ី។",
+      "chamber_sub": "223 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1957",
+          "title": "01 · មូលដ្ឋានរដ្ឋធម្មនុញ្ញ",
+          "detail": "ម៉ាឡេស៊ី — គណៈកម្មាធិការឯករាជ្យ (គូឡាឡាំពួ)"
+        },
+        {
+          "year": "Charter",
+          "title": "លិខិតគតិយុត្តសំខាន់",
+          "detail": "រដ្ឋធម្មនុញ្ញសហព័ន្ធ (ម៉ាឡេស៊ី), មាត្រា 113–120"
+        },
+        {
+          "year": "2022",
+          "title": "ការបោះឆ្នោតដែលរៀបចំ",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2022-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "18",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ការបោះឆ្នោតដែលរៀបចំ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "រៀបចំការបោះឆ្នោតសម្រាប់ Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP))។"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Bicameral",
+          "body": "16 (13 States & 3 Federal Territories)"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "ម៉ាឡេស៊ី — គណៈកម្មាធិការឯករាជ្យ",
+          "body": "គូឡាឡាំពួ (2022-12-01)"
+        }
+      ]
+    },
+    "NP": {
+      "name": "នេប៉ាល់",
+      "capital": "Kathmandu",
+      "emb_name": "នេប៉ាល់ — គណៈកម្មាធិការឯករាជ្យ",
+      "emb_native": "निर्वाचन आयोग, नेपाल",
+      "chamber_name": "Pratinidhi Sabha (House of Representatives)",
+      "legal_citation": "រដ្ឋធម្មនុញ្ញ (នេប៉ាល់) (2015), ផ្នែក 24 (មាត្រា 245–247)",
+      "legal_summary": "នេប៉ាល់ — គណៈកម្មាធិការឯករាជ្យ គឺជា គណៈកម្មាធិការឯករាជ្យ ដែលមានទីស្នាក់ការនៅ Kathmandu។ មូលដ្ឋានច្បាប់: រដ្ឋធម្មនុញ្ញ (នេប៉ាល់) (2015), ផ្នែក 24 (មាត្រា 245–247)។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR))។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "រដ្ឋធម្មនុញ្ញ (នេប៉ាល់) (2015), ផ្នែក 24 (មាត្រា 245–247) · Kathmandu",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ នេប៉ាល់។",
+      "chamber_sub": "275 · South Asia",
+      "timeline": [
+        {
+          "year": "1951",
+          "title": "01 · មូលដ្ឋានរដ្ឋធម្មនុញ្ញ",
+          "detail": "នេប៉ាល់ — គណៈកម្មាធិការឯករាជ្យ (Kathmandu)"
+        },
+        {
+          "year": "Charter",
+          "title": "លិខិតគតិយុត្តសំខាន់",
+          "detail": "រដ្ឋធម្មនុញ្ញ (នេប៉ាល់) (2015), ផ្នែក 24 (មាត្រា 245–247)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "18",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ការបោះឆ្នោតដែលរៀបចំ",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "រៀបចំការបោះឆ្នោតសម្រាប់ Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR))។"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Bicameral",
+          "body": "7 Provinces (77 Districts)"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "នេប៉ាល់ — គណៈកម្មាធិការឯករាជ្យ",
+          "body": "Kathmandu (2026-01-25)"
+        }
+      ]
+    },
+    "OM": {
+      "name": "អូម៉ង់",
+      "capital": "Muscat",
+      "emb_name": "អូម៉ង់ — រដ្ឋាភិបាល / ក្រសួង",
+      "emb_native": "اللجنة الرئيسية للانتخابات",
+      "chamber_name": "Majles A'Shura (Shura Council)",
+      "legal_citation": "លក្ខន្តិកៈមូលដ្ឋាន (រដ្ឋ) (2021 ព្រះរាជក្រឹត្យ)",
+      "legal_summary": "អូម៉ង់ — រដ្ឋាភិបាល / ក្រសួង គឺជា រដ្ឋាភិបាល / ក្រសួង ដែលមានទីស្នាក់ការនៅ Muscat។ មូលដ្ឋានច្បាប់: លក្ខន្តិកៈមូលដ្ឋាន (រដ្ឋ) (2021 ព្រះរាជក្រឹត្យ)។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV))។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 21 តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "លក្ខន្តិកៈមូលដ្ឋាន (រដ្ឋ) (2021 ព្រះរាជក្រឹត្យ) · Muscat",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ អូម៉ង់។",
+      "chamber_sub": "90 · West Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · មូលដ្ឋានរដ្ឋធម្មនុញ្ញ",
+          "detail": "អូម៉ង់ — រដ្ឋាភិបាល / ក្រសួង (Muscat)"
+        },
+        {
+          "year": "Charter",
+          "title": "លិខិតគតិយុត្តសំខាន់",
+          "detail": "លក្ខន្តិកៈមូលដ្ឋាន (រដ្ឋ) (2021 ព្រះរាជក្រឹត្យ)"
+        },
+        {
+          "year": "2023",
+          "title": "ការបោះឆ្នោតដែលរៀបចំ",
+          "detail": "2023-10-29"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2023-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "21",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 21 តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ការបោះឆ្នោតដែលរៀបចំ",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "រៀបចំការបោះឆ្នោតសម្រាប់ Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV))។"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Bicameral",
+          "body": "11 Governorates"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "អូម៉ង់ — រដ្ឋាភិបាល / ក្រសួង",
+          "body": "Muscat (2023-11-01)"
+        }
+      ]
+    },
+    "PH": {
+      "name": "ហ្វីលីពីន",
+      "capital": "ម៉ានីល",
+      "emb_name": "ហ្វីលីពីន — គណៈកម្មាធិការឯករាជ្យ",
+      "emb_native": "Komisyon sa Halalan",
+      "chamber_name": "Kapulungan Ng Mga Kinatawan (House of Representatives)",
+      "legal_citation": "1987 រដ្ឋធម្មនុញ្ញ ហ្វីលីពីន, មាត្រា IX-C",
+      "legal_summary": "ហ្វីលីពីន — គណៈកម្មាធិការឯករាជ្យ គឺជា គណៈកម្មាធិការឯករាជ្យ ដែលមានទីស្នាក់ការនៅ ម៉ានីល។ មូលដ្ឋានច្បាប់: 1987 រដ្ឋធម្មនុញ្ញ ហ្វីលីពីន, មាត្រា IX-C។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot)។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "1987 រដ្ឋធម្មនុញ្ញ ហ្វីលីពីន, មាត្រា IX-C · ម៉ានីល",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ ហ្វីលីពីន។",
+      "chamber_sub": "317 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1940",
+          "title": "01 · មូលដ្ឋានរដ្ឋធម្មនុញ្ញ",
+          "detail": "ហ្វីលីពីន — គណៈកម្មាធិការឯករាជ្យ (ម៉ានីល)"
+        },
+        {
+          "year": "Charter",
+          "title": "លិខិតគតិយុត្តសំខាន់",
+          "detail": "1987 រដ្ឋធម្មនុញ្ញ ហ្វីលីពីន, មាត្រា IX-C"
+        },
+        {
+          "year": "2025",
+          "title": "ការបោះឆ្នោតដែលរៀបចំ",
+          "detail": "2025-05-12"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2025-05-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "18",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ការបោះឆ្នោតដែលរៀបចំ",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "រៀបចំការបោះឆ្នោតសម្រាប់ Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot)។"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Bicameral",
+          "body": "18 Regions (82 Provinces)"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "ហ្វីលីពីន — គណៈកម្មាធិការឯករាជ្យ",
+          "body": "ម៉ានីល (2025-05-12)"
+        }
+      ]
+    },
+    "PK": {
+      "name": "ប៉ាគីស្ថាន",
+      "capital": "Islamabad",
+      "emb_name": "ប៉ាគីស្ថាន — គណៈកម្មាធិការឯករាជ្យ",
+      "emb_native": "الیکشن کمیشن آف پاکستان",
+      "chamber_name": "National Assembly",
+      "legal_citation": "រដ្ឋធម្មនុញ្ញ (ប៉ាគីស្ថាន), ផ្នែក VIII (មាត្រា 213–226)",
+      "legal_summary": "ប៉ាគីស្ថាន — គណៈកម្មាធិការឯករាជ្យ គឺជា គណៈកម្មាធិការឯករាជ្យ ដែលមានទីស្នាក់ការនៅ Islamabad។ មូលដ្ឋានច្បាប់: រដ្ឋធម្មនុញ្ញ (ប៉ាគីស្ថាន), ផ្នែក VIII (មាត្រា 213–226)។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ National Assembly (Bicameral, First-Past-the-Post (FPTP))។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "រដ្ឋធម្មនុញ្ញ (ប៉ាគីស្ថាន), ផ្នែក VIII (មាត្រា 213–226) · Islamabad",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ ប៉ាគីស្ថាន។",
+      "chamber_sub": "266 · South Asia",
+      "timeline": [
+        {
+          "year": "1956",
+          "title": "01 · មូលដ្ឋានរដ្ឋធម្មនុញ្ញ",
+          "detail": "ប៉ាគីស្ថាន — គណៈកម្មាធិការឯករាជ្យ (Islamabad)"
+        },
+        {
+          "year": "Charter",
+          "title": "លិខិតគតិយុត្តសំខាន់",
+          "detail": "រដ្ឋធម្មនុញ្ញ (ប៉ាគីស្ថាន), ផ្នែក VIII (មាត្រា 213–226)"
+        },
+        {
+          "year": "2024",
+          "title": "ការបោះឆ្នោតដែលរៀបចំ",
+          "detail": "2024-02-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "18",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ការបោះឆ្នោតដែលរៀបចំ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "រៀបចំការបោះឆ្នោតសម្រាប់ National Assembly (Bicameral, First-Past-the-Post (FPTP))។"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Bicameral",
+          "body": "4 Provinces & 1 Federal Territory (ICT)"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "ប៉ាគីស្ថាន — គណៈកម្មាធិការឯករាជ្យ",
+          "body": "Islamabad (2024-04-01)"
+        }
+      ]
+    },
+    "PS": {
+      "name": "រដ្ឋប៉ាឡេស្ទីន",
+      "capital": "East Jerusalem",
+      "emb_name": "រដ្ឋប៉ាឡេស្ទីន — គណៈកម្មាធិការឯករាជ្យ",
+      "emb_native": "لجنة الانتخابات المركزية الفلسطينية",
+      "chamber_name": "រដ្ឋប៉ាឡេស្ទីន",
+      "legal_citation": "ច្បាប់មូលដ្ឋានប៉ាឡេស្ទីន",
+      "legal_summary": "រដ្ឋប៉ាឡេស្ទីន — គណៈកម្មាធិការឯករាជ្យ គឺជា គណៈកម្មាធិការឯករាជ្យ ដែលមានទីស្នាក់ការនៅ East Jerusalem។ មូលដ្ឋានច្បាប់: ច្បាប់មូលដ្ឋានប៉ាឡេស្ទីន។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ រដ្ឋប៉ាឡេស្ទីន (not_applicable, Not applicable)។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ — តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "ច្បាប់មូលដ្ឋានប៉ាឡេស្ទីន · East Jerusalem",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ រដ្ឋប៉ាឡេស្ទីន។",
+      "chamber_sub": "0 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · មូលដ្ឋានរដ្ឋធម្មនុញ្ញ",
+          "detail": "រដ្ឋប៉ាឡេស្ទីន — គណៈកម្មាធិការឯករាជ្យ (East Jerusalem)"
+        },
+        {
+          "year": "Charter",
+          "title": "លិខិតគតិយុត្តសំខាន់",
+          "detail": "ច្បាប់មូលដ្ឋានប៉ាឡេស្ទីន"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2026-12-27)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "—",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ — តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ការបោះឆ្នោតដែលរៀបចំ",
+          "title": "Not applicable",
+          "body": "រៀបចំការបោះឆ្នោតសម្រាប់ រដ្ឋប៉ាឡេស្ទីន (not_applicable, Not applicable)។"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "not_applicable",
+          "body": "16 Governorates (11 West Bank, 5 Gaza Strip)"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "រដ្ឋប៉ាឡេស្ទីន — គណៈកម្មាធិការឯករាជ្យ",
+          "body": "East Jerusalem (2026-12-27)"
+        }
+      ]
+    },
+    "QA": {
+      "name": "កាតា",
+      "capital": "ដូហា",
+      "emb_name": "កាតា — ក្របខ័ណ្ឌពិគ្រោះយោបល់",
+      "emb_native": "اللجنة الإشرافية على انتخابات مجلس الشورى",
+      "chamber_name": "Majlis Al-Shura (Shura Council)",
+      "legal_citation": "រដ្ឋធម្មនុញ្ញ (កាតា) (កែសម្រួល · 2024 ប្រជាមតិ)",
+      "legal_summary": "កាតា — ក្របខ័ណ្ឌពិគ្រោះយោបល់ គឺជា ក្របខ័ណ្ឌពិគ្រោះយោបល់ ដែលមានទីស្នាក់ការនៅ ដូហា។ មូលដ្ឋានច្បាប់: រដ្ឋធម្មនុញ្ញ (កាតា) (កែសម្រួល · 2024 ប្រជាមតិ)។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ Majlis Al-Shura (Shura Council) (Unicameral, Consultative (Appointed Council))។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "រដ្ឋធម្មនុញ្ញ (កាតា) (កែសម្រួល · 2024 ប្រជាមតិ) · ដូហា",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ កាតា។",
+      "chamber_sub": "ក្របខ័ណ្ឌពិគ្រោះយោបល់",
+      "timeline": [
+        {
+          "year": "2021",
+          "title": "01 · មូលដ្ឋានរដ្ឋធម្មនុញ្ញ",
+          "detail": "កាតា — ក្របខ័ណ្ឌពិគ្រោះយោបល់ (ដូហា)"
+        },
+        {
+          "year": "Charter",
+          "title": "លិខិតគតិយុត្តសំខាន់",
+          "detail": "រដ្ឋធម្មនុញ្ញ (កាតា) (កែសម្រួល · 2024 ប្រជាមតិ)"
+        },
+        {
+          "year": "2025",
+          "title": "ការបោះឆ្នោតដែលរៀបចំ",
+          "detail": "2025-10-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2025-11-13)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "ក្របខ័ណ្ឌពិគ្រោះយោបល់",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ថ្នាក់ដឹកនាំ និងការតែងតាំង",
+          "title": "រដ្ឋធម្មនុញ្ញ (កាតា) (កែសម្រួល · 2024 ប្រជាមតិ)",
+          "body": "ដូហា"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Unicameral",
+          "body": "8 Municipalities"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "កាតា — ក្របខ័ណ្ឌពិគ្រោះយោបល់",
+          "body": "ដូហា (2025-11-13)"
+        }
+      ]
+    },
+    "SA": {
+      "name": "អារ៉ាប៊ីសាអូឌីត",
+      "capital": "Riyadh",
+      "emb_name": "អារ៉ាប៊ីសាអូឌីត — ក្របខ័ណ្ឌពិគ្រោះយោបល់",
+      "emb_native": "اللجنة العامة للانتخابات البلدية",
+      "chamber_name": "Majlis Ash-Shura (Shura Council)",
+      "legal_citation": "ច្បាប់មូលដ្ឋាន (អភិបាលកិច្ច) (1992)",
+      "legal_summary": "អារ៉ាប៊ីសាអូឌីត — ក្របខ័ណ្ឌពិគ្រោះយោបល់ គឺជា ក្របខ័ណ្ឌពិគ្រោះយោបល់ ដែលមានទីស្នាក់ការនៅ Riyadh។ មូលដ្ឋានច្បាប់: ច្បាប់មូលដ្ឋាន (អភិបាលកិច្ច) (1992)។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ Majlis Ash-Shura (Shura Council) (Unicameral, Consultative (Appointed Council))។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ N/A តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "ច្បាប់មូលដ្ឋាន (អភិបាលកិច្ច) (1992) · Riyadh",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ អារ៉ាប៊ីសាអូឌីត។",
+      "chamber_sub": "ក្របខ័ណ្ឌពិគ្រោះយោបល់",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "ការបោះឆ្នោតដែលរៀបចំ",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2005",
+          "title": "ការបោះឆ្នោតដែលរៀបចំ",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2015",
+          "title": "ការបោះឆ្នោតដែលរៀបចំ",
+          "detail": "2024-09-02"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "ក្របខ័ណ្ឌពិគ្រោះយោបល់",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ N/A តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ថ្នាក់ដឹកនាំ និងការតែងតាំង",
+          "title": "ច្បាប់មូលដ្ឋាន (អភិបាលកិច្ច) (1992)",
+          "body": "Riyadh"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Unicameral",
+          "body": "13 Administrative Regions"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "អារ៉ាប៊ីសាអូឌីត — ក្របខ័ណ្ឌពិគ្រោះយោបល់",
+          "body": "Riyadh (2020-10-01)"
+        }
+      ]
+    },
+    "SG": {
+      "name": "សិង្ហបុរី",
+      "capital": "សិង្ហបុរី",
+      "emb_name": "សិង្ហបុរី — រដ្ឋាភិបាល / ក្រសួង",
+      "emb_native": "Jabatan Pilihan Raya Singapura",
+      "chamber_name": "Parliament",
+      "legal_citation": "រដ្ឋធម្មនុញ្ញ (សិង្ហបុរី), ផ្នែក VI",
+      "legal_summary": "សិង្ហបុរី — រដ្ឋាភិបាល / ក្រសួង គឺជា រដ្ឋាភិបាល / ក្រសួង ដែលមានទីស្នាក់ការនៅ សិង្ហបុរី។ មូលដ្ឋានច្បាប់: រដ្ឋធម្មនុញ្ញ (សិង្ហបុរី), ផ្នែក VI។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ Parliament (Unicameral, Multi-Member GRC & SMC (FPTP))។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 21 តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "រដ្ឋធម្មនុញ្ញ (សិង្ហបុរី), ផ្នែក VI · សិង្ហបុរី",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ សិង្ហបុរី។",
+      "chamber_sub": "108 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · មូលដ្ឋានរដ្ឋធម្មនុញ្ញ",
+          "detail": "សិង្ហបុរី — រដ្ឋាភិបាល / ក្រសួង (សិង្ហបុរី)"
+        },
+        {
+          "year": "Charter",
+          "title": "លិខិតគតិយុត្តសំខាន់",
+          "detail": "រដ្ឋធម្មនុញ្ញ (សិង្ហបុរី), ផ្នែក VI"
+        },
+        {
+          "year": "2025",
+          "title": "ការបោះឆ្នោតដែលរៀបចំ",
+          "detail": "2025-05-03"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2025-05-03)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "21",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 21 តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ការបោះឆ្នោតដែលរៀបចំ",
+          "title": "Multi-Member GRC & SMC (FPTP)",
+          "body": "រៀបចំការបោះឆ្នោតសម្រាប់ Parliament (Unicameral, Multi-Member GRC & SMC (FPTP))។"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Unicameral",
+          "body": "City-State (5 CDC Districts; dynamic SMCs & GRCs)"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "សិង្ហបុរី — រដ្ឋាភិបាល / ក្រសួង",
+          "body": "សិង្ហបុរី (2025-05-03)"
+        }
+      ]
+    },
+    "SY": {
+      "name": "ស៊ីរី",
+      "capital": "Damascus",
+      "emb_name": "ស៊ីរី — ក្របខ័ណ្ឌពិគ្រោះយោបល់",
+      "emb_native": "اللجنة القضائية العليا للانتخابات",
+      "chamber_name": "Majlis ash-Sha'ab (People's Assembly)",
+      "legal_citation": "2025 សេចក្តីប្រកាសរដ្ឋធម្មនុញ្ញអន្តរកាល (2024)",
+      "legal_summary": "ស៊ីរី — ក្របខ័ណ្ឌពិគ្រោះយោបល់ គឺជា ក្របខ័ណ្ឌពិគ្រោះយោបល់ ដែលមានទីស្នាក់ការនៅ Damascus។ មូលដ្ឋានច្បាប់: 2025 សេចក្តីប្រកាសរដ្ឋធម្មនុញ្ញអន្តរកាល (2024)។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ Majlis ash-Sha'ab (People's Assembly) (Unicameral, Transitional (2025 Constitutional Declaration))។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "2025 សេចក្តីប្រកាសរដ្ឋធម្មនុញ្ញអន្តរកាល (2024) · Damascus",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ ស៊ីរី។",
+      "chamber_sub": "ក្របខ័ណ្ឌពិគ្រោះយោបល់",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "ការបោះឆ្នោតដែលរៀបចំ",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2024",
+          "title": "ការបោះឆ្នោតដែលរៀបចំ",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2025",
+          "title": "ការបោះឆ្នោតដែលរៀបចំ",
+          "detail": "2025-10-05"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "ក្របខ័ណ្ឌពិគ្រោះយោបល់",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ថ្នាក់ដឹកនាំ និងការតែងតាំង",
+          "title": "2025 សេចក្តីប្រកាសរដ្ឋធម្មនុញ្ញអន្តរកាល (2024)",
+          "body": "Damascus"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Unicameral",
+          "body": "14 Governorates"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "ស៊ីរី — ក្របខ័ណ្ឌពិគ្រោះយោបល់",
+          "body": "Damascus (2025-12-18)"
+        }
+      ]
+    },
+    "TH": {
+      "name": "ថៃ",
+      "capital": "បាងកក",
+      "emb_name": "ថៃ — គណៈកម្មាធិការឯករាជ្យ",
+      "emb_native": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "chamber_name": "រដ្ឋសភាថៃ",
+      "legal_citation": "2017 រដ្ឋធម្មនុញ្ញ (ថៃ), ជំពូក XII (មាត្រា 222–227)",
+      "legal_summary": "ថៃ — គណៈកម្មាធិការឯករាជ្យ គឺជា គណៈកម្មាធិការឯករាជ្យ ដែលមានទីស្នាក់ការនៅ បាងកក។ មូលដ្ឋានច្បាប់: 2017 រដ្ឋធម្មនុញ្ញ (ថៃ), ជំពូក XII (មាត្រា 222–227)។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ រដ្ឋសភាថៃ (Bicameral, Parallel Mixed (FPTP + List PR))។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "2017 រដ្ឋធម្មនុញ្ញ (ថៃ), ជំពូក XII (មាត្រា 222–227) · បាងកក",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ ថៃ។",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · មូលដ្ឋានរដ្ឋធម្មនុញ្ញ",
+          "detail": "ថៃ — គណៈកម្មាធិការឯករាជ្យ (បាងកក)"
+        },
+        {
+          "year": "Charter",
+          "title": "លិខិតគតិយុត្តសំខាន់",
+          "detail": "2017 រដ្ឋធម្មនុញ្ញ (ថៃ), ជំពូក XII (មាត្រា 222–227)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "18",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ការបោះឆ្នោតដែលរៀបចំ",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "រៀបចំការបោះឆ្នោតសម្រាប់ រដ្ឋសភាថៃ (Bicameral, Parallel Mixed (FPTP + List PR))។"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Bicameral",
+          "body": "77 (76 Provinces & Bangkok Special Administrative Area)"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "ថៃ — គណៈកម្មាធិការឯករាជ្យ",
+          "body": "បាងកក (2024-07-26)"
+        }
+      ]
+    },
+    "TJ": {
+      "name": "តាជីគីស្ថាន",
+      "capital": "Dushanbe",
+      "emb_name": "តាជីគីស្ថាន — រដ្ឋាភិបាល / ក្រសួង",
+      "emb_native": "Комиссияи марказии интихобот ва раъйпурсӣ",
+      "chamber_name": "Majlisi namoyandogon (House of Representatives)",
+      "legal_citation": "រដ្ឋធម្មនុញ្ញ (តាជីគីស្ថាន)",
+      "legal_summary": "តាជីគីស្ថាន — រដ្ឋាភិបាល / ក្រសួង គឺជា រដ្ឋាភិបាល / ក្រសួង ដែលមានទីស្នាក់ការនៅ Dushanbe។ មូលដ្ឋានច្បាប់: រដ្ឋធម្មនុញ្ញ (តាជីគីស្ថាន)។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR))។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "រដ្ឋធម្មនុញ្ញ (តាជីគីស្ថាន) · Dushanbe",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ តាជីគីស្ថាន។",
+      "chamber_sub": "63 · Central Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · មូលដ្ឋានរដ្ឋធម្មនុញ្ញ",
+          "detail": "តាជីគីស្ថាន — រដ្ឋាភិបាល / ក្រសួង (Dushanbe)"
+        },
+        {
+          "year": "Charter",
+          "title": "លិខិតគតិយុត្តសំខាន់",
+          "detail": "រដ្ឋធម្មនុញ្ញ (តាជីគីស្ថាន)"
+        },
+        {
+          "year": "2025",
+          "title": "ការបោះឆ្នោតដែលរៀបចំ",
+          "detail": "2025-03-02"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2021-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "18",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ការបោះឆ្នោតដែលរៀបចំ",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "រៀបចំការបោះឆ្នោតសម្រាប់ Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR))។"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Bicameral",
+          "body": "5 (2 Regions, GBAO Autonomous Region, Districts of Republican Subordination & Dushanbe)"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "តាជីគីស្ថាន — រដ្ឋាភិបាល / ក្រសួង",
+          "body": "Dushanbe (2021-12-01)"
+        }
+      ]
+    },
+    "TL": {
+      "name": "ទីម័រខាងកើត",
+      "capital": "ឌីលី",
+      "emb_name": "ទីម័រខាងកើត — គណៈកម្មាធិការឯករាជ្យ",
+      "emb_native": "Comissão Nacional de Eleições",
+      "chamber_name": "National Parliament",
+      "legal_citation": "រដ្ឋធម្មនុញ្ញ (ទីម័រខាងកើត), មាត្រា 65",
+      "legal_summary": "ទីម័រខាងកើត — គណៈកម្មាធិការឯករាជ្យ គឺជា គណៈកម្មាធិការឯករាជ្យ ដែលមានទីស្នាក់ការនៅ ឌីលី។ មូលដ្ឋានច្បាប់: រដ្ឋធម្មនុញ្ញ (ទីម័រខាងកើត), មាត្រា 65។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ National Parliament (Unicameral, List Proportional Representation)។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 17 តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "រដ្ឋធម្មនុញ្ញ (ទីម័រខាងកើត), មាត្រា 65 · ឌីលី",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ ទីម័រខាងកើត។",
+      "chamber_sub": "65 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · មូលដ្ឋានរដ្ឋធម្មនុញ្ញ",
+          "detail": "ទីម័រខាងកើត — គណៈកម្មាធិការឯករាជ្យ (ឌីលី)"
+        },
+        {
+          "year": "Charter",
+          "title": "លិខិតគតិយុត្តសំខាន់",
+          "detail": "រដ្ឋធម្មនុញ្ញ (ទីម័រខាងកើត), មាត្រា 65"
+        },
+        {
+          "year": "2023",
+          "title": "ការបោះឆ្នោតដែលរៀបចំ",
+          "detail": "2023-05-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2007-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "17",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 17 តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ការបោះឆ្នោតដែលរៀបចំ",
+          "title": "List Proportional Representation",
+          "body": "រៀបចំការបោះឆ្នោតសម្រាប់ National Parliament (Unicameral, List Proportional Representation)។"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Unicameral",
+          "body": "14 (13 Municipalities & Oecusse Special Region)"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "ទីម័រខាងកើត — គណៈកម្មាធិការឯករាជ្យ",
+          "body": "ឌីលី (2007-06-01)"
+        }
+      ]
+    },
+    "TM": {
+      "name": "តួរមិនីស្ថាន",
+      "capital": "Ashgabat",
+      "emb_name": "តួរមិនីស្ថាន — រដ្ឋាភិបាល / ក្រសួង",
+      "emb_native": "Türkmenistanda saýlawlary we sala salşyklary geçirmek boýunça merkezi topar",
+      "chamber_name": "Mejlis (Assembly)",
+      "legal_citation": "រដ្ឋធម្មនុញ្ញ (តួរមិនីស្ថាន)",
+      "legal_summary": "តួរមិនីស្ថាន — រដ្ឋាភិបាល / ក្រសួង គឺជា រដ្ឋាភិបាល / ក្រសួង ដែលមានទីស្នាក់ការនៅ Ashgabat។ មូលដ្ឋានច្បាប់: រដ្ឋធម្មនុញ្ញ (តួរមិនីស្ថាន)។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP))។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "រដ្ឋធម្មនុញ្ញ (តួរមិនីស្ថាន) · Ashgabat",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ តួរមិនីស្ថាន។",
+      "chamber_sub": "125 · Central Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · មូលដ្ឋានរដ្ឋធម្មនុញ្ញ",
+          "detail": "តួរមិនីស្ថាន — រដ្ឋាភិបាល / ក្រសួង (Ashgabat)"
+        },
+        {
+          "year": "Charter",
+          "title": "លិខិតគតិយុត្តសំខាន់",
+          "detail": "រដ្ឋធម្មនុញ្ញ (តួរមិនីស្ថាន)"
+        },
+        {
+          "year": "2023",
+          "title": "ការបោះឆ្នោតដែលរៀបចំ",
+          "detail": "2023-03-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "18",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ការបោះឆ្នោតដែលរៀបចំ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "រៀបចំការបោះឆ្នោតសម្រាប់ Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP))។"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Unicameral",
+          "body": "6 (5 Welayats & Ashgabat Capital City)"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "តួរមិនីស្ថាន — រដ្ឋាភិបាល / ក្រសួង",
+          "body": "Ashgabat (2005-01-01)"
+        }
+      ]
+    },
+    "TR": {
+      "name": "តួកគី",
+      "capital": "Ankara",
+      "emb_name": "តួកគី — គណៈកម្មាធិការឯករាជ្យ",
+      "emb_native": "Yüksek Seçim Kurulu",
+      "chamber_name": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye)",
+      "legal_citation": "រដ្ឋធម្មនុញ្ញ (សាធារណរដ្ឋ តួកគី) (1982), មាត្រា 79",
+      "legal_summary": "តួកគី — គណៈកម្មាធិការឯករាជ្យ គឺជា គណៈកម្មាធិការឯករាជ្យ ដែលមានទីស្នាក់ការនៅ Ankara។ មូលដ្ឋានច្បាប់: រដ្ឋធម្មនុញ្ញ (សាធារណរដ្ឋ តួកគី) (1982), មាត្រា 79។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral, List Proportional Representation)។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "រដ្ឋធម្មនុញ្ញ (សាធារណរដ្ឋ តួកគី) (1982), មាត្រា 79 · Ankara",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ តួកគី។",
+      "chamber_sub": "600 · West Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · មូលដ្ឋានរដ្ឋធម្មនុញ្ញ",
+          "detail": "តួកគី — គណៈកម្មាធិការឯករាជ្យ (Ankara)"
+        },
+        {
+          "year": "Charter",
+          "title": "លិខិតគតិយុត្តសំខាន់",
+          "detail": "រដ្ឋធម្មនុញ្ញ (សាធារណរដ្ឋ តួកគី) (1982), មាត្រា 79"
+        },
+        {
+          "year": "2023",
+          "title": "ការបោះឆ្នោតដែលរៀបចំ",
+          "detail": "2023-05-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2018-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "18",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ការបោះឆ្នោតដែលរៀបចំ",
+          "title": "List Proportional Representation",
+          "body": "រៀបចំការបោះឆ្នោតសម្រាប់ Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral, List Proportional Representation)។"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Unicameral",
+          "body": "81 Provinces"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "តួកគី — គណៈកម្មាធិការឯករាជ្យ",
+          "body": "Ankara (2018-06-01)"
+        }
+      ]
+    },
+    "UZ": {
+      "name": "អ៊ូសបេគីស្ថាន",
+      "capital": "Tashkent",
+      "emb_name": "អ៊ូសបេគីស្ថាន — គណៈកម្មាធិការឯករាជ្យ",
+      "emb_native": "Oʻzbekiston Respublikasi Markaziy saylov komissiyasi",
+      "chamber_name": "Qonunchilik palatasi (Legislative Chamber)",
+      "legal_citation": "រដ្ឋធម្មនុញ្ញ (អ៊ូសបេគីស្ថាន) (2023 កែប្រែ)",
+      "legal_summary": "អ៊ូសបេគីស្ថាន — គណៈកម្មាធិការឯករាជ្យ គឺជា គណៈកម្មាធិការឯករាជ្យ ដែលមានទីស្នាក់ការនៅ Tashkent។ មូលដ្ឋានច្បាប់: រដ្ឋធម្មនុញ្ញ (អ៊ូសបេគីស្ថាន) (2023 កែប្រែ)។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ Qonunchilik palatasi (Legislative Chamber) (Bicameral, Parallel / Mixed Dual-Ballot)។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "រដ្ឋធម្មនុញ្ញ (អ៊ូសបេគីស្ថាន) (2023 កែប្រែ) · Tashkent",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ អ៊ូសបេគីស្ថាន។",
+      "chamber_sub": "150 · Central Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · មូលដ្ឋានរដ្ឋធម្មនុញ្ញ",
+          "detail": "អ៊ូសបេគីស្ថាន — គណៈកម្មាធិការឯករាជ្យ (Tashkent)"
+        },
+        {
+          "year": "Charter",
+          "title": "លិខិតគតិយុត្តសំខាន់",
+          "detail": "រដ្ឋធម្មនុញ្ញ (អ៊ូសបេគីស្ថាន) (2023 កែប្រែ)"
+        },
+        {
+          "year": "2024",
+          "title": "ការបោះឆ្នោតដែលរៀបចំ",
+          "detail": "2024-10-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2024-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "18",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ការបោះឆ្នោតដែលរៀបចំ",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "រៀបចំការបោះឆ្នោតសម្រាប់ Qonunchilik palatasi (Legislative Chamber) (Bicameral, Parallel / Mixed Dual-Ballot)។"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Bicameral",
+          "body": "14 (12 Regions, Karakalpakstan Autonomous Republic & Tashkent City)"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "អ៊ូសបេគីស្ថាន — គណៈកម្មាធិការឯករាជ្យ",
+          "body": "Tashkent (2024-11-01)"
+        }
+      ]
+    },
+    "VN": {
+      "name": "វៀតណាម",
+      "capital": "ហាណូយ",
+      "emb_name": "វៀតណាម — រដ្ឋាភិបាល / ក្រសួង",
+      "emb_native": "Hội đồng Bầu cử Quốc gia",
+      "chamber_name": "រដ្ឋសភាជាតិវៀតណាម",
+      "legal_citation": "2013 រដ្ឋធម្មនុញ្ញ (វៀតណាម), មាត្រា 117",
+      "legal_summary": "វៀតណាម — រដ្ឋាភិបាល / ក្រសួង គឺជា រដ្ឋាភិបាល / ក្រសួង ដែលមានទីស្នាក់ការនៅ ហាណូយ។ មូលដ្ឋានច្បាប់: 2013 រដ្ឋធម្មនុញ្ញ (វៀតណាម), មាត្រា 117។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ រដ្ឋសភាជាតិវៀតណាម (Unicameral, Two-Round Majority)។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "2013 រដ្ឋធម្មនុញ្ញ (វៀតណាម), មាត្រា 117 · ហាណូយ",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ វៀតណាម។",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1946",
+          "title": "ការបោះឆ្នោតដែលរៀបចំ",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2013",
+          "title": "ការបោះឆ្នោតដែលរៀបចំ",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2025",
+          "title": "ការបោះឆ្នោតដែលរៀបចំ",
+          "detail": "2026-03-15"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "18",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ការបោះឆ្នោតដែលរៀបចំ",
+          "title": "Two-Round Majority",
+          "body": "រៀបចំការបោះឆ្នោតសម្រាប់ រដ្ឋសភាជាតិវៀតណាម (Unicameral, Two-Round Majority)។"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Unicameral",
+          "body": "34 (28 Provinces & 6 Centrally Governed Cities)"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "វៀតណាម — រដ្ឋាភិបាល / ក្រសួង",
+          "body": "ហាណូយ (2021-03-01)"
+        }
+      ]
+    },
+    "YE": {
+      "name": "យេម៉ែន",
+      "capital": "Aden",
+      "emb_name": "យេម៉ែន — គណៈកម្មាធិការឯករាជ្យ",
+      "emb_native": "اللجنة العليا للانتخابات والاستفتاء",
+      "chamber_name": "Majlis Annowab (House of Representatives)",
+      "legal_citation": "រដ្ឋធម្មនុញ្ញ (យេម៉ែន) (1991, កែសម្រួល 2001)",
+      "legal_summary": "យេម៉ែន — គណៈកម្មាធិការឯករាជ្យ គឺជា គណៈកម្មាធិការឯករាជ្យ ដែលមានទីស្នាក់ការនៅ Aden។ មូលដ្ឋានច្បាប់: រដ្ឋធម្មនុញ្ញ (យេម៉ែន) (1991, កែសម្រួល 2001)។",
+      "elections_conducted": "រៀបចំការបោះឆ្នោតសម្រាប់ Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP))។",
+      "voter_registry_model": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។",
+      "leadership_and_tenure": "រដ្ឋធម្មនុញ្ញ (យេម៉ែន) (1991, កែសម្រួល 2001) · Aden",
+      "dispute_adjudication": "វិវាទបោះឆ្នោតត្រូវដោះស្រាយតាមតុលាការក្នុងក្របខ័ណ្ឌ យេម៉ែន។",
+      "chamber_sub": "301 · West Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · មូលដ្ឋានរដ្ឋធម្មនុញ្ញ",
+          "detail": "យេម៉ែន — គណៈកម្មាធិការឯករាជ្យ (Aden)"
+        },
+        {
+          "year": "Charter",
+          "title": "លិខិតគតិយុត្តសំខាន់",
+          "detail": "រដ្ឋធម្មនុញ្ញ (យេម៉ែន) (1991, កែសម្រួល 2001)"
+        },
+        {
+          "year": "2003",
+          "title": "ការបោះឆ្នោតដែលរៀបចំ",
+          "detail": "2003-04-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · ព្រឹត្តិការណ៍ប្រវត្តិសាស្ត្រ",
+          "detail": "IPU Parline / Wikidata (2019-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "ប្រព័ន្ធចុះឈ្មោះបោះឆ្នោត",
+          "title": "18",
+          "body": "បញ្ជីឈ្មោះផ្លូវការសម្រាប់ពលរដ្ឋអាយុ 18 តាមច្បាប់បោះឆ្នោត។"
+        },
+        {
+          "kicker": "ការបោះឆ្នោតដែលរៀបចំ",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "រៀបចំការបោះឆ្នោតសម្រាប់ Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP))។"
+        },
+        {
+          "kicker": "ការបែងចែករដ្ឋបាល",
+          "title": "Bicameral",
+          "body": "22 (21 Governorates & Amanat Al Asimah / Sana'a Municipality)"
+        },
+        {
+          "kicker": "អាជ្ញាធរជាតិផ្លូវការ",
+          "title": "យេម៉ែន — គណៈកម្មាធិការឯករាជ្យ",
+          "body": "Aden (2019-03-01)"
+        }
+      ]
+    }
+  }
+}

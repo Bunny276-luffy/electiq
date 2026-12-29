@@ -1,0 +1,2860 @@
+{
+  "locale": "kaa",
+  "ui": {
+    "nav_atlas": "Atlas",
+    "nav_knowledge": "Úyreniw hám test",
+    "nav_search": "Izlew",
+    "nav_countries": "Mámleketler",
+    "hero_kicker": "ELECTIQ // SOVEREIGN 48",
+    "hero_sub": "Aziyanıń 48 mámleketi. Bir pútin puqaralıq atlas.",
+    "hero_enter": "Kórgezbege kiriw",
+    "hero_vector": "2D vektor karta",
+    "globe_label": "3D globus",
+    "globe_pause": "Toqtatıw",
+    "globe_rotate": "Aylandırıw",
+    "legend_all": "Barlıǵı",
+    "scroll_explore": "Tómenge",
+    "replay_intro": "Qayta kóriw",
+    "view_civic": "Parlament →",
+    "native_toggle_label": "Rásmiy milliy jazıw",
+    "locale_toggle_label": "Til",
+    "act02_eyebrow": "02-BÓLIM · HUQıQıY HÚJJET HÁM ORGAN",
+    "act03_eyebrow": "03-BÓLIM · AYMAQ HÁM PARLAMENT",
+    "act04_eyebrow": "04-BÓLIM · SAYLAW HUQıQı",
+    "act04_title": "Saylawshılar diziminen mandatqa",
+    "act04_title_consult": "Saylawshılar diziminen mandatqa",
+    "tab_charter": "01 · Konstituciyalıq tiykar",
+    "tab_powers": "02 · Wákillik hám dizim",
+    "tab_timeline": "03 · Tariyxıy basqıshlar",
+    "field_legal_citation": "Tiykarǵı huqıqıy hújjet",
+    "field_elections_conducted": "Ótkeriletuǵın saylawlar",
+    "field_voter_registry": "Dizimge alıw modeli",
+    "field_leadership": "Basshılıq hám tayınlaw",
+    "field_dispute": "Talaslardı sheshiw",
+    "field_admin_territory": "Ákimshilik bóliniw",
+    "field_simple_majority": "Ápiwayı kópshilik (50%+1)",
+    "field_two_thirds": "Úshten eki",
+    "field_full_chamber": "Tolıq palata",
+    "source_reference": "Derek",
+    "official_portal_btn": "Rásmiy portal",
+    "world_heritage": "Mádeniy miyras",
+    "official_authority": "Rásmiy milliy organ",
+    "archival_plates_title": "Arxiv hám miyras súwretleri",
+    "archival_plates_sub": "Arxiv hám miyras súwretleri",
+    "close_lightbox": "Jabıw",
+    "role_civic_seat": "Rásmiy milliy organ",
+    "role_judicial_or_chamber": "Tómengi palata",
+    "role_cultural_monument": "Mádeniy miyras",
+    "lower_chamber": "Tómengi palata",
+    "upper_chamber": "Joqarǵı palata",
+    "est": "SHÓLKEMLESTIRILGEN",
+    "age_label": "Age",
+    "open_btn": "Open",
+    "enter_btn": "Enter",
+    "non_electoral_badge": "Keńes / Jergilikli",
+    "non_electoral_note": "Keńes / Jergilikli",
+    "models": {
+      "Independent Commission": "Ǵárezsiz komissiya",
+      "Governmental / Ministry": "Húkimet / Ministrlik",
+      "Mixed Supervisory": "Aralas qadaǵalaw",
+      "Consultative / Municipal Framework": "Keńes / Jergilikli"
+    },
+    "models_short": {
+      "Independent Commission": "Ǵárezsiz komissiya",
+      "Governmental / Ministry": "Húkimet",
+      "Mixed Supervisory": "Aralas qadaǵalaw",
+      "Consultative / Municipal Framework": "Keńes"
+    },
+    "across_5_subregions": "Mámleketler (48)",
+    "continue_atlas": "Atlas →",
+    "all_48_states": "Barlıǵı 48 Mámleketler",
+    "footer_tagline": "Atlas",
+    "footer_about": "Aziyanıń 48 mámleketi. Bir pútin puqaralıq atlas.",
+    "footer_verify": "Rásmiy milliy organ",
+    "footer_nav_atlas": "Atlas Entrance (48 Nations)",
+    "footer_nav_knowledge": "Úyreniw hám test (48)",
+    "gallery_eyebrow": "Plate III · Civic Architecture & Heritage",
+    "gallery_title": "Mámleketler (48)",
+    "gallery_sub": "Swipe or scrub across every sovereign Asian state's verified parliament or heritage landmark.",
+    "gallery_cluster_cta": "Explore 48-Flag Cluster",
+    "map_eyebrow": "Explore the Map",
+    "map_title": "2D vektor karta (48)",
+    "map_sub": "Hover or tap any country (or small-state pin below) to see who runs elections and open its visual story.",
+    "map_small_states": "Small States:",
+    "dir_eyebrow": "Complete Collection",
+    "dir_title": "Barlıǵı 48 Mámleketler",
+    "dir_all_models": "All Models",
+    "dir_search_ph": "Search country, EMB, capital...",
+    "dir_empty": "No sovereign Asian state matches your current filters.",
+    "dir_reset": "Reset filters",
+    "heritage_prefix": "Mádeniy miyras",
+    "ribbon_aria": "Dual continuous strips of all 48 Asian flags and cultural heritage monuments",
+    "search_ph": "Izlew (48)…",
+    "search_empty": "No country matches",
+    "search_quiz_cta": "48-Flag Cluster & Quiz",
+    "knowledge_kicker": "Úyreniw hám test · 48",
+    "knowledge_title": "Úyreniw hám test",
+    "knowledge_sub": "Aziyanıń 48 mámleketi. Bir pútin puqaralıq atlas.",
+    "tab_cluster": "48 Countries",
+    "tab_quiz": "Quick Quiz",
+    "tab_handbook": "Ask & Search",
+    "sr_South Asia": "Mámleketler I",
+    "sr_East Asia": "Mámleketler II",
+    "sr_Southeast Asia": "Mámleketler III",
+    "sr_Central Asia": "Mámleketler IV",
+    "sr_West Asia": "Mámleketler V",
+    "verified_label": "2026-12",
+    "sources_heading": "Derek"
+  },
+  "countries": {
+    "AE": {
+      "name": "Birlesken Arab Ámirlikleri",
+      "capital": "Abu Dabi",
+      "emb_name": "Birlesken Arab Ámirlikleri — Keńes / Jergilikli",
+      "emb_native": "اللجنة الوطنية للانتخابات",
+      "chamber_name": "Majlis Watani Itihadi (Federal National Council)",
+      "legal_citation": "Konstituciya (Birlesken Arab Ámirlikleri), Statyalar 68–92",
+      "legal_summary": "Birlesken Arab Ámirlikleri — Keńes / Jergilikli — orayı Abu Dabi qalasındaǵı Keńes / Jergilikli. Huqıqıy tiykar: Konstituciya (Birlesken Arab Ámirlikleri), Statyalar 68–92.",
+      "elections_conducted": "Majlis Watani Itihadi (Federal National Council) (Unicameral, Single Non-Transferable Vote (SNTV)) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq 25 jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "Konstituciya (Birlesken Arab Ámirlikleri), Statyalar 68–92 · Abu Dabi",
+      "dispute_adjudication": "Saylaw talasları Birlesken Arab Ámirlikleri sudlarında qaraladı.",
+      "chamber_sub": "Keńes / Jergilikli",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Konstituciyalıq tiykar",
+          "detail": "Birlesken Arab Ámirlikleri — Keńes / Jergilikli (Abu Dabi)"
+        },
+        {
+          "year": "Charter",
+          "title": "Tiykarǵı huqıqıy hújjet",
+          "detail": "Konstituciya (Birlesken Arab Ámirlikleri), Statyalar 68–92"
+        },
+        {
+          "year": "2023",
+          "title": "Ótkeriletuǵın saylawlar",
+          "detail": "2023-10-07"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2019-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "Keńes / Jergilikli",
+          "body": "Milliy nızamǵa muwapıq 25 jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Basshılıq hám tayınlaw",
+          "title": "Konstituciya (Birlesken Arab Ámirlikleri), Statyalar 68–92",
+          "body": "Abu Dabi"
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Unicameral",
+          "body": "7 Emirates"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "Birlesken Arab Ámirlikleri — Keńes / Jergilikli",
+          "body": "Abu Dabi (2019-11-01)"
+        }
+      ]
+    },
+    "AF": {
+      "name": "Awǵanstan",
+      "capital": "Qabul",
+      "emb_name": "Awǵanstan — Keńes / Jergilikli",
+      "emb_native": "د افغانستان د ټاکنو خپلواک کمیسیون",
+      "chamber_name": "Wolesi Jirga (House of the People)",
+      "legal_citation": "2004 Konstituciya (toqtatılǵan (2021))",
+      "legal_summary": "Awǵanstan — Keńes / Jergilikli — orayı Qabul qalasındaǵı Keńes / Jergilikli. Huqıqıy tiykar: 2004 Konstituciya (toqtatılǵan (2021)).",
+      "elections_conducted": "Wolesi Jirga (House of the People) (Bicameral, Not applicable) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq N/A jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "2004 Konstituciya (toqtatılǵan (2021)) · Qabul",
+      "dispute_adjudication": "Saylaw talasları Awǵanstan sudlarında qaraladı.",
+      "chamber_sub": "Keńes / Jergilikli",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · Konstituciyalıq tiykar",
+          "detail": "Awǵanstan — Keńes / Jergilikli (Qabul)"
+        },
+        {
+          "year": "Charter",
+          "title": "Tiykarǵı huqıqıy hújjet",
+          "detail": "2004 Konstituciya (toqtatılǵan (2021))"
+        },
+        {
+          "year": "2018",
+          "title": "Ótkeriletuǵın saylawlar",
+          "detail": "2018-10-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "Keńes / Jergilikli",
+          "body": "Milliy nızamǵa muwapıq N/A jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Basshılıq hám tayınlaw",
+          "title": "2004 Konstituciya (toqtatılǵan (2021))",
+          "body": "Qabul"
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Bicameral",
+          "body": "34 Provinces"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "Awǵanstan — Keńes / Jergilikli",
+          "body": "Qabul (2018-10-01)"
+        }
+      ]
+    },
+    "AM": {
+      "name": "Armeniya",
+      "capital": "Erevan",
+      "emb_name": "Armeniya — Ǵárezsiz komissiya",
+      "emb_native": "Հայաստանի Հանրապետության կենտրոնական ընտրական հանձնաժողով",
+      "chamber_name": "Azgayin Zhoghov (National Assembly)",
+      "legal_citation": "Konstituciya (Armeniya) (2015), Statya 194",
+      "legal_summary": "Armeniya — Ǵárezsiz komissiya — orayı Erevan qalasındaǵı Ǵárezsiz komissiya. Huqıqıy tiykar: Konstituciya (Armeniya) (2015), Statya 194.",
+      "elections_conducted": "Azgayin Zhoghov (National Assembly) (Unicameral, List Proportional Representation) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "Konstituciya (Armeniya) (2015), Statya 194 · Erevan",
+      "dispute_adjudication": "Saylaw talasları Armeniya sudlarında qaraladı.",
+      "chamber_sub": "105 · West Asia",
+      "timeline": [
+        {
+          "year": "1995",
+          "title": "01 · Konstituciyalıq tiykar",
+          "detail": "Armeniya — Ǵárezsiz komissiya (Erevan)"
+        },
+        {
+          "year": "Charter",
+          "title": "Tiykarǵı huqıqıy hújjet",
+          "detail": "Konstituciya (Armeniya) (2015), Statya 194"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2026-06-07)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "18",
+          "body": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Ótkeriletuǵın saylawlar",
+          "title": "List Proportional Representation",
+          "body": "Azgayin Zhoghov (National Assembly) (Unicameral, List Proportional Representation) saylawların shólkemlestiredi."
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Unicameral",
+          "body": "11 (10 Marzer & Yerevan Capital)"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "Armeniya — Ǵárezsiz komissiya",
+          "body": "Erevan (2026-06-07)"
+        }
+      ]
+    },
+    "AZ": {
+      "name": "Ázerbayjan",
+      "capital": "Baku",
+      "emb_name": "Ázerbayjan — Ǵárezsiz komissiya",
+      "emb_native": "Azərbaycan Respublikasının Mərkəzi Seçki Komissiyası",
+      "chamber_name": "Milli Majlis (National Assembly)",
+      "legal_citation": "Konstituciya (Ázerbayjan)",
+      "legal_summary": "Ázerbayjan — Ǵárezsiz komissiya — orayı Baku qalasındaǵı Ǵárezsiz komissiya. Huqıqıy tiykar: Konstituciya (Ázerbayjan).",
+      "elections_conducted": "Milli Majlis (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "Konstituciya (Ázerbayjan) · Baku",
+      "dispute_adjudication": "Saylaw talasları Ázerbayjan sudlarında qaraladı.",
+      "chamber_sub": "125 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · Konstituciyalıq tiykar",
+          "detail": "Ázerbayjan — Ǵárezsiz komissiya (Baku)"
+        },
+        {
+          "year": "Charter",
+          "title": "Tiykarǵı huqıqıy hújjet",
+          "detail": "Konstituciya (Ázerbayjan)"
+        },
+        {
+          "year": "2024",
+          "title": "Ótkeriletuǵın saylawlar",
+          "detail": "2024-09-01"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "18",
+          "body": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Ótkeriletuǵın saylawlar",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Milli Majlis (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) saylawların shólkemlestiredi."
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Unicameral",
+          "body": "66 Districts, 12 Cities & 1 Autonomous Republic (Nakhchivan)"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "Ázerbayjan — Ǵárezsiz komissiya",
+          "body": "Baku (2005-01-01)"
+        }
+      ]
+    },
+    "BD": {
+      "name": "Bangladesh",
+      "capital": "Dakka",
+      "emb_name": "Bangladesh — Ǵárezsiz komissiya",
+      "emb_native": "বাংলাদেশ নির্বাচন কমিশন",
+      "chamber_name": "Jatiya Sangsad (Parliament)",
+      "legal_citation": "Konstituciya (Bangladesh), Statyalar 118–126",
+      "legal_summary": "Bangladesh — Ǵárezsiz komissiya — orayı Dakka qalasındaǵı Ǵárezsiz komissiya. Huqıqıy tiykar: Konstituciya (Bangladesh), Statyalar 118–126.",
+      "elections_conducted": "Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP)) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "Konstituciya (Bangladesh), Statyalar 118–126 · Dakka",
+      "dispute_adjudication": "Saylaw talasları Bangladesh sudlarında qaraladı.",
+      "chamber_sub": "350 · South Asia",
+      "timeline": [
+        {
+          "year": "1972",
+          "title": "01 · Konstituciyalıq tiykar",
+          "detail": "Bangladesh — Ǵárezsiz komissiya (Dakka)"
+        },
+        {
+          "year": "Charter",
+          "title": "Tiykarǵı huqıqıy hújjet",
+          "detail": "Konstituciya (Bangladesh), Statyalar 118–126"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2026-02-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "18",
+          "body": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Ótkeriletuǵın saylawlar",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Jatiya Sangsad (Parliament) (Unicameral, First-Past-the-Post (FPTP)) saylawların shólkemlestiredi."
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Unicameral",
+          "body": "8 Divisions (64 Districts)"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "Bangladesh — Ǵárezsiz komissiya",
+          "body": "Dakka (2026-02-12)"
+        }
+      ]
+    },
+    "BH": {
+      "name": "Baxreyn",
+      "capital": "Manama",
+      "emb_name": "Baxreyn — Húkimet / Ministrlik",
+      "emb_native": "اللجنة العليا للإشراف على سلامة الانتخاب",
+      "chamber_name": "Majlis Al-Nuwab (Council of Representatives)",
+      "legal_citation": "2002 Konstituciya (Baxreyn)",
+      "legal_summary": "Baxreyn — Húkimet / Ministrlik — orayı Manama qalasındaǵı Húkimet / Ministrlik. Huqıqıy tiykar: 2002 Konstituciya (Baxreyn).",
+      "elections_conducted": "Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq 20 jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "2002 Konstituciya (Baxreyn) · Manama",
+      "dispute_adjudication": "Saylaw talasları Baxreyn sudlarında qaraladı.",
+      "chamber_sub": "40 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · Konstituciyalıq tiykar",
+          "detail": "Baxreyn — Húkimet / Ministrlik (Manama)"
+        },
+        {
+          "year": "Charter",
+          "title": "Tiykarǵı huqıqıy hújjet",
+          "detail": "2002 Konstituciya (Baxreyn)"
+        },
+        {
+          "year": "2022",
+          "title": "Ótkeriletuǵın saylawlar",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2022-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "20",
+          "body": "Milliy nızamǵa muwapıq 20 jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Ótkeriletuǵın saylawlar",
+          "title": "Two-Round Majority",
+          "body": "Majlis Al-Nuwab (Council of Representatives) (Bicameral, Two-Round Majority) saylawların shólkemlestiredi."
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Bicameral",
+          "body": "4 Governorates"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "Baxreyn — Húkimet / Ministrlik",
+          "body": "Manama (2022-11-01)"
+        }
+      ]
+    },
+    "BN": {
+      "name": "Bruney",
+      "capital": "Bandar Seri Begawan",
+      "emb_name": "Bruney — Keńes / Jergilikli",
+      "emb_native": "Majlis Mesyuarat Negeri",
+      "chamber_name": "Majlis Mesyuarat Negara (Legislative Council)",
+      "legal_citation": "1959 Konstituciya (toqtatılǵan (1962))",
+      "legal_summary": "Bruney — Keńes / Jergilikli — orayı Bandar Seri Begawan qalasındaǵı Keńes / Jergilikli. Huqıqıy tiykar: 1959 Konstituciya (toqtatılǵan (1962)).",
+      "elections_conducted": "Majlis Mesyuarat Negara (Legislative Council) (Unicameral, Consultative (Appointed Council)) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq N/A jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "1959 Konstituciya (toqtatılǵan (1962)) · Bandar Seri Begawan",
+      "dispute_adjudication": "Saylaw talasları Bruney sudlarında qaraladı.",
+      "chamber_sub": "Keńes / Jergilikli",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Tiykarǵı huqıqıy hújjet",
+          "detail": "1959 Konstituciya (toqtatılǵan (1962))"
+        },
+        {
+          "year": "2023",
+          "title": "Ótkeriletuǵın saylawlar",
+          "detail": "2023-01-20"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2023-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "Keńes / Jergilikli",
+          "body": "Milliy nızamǵa muwapıq N/A jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Basshılıq hám tayınlaw",
+          "title": "1959 Konstituciya (toqtatılǵan (1962))",
+          "body": "Bandar Seri Begawan"
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Unicameral",
+          "body": "4 Districts (Daerah)"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "Bruney — Keńes / Jergilikli",
+          "body": "Bandar Seri Begawan (2023-05-01)"
+        }
+      ]
+    },
+    "BT": {
+      "name": "Butan",
+      "capital": "Thimphu",
+      "emb_name": "Butan — Ǵárezsiz komissiya",
+      "emb_native": "རྒྱལ་ཡོངས་འོས་བསྡུའི་ལྷན་ཚོགས།",
+      "chamber_name": "Tshogdu (National Assembly)",
+      "legal_citation": "Konstituciya (Patshalıq Butan), Statya 24",
+      "legal_summary": "Butan — Ǵárezsiz komissiya — orayı Thimphu qalasındaǵı Ǵárezsiz komissiya. Huqıqıy tiykar: Konstituciya (Patshalıq Butan), Statya 24.",
+      "elections_conducted": "Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP)) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "Konstituciya (Patshalıq Butan), Statya 24 · Thimphu",
+      "dispute_adjudication": "Saylaw talasları Butan sudlarında qaraladı.",
+      "chamber_sub": "47 · South Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Konstituciyalıq tiykar",
+          "detail": "Butan — Ǵárezsiz komissiya (Thimphu)"
+        },
+        {
+          "year": "Charter",
+          "title": "Tiykarǵı huqıqıy hújjet",
+          "detail": "Konstituciya (Patshalıq Butan), Statya 24"
+        },
+        {
+          "year": "2024",
+          "title": "Ótkeriletuǵın saylawlar",
+          "detail": "2024-01-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2018-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "18",
+          "body": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Ótkeriletuǵın saylawlar",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Tshogdu (National Assembly) (Bicameral, First-Past-the-Post (FPTP)) saylawların shólkemlestiredi."
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Bicameral",
+          "body": "20 Dzongkhags (Districts)"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "Butan — Ǵárezsiz komissiya",
+          "body": "Thimphu (2018-10-01)"
+        }
+      ]
+    },
+    "CN": {
+      "name": "Qıtay",
+      "capital": "Pekin",
+      "emb_name": "Qıtay — Húkimet / Ministrlik",
+      "emb_native": "全国人民代表大会常务委员会",
+      "chamber_name": "Quanguo Renmin Daibiao Dahui (National People's Congress)",
+      "legal_citation": "Konstituciya (Xalıq Respublikası Qıtay) (1982)",
+      "legal_summary": "Qıtay — Húkimet / Ministrlik — orayı Pekin qalasındaǵı Húkimet / Ministrlik. Huqıqıy tiykar: Konstituciya (Xalıq Respublikası Qıtay) (1982).",
+      "elections_conducted": "Quanguo Renmin Daibiao Dahui (National People's Congress) (Unicameral, Indirect Tiered Congress) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "Konstituciya (Xalıq Respublikası Qıtay) (1982) · Pekin",
+      "dispute_adjudication": "Saylaw talasları Qıtay sudlarında qaraladı.",
+      "chamber_sub": "2,977 · East Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · Konstituciyalıq tiykar",
+          "detail": "Qıtay — Húkimet / Ministrlik (Pekin)"
+        },
+        {
+          "year": "Charter",
+          "title": "Tiykarǵı huqıqıy hújjet",
+          "detail": "Konstituciya (Xalıq Respublikası Qıtay) (1982)"
+        },
+        {
+          "year": "2023",
+          "title": "Ótkeriletuǵın saylawlar",
+          "detail": "2023-03-05"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "18",
+          "body": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Ótkeriletuǵın saylawlar",
+          "title": "Indirect Tiered Congress",
+          "body": "Quanguo Renmin Daibiao Dahui (National People's Congress) (Unicameral, Indirect Tiered Congress) saylawların shólkemlestiredi."
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Unicameral",
+          "body": "34 (23 Provinces, 5 Autonomous Regions, 4 Municipalities & 2 SARs)"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "Qıtay — Húkimet / Ministrlik",
+          "body": "Pekin (2020-01-01)"
+        }
+      ]
+    },
+    "CY": {
+      "name": "Kipr",
+      "capital": "Arqa Nikosiya",
+      "emb_name": "Kipr — Húkimet / Ministrlik",
+      "emb_native": "Κεντρική Υπηρεσία Εκλογών",
+      "chamber_name": "Vouli Antiprosopon (House of Representatives)",
+      "legal_citation": "Konstituciya (Respublika Kipr) (1960), Statya 62",
+      "legal_summary": "Kipr — Húkimet / Ministrlik — orayı Arqa Nikosiya qalasındaǵı Húkimet / Ministrlik. Huqıqıy tiykar: Konstituciya (Respublika Kipr) (1960), Statya 62.",
+      "elections_conducted": "Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "Konstituciya (Respublika Kipr) (1960), Statya 62 · Arqa Nikosiya",
+      "dispute_adjudication": "Saylaw talasları Kipr sudlarında qaraladı.",
+      "chamber_sub": "56 · West Asia",
+      "timeline": [
+        {
+          "year": "1960",
+          "title": "01 · Konstituciyalıq tiykar",
+          "detail": "Kipr — Húkimet / Ministrlik (Arqa Nikosiya)"
+        },
+        {
+          "year": "Charter",
+          "title": "Tiykarǵı huqıqıy hújjet",
+          "detail": "Konstituciya (Respublika Kipr) (1960), Statya 62"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2021-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "18",
+          "body": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Ótkeriletuǵın saylawlar",
+          "title": "List Proportional Representation",
+          "body": "Vouli Antiprosopon (House of Representatives) (Unicameral, List Proportional Representation) saylawların shólkemlestiredi."
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "Kipr — Húkimet / Ministrlik",
+          "body": "Arqa Nikosiya (2021-06-01)"
+        }
+      ]
+    },
+    "GE": {
+      "name": "Gruziya",
+      "capital": "Tbilisi",
+      "emb_name": "Gruziya — Ǵárezsiz komissiya",
+      "emb_native": "საქართველოს ცენტრალური საარჩევნო კომისია",
+      "chamber_name": "Sakartvelos Parlamenti (Parliament)",
+      "legal_citation": "Konstituciya (Gruziya)",
+      "legal_summary": "Gruziya — Ǵárezsiz komissiya — orayı Tbilisi qalasındaǵı Ǵárezsiz komissiya. Huqıqıy tiykar: Konstituciya (Gruziya).",
+      "elections_conducted": "Sakartvelos Parlamenti (Parliament) (Unicameral, List Proportional Representation) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "Konstituciya (Gruziya) · Tbilisi",
+      "dispute_adjudication": "Saylaw talasları Gruziya sudlarında qaraladı.",
+      "chamber_sub": "150 · West Asia",
+      "timeline": [
+        {
+          "year": "1990",
+          "title": "01 · Konstituciyalıq tiykar",
+          "detail": "Gruziya — Ǵárezsiz komissiya (Tbilisi)"
+        },
+        {
+          "year": "Charter",
+          "title": "Tiykarǵı huqıqıy hújjet",
+          "detail": "Konstituciya (Gruziya)"
+        },
+        {
+          "year": "2024",
+          "title": "Ótkeriletuǵın saylawlar",
+          "detail": "2024-10-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "18",
+          "body": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Ótkeriletuǵın saylawlar",
+          "title": "List Proportional Representation",
+          "body": "Sakartvelos Parlamenti (Parliament) (Unicameral, List Proportional Representation) saylawların shólkemlestiredi."
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Unicameral",
+          "body": "12 (9 Regions, 2 Autonomous Republics & Tbilisi Capital)"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "Gruziya — Ǵárezsiz komissiya",
+          "body": "Tbilisi (2005-01-01)"
+        }
+      ]
+    },
+    "ID": {
+      "name": "Indoneziya",
+      "capital": "Jakarta",
+      "emb_name": "Indoneziya — Ǵárezsiz komissiya",
+      "emb_native": "Komisi Pemilihan Umum Republik Indonesia",
+      "chamber_name": "Dewan Perwakilan Rakyat (House of Representatives)",
+      "legal_citation": "1945 Konstituciya (Statya 22E)",
+      "legal_summary": "Indoneziya — Ǵárezsiz komissiya — orayı Jakarta qalasındaǵı Ǵárezsiz komissiya. Huqıqıy tiykar: 1945 Konstituciya (Statya 22E).",
+      "elections_conducted": "Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq 17 jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "1945 Konstituciya (Statya 22E) · Jakarta",
+      "dispute_adjudication": "Saylaw talasları Indoneziya sudlarında qaraladı.",
+      "chamber_sub": "580 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · Konstituciyalıq tiykar",
+          "detail": "Indoneziya — Ǵárezsiz komissiya (Jakarta)"
+        },
+        {
+          "year": "Charter",
+          "title": "Tiykarǵı huqıqıy hújjet",
+          "detail": "1945 Konstituciya (Statya 22E)"
+        },
+        {
+          "year": "2024",
+          "title": "Ótkeriletuǵın saylawlar",
+          "detail": "2024-02-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "17",
+          "body": "Milliy nızamǵa muwapıq 17 jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Ótkeriletuǵın saylawlar",
+          "title": "List Proportional Representation",
+          "body": "Dewan Perwakilan Rakyat (House of Representatives) (Unicameral, List Proportional Representation) saylawların shólkemlestiredi."
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Unicameral",
+          "body": "38 Provinces (including Special Regions)"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "Indoneziya — Ǵárezsiz komissiya",
+          "body": "Jakarta (2024-02-01)"
+        }
+      ]
+    },
+    "IL": {
+      "name": "İzrail",
+      "capital": "Al-Qudıs",
+      "emb_name": "İzrail — Aralas qadaǵalaw",
+      "emb_native": "ועדת הבחירות המרכזית",
+      "chamber_name": "Knesset (Parliament)",
+      "legal_citation": "Tiykarǵı nızam: Knesset (1958)",
+      "legal_summary": "İzrail — Aralas qadaǵalaw — orayı Al-Qudıs qalasındaǵı Aralas qadaǵalaw. Huqıqıy tiykar: Tiykarǵı nızam: Knesset (1958).",
+      "elections_conducted": "Knesset (Parliament) (Unicameral, List Proportional Representation) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "Tiykarǵı nızam: Knesset (1958) · Al-Qudıs",
+      "dispute_adjudication": "Saylaw talasları İzrail sudlarında qaraladı.",
+      "chamber_sub": "120 · West Asia",
+      "timeline": [
+        {
+          "year": "1949",
+          "title": "01 · Konstituciyalıq tiykar",
+          "detail": "İzrail — Aralas qadaǵalaw (Al-Qudıs)"
+        },
+        {
+          "year": "Charter",
+          "title": "Tiykarǵı huqıqıy hújjet",
+          "detail": "Tiykarǵı nızam: Knesset (1958)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "18",
+          "body": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Ótkeriletuǵın saylawlar",
+          "title": "List Proportional Representation",
+          "body": "Knesset (Parliament) (Unicameral, List Proportional Representation) saylawların shólkemlestiredi."
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Unicameral",
+          "body": "6 Districts"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "İzrail — Aralas qadaǵalaw",
+          "body": "Al-Qudıs (2005-01-01)"
+        }
+      ]
+    },
+    "IN": {
+      "name": "Hindistan",
+      "capital": "Nyu dehli",
+      "emb_name": "Hindistan — Ǵárezsiz komissiya",
+      "emb_native": "भारत निर्वाचन आयोग",
+      "chamber_name": "Lok Sabha (House of the People)",
+      "legal_citation": "Konstituciya (Hindistan), Statya 324",
+      "legal_summary": "Hindistan — Ǵárezsiz komissiya — orayı Nyu dehli qalasındaǵı Ǵárezsiz komissiya. Huqıqıy tiykar: Konstituciya (Hindistan), Statya 324.",
+      "elections_conducted": "Lok Sabha (House of the People) (Bicameral, First-Past-the-Post (FPTP)) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "Konstituciya (Hindistan), Statya 324 · Nyu dehli",
+      "dispute_adjudication": "Saylaw talasları Hindistan sudlarında qaraladı.",
+      "chamber_sub": "543 · South Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · Konstituciyalıq tiykar",
+          "detail": "Konstituciya (Hindistan), Statya 324 · 1950"
+        },
+        {
+          "year": "1951",
+          "title": "Tiykarǵı huqıqıy hújjet",
+          "detail": "Hindistan — Ǵárezsiz komissiya · 1951"
+        },
+        {
+          "year": "2013",
+          "title": "EVM + VVPAT",
+          "detail": "EVM + VVPAT · 2013"
+        },
+        {
+          "year": "2023",
+          "title": "Basshılıq hám tayınlaw",
+          "detail": "Hindistan — Ǵárezsiz komissiya · 2023"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "18",
+          "body": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Ótkeriletuǵın saylawlar",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Lok Sabha (House of the People) (Bicameral, First-Past-the-Post (FPTP)) saylawların shólkemlestiredi."
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Bicameral",
+          "body": "36 (28 States & 8 Union Territories)"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "Hindistan — Ǵárezsiz komissiya",
+          "body": "Nyu dehli (2022-08-01)"
+        }
+      ]
+    },
+    "IQ": {
+      "name": "İrak",
+      "capital": "Bag'dad",
+      "emb_name": "İrak — Ǵárezsiz komissiya",
+      "emb_native": "المفوضية العليا المستقلة للانتخابات",
+      "chamber_name": "Council of Representatives of Iraq",
+      "legal_citation": "2005 Konstituciya (İrak), Statya 102",
+      "legal_summary": "İrak — Ǵárezsiz komissiya — orayı Bag'dad qalasındaǵı Ǵárezsiz komissiya. Huqıqıy tiykar: 2005 Konstituciya (İrak), Statya 102.",
+      "elections_conducted": "Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "2005 Konstituciya (İrak), Statya 102 · Bag'dad",
+      "dispute_adjudication": "Saylaw talasları İrak sudlarında qaraladı.",
+      "chamber_sub": "329 · West Asia",
+      "timeline": [
+        {
+          "year": "2004",
+          "title": "01 · Konstituciyalıq tiykar",
+          "detail": "İrak — Ǵárezsiz komissiya (Bag'dad)"
+        },
+        {
+          "year": "Charter",
+          "title": "Tiykarǵı huqıqıy hújjet",
+          "detail": "2005 Konstituciya (İrak), Statya 102"
+        },
+        {
+          "year": "2025",
+          "title": "Ótkeriletuǵın saylawlar",
+          "detail": "2025-11-11"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2022-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "18",
+          "body": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Ótkeriletuǵın saylawlar",
+          "title": "Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)",
+          "body": "Council of Representatives of Iraq (Unicameral, Governorate-Level Proportional Representation (Modified Sainte-Laguë 1.7)) saylawların shólkemlestiredi."
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Unicameral",
+          "body": "19 Governorates (including 4 in Kurdistan Region)"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "İrak — Ǵárezsiz komissiya",
+          "body": "Bag'dad (2022-01-01)"
+        }
+      ]
+    },
+    "IR": {
+      "name": "İran",
+      "capital": "Tehran",
+      "emb_name": "İran — Aralas qadaǵalaw",
+      "emb_native": "شورای نگهبان و ستاد انتخابات کشور",
+      "chamber_name": "Majles Shoraye Eslami (Islamic Parliament of Iran)",
+      "legal_citation": "Konstituciya (Islam Respublikası İran), Statya 99",
+      "legal_summary": "İran — Aralas qadaǵalaw — orayı Tehran qalasındaǵı Aralas qadaǵalaw. Huqıqıy tiykar: Konstituciya (Islam Respublikası İran), Statya 99.",
+      "elections_conducted": "Majles Shoraye Eslami (Islamic Parliament of Iran) (Unicameral, Two-Round Majority) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "Konstituciya (Islam Respublikası İran), Statya 99 · Tehran",
+      "dispute_adjudication": "Saylaw talasları İran sudlarında qaraladı.",
+      "chamber_sub": "290 · South Asia",
+      "timeline": [
+        {
+          "year": "1979",
+          "title": "01 · Konstituciyalıq tiykar",
+          "detail": "İran — Aralas qadaǵalaw (Tehran)"
+        },
+        {
+          "year": "Charter",
+          "title": "Tiykarǵı huqıqıy hújjet",
+          "detail": "Konstituciya (Islam Respublikası İran), Statya 99"
+        },
+        {
+          "year": "2024",
+          "title": "Ótkeriletuǵın saylawlar",
+          "detail": "2024-05-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2022-05-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "18",
+          "body": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Ótkeriletuǵın saylawlar",
+          "title": "Two-Round Majority",
+          "body": "Majles Shoraye Eslami (Islamic Parliament of Iran) (Unicameral, Two-Round Majority) saylawların shólkemlestiredi."
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Unicameral",
+          "body": "31 Provinces"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "İran — Aralas qadaǵalaw",
+          "body": "Tehran (2022-05-01)"
+        }
+      ]
+    },
+    "JO": {
+      "name": "Iordaniya",
+      "capital": "Amman",
+      "emb_name": "Iordaniya — Ǵárezsiz komissiya",
+      "emb_native": "الهيئة المستقلة للانتخاب",
+      "chamber_name": "Majlis Al-Nuwaab (House of Representatives)",
+      "legal_citation": "Konstituciya (Iordaniya) (2011 Ózgerisler), Statya 67",
+      "legal_summary": "Iordaniya — Ǵárezsiz komissiya — orayı Amman qalasındaǵı Ǵárezsiz komissiya. Huqıqıy tiykar: Konstituciya (Iordaniya) (2011 Ózgerisler), Statya 67.",
+      "elections_conducted": "Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "Konstituciya (Iordaniya) (2011 Ózgerisler), Statya 67 · Amman",
+      "dispute_adjudication": "Saylaw talasları Iordaniya sudlarında qaraladı.",
+      "chamber_sub": "138 · West Asia",
+      "timeline": [
+        {
+          "year": "2012",
+          "title": "01 · Konstituciyalıq tiykar",
+          "detail": "Iordaniya — Ǵárezsiz komissiya (Amman)"
+        },
+        {
+          "year": "Charter",
+          "title": "Tiykarǵı huqıqıy hújjet",
+          "detail": "Konstituciya (Iordaniya) (2011 Ózgerisler), Statya 67"
+        },
+        {
+          "year": "2024",
+          "title": "Ótkeriletuǵın saylawlar",
+          "detail": "2024-09-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2024-10-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "18",
+          "body": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Ótkeriletuǵın saylawlar",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Majlis Al-Nuwaab (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) saylawların shólkemlestiredi."
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Bicameral",
+          "body": "12 Governorates"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "Iordaniya — Ǵárezsiz komissiya",
+          "body": "Amman (2024-10-01)"
+        }
+      ]
+    },
+    "JP": {
+      "name": "Yaponiya",
+      "capital": "Tokiyo",
+      "emb_name": "Yaponiya — Húkimet / Ministrlik",
+      "emb_native": "中央選挙管理会",
+      "chamber_name": "Shugiin (House of Representatives)",
+      "legal_citation": "Konstituciya (Yaponiya) (1947), Statyalar 43–47",
+      "legal_summary": "Yaponiya — Húkimet / Ministrlik — orayı Tokiyo qalasındaǵı Húkimet / Ministrlik. Huqıqıy tiykar: Konstituciya (Yaponiya) (1947), Statyalar 43–47.",
+      "elections_conducted": "Shugiin (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "Konstituciya (Yaponiya) (1947), Statyalar 43–47 · Tokiyo",
+      "dispute_adjudication": "Saylaw talasları Yaponiya sudlarında qaraladı.",
+      "chamber_sub": "465 · East Asia",
+      "timeline": [
+        {
+          "year": "1952",
+          "title": "01 · Konstituciyalıq tiykar",
+          "detail": "Yaponiya — Húkimet / Ministrlik (Tokiyo)"
+        },
+        {
+          "year": "Charter",
+          "title": "Tiykarǵı huqıqıy hújjet",
+          "detail": "Konstituciya (Yaponiya) (1947), Statyalar 43–47"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2022-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "18",
+          "body": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Ótkeriletuǵın saylawlar",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Shugiin (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) saylawların shólkemlestiredi."
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Bicameral",
+          "body": "47 Prefectures"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "Yaponiya — Húkimet / Ministrlik",
+          "body": "Tokiyo (2022-07-01)"
+        }
+      ]
+    },
+    "KG": {
+      "name": "Qırǵızstan",
+      "capital": "Bishkek",
+      "emb_name": "Qırǵızstan — Ǵárezsiz komissiya",
+      "emb_native": "Кыргыз Республикасынын Борбордук шайлоо комиссиясы",
+      "chamber_name": "Jogorku Kenesh (Supreme Council)",
+      "legal_citation": "Konstituciya (Qırǵızstan) (2021), Statyalar 2 & 107",
+      "legal_summary": "Qırǵızstan — Ǵárezsiz komissiya — orayı Bishkek qalasındaǵı Ǵárezsiz komissiya. Huqıqıy tiykar: Konstituciya (Qırǵızstan) (2021), Statyalar 2 & 107.",
+      "elections_conducted": "Jogorku Kenesh (Supreme Council) (Unicameral, Single Non-Transferable Vote (SNTV)) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "Konstituciya (Qırǵızstan) (2021), Statyalar 2 & 107 · Bishkek",
+      "dispute_adjudication": "Saylaw talasları Qırǵızstan sudlarında qaraladı.",
+      "chamber_sub": "90 · Central Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · Konstituciyalıq tiykar",
+          "detail": "Qırǵızstan — Ǵárezsiz komissiya (Bishkek)"
+        },
+        {
+          "year": "Charter",
+          "title": "Tiykarǵı huqıqıy hújjet",
+          "detail": "Konstituciya (Qırǵızstan) (2021), Statyalar 2 & 107"
+        },
+        {
+          "year": "2025",
+          "title": "Ótkeriletuǵın saylawlar",
+          "detail": "2025-11-30"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2021-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "18",
+          "body": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Ótkeriletuǵın saylawlar",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Jogorku Kenesh (Supreme Council) (Unicameral, Single Non-Transferable Vote (SNTV)) saylawların shólkemlestiredi."
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Unicameral",
+          "body": "9 (7 Regions & 2 Cities: Bishkek, Osh)"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "Qırǵızstan — Ǵárezsiz komissiya",
+          "body": "Bishkek (2021-11-01)"
+        }
+      ]
+    },
+    "KH": {
+      "name": "Kambodja",
+      "capital": "Pnompen",
+      "emb_name": "Kambodja — Ǵárezsiz komissiya",
+      "emb_native": "គណៈកម្មាធិការជាតិរៀបចំការបោះឆ្នោត",
+      "chamber_name": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly)",
+      "legal_citation": "Konstituciya (Kambodja) (Statya 150 Jańa)",
+      "legal_summary": "Kambodja — Ǵárezsiz komissiya — orayı Pnompen qalasındaǵı Ǵárezsiz komissiya. Huqıqıy tiykar: Konstituciya (Kambodja) (Statya 150 Jańa).",
+      "elections_conducted": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "Konstituciya (Kambodja) (Statya 150 Jańa) · Pnompen",
+      "dispute_adjudication": "Saylaw talasları Kambodja sudlarında qaraladı.",
+      "chamber_sub": "125 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1997",
+          "title": "01 · Konstituciyalıq tiykar",
+          "detail": "Kambodja — Ǵárezsiz komissiya (Pnompen)"
+        },
+        {
+          "year": "Charter",
+          "title": "Tiykarǵı huqıqıy hújjet",
+          "detail": "Konstituciya (Kambodja) (Statya 150 Jańa)"
+        },
+        {
+          "year": "2023",
+          "title": "Ótkeriletuǵın saylawlar",
+          "detail": "2023-07-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2019-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "18",
+          "body": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Ótkeriletuǵın saylawlar",
+          "title": "List Proportional Representation",
+          "body": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly) (Bicameral, List Proportional Representation) saylawların shólkemlestiredi."
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Bicameral",
+          "body": "25 (24 Provinces & Phnom Penh Municipality)"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "Kambodja — Ǵárezsiz komissiya",
+          "body": "Pnompen (2019-12-01)"
+        }
+      ]
+    },
+    "KP": {
+      "name": "Arqa Koreya",
+      "capital": "Pxenyan",
+      "emb_name": "Arqa Koreya — Húkimet / Ministrlik",
+      "emb_native": "조선민주주의인민공화국 중앙선거지도위원회",
+      "chamber_name": "Choe Go In Min Hoe Ui (Supreme People's Assembly)",
+      "legal_citation": "Socialistlik konstituciya (Arqa Koreya)",
+      "legal_summary": "Arqa Koreya — Húkimet / Ministrlik — orayı Pxenyan qalasındaǵı Húkimet / Ministrlik. Huqıqıy tiykar: Socialistlik konstituciya (Arqa Koreya).",
+      "elections_conducted": "Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided)) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq 17 jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "Socialistlik konstituciya (Arqa Koreya) · Pxenyan",
+      "dispute_adjudication": "Saylaw talasları Arqa Koreya sudlarında qaraladı.",
+      "chamber_sub": "687 · East Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Tiykarǵı huqıqıy hújjet",
+          "detail": "Socialistlik konstituciya (Arqa Koreya)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "17",
+          "body": "Milliy nızamǵa muwapıq 17 jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Ótkeriletuǵın saylawlar",
+          "title": "Single-Candidate Constituency (State-Guided)",
+          "body": "Choe Go In Min Hoe Ui (Supreme People's Assembly) (Unicameral, Single-Candidate Constituency (State-Guided)) saylawların shólkemlestiredi."
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Unicameral",
+          "body": "9 Provinces & 4 Special Cities"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "Arqa Koreya — Húkimet / Ministrlik",
+          "body": "Pxenyan (2005-01-01)"
+        }
+      ]
+    },
+    "KR": {
+      "name": "Qubla Koreya",
+      "capital": "Seul",
+      "emb_name": "Qubla Koreya — Ǵárezsiz komissiya",
+      "emb_native": "중앙선거관리위원회",
+      "chamber_name": "Kuk Hoe (National Assembly)",
+      "legal_citation": "Konstituciya Respublika Korea, Statyalar 114–116",
+      "legal_summary": "Qubla Koreya — Ǵárezsiz komissiya — orayı Seul qalasındaǵı Ǵárezsiz komissiya. Huqıqıy tiykar: Konstituciya Respublika Korea, Statyalar 114–116.",
+      "elections_conducted": "Kuk Hoe (National Assembly) (Unicameral, Semi-Mixed-Member Proportional) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "Konstituciya Respublika Korea, Statyalar 114–116 · Seul",
+      "dispute_adjudication": "Saylaw talasları Qubla Koreya sudlarında qaraladı.",
+      "chamber_sub": "300 · East Asia",
+      "timeline": [
+        {
+          "year": "1963",
+          "title": "01 · Konstituciyalıq tiykar",
+          "detail": "Qubla Koreya — Ǵárezsiz komissiya (Seul)"
+        },
+        {
+          "year": "Charter",
+          "title": "Tiykarǵı huqıqıy hújjet",
+          "detail": "Konstituciya Respublika Korea, Statyalar 114–116"
+        },
+        {
+          "year": "2024",
+          "title": "Ótkeriletuǵın saylawlar",
+          "detail": "2024-04-10"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "18",
+          "body": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Ótkeriletuǵın saylawlar",
+          "title": "Semi-Mixed-Member Proportional",
+          "body": "Kuk Hoe (National Assembly) (Unicameral, Semi-Mixed-Member Proportional) saylawların shólkemlestiredi."
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Unicameral",
+          "body": "17 (9 Provinces, 6 Metropolitan Cities, 1 Special City & 1 Self-Governing City)"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "Qubla Koreya — Ǵárezsiz komissiya",
+          "body": "Seul (2005-01-01)"
+        }
+      ]
+    },
+    "KW": {
+      "name": "Kuveyt",
+      "capital": "Al-Quwayt",
+      "emb_name": "Kuveyt — Húkimet / Ministrlik",
+      "emb_native": "إدارة شؤون الانتخابات",
+      "chamber_name": "Majles Al-Ommah (National Assembly)",
+      "legal_citation": "1962 Konstituciya (Kuveyt) (toqtatılǵan (2024))",
+      "legal_summary": "Kuveyt — Húkimet / Ministrlik — orayı Al-Quwayt qalasındaǵı Húkimet / Ministrlik. Huqıqıy tiykar: 1962 Konstituciya (Kuveyt) (toqtatılǵan (2024)).",
+      "elections_conducted": "Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV)) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq 21 jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "1962 Konstituciya (Kuveyt) (toqtatılǵan (2024)) · Al-Quwayt",
+      "dispute_adjudication": "Saylaw talasları Kuveyt sudlarında qaraladı.",
+      "chamber_sub": "65 · West Asia",
+      "timeline": [
+        {
+          "year": "1962",
+          "title": "01 · Konstituciyalıq tiykar",
+          "detail": "Kuveyt — Húkimet / Ministrlik (Al-Quwayt)"
+        },
+        {
+          "year": "Charter",
+          "title": "Tiykarǵı huqıqıy hújjet",
+          "detail": "1962 Konstituciya (Kuveyt) (toqtatılǵan (2024))"
+        },
+        {
+          "year": "2024",
+          "title": "Ótkeriletuǵın saylawlar",
+          "detail": "2024-04-04"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2024-02-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "21",
+          "body": "Milliy nızamǵa muwapıq 21 jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Ótkeriletuǵın saylawlar",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Majles Al-Ommah (National Assembly) (Unicameral, Single Non-Transferable Vote (SNTV)) saylawların shólkemlestiredi."
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Unicameral",
+          "body": "6 Governorates"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "Kuveyt — Húkimet / Ministrlik",
+          "body": "Al-Quwayt (2024-02-01)"
+        }
+      ]
+    },
+    "KZ": {
+      "name": "Qazaqstan",
+      "capital": "Astana",
+      "emb_name": "Qazaqstan — Ǵárezsiz komissiya",
+      "emb_native": "Қазақстан Республикасы Орталық сайлау комиссиясы",
+      "chamber_name": "Kurultai",
+      "legal_citation": "2026 jańalanǵan Konstituciya (Qazaqstan)",
+      "legal_summary": "Qazaqstan — Ǵárezsiz komissiya — orayı Astana qalasındaǵı Ǵárezsiz komissiya. Huqıqıy tiykar: 2026 jańalanǵan Konstituciya (Qazaqstan).",
+      "elections_conducted": "Kurultai (Unicameral, List Proportional Representation) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "2026 jańalanǵan Konstituciya (Qazaqstan) · Astana",
+      "dispute_adjudication": "Saylaw talasları Qazaqstan sudlarında qaraladı.",
+      "chamber_sub": "145 · Central Asia",
+      "timeline": [
+        {
+          "year": "1993",
+          "title": "Ótkeriletuǵın saylawlar",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "1995",
+          "title": "01 · Konstituciyalıq tiykar",
+          "detail": "Qazaqstan — Ǵárezsiz komissiya (Astana)"
+        },
+        {
+          "year": "2023",
+          "title": "Ótkeriletuǵın saylawlar",
+          "detail": "2026-08-23"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2026-07-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "18",
+          "body": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Ótkeriletuǵın saylawlar",
+          "title": "List Proportional Representation",
+          "body": "Kurultai (Unicameral, List Proportional Representation) saylawların shólkemlestiredi."
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Unicameral",
+          "body": "20 (17 Regions & 3 Cities: Astana, Almaty, Shymkent)"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "Qazaqstan — Ǵárezsiz komissiya",
+          "body": "Astana (2026-07-01)"
+        }
+      ]
+    },
+    "LA": {
+      "name": "Laos",
+      "capital": "Ventyan",
+      "emb_name": "Laos — Húkimet / Ministrlik",
+      "emb_native": "ຄະນະກຳມະການເລືອກຕັ້ງລະດັບຊາດ",
+      "chamber_name": "Sapha Heng Xat (National Assembly)",
+      "legal_citation": "Konstituciya (Laos)",
+      "legal_summary": "Laos — Húkimet / Ministrlik — orayı Ventyan qalasındaǵı Húkimet / Ministrlik. Huqıqıy tiykar: Konstituciya (Laos).",
+      "elections_conducted": "Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "Konstituciya (Laos) · Ventyan",
+      "dispute_adjudication": "Saylaw talasları Laos sudlarında qaraladı.",
+      "chamber_sub": "175 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "Charter",
+          "title": "Tiykarǵı huqıqıy hújjet",
+          "detail": "Konstituciya (Laos)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2026-02-22)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "18",
+          "body": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Ótkeriletuǵın saylawlar",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Sapha Heng Xat (National Assembly) (Unicameral, First-Past-the-Post (FPTP)) saylawların shólkemlestiredi."
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Unicameral",
+          "body": "18 (17 Provinces & Vientiane Prefecture)"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "Laos — Húkimet / Ministrlik",
+          "body": "Ventyan (2026-02-22)"
+        }
+      ]
+    },
+    "LB": {
+      "name": "Livan",
+      "capital": "Beyrut",
+      "emb_name": "Livan — Aralas qadaǵalaw",
+      "emb_native": "هيئة الإشراف على الانتخابات",
+      "chamber_name": "Majlis Al-Nuwwab (National Assembly)",
+      "legal_citation": "Konstituciya (Livan)",
+      "legal_summary": "Livan — Aralas qadaǵalaw — orayı Beyrut qalasındaǵı Aralas qadaǵalaw. Huqıqıy tiykar: Konstituciya (Livan).",
+      "elections_conducted": "Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq 21 jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "Konstituciya (Livan) · Beyrut",
+      "dispute_adjudication": "Saylaw talasları Livan sudlarında qaraladı.",
+      "chamber_sub": "128 · West Asia",
+      "timeline": [
+        {
+          "year": "2017",
+          "title": "01 · Konstituciyalıq tiykar",
+          "detail": "Livan — Aralas qadaǵalaw (Beyrut)"
+        },
+        {
+          "year": "Charter",
+          "title": "Tiykarǵı huqıqıy hújjet",
+          "detail": "Konstituciya (Livan)"
+        },
+        {
+          "year": "2022",
+          "title": "Ótkeriletuǵın saylawlar",
+          "detail": "2022-05-15"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2020-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "21",
+          "body": "Milliy nızamǵa muwapıq 21 jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Ótkeriletuǵın saylawlar",
+          "title": "List Proportional Representation",
+          "body": "Majlis Al-Nuwwab (National Assembly) (Unicameral, List Proportional Representation) saylawların shólkemlestiredi."
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Unicameral",
+          "body": "9 Governorates"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "Livan — Aralas qadaǵalaw",
+          "body": "Beyrut (2020-01-01)"
+        }
+      ]
+    },
+    "LK": {
+      "name": "Shri-Lanka",
+      "capital": "Sri Jayawardenepura Kotte",
+      "emb_name": "Shri-Lanka — Ǵárezsiz komissiya",
+      "emb_native": "මැතිවරණ කොමිෂන් සභාව",
+      "chamber_name": "Parliament",
+      "legal_citation": "Konstituciya (Shri-Lanka), Bap XIV A (19th & 21st Ózgerisler)",
+      "legal_summary": "Shri-Lanka — Ǵárezsiz komissiya — orayı Sri Jayawardenepura Kotte qalasındaǵı Ǵárezsiz komissiya. Huqıqıy tiykar: Konstituciya (Shri-Lanka), Bap XIV A (19th & 21st Ózgerisler).",
+      "elections_conducted": "Parliament (Unicameral, List Proportional Representation) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "Konstituciya (Shri-Lanka), Bap XIV A (19th & 21st Ózgerisler) · Sri Jayawardenepura Kotte",
+      "dispute_adjudication": "Saylaw talasları Shri-Lanka sudlarında qaraladı.",
+      "chamber_sub": "225 · South Asia",
+      "timeline": [
+        {
+          "year": "2015",
+          "title": "01 · Konstituciyalıq tiykar",
+          "detail": "Shri-Lanka — Ǵárezsiz komissiya (Sri Jayawardenepura Kotte)"
+        },
+        {
+          "year": "Charter",
+          "title": "Tiykarǵı huqıqıy hújjet",
+          "detail": "Konstituciya (Shri-Lanka), Bap XIV A (19th & 21st Ózgerisler)"
+        },
+        {
+          "year": "2024",
+          "title": "Ótkeriletuǵın saylawlar",
+          "detail": "2024-11-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "18",
+          "body": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Ótkeriletuǵın saylawlar",
+          "title": "List Proportional Representation",
+          "body": "Parliament (Unicameral, List Proportional Representation) saylawların shólkemlestiredi."
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Unicameral",
+          "body": "9 Provinces (25 Districts)"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "Shri-Lanka — Ǵárezsiz komissiya",
+          "body": "Sri Jayawardenepura Kotte (2005-01-01)"
+        }
+      ]
+    },
+    "MM": {
+      "name": "Myanma (Birma)",
+      "capital": "Neypido",
+      "emb_name": "Myanma (Birma) — Húkimet / Ministrlik",
+      "emb_native": "ပြည်ထောင်စု ရွေးကောက်ပွဲ ကော်မရှင်",
+      "chamber_name": "Pyithu Hluttaw (House of Representatives)",
+      "legal_citation": "2008 Konstituciya (Statyalar 398–403)",
+      "legal_summary": "Myanma (Birma) — Húkimet / Ministrlik — orayı Neypido qalasındaǵı Húkimet / Ministrlik. Huqıqıy tiykar: 2008 Konstituciya (Statyalar 398–403).",
+      "elections_conducted": "Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "2008 Konstituciya (Statyalar 398–403) · Neypido",
+      "dispute_adjudication": "Saylaw talasları Myanma (Birma) sudlarında qaraladı.",
+      "chamber_sub": "440 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2010",
+          "title": "01 · Konstituciyalıq tiykar",
+          "detail": "Myanma (Birma) — Húkimet / Ministrlik (Neypido)"
+        },
+        {
+          "year": "Charter",
+          "title": "Tiykarǵı huqıqıy hújjet",
+          "detail": "2008 Konstituciya (Statyalar 398–403)"
+        },
+        {
+          "year": "2020",
+          "title": "Ótkeriletuǵın saylawlar",
+          "detail": "2020-11-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2022-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "18",
+          "body": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Ótkeriletuǵın saylawlar",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Pyithu Hluttaw (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) saylawların shólkemlestiredi."
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Bicameral",
+          "body": "15 (7 Regions, 7 States & Naypyidaw Union Territory)"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "Myanma (Birma) — Húkimet / Ministrlik",
+          "body": "Neypido (2022-03-01)"
+        }
+      ]
+    },
+    "MN": {
+      "name": "Mongoliya",
+      "capital": "Ulan-bator",
+      "emb_name": "Mongoliya — Ǵárezsiz komissiya",
+      "emb_native": "Монгол Улсын Сонгуулийн Ерөнхий Хороо",
+      "chamber_name": "Ulsiin Ih Hural (State Great Hural)",
+      "legal_citation": "Konstituciya (Mongoliya) (1992)",
+      "legal_summary": "Mongoliya — Ǵárezsiz komissiya — orayı Ulan-bator qalasındaǵı Ǵárezsiz komissiya. Huqıqıy tiykar: Konstituciya (Mongoliya) (1992).",
+      "elections_conducted": "Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "Konstituciya (Mongoliya) (1992) · Ulan-bator",
+      "dispute_adjudication": "Saylaw talasları Mongoliya sudlarında qaraladı.",
+      "chamber_sub": "126 · East Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Konstituciyalıq tiykar",
+          "detail": "Mongoliya — Ǵárezsiz komissiya (Ulan-bator)"
+        },
+        {
+          "year": "Charter",
+          "title": "Tiykarǵı huqıqıy hújjet",
+          "detail": "Konstituciya (Mongoliya) (1992)"
+        },
+        {
+          "year": "2024",
+          "title": "Ótkeriletuǵın saylawlar",
+          "detail": "2024-06-28"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2024-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "18",
+          "body": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Ótkeriletuǵın saylawlar",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Ulsiin Ih Hural (State Great Hural) (Unicameral, Parallel / Mixed Dual-Ballot) saylawların shólkemlestiredi."
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Unicameral",
+          "body": "22 (21 Aimags & Ulaanbaatar Capital City)"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "Mongoliya — Ǵárezsiz komissiya",
+          "body": "Ulan-bator (2024-06-01)"
+        }
+      ]
+    },
+    "MV": {
+      "name": "Maldiv Atawları",
+      "capital": "Male",
+      "emb_name": "Maldiv Atawları — Ǵárezsiz komissiya",
+      "emb_native": "އިލެކްޝަންސް ކޮމިޝަން",
+      "chamber_name": "Majlis (People's Majlis)",
+      "legal_citation": "Konstituciya (Respublika Maldiv Atawları) (2008), Statyalar 167–178",
+      "legal_summary": "Maldiv Atawları — Ǵárezsiz komissiya — orayı Male qalasındaǵı Ǵárezsiz komissiya. Huqıqıy tiykar: Konstituciya (Respublika Maldiv Atawları) (2008), Statyalar 167–178.",
+      "elections_conducted": "Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "Konstituciya (Respublika Maldiv Atawları) (2008), Statyalar 167–178 · Male",
+      "dispute_adjudication": "Saylaw talasları Maldiv Atawları sudlarında qaraladı.",
+      "chamber_sub": "93 · South Asia",
+      "timeline": [
+        {
+          "year": "2008",
+          "title": "01 · Konstituciyalıq tiykar",
+          "detail": "Maldiv Atawları — Ǵárezsiz komissiya (Male)"
+        },
+        {
+          "year": "Charter",
+          "title": "Tiykarǵı huqıqıy hújjet",
+          "detail": "Konstituciya (Respublika Maldiv Atawları) (2008), Statyalar 167–178"
+        },
+        {
+          "year": "2024",
+          "title": "Ótkeriletuǵın saylawlar",
+          "detail": "2024-04-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "18",
+          "body": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Ótkeriletuǵın saylawlar",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Majlis (People's Majlis) (Unicameral, First-Past-the-Post (FPTP)) saylawların shólkemlestiredi."
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Unicameral",
+          "body": "20 Atolls & 5 Cities"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "Maldiv Atawları — Ǵárezsiz komissiya",
+          "body": "Male (2024-04-01)"
+        }
+      ]
+    },
+    "MY": {
+      "name": "Malayziya",
+      "capital": "Kuala Lumpur",
+      "emb_name": "Malayziya — Ǵárezsiz komissiya",
+      "emb_native": "Suruhanjaya Pilihan Raya Malaysia",
+      "chamber_name": "Dewan Rakyat (House of Representatives)",
+      "legal_citation": "Federallıq konstituciya (Malayziya), Statyalar 113–120",
+      "legal_summary": "Malayziya — Ǵárezsiz komissiya — orayı Kuala Lumpur qalasındaǵı Ǵárezsiz komissiya. Huqıqıy tiykar: Federallıq konstituciya (Malayziya), Statyalar 113–120.",
+      "elections_conducted": "Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "Federallıq konstituciya (Malayziya), Statyalar 113–120 · Kuala Lumpur",
+      "dispute_adjudication": "Saylaw talasları Malayziya sudlarında qaraladı.",
+      "chamber_sub": "223 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1957",
+          "title": "01 · Konstituciyalıq tiykar",
+          "detail": "Malayziya — Ǵárezsiz komissiya (Kuala Lumpur)"
+        },
+        {
+          "year": "Charter",
+          "title": "Tiykarǵı huqıqıy hújjet",
+          "detail": "Federallıq konstituciya (Malayziya), Statyalar 113–120"
+        },
+        {
+          "year": "2022",
+          "title": "Ótkeriletuǵın saylawlar",
+          "detail": "2022-11-19"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2022-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "18",
+          "body": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Ótkeriletuǵın saylawlar",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Dewan Rakyat (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) saylawların shólkemlestiredi."
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Bicameral",
+          "body": "16 (13 States & 3 Federal Territories)"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "Malayziya — Ǵárezsiz komissiya",
+          "body": "Kuala Lumpur (2022-12-01)"
+        }
+      ]
+    },
+    "NP": {
+      "name": "Nepal",
+      "capital": "Katmandu",
+      "emb_name": "Nepal — Ǵárezsiz komissiya",
+      "emb_native": "निर्वाचन आयोग, नेपाल",
+      "chamber_name": "Pratinidhi Sabha (House of Representatives)",
+      "legal_citation": "Konstituciya (Nepal) (2015), Bólim 24 (Statyalar 245–247)",
+      "legal_summary": "Nepal — Ǵárezsiz komissiya — orayı Katmandu qalasındaǵı Ǵárezsiz komissiya. Huqıqıy tiykar: Konstituciya (Nepal) (2015), Bólim 24 (Statyalar 245–247).",
+      "elections_conducted": "Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "Konstituciya (Nepal) (2015), Bólim 24 (Statyalar 245–247) · Katmandu",
+      "dispute_adjudication": "Saylaw talasları Nepal sudlarında qaraladı.",
+      "chamber_sub": "275 · South Asia",
+      "timeline": [
+        {
+          "year": "1951",
+          "title": "01 · Konstituciyalıq tiykar",
+          "detail": "Nepal — Ǵárezsiz komissiya (Katmandu)"
+        },
+        {
+          "year": "Charter",
+          "title": "Tiykarǵı huqıqıy hújjet",
+          "detail": "Konstituciya (Nepal) (2015), Bólim 24 (Statyalar 245–247)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2026-01-25)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "18",
+          "body": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Ótkeriletuǵın saylawlar",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Pratinidhi Sabha (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) saylawların shólkemlestiredi."
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Bicameral",
+          "body": "7 Provinces (77 Districts)"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "Nepal — Ǵárezsiz komissiya",
+          "body": "Katmandu (2026-01-25)"
+        }
+      ]
+    },
+    "OM": {
+      "name": "Oman",
+      "capital": "Maskat",
+      "emb_name": "Oman — Húkimet / Ministrlik",
+      "emb_native": "اللجنة الرئيسية للانتخابات",
+      "chamber_name": "Majles A'Shura (Shura Council)",
+      "legal_citation": "Tiykarǵı ustav (Mámleket) (2021 Patsha pármanı)",
+      "legal_summary": "Oman — Húkimet / Ministrlik — orayı Maskat qalasındaǵı Húkimet / Ministrlik. Huqıqıy tiykar: Tiykarǵı ustav (Mámleket) (2021 Patsha pármanı).",
+      "elections_conducted": "Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq 21 jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "Tiykarǵı ustav (Mámleket) (2021 Patsha pármanı) · Maskat",
+      "dispute_adjudication": "Saylaw talasları Oman sudlarında qaraladı.",
+      "chamber_sub": "90 · West Asia",
+      "timeline": [
+        {
+          "year": "1991",
+          "title": "01 · Konstituciyalıq tiykar",
+          "detail": "Oman — Húkimet / Ministrlik (Maskat)"
+        },
+        {
+          "year": "Charter",
+          "title": "Tiykarǵı huqıqıy hújjet",
+          "detail": "Tiykarǵı ustav (Mámleket) (2021 Patsha pármanı)"
+        },
+        {
+          "year": "2023",
+          "title": "Ótkeriletuǵın saylawlar",
+          "detail": "2023-10-29"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2023-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "21",
+          "body": "Milliy nızamǵa muwapıq 21 jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Ótkeriletuǵın saylawlar",
+          "title": "Single Non-Transferable Vote (SNTV)",
+          "body": "Majles A'Shura (Shura Council) (Bicameral, Single Non-Transferable Vote (SNTV)) saylawların shólkemlestiredi."
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Bicameral",
+          "body": "11 Governorates"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "Oman — Húkimet / Ministrlik",
+          "body": "Maskat (2023-11-01)"
+        }
+      ]
+    },
+    "PH": {
+      "name": "Filippin",
+      "capital": "Manila",
+      "emb_name": "Filippin — Ǵárezsiz komissiya",
+      "emb_native": "Komisyon sa Halalan",
+      "chamber_name": "Kapulungan Ng Mga Kinatawan (House of Representatives)",
+      "legal_citation": "1987 Konstituciya Filippin, Statya IX-C",
+      "legal_summary": "Filippin — Ǵárezsiz komissiya — orayı Manila qalasındaǵı Ǵárezsiz komissiya. Huqıqıy tiykar: 1987 Konstituciya Filippin, Statya IX-C.",
+      "elections_conducted": "Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "1987 Konstituciya Filippin, Statya IX-C · Manila",
+      "dispute_adjudication": "Saylaw talasları Filippin sudlarında qaraladı.",
+      "chamber_sub": "317 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1940",
+          "title": "01 · Konstituciyalıq tiykar",
+          "detail": "Filippin — Ǵárezsiz komissiya (Manila)"
+        },
+        {
+          "year": "Charter",
+          "title": "Tiykarǵı huqıqıy hújjet",
+          "detail": "1987 Konstituciya Filippin, Statya IX-C"
+        },
+        {
+          "year": "2025",
+          "title": "Ótkeriletuǵın saylawlar",
+          "detail": "2025-05-12"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2025-05-12)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "18",
+          "body": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Ótkeriletuǵın saylawlar",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Kapulungan Ng Mga Kinatawan (House of Representatives) (Bicameral, Parallel / Mixed Dual-Ballot) saylawların shólkemlestiredi."
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Bicameral",
+          "body": "18 Regions (82 Provinces)"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "Filippin — Ǵárezsiz komissiya",
+          "body": "Manila (2025-05-12)"
+        }
+      ]
+    },
+    "PK": {
+      "name": "Pakistan",
+      "capital": "İslamabad",
+      "emb_name": "Pakistan — Ǵárezsiz komissiya",
+      "emb_native": "الیکشن کمیشن آف پاکستان",
+      "chamber_name": "National Assembly",
+      "legal_citation": "Konstituciya (Pakistan), Bólim VIII (Statyalar 213–226)",
+      "legal_summary": "Pakistan — Ǵárezsiz komissiya — orayı İslamabad qalasındaǵı Ǵárezsiz komissiya. Huqıqıy tiykar: Konstituciya (Pakistan), Bólim VIII (Statyalar 213–226).",
+      "elections_conducted": "National Assembly (Bicameral, First-Past-the-Post (FPTP)) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "Konstituciya (Pakistan), Bólim VIII (Statyalar 213–226) · İslamabad",
+      "dispute_adjudication": "Saylaw talasları Pakistan sudlarında qaraladı.",
+      "chamber_sub": "266 · South Asia",
+      "timeline": [
+        {
+          "year": "1956",
+          "title": "01 · Konstituciyalıq tiykar",
+          "detail": "Pakistan — Ǵárezsiz komissiya (İslamabad)"
+        },
+        {
+          "year": "Charter",
+          "title": "Tiykarǵı huqıqıy hújjet",
+          "detail": "Konstituciya (Pakistan), Bólim VIII (Statyalar 213–226)"
+        },
+        {
+          "year": "2024",
+          "title": "Ótkeriletuǵın saylawlar",
+          "detail": "2024-02-08"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2024-04-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "18",
+          "body": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Ótkeriletuǵın saylawlar",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "National Assembly (Bicameral, First-Past-the-Post (FPTP)) saylawların shólkemlestiredi."
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Bicameral",
+          "body": "4 Provinces & 1 Federal Territory (ICT)"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "Pakistan — Ǵárezsiz komissiya",
+          "body": "İslamabad (2024-04-01)"
+        }
+      ]
+    },
+    "PS": {
+      "name": "Palestina",
+      "capital": "East Jerusalem",
+      "emb_name": "Palestina — Ǵárezsiz komissiya",
+      "emb_native": "لجنة الانتخابات المركزية الفلسطينية",
+      "chamber_name": "Palestina",
+      "legal_citation": "Palestina Tiykarǵı nızamı",
+      "legal_summary": "Palestina — Ǵárezsiz komissiya — orayı East Jerusalem qalasındaǵı Ǵárezsiz komissiya. Huqıqıy tiykar: Palestina Tiykarǵı nızamı.",
+      "elections_conducted": "Palestina (not_applicable, Not applicable) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq — jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "Palestina Tiykarǵı nızamı · East Jerusalem",
+      "dispute_adjudication": "Saylaw talasları Palestina sudlarında qaraladı.",
+      "chamber_sub": "0 · West Asia",
+      "timeline": [
+        {
+          "year": "2002",
+          "title": "01 · Konstituciyalıq tiykar",
+          "detail": "Palestina — Ǵárezsiz komissiya (East Jerusalem)"
+        },
+        {
+          "year": "Charter",
+          "title": "Tiykarǵı huqıqıy hújjet",
+          "detail": "Palestina Tiykarǵı nızamı"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2026-12-27)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "—",
+          "body": "Milliy nızamǵa muwapıq — jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Ótkeriletuǵın saylawlar",
+          "title": "Not applicable",
+          "body": "Palestina (not_applicable, Not applicable) saylawların shólkemlestiredi."
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "not_applicable",
+          "body": "16 Governorates (11 West Bank, 5 Gaza Strip)"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "Palestina — Ǵárezsiz komissiya",
+          "body": "East Jerusalem (2026-12-27)"
+        }
+      ]
+    },
+    "QA": {
+      "name": "Qatar",
+      "capital": "Doha",
+      "emb_name": "Qatar — Keńes / Jergilikli",
+      "emb_native": "اللجنة الإشرافية على انتخابات مجلس الشورى",
+      "chamber_name": "Majlis Al-Shura (Shura Council)",
+      "legal_citation": "Konstituciya (Qatar) (ózgerilgen · 2024 referendum)",
+      "legal_summary": "Qatar — Keńes / Jergilikli — orayı Doha qalasındaǵı Keńes / Jergilikli. Huqıqıy tiykar: Konstituciya (Qatar) (ózgerilgen · 2024 referendum).",
+      "elections_conducted": "Majlis Al-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "Konstituciya (Qatar) (ózgerilgen · 2024 referendum) · Doha",
+      "dispute_adjudication": "Saylaw talasları Qatar sudlarında qaraladı.",
+      "chamber_sub": "Keńes / Jergilikli",
+      "timeline": [
+        {
+          "year": "2021",
+          "title": "01 · Konstituciyalıq tiykar",
+          "detail": "Qatar — Keńes / Jergilikli (Doha)"
+        },
+        {
+          "year": "Charter",
+          "title": "Tiykarǵı huqıqıy hújjet",
+          "detail": "Konstituciya (Qatar) (ózgerilgen · 2024 referendum)"
+        },
+        {
+          "year": "2025",
+          "title": "Ótkeriletuǵın saylawlar",
+          "detail": "2025-10-09"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2025-11-13)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "Keńes / Jergilikli",
+          "body": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Basshılıq hám tayınlaw",
+          "title": "Konstituciya (Qatar) (ózgerilgen · 2024 referendum)",
+          "body": "Doha"
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Unicameral",
+          "body": "8 Municipalities"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "Qatar — Keńes / Jergilikli",
+          "body": "Doha (2025-11-13)"
+        }
+      ]
+    },
+    "SA": {
+      "name": "Saudiya Arabstanı",
+      "capital": "Er riyad",
+      "emb_name": "Saudiya Arabstanı — Keńes / Jergilikli",
+      "emb_native": "اللجنة العامة للانتخابات البلدية",
+      "chamber_name": "Majlis Ash-Shura (Shura Council)",
+      "legal_citation": "Tiykarǵı nızam (Basqarıw) (1992)",
+      "legal_summary": "Saudiya Arabstanı — Keńes / Jergilikli — orayı Er riyad qalasındaǵı Keńes / Jergilikli. Huqıqıy tiykar: Tiykarǵı nızam (Basqarıw) (1992).",
+      "elections_conducted": "Majlis Ash-Shura (Shura Council) (Unicameral, Consultative (Appointed Council)) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq N/A jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "Tiykarǵı nızam (Basqarıw) (1992) · Er riyad",
+      "dispute_adjudication": "Saylaw talasları Saudiya Arabstanı sudlarında qaraladı.",
+      "chamber_sub": "Keńes / Jergilikli",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "Ótkeriletuǵın saylawlar",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2005",
+          "title": "Ótkeriletuǵın saylawlar",
+          "detail": "2024-09-02"
+        },
+        {
+          "year": "2015",
+          "title": "Ótkeriletuǵın saylawlar",
+          "detail": "2024-09-02"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "Keńes / Jergilikli",
+          "body": "Milliy nızamǵa muwapıq N/A jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Basshılıq hám tayınlaw",
+          "title": "Tiykarǵı nızam (Basqarıw) (1992)",
+          "body": "Er riyad"
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Unicameral",
+          "body": "13 Administrative Regions"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "Saudiya Arabstanı — Keńes / Jergilikli",
+          "body": "Er riyad (2020-10-01)"
+        }
+      ]
+    },
+    "SG": {
+      "name": "Singapur",
+      "capital": "Singapur",
+      "emb_name": "Singapur — Húkimet / Ministrlik",
+      "emb_native": "Jabatan Pilihan Raya Singapura",
+      "chamber_name": "Parliament",
+      "legal_citation": "Konstituciya (Singapur), Bólim VI",
+      "legal_summary": "Singapur — Húkimet / Ministrlik — orayı Singapur qalasındaǵı Húkimet / Ministrlik. Huqıqıy tiykar: Konstituciya (Singapur), Bólim VI.",
+      "elections_conducted": "Parliament (Unicameral, Multi-Member GRC & SMC (FPTP)) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq 21 jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "Konstituciya (Singapur), Bólim VI · Singapur",
+      "dispute_adjudication": "Saylaw talasları Singapur sudlarında qaraladı.",
+      "chamber_sub": "108 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1954",
+          "title": "01 · Konstituciyalıq tiykar",
+          "detail": "Singapur — Húkimet / Ministrlik (Singapur)"
+        },
+        {
+          "year": "Charter",
+          "title": "Tiykarǵı huqıqıy hújjet",
+          "detail": "Konstituciya (Singapur), Bólim VI"
+        },
+        {
+          "year": "2025",
+          "title": "Ótkeriletuǵın saylawlar",
+          "detail": "2025-05-03"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2025-05-03)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "21",
+          "body": "Milliy nızamǵa muwapıq 21 jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Ótkeriletuǵın saylawlar",
+          "title": "Multi-Member GRC & SMC (FPTP)",
+          "body": "Parliament (Unicameral, Multi-Member GRC & SMC (FPTP)) saylawların shólkemlestiredi."
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Unicameral",
+          "body": "City-State (5 CDC Districts; dynamic SMCs & GRCs)"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "Singapur — Húkimet / Ministrlik",
+          "body": "Singapur (2025-05-03)"
+        }
+      ]
+    },
+    "SY": {
+      "name": "Siriya",
+      "capital": "Damashq",
+      "emb_name": "Siriya — Keńes / Jergilikli",
+      "emb_native": "اللجنة القضائية العليا للانتخابات",
+      "chamber_name": "Majlis ash-Sha'ab (People's Assembly)",
+      "legal_citation": "2025 Ótpeli konstituciyalıq deklaraciya (2024)",
+      "legal_summary": "Siriya — Keńes / Jergilikli — orayı Damashq qalasındaǵı Keńes / Jergilikli. Huqıqıy tiykar: 2025 Ótpeli konstituciyalıq deklaraciya (2024).",
+      "elections_conducted": "Majlis ash-Sha'ab (People's Assembly) (Unicameral, Transitional (2025 Constitutional Declaration)) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "2025 Ótpeli konstituciyalıq deklaraciya (2024) · Damashq",
+      "dispute_adjudication": "Saylaw talasları Siriya sudlarında qaraladı.",
+      "chamber_sub": "Keńes / Jergilikli",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "Ótkeriletuǵın saylawlar",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2024",
+          "title": "Ótkeriletuǵın saylawlar",
+          "detail": "2025-10-05"
+        },
+        {
+          "year": "2025",
+          "title": "Ótkeriletuǵın saylawlar",
+          "detail": "2025-10-05"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "Keńes / Jergilikli",
+          "body": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Basshılıq hám tayınlaw",
+          "title": "2025 Ótpeli konstituciyalıq deklaraciya (2024)",
+          "body": "Damashq"
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Unicameral",
+          "body": "14 Governorates"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "Siriya — Keńes / Jergilikli",
+          "body": "Damashq (2025-12-18)"
+        }
+      ]
+    },
+    "TH": {
+      "name": "Tailand",
+      "capital": "Bangkok",
+      "emb_name": "Tailand — Ǵárezsiz komissiya",
+      "emb_native": "สำนักงานคณะกรรมการการเลือกตั้ง",
+      "chamber_name": "Saphaphuthan Ratsadon (House of Representatives)",
+      "legal_citation": "2017 Konstituciya (Tailand), Bap XII (Bólimsheler 222–227)",
+      "legal_summary": "Tailand — Ǵárezsiz komissiya — orayı Bangkok qalasındaǵı Ǵárezsiz komissiya. Huqıqıy tiykar: 2017 Konstituciya (Tailand), Bap XII (Bólimsheler 222–227).",
+      "elections_conducted": "Saphaphuthan Ratsadon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "2017 Konstituciya (Tailand), Bap XII (Bólimsheler 222–227) · Bangkok",
+      "dispute_adjudication": "Saylaw talasları Tailand sudlarında qaraladı.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · Konstituciyalıq tiykar",
+          "detail": "Tailand — Ǵárezsiz komissiya (Bangkok)"
+        },
+        {
+          "year": "Charter",
+          "title": "Tiykarǵı huqıqıy hújjet",
+          "detail": "2017 Konstituciya (Tailand), Bap XII (Bólimsheler 222–227)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2024-07-26)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "18",
+          "body": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Ótkeriletuǵın saylawlar",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Saphaphuthan Ratsadon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) saylawların shólkemlestiredi."
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Bicameral",
+          "body": "77 (76 Provinces & Bangkok Special Administrative Area)"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "Tailand — Ǵárezsiz komissiya",
+          "body": "Bangkok (2024-07-26)"
+        }
+      ]
+    },
+    "TJ": {
+      "name": "Tajikstan",
+      "capital": "Dushanbe",
+      "emb_name": "Tajikstan — Húkimet / Ministrlik",
+      "emb_native": "Комиссияи марказии интихобот ва раъйпурсӣ",
+      "chamber_name": "Majlisi namoyandogon (House of Representatives)",
+      "legal_citation": "Konstituciya (Tajikstan)",
+      "legal_summary": "Tajikstan — Húkimet / Ministrlik — orayı Dushanbe qalasındaǵı Húkimet / Ministrlik. Huqıqıy tiykar: Konstituciya (Tajikstan).",
+      "elections_conducted": "Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "Konstituciya (Tajikstan) · Dushanbe",
+      "dispute_adjudication": "Saylaw talasları Tajikstan sudlarında qaraladı.",
+      "chamber_sub": "63 · Central Asia",
+      "timeline": [
+        {
+          "year": "1999",
+          "title": "01 · Konstituciyalıq tiykar",
+          "detail": "Tajikstan — Húkimet / Ministrlik (Dushanbe)"
+        },
+        {
+          "year": "Charter",
+          "title": "Tiykarǵı huqıqıy hújjet",
+          "detail": "Konstituciya (Tajikstan)"
+        },
+        {
+          "year": "2025",
+          "title": "Ótkeriletuǵın saylawlar",
+          "detail": "2025-03-02"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2021-12-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "18",
+          "body": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Ótkeriletuǵın saylawlar",
+          "title": "Parallel Mixed (FPTP + List PR)",
+          "body": "Majlisi namoyandogon (House of Representatives) (Bicameral, Parallel Mixed (FPTP + List PR)) saylawların shólkemlestiredi."
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Bicameral",
+          "body": "5 (2 Regions, GBAO Autonomous Region, Districts of Republican Subordination & Dushanbe)"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "Tajikstan — Húkimet / Ministrlik",
+          "body": "Dushanbe (2021-12-01)"
+        }
+      ]
+    },
+    "TL": {
+      "name": "Shıǵıs Timor",
+      "capital": "Dili",
+      "emb_name": "Shıǵıs Timor — Ǵárezsiz komissiya",
+      "emb_native": "Comissão Nacional de Eleições",
+      "chamber_name": "National Parliament",
+      "legal_citation": "Konstituciya (Shıǵıs Timor), Bólimshe 65",
+      "legal_summary": "Shıǵıs Timor — Ǵárezsiz komissiya — orayı Dili qalasındaǵı Ǵárezsiz komissiya. Huqıqıy tiykar: Konstituciya (Shıǵıs Timor), Bólimshe 65.",
+      "elections_conducted": "National Parliament (Unicameral, List Proportional Representation) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq 17 jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "Konstituciya (Shıǵıs Timor), Bólimshe 65 · Dili",
+      "dispute_adjudication": "Saylaw talasları Shıǵıs Timor sudlarında qaraladı.",
+      "chamber_sub": "65 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "2006",
+          "title": "01 · Konstituciyalıq tiykar",
+          "detail": "Shıǵıs Timor — Ǵárezsiz komissiya (Dili)"
+        },
+        {
+          "year": "Charter",
+          "title": "Tiykarǵı huqıqıy hújjet",
+          "detail": "Konstituciya (Shıǵıs Timor), Bólimshe 65"
+        },
+        {
+          "year": "2023",
+          "title": "Ótkeriletuǵın saylawlar",
+          "detail": "2023-05-21"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2007-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "17",
+          "body": "Milliy nızamǵa muwapıq 17 jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Ótkeriletuǵın saylawlar",
+          "title": "List Proportional Representation",
+          "body": "National Parliament (Unicameral, List Proportional Representation) saylawların shólkemlestiredi."
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Unicameral",
+          "body": "14 (13 Municipalities & Oecusse Special Region)"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "Shıǵıs Timor — Ǵárezsiz komissiya",
+          "body": "Dili (2007-06-01)"
+        }
+      ]
+    },
+    "TM": {
+      "name": "Túrkmenstan",
+      "capital": "Ashxabad",
+      "emb_name": "Túrkmenstan — Húkimet / Ministrlik",
+      "emb_native": "Türkmenistanda saýlawlary we sala salşyklary geçirmek boýunça merkezi topar",
+      "chamber_name": "Mejlis (Assembly)",
+      "legal_citation": "Konstituciya (Túrkmenstan)",
+      "legal_summary": "Túrkmenstan — Húkimet / Ministrlik — orayı Ashxabad qalasındaǵı Húkimet / Ministrlik. Huqıqıy tiykar: Konstituciya (Túrkmenstan).",
+      "elections_conducted": "Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP)) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "Konstituciya (Túrkmenstan) · Ashxabad",
+      "dispute_adjudication": "Saylaw talasları Túrkmenstan sudlarında qaraladı.",
+      "chamber_sub": "125 · Central Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Konstituciyalıq tiykar",
+          "detail": "Túrkmenstan — Húkimet / Ministrlik (Ashxabad)"
+        },
+        {
+          "year": "Charter",
+          "title": "Tiykarǵı huqıqıy hújjet",
+          "detail": "Konstituciya (Túrkmenstan)"
+        },
+        {
+          "year": "2023",
+          "title": "Ótkeriletuǵın saylawlar",
+          "detail": "2023-03-26"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2005-01-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "18",
+          "body": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Ótkeriletuǵın saylawlar",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Mejlis (Assembly) (Unicameral, First-Past-the-Post (FPTP)) saylawların shólkemlestiredi."
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Unicameral",
+          "body": "6 (5 Welayats & Ashgabat Capital City)"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "Túrkmenstan — Húkimet / Ministrlik",
+          "body": "Ashxabad (2005-01-01)"
+        }
+      ]
+    },
+    "TR": {
+      "name": "Túrkiya",
+      "capital": "Ankara",
+      "emb_name": "Túrkiya — Ǵárezsiz komissiya",
+      "emb_native": "Yüksek Seçim Kurulu",
+      "chamber_name": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye)",
+      "legal_citation": "Konstituciya (Respublika Túrkiya) (1982), Statya 79",
+      "legal_summary": "Túrkiya — Ǵárezsiz komissiya — orayı Ankara qalasındaǵı Ǵárezsiz komissiya. Huqıqıy tiykar: Konstituciya (Respublika Túrkiya) (1982), Statya 79.",
+      "elections_conducted": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral, List Proportional Representation) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "Konstituciya (Respublika Túrkiya) (1982), Statya 79 · Ankara",
+      "dispute_adjudication": "Saylaw talasları Túrkiya sudlarında qaraladı.",
+      "chamber_sub": "600 · West Asia",
+      "timeline": [
+        {
+          "year": "1950",
+          "title": "01 · Konstituciyalıq tiykar",
+          "detail": "Túrkiya — Ǵárezsiz komissiya (Ankara)"
+        },
+        {
+          "year": "Charter",
+          "title": "Tiykarǵı huqıqıy hújjet",
+          "detail": "Konstituciya (Respublika Túrkiya) (1982), Statya 79"
+        },
+        {
+          "year": "2023",
+          "title": "Ótkeriletuǵın saylawlar",
+          "detail": "2023-05-14"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2018-06-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "18",
+          "body": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Ótkeriletuǵın saylawlar",
+          "title": "List Proportional Representation",
+          "body": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye) (Unicameral, List Proportional Representation) saylawların shólkemlestiredi."
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Unicameral",
+          "body": "81 Provinces"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "Túrkiya — Ǵárezsiz komissiya",
+          "body": "Ankara (2018-06-01)"
+        }
+      ]
+    },
+    "UZ": {
+      "name": "Ózbekstan",
+      "capital": "Tashkent",
+      "emb_name": "Ózbekstan — Ǵárezsiz komissiya",
+      "emb_native": "Oʻzbekiston Respublikasi Markaziy saylov komissiyasi",
+      "chamber_name": "Qonunchilik palatasi (Legislative Chamber)",
+      "legal_citation": "Konstituciya (Ózbekstan) (2023 jańalanǵan)",
+      "legal_summary": "Ózbekstan — Ǵárezsiz komissiya — orayı Tashkent qalasındaǵı Ǵárezsiz komissiya. Huqıqıy tiykar: Konstituciya (Ózbekstan) (2023 jańalanǵan).",
+      "elections_conducted": "Qonunchilik palatasi (Legislative Chamber) (Bicameral, Parallel / Mixed Dual-Ballot) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "Konstituciya (Ózbekstan) (2023 jańalanǵan) · Tashkent",
+      "dispute_adjudication": "Saylaw talasları Ózbekstan sudlarında qaraladı.",
+      "chamber_sub": "150 · Central Asia",
+      "timeline": [
+        {
+          "year": "1998",
+          "title": "01 · Konstituciyalıq tiykar",
+          "detail": "Ózbekstan — Ǵárezsiz komissiya (Tashkent)"
+        },
+        {
+          "year": "Charter",
+          "title": "Tiykarǵı huqıqıy hújjet",
+          "detail": "Konstituciya (Ózbekstan) (2023 jańalanǵan)"
+        },
+        {
+          "year": "2024",
+          "title": "Ótkeriletuǵın saylawlar",
+          "detail": "2024-10-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2024-11-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "18",
+          "body": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Ótkeriletuǵın saylawlar",
+          "title": "Parallel / Mixed Dual-Ballot",
+          "body": "Qonunchilik palatasi (Legislative Chamber) (Bicameral, Parallel / Mixed Dual-Ballot) saylawların shólkemlestiredi."
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Bicameral",
+          "body": "14 (12 Regions, Karakalpakstan Autonomous Republic & Tashkent City)"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "Ózbekstan — Ǵárezsiz komissiya",
+          "body": "Tashkent (2024-11-01)"
+        }
+      ]
+    },
+    "VN": {
+      "name": "Vietnam",
+      "capital": "Xanoy",
+      "emb_name": "Vietnam — Húkimet / Ministrlik",
+      "emb_native": "Hội đồng Bầu cử Quốc gia",
+      "chamber_name": "Quoc-Hoi (National Assembly)",
+      "legal_citation": "2013 Konstituciya (Vietnam), Statya 117",
+      "legal_summary": "Vietnam — Húkimet / Ministrlik — orayı Xanoy qalasındaǵı Húkimet / Ministrlik. Huqıqıy tiykar: 2013 Konstituciya (Vietnam), Statya 117.",
+      "elections_conducted": "Quoc-Hoi (National Assembly) (Unicameral, Two-Round Majority) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "2013 Konstituciya (Vietnam), Statya 117 · Xanoy",
+      "dispute_adjudication": "Saylaw talasları Vietnam sudlarında qaraladı.",
+      "chamber_sub": "500 · Southeast Asia",
+      "timeline": [
+        {
+          "year": "1946",
+          "title": "Ótkeriletuǵın saylawlar",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2013",
+          "title": "Ótkeriletuǵın saylawlar",
+          "detail": "2026-03-15"
+        },
+        {
+          "year": "2025",
+          "title": "Ótkeriletuǵın saylawlar",
+          "detail": "2026-03-15"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "18",
+          "body": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Ótkeriletuǵın saylawlar",
+          "title": "Two-Round Majority",
+          "body": "Quoc-Hoi (National Assembly) (Unicameral, Two-Round Majority) saylawların shólkemlestiredi."
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Unicameral",
+          "body": "34 (28 Provinces & 6 Centrally Governed Cities)"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "Vietnam — Húkimet / Ministrlik",
+          "body": "Xanoy (2021-03-01)"
+        }
+      ]
+    },
+    "YE": {
+      "name": "Yemen",
+      "capital": "Sano",
+      "emb_name": "Yemen — Ǵárezsiz komissiya",
+      "emb_native": "اللجنة العليا للانتخابات والاستفتاء",
+      "chamber_name": "Majlis Annowab (House of Representatives)",
+      "legal_citation": "Konstituciya (Yemen) (1991, ózgerilgen 2001)",
+      "legal_summary": "Yemen — Ǵárezsiz komissiya — orayı Sano qalasındaǵı Ǵárezsiz komissiya. Huqıqıy tiykar: Konstituciya (Yemen) (1991, ózgerilgen 2001).",
+      "elections_conducted": "Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) saylawların shólkemlestiredi.",
+      "voter_registry_model": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi.",
+      "leadership_and_tenure": "Konstituciya (Yemen) (1991, ózgerilgen 2001) · Sano",
+      "dispute_adjudication": "Saylaw talasları Yemen sudlarında qaraladı.",
+      "chamber_sub": "301 · West Asia",
+      "timeline": [
+        {
+          "year": "1992",
+          "title": "01 · Konstituciyalıq tiykar",
+          "detail": "Yemen — Ǵárezsiz komissiya (Sano)"
+        },
+        {
+          "year": "Charter",
+          "title": "Tiykarǵı huqıqıy hújjet",
+          "detail": "Konstituciya (Yemen) (1991, ózgerilgen 2001)"
+        },
+        {
+          "year": "2003",
+          "title": "Ótkeriletuǵın saylawlar",
+          "detail": "2003-04-27"
+        },
+        {
+          "year": "2026",
+          "title": "03 · Tariyxıy basqıshlar",
+          "detail": "IPU Parline / Wikidata (2019-03-01)"
+        }
+      ],
+      "frames": [
+        {
+          "kicker": "Dizimge alıw modeli",
+          "title": "18",
+          "body": "Milliy nızamǵa muwapıq 18 jastaǵı puqaralardıń rásmiy dizimi."
+        },
+        {
+          "kicker": "Ótkeriletuǵın saylawlar",
+          "title": "First-Past-the-Post (FPTP)",
+          "body": "Majlis Annowab (House of Representatives) (Bicameral, First-Past-the-Post (FPTP)) saylawların shólkemlestiredi."
+        },
+        {
+          "kicker": "Ákimshilik bóliniw",
+          "title": "Bicameral",
+          "body": "22 (21 Governorates & Amanat Al Asimah / Sana'a Municipality)"
+        },
+        {
+          "kicker": "Rásmiy milliy organ",
+          "title": "Yemen — Ǵárezsiz komissiya",
+          "body": "Sano (2019-03-01)"
+        }
+      ]
+    }
+  }
+}
