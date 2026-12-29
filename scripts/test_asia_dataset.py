@@ -179,6 +179,21 @@ def test_all_96_wikimedia_images_http_200_resolution_and_attributed(countries: l
         assert (lm.get("width") or 0) >= 750, f"{iso}: landmark too narrow ({lm.get('width')}px)"
 
 
+def test_zero_flag_of_or_logo_in_non_flag_photo_slots(countries: list[dict]) -> None:
+    """specialty / wildlife / landmark slots must never carry Flag_of_ or _Logo emblems."""
+    for c in countries:
+        iso = c["iso2"]
+        for slot in ("specialty", "wildlife", "landmark"):
+            img = (c.get("images") or {}).get(slot)
+            if not img:
+                continue
+            url = img.get("url") or ""
+            name = url.rsplit("/", 1)[-1]
+            assert "Flag_of_" not in name, f"{iso} {slot}: Flag_of_ emblem leaked into non-flag slot: {url}"
+            assert "_Logo" not in name, f"{iso} {slot}: _Logo emblem leaked into non-flag slot: {url}"
+            assert ".svg.png" not in name, f"{iso} {slot}: .svg.png emblem leaked into non-flag slot: {url}"
+
+
 def test_live_sampled_wikimedia_images_return_200(countries: list[dict]) -> None:
     if os.getenv("ELECTIQ_LIVE_HTTP") != "1":
         pytest.skip("Set ELECTIQ_LIVE_HTTP=1 to run live network spot-checks.")

@@ -25,6 +25,7 @@ export function useAnimatedNumber(target: number | null, durationMs = 450): numb
       const progress = Math.min(1, (now - startTime) / durationMs)
       const eased = 1 - (1 - progress) ** 3
       const next = Math.round(startVal + (target - startVal) * eased)
+      prevRef.current = next
       setDisplay(next)
       if (progress < 1) {
         rafId = window.requestAnimationFrame(step)

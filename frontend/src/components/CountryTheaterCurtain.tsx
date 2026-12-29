@@ -1,9 +1,8 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import { X } from 'lucide-react'
 import { getCountryIdentity } from '../data/countryIdentity'
 import { useMotion } from '../context/MotionContext'
-import { AtmosphericVaporCanvas } from './physics/AtmosphericVaporCanvas'
 import type { CountryRecord } from '../types/electiq'
 
 interface CountryTheaterCurtainProps {
@@ -27,6 +26,14 @@ export function CountryTheaterCurtain({
 }: CountryTheaterCurtainProps) {
   const { reduced } = useMotion()
   const [phase, setPhase] = useState<'hold' | 'parting'>(forcedPhase ?? 'hold')
+  const completedRef = useRef(false)
+  const onCompleteRef = useRef(onComplete)
+  onCompleteRef.current = onComplete
+  const fireComplete = () => {
+    if (completedRef.current) return
+    completedRef.current = true
+    onCompleteRef.current()
+  }
   const identity = getCountryIdentity(country)
   const spec = country.specialty
   const wildlife = country.images.wildlife
@@ -38,23 +45,27 @@ export function CountryTheaterCurtain({
   const creditLicense = spec?.license ?? wildlife?.license ?? country.images.landmark.license
 
   useEffect(() => {
-    if (!open) return
+    if (!open) {
+      completedRef.current = false
+      return
+    }
     if (reduced) {
-      onComplete()
+      onCompleteRef.current()
       return
     }
     if (forcedPhase) {
       setPhase(forcedPhase)
       return
     }
+    completedRef.current = false
     setPhase('hold')
     const tPortal = window.setTimeout(() => setPhase('parting'), 1250)
-    const tDone = window.setTimeout(() => onComplete(), 2200)
+    const tDone = window.setTimeout(() => fireComplete(), 2200)
     return () => {
       window.clearTimeout(tPortal)
       window.clearTimeout(tDone)
     }
-  }, [open, country.iso2, reduced, forcedPhase, onComplete])
+  }, [open, country.iso2, reduced, forcedPhase])
 
   const isParting = phase === 'parting'
 
@@ -69,7 +80,7 @@ export function CountryTheaterCurtain({
           data-curtain-phase={phase}
           data-country={country.iso2}
           onClick={() => {
-            if (!forcedPhase) onComplete()
+            if (!forcedPhase) fireComplete()
           }}
           initial={{ opacity: 0.92 }}
           animate={{
@@ -98,13 +109,6 @@ export function CountryTheaterCurtain({
             style={{
               background: `linear-gradient(12deg, rgba(6,10,20,0.82) 0%, rgba(6,10,20,0.22) 34%, transparent 62%)`,
             }}
-          />
-
-          {/* Gaseous drifting mist plumes across perimeter */}
-          <AtmosphericVaporCanvas
-            primaryColor={identity.glow}
-            secondaryColor={identity.secondary}
-            className="cinema-portal-vapor"
           />
 
           {/* Expanding country-colored iris ring on portal transition */}
@@ -153,7 +157,7 @@ export function CountryTheaterCurtain({
             className="theater-skip-btn"
             onClick={(e) => {
               e.stopPropagation()
-              onComplete()
+              fireComplete()
             }}
             aria-label={`Skip ${country.name} opening portal`}
           >

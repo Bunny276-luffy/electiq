@@ -166,10 +166,10 @@ Generated automatically by `scripts/build_asia_electoral_dataset.py`.
 
 | ISO | Country | Specialty Icon | Category | Photographer / Author | License | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| AE | United Arab Emirates | Sheikh Zayed Grand Mosque | Architectural Icon | Wikimedia Commons contributor | CC / Public Domain | [Commons](https://commons.wikimedia.org/wiki/File:Sheikh_Zayed_Mosque_view.jpg) |
+| AE | United Arab Emirates | Sheikh Zayed Grand Mosque | Architectural Icon | Guilhem Vellut from Annecy, France | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Sheikh_Zayed_Grand_Mosque_@_Abu_Dhabi_(15856602738).jpg) |
 | AF | Afghanistan | Band-e Amir Lakes | Natural Wonder | USAID | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Afghanistan%27s_Grand_Canyon.jpg) |
 | AM | Armenia | Mount Ararat & Khor Virap | Heritage Icon | Diego Delso | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Monasterio_Khor_Virap,_Armenia,_2016-10-01,_DD_25.jpg) |
-| AZ | Azerbaijan | Flame Towers of Baku | Modern Icon | Wikimedia Commons contributor | CC / Public Domain | [Commons](https://commons.wikimedia.org/wiki/File:Flame_towers_baku.jpg) |
+| AZ | Azerbaijan | Flame Towers of Baku | Modern Icon | Peter in s | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Baku_1.JPG) |
 | BD | Bangladesh | Sundarbans Mangrove | Natural Wonder | Shihabur Rahman | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Save_the_sundarbans_20.jpg) |
 | BH | Bahrain | Tree of Life | Natural Wonder | കാക്കര | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Tree_of_Life,_Bahrain_-_%E0%B4%9C%E0%B5%80%E0%B4%B5%E0%B4%A8%E0%B5%8D%E0%B4%B1%E0%B5%86_%E0%B4%AE%E0%B4%B0%E0%B4%82,_%E0%B4%AC%E0%B4%B9%E0%B5%8D%E0%B4%B1%E0%B5%88%E0%B5%BB_01.JPG) |
 | BN | Brunei | Omar Ali Saifuddien Mosque | Architectural Icon | Abdullah Geelah | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Sultan_Omar_Ali_Saifuddin_Mosque_with_the_ceremonial_ship.jpg) |
@@ -188,22 +188,22 @@ Generated automatically by `scripts/build_asia_electoral_dataset.py`.
 | KH | Cambodia | Angkor Wat | World Wonder | Bjørn Christian Tørrissen | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Angkor_Wat.jpg) |
 | KP | North Korea | Mount Paektu (Heaven Lake) | Natural Icon | Laika ac from USA | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Laika_ac_Mt._Paekdu_(7998657081).jpg) |
 | KR | South Korea | Gyeongbokgung Palace | Heritage Icon | 서울관광 아카이브 | KOGL Type 1 | [Commons](https://commons.wikimedia.org/wiki/File:%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg) |
-| KW | Kuwait | Kuwait Towers | Modern Icon | Wikimedia Commons contributor | CC / Public Domain | [Commons](https://commons.wikimedia.org/wiki/File:Kuwait_Towers_RB.jpg) |
+| KW | Kuwait | Kuwait Towers | Modern Icon | Zairon | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Kuwait_City_Kuwait_Towers_Panoramic_View_4.jpg) |
 | KZ | Kazakhstan | Golden Steppe Eagle | National Fauna | Giles Laurent | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:015_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_(Switzerland)_Photo_by_Giles_Laurent.jpg) |
 | LA | Laos | Kuang Si Falls | Natural Wonder | NruasPaoYPP | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:The_river_of_Kuang_si_waterfalls.jpg) |
 | LB | Lebanon | Cedars of God | Natural Heritage | BlingBling10 at English Wikipedia | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Forest_of_The_cedars_of_God.jpg) |
 | LK | Sri Lanka | Sigiriya Rock Fortress | World Heritage | Wrobell | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Sigiriya_(141688197).jpeg) |
 | MM | Myanmar | Bagan Temple Plain | World Heritage | Corto Maltese 1999 | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Bagan,_Burma.jpg) |
 | MN | Mongolia | Gobi Flaming Cliffs | Natural Wonder | Christopher Michel | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Flaming_cliffs_5.jpg) |
-| MV | Maldives | Turquoise Coral Atolls | Natural Wonder | Wikimedia Commons contributor | CC / Public Domain | [Commons](https://commons.wikimedia.org/wiki/File:Flag_of_Maldives.svg.png) |
-| MY | Malaysia | Petronas Twin Towers | Modern Icon | Wikimedia Commons contributor | CC / Public Domain | [Commons](https://commons.wikimedia.org/wiki/File:Petronas_Towers_Logo.svg.png) |
+| MV | Maldives | Turquoise Coral Atolls | Natural Wonder | European Space Agency | Attribution | [Commons](https://commons.wikimedia.org/wiki/File:Ari_Atoll,_Maldives_ESA22111096.jpeg) |
+| MY | Malaysia | Petronas Twin Towers | Modern Icon | Dcubillas | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Petronas_Towers_at_Night_-_from_the_base_upwards.jpg) |
 | NP | Nepal | Mount Everest (Sagarmatha) | Natural Wonder | Rdevany | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Mt._Everest_from_Gokyo_Ri_November_5,_2012.jpg) |
-| OM | Oman | Sultan Qaboos Grand Mosque | Architectural Icon | Wikimedia Commons contributor | CC / Public Domain | [Commons](https://commons.wikimedia.org/wiki/File:Sultan_Qaboos_Grand_Mosque_RB.jpg) |
+| OM | Oman | Sultan Qaboos Grand Mosque | Architectural Icon | Francesco Bini | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Muscat,_moschea_del_sultano_qaboos,_esterno_01.jpg) |
 | PH | Philippines | Mayon Volcano | Natural Wonder | Patrickroque01 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Mount_Mayon_Cagsawa_field_view_close-up_(Busay,_Daraga,_Albay;_04-21-2023).jpg) |
 | PK | Pakistan | K2 (Chhogori) | Natural Wonder | Zacharie Grossen | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Chogori.jpg) |
 | PS | Palestine | Church of the Nativity | World Heritage | Neil Ward | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Church_of_the_Nativity_(7703592746).jpg) |
-| QA | Qatar | Museum of Islamic Art | Architectural Icon | Wikimedia Commons contributor | CC / Public Domain | [Commons](https://commons.wikimedia.org/wiki/File:Museum_of_Islamic_Art_in_Doha%2C_Qatar_%2832673171432%29.jpg) |
-| SA | Saudi Arabia | Al-Ula Hegra Monoliths | World Heritage | The White House | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Al_Yamamah_Palace_state_visit_2025.png) |
+| QA | Qatar | Museum of Islamic Art | Architectural Icon | Marek Śliwecki | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Doha_-_Museum_of_Islamic_Art.jpg) |
+| SA | Saudi Arabia | Al-Ula Hegra Monoliths | World Heritage | Ahmad AlHasanat | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Mada%27in_Saleh_2017.jpg) |
 | SG | Singapore | Marina Bay Supertree Grove | Modern Icon | Shiny Things. | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Supertree_Grove,_Gardens_by_the_Bay,_Singapore_-_20120712-02.jpg) |
 | SY | Syria | Krak des Chevaliers | World Heritage | Gianfranco Gazzetti | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:KRAK_DES_CHEVALIERS_-_GAR_-_6-00.jpg) |
 | TH | Thailand | Wat Arun (Temple of Dawn) | Heritage Icon | Mastertongapollo | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%932.jpg) |

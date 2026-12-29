@@ -1,4 +1,4 @@
-import { createContext, useContext, useEffect, useState, type ReactNode } from 'react'
+import { createContext, useContext, useState, type ReactNode } from 'react'
 
 export type MotionPreference = 'full' | 'reduced'
 
@@ -11,34 +11,45 @@ interface MotionContextValue {
 
 const MotionContext = createContext<MotionContextValue | undefined>(undefined)
 const STORAGE_KEY = 'electiq-motion-pref'
+const USER_SET_KEY = 'electiq-motion-user-set'
 
 function getInitialMotion(): MotionPreference {
   if (typeof window === 'undefined') return 'full'
   try {
+    const userSet = window.localStorage.getItem(USER_SET_KEY)
     const saved = window.localStorage.getItem(STORAGE_KEY)
-    if (saved === 'full' || saved === 'reduced') return saved
+    if (userSet === 'true' && (saved === 'full' || saved === 'reduced')) {
+      return saved
+    }
   } catch {
     // ignore storage errors
-  }
-  if (typeof window.matchMedia === 'function' && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    return 'reduced'
   }
   return 'full'
 }
 
 export function MotionProvider({ children }: { children: ReactNode }) {
-  const [motion, setMotion] = useState<MotionPreference>(getInitialMotion)
+  const [motion, setMotionState] = useState<MotionPreference>(() => {
+    const initial = getInitialMotion()
+    if (typeof document !== 'undefined') {
+      document.documentElement.setAttribute('data-motion', initial)
+    }
+    return initial
+  })
 
-  useEffect(() => {
-    document.documentElement.setAttribute('data-motion', motion)
+  const setMotion = (next: MotionPreference) => {
+    setMotionState(next)
+    if (typeof document !== 'undefined') {
+      document.documentElement.setAttribute('data-motion', next)
+    }
     try {
-      window.localStorage.setItem(STORAGE_KEY, motion)
+      window.localStorage.setItem(STORAGE_KEY, next)
+      window.localStorage.setItem(USER_SET_KEY, 'true')
     } catch {
       // ignore storage errors
     }
-  }, [motion])
+  }
 
-  const toggleMotion = () => setMotion((prev) => (prev === 'full' ? 'reduced' : 'full'))
+  const toggleMotion = () => setMotion(motion === 'full' ? 'reduced' : 'full')
 
   return (
     <MotionContext.Provider value={{ motion, reduced: motion === 'reduced', toggleMotion, setMotion }}>

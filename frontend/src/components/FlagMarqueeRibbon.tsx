@@ -48,8 +48,8 @@ export function FlagMarqueeRibbon({ compact = false }: FlagMarqueeRibbonProps) {
           <div className="flag-ribbon-track is-reverse">
             {doubledSpecs.map((c, idx) => {
               const sp = c.specialty
-              const imgUrl = sp?.photo_url ?? c.images.wildlife!.url
-              const label = sp?.title ?? c.images.wildlife!.animal_name
+              const imgUrl = sp?.photo_url ?? c.images.wildlife?.url ?? c.images.landmark.url
+              const label = sp?.title ?? c.images.wildlife?.animal_name ?? c.name
               return (
                 <Link
                   key={`sp-${c.iso2}-${idx}`}

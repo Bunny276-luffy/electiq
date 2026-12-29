@@ -42,6 +42,8 @@ export interface CountryIdentity {
   darkPaper: string
   /** Vivid dual-tone accent gradient for motion bars, underlines & progress */
   vividGradient: string
+  /** High-contrast (>= 4.5:1 with #FFFFFF text) gradient for CTA buttons & active pills */
+  ctaGradient: string
   /** Human label describing layout archetype */
   variantLabel: string
 }
@@ -57,7 +59,7 @@ const IDENTITY_OVERRIDES: Record<string, Partial<CountryIdentity>> = {
     ctaText: '#0B1628',
     surfaceTintHex: '#EA580C',
     surfaceDarkTintHex: '#0F2952',
-    accentLight: '#B45309',
+    accentLight: '#9A3412',
     accentDark: '#FDBA74',
   },
   JP: {
@@ -165,7 +167,7 @@ const IDENTITY_OVERRIDES: Record<string, Partial<CountryIdentity>> = {
     ctaText: '#FFFFFF',
     surfaceTintHex: '#059669',
     surfaceDarkTintHex: '#07291E',
-    accentLight: '#047857',
+    accentLight: '#065F46',
     accentDark: '#6EE7B7',
   },
   AE: {
@@ -358,6 +360,7 @@ const VARIANT_LABELS: Record<LayoutVariant, string> = {
 }
 
 function defaultVariant(country: CountryRecord): LayoutVariant {
+  if (['TR', 'IL'].includes(country.iso2)) return 'asymmetric_bento'
   if (country.emb.emb_model === 'Consultative / Municipal Framework') return 'ceremonial_diptych'
   if (['AE', 'SA', 'QA', 'OM', 'KW', 'BN', 'JO', 'CN', 'IR', 'BH', 'SY', 'AF', 'LB', 'PS', 'YE', 'KP'].includes(country.iso2)) {
     return 'ceremonial_diptych'
@@ -580,6 +583,8 @@ export function getCountryIdentity(country: CountryRecord): CountryIdentity {
   const glow = ov.glow ?? country.theme.dark.primary_hex
   const secondary = ov.secondary ?? country.theme.dark.accent_hex
   const world = WORLD_THEMES[country.iso2] ?? defaultWorld(country, glow, secondary)
+  const accentLight = ov.accentLight ?? country.theme.light.primary_hex
+  const ctaGradient = `linear-gradient(120deg, ${accentLight} 0%, ${country.theme.light.primary_hex} 100%)`
 
   return {
     variant,
@@ -591,12 +596,13 @@ export function getCountryIdentity(country: CountryRecord): CountryIdentity {
     ctaText: ov.ctaText ?? country.theme.light.text_on_primary_hex,
     surfaceTintHex: ov.surfaceTintHex ?? country.theme.light.primary_hex,
     surfaceDarkTintHex: ov.surfaceDarkTintHex ?? country.theme.dark.surface_tint,
-    accentLight: ov.accentLight ?? country.theme.light.primary_hex,
+    accentLight,
     accentDark: ov.accentDark ?? country.theme.dark.primary_hex,
     heroBg: world.heroBg,
     lightPaper: world.lightPaper,
     darkPaper: world.darkPaper,
     vividGradient: world.vividGradient,
+    ctaGradient,
     variantLabel: VARIANT_LABELS[variant],
   }
 }

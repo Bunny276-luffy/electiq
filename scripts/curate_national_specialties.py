@@ -81,6 +81,19 @@ SPECIALTIES: dict[str, tuple[str, str, str, str]] = {
 }
 
 
+# Verified Wikimedia Commons filenames where Wikipedia REST summary uses local enwiki uploads or fails
+COMMONS_FILE_OVERRIDES: dict[str, str] = {
+    "SA": "File:Mada'in_Saleh_2017.jpg",
+    "AZ": "File:Baku_1.JPG",
+    "KW": "File:Kuwait_City_Kuwait_Towers_Panoramic_View_4.jpg",
+    "OM": "File:Muscat,_moschea_del_sultano_qaboos,_esterno_01.jpg",
+    "QA": "File:Doha_-_Museum_of_Islamic_Art.jpg",
+    "AE": "File:Sheikh_Zayed_Grand_Mosque_@_Abu_Dhabi_(15856602738).jpg",
+    "MV": "File:Ari_Atoll,_Maldives_ESA22111096.jpeg",
+    "MY": "File:Petronas_Towers_at_Night_-_from_the_base_upwards.jpg",
+}
+
+
 def _strip_html(text: str) -> str:
     return re.sub(r"<[^>]+>", "", text or "").replace("\n", " ").strip()
 
@@ -111,15 +124,27 @@ def _commons_meta(client: httpx.Client, filename: str) -> dict[str, Any] | None:
             mime = info.get("mime") or ""
             if mime not in {"image/jpeg", "image/png", "image/webp"}:
                 return None
-            url = info.get("thumburl") or info.get("url") or ""
+            url = (info.get("thumburl") or info.get("url") or "").split("?")[0]
             if not url.startswith("https://"):
                 return None
+            # Verify HTTP 200 on the chosen image URL
+            hr = client.head(url)
+            st = hr.status_code
+            if st in (403, 405, 429):
+                with client.stream("GET", url) as gr:
+                    st = gr.status_code
+            if st != 200:
+                return None
             ext = info.get("extmetadata") or {}
+            artist = _strip_html((ext.get("Artist") or {}).get("value") or "")
+            lic = _strip_html((ext.get("LicenseShortName") or {}).get("value") or "")
+            if not artist or not lic:
+                return None
             return {
                 "photo_url": url,
                 "commons_page_url": info.get("descriptionurl") or f"https://commons.wikimedia.org/wiki/{quote(title)}",
-                "author": _strip_html((ext.get("Artist") or {}).get("value") or "Wikimedia Commons contributor")[:120],
-                "license": _strip_html((ext.get("LicenseShortName") or {}).get("value") or "CC / Public Domain")[:60],
+                "author": artist[:120],
+                "license": lic[:60],
                 "width": int(info.get("thumbwidth") or info.get("width") or 1280),
                 "height": int(info.get("thumbheight") or info.get("height") or 853),
                 "http_status": 200,
@@ -176,9 +201,29 @@ def main() -> None:
         for c in dataset["countries"]:
             iso = c["iso2"]
             title, category, subtitle, article = SPECIALTIES[iso]
-            entry = cache.get(iso)
-            if not entry or not entry.get("photo_url"):
-                if article == "USE_WILDLIFE" and c["images"].get("wildlife"):
+            existing = c.get("specialty") or {}
+            entry = existing if (existing.get("photo_url") and "Wikimedia Commons contributor" not in str(existing.get("author", "")) and "Flag_of_" not in str(existing.get("photo_url", "")) and "Al_Yamamah_Palace" not in str(existing.get("photo_url", ""))) else cache.get(iso)
+            needs_refresh = (
+                not entry
+                or not entry.get("photo_url")
+                or "Wikimedia Commons contributor" in str(entry.get("author", ""))
+                or "Flag_of_" in str(entry.get("photo_url", ""))
+                or "_Logo" in str(entry.get("photo_url", ""))
+                or (iso == "SA" and "Al_Yamamah_Palace" in str(entry.get("photo_url", "")))
+                or (iso in COMMONS_FILE_OVERRIDES and COMMONS_FILE_OVERRIDES[iso].replace("File:", "") not in str(entry.get("commons_page_url", "")).replace(" ", "_"))
+            )
+            if needs_refresh:
+                if iso in COMMONS_FILE_OVERRIDES:
+                    picked = _commons_meta(client, COMMONS_FILE_OVERRIDES[iso])
+                    if not picked:
+                        raise RuntimeError(f"Failed to fetch Commons override for {iso}: {COMMONS_FILE_OVERRIDES[iso]}")
+                    entry = {
+                        "title": title,
+                        "category": category,
+                        "subtitle": subtitle,
+                        **picked,
+                    }
+                elif article == "USE_WILDLIFE" and c["images"].get("wildlife"):
                     w = c["images"]["wildlife"]
                     entry = {
                         "title": title,

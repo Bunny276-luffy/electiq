@@ -10,7 +10,12 @@ import {
   getSubregionCounts,
 } from '../data/electoralData'
 import { MODEL_PALETTE } from '../data/asiaGeoData'
-import { UnifiedGlobeAtlas } from '../components/UnifiedGlobeAtlas'
+import {
+  AsiaFlatMapSection,
+  HeroGlobeTop,
+  MobileTapPreviewSheet,
+  useSharedAsiaAtlas,
+} from '../components/UnifiedGlobeAtlas'
 import { ArchitecturalGalleryStrip } from '../components/ArchitecturalGalleryStrip'
 import { FlagMarqueeRibbon } from '../components/FlagMarqueeRibbon'
 import { CountryCard } from '../components/CountryCard'
@@ -18,6 +23,7 @@ import { SpotlightSearchModal } from '../components/SpotlightSearchModal'
 import type { EmbModel, Subregion } from '../types/electiq'
 
 export function AsiaHubPage() {
+  const atlas = useSharedAsiaAtlas()
   const [subregion, setSubregion] = useState<Subregion | 'ALL'>('ALL')
   const [modelFilter, setModelFilter] = useState<EmbModel | 'ALL'>('ALL')
   const [query, setQuery] = useState('')
@@ -106,17 +112,26 @@ export function AsiaHubPage() {
           <motion.div
             initial={{ opacity: 0, scale: 0.97 }}
             animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1], delay: 0.08 }}
+            transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1], delay: 0.05 }}
           >
-            <UnifiedGlobeAtlas />
+            <HeroGlobeTop {...atlas} />
           </motion.div>
         </div>
 
-        <a href="#gallery-heading" className="atlas-scroll-cue" aria-label="Scroll to architectural gallery">
-          <span>Scroll to Architectural Exhibition</span>
+        <a href="#asia-map" className="atlas-scroll-cue" aria-label="Scroll to interactive 2D map of Asia">
+          <span>Scroll to 2D Map of Asia</span>
           <ArrowDown size={13} aria-hidden="true" />
         </a>
       </section>
+
+      {/* INTERACTIVE 2D ASIA VECTOR MAP (Always visible right below the 3D Globe!) */}
+      <AsiaFlatMapSection {...atlas} />
+
+      <MobileTapPreviewSheet
+        tapPreview={atlas.tapPreview}
+        onClose={() => atlas.onTapPreview(null)}
+        onEnter={atlas.onEnterCountry}
+      />
 
       {/* SLEEK 48-FLAG INFINITE RIBBON */}
       <FlagMarqueeRibbon />

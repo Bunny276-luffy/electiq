@@ -26,16 +26,18 @@ export function SpotlightSearchModal({ open, onClose }: SpotlightSearchModalProp
         c.capital.toLowerCase().includes(q) ||
         c.subregion.toLowerCase().includes(q) ||
         c.emb.name.toLowerCase().includes(q) ||
+        c.emb.emb_model.toLowerCase().includes(q) ||
+        (c.specialty?.title?.toLowerCase().includes(q) ?? false) ||
         c.legislature.electoral_system_type.toLowerCase().includes(q)
     ).slice(0, 14)
   }, [query])
 
   useEffect(() => {
-    if (open) {
-      setQuery('')
-      setCursor(0)
-      window.setTimeout(() => inputRef.current?.focus(), 20)
-    }
+    if (!open) return
+    setQuery('')
+    setCursor(0)
+    const id = window.setTimeout(() => inputRef.current?.focus(), 20)
+    return () => window.clearTimeout(id)
   }, [open])
 
   if (!open) return null
@@ -128,7 +130,7 @@ export function SpotlightSearchModal({ open, onClose }: SpotlightSearchModalProp
           </button>
         </div>
 
-        <div style={{ maxHeight: 340, overflowY: 'auto', padding: 8 }} role="listbox">
+        <div data-lenis-prevent style={{ maxHeight: 'min(360px, 55dvh)', overflowY: 'auto', padding: 8 }} role="listbox">
           {matches.length === 0 ? (
             <div style={{ padding: '18px', textAlign: 'center', fontSize: '0.88rem', color: 'var(--text-muted)' }}>
               No country matches “{query}”.

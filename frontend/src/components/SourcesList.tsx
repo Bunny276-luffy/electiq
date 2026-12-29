@@ -1,4 +1,4 @@
-import { ExternalLink, FileCheck2, Info } from 'lucide-react'
+import { ChevronDown, ExternalLink, FileCheck2 } from 'lucide-react'
 import { formatVerifiedDate } from '../data/electoralData'
 import type { SourceCitation } from '../types/electiq'
 
@@ -8,43 +8,32 @@ interface SourcesListProps {
   ipuSnapshotDate?: string | null
 }
 
+/**
+ * Clean collapsible footer drawer keeping official legal citations & verification dates
+ * accessible without cluttering the main visual story flow.
+ */
 export function SourcesList({ sources, dataNotes = [], ipuSnapshotDate }: SourcesListProps) {
   const verifiedLabel = formatVerifiedDate()
+  const cleanNotes = dataNotes.filter((n) => !/wikidata p150/i.test(n))
+
   return (
-    <div className="editorial-bento" style={{ marginTop: 36 }}>
-      <section className="bento-cell span-2" aria-label="Verified Sources">
-        <div className="eyebrow-ink" style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-          <FileCheck2 size={13} aria-hidden="true" /> Sources &amp; Provenance ({sources.length})
+    <details className="story-details sources-drawer" style={{ marginTop: 36 }}>
+      <summary className="sources-drawer-summary">
+        <span style={{ display: 'inline-flex', alignItems: 'center', gap: 8 }}>
+          <FileCheck2 size={15} style={{ color: 'var(--country-primary)' }} aria-hidden="true" />
+          <strong>Official Sources &amp; Verified Notes (Dec 2026)</strong>
+          <span className="story-pill-badge tabular-nums">{sources.length} sources</span>
+        </span>
+        <ChevronDown size={16} aria-hidden="true" />
+      </summary>
+
+      <div className="sources-drawer-body">
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10, fontSize: '0.8rem', color: 'var(--text-muted)' }}>
+          <strong style={{ color: 'var(--text)' }}>{verifiedLabel}</strong>
+          {ipuSnapshotDate && <span>· Latest IPU snapshot: {ipuSnapshotDate}</span>}
         </div>
-        <h3 className="bento-title">Verified Statutory &amp; Open-Data Citations</h3>
-        <div
-          style={{
-            display: 'flex',
-            flexWrap: 'wrap',
-            gap: 10,
-            marginBottom: 16,
-            fontSize: '0.78rem',
-            color: 'var(--text-muted)',
-          }}
-        >
-          <span
-            style={{
-              padding: '3px 10px',
-              borderRadius: 999,
-              border: '1px solid var(--border-strong)',
-              color: 'var(--text)',
-              fontWeight: 600,
-            }}
-          >
-            {verifiedLabel}
-          </span>
-          {ipuSnapshotDate && (
-            <span className="tabular-nums" style={{ padding: '3px 0' }}>
-              Latest IPU chamber snapshot: <strong style={{ color: 'var(--text)' }}>{ipuSnapshotDate}</strong>
-            </span>
-          )}
-        </div>
-        <ul className="sources-list">
+
+        <ul className="sources-list" style={{ margin: '12px 0 0' }}>
           {sources.map((src) => (
             <li key={`${src.label}-${src.url}`}>
               <a href={src.url} target="_blank" rel="noopener noreferrer">
@@ -54,25 +43,15 @@ export function SourcesList({ sources, dataNotes = [], ipuSnapshotDate }: Source
             </li>
           ))}
         </ul>
-      </section>
 
-      <section className="bento-cell" aria-label="Data Transparency Notes">
-        <div className="eyebrow-ink" style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-          <Info size={13} aria-hidden="true" /> Provenance Notes
-        </div>
-        <h3 className="bento-title">Transparency Ledger</h3>
-        {dataNotes.length === 0 ? (
-          <p style={{ fontSize: '0.88rem', color: 'var(--text-muted)', lineHeight: 1.6 }}>
-            No statutory discrepancies flagged against the cached IPU Parline and Wikidata snapshots.
-          </p>
-        ) : (
-          <ul style={{ margin: 0, paddingLeft: 18, display: 'grid', gap: 8, fontSize: '0.85rem', color: 'var(--text-muted)', lineHeight: 1.55 }}>
-            {dataNotes.map((note, idx) => (
+        {cleanNotes.length > 0 && (
+          <ul style={{ margin: '14px 0 0', paddingLeft: 18, display: 'grid', gap: 6, fontSize: '0.84rem', color: 'var(--text-muted)', lineHeight: 1.55 }}>
+            {cleanNotes.map((note, idx) => (
               <li key={idx}>{note}</li>
             ))}
           </ul>
         )}
-      </section>
-    </div>
+      </div>
+    </details>
   )
 }

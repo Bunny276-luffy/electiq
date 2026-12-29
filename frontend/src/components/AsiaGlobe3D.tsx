@@ -35,7 +35,12 @@ function buildGoldenEarthTexture(): THREE.CanvasTexture {
   const canvas = document.createElement('canvas')
   canvas.width = W
   canvas.height = H
-  const ctx = canvas.getContext('2d')!
+  const ctx = canvas.getContext('2d')
+  if (!ctx) {
+    const fallbackTex = new THREE.CanvasTexture(canvas)
+    fallbackTex.needsUpdate = true
+    return fallbackTex
+  }
 
   const oceanGrad = ctx.createLinearGradient(0, 0, 0, H)
   oceanGrad.addColorStop(0, '#050a14')
@@ -145,7 +150,6 @@ function buildGoldenEarthTexture(): THREE.CanvasTexture {
   ctx.restore()
 
   const tex = new THREE.CanvasTexture(canvas)
-  tex.anisotropy = 4
   tex.needsUpdate = true
   return tex
 }
@@ -189,10 +193,31 @@ function detectWebGL(): boolean {
   if (typeof window === 'undefined' || typeof document === 'undefined') return false
   try {
     const c = document.createElement('canvas')
-    return Boolean(c.getContext('webgl2') || c.getContext('webgl'))
+    const attrs: WebGLContextAttributes = { alpha: true, antialias: true, powerPreference: 'default' }
+    const gl =
+      (c.getContext('webgl2', attrs) as WebGL2RenderingContext | null) ||
+      (c.getContext('webgl', attrs) as WebGLRenderingContext | null)
+    if (!gl) return false
+    const ext = gl.getExtension('WEBGL_lose_context')
+    ext?.loseContext()
+    return true
   } catch {
     return false
   }
+}
+
+interface SpireEntry {
+  iso2: string
+  model: EmbModel
+  lat: number
+  lon: number
+  line: THREE.Line
+  lineMat: THREE.LineBasicMaterial
+  tipMesh: THREE.Mesh
+  tipMat: THREE.MeshBasicMaterial
+  ringMesh: THREE.Mesh
+  ringMat: THREE.MeshBasicMaterial
+  hitMesh: THREE.Mesh
 }
 
 export interface AsiaGlobe3DProps {
@@ -217,15 +242,28 @@ export function AsiaGlobe3D({
   const { reduced } = useMotion()
   const navigate = useNavigate()
   const mountRef = useRef<HTMLDivElement>(null)
-  const [webglOk] = useState<boolean>(() => detectWebGL())
+  const [webglOk, setWebglOk] = useState<boolean>(() => detectWebGL())
   const [internalIso, setInternalIso] = useState<string>(initialSelectedIso2)
   const [hoveredIso, setHoveredIso] = useState<string | null>(null)
   const [paused, setPaused] = useState<boolean>(false)
   const [flyingTo, setFlyingTo] = useState<string | null>(null)
-  const [pressPass, setPressPass] = useState<number>(reduced ? 3 : 1)
+
   const targetRotRef = useRef<{ x: number; y: number } | null>(null)
-  const pausedRef = useRef<boolean>(false)
+  const pausedRef = useRef<boolean>(paused)
+  const reducedRef = useRef<boolean>(reduced)
+  const compactRef = useRef<boolean>(compact)
+  const inViewRef = useRef<boolean>(true)
+  const dirtyRenderRef = useRef<boolean>(true)
+  const navTimerRef = useRef<number | null>(null)
+
+  const spireMapRef = useRef<SpireEntry[]>([])
+  const cameraRef = useRef<THREE.PerspectiveCamera | null>(null)
+  const rendererRef = useRef<THREE.WebGLRenderer | null>(null)
+  const focusFnRef = useRef<(c: CountryRecord, navigateAfter?: boolean, viaTap?: boolean) => void>(() => {})
+
   pausedRef.current = paused
+  reducedRef.current = reduced
+  compactRef.current = compact
 
   const selectedIso = selectedIso2 ?? internalIso
 
@@ -248,6 +286,7 @@ export function AsiaGlobe3D({
       const yaw = -Math.atan2(targetPos.x, targetPos.z)
       const pitch = Math.asin(Math.max(-0.88, Math.min(0.88, targetPos.y)))
       targetRotRef.current = { x: pitch * 0.72, y: yaw }
+      dirtyRenderRef.current = true
     }
     if (viaTap && onTapPreview && window.innerWidth <= 900) {
       onTapPreview(c)
@@ -258,31 +297,42 @@ export function AsiaGlobe3D({
         navigate(`/country/${c.iso2}`)
       } else {
         setFlyingTo(c.iso2)
-        window.setTimeout(() => navigate(`/country/${c.iso2}`), 380)
+        if (navTimerRef.current !== null) window.clearTimeout(navTimerRef.current)
+        navTimerRef.current = window.setTimeout(() => navigate(`/country/${c.iso2}`), 380)
       }
     }
   }
+  focusFnRef.current = focusCountry
 
+  useEffect(() => {
+    return () => {
+      if (navTimerRef.current !== null) window.clearTimeout(navTimerRef.current)
+    }
+  }, [])
+
+  // Persistent WebGLRenderer lifecycle — ONLY depends on [webglOk] (never recreated on country click!)
   useEffect(() => {
     if (!webglOk || !mountRef.current) return
     const container = mountRef.current
-    const width = container.clientWidth || 620
-    const height = compact ? 370 : 500
+    const height = compactRef.current ? 370 : 500
+    const initialWidth = container.clientWidth || Math.min(window.innerWidth - 36, 620) || 320
 
     let renderer: THREE.WebGLRenderer
     try {
-      renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'low-power' })
+      renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'default' })
     } catch {
+      setWebglOk(false)
       return
     }
+    rendererRef.current = renderer
     renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2))
-    renderer.setSize(width, height)
-    container.innerHTML = ''
+    renderer.setSize(initialWidth, height)
     container.appendChild(renderer.domElement)
 
     const scene = new THREE.Scene()
-    const camera = new THREE.PerspectiveCamera(35, width / height, 0.1, 100)
-    camera.position.set(0, 0.04, compact ? 4.45 : 4.25)
+    const camera = new THREE.PerspectiveCamera(35, initialWidth / height, 0.1, 100)
+    camera.position.set(0, 0.04, compactRef.current ? 4.45 : 4.25)
+    cameraRef.current = camera
 
     scene.add(new THREE.AmbientLight(0xd9e2f2, 0.88))
     const key = new THREE.DirectionalLight(0xf6e6c2, 1.05)
@@ -300,6 +350,10 @@ export function AsiaGlobe3D({
 
     const R = 1.24
     const texture = buildGoldenEarthTexture()
+    const maxAniso = typeof renderer.capabilities?.getMaxAnisotropy === 'function'
+      ? renderer.capabilities.getMaxAnisotropy()
+      : 1
+    texture.anisotropy = Math.min(4, Math.max(1, maxAniso))
     const sphereGeo = new THREE.SphereGeometry(R, 64, 48)
     const sphereMat = new THREE.MeshPhongMaterial({
       map: texture,
@@ -310,12 +364,11 @@ export function AsiaGlobe3D({
 
     const goldLines = buildGoldenAsiaBoundaryLines(R + 0.005)
     const totalGoldVerts = (goldLines.geometry.getAttribute('position') as THREE.BufferAttribute).count
-    if (!reduced) {
+    if (!reducedRef.current) {
       goldLines.geometry.setDrawRange(0, 0)
     }
     globeGroup.add(goldLines)
 
-    // Pass 1 Lithograph Graticule Hairlines sphere
     const gratPts: number[] = []
     for (let lat = -60; lat <= 60; lat += 30) {
       for (let lon = -180; lon < 180; lon += 6) {
@@ -336,40 +389,43 @@ export function AsiaGlobe3D({
     const gratMat = new THREE.LineBasicMaterial({
       color: 0xc9a45c,
       transparent: true,
-      opacity: reduced ? 0.14 : 0.04,
+      opacity: reducedRef.current ? 0.14 : 0.04,
     })
     const gratLines = new THREE.LineSegments(gratGeo, gratMat)
     globeGroup.add(gratLines)
 
-    // Pass 3 Spot-ink fade initialized cleanly
-    if (!reduced) {
+    if (!reducedRef.current) {
       sphereMat.opacity = 0.35
       sphereMat.transparent = true
     }
 
+    // ANGLE D3D11 safe Fresnel shader: clamp base above 0.0001 so pow(0.0, 2.15) never yields NaN/Inf
+    const fresnelVertex = `
+      varying vec3 vNormal;
+      varying vec3 vViewDir;
+      void main() {
+        vec4 mvPos = modelViewMatrix * vec4(position, 1.0);
+        vNormal = normalize(normalMatrix * normal);
+        vViewDir = normalize(-mvPos.xyz);
+        gl_Position = projectionMatrix * mvPos;
+      }
+    `
+    const fresnelFragment = `
+      uniform vec3 glowColor;
+      uniform float intensity;
+      varying vec3 vNormal;
+      varying vec3 vViewDir;
+      void main() {
+        float ndv = clamp(dot(-vNormal, vViewDir), 0.0, 1.0);
+        float alpha = ndv > 0.0001 ? pow(ndv, 2.15) * intensity : 0.0;
+        gl_FragColor = vec4(glowColor, alpha);
+      }
+    `
+
     const atmoGeo = new THREE.SphereGeometry(R * 1.12, 64, 48)
     const atmoMat = new THREE.ShaderMaterial({
-      vertexShader: `
-        varying vec3 vNormal;
-        varying vec3 vViewDir;
-        void main() {
-          vec4 mvPos = modelViewMatrix * vec4(position, 1.0);
-          vNormal = normalize(normalMatrix * normal);
-          vViewDir = normalize(-mvPos.xyz);
-          gl_Position = projectionMatrix * mvPos;
-        }
-      `,
-      fragmentShader: `
-        uniform vec3 glowColor;
-        uniform float intensity;
-        varying vec3 vNormal;
-        varying vec3 vViewDir;
-        void main() {
-          float ndv = clamp(dot(-vNormal, vViewDir), 0.0, 1.0);
-          float alpha = pow(ndv, 2.15) * intensity;
-          gl_FragColor = vec4(glowColor, alpha);
-        }
-      `,
+      vertexShader: fresnelVertex,
+      fragmentShader: fresnelFragment,
       uniforms: {
         glowColor: { value: new THREE.Color(0xc9a45c) },
         intensity: { value: 0.92 },
@@ -383,8 +439,8 @@ export function AsiaGlobe3D({
 
     const hazeGeo = new THREE.SphereGeometry(R * 1.18, 48, 36)
     const hazeMat = new THREE.ShaderMaterial({
-      vertexShader: atmoMat.vertexShader,
-      fragmentShader: atmoMat.fragmentShader,
+      vertexShader: fresnelVertex,
+      fragmentShader: fresnelFragment,
       uniforms: {
         glowColor: { value: new THREE.Color(0x2d4b7c) },
         intensity: { value: 0.42 },
@@ -401,44 +457,35 @@ export function AsiaGlobe3D({
     const hitMat = new THREE.MeshBasicMaterial({ visible: false })
     const tipGeo = new THREE.SphereGeometry(0.017, 10, 10)
     const ringGeo = new THREE.RingGeometry(0.018, 0.032, 24)
-    const spireMats: THREE.Material[] = []
     const spireGeos: THREE.BufferGeometry[] = []
+    const spireEntries: SpireEntry[] = []
     const pulseRings: Array<{ mesh: THREE.Mesh; phase: number }> = []
     const up = new THREE.Vector3(0, 0, 1)
 
     for (let idx = 0; idx < countriesWithCoords.length; idx++) {
       const c = countriesWithCoords[idx]
       const { lat, lon } = c.capital_coords!
-      const isSelected = c.iso2 === selectedIso
-      const dimmed = activeModel !== 'ALL' && c.emb.emb_model !== activeModel
-      const spireLen = isSelected ? 0.165 : dimmed ? 0.04 : 0.075
       const base = latLonToVec3(lat, lon, R + 0.006)
-      const tip = latLonToVec3(lat, lon, R + 0.006 + spireLen)
-      const pinColor = isSelected ? '#f6d893' : MODEL_PALETTE[c.emb.emb_model].stroke
+      const tip = latLonToVec3(lat, lon, R + 0.006 + 0.075)
+      const pinColor = MODEL_PALETTE[c.emb.emb_model].stroke
 
       const lGeo = new THREE.BufferGeometry().setFromPoints([base, tip])
-      const lMat = new THREE.LineBasicMaterial({
-        color: pinColor,
-        transparent: true,
-        opacity: dimmed ? 0.18 : isSelected ? 1 : 0.85,
-      })
+      const lMat = new THREE.LineBasicMaterial({ color: pinColor, transparent: true, opacity: 0.85 })
       spireGeos.push(lGeo)
-      spireMats.push(lMat)
-      globeGroup.add(new THREE.Line(lGeo, lMat))
+      const lineObj = new THREE.Line(lGeo, lMat)
+      globeGroup.add(lineObj)
 
-      const tMat = new THREE.MeshBasicMaterial({ color: pinColor, transparent: true, opacity: dimmed ? 0.22 : 1 })
-      spireMats.push(tMat)
+      const tMat = new THREE.MeshBasicMaterial({ color: pinColor, transparent: true, opacity: 1 })
       const tipMesh = new THREE.Mesh(tipGeo, tMat)
       tipMesh.position.copy(tip)
       globeGroup.add(tipMesh)
 
       const rMat = new THREE.MeshBasicMaterial({
-        color: isSelected ? '#e0bf78' : pinColor,
+        color: pinColor,
         side: THREE.DoubleSide,
         transparent: true,
-        opacity: dimmed ? 0.1 : isSelected ? 0.92 : 0.45,
+        opacity: 0.45,
       })
-      spireMats.push(rMat)
       const ring = new THREE.Mesh(ringGeo, rMat)
       ring.position.copy(base)
       ring.quaternion.setFromUnitVectors(up, base.clone().normalize())
@@ -450,7 +497,22 @@ export function AsiaGlobe3D({
       ht.userData = { iso2: c.iso2 }
       globeGroup.add(ht)
       hitTargets.push(ht)
+
+      spireEntries.push({
+        iso2: c.iso2,
+        model: c.emb.emb_model,
+        lat,
+        lon,
+        line: lineObj,
+        lineMat: lMat,
+        tipMesh,
+        tipMat: tMat,
+        ringMesh: ring,
+        ringMat: rMat,
+        hitMesh: ht,
+      })
     }
+    spireMapRef.current = spireEntries
 
     const raycaster = new THREE.Raycaster()
     const pointer = new THREE.Vector2()
@@ -461,8 +523,8 @@ export function AsiaGlobe3D({
 
     const updatePointer = (ev: PointerEvent) => {
       const rect = renderer.domElement.getBoundingClientRect()
-      pointer.x = ((ev.clientX - rect.left) / rect.width) * 2 - 1
-      pointer.y = -((ev.clientY - rect.top) / rect.height) * 2 + 1
+      pointer.x = ((ev.clientX - rect.left) / Math.max(1, rect.width)) * 2 - 1
+      pointer.y = -((ev.clientY - rect.top) / Math.max(1, rect.height)) * 2 + 1
     }
 
     const onPointerDown = (ev: PointerEvent) => {
@@ -471,6 +533,7 @@ export function AsiaGlobe3D({
       lastX = ev.clientX
       lastY = ev.clientY
       targetRotRef.current = null
+      dirtyRenderRef.current = true
     }
     const onPointerMove = (ev: PointerEvent) => {
       if (dragging) {
@@ -481,6 +544,7 @@ export function AsiaGlobe3D({
         globeGroup.rotation.x = Math.max(-0.85, Math.min(1.0, globeGroup.rotation.x + dy * 0.0045))
         lastX = ev.clientX
         lastY = ev.clientY
+        dirtyRenderRef.current = true
         return
       }
       updatePointer(ev)
@@ -495,14 +559,14 @@ export function AsiaGlobe3D({
       }
     }
     const onPointerUp = (ev: PointerEvent) => {
-      if (!moved) {
+      if (dragging && !moved) {
         updatePointer(ev)
         raycaster.setFromCamera(pointer, camera)
         const hits = raycaster.intersectObjects(hitTargets)
         if (hits.length > 0) {
           const hitIso = hits[0].object.userData.iso2 as string
           const found = ALL_COUNTRIES.find((x) => x.iso2 === hitIso)
-          if (found) focusCountry(found, false, true)
+          if (found) focusFnRef.current(found, false, true)
         }
       }
       dragging = false
@@ -514,76 +578,115 @@ export function AsiaGlobe3D({
     renderer.domElement.addEventListener('pointermove', onPointerMove)
     window.addEventListener('pointerup', onPointerUp)
 
-    const onResize = () => {
-      if (!mountRef.current) return
-      const nw = mountRef.current.clientWidth || 620
-      camera.aspect = nw / height
-      camera.updateProjectionMatrix()
-      renderer.setSize(nw, height)
+    const onContextLost = (ev: Event) => {
+      ev.preventDefault()
+      setWebglOk(false)
     }
-    window.addEventListener('resize', onResize)
+    renderer.domElement.addEventListener('webglcontextlost', onContextLost)
+
+    const syncSize = () => {
+      if (!mountRef.current) return
+      const nw = mountRef.current.clientWidth
+      if (!nw || nw <= 0) return
+      const nh = compactRef.current ? 370 : 500
+      camera.aspect = nw / nh
+      camera.updateProjectionMatrix()
+      renderer.setSize(nw, nh)
+      dirtyRenderRef.current = true
+    }
+
+    const ro =
+      typeof ResizeObserver !== 'undefined'
+        ? new ResizeObserver(() => syncSize())
+        : null
+    ro?.observe(container)
+    window.addEventListener('resize', syncSize)
 
     let rafId = 0
     let start = 0
-    let lastPass = reduced ? 3 : 1
+    let lastFrame = 0
+    let settled = reducedRef.current
+    const io =
+      typeof IntersectionObserver !== 'undefined'
+        ? new IntersectionObserver(
+            (entries) => {
+              inViewRef.current = entries[0]?.isIntersecting ?? true
+              if (inViewRef.current) dirtyRenderRef.current = true
+            },
+            { threshold: 0.05 }
+          )
+        : null
+    io?.observe(container)
+
     const animate = (now: number) => {
       rafId = window.requestAnimationFrame(animate)
+      const dt = lastFrame ? Math.min((now - lastFrame) / 1000, 0.05) : 1 / 60
+      lastFrame = now
+
+      if (!inViewRef.current && !dragging && !targetRotRef.current) return
+
       if (!start) start = now
       const t = (now - start) / 1000
 
-      // 3-Pass Lithographic Printing Press Entrance (0.0 -> 1.7s; instant on reduced motion)
-      if (!reduced && t <= 1.85) {
-        // Pass 1: Paper & Graticule (0.0s - 0.6s)
-        const p1 = Math.min(1, t / 0.6)
+      if (!settled && t <= 1.2) {
+        const p1 = Math.min(1, t / 0.5)
         gratMat.opacity = 0.04 + p1 * 0.14
-        // Pass 2: Nibbed Ink Coastline Draw (0.4s - 1.2s)
-        const p2 = Math.max(0, Math.min(1, (t - 0.4) / 0.8))
+        const p2 = Math.max(0, Math.min(1, (t - 0.15) / 0.7))
         goldLines.geometry.setDrawRange(0, Math.floor(totalGoldVerts * p2))
-        // Pass 3: Spot-Color Plate Registration (1.0s - 1.7s)
-        const p3 = Math.max(0, Math.min(1, (t - 1.0) / 0.7))
-        sphereMat.opacity = 0.35 + p3 * 0.65
-        const curPass = t < 0.55 ? 1 : t < 1.15 ? 2 : 3
-        if (curPass !== lastPass) {
-          lastPass = curPass
-          setPressPass(curPass)
-        }
-      } else if (lastPass !== 3) {
-        lastPass = 3
-        setPressPass(3)
+        const p3 = Math.max(0, Math.min(1, (t - 0.45) / 0.65))
+        sphereMat.opacity = 0.45 + p3 * 0.55
+        dirtyRenderRef.current = true
+      } else if (!settled) {
+        settled = true
         goldLines.geometry.setDrawRange(0, totalGoldVerts)
         sphereMat.opacity = 1
         gratMat.opacity = 0.14
+        dirtyRenderRef.current = true
       }
+
+      const isReduced = reducedRef.current
+      const isPaused = pausedRef.current
+      let moving = !settled || dragging
 
       if (targetRotRef.current) {
         globeGroup.rotation.y += (targetRotRef.current.y - globeGroup.rotation.y) * 0.085
         globeGroup.rotation.x += (targetRotRef.current.x - globeGroup.rotation.x) * 0.085
+        moving = true
         if (
           Math.abs(targetRotRef.current.y - globeGroup.rotation.y) < 0.004 &&
           Math.abs(targetRotRef.current.x - globeGroup.rotation.x) < 0.004
         ) {
           targetRotRef.current = null
         }
-      } else if (!dragging && !reduced && !pausedRef.current) {
-        globeGroup.rotation.y += 0.0008
+      } else if (!dragging && !isReduced && !isPaused) {
+        globeGroup.rotation.y += 0.048 * dt
+        moving = true
       }
 
-      if (!reduced && !pausedRef.current) {
+      if (!isReduced && !isPaused) {
         for (const p of pulseRings) {
           const s = 0.85 + Math.sin(t * 2.1 + p.phase) * 0.3
           p.mesh.scale.set(s, s, 1)
         }
+        moving = true
       }
+
+      // Skip redundant GPU renders when idle under reduced motion or paused
+      if (!moving && !dirtyRenderRef.current) return
+      dirtyRenderRef.current = false
       renderer.render(scene, camera)
     }
     rafId = window.requestAnimationFrame(animate)
 
     return () => {
+      io?.disconnect()
+      ro?.disconnect()
       window.cancelAnimationFrame(rafId)
       renderer.domElement.removeEventListener('pointerdown', onPointerDown)
       renderer.domElement.removeEventListener('pointermove', onPointerMove)
+      renderer.domElement.removeEventListener('webglcontextlost', onContextLost)
       window.removeEventListener('pointerup', onPointerUp)
-      window.removeEventListener('resize', onResize)
+      window.removeEventListener('resize', syncSize)
       texture.dispose()
       sphereGeo.dispose()
       sphereMat.dispose()
@@ -600,13 +703,58 @@ export function AsiaGlobe3D({
       tipGeo.dispose()
       ringGeo.dispose()
       spireGeos.forEach((g) => g.dispose())
-      spireMats.forEach((m) => m.dispose())
+      spireEntries.forEach((s) => {
+        s.lineMat.dispose()
+        s.tipMat.dispose()
+        s.ringMat.dispose()
+      })
+      spireMapRef.current = []
       renderer.dispose()
+      if (typeof renderer.forceContextLoss === 'function') {
+        renderer.forceContextLoss()
+      }
+      rendererRef.current = null
+      cameraRef.current = null
       if (renderer.domElement.parentNode === container) {
         container.removeChild(renderer.domElement)
       }
     }
-  }, [webglOk, reduced, compact, selectedIso, activeModel, countriesWithCoords])
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [webglOk])
+
+  // Secondary lightweight effect: update spire highlights & camera distance WITHOUT rebuilding WebGLRenderer
+  useEffect(() => {
+    const entries = spireMapRef.current
+    if (entries.length === 0) return
+    const R = 1.24
+    for (const s of entries) {
+      const isSelected = s.iso2 === selectedIso
+      const dimmed = activeModel !== 'ALL' && s.model !== activeModel
+      const spireLen = isSelected ? 0.165 : dimmed ? 0.04 : 0.075
+      const pinColor = isSelected ? '#f6d893' : MODEL_PALETTE[s.model].stroke
+      const base = latLonToVec3(s.lat, s.lon, R + 0.006)
+      const tip = latLonToVec3(s.lat, s.lon, R + 0.006 + spireLen)
+
+      const posAttr = s.line.geometry.getAttribute('position') as THREE.BufferAttribute
+      posAttr.setXYZ(0, base.x, base.y, base.z)
+      posAttr.setXYZ(1, tip.x, tip.y, tip.z)
+      posAttr.needsUpdate = true
+
+      s.tipMesh.position.copy(tip)
+      s.hitMesh.position.copy(tip)
+
+      s.lineMat.color.set(pinColor)
+      s.lineMat.opacity = dimmed ? 0.18 : isSelected ? 1 : 0.85
+      s.tipMat.color.set(pinColor)
+      s.tipMat.opacity = dimmed ? 0.22 : 1
+      s.ringMat.color.set(isSelected ? '#e0bf78' : pinColor)
+      s.ringMat.opacity = dimmed ? 0.1 : isSelected ? 0.92 : 0.45
+    }
+    if (cameraRef.current) {
+      cameraRef.current.position.set(0, 0.04, compact ? 4.45 : 4.25)
+    }
+    dirtyRenderRef.current = true
+  }, [selectedIso, activeModel, compact, reduced, webglOk])
 
   const renderSvgFallback = () => {
     const W = 620
@@ -702,12 +850,6 @@ export function AsiaGlobe3D({
 
         {webglOk ? <div ref={mountRef} className="globe-canvas-mount" /> : renderSvgFallback()}
 
-        {!reduced && pressPass < 3 && (
-          <div className="litho-pass-badge" aria-live="polite">
-            PASS {pressPass === 1 ? 'I · PAPER & GRATICULE' : 'II · INK COASTLINES'}
-          </div>
-        )}
-
         <div
           style={{
             position: 'absolute',
@@ -743,7 +885,7 @@ export function AsiaGlobe3D({
       {!hideHud && (
         <div className="globe-glass-hud">
           <img
-            src={activeCountry.images.flag.url}
+            src={activeCountry?.images?.flag?.url}
             alt=""
             className="country-flag-img"
             style={{ width: 42, height: 28 }}

@@ -824,6 +824,12 @@ def assemble_dataset(
         else:
             structure = "Unicameral"
 
+        # For unicameral systems that have a superseded/suspended historical chamber alongside an active one (e.g. SY-LC01 vs SY-LC02), keep only active chamber(s)
+        if structure == "Unicameral" and any(not ch.get("suspended") for ch in chamber_objs):
+            chamber_objs = [ch for ch in chamber_objs if not ch.get("suspended")]
+            if primary_chamber and primary_chamber.get("suspended"):
+                primary_chamber = chamber_objs[0]
+
         esub_code = primary_chamber["electoral_subsystem_code"] if primary_chamber else None
         electoral_system_type = ref.get("system_label_override") or (
             IPU_SUBSYSTEM_LABELS.get(esub_code, esub_code) if esub_code else "not_applicable"
@@ -1197,6 +1203,16 @@ def main() -> int:
         return 0
 
     dataset, audit = assemble_dataset(ipu_c, ipu_ch, wd, chosen, commons_info, http_checks, rc_probe)
+    # Preserve existing curated wildlife & specialty media blocks when regenerating core dataset
+    if OUTPUT_JSON.exists():
+        prev_ds = load_json(OUTPUT_JSON)
+        prev_by_iso = {c["iso2"]: c for c in prev_ds.get("countries", [])}
+        for c in dataset["countries"]:
+            prev = prev_by_iso.get(c["iso2"], {})
+            if prev.get("images", {}).get("wildlife"):
+                c["images"]["wildlife"] = prev["images"]["wildlife"]
+            if prev.get("specialty"):
+                c["specialty"] = prev["specialty"]
     save_json(OUTPUT_JSON, dataset)
     save_json(AUDIT_JSON, audit)
     write_credits_md(dataset)

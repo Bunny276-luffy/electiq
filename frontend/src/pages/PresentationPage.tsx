@@ -135,7 +135,7 @@ export function PresentationPage() {
               style={{ width: '100%' }}
             >
               {slide === 0 && (
-                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: 36, alignItems: 'center' }}>
+                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 290px), 1fr))', gap: 36, alignItems: 'center' }}>
                   <div>
                     <div className="eyebrow">ElectIQ · Executive Briefing Sheet</div>
                     <h1 style={{ fontFamily: 'var(--font-serif)', fontSize: 'clamp(2.4rem, 4.4vw, 3.8rem)', fontWeight: 500, margin: '14px 0 18px', lineHeight: 1.02 }}>
@@ -143,7 +143,7 @@ export function PresentationPage() {
                     </h1>
                     <p style={{ color: 'var(--atlas-ivory-muted)', lineHeight: 1.65, fontSize: '0.96rem', maxWidth: 500 }}>
                       47 UN Member States plus State of Palestine across 5 UN M49 sub-regions—with Natural Earth 50m
-                      golden boundaries, IPU Parline chambers, Wikidata QIDs, and 96 HTTP-verified Wikimedia Commons assets.
+                      golden boundaries, IPU Parline chambers, Wikidata QIDs, and 192 HTTP-verified Wikimedia Commons assets.
                     </p>
                     <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, margin: '22px 0' }}>
                       {Object.entries(subCounts).map(([sr, n]) => (
@@ -200,7 +200,7 @@ export function PresentationPage() {
                   </h2>
                   <div style={{ display: 'grid', gap: 16 }}>
                     {systemDistribution.map(([label, n]) => (
-                      <div key={label} style={{ display: 'grid', gridTemplateColumns: 'minmax(180px, 280px) 1fr 54px', gap: 16, alignItems: 'center' }}>
+                      <div key={label} className="deck-sys-row">
                         <span style={{ fontSize: '0.9rem', color: 'var(--atlas-ivory-muted)' }}>{label}</span>
                         <div style={{ height: 5, borderRadius: 0, background: 'rgba(246,243,235,0.1)', overflow: 'hidden' }}>
                           <motion.div
@@ -228,7 +228,8 @@ export function PresentationPage() {
                     </h2>
                     <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
                       {SPOTLIGHT_ISOS.map((iso) => {
-                        const c = ALL_COUNTRIES.find((x) => x.iso2 === iso)!
+                        const c = ALL_COUNTRIES.find((x) => x.iso2 === iso)
+                        if (!c) return null
                         return (
                           <button
                             key={iso}
@@ -244,7 +245,7 @@ export function PresentationPage() {
                     </div>
                   </div>
 
-                  <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: 30, alignItems: 'center' }}>
+                  <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))', gap: 30, alignItems: 'center' }}>
                     <div style={{ borderRadius: 0, overflow: 'hidden', border: '1px solid rgba(201,164,92,0.32)' }}>
                       <img
                         src={morphCountry.images.landmark.url}
@@ -285,7 +286,7 @@ export function PresentationPage() {
                   </h2>
                   <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(230px, 1fr))', gap: 24, borderTop: '1px solid rgba(246,243,235,0.14)', paddingTop: 28 }}>
                     {[
-                      ['Authoritative Open Data', 'IPU Parline v1 chambers, Wikidata SPARQL QIDs & P625 capital coordinates, Natural Earth 50m polygons, and 96 HTTP-verified Wikimedia Commons assets.'],
+                      ['Authoritative Open Data', 'IPU Parline v1 chambers, Wikidata SPARQL QIDs & P625 capital coordinates, Natural Earth 50m polygons, and 192 HTTP-verified Wikimedia Commons media slots (48×4).'],
                       ['Pure WebGL & 2D Cartography', 'Three.js golden-boundary Earth with GLSL Fresnel rim glow, paired with an interactive 48-country Natural Earth SVG map including clickable micro-state pins.'],
                       ['Editorial Motion System', 'Framer Motion layoutId shared-element transitions and 48-flag FLIP clustering, plus Lenis inertial scroll automatically disabled under reduced-motion preferences.'],
                       ['Standalone Static Deploy', '100% client-side TypeScript + Vite bundle with manual chunking (three, motion, react) and zero backend cold-start dependency.'],

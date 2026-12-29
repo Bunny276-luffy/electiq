@@ -19,7 +19,6 @@ import { useTheme } from '../context/ThemeContext'
 import { generateDeterministicQuiz, type QuizScope } from '../data/quizEngine'
 import { SUGGESTED_QUERIES, searchHandbook } from '../data/handbookSearch'
 import { FlagFlipCluster } from '../components/FlagFlipCluster'
-import { ConstitutionalDrawer } from '../components/ConstitutionalDrawer'
 import type { Subregion } from '../types/electiq'
 
 type HubTab = 'cluster' | 'compare' | 'quiz' | 'handbook'
@@ -42,8 +41,10 @@ export function KnowledgeHubPage() {
   const [selectedOpt, setSelectedOpt] = useState<string | null>(null)
   const [answers, setAnswers] = useState<Record<string, string>>({})
 
-  // Handbook search state
+  // Handbook search + optional AI synthesis state
   const [searchQuery, setSearchQuery] = useState('')
+  const [aiAnswer, setAiAnswer] = useState<string | null>(null)
+  const [aiLoading, setAiLoading] = useState(false)
 
   const comparedCountries = useMemo(() => {
     const list = [getCountryByIso2(cmpA), getCountryByIso2(cmpB)]
@@ -82,11 +83,45 @@ export function KnowledgeHubPage() {
 
   const hits = useMemo(() => searchHandbook(searchQuery, 18), [searchQuery])
 
+  const askHandbookAi = async () => {
+    const q = searchQuery.trim()
+    if (!q || aiLoading) return
+    setAiLoading(true)
+    const context = hits
+      .slice(0, 5)
+      .map((h) => `${h.country.name} (${h.matchedField}): ${h.snippet}`)
+      .join('\n')
+    const offlineSummary =
+      hits.length > 0
+        ? `Cited Atlas Summary for "${q}": ${hits
+            .slice(0, 3)
+            .map((h) => `${h.country.name} — ${h.snippet}`)
+            .join(' | ')}`
+        : `No matching records found in the 48-country Atlas for "${q}".`
+    try {
+      const res = await fetch('/api/chat', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          message: `Answer concisely using only these verified ElectIQ facts:\n${context}\n\nQuestion: ${q}`,
+        }),
+      })
+      if (!res.ok) throw new Error(`HTTP ${res.status}`)
+      const data = (await res.json()) as { reply?: string }
+      const reply = data?.reply?.trim()
+      setAiAnswer(!reply || reply.startsWith('Echo (offline fallback):') || reply.startsWith('Offline fallback:') ? offlineSummary : reply)
+    } catch {
+      setAiAnswer(offlineSummary)
+    } finally {
+      setAiLoading(false)
+    }
+  }
+
   const tabs: Array<{ id: HubTab; label: string }> = [
-    { id: 'cluster', label: '48-Flag Cluster' },
-    { id: 'compare', label: 'Side-by-Side Comparator' },
-    { id: 'quiz', label: 'Cited Quiz (15)' },
-    { id: 'handbook', label: 'Handbook Search' },
+    { id: 'cluster', label: '48 Countries' },
+    { id: 'compare', label: 'Compare Countries' },
+    { id: 'quiz', label: 'Quick Quiz' },
+    { id: 'handbook', label: 'Ask & Search' },
   ]
 
   return (
@@ -100,7 +135,7 @@ export function KnowledgeHubPage() {
         }}
       >
         <div className="container">
-          <div className="eyebrow" style={{ color: '#FDE68A' }}>Layer IV · Comparative Research &amp; Assessment</div>
+          <div className="eyebrow" style={{ color: '#FDE68A' }}>Compare &amp; Learn · 48 Countries</div>
           <h1
             style={{
               fontFamily: 'var(--font-serif)',
@@ -110,11 +145,11 @@ export function KnowledgeHubPage() {
               color: '#FFFFFF',
             }}
           >
-            Knowledge Hub &amp; Comparative Atlas
+            Compare Countries &amp; Quick Quiz
           </h1>
           <p style={{ color: 'rgba(255,255,255,0.84)', marginTop: 12, maxWidth: 680, lineHeight: 1.65 }}>
-            Explore all 48 flags regrouped across governance models, compare constitutional designs visually side by
-            side, test yourself with a deterministic cited quiz, or search every statutory framework offline.
+            Group all 48 Asian flags by how they run elections, compare any two or three countries side by side,
+            take a quick cited quiz, or search every fact offline.
           </p>
 
           <div
@@ -143,7 +178,7 @@ export function KnowledgeHubPage() {
         </div>
       </section>
 
-      <div className="container" style={{ padding: '40px 28px 72px' }}>
+      <div className="container knowledge-body">
         {/* Showpiece Spotlight Callout */}
         <div
           style={{
@@ -231,7 +266,7 @@ export function KnowledgeHubPage() {
             <div className="editorial-bento" style={{ marginBottom: 28 }}>
               {comparedCountries.map((c) => {
                 const seats = c.legislature.elected_seats ?? c.legislature.ipu_raw_seats ?? 0
-                const pct = Math.max(4, Math.round((seats / maxSeats) * 100))
+                const pct = seats > 0 ? Math.max(4, Math.round((Math.sqrt(seats) / Math.sqrt(maxSeats)) * 100)) : 0
                 const pal = MODEL_PALETTE[c.emb.emb_model]
                 const modelColor = getModelColor(c.emb.emb_model, mode)
                 return (
@@ -241,7 +276,7 @@ export function KnowledgeHubPage() {
                         <img src={c.images.flag.url} alt="" style={{ width: 28, height: 18, objectFit: 'cover', borderRadius: 2 }} />
                         <span style={{ fontFamily: 'var(--font-serif)', fontSize: '1.35rem', fontWeight: 600 }}>{c.name}</span>
                       </Link>
-                      <span style={{ fontSize: '0.7rem', color: 'var(--text-muted)', fontWeight: 500 }}>
+                      <span style={{ fontSize: '0.75rem', color: 'var(--text-muted)', fontWeight: 500 }}>
                         {formatVerifiedDate()}
                       </span>
                     </div>
@@ -260,7 +295,7 @@ export function KnowledgeHubPage() {
 
                     <div style={{ marginTop: 16 }}>
                       <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.76rem' }}>
-                        <span style={{ color: 'var(--text-muted)' }}>Primary Seat Scale</span>
+                        <span style={{ color: 'var(--text-muted)' }}>Primary Seat Scale (√)</span>
                         <strong className="tabular-nums">{formatPrimarySeats(c)}</strong>
                       </div>
                       <div className="seat-scale-track">
@@ -314,25 +349,23 @@ export function KnowledgeHubPage() {
             </div>
 
             <div style={{ marginTop: 26 }}>
-              <div className="eyebrow-ink" style={{ marginBottom: 10 }}>Expandable Constitutional Notes</div>
-              <ConstitutionalDrawer
-                label="Comparator constitutional notes"
-                items={comparedCountries.map((c) => ({
-                  id: `cmp-${c.iso2}`,
-                  eyebrow: `${c.emb.emb_model} · ${formatVerifiedDate()}`,
-                  title: `${c.name} — Statutory Basis & Reform Notes`,
-                  summary: c.emb.constitutional_basis.split(';')[0],
-                  content: (
-                    <div style={{ display: 'grid', gap: 8 }}>
+              <div className="eyebrow-ink" style={{ marginBottom: 10 }}>Extra Notes &amp; Legal Basis</div>
+              <div className="story-details-list">
+                {comparedCountries.map((c) => (
+                  <details key={`cmp-${c.iso2}`} className="story-details">
+                    <summary>
+                      <strong>{c.name}</strong> — {c.emb.emb_model} ({formatVerifiedDate()})
+                    </summary>
+                    <div style={{ display: 'grid', gap: 8, marginTop: 12, color: 'var(--text-muted)', fontSize: '0.9rem', lineHeight: 1.6 }}>
                       <p><strong style={{ color: 'var(--text)' }}>Basis:</strong> {c.emb.constitutional_basis}</p>
                       <p><strong style={{ color: 'var(--text)' }}>Appointment:</strong> {c.emb.commissioner_appointment}</p>
-                      {c.data_notes.map((n, i) => (
+                      {c.data_notes.filter((n) => !/wikidata p150/i.test(n)).map((n, i) => (
                         <p key={i} style={{ fontSize: '0.84rem' }}>• {n}</p>
                       ))}
                     </div>
-                  ),
-                }))}
-              />
+                  </details>
+                ))}
+              </div>
             </div>
           </section>
         )}
@@ -516,16 +549,35 @@ export function KnowledgeHubPage() {
               </h2>
             </div>
 
-            <div className="search-input-wrap" style={{ maxWidth: 620, width: '100%', padding: '12px 18px' }}>
-              <Search size={16} aria-hidden="true" style={{ opacity: 0.6 }} />
-              <input
-                type="text"
-                value={searchQuery}
-                onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder="Search e.g. 'compulsory voting', 'Sainte-Laguë', 'EVM VVPAT', 'Kurultai'..."
-                aria-label="Search electoral handbook"
-              />
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10, alignItems: 'center' }}>
+              <div className="search-input-wrap" style={{ flex: '1 1 260px', maxWidth: 620, width: '100%', padding: '12px 18px' }}>
+                <Search size={16} aria-hidden="true" style={{ opacity: 0.6 }} />
+                <input
+                  type="text"
+                  value={searchQuery}
+                  onChange={(e) => {
+                    setSearchQuery(e.target.value)
+                    setAiAnswer(null)
+                  }}
+                  placeholder="Search e.g. 'compulsory voting', 'Sainte-Laguë', 'EVM VVPAT', 'Kurultai'..."
+                  aria-label="Search electoral handbook"
+                />
+              </div>
+              <button
+                type="button"
+                className="btn btn-secondary btn-sm"
+                onClick={askHandbookAi}
+                disabled={!searchQuery.trim() || aiLoading}
+              >
+                {aiLoading ? 'Synthesizing…' : 'Ask AI Synthesis'}
+              </button>
             </div>
+
+            {aiAnswer && (
+              <div className="notice-bar" style={{ marginTop: 14 }} role="status">
+                {aiAnswer}
+              </div>
+            )}
 
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, marginTop: 14, marginBottom: 28 }}>
               {SUGGESTED_QUERIES.map((sq) => (

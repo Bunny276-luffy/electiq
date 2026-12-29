@@ -232,6 +232,8 @@ export interface EditorialHeroStat {
  * Returns 4 single-numeral editorial stats (no awkward wrapped strings like
  * "543 elected (545 statutory)" inside tight columns).
  */
+const NON_DIRECTLY_ELECTED = new Set(['SA', 'BN', 'QA', 'AE', 'SY', 'AF', 'CN', 'MM', 'KW'])
+
 export function getCleanHeroStats(country: CountryRecord): EditorialHeroStat[] {
   const { elected_seats, ipu_raw_seats, structure } = country.legislature
   const seatFigure =
@@ -242,12 +244,27 @@ export function getCleanHeroStats(country: CountryRecord): EditorialHeroStat[] {
         : ipu_raw_seats !== null
           ? String(ipu_raw_seats)
           : '—'
+  const isSuspended =
+    country.legislature.chambers.length > 0 &&
+    country.legislature.chambers.every((ch) => ch.suspended)
+  const seatLabel =
+    country.emb.emb_model === 'Consultative / Municipal Framework'
+      ? 'Seats in Council'
+      : 'Seats in Parliament'
   const seatNote =
     structure === 'not_applicable'
-      ? 'Suspended / inactive assembly'
-      : elected_seats !== null && ipu_raw_seats !== null && elected_seats !== ipu_raw_seats
-        ? `Elected seats · ${ipu_raw_seats} statutory cap`
-        : `${structure} statutory seats`
+      ? 'Dissolved / inactive assembly'
+      : isSuspended
+        ? `Suspended ${structure.toLowerCase()} seats`
+        : country.iso2 === 'CN'
+          ? 'Indirectly elected NPC deputies'
+          : country.iso2 === 'AE'
+            ? '20 college-elected + 20 appointed'
+            : NON_DIRECTLY_ELECTED.has(country.iso2)
+              ? 'Appointed / transitional seats'
+              : elected_seats !== null && ipu_raw_seats !== null && elected_seats !== ipu_raw_seats
+                ? `Elected seats · ${ipu_raw_seats} statutory cap`
+                : `${structure} statutory seats`
 
   const va = country.legislature.voting_age
   const ageFigure = typeof va === 'number' ? String(va) : va === 'not_applicable' ? '—' : '—'
@@ -277,9 +294,9 @@ export function getCleanHeroStats(country: CountryRecord): EditorialHeroStat[] {
     : adminPair.detail
 
   return [
-    { label: 'Chamber Seats', figure: seatFigure, note: seatNote },
-    { label: 'Voting Age', figure: ageFigure, note: ageNote },
-    { label: 'Commission', figure: foundedFigure, note: foundedNote },
-    { label: 'Sub-National', figure: adminFigure, note: adminNote },
+    { label: seatLabel, figure: seatFigure, note: seatNote },
+    { label: 'Minimum Voting Age', figure: ageFigure, note: ageNote },
+    { label: 'Started In', figure: foundedFigure, note: foundedNote },
+    { label: 'States / Regions', figure: adminFigure, note: adminNote },
   ]
 }

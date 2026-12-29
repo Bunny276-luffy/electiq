@@ -70,11 +70,12 @@ export function TopNav() {
   }, [])
 
   useEffect(() => {
-    if (open) {
-      window.setTimeout(() => searchRef.current?.focus(), 20)
-    } else {
+    if (!open) {
       setQuery('')
+      return
     }
+    const id = window.setTimeout(() => searchRef.current?.focus(), 20)
+    return () => window.clearTimeout(id)
   }, [open])
 
   const handleSelectCountry = (iso2: string) => {
@@ -163,7 +164,7 @@ export function TopNav() {
                       aria-label="Filter countries"
                     />
                   </div>
-                  <div className="switcher-list">
+                  <div className="switcher-list" data-lenis-prevent>
                     {filtered.map((c) => (
                       <button
                         key={c.iso2}

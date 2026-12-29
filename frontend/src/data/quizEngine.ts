@@ -121,7 +121,7 @@ function buildCountryQuestions(c: CountryRecord): QuizQuestion[] {
 
   // 4. Voting age
   const ageAns = formatVotingAge(c)
-  const agePool = ['17 (or married)', '17 years', '18 years', '20 years', '21 years', '25 years', 'Not applicable', 'N/A national (18+ municipal)']
+  const agePool = ['17 years', '18 years', '20 years', '21 years', '25 years', 'Not applicable', 'N/A national (18+ municipal)']
   qs.push({
     id: `${c.iso2}-age`,
     iso2: c.iso2,
@@ -187,11 +187,12 @@ function buildCountryQuestions(c: CountryRecord): QuizQuestion[] {
 
   // 8. EMB founded year (when documented)
   if (typeof c.emb.founded_year === 'number') {
-    const yr = String(c.emb.founded_year)
-    const offsets = [-12, -5, 7, 14]
+    const baseYear = c.emb.founded_year
+    const yr = String(baseYear)
+    const offsets = [-12, -5, 7, 14, -18, -8, -3, 3]
     const distractors = offsets
-      .map((d) => c.emb.founded_year as number + d)
-      .filter((y) => y >= 1930 && y <= 2026)
+      .map((d) => baseYear + d)
+      .filter((y) => y >= 1930 && y <= 2026 && y !== baseYear)
       .slice(0, 3)
       .map(String)
     qs.push({
@@ -252,9 +253,10 @@ function buildCountryQuestions(c: CountryRecord): QuizQuestion[] {
     subregion: c.subregion,
     prompt: `Under the UN M49 geoscheme, which Asian sub-region contains ${c.name}?`,
     options: rotateDeterministic(
-      ['South Asia', 'East Asia', 'Southeast Asia', 'Central Asia', 'West Asia'].filter(
-        (s, _idx, arr) => s === c.subregion || arr.indexOf(s) < 4 || c.subregion === 'West Asia'
-      ).slice(0, 4),
+      ['South Asia', 'East Asia', 'Southeast Asia', 'Central Asia', 'West Asia']
+        .filter((s) => s !== c.subregion)
+        .slice(0, 3)
+        .concat(c.subregion),
       `${c.iso2}-sr`
     ),
     answer: c.subregion,

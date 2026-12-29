@@ -54,7 +54,7 @@ export function searchHandbook(query: string, limit = 18): HandbookHit[] {
       ['Electoral Body (EMB)', `${c.emb.name} ${c.emb.emb_model} founded ${formatFoundedYear(c.emb.founded_year)}`, 9],
       ['Constitutional Basis', `${c.emb.constitutional_basis} ${c.emb.commissioner_appointment}`, 8],
       ['Electoral System', `${c.legislature.electoral_system_type} ${c.legislature.structure} ${formatPrimarySeats(c)}`, 9],
-      ['Voting Age & Obligation', `voting age ${formatVotingAge(c)} ${formatCompulsory(c.legislature.compulsory_voting)} ${c.legislature.compulsory_voting ? 'mandatory' : 'voluntary'}`, 9],
+      ['Voting Age & Obligation', `voting age ${formatVotingAge(c)} ${formatCompulsory(c.legislature.compulsory_voting)} ${c.legislature.compulsory_voting === true ? 'mandatory' : c.legislature.compulsory_voting === false ? 'voluntary' : 'not applicable'}`, 9],
       ['Ballot & Method', c.legislature.voting_method, 8],
       ['Administrative Divisions', `${c.admin_divisions_count} ${c.admin_divisions_type}`, 7],
       ['Statutory Notes', c.data_notes.join(' '), 7],

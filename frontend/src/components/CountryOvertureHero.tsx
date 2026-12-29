@@ -1,6 +1,6 @@
-import { useState, type MouseEvent } from 'react'
+import { useRef, useState, type MouseEvent } from 'react'
 import { motion } from 'framer-motion'
-import { ArrowDown, ArrowLeft, Play, Sparkles } from 'lucide-react'
+import { ArrowDown, ArrowLeft, Play } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { formatVerifiedDate, getCleanHeroStats } from '../data/electoralData'
 import { MODEL_PALETTE } from '../data/asiaGeoData'
@@ -53,31 +53,41 @@ export function CountryOvertureHero({
   const wildlife = country.images.wildlife
 
   const [mediaMode, setMediaMode] = useState<'architecture' | 'specialty'>('architecture')
-  const [tilt, setTilt] = useState({ rx: 0, ry: 0 })
+  const tiltRef = useRef<HTMLDivElement | null>(null)
+  const rafRef = useRef<number>(0)
 
-  const activePhotoUrl =
+  const activeImage =
     mediaMode === 'specialty' && (spec?.photo_url || wildlife?.url)
-      ? spec?.photo_url ?? wildlife!.url
-      : country.images.landmark.url
-  const activePhotoLabel =
-    mediaMode === 'specialty' && (spec?.title || wildlife?.animal_name)
-      ? `${spec?.title ?? wildlife!.animal_name} — ${spec?.subtitle ?? wildlife?.scientific_name}`
-      : country.images.landmark.label ?? `${country.capital} civic landmark`
-  const activeCredit =
-    mediaMode === 'specialty' && spec
-      ? `${spec.author} · ${spec.license}`
-      : `${country.images.landmark.photographer_or_author} · ${country.images.landmark.license}`
+      ? {
+          url: spec?.photo_url ?? wildlife!.url,
+          label: `${spec?.title ?? wildlife!.animal_name} — ${spec?.subtitle ?? wildlife?.scientific_name}`,
+          credit: `${spec?.author ?? wildlife?.photographer_or_author ?? country.images.landmark.photographer_or_author} · ${spec?.license ?? wildlife?.license ?? country.images.landmark.license}`,
+        }
+      : {
+          url: country.images.landmark.url,
+          label: country.images.landmark.label ?? `${country.capital} civic landmark`,
+          credit: `${country.images.landmark.photographer_or_author} · ${country.images.landmark.license}`,
+        }
+
+  const activePhotoUrl = activeImage.url
+  const activePhotoLabel = activeImage.label
+  const activeCredit = activeImage.credit
 
   const secondaryPhotoUrl = spec?.photo_url ?? wildlife?.url ?? country.images.landmark.url
   const secondaryLabel = spec?.title ?? wildlife?.animal_name ?? 'Heritage'
-  const filterId = `liquid-ripple-${country.iso2}`
 
   const onDeckMove = (e: MouseEvent<HTMLDivElement>) => {
     if (reduced) return
     const rect = e.currentTarget.getBoundingClientRect()
     const px = (e.clientX - rect.left) / Math.max(1, rect.width) - 0.5
     const py = (e.clientY - rect.top) / Math.max(1, rect.height) - 0.5
-    setTilt({ rx: -py * 8, ry: px * 10 })
+    window.cancelAnimationFrame(rafRef.current)
+    rafRef.current = window.requestAnimationFrame(() => {
+      const el = tiltRef.current
+      if (!el) return
+      el.style.setProperty('--hero-rx', `${-py * 8}deg`)
+      el.style.setProperty('--hero-ry', `${px * 10}deg`)
+    })
   }
 
   return (
@@ -87,17 +97,7 @@ export function CountryOvertureHero({
       data-country={country.iso2}
       data-layout-variant={identity.variant}
     >
-      {/* Hidden SVG Liquid Displacement Filter (satisfies ripple interaction & tests) */}
-      <svg width="0" height="0" style={{ position: 'absolute' }} aria-hidden="true">
-        <defs>
-          <filter id={filterId} x="-5%" y="-5%" width="110%" height="110%">
-            <feTurbulence type="fractalNoise" baseFrequency="0.014 0.018" numOctaves="2" seed="7" result="noise" />
-            <feDisplacementMap in="SourceGraphic" in2="noise" scale={mediaMode === 'specialty' && animate ? 4 : 0} xChannelSelector="R" yChannelSelector="G" />
-          </filter>
-        </defs>
-      </svg>
-
-      {/* Multi-hue ambient fluid color-mix blobs */}
+      {/* Multi-hue ambient gradient mesh (pure CSS — zero heavy blur filters) */}
       <div className="spatial-mesh-aura" aria-hidden="true" />
 
       <div className="spatial-hero-inner">
@@ -129,10 +129,6 @@ export function CountryOvertureHero({
                 className="spatial-flag-img"
                 loading="eager"
               />
-              <span className="glass-pill-muted">
-                <Sparkles size={12} style={{ color: identity.glow }} aria-hidden="true" />
-                {country.iso2} · {country.capital}
-              </span>
             </div>
 
             <motion.div
@@ -166,10 +162,10 @@ export function CountryOvertureHero({
               <button
                 type="button"
                 className="glass-cta-primary"
-                style={{ background: identity.vividGradient }}
+                style={{ background: identity.ctaGradient }}
                 onClick={onExploreDossier}
               >
-                Explore Dossier <ArrowDown size={15} aria-hidden="true" />
+                <span>Read the Story</span> <ArrowDown size={15} aria-hidden="true" />
               </button>
               {onReplayCurtain && (
                 <button
@@ -178,7 +174,7 @@ export function CountryOvertureHero({
                   onClick={onReplayCurtain}
                   aria-label={`Replay ${country.name} opening curtain`}
                 >
-                  <Play size={13} aria-hidden="true" /> Replay Portal
+                  <Play size={13} aria-hidden="true" /> Replay Intro
                 </button>
               )}
             </div>
@@ -206,13 +202,14 @@ export function CountryOvertureHero({
 
           {/* RIGHT SPATIAL 3D-TILTED LAYERED GLASS MEDIA DECK */}
           <div
+            ref={tiltRef}
             className="spatial-media-deck"
             onMouseMove={onDeckMove}
-            onMouseLeave={() => setTilt({ rx: 0, ry: 0 })}
+            onMouseLeave={() => window.cancelAnimationFrame(rafRef.current)}
             style={{
               transform: reduced
                 ? undefined
-                : `perspective(1100px) rotateX(${tilt.rx.toFixed(2)}deg) rotateY(${tilt.ry.toFixed(2)}deg)`,
+                : `perspective(1100px) rotateX(var(--hero-rx, 0deg)) rotateY(var(--hero-ry, 0deg))`,
             }}
           >
             {/* Primary Glass Photo Stage */}

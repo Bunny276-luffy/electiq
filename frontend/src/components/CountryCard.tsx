@@ -65,7 +65,7 @@ export function CountryCard({ country }: CountryCardProps) {
         <div className="country-tile-emb">
           {country.emb.name}
           {wildlife && (
-            <div style={{ fontSize: '0.75rem', marginTop: 4, color: 'var(--atlas-gold)', fontWeight: 500 }}>
+            <div style={{ fontSize: '0.75rem', marginTop: 4, color: mode === 'dark' ? 'var(--atlas-gold)' : '#7E5A1B', fontWeight: 500 }}>
               Fauna: {wildlife.animal_name}
             </div>
           )}

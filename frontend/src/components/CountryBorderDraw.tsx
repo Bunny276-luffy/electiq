@@ -147,7 +147,6 @@ export function CountryBorderDraw({
 
   const gradId = `holo-glass-grad-${country.iso2}`
   const fillId = `holo-glass-fill-${country.iso2}`
-  const glowId = `holo-glass-glow-${country.iso2}`
   const morphedD =
     morphT < 0.99 ? interpolatePolygons(geo.startSamples, geo.targetSamples, morphT) : geo.d
 
@@ -167,13 +166,6 @@ export function CountryBorderDraw({
             <stop offset="0%" stopColor={inkColor} stopOpacity="0.46" />
             <stop offset="100%" stopColor={secondaryColor} stopOpacity="0.12" />
           </radialGradient>
-          <filter id={glowId} filterUnits="userSpaceOnUse" x="0" y="0" width={geo.W} height={geo.H}>
-            <feGaussianBlur stdDeviation="3.5" result="blur" />
-            <feMerge>
-              <feMergeNode in="blur" />
-              <feMergeNode in="SourceGraphic" />
-            </feMerge>
-          </filter>
         </defs>
 
         {geo.isMicro && (
@@ -196,7 +188,6 @@ export function CountryBorderDraw({
           strokeWidth={geo.isMicro ? 2.6 : 1.9}
           strokeLinejoin="round"
           strokeLinecap="round"
-          filter={`url(#${glowId})`}
         />
 
         {geo.pin && (

@@ -1,40 +1,33 @@
-import { useEffect, useRef, useState, type CSSProperties } from 'react'
+import { useCallback, useEffect, useRef, useState, type CSSProperties } from 'react'
 import { Link, useLocation, useNavigate, useParams } from 'react-router-dom'
 import { AnimatePresence, motion, useScroll, useSpring } from 'framer-motion'
 import { ArrowLeft, BookOpenCheck, Building2, Landmark, Scale } from 'lucide-react'
 import {
-  formatCleanAdminSentence,
-  formatTermYears,
   formatVerifiedDate,
   getAdjacentCountries,
   getCountryByIso2,
   getLatestIpuSnapshotDate,
   getPalette,
 } from '../data/electoralData'
-import { formatChamberRole, getCountryIdentity } from '../data/countryIdentity'
+import { getCountryIdentity } from '../data/countryIdentity'
 import { useTheme } from '../context/ThemeContext'
-import { CountryOvertureHero } from '../components/CountryOvertureHero'
-import { SeatHemicycleInteractive } from '../components/SeatHemicycleInteractive'
-import { ProportionalSeatBars } from '../components/ProportionalSeatBars'
-import { FormationFlowSVG } from '../components/FormationFlowSVG'
-import { ConstitutionalDrawer } from '../components/ConstitutionalDrawer'
-import { ConstitutionalProfileInstrument } from '../components/ConstitutionalProfileInstrument'
-import { ConstitutionalPulseBoard } from '../components/ConstitutionalPulseBoard'
-import { KazakhstanMergerShowpiece } from '../components/KazakhstanMergerShowpiece'
-import { CountryTheaterCurtain } from '../components/CountryTheaterCurtain'
-import { PastToPresentTimeline } from '../components/PastToPresentTimeline'
-import { AtmosphericVaporCanvas } from '../components/physics/AtmosphericVaporCanvas'
-import { SourcesList } from '../components/SourcesList'
 import { useMotion } from '../context/MotionContext'
-import { CountryRulesSection } from './CountryRulesSection'
+import { CountryOvertureHero } from '../components/CountryOvertureHero'
+import { CountryTheaterCurtain } from '../components/CountryTheaterCurtain'
+import { AtAGlanceVisualGrid } from '../components/story/AtAGlanceVisualGrid'
+import { ParliamentVisualBuilder } from '../components/story/ParliamentVisualBuilder'
+import { RefereeAndHistoryVisual } from '../components/story/RefereeAndHistoryVisual'
+import { CitizenVoteStory } from '../components/story/CitizenVoteStory'
+import { SourcesList } from '../components/SourcesList'
+
 
 export type ChapterId = 'overview' | 'divisions' | 'formation' | 'rules'
 
-const CHAPTERS: Array<{ id: ChapterId; label: string; short: string; icon: typeof Landmark }> = [
-  { id: 'overview', label: 'Overview', short: 'Overview', icon: Landmark },
-  { id: 'divisions', label: 'Divisions & Parliament', short: 'Parliament', icon: Building2 },
-  { id: 'formation', label: 'How It Formed', short: 'Formation', icon: BookOpenCheck },
-  { id: 'rules', label: 'Voting Rules & Process', short: 'Rules', icon: Scale },
+const SECTIONS: Array<{ id: ChapterId; label: string; short: string; icon: typeof Landmark }> = [
+  { id: 'overview', label: 'At a Glance', short: 'Glance', icon: Landmark },
+  { id: 'divisions', label: 'Lawmaking Chambers', short: 'Chambers', icon: Building2 },
+  { id: 'formation', label: 'How It Started', short: 'Started', icon: BookOpenCheck },
+  { id: 'rules', label: 'How Votes Count', short: 'Voting', icon: Scale },
 ]
 
 function routeToChapter(pathname: string): ChapterId {
@@ -55,7 +48,6 @@ export function CountryExhibitionPage() {
   const country = getCountryByIso2(iso2)
   const initialChapter = routeToChapter(location.pathname)
   const [activeChapter, setActiveChapter] = useState<ChapterId>(initialChapter)
-  const [chamberIdx, setChamberIdx] = useState(0)
   const curtainParam = new URLSearchParams(location.search).get('curtain')
   const forcedPhase = curtainParam === 'hold' || curtainParam === 'parting' ? curtainParam : undefined
   const [curtainOpen, setCurtainOpen] = useState<boolean>(
@@ -64,7 +56,6 @@ export function CountryExhibitionPage() {
   const [curtainKey, setCurtainKey] = useState(0)
 
   useEffect(() => {
-    setChamberIdx(0)
     const ch = routeToChapter(location.pathname)
     if (!reduced && (Boolean(forcedPhase) || ch === 'overview')) {
       setCurtainOpen(true)
@@ -72,7 +63,6 @@ export function CountryExhibitionPage() {
     } else {
       setCurtainOpen(false)
     }
-    // Only re-trigger theatrical curtain when switching to a NEW country ISO2
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [iso2, forcedPhase])
 
@@ -92,30 +82,36 @@ export function CountryExhibitionPage() {
     document.documentElement.style.setProperty('--country-glow', id.glow)
     document.documentElement.style.setProperty('--country-secondary', id.secondary)
     document.documentElement.style.setProperty('--country-on-primary', p.text_on_primary_hex)
-    document.title = `${country.name} (${country.native_name}) — ElectIQ Living Atlas`
+    document.title = `${country.name} (${country.native_name}) — ElectIQ`
     return () => {
       document.title = 'ElectIQ — The Living Atlas of Asian Governance'
     }
   }, [country, mode])
 
-  // Deep route scrolling (/country/:iso2/divisions, /formation, /rules)
+  const skipScrollEffectRef = useRef(false)
+  const handleCurtainComplete = useCallback(() => setCurtainOpen(false), [])
+
   useEffect(() => {
+    if (skipScrollEffectRef.current) {
+      skipScrollEffectRef.current = false
+      return
+    }
     const targetChapter = routeToChapter(location.pathname)
     setActiveChapter(targetChapter)
     if (targetChapter !== 'overview') {
       const el = sectionRefs.current[targetChapter]
       if (el && typeof el.scrollIntoView === 'function') {
-        window.setTimeout(() => {
-          el.scrollIntoView({ behavior: 'smooth', block: 'start' })
+        const id = window.setTimeout(() => {
+          el.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' })
         }, 60)
+        return () => window.clearTimeout(id)
       }
     }
-  }, [location.pathname, iso2])
+  }, [location.pathname, iso2, reduced])
 
-  // IntersectionObserver tracking active chapter while scrolling
   useEffect(() => {
     if (typeof window === 'undefined' || typeof IntersectionObserver === 'undefined') return
-    const elements = CHAPTERS.map((ch) => sectionRefs.current[ch.id]).filter(Boolean) as HTMLElement[]
+    const elements = SECTIONS.map((ch) => sectionRefs.current[ch.id]).filter(Boolean) as HTMLElement[]
     if (elements.length === 0) return
 
     const obs = new IntersectionObserver(
@@ -153,10 +149,6 @@ export function CountryExhibitionPage() {
   const palette = getPalette(country, mode)
   const identity = getCountryIdentity(country)
   const { prev, next } = getAdjacentCountries(country.iso2)
-  const chambers = country.legislature.chambers
-  const selectedChamber = chambers[chamberIdx] ?? chambers[0] ?? null
-  const primarySeats =
-    selectedChamber?.statutory_seats ?? country.legislature.ipu_raw_seats ?? country.legislature.elected_seats ?? null
   const verifiedLabel = formatVerifiedDate()
   const ipuSnapshotDate = getLatestIpuSnapshotDate(country)
   const readablePrimary = mode === 'dark' ? identity.accentDark : identity.accentLight
@@ -182,11 +174,12 @@ export function CountryExhibitionPage() {
     setActiveChapter(id)
     const targetPath = id === 'overview' ? `/country/${country.iso2}` : `/country/${country.iso2}/${id}`
     if (location.pathname !== targetPath) {
+      skipScrollEffectRef.current = true
       navigate(targetPath, { replace: true })
     }
     const el = sectionRefs.current[id]
     if (el && typeof el.scrollIntoView === 'function') {
-      el.scrollIntoView({ behavior: 'smooth', block: 'start' })
+      el.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' })
     }
   }
 
@@ -196,24 +189,19 @@ export function CountryExhibitionPage() {
         key={country.iso2}
         className="country-exhibition-shell"
         style={cssVars}
-        initial={reduced ? undefined : { opacity: 0.78 }}
+        initial={reduced ? undefined : { opacity: 0.88 }}
         animate={{ opacity: 1 }}
-        exit={reduced ? undefined : { opacity: 0.7 }}
-        transition={{ duration: reduced ? 0 : 0.24, ease: [0.22, 1, 0.36, 1] }}
+        exit={reduced ? undefined : { opacity: 0.82 }}
+        transition={{ duration: reduced ? 0 : 0.18, ease: [0.22, 1, 0.36, 1] }}
       >
-        {/* FULL-PAGE 60 FPS GASEOUS ATMOSPHERIC VAPOR MOTION CANVAS */}
-        <AtmosphericVaporCanvas primaryColor={identity.glow} secondaryColor={identity.secondary} className="vivid-ambient-canvas" />
-
-        {/* DUAL-WING NATIONAL ANIMAL THEATRICAL CURTAIN OPENING */}
         <CountryTheaterCurtain
           key={`${country.iso2}-${curtainKey}`}
           country={country}
           open={curtainOpen}
           forcedPhase={forcedPhase}
-          onComplete={() => setCurtainOpen(false)}
+          onComplete={handleCurtainComplete}
         />
 
-        {/* MUSEUM-PRINT COUNTRY EDITORIAL HERO (4 DISTINCT ARCHETYPES, UNCOVERED PHOTOS) */}
         <CountryOvertureHero
           country={country}
           skipEntrance={initialChapter !== 'overview'}
@@ -224,8 +212,8 @@ export function CountryExhibitionPage() {
           }}
         />
 
-        {/* FLOATING CENTERED FROSTED-GLASS PILL DOCK */}
-        <div className="sticky-chapter-bar floating-glass-dock-wrap" role="navigation" aria-label={`${country.name} exhibition chapters`}>
+        {/* Floating Frosted-Glass Pill Dock (strictly one of only two blurred surfaces!) */}
+        <div className="sticky-chapter-bar floating-glass-dock-wrap" role="navigation" aria-label={`${country.name} sections`}>
           {!reduced && (
             <motion.div
               className="vivid-scroll-progress"
@@ -235,17 +223,17 @@ export function CountryExhibitionPage() {
           )}
           <div className="floating-glass-dock">
             <div className="floating-dock-tabs">
-              {CHAPTERS.map((ch) => {
-                const Icon = ch.icon
-                const isActive = activeChapter === ch.id
+              {SECTIONS.map((sec) => {
+                const Icon = sec.icon
+                const isActive = activeChapter === sec.id
                 return (
                   <button
-                    key={ch.id}
+                    key={sec.id}
                     type="button"
                     onMouseDown={(e) => {
                       if (e.button === 1) e.preventDefault()
                     }}
-                    onClick={() => jumpToChapter(ch.id)}
+                    onClick={() => jumpToChapter(sec.id)}
                     aria-current={isActive ? 'location' : undefined}
                     className={`dock-chapter-btn chapter-btn ${isActive ? 'active' : ''}`}
                   >
@@ -257,13 +245,13 @@ export function CountryExhibitionPage() {
                           background: `color-mix(in srgb, ${identity.glow} 24%, rgba(255,255,255,0.12))`,
                           borderColor: `color-mix(in srgb, ${identity.glow} 52%, transparent)`,
                         }}
-                        transition={{ type: 'spring', stiffness: 420, damping: 32 }}
+                        transition={reduced ? { duration: 0 } : { type: 'spring', stiffness: 420, damping: 32 }}
                         aria-hidden="true"
                       />
                     )}
                     <Icon size={14} aria-hidden="true" style={{ position: 'relative', zIndex: 1 }} />
-                    <span className="dock-label-full" style={{ position: 'relative', zIndex: 1 }}>{ch.label}</span>
-                    <span className="dock-label-short" style={{ position: 'relative', zIndex: 1 }}>{ch.short}</span>
+                    <span className="dock-label-full" style={{ position: 'relative', zIndex: 1 }}>{sec.label}</span>
+                    <span className="dock-label-short" style={{ position: 'relative', zIndex: 1 }}>{sec.short}</span>
                   </button>
                 )
               })}
@@ -274,9 +262,8 @@ export function CountryExhibitionPage() {
           </div>
         </div>
 
-        {/* ONE CONTINUOUS EDITORIAL EXHIBITION (Subtle country-tinted reading paper!) */}
+        {/* 4 Brand-New Simple Visual Story Modules */}
         <div className="editorial-body">
-          {/* CHAPTER 1: OVERVIEW */}
           <section
             id="overview"
             data-chapter="overview"
@@ -285,47 +272,9 @@ export function CountryExhibitionPage() {
             }}
             className="exhibition-chapter"
           >
-            <div className="editorial-bento">
-              <section className="bento-cell span-2">
-                <div className="eyebrow-ink">Chapter I · Constitutional Overview</div>
-                <h2 className="bento-title">{country.official_name}</h2>
-                <p style={{ fontSize: '0.96rem', lineHeight: 1.7, color: 'var(--text-muted)', marginBottom: 16 }}>
-                  {country.emb.constitutional_basis}
-                </p>
-                <p style={{ fontSize: '0.92rem', lineHeight: 1.68, color: 'var(--text-muted)' }}>
-                  <strong style={{ color: 'var(--text)' }}>Electoral system:</strong>{' '}
-                  {country.legislature.electoral_system_type}.{' '}
-                  <strong style={{ color: 'var(--text)' }}>Ballot method:</strong>{' '}
-                  {country.legislature.voting_method}.
-                </p>
-              </section>
-
-              <section className="bento-cell">
-                <div className="eyebrow-ink">Provenance &amp; Status</div>
-                <h3 className="bento-title">Snapshot Card</h3>
-                <dl style={{ margin: 0, display: 'grid', gap: 11, fontSize: '0.84rem' }}>
-                  <div>
-                    <dt style={{ fontSize: '0.75rem', textTransform: 'uppercase', letterSpacing: '0.1em', color: 'var(--text-muted)' }}>Dataset Status</dt>
-                    <dd style={{ margin: '2px 0 0', fontWeight: 600 }}>{verifiedLabel}</dd>
-                  </div>
-                  <div>
-                    <dt style={{ fontSize: '0.75rem', textTransform: 'uppercase', letterSpacing: '0.1em', color: 'var(--text-muted)' }}>Last Election Date</dt>
-                    <dd style={{ margin: '2px 0 0', fontWeight: 600 }} className="tabular-nums">{country.legislature.last_election_date ?? 'Not applicable / pending'}</dd>
-                  </div>
-                  <div>
-                    <dt style={{ fontSize: '0.75rem', textTransform: 'uppercase', letterSpacing: '0.1em', color: 'var(--text-muted)' }}>Flag Recognition</dt>
-                    <dd style={{ margin: '2px 0 0', color: 'var(--text-muted)', fontSize: '0.8rem' }}>{country.images.flag.recognition_note ?? 'UN-recognized national flag'}</dd>
-                  </div>
-                </dl>
-              </section>
-            </div>
-
-            <ConstitutionalPulseBoard country={country} />
-
-          <ConstitutionalProfileInstrument country={country} />
+            <AtAGlanceVisualGrid country={country} />
           </section>
 
-          {/* CHAPTER 2: DIVISIONS & PARLIAMENT */}
           <section
             id="divisions"
             data-chapter="divisions"
@@ -334,107 +283,9 @@ export function CountryExhibitionPage() {
             }}
             className="exhibition-chapter"
           >
-            <div style={{ marginBottom: 24, display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', flexWrap: 'wrap', gap: 14 }}>
-              <div>
-                <div className="eyebrow-ink">Chapter II · Sub-National &amp; Parliamentary Architecture</div>
-                <h2 style={{ fontFamily: 'var(--font-serif)', fontSize: 'clamp(1.95rem, 3.3vw, 2.75rem)', fontWeight: 500, marginTop: 6 }}>
-                  Divisions &amp; Parliament of {country.name}
-                </h2>
-                <p style={{ color: 'var(--text-muted)', marginTop: 8, maxWidth: 680 }}>
-                  Organized into <strong style={{ color: 'var(--text)' }}>{formatCleanAdminSentence(country)}</strong>.
-                </p>
-              </div>
-
-              {chambers.length > 1 && (
-                <div
-                  role="tablist"
-                  aria-label="Select legislative chamber"
-                  className="glass-chamber-switcher"
-                >
-                  {chambers.map((ch, idx) => {
-                    const isAct = chamberIdx === idx
-                    return (
-                      <button
-                        key={ch.chamber_code || ch.name}
-                        type="button"
-                        role="tab"
-                        aria-selected={isAct}
-                        onMouseDown={(e) => {
-                          if (e.button === 1) e.preventDefault()
-                        }}
-                        onClick={() => setChamberIdx(idx)}
-                        className={`glass-chamber-tab ${isAct ? 'is-active' : ''}`}
-                      >
-                        {isAct && (
-                          <motion.span
-                            layoutId={`chamber-morph-pill-${country.iso2}`}
-                            className="glass-chamber-pill"
-                            style={{ background: identity.vividGradient }}
-                            transition={{ type: 'spring', stiffness: 400, damping: 32 }}
-                            aria-hidden="true"
-                          />
-                        )}
-                        <span style={{ position: 'relative', zIndex: 1 }}>
-                          {idx === 0 ? 'Lower Chamber' : 'Upper Chamber'}
-                        </span>
-                      </button>
-                    )
-                  })}
-                </div>
-              )}
-            </div>
-
-            <div className="editorial-bento">
-              {primarySeats && primarySeats > 0 && (
-                <section className="bento-cell span-2">
-                  <SeatHemicycleInteractive
-                    key={selectedChamber?.chamber_code || country.iso2}
-                    title={selectedChamber?.name ?? 'Primary Chamber'}
-                    subtitle={selectedChamber?.role ?? country.legislature.structure}
-                    totalSeats={primarySeats}
-                    electedSeats={chamberIdx === 0 ? country.legislature.elected_seats : undefined}
-                    accentHex="var(--country-primary)"
-                    allowSimulator={country.emb.emb_model !== 'Consultative / Municipal Framework' && country.iso2 !== 'AF'}
-                  />
-                </section>
-              )}
-              <section className="bento-cell">
-                <div className="eyebrow-ink">Proportional Breakdown</div>
-                <h3 className="bento-title">Seats &amp; Representation</h3>
-                <ProportionalSeatBars country={country} />
-              </section>
-            </div>
-
-            {country.iso2 === 'KZ' && <KazakhstanMergerShowpiece />}
-
-            {country.legislature.chambers.length > 0 && (
-              <div style={{ marginTop: 22 }}>
-                <ConstitutionalDrawer
-                  label={`${country.name} chamber metadata drawers`}
-                  items={country.legislature.chambers.map((ch) => ({
-                    id: ch.chamber_code,
-                    eyebrow: `IPU Code: ${ch.chamber_code}`,
-                    title: ch.name,
-                    summary: `${formatChamberRole(ch.role)} · ${ch.statutory_seats ?? 'N/A'} statutory seats`,
-                    content: (
-                      <p>
-                        Role: <strong style={{ color: 'var(--text)' }}>{formatChamberRole(ch.role)}</strong> · Term:{' '}
-                        <strong style={{ color: 'var(--text)' }}>{formatTermYears(ch.term_years)}</strong> · Voting age:{' '}
-                        <strong style={{ color: 'var(--text)' }}>{ch.voting_age ?? 'N/A'}</strong> · Last election:{' '}
-                        <strong style={{ color: 'var(--text)' }}>{ch.last_election_date ?? 'Not recorded'}</strong>
-                        {ch.women_representation_pct !== null
-                          ? ` · Women in chamber: ${ch.women_representation_pct.toFixed(1)}%`
-                          : ''}
-                        {ch.suspended ? ' · Currently marked suspended in IPU Parline.' : ''}
-                      </p>
-                    ),
-                  }))}
-                />
-              </div>
-            )}
+            <ParliamentVisualBuilder country={country} />
           </section>
 
-          {/* CHAPTER 3: HOW IT FORMED */}
           <section
             id="formation"
             data-chapter="formation"
@@ -443,44 +294,9 @@ export function CountryExhibitionPage() {
             }}
             className="exhibition-chapter"
           >
-            <div style={{ marginBottom: 24 }}>
-              <div className="eyebrow-ink">Chapter III · Institutional Origins &amp; Oversight</div>
-              <h2 style={{ fontFamily: 'var(--font-serif)', fontSize: 'clamp(1.95rem, 3.3vw, 2.75rem)', fontWeight: 500, marginTop: 6 }}>
-                How {country.emb.name} Formed
-              </h2>
-            </div>
-
-            <FormationFlowSVG country={country} />
-
-            <PastToPresentTimeline country={country} />
-
-            <div style={{ marginTop: 22 }}>
-              <ConstitutionalDrawer
-                label={`${country.name} institutional detail drawers`}
-                items={[
-                  {
-                    id: 'mandate',
-                    eyebrow: 'Legal Mandate',
-                    title: 'Constitutional & Statutory Mandate',
-                    summary: country.emb.constitutional_basis.split(';')[0],
-                    content: <p>{country.emb.constitutional_basis}</p>,
-                  },
-                  {
-                    id: 'appointment',
-                    eyebrow: 'Selection Rule',
-                    title: 'How Commissioners & Leaders Are Appointed',
-                    summary:
-                      country.emb.commissioner_appointment.length > 92
-                        ? `${country.emb.commissioner_appointment.slice(0, country.emb.commissioner_appointment.lastIndexOf(' ', 92))}…`
-                        : country.emb.commissioner_appointment,
-                    content: <p>{country.emb.commissioner_appointment}</p>,
-                  },
-                ]}
-              />
-            </div>
+            <RefereeAndHistoryVisual country={country} />
           </section>
 
-          {/* CHAPTER 4: VOTING RULES & ADAPTIVE CITIZEN JOURNEY */}
           <section
             id="rules"
             data-chapter="rules"
@@ -489,7 +305,7 @@ export function CountryExhibitionPage() {
             }}
             className="exhibition-chapter"
           >
-            <CountryRulesSection country={country} />
+            <CitizenVoteStory country={country} />
           </section>
 
           <SourcesList
@@ -498,15 +314,15 @@ export function CountryExhibitionPage() {
             ipuSnapshotDate={ipuSnapshotDate}
           />
 
-          <p style={{ marginTop: 28, fontSize: '0.75rem', color: 'var(--text-muted)', fontStyle: 'italic' }}>
-            Cultural design note — {country.theme.motif_caption} · {verifiedLabel}
+          <p style={{ marginTop: 22, fontSize: '0.75rem', color: 'var(--text-muted)', fontStyle: 'italic' }}>
+            {country.theme.motif_caption} · {verifiedLabel}
           </p>
 
           <nav className="adjacent-nav" aria-label="Adjacent Asian states">
             <Link to={`/country/${prev.iso2}`} className="adjacent-link">
-              <img src={prev.images.flag.url} alt="" style={{ width: 28, height: 18, objectFit: 'cover', borderRadius: 2 }} />
+              <img src={prev.images.flag.url} alt="" style={{ width: 28, height: 18, objectFit: 'cover', borderRadius: 4 }} />
               <div>
-                <div style={{ fontSize: '0.75rem', textTransform: 'uppercase', letterSpacing: '0.12em', color: 'var(--text-muted)' }}>
+                <div style={{ fontSize: '0.75rem', textTransform: 'uppercase', letterSpacing: '0.1em', color: 'var(--text-muted)' }}>
                   ← Previous
                 </div>
                 <div style={{ fontFamily: 'var(--font-serif)', fontSize: '1.15rem', fontWeight: 600 }}>{prev.name}</div>
@@ -515,12 +331,12 @@ export function CountryExhibitionPage() {
 
             <Link to={`/country/${next.iso2}`} className="adjacent-link" style={{ marginLeft: 'auto', textAlign: 'right' }}>
               <div>
-                <div style={{ fontSize: '0.75rem', textTransform: 'uppercase', letterSpacing: '0.12em', color: 'var(--text-muted)' }}>
+                <div style={{ fontSize: '0.75rem', textTransform: 'uppercase', letterSpacing: '0.1em', color: 'var(--text-muted)' }}>
                   Next →
                 </div>
                 <div style={{ fontFamily: 'var(--font-serif)', fontSize: '1.15rem', fontWeight: 600 }}>{next.name}</div>
               </div>
-              <img src={next.images.flag.url} alt="" style={{ width: 28, height: 18, objectFit: 'cover', borderRadius: 2 }} />
+              <img src={next.images.flag.url} alt="" style={{ width: 28, height: 18, objectFit: 'cover', borderRadius: 4 }} />
             </Link>
           </nav>
         </div>
