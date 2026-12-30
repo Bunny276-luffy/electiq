@@ -27,8 +27,8 @@ export function TerracedSanctuaryCascadeLayout({
 }: FormationProps) {
   const f = useFormationData(country, texture, surfaceMode)
   const terraceA = f.landmark.url
-  const terraceB = f.spec?.photo_url ?? f.vault[0]?.url ?? f.landmark.url
-  const terraceC = f.vault[0]?.url ?? f.vault[1]?.url ?? f.landmark.url
+  const terraceB = f.vault[0]?.url ?? f.landmark.url
+  const terraceC = f.vault[1]?.url ?? f.vault[0]?.url ?? f.landmark.url
   const chamberMetrics = f.chambers.map((ch, idx) => ({
     label: idx === 0 ? f.loc.chamber_name : ch.name,
     seats: idx === 0 && country.legislature.elected_seats && country.legislature.elected_seats > 0
@@ -68,10 +68,10 @@ export function TerracedSanctuaryCascadeLayout({
               <img src={terraceA} alt={f.landmark.label ?? f.loc.name} loading="eager" />
             </figure>
             <figure className="fm06-terrace-step step-mid mv-thumb-wrap">
-              <img src={terraceB} alt={f.spec?.title ?? f.loc.name} loading="eager" />
+              <img src={terraceB} alt={f.vault[0]?.title ?? f.loc.name} loading="eager" />
             </figure>
             <figure className="fm06-terrace-step step-high mv-thumb-wrap">
-              <img src={terraceC} alt={f.vault[0]?.title ?? f.loc.capital} loading="eager" />
+              <img src={terraceC} alt={f.vault[1]?.title ?? f.loc.capital} loading="eager" />
             </figure>
           </div>
         </div>

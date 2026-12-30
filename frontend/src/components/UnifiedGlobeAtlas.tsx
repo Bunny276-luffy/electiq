@@ -2,18 +2,18 @@ import { useMemo, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
 import { ArrowRight, X } from 'lucide-react'
-import {
-  EMB_MODELS,
-  getGovernanceCounts,
-} from '../data/electoralData'
-import { EMB_MODEL_COLORS } from '../data/asiaGeoData'
+import { getSubregionCounts } from '../data/electoralData'
+import { HERITAGE_REALMS, REALM_BY_SUBREGION } from '../data/heritageRealms'
+import { getCountryCulture } from '../data/countryCulture48'
 import { useI18n } from '../i18n/I18nContext'
 import { AsiaGlobe3D } from './AsiaGlobe3D'
-import type { CountryRecord, EmbModel } from '../types/electiq'
+import type { CountryRecord, EmbModel, Subregion } from '../types/electiq'
 
 interface SharedAtlasState {
   activeModel: EmbModel | 'ALL'
   setActiveModel: (m: EmbModel | 'ALL') => void
+  activeRealm: Subregion | 'ALL'
+  setActiveRealm: (r: Subregion | 'ALL') => void
   selectedIso: string
   setSelectedIso: (iso: string) => void
   onTapPreview: (c: CountryRecord | null) => void
@@ -23,12 +23,15 @@ interface SharedAtlasState {
 export function useSharedAsiaAtlas() {
   const navigate = useNavigate()
   const [activeModel, setActiveModel] = useState<EmbModel | 'ALL'>('ALL')
+  const [activeRealm, setActiveRealm] = useState<Subregion | 'ALL'>('ALL')
   const [selectedIso, setSelectedIso] = useState<string>('IN')
   const [tapPreview, setTapPreview] = useState<CountryRecord | null>(null)
   const onEnterCountry = (iso2: string) => navigate(`/country/${iso2}`)
   return {
     activeModel,
     setActiveModel,
+    activeRealm,
+    setActiveRealm,
     selectedIso,
     setSelectedIso,
     tapPreview,
@@ -37,42 +40,65 @@ export function useSharedAsiaAtlas() {
   }
 }
 
-export function GovernanceLegendBar({
-  activeModel,
-  setActiveModel,
+/**
+ * 5 Cultural & Architectural Heritage Realms Filter Bar
+ * (Used identically across 3D Rotating Globe and 2D Vector Map.)
+ */
+export function HeritageRealmLegendBar({
+  activeRealm,
+  setActiveRealm,
 }: {
-  activeModel: EmbModel | 'ALL'
-  setActiveModel: (m: EmbModel | 'ALL') => void
+  activeRealm: Subregion | 'ALL'
+  setActiveRealm: (r: Subregion | 'ALL') => void
 }) {
-  const counts = useMemo(() => getGovernanceCounts(), [])
-  const { t, formatModel } = useI18n()
+  const counts = useMemo(() => getSubregionCounts(), [])
+  const { t } = useI18n()
   return (
-    <div className="asia-map-legend" role="group" aria-label="4-Governance-Model Color Key">
+    <div className="asia-map-legend" role="group" aria-label="5 Cultural & Architectural Heritage Realms" data-realm-legend="true">
       <button
         type="button"
-        className={`legend-pill ${activeModel === 'ALL' ? 'active' : ''}`}
-        onClick={() => setActiveModel('ALL')}
+        className={`legend-pill ${activeRealm === 'ALL' ? 'active' : ''}`}
+        onClick={() => setActiveRealm('ALL')}
       >
         {t('legend_all')}
       </button>
-      {EMB_MODELS.map((m) => (
+      {HERITAGE_REALMS.map((realm) => (
         <button
-          key={m}
+          key={realm.id}
           type="button"
-          className={`legend-pill ${activeModel === m ? 'active' : ''}`}
-          data-model-color={EMB_MODEL_COLORS[m]}
+          className={`legend-pill ${activeRealm === realm.id ? 'active' : ''}`}
+          data-realm-id={realm.id}
+          data-model-color={realm.color}
           style={
-            activeModel === m
-              ? { borderColor: EMB_MODEL_COLORS[m], color: EMB_MODEL_COLORS[m] }
+            activeRealm === realm.id
+              ? { borderColor: realm.color, color: realm.color }
               : undefined
           }
-          onClick={() => setActiveModel(activeModel === m ? 'ALL' : m)}
+          onClick={() => setActiveRealm(activeRealm === realm.id ? 'ALL' : realm.id)}
         >
-          <span className="legend-dot" style={{ background: EMB_MODEL_COLORS[m] }} />
-          {formatModel(m, true)} <strong className="tabular-nums">{counts[m]}</strong>
+          <span className="legend-dot" style={{ background: realm.color }} />
+          {realm.short} <strong className="tabular-nums">{counts[realm.id] ?? 0}</strong>
         </button>
       ))}
     </div>
+  )
+}
+
+export function GovernanceLegendBar({
+  activeRealm = 'ALL',
+  setActiveRealm,
+}: {
+  activeModel?: EmbModel | 'ALL'
+  setActiveModel?: (m: EmbModel | 'ALL') => void
+  activeRealm?: Subregion | 'ALL'
+  setActiveRealm?: (r: Subregion | 'ALL') => void
+}) {
+  const [localRealm, setLocalRealm] = useState<Subregion | 'ALL'>('ALL')
+  return (
+    <HeritageRealmLegendBar
+      activeRealm={setActiveRealm ? activeRealm : localRealm}
+      setActiveRealm={setActiveRealm ?? setLocalRealm}
+    />
   )
 }
 
@@ -140,11 +166,11 @@ export function MobileTapPreviewSheet({
               <div style={{ fontFamily: 'var(--font-serif)', fontSize: '1.4rem', fontWeight: 600, lineHeight: 1.05 }}>
                 {tapPreview.name}
               </div>
-              <div style={{ fontSize: '0.78rem', color: 'var(--atlas-gold)', fontStyle: 'italic' }}>
-                {tapPreview.native_name} · {tapPreview.emb.emb_model}
+              <div style={{ fontSize: '0.78rem', color: REALM_BY_SUBREGION[tapPreview.subregion].color, fontStyle: 'italic' }}>
+                {tapPreview.native_name} · {REALM_BY_SUBREGION[tapPreview.subregion].short}
               </div>
               <div style={{ fontSize: '0.78rem', color: 'var(--atlas-ivory-muted)', marginTop: 4 }}>
-                {tapPreview.emb.name}
+                {getCountryCulture(tapPreview.iso2).wonderName}
               </div>
             </div>
             <button

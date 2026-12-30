@@ -1,25 +1,26 @@
 import { useEffect, useMemo, useRef } from 'react'
 import type { Position } from 'geojson'
-import { ALL_COUNTRIES } from '../data/electoralData'
-import { ASIA_GEO, EMB_MODEL_COLORS } from '../data/asiaGeoData'
+import { ASIA_GEO } from '../data/asiaGeoData'
+import { REALM_COLORS } from '../data/heritageRealms'
 import { useMotion } from '../context/MotionContext'
-import { findAsiaCountryAtLatLon } from '../utils/asiaPointInPolygon'
 import type { MultiverseMode } from '../store/useAtlasStore'
-import type { CountryRecord, EmbModel } from '../types/electiq'
+import type { CountryRecord, EmbModel, Subregion } from '../types/electiq'
 
 interface Canvas2DGlobe3DProps {
   compact?: boolean
   activeModel: EmbModel | 'ALL'
-  selectedIso: string
+  activeRealm?: Subregion | 'ALL'
+  selectedIso?: string
   multiverseMode: MultiverseMode
   paused: boolean
-  onSelectCountry: (c: CountryRecord, viaTap: boolean) => void
-  onHoverIso: (iso: string | null) => void
+  onSelectCountry?: (c: CountryRecord, viaTap: boolean) => void
+  onHoverIso?: (iso: string | null) => void
 }
 
 const TEX_W = 512
 const TEX_H = 256
-const SPHERE_RES = 320
+const SPHERE_RES = 360
+const CANVAS_GLOBE_ROTATION_SPEED = 0.02
 
 function latLonUnit(lat: number, lon: number): [number, number, number] {
   const phi = ((90 - lat) * Math.PI) / 180
@@ -83,11 +84,9 @@ function loadTextureUint32(src: string): Promise<Uint32Array | null> {
 export function Canvas2DGlobe3D({
   compact = false,
   activeModel,
-  selectedIso,
+  activeRealm = 'ALL',
   multiverseMode,
   paused,
-  onSelectCountry,
-  onHoverIso,
 }: Canvas2DGlobe3DProps) {
   const { reduced } = useMotion()
   const canvasRef = useRef<HTMLCanvasElement>(null)
@@ -100,45 +99,38 @@ export function Canvas2DGlobe3D({
 
   const stateRef = useRef({
     activeModel,
-    selectedIso,
+    activeRealm,
     multiverseMode,
     paused,
     reduced,
   })
-  const prevStateSnap = `${activeModel}|${selectedIso}|${paused}|${reduced}`
+  const prevStateSnap = `${activeModel}|${activeRealm}|${paused}|${reduced}`
   const lastSnapRef = useRef(prevStateSnap)
   if (lastSnapRef.current !== prevStateSnap) {
     lastSnapRef.current = prevStateSnap
     dirtyRef.current = true
   }
-  stateRef.current = { activeModel, selectedIso, multiverseMode, paused, reduced }
-
-  const onSelectRef = useRef(onSelectCountry)
-  const onHoverRef = useRef(onHoverIso)
-  onSelectRef.current = onSelectCountry
-  onHoverRef.current = onHoverIso
-
-  const countryByIso = useMemo(() => new Map(ALL_COUNTRIES.map((c) => [c.iso2, c])), [])
+  stateRef.current = { activeModel, activeRealm, multiverseMode, paused, reduced }
 
   const geoRings = useMemo(() => {
-    const out: Array<{ iso2: string; model: EmbModel; pts: Array<[number, number, number]> }> = []
-    const pushRing = (iso2: string, model: EmbModel, ring: Position[]) => {
+    const out: Array<{ iso2: string; model: EmbModel; subregion: Subregion; pts: Array<[number, number, number]> }> = []
+    const pushRing = (iso2: string, model: EmbModel, subregion: Subregion, ring: Position[]) => {
       const step = ring.length > 120 ? 3 : ring.length > 50 ? 2 : 1
       const pts: Array<[number, number, number]> = []
       for (let i = 0; i < ring.length; i += step) {
         const [lon, lat] = ring[i]
         pts.push(latLonUnit(lat, lon))
       }
-      if (pts.length > 2) out.push({ iso2, model, pts })
+      if (pts.length > 2) out.push({ iso2, model, subregion, pts })
     }
     for (const f of ASIA_GEO.features) {
       const g = f.geometry
-      const props = f.properties as { iso2: string; emb_model: EmbModel }
+      const props = f.properties as { iso2: string; emb_model: EmbModel; subregion: Subregion }
       if (!g || !props?.iso2) continue
       if (g.type === 'Polygon') {
-        g.coordinates.forEach((r) => pushRing(props.iso2, props.emb_model, r))
+        g.coordinates.forEach((r) => pushRing(props.iso2, props.emb_model, props.subregion, r))
       } else if (g.type === 'MultiPolygon') {
-        g.coordinates.forEach((poly) => poly.forEach((r) => pushRing(props.iso2, props.emb_model, r)))
+        g.coordinates.forEach((poly) => poly.forEach((r) => pushRing(props.iso2, props.emb_model, props.subregion, r)))
       }
     }
     return out
@@ -218,7 +210,7 @@ export function Canvas2DGlobe3D({
       }
     }
 
-    const height = compact ? 370 : 500
+    const height = compact ? 436 : 590
     const resize = () => {
       const w = Math.max(100, wrap.clientWidth || 560)
       const dpr = Math.min(window.devicePixelRatio || 1, 2)
@@ -250,92 +242,39 @@ export function Canvas2DGlobe3D({
     let pitch = Math.asin(Math.max(-1, Math.min(1, asiaCenter[1]))) * 0.65
 
     let dragging = false
-    let moved = false
     let lastX = 0
     let lastY = 0
-    let hoveredIso: string | null = null
     let lastRenderedYaw = 999
     let lastRenderedPitch = 999
     let lastHadDay = false
 
-    const hitTestLatLon = (clientX: number, clientY: number): string | null => {
-      const rect = canvas.getBoundingClientRect()
-      const w = Math.max(1, rect.width)
-      const cx = w / 2
-      const cy = height / 2
-      const R = Math.min(w, height) * 0.42
-      if (R < 1) return null
-      const nx = (clientX - rect.left - cx) / R
-      const ny = (cy - (clientY - rect.top)) / R
-      const r2 = nx * nx + ny * ny
-      if (!Number.isFinite(r2) || r2 > 1) return null
-      const nz = Math.sqrt(Math.max(0, 1 - r2))
-
-      const cyaw = Math.cos(yaw)
-      const syaw = Math.sin(yaw)
-      const cp = Math.cos(pitch)
-      const sp = Math.sin(pitch)
-      const y1 = ny * cp + nz * sp
-      const z1 = -ny * sp + nz * cp
-      const wx = nx * cyaw - z1 * syaw
-      const wz = nx * syaw + z1 * cyaw
-      const lat = (Math.asin(Math.max(-1, Math.min(1, y1))) * 180) / Math.PI
-      let theta = Math.atan2(wz, -wx)
-      if (theta < 0) theta += Math.PI * 2
-      const lon = (theta * 180) / Math.PI - 180
-      return findAsiaCountryAtLatLon(lat, lon)
-    }
-
+    // Pure drag-to-orbit only: zero per-country hover hit-testing or click redirection
     const onDown = (e: PointerEvent) => {
       dragging = true
-      moved = false
+      lastX = e.clientX
+      lastY = e.clientY
+      canvas.style.cursor = 'grabbing'
+      dirtyRef.current = true
+    }
+    const onMove = (e: PointerEvent) => {
+      if (!dragging) return
+      const dx = e.clientX - lastX
+      const dy = e.clientY - lastY
+      yaw += dx * 0.0062
+      pitch = Math.max(-0.9, Math.min(0.9, pitch + dy * 0.0052))
       lastX = e.clientX
       lastY = e.clientY
       dirtyRef.current = true
     }
-    const onMove = (e: PointerEvent) => {
-      if (dragging) {
-        const dx = e.clientX - lastX
-        const dy = e.clientY - lastY
-        if (Math.abs(dx) + Math.abs(dy) > 2) moved = true
-        yaw += dx * 0.0062
-        pitch = Math.max(-0.9, Math.min(0.9, pitch + dy * 0.0052))
-        lastX = e.clientX
-        lastY = e.clientY
-        dirtyRef.current = true
-        return
-      }
-      const nextIso = hitTestLatLon(e.clientX, e.clientY)
-      if (nextIso !== hoveredIso) {
-        hoveredIso = nextIso
-        dirtyRef.current = true
-        onHoverRef.current(nextIso)
-        canvas.style.cursor = nextIso ? 'pointer' : 'grab'
-      }
-    }
-    const onLeave = () => {
-      if (hoveredIso !== null) {
-        hoveredIso = null
-        dirtyRef.current = true
-        onHoverRef.current(null)
-      }
-    }
-    const onUp = (e: PointerEvent) => {
-      if (dragging && !moved) {
-        const hitIso = hitTestLatLon(e.clientX, e.clientY)
-        if (hitIso) {
-          const found = countryByIso.get(hitIso)
-          if (found) onSelectRef.current(found, true)
-        }
-      }
+    const onUp = () => {
       dragging = false
+      canvas.style.cursor = 'grab'
     }
 
     canvas.style.cursor = 'grab'
     canvas.style.touchAction = 'none'
     canvas.addEventListener('pointerdown', onDown)
     canvas.addEventListener('pointermove', onMove)
-    canvas.addEventListener('pointerleave', onLeave)
     window.addEventListener('pointerup', onUp)
 
     const invTwoPi = 1 / (Math.PI * 2)
@@ -416,21 +355,21 @@ export function Canvas2DGlobe3D({
 
     const renderFrame = (snapYaw: number, snapPitch: number) => {
       const st = stateRef.current
-      const w = wrap.clientWidth || 560
+      const w = wrap.clientWidth || 640
       const cx = w / 2
       const cy = height / 2
-      const R = Math.min(w, height) * 0.42
+      const R = Math.min(w, height) * 0.415
 
       ctx.clearRect(0, 0, w, height)
 
-      // 1. Rayleigh Fresnel atmospheric corona
-      const halo = ctx.createRadialGradient(cx, cy, R * 0.88, cx, cy, R * 1.24)
+      // 1. Rayleigh Fresnel atmospheric corona (sized to never clip container edges)
+      const halo = ctx.createRadialGradient(cx, cy, R * 0.88, cx, cy, R * 1.19)
       halo.addColorStop(0, 'rgba(59,130,246,0.34)')
       halo.addColorStop(0.42, 'rgba(224,191,120,0.16)')
       halo.addColorStop(1, 'rgba(5,9,18,0)')
       ctx.fillStyle = halo
       ctx.beginPath()
-      ctx.arc(cx, cy, R * 1.24, 0, Math.PI * 2)
+      ctx.arc(cx, cy, R * 1.19, 0, Math.PI * 2)
       ctx.fill()
 
       // 2. NASA Textured 3D Sphere blit
@@ -487,15 +426,9 @@ export function Canvas2DGlobe3D({
         ctx.stroke()
       }
 
-      // 4. Sovereign Border Outlines ONLY — ZERO dots, ZERO pins, ZERO rings!
-      const focusedRings: Array<typeof geoRings[number]> = []
+      // 4. Sovereign Border Outlines ONLY — global 5-Realm Cultural filter highlights (zero hover/click flicker!)
       for (const ring of geoRings) {
-        const isFocus = ring.iso2 === st.selectedIso || ring.iso2 === hoveredIso
-        if (isFocus) {
-          focusedRings.push(ring)
-          continue
-        }
-        const matchesFilter = st.activeModel !== 'ALL' && ring.model === st.activeModel
+        const matchesFilter = st.activeRealm !== 'ALL' && ring.subregion === st.activeRealm
         ctx.beginPath()
         let pen = false
         let hasVisible = false
@@ -510,44 +443,16 @@ export function Canvas2DGlobe3D({
         }
         if (hasVisible) {
           if (matchesFilter) {
-            const c = EMB_MODEL_COLORS[ring.model]
-            ctx.fillStyle = `${c}24`
+            const c = REALM_COLORS[ring.subregion]
+            ctx.fillStyle = `${c}2c`
             ctx.fill()
             ctx.strokeStyle = c
-            ctx.lineWidth = 1.2
+            ctx.lineWidth = 1.45
           } else {
-            ctx.strokeStyle = st.activeModel === 'ALL' ? 'rgba(224,191,120,0.58)' : 'rgba(224,191,120,0.16)'
-            ctx.lineWidth = 0.72
+            ctx.strokeStyle = st.activeRealm === 'ALL' ? 'rgba(224,191,120,0.6)' : 'rgba(224,191,120,0.16)'
+            ctx.lineWidth = 0.78
           }
           ctx.stroke()
-        }
-      }
-
-      // Render hovered / selected sovereign border glow on top
-      for (const ring of focusedRings) {
-        ctx.beginPath()
-        let pen = false
-        let hasVisible = false
-        for (const u of ring.pts) {
-          const [rx, ry, rz] = rotYawPitch(u[0], u[1], u[2], snapYaw, snapPitch)
-          if (rz > 0.02) {
-            const px = cx + rx * R
-            const py = cy - ry * R
-            if (!pen) { ctx.moveTo(px, py); pen = true } else ctx.lineTo(px, py)
-            hasVisible = true
-          } else pen = false
-        }
-        if (hasVisible) {
-          const accent = ring.iso2 === hoveredIso ? '#fde68a' : EMB_MODEL_COLORS[ring.model]
-          ctx.save()
-          ctx.fillStyle = `${accent}2c`
-          ctx.fill()
-          ctx.strokeStyle = accent
-          ctx.lineWidth = 2.0
-          ctx.shadowColor = accent
-          ctx.shadowBlur = 10
-          ctx.stroke()
-          ctx.restore()
         }
       }
     }
@@ -561,7 +466,7 @@ export function Canvas2DGlobe3D({
       const st = stateRef.current
       if (document.hidden || (!inViewRef.current && !dragging && !dirtyRef.current)) return
       if (!dragging && !st.paused && !st.reduced) {
-        yaw += 0.055 * dt
+        yaw += CANVAS_GLOBE_ROTATION_SPEED * dt
         dirtyRef.current = true
       }
       if (!dirtyRef.current) return
@@ -578,10 +483,9 @@ export function Canvas2DGlobe3D({
       ro?.disconnect()
       canvas.removeEventListener('pointerdown', onDown)
       canvas.removeEventListener('pointermove', onMove)
-      canvas.removeEventListener('pointerleave', onLeave)
       window.removeEventListener('pointerup', onUp)
     }
-  }, [compact, countryByIso, geoRings])
+  }, [compact, geoRings])
 
   return (
     <div
@@ -590,7 +494,9 @@ export function Canvas2DGlobe3D({
       data-globe-renderer="canvas2d-nasa"
       data-nasa-textures-loaded={texReadyRef.current ? 'true' : 'false'}
       data-pins-removed="true"
-      aria-label="Interactive 3D Photorealistic Sphere of Asia with glowing sovereign borders"
+      data-country-interaction="disabled"
+      data-rotation-speed={CANVAS_GLOBE_ROTATION_SPEED}
+      aria-label="Interactive 3D Photorealistic Sphere of Asia — drag to orbit"
     >
       <canvas ref={canvasRef} style={{ display: 'block', width: '100%' }} />
     </div>

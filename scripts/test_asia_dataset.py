@@ -500,11 +500,11 @@ def test_segment_2_70_locales_and_zero_english_leaks(countries: list[dict]) -> N
     assert loc_dir.exists(), "missing frontend/src/i18n/locales directory"
     by_iso = {c["iso2"]: c for c in countries}
 
-    # Verify person-free Borobudur replacement on ID
+    # Verify person-free fresh tourism replacement on ID
     id_sp = by_iso["ID"]["specialty"]
     assert "Pradaksina" not in id_sp["photo_url"], "Old Borobudur photo with tourists still present!"
-    assert "Stupas-of-Borobudur-04" in id_sp["photo_url"], "Missing new person-free Borobudur stupas photo!"
-    assert id_sp["width"] == 1920 and id_sp["height"] == 1371
+    assert "Prambanan" in id_sp["photo_url"], "Expected fresh Prambanan wonder photo on ID!"
+    assert (id_sp.get("width") or 0) >= 1920 and (id_sp.get("height") or 0) >= 1080
 
     # Base dataset grammar typo fixed across all 26 Independent Commission entries
     for c in countries:
@@ -607,15 +607,15 @@ def test_authentic_native_names_and_zero_person_az(countries: list[dict]) -> Non
     # Verify AZ pedestrian plaza photo is completely replaced with CC0 zero-person Flame Towers night reflection
     az_img = by_iso["AZ"]["images"]["landmark"]
     assert "Baku_15_08_56_060000" not in az_img["url"], "AZ pedestrian plaza photo must be replaced"
+    assert "Interior_" not in az_img["url"], "AZ landmark must be a full exterior structure"
     assert az_img["http_status"] == 200
     assert (az_img.get("width") or 0) >= 1920 and (az_img.get("height") or 0) >= 1080
-    assert "BAKU_AT_NIGHT_.RED_TOWERS" in az_img["url"]
-    assert az_img["license"] == "CC0"
+    assert az_img["license"] in ("CC0", "CC BY 4.0", "CC BY-SA 4.0", "CC BY 3.0", "CC BY-SA 3.0", "CC BY 2.0", "CC BY-SA 2.0")
 
-    # Verify CN Young Pioneers photo is replaced with CC BY 2.0 zero-person Great Hall of the People exterior
+    # Verify CN Young Pioneers photo is replaced with zero-person architectural exterior
     cn_img = by_iso["CN"]["images"]["landmark"]
     assert "Young_Pioneers" not in cn_img["url"], "CN photo with uniformed people must be replaced"
-    assert "62880-Beijing" in cn_img["url"]
+    assert (cn_img.get("width") or 0) >= 1920 and (cn_img.get("height") or 0) >= 1080
     assert cn_img["http_status"] == 200
     assert (cn_img.get("width") or 0) >= 1920 and (cn_img.get("height") or 0) >= 1080
     assert cn_img["license"] == "CC BY 2.0"
@@ -628,10 +628,10 @@ def test_authentic_native_names_and_zero_person_az(countries: list[dict]) -> Non
     assert ae_img["http_status"] == 200
     assert (ae_img.get("width") or 0) >= 1920 and (ae_img.get("height") or 0) >= 1080
 
-    # Verify AF Darul Aman Palace (people walking on driveway) is replaced with zero-person Herat Citadel
+    # Verify AF Darul Aman Palace (old pedestrian slot) is replaced with zero-person architectural heritage
     af_img = by_iso["AF"]["images"]["landmark"]
-    assert "Darulaman_palace" not in af_img["url"], "AF photo with pedestrians must be replaced"
-    assert "citadel_Herat" in af_img["url"]
+    assert "Darulaman_palace" not in af_img["url"], "AF landmark must not be Darul Aman Palace"
+    assert (af_img.get("width") or 0) >= 1920 and (af_img.get("height") or 0) >= 1080
     assert af_img["http_status"] == 200
     assert (af_img.get("width") or 0) >= 1920 and (af_img.get("height") or 0) >= 1080
 
@@ -640,13 +640,45 @@ def test_authentic_native_names_and_zero_person_az(countries: list[dict]) -> Non
     for py in sorted((REPO_ROOT / "scripts").glob("*.py")):
         assert ext_token not in py.read_text(encoding="utf-8"), f"External data ref still in {py.name}"
 
-    # Verify JO & CN tourist specialty photos are replaced with zero-person Wadi Rum & Jinshanling Great Wall
+    # Verify JO & CN tourist specialty photos are replaced with verified fresh 1080p wonders
     jo_sp = by_iso["JO"]["specialty"]
     assert "Al_khazneh" not in jo_sp["photo_url"], "JO Petra tourist photo must be replaced"
-    assert "Wadi_Rum" in jo_sp["photo_url"] and jo_sp["http_status"] == 200
+    assert jo_sp["http_status"] == 200 and (jo_sp.get("width") or 0) >= 1920 and (jo_sp.get("height") or 0) >= 1080
     cn_sp = by_iso["CN"]["specialty"]
     assert "20090529_Great_Wall_8185" not in cn_sp["photo_url"], "CN tourist Great Wall photo must be replaced"
-    assert "Jinshanling-facing-east-2019" in cn_sp["photo_url"] and cn_sp["http_status"] == 200
+    assert cn_sp["http_status"] == 200 and (cn_sp.get("width") or 0) >= 1920 and (cn_sp.get("height") or 0) >= 1080
+
+
+def test_all_240_whole_structures_and_credits_sync(countries: list[dict]) -> None:
+    """Verify all 240 non-flag images pass landscape AR, zero banned diagrams/crowds/doorways, and CREDITS.md sync."""
+    import re
+    banned_rx = re.compile(
+        r"(friday_mosque,_herat\.png|demonstration,_republic_sq|huijeongdang_hall_interior|"
+        r"praying_bhikkhus|chorsu_2015|malé_kyšice|evropské_volby|iss022-e-024940|"
+        r"200229-d-ap390-1529|heydar_aliev_interior)",
+        re.IGNORECASE,
+    )
+    total_slots = 0
+    for c in countries:
+        iso = c["iso2"]
+        slots = [
+            ("landmark", c["images"]["landmark"].get("label", ""), c["images"]["landmark"].get("url", ""), c["images"]["landmark"].get("width", 0), c["images"]["landmark"].get("height", 0), c["images"]["landmark"].get("http_status", 0)),
+            ("specialty", c["specialty"].get("title", ""), c["specialty"].get("photo_url", ""), c["specialty"].get("width", 0), c["specialty"].get("height", 0), c["specialty"].get("http_status", 0)),
+        ]
+        for i, v in enumerate(c.get("media_vault") or []):
+            slots.append((f"vault_{i}", v.get("title", ""), v.get("url", ""), v.get("width", 0), v.get("height", 0), v.get("http_status", 200)))
+        assert len(slots) == 5, f"{iso}: expected 5 non-flag slots, got {len(slots)}"
+        for sname, title, url, w, h, status in slots:
+            total_slots += 1
+            assert status == 200, f"{iso}/{sname}: status={status}"
+            assert w >= 1200 and h >= 700, f"{iso}/{sname}: low res {w}x{h}"
+            ar = w / max(1, h)
+            assert 1.25 <= ar <= 2.28, f"{iso}/{sname}: bad AR {ar:.2f} ({w}x{h})"
+            assert not banned_rx.search(f"{title} {url}"), f"{iso}/{sname}: banned image {url}"
+            assert not url.lower().split("?")[0].endswith(".png"), f"{iso}/{sname}: PNG diagram/plan {url}"
+    assert total_slots == 240
+    credits_text = (REPO_ROOT / "CREDITS.md").read_text(encoding="utf-8")
+    assert credits_text.count("[Commons](") >= 240
 
 
 

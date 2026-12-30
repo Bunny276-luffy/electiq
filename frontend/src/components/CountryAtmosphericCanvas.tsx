@@ -40,6 +40,32 @@ function hashStr(str: string): number {
   return Math.abs(h) + 1
 }
 
+const MIN_PARTICLES = 18
+const MAX_PARTICLES_ON_SCREEN = 24
+const CENTER_READ_ALPHA = 0.18
+
+function computeReadSafeAlpha(
+  baseAlpha: number,
+  x: number,
+  y: number,
+  width: number,
+  height: number,
+  mode: 'page' | 'preloader'
+): number {
+  if (mode === 'preloader') return baseAlpha
+  const xNorm = width > 0 ? x / width : 0
+  const yNorm = height > 0 ? y / height : 0
+  // Inside dense central editorial reading corridor -> softly attenuate to ~0.18
+  const inCenterY = yNorm > 0.14 && yNorm < 0.88
+  if (!inCenterY) return baseAlpha
+  const distFromCenter = Math.abs(xNorm - 0.5)
+  if (distFromCenter >= 0.30) return baseAlpha
+  if (distFromCenter <= 0.18) return Math.min(baseAlpha, CENTER_READ_ALPHA)
+  // Smooth fade across 0.18..0.30 band
+  const t = (distFromCenter - 0.18) / 0.12
+  return Math.min(baseAlpha, CENTER_READ_ALPHA + (baseAlpha - CENTER_READ_ALPHA) * t)
+}
+
 function createParticles(
   iso2: string,
   width: number,
@@ -51,58 +77,55 @@ function createParticles(
   const rng = seededRand(hashStr(`${iso2}-${lightSurface ? 'L' : 'D'}`))
   const out: ParticleState[] = []
 
-  for (const layer of profile.layers) {
-    const colors = lightSurface ? layer.colorsLight : layer.colorsDark
-    const count = Math.max(2, Math.round(layer.count * densityScale))
-    for (let i = 0; i < count; i++) {
-      const [sMin, sMax] = layer.sizeRange
-      const [aMin, aMax] = layer.alphaRange
-      const size = sMin + rng() * (sMax - sMin)
-      const alpha = aMin + rng() * (aMax - aMin)
-      const color = colors[Math.floor(rng() * colors.length)] ?? colors[0]
-      const sp = layer.speed * (0.65 + rng() * 0.7)
+  // Enforce 1 single cohesive authentic cultural motif, 18–24 small delicate elements
+  const activeLayer = profile.layers[0]
+  if (!activeLayer) return out
 
-      let vx = 0
-      let vy = 0
-      if (layer.drift === 'fall') {
-        vx = (rng() - 0.42) * 18 * sp
-        vy = (22 + rng() * 24) * sp
-      } else if (layer.drift === 'cascade') {
-        vx = (rng() - 0.5) * 14 * sp
-        vy = (32 + rng() * 30) * sp
-      } else if (layer.drift === 'rise') {
-        vx = (rng() - 0.5) * 14 * sp
-        vy = -(16 + rng() * 22) * sp
-      } else if (layer.drift === 'drift_right') {
-        vx = (24 + rng() * 32) * sp
-        vy = (rng() - 0.5) * 10 * sp
-      } else if (layer.drift === 'drift_left') {
-        vx = -(24 + rng() * 32) * sp
-        vy = (rng() - 0.5) * 10 * sp
-      } else if (layer.drift === 'wave') {
-        vx = (12 + rng() * 16) * sp
-        vy = (rng() - 0.5) * 4 * sp
-      } else {
-        vx = (rng() - 0.5) * 8 * sp
-        vy = (rng() - 0.5) * 8 * sp
-      }
+  const colors = lightSurface ? activeLayer.colorsLight : activeLayer.colorsDark
+  const rawCount = Math.round(activeLayer.count * Math.max(0.85, Math.min(1, densityScale)))
+  const count = Math.min(MAX_PARTICLES_ON_SCREEN, Math.max(MIN_PARTICLES, rawCount))
 
-      out.push({
-        layer,
-        x: rng() * width,
-        y: rng() * height,
-        vx,
-        vy,
-        size,
-        alpha,
-        phase: rng() * Math.PI * 2,
-        phaseSpeed: 0.45 + rng() * 1.15,
-        angle: rng() * Math.PI * 2,
-        spinSpeed: (rng() - 0.5) * 1.6 * layer.spin,
-        color,
-        flip: rng() * Math.PI * 2,
-      })
+  for (let i = 0; i < count; i++) {
+    const [sMin, sMax] = activeLayer.sizeRange
+    const [aMin, aMax] = activeLayer.alphaRange
+    const size = Math.min(12, Math.max(7, sMin + rng() * (sMax - sMin)))
+    const alpha = Math.max(0.34, Math.min(0.48, aMin + rng() * (aMax - aMin)))
+    const color = colors[Math.floor(rng() * colors.length)] ?? colors[0]
+    const sp = activeLayer.speed
+
+    // Slow peaceful downward terminal drift: vy = 0.35–0.65 px/frame (~21–39 px/sec at 60 FPS)
+    const baseVyPerSec = (0.35 + rng() * 0.30) * 60 * sp
+    let vx = 0
+    let vy = baseVyPerSec
+    if (activeLayer.drift === 'drift_right') {
+      vx = (0.35 + rng() * 0.28) * 60 * sp
+      vy = (0.25 + rng() * 0.25) * 60 * sp
+    } else if (activeLayer.drift === 'drift_left') {
+      vx = -(0.35 + rng() * 0.28) * 60 * sp
+      vy = (0.25 + rng() * 0.25) * 60 * sp
+    } else if (activeLayer.drift === 'cascade') {
+      vx = (rng() - 0.5) * 8
+      vy = (0.45 + rng() * 0.20) * 60 * sp
+    } else if (activeLayer.drift === 'rise') {
+      vx = (rng() - 0.5) * 8
+      vy = -(0.35 + rng() * 0.25) * 60 * sp
     }
+
+    out.push({
+      layer: activeLayer,
+      x: rng() * width,
+      y: rng() * height,
+      vx,
+      vy,
+      size,
+      alpha,
+      phase: rng() * Math.PI * 2,
+      phaseSpeed: 0.6 + rng() * 0.7,
+      angle: rng() * Math.PI * 2,
+      spinSpeed: (rng() - 0.5) * 0.9 * activeLayer.spin,
+      color,
+      flip: rng() * Math.PI * 2,
+    })
   }
   return out
 }
@@ -110,12 +133,13 @@ function createParticles(
 function drawVectorParticle(
   ctx: CanvasRenderingContext2D,
   p: ParticleState,
-  t: number
+  t: number,
+  effectiveAlpha: number
 ) {
   const kind: AtmosphericParticleKind = p.layer.kind
   const s = p.size
-  const pulse = 0.7 + 0.3 * Math.sin(t * p.phaseSpeed + p.phase)
-  const alpha = p.alpha * (p.layer.drift === 'pulse' ? pulse : 0.85 + 0.15 * pulse)
+  const pulse = 0.78 + 0.22 * Math.sin(t * p.phaseSpeed + p.phase)
+  const alpha = effectiveAlpha * (p.layer.drift === 'pulse' ? pulse : 0.9 + 0.1 * pulse)
 
   ctx.save()
   ctx.translate(p.x, p.y)
@@ -539,7 +563,7 @@ export interface CountryAtmosphericCanvasProps {
 export function CountryAtmosphericCanvas({
   iso2,
   lightSurface = false,
-  opacity = 0.88,
+  opacity = 1,
   zIndex = 6,
   densityScale = 1,
   mode = 'page',
@@ -547,6 +571,7 @@ export function CountryAtmosphericCanvas({
   const { reduced } = useMotion()
   const canvasRef = useRef<HTMLCanvasElement | null>(null)
   const profile = getCountryAtmospheric(iso2)
+  const maxParticleCount = Math.min(MAX_PARTICLES_ON_SCREEN, Math.max(MIN_PARTICLES, profile.layers[0]?.count ?? MIN_PARTICLES))
 
   useEffect(() => {
     const canvas = canvasRef.current
@@ -574,7 +599,8 @@ export function CountryAtmosphericCanvas({
     const renderFrame = (timeSec: number) => {
       ctx.clearRect(0, 0, width, height)
       for (const p of particles) {
-        drawVectorParticle(ctx, p, timeSec)
+        const effAlpha = computeReadSafeAlpha(p.alpha, p.x, p.y, width, height, mode)
+        drawVectorParticle(ctx, p, timeSec, effAlpha)
       }
     }
 
@@ -598,16 +624,17 @@ export function CountryAtmosphericCanvas({
       elapsed += dt
 
       for (const p of particles) {
-        const swayOffset = Math.sin(elapsed * p.phaseSpeed + p.phase) * p.layer.sway
-        p.x += (p.vx + swayOffset * 0.25) * dt
+        // Gentle sinusoidal breeze sway: vx = sin(...) * 0.35 px/frame (~21 px/sec)
+        const swayVx = Math.sin(elapsed * p.phaseSpeed + p.phase) * p.layer.sway * 60
+        p.x += (p.vx + swayVx) * dt
         p.y += p.vy * dt
         p.angle += p.spinSpeed * dt
 
-        const pad = Math.max(60, p.size * 1.4)
-        if (p.x < -pad) p.x = width + pad * 0.6
-        if (p.x > width + pad) p.x = -pad * 0.6
-        if (p.y < -pad) p.y = height + pad * 0.6
-        if (p.y > height + pad) p.y = -pad * 0.6
+        const pad = Math.max(24, p.size * 1.4)
+        if (p.x < -pad) p.x = width + pad * 0.5
+        if (p.x > width + pad) p.x = -pad * 0.5
+        if (p.y < -pad) p.y = height + pad * 0.5
+        if (p.y > height + pad) p.y = -pad * 0.5
       }
 
       renderFrame(elapsed)
@@ -620,7 +647,7 @@ export function CountryAtmosphericCanvas({
       window.cancelAnimationFrame(rafId)
       window.removeEventListener('resize', resize)
     }
-  }, [iso2, lightSurface, densityScale, reduced])
+  }, [iso2, lightSurface, densityScale, mode, reduced])
 
   return (
     <canvas
@@ -630,6 +657,8 @@ export function CountryAtmosphericCanvas({
       data-country={profile.iso2}
       data-atmospheric-signature={profile.signatureName}
       data-atmospheric-layers={profile.layers.length}
+      data-atmospheric-max-particles={maxParticleCount}
+      data-atmospheric-margin-safe="true"
       data-atmospheric-paused={reduced ? 'true' : 'false'}
       aria-hidden="true"
       style={{

@@ -13,9 +13,10 @@ import {
 
 /**
  * FORMATION 01 — AxialColonnadeLayout (IN, ID, PH, BD, VN, TH)
- * Newspaper / Constitutional Gazette Broadsheet:
- * - NO repeated dividers, NO "ACT 02/03/04" clone labels, NO uniform right-edge rail!
- * - Playfair Display broadsheet typography, dotted-matrix map, 24-block wafer quorum matrix!
+ * Contemporary Sovereign Architectural Monograph on India (IN):
+ * Deep Basalt-Slate (#0C1017), Dholpur Sandstone Ivory (#F3ECE1), Muted Terracotta-Copper (#C87D55),
+ * borderless museum whitespace, clean 1px neutral stone hairlines, full uncropped photography.
+ * Zero wedding-card L-corners, zero maroon/plum boxes, zero gold filigree borders!
  */
 export function AxialColonnadeLayout({
   country,
@@ -26,22 +27,27 @@ export function AxialColonnadeLayout({
   onReplayCurtain,
 }: FormationProps) {
   const f = useFormationData(country, texture, surfaceMode)
+  const isMonographIndia = country.iso2 === 'IN'
   const chamberMetrics = f.chambers.map((ch, idx) => ({
-    label: idx === 0 ? f.loc.chamber_name : ch.name,
+    label: f.locale === 'en' ? (ch.name || f.loc.chamber_name) : (idx === 0 ? f.loc.chamber_name : ch.name),
     seats: idx === 0 && country.legislature.elected_seats && country.legislature.elected_seats > 0
       ? country.legislature.elected_seats
       : (ch.statutory_seats ?? f.seats),
   }))
+  const activeChamberDisplayName = f.locale === 'en'
+    ? (f.activeChamber?.name || f.loc.chamber_name)
+    : (f.safeIdx === 0 ? f.loc.chamber_name : (f.activeChamber?.name ?? f.loc.chamber_name))
 
   return (
     <div
-      className="fm-root fm01-axial"
+      className={`fm-root fm01-axial ${isMonographIndia ? 'is-monograph-india' : ''}`}
       data-formation-id="1"
       data-formation-component="AxialColonnadeLayout"
+      data-monograph-style={isMonographIndia ? 'basalt-slate' : undefined}
       data-hero-variant={blueprint.heroFrameVariant}
       data-accent-rule={blueprint.accentRuleStyle}
     >
-      {/* OPENING STAGE: Broadsheet Asymmetric Split Hero */}
+      {/* OPENING STAGE: Unobstructed Sovereign Parliament / Civic Landmark Hero */}
       <section id="overview" data-chapter="overview" className="fm01-hero">
         <img
           src={f.landmark.url}
@@ -60,7 +66,7 @@ export function AxialColonnadeLayout({
           <span className="fm01-rail-craft">{f.loc.capital}</span>
         </aside>
 
-        <div className="fm01-hero-grid">
+        <div className="fm01-hero-grid is-clean-single">
           <div className="fm01-hero-title-col">
             <div className="fm-hero-meta-row">
               <img src={f.flagUrl} alt={`Flag of ${f.loc.name}`} className="country-flag-img fm-flag-md" />
@@ -74,29 +80,19 @@ export function AxialColonnadeLayout({
               <ReplayPortalButton onClick={onReplayCurtain} />
             </div>
           </div>
-
-          {f.spec?.photo_url && (
-            <figure className="fm01-floating-specialty">
-              <img src={f.spec.photo_url} alt={f.spec.title ?? f.loc.name} className="fm01-spec-img" />
-              <figcaption>
-                <span className="fm-kicker">{f.t('world_heritage')}</span>
-                <strong>{f.spec.title}</strong>
-              </figcaption>
-            </figure>
-          )}
         </div>
       </section>
 
-      {/* Gazette Top Index Bar (formation-native navigation!) */}
+      {/* Gazette Top Index Bar */}
       <nav className="fm01-gazette-nav" aria-label="Gazette sections">
         <a href="#formation">{f.t('field_legal_citation')}</a>
         <a href="#divisions">{f.t('field_admin_territory')}</a>
         <a href="#rules">{f.t('act04_title')}</a>
       </nav>
 
-      {/* GAZETTE DISPATCH: 50/50 Split Broadsheet Mandate */}
+      {/* MANDATE: Borderless Museum Whitespace & Full Uncropped Photography */}
       <section id="formation" data-chapter="formation" className="fm01-mandate fm-tex-section">
-        <CulturalTextureLayer texture={texture} mode={surfaceMode} instanceId="f1-act2" intensity={0.8} />
+        <CulturalTextureLayer texture={texture} mode={surfaceMode} instanceId="f1-act2" intensity={isMonographIndia ? 0.45 : 0.7} />
         <div className="fm-inner fm01-mandate-split">
           <div className="fm01-mandate-photo-wrap mv-thumb-wrap">
             <img
@@ -163,8 +159,8 @@ export function AxialColonnadeLayout({
         </div>
       </section>
 
-      {/* TERRITORY & WAFER BLOCK MATRIX */}
-      <section id="divisions" data-chapter="divisions" className="fm01-territory fm-gazette-band">
+      {/* TERRITORY & DIGNIFIED EDITORIAL CONSTITUTIONAL LEDGER */}
+      <section id="divisions" data-chapter="divisions" className="fm01-territory fm-gazette-band fm-tex-section">
         <div className="fm-inner fm01-territory-grid">
           <div className="fm01-map-side">
             <StyledTerritoryMap
@@ -177,7 +173,7 @@ export function AxialColonnadeLayout({
             />
             <div className="fm-admin-block">
               <div className="fm-kicker">{f.t('field_admin_territory')}</div>
-              <div className="fm-admin-val">{f.adminSentence}</div>
+              <div className="fm-admin-val tabular-nums">{f.adminSentence}</div>
             </div>
           </div>
 
@@ -192,15 +188,10 @@ export function AxialColonnadeLayout({
                 ))}
               </div>
             )}
-            <div className="fm01-num-row">
-              <span className="fm-colossal-num tabular-nums" dir="ltr">{f.seats > 0 ? f.seats : '—'}</span>
-              <div>
-                <h2 className="fm-chamber-heading">{f.safeIdx === 0 ? f.loc.chamber_name : (f.activeChamber?.name ?? f.loc.chamber_name)}</h2>
-                <p className="fm-muted-copy">{f.loc.chamber_sub || f.formatSubregion(country.subregion)}</p>
-              </div>
-            </div>
             <ChamberInstrument
               variant="bicameral_amphitheater"
+              chamberName={activeChamberDisplayName}
+              chamberSubtitle={f.loc.chamber_sub || f.formatSubregion(country.subregion)}
               seats={f.seats}
               simpleMaj={f.simpleMaj}
               superMaj={f.superMaj}

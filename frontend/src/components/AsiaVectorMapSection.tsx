@@ -1,9 +1,11 @@
 import { useEffect, useMemo, useRef, useState, type PointerEvent as ReactPointerEvent } from 'react'
 import { ArrowRight, LocateFixed, RotateCcw, ZoomIn, ZoomOut } from 'lucide-react'
-import { ALL_COUNTRIES, formatFoundedYear, formatPrimarySeats } from '../data/electoralData'
-import { ASIA_GEO, EMB_MODEL_COLORS, MODEL_PALETTE, type AsiaGeoProperties } from '../data/asiaGeoData'
+import { ALL_COUNTRIES } from '../data/electoralData'
+import { ASIA_GEO, type AsiaGeoProperties } from '../data/asiaGeoData'
+import { REALM_BY_SUBREGION, REALM_COLORS } from '../data/heritageRealms'
+import { getCountryCulture } from '../data/countryCulture48'
 import { useI18n } from '../i18n/I18nContext'
-import { GovernanceLegendBar } from './UnifiedGlobeAtlas'
+import { HeritageRealmLegendBar } from './UnifiedGlobeAtlas'
 import type { CountryRecord, EmbModel, Subregion } from '../types/electiq'
 
 export const MAP_W = 1040
@@ -104,8 +106,10 @@ export function computeClampedTooltipPosition(
 }
 
 export interface AsiaVectorMapSectionProps {
-  activeModel: EmbModel | 'ALL'
-  setActiveModel: (m: EmbModel | 'ALL') => void
+  activeModel?: EmbModel | 'ALL'
+  setActiveModel?: (m: EmbModel | 'ALL') => void
+  activeRealm?: Subregion | 'ALL'
+  setActiveRealm?: (r: Subregion | 'ALL') => void
   selectedIso: string
   setSelectedIso: (iso: string) => void
   onTapPreview: (c: CountryRecord | null) => void
@@ -113,20 +117,22 @@ export interface AsiaVectorMapSectionProps {
 }
 
 /**
- * Shake-Free Integrated 2-Column Cartographic Command Stage:
+ * Shake-Free Integrated 2-Column Cultural Map Stage (5 Cultural Heritage Realms):
  * - Strictly locked 540px desktop height (`contain: layout paint`) + fixed-line clamping in inspector = 0.00px reflow!
  * - 75ms hover hysteresis prevents border-crossing flicker/shake along shared borders.
  * - Base polygon strokeWidth NEVER changes on hover; active outline renders in a separate pointer-events-none layer.
- * - Zero "SMALL STATES" strip — compact/island sovereign nations render as crisp clickable capital pins directly on the map.
  */
 export function AsiaVectorMapSection({
-  activeModel,
-  setActiveModel,
+  activeRealm = 'ALL',
+  setActiveRealm,
   selectedIso,
   setSelectedIso,
   onTapPreview,
   onEnterCountry,
 }: AsiaVectorMapSectionProps) {
+  const [localRealm, setLocalRealm] = useState<Subregion | 'ALL'>('ALL')
+  const currRealm = setActiveRealm ? activeRealm : localRealm
+  const updateRealm = setActiveRealm ?? setLocalRealm
   const [liftingIso, setLiftingIso] = useState<string | null>(null)
   const [focusRegion, setFocusRegion] = useState<MapFocusRegion>('ALL')
   const [zoomLevel, setZoomLevel] = useState<number>(1)
@@ -139,7 +145,7 @@ export function AsiaVectorMapSection({
   const hoverTimerRef = useRef<number | null>(null)
   const enterTimerRef = useRef<number | null>(null)
 
-  const { t, tCountry, formatSubregion, formatModel } = useI18n()
+  const { t, tCountry, formatSubregion } = useI18n()
 
   useEffect(() => {
     return () => {
@@ -200,7 +206,9 @@ export function AsiaVectorMapSection({
   const displayIso = activeHoverIso ?? selectedIso
   const activeCountry = countryByIso.get(displayIso) ?? ALL_COUNTRIES[0]
   const activeShape = shapes.find((s) => s.iso2 === activeCountry.iso2)
-  const activeColor = EMB_MODEL_COLORS[activeCountry.emb.emb_model]
+  const activeRealmMeta = REALM_BY_SUBREGION[activeCountry.subregion]
+  const activeColor = activeRealmMeta.color
+  const activeCult = getCountryCulture(activeCountry.iso2)
   const monumentUrl = activeCountry.specialty?.photo_url ?? activeCountry.images.landmark.url
   const loc = tCountry(activeCountry)
 
@@ -292,7 +300,7 @@ export function AsiaVectorMapSection({
                 {t('map_title')}
               </h2>
             </div>
-            <GovernanceLegendBar activeModel={activeModel} setActiveModel={setActiveModel} />
+            <HeritageRealmLegendBar activeRealm={currRealm} setActiveRealm={updateRealm} />
           </div>
 
           <div className="asia-map-toolbar map-cmd-toolbar">
@@ -389,11 +397,11 @@ export function AsiaVectorMapSection({
 
               {/* Base polygon layer: STRICTLY CONSTANT strokeWidth so hit-boxes NEVER shift! */}
               {shapes.map((s) => {
-                const dimmedByModel = activeModel !== 'ALL' && s.model !== activeModel
+                const dimmedByRealm = currRealm !== 'ALL' && s.subregion !== currRealm
                 const dimmedByRegion = focusRegion !== 'ALL' && s.subregion !== focusRegion
-                const dimmed = dimmedByModel || dimmedByRegion
+                const dimmed = dimmedByRealm || dimmedByRegion
                 const isActive = displayIso === s.iso2
-                const modelHex = EMB_MODEL_COLORS[s.model]
+                const realmHex = REALM_COLORS[s.subregion]
                 return (
                   <path
                     key={s.iso2}
@@ -402,8 +410,8 @@ export function AsiaVectorMapSection({
                     data-iso2={s.iso2}
                     role="button"
                     tabIndex={0}
-                    aria-label={`${s.name} — ${s.model}`}
-                    fill={modelHex}
+                    aria-label={`${s.name} — ${REALM_BY_SUBREGION[s.subregion].title}`}
+                    fill={realmHex}
                     fillOpacity={dimmed ? 0.14 : isActive ? 0.94 : 0.62}
                     stroke={dimmed ? 'rgba(246,243,235,0.12)' : 'rgba(255,255,255,0.28)'}
                     strokeWidth={0.75}
@@ -448,10 +456,10 @@ export function AsiaVectorMapSection({
               {/* Clickable sovereign capital pins directly on the map for compact/island nations (NO "SMALL STATES" strip!) */}
               {compactPins.map((s) => {
                 const dimmed =
-                  (activeModel !== 'ALL' && s.model !== activeModel) ||
+                  (currRealm !== 'ALL' && s.subregion !== currRealm) ||
                   (focusRegion !== 'ALL' && s.subregion !== focusRegion)
                 const isActive = displayIso === s.iso2
-                const pal = MODEL_PALETTE[s.model]
+                const realmHex = REALM_COLORS[s.subregion]
                 return (
                   <g
                     key={`pin-${s.iso2}`}
@@ -459,7 +467,7 @@ export function AsiaVectorMapSection({
                     transform={`translate(${s.pinX}, ${s.pinY})`}
                     role="button"
                     tabIndex={0}
-                    aria-label={`${s.name} — ${s.model}`}
+                    aria-label={`${s.name} — ${REALM_BY_SUBREGION[s.subregion].title}`}
                     style={{ cursor: 'pointer', opacity: dimmed ? 0.24 : 1 }}
                     onMouseEnter={() => scheduleHover(s.iso2)}
                     onFocus={() => scheduleHover(s.iso2)}
@@ -472,10 +480,10 @@ export function AsiaVectorMapSection({
                     }}
                   >
                     <circle r="10" fill="transparent" />
-                    <circle r={isActive ? 8.5 : 6} fill={pal.stroke} opacity={isActive ? 0.38 : 0.22} />
+                    <circle r={isActive ? 8.5 : 6} fill={realmHex} opacity={isActive ? 0.38 : 0.22} />
                     <circle
                       r={isActive ? 4.4 : 3.4}
-                      fill={isActive ? '#f6e7c4' : pal.stroke}
+                      fill={isActive ? '#f6e7c4' : realmHex}
                       stroke="#070b14"
                       strokeWidth="1.2"
                     />
@@ -505,7 +513,7 @@ export function AsiaVectorMapSection({
                 style={{ backgroundColor: '#070b14e0', borderColor: `${activeColor}aa`, color: activeColor }}
               >
                 <span className="legend-dot" style={{ width: 6, height: 6, background: activeColor }} />
-                {formatModel(activeCountry.emb.emb_model, true)}
+                {activeRealmMeta.short}
               </span>
             </div>
 
@@ -529,11 +537,11 @@ export function AsiaVectorMapSection({
                 </div>
               </div>
 
-              <div className="map-insp-emb is-clamped-2">{loc.emb_name}</div>
+              <div className="map-insp-emb is-clamped-2">{activeCult.craftName}</div>
 
               <dl className="map-insp-stats">
                 <div>
-                  <dt>Sub-Region</dt>
+                  <dt>Realm</dt>
                   <dd className="is-clamped-1">{formatSubregion(activeCountry.subregion)}</dd>
                 </div>
                 <div>
@@ -541,12 +549,12 @@ export function AsiaVectorMapSection({
                   <dd className="is-clamped-1">{loc.capital}</dd>
                 </div>
                 <div>
-                  <dt>Seats</dt>
-                  <dd className="tabular-nums is-clamped-1">{formatPrimarySeats(activeCountry)}</dd>
+                  <dt>UNESCO Sites</dt>
+                  <dd className="tabular-nums is-clamped-1">{activeCult.unescoCount}</dd>
                 </div>
                 <div>
-                  <dt>Established</dt>
-                  <dd className="tabular-nums is-clamped-1">{formatFoundedYear(activeCountry.emb.founded_year)}</dd>
+                  <dt>Script</dt>
+                  <dd className="is-clamped-1">{activeCult.scripts.split(' ')[0]}</dd>
                 </div>
               </dl>
 

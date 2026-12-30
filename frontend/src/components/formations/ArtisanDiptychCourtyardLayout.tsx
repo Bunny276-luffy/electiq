@@ -70,12 +70,12 @@ export function ArtisanDiptychCourtyardLayout({
                 <ReplayPortalButton onClick={onReplayCurtain} />
               </div>
             </div>
-            {f.spec?.photo_url && (
+            {f.vault[0]?.url && (
               <figure className="fm08-portrait-frame">
-                <img src={f.spec.photo_url} alt={f.spec.title ?? f.loc.name} className="fm08-portrait-img" loading="eager" />
+                <img src={f.vault[0].url} alt={f.vault[0].title ?? f.loc.name} className="fm08-portrait-img" loading="eager" />
                 <figcaption>
-                  <span className="fm-kicker">{f.t('world_heritage')}</span>
-                  <strong>{f.spec.title}</strong>
+                  <span className="fm-kicker">{f.loc.capital}</span>
+                  <strong>{f.vault[0].title}</strong>
                 </figcaption>
               </figure>
             )}

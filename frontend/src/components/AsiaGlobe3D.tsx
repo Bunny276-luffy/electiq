@@ -1,25 +1,19 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { useNavigate } from 'react-router-dom'
 import * as THREE from 'three'
 import { feature, mesh } from 'topojson-client'
 import type { Topology, GeometryCollection } from 'topojson-specification'
 import type { FeatureCollection, MultiLineString, Position } from 'geojson'
 import worldAtlas from 'world-atlas/countries-110m.json'
-import { ArrowRight, Pause, Play, RotateCw } from 'lucide-react'
+import { RotateCw } from 'lucide-react'
 import {
   ALL_COUNTRIES,
   EMB_MODELS,
   SUBREGIONS,
-  formatPrimarySeats,
-  formatVotingAge,
 } from '../data/electoralData'
 import { ASIA_GEO, EMB_MODEL_COLORS, MODEL_PALETTE } from '../data/asiaGeoData'
-import { getCountryArt } from '../data/countryArtManifest'
+import { REALM_COLORS } from '../data/heritageRealms'
 import { useMotion } from '../context/MotionContext'
-import { useI18n } from '../i18n/I18nContext'
 import { useAtlasStore } from '../store/useAtlasStore'
-import { findAsiaCountryAtLatLon, localUnitVecToLatLon } from '../utils/asiaPointInPolygon'
-import { playNavClick } from '../utils/webAudio'
 import { Canvas2DGlobe3D } from './Canvas2DGlobe3D'
 import type { CountryRecord, EmbModel, Subregion } from '../types/electiq'
 
@@ -32,6 +26,11 @@ const WORLD_COUNTRIES = feature(topo, topo.objects.countries) as unknown as Feat
 const WORLD_COAST = mesh(topo, topo.objects.countries, (a, b) => a === b) as unknown as MultiLineString
 
 const R_GLOBE = 1.24
+const GLOBE_ROTATION_SPEED = 0.02
+const GLOBE_HEIGHT_DESKTOP = 590
+const GLOBE_HEIGHT_COMPACT = 436
+const GLOBE_CAM_Z_DESKTOP = 4.72
+const GLOBE_CAM_Z_COMPACT = 4.88
 
 function latLonToVec3(lat: number, lon: number, radius: number): THREE.Vector3 {
   const phi = ((90 - lat) * Math.PI) / 180
@@ -269,6 +268,7 @@ export interface AsiaGlobe3DProps {
   hideHud?: boolean
   minimalChrome?: boolean
   activeModel?: EmbModel | 'ALL'
+  activeRealm?: Subregion | 'ALL'
   selectedIso2?: string
   onSelectCountry?: (iso2: string) => void
   onTapPreview?: (country: CountryRecord) => void
@@ -277,25 +277,15 @@ export interface AsiaGlobe3DProps {
 
 export function AsiaGlobe3D({
   compact = false,
-  hideHud = false,
-  minimalChrome = false,
   activeModel = 'ALL',
-  selectedIso2,
-  onSelectCountry,
-  onTapPreview,
-  initialSelectedIso2 = 'IN',
+  activeRealm = 'ALL',
 }: AsiaGlobe3DProps) {
   const { reduced } = useMotion()
-  const navigate = useNavigate()
   const mountRef = useRef<HTMLDivElement>(null)
   const [webglOk, setWebglOk] = useState<boolean>(() => detectWebGL())
-  const [internalIso, setInternalIso] = useState<string>(initialSelectedIso2)
-  const [hoveredIso, setHoveredIso] = useState<string | null>(null)
-  const [paused, setPaused] = useState<boolean>(false)
-  const [flyingTo, setFlyingTo] = useState<string | null>(null)
+  const [paused] = useState<boolean>(false)
 
   const multiverseMode = useAtlasStore((s) => s.multiverseMode)
-  const triggerWipe = useAtlasStore((s) => s.triggerWipe)
 
   const modeRef = useRef<'globe' | 'subregions' | 'clusters'>(multiverseMode)
   const targetRotRef = useRef<{ x: number; y: number } | null>(null)
@@ -304,77 +294,28 @@ export function AsiaGlobe3D({
   const compactRef = useRef<boolean>(compact)
   const inViewRef = useRef<boolean>(true)
   const dirtyRenderRef = useRef<boolean>(true)
-  const navTimerRef = useRef<number | null>(null)
 
   const spireMapRef = useRef<SpireEntry[]>([])
   const countryBorderMapRef = useRef<
-    Map<string, { lines: THREE.LineSegments; mat: THREE.LineBasicMaterial; model: EmbModel }>
+    Map<string, { lines: THREE.LineSegments; mat: THREE.LineBasicMaterial; model: EmbModel; subregion: Subregion }>
   >(new Map())
   const cameraRef = useRef<THREE.PerspectiveCamera | null>(null)
   const rendererRef = useRef<THREE.WebGLRenderer | null>(null)
-  const focusFnRef = useRef<(c: CountryRecord, navigateAfter?: boolean, viaTap?: boolean) => void>(() => {})
 
   modeRef.current = 'globe'
   pausedRef.current = paused
   reducedRef.current = reduced
   compactRef.current = compact
 
-  const selectedIso = selectedIso2 ?? internalIso
-  const selectedRef = useRef<string>(selectedIso)
-  const hoveredRef = useRef<string | null>(hoveredIso)
   const activeModelRef = useRef<EmbModel | 'ALL'>(activeModel)
-  selectedRef.current = selectedIso
-  hoveredRef.current = hoveredIso
   activeModelRef.current = activeModel
+  const activeRealmRef = useRef<Subregion | 'ALL'>(activeRealm)
+  activeRealmRef.current = activeRealm
 
   const countriesWithCoords = useMemo(
     () => ALL_COUNTRIES.filter((c) => Boolean(c.capital_coords)),
     []
   )
-  const activeCountry: CountryRecord = useMemo(
-    () =>
-      ALL_COUNTRIES.find((c) => c.iso2 === (hoveredIso ?? selectedIso)) ??
-      ALL_COUNTRIES[0],
-    [hoveredIso, selectedIso]
-  )
-
-  const focusCountry = (c: CountryRecord, navigateAfter = false, viaTap = false) => {
-    setInternalIso(c.iso2)
-    onSelectCountry?.(c.iso2)
-    if (modeRef.current === 'globe' && c.capital_coords) {
-      const targetPos = latLonToVec3(c.capital_coords.lat, c.capital_coords.lon, 1)
-      const yaw = -Math.atan2(targetPos.x, targetPos.z)
-      const pitch = Math.asin(Math.max(-0.88, Math.min(0.88, targetPos.y)))
-      targetRotRef.current = { x: pitch * 0.72, y: yaw }
-      dirtyRenderRef.current = true
-    }
-    if (viaTap && onTapPreview && window.innerWidth <= 900) {
-      onTapPreview(c)
-      return
-    }
-    if (navigateAfter) {
-      playNavClick()
-      if (reduced) {
-        navigate(`/country/${c.iso2}`)
-      } else {
-        const art = getCountryArt(c)
-        triggerWipe(art.wipeStyle, art.accentLight, art.secondaryHex, c.name)
-        setFlyingTo(c.iso2)
-        if (navTimerRef.current !== null) window.clearTimeout(navTimerRef.current)
-        navTimerRef.current = window.setTimeout(() => {
-          setFlyingTo(null)
-          navigate(`/country/${c.iso2}`)
-        }, 380)
-      }
-    }
-  }
-  focusFnRef.current = focusCountry
-
-  useEffect(() => {
-    return () => {
-      if (navTimerRef.current !== null) window.clearTimeout(navTimerRef.current)
-    }
-  }, [])
 
   // Precompute deterministic 3D node targets for Sub-Region Spatial Plates & Governance Clusters
   const morphTargets = useMemo(() => {
@@ -423,8 +364,8 @@ export function AsiaGlobe3D({
   useEffect(() => {
     if (!webglOk || !mountRef.current) return
     const container = mountRef.current
-    const height = compactRef.current ? 370 : 500
-    const initialWidth = container.clientWidth || Math.min(window.innerWidth - 36, 620) || 320
+    const height = compactRef.current ? GLOBE_HEIGHT_COMPACT : GLOBE_HEIGHT_DESKTOP
+    const initialWidth = container.clientWidth || Math.min(window.innerWidth - 36, 700) || 320
 
     let renderer: THREE.WebGLRenderer
     try {
@@ -444,7 +385,7 @@ export function AsiaGlobe3D({
 
     const scene = new THREE.Scene()
     const camera = new THREE.PerspectiveCamera(35, initialWidth / height, 0.1, 100)
-    camera.position.set(0, 0.04, compactRef.current ? 4.45 : 4.25)
+    camera.position.set(0, 0.04, compactRef.current ? GLOBE_CAM_Z_COMPACT : GLOBE_CAM_Z_DESKTOP)
     cameraRef.current = camera
 
     scene.add(new THREE.AmbientLight(0xd9e6ff, 0.78))
@@ -555,10 +496,11 @@ export function AsiaGlobe3D({
     globeGroup.add(goldLines)
 
     // Per-country sovereign border highlights (ZERO pointer dots/pins on the 3D Earth!)
-    const countryBorderMap = new Map<string, { lines: THREE.LineSegments; mat: THREE.LineBasicMaterial; model: EmbModel }>()
+    const countryBorderMap = new Map<string, { lines: THREE.LineSegments; mat: THREE.LineBasicMaterial; model: EmbModel; subregion: Subregion }>()
     const countryBorderGeos: THREE.BufferGeometry[] = []
     const countryBorderMats: THREE.Material[] = []
     const countryModelByIso = new Map<string, EmbModel>(ALL_COUNTRIES.map((c) => [c.iso2, c.emb.emb_model]))
+    const countrySubregionByIso = new Map<string, Subregion>(ALL_COUNTRIES.map((c) => [c.iso2, c.subregion]))
 
     const pushBorderRing = (pts: number[], ring: Position[], radius: number) => {
       for (let i = 0; i < ring.length - 1; i++) {
@@ -597,7 +539,8 @@ export function AsiaGlobe3D({
       const bLines = new THREE.LineSegments(bGeo, bMat)
       bLines.visible = false
       globeGroup.add(bLines)
-      countryBorderMap.set(iso2, { lines: bLines, mat: bMat, model })
+      const subregion = countrySubregionByIso.get(iso2) ?? 'South Asia'
+      countryBorderMap.set(iso2, { lines: bLines, mat: bMat, model, subregion })
       countryBorderGeos.push(bGeo)
       countryBorderMats.push(bMat)
     }
@@ -821,89 +764,43 @@ export function AsiaGlobe3D({
     }
     spireMapRef.current = spireEntries
 
-    const raycaster = new THREE.Raycaster()
-    const pointer = new THREE.Vector2()
     let dragging = false
-    let moved = false
     let lastX = 0
     let lastY = 0
 
-    const updatePointer = (ev: PointerEvent) => {
-      const rect = renderer.domElement.getBoundingClientRect()
-      pointer.x = ((ev.clientX - rect.left) / Math.max(1, rect.width)) * 2 - 1
-      pointer.y = -((ev.clientY - rect.top) / Math.max(1, rect.height)) * 2 + 1
-    }
-
-    const hitTestSphereCountry = (ev: PointerEvent): string | null => {
-      updatePointer(ev)
-      if (!Number.isFinite(pointer.x) || !Number.isFinite(pointer.y)) return null
-      raycaster.setFromCamera(pointer, camera)
-      const hits = raycaster.intersectObject(sphereMesh, false)
-      if (hits.length === 0) return null
-      globeGroup.updateMatrixWorld()
-      const localPt = hits[0].point.clone()
-      sphereMesh.worldToLocal(localPt)
-      const ll = localUnitVecToLatLon(localPt.x, localPt.y, localPt.z)
-      if (!ll) return null
-      return findAsiaCountryAtLatLon(ll.lat, ll.lon)
-    }
-
+    // Pure drag-to-orbit rotation only: zero per-country hover hit-testing or click navigation
     const onPointerDown = (ev: PointerEvent) => {
       dragging = true
-      moved = false
       lastX = ev.clientX
       lastY = ev.clientY
+      renderer.domElement.style.cursor = 'grabbing'
       targetRotRef.current = null
       dirtyRenderRef.current = true
     }
     const onPointerMove = (ev: PointerEvent) => {
-      if (dragging) {
-        const dx = ev.clientX - lastX
-        const dy = ev.clientY - lastY
-        if (Math.abs(dx) + Math.abs(dy) > 3) moved = true
-        if (modeRef.current === 'globe') {
-          globeGroup.rotation.y += dx * 0.0055
-          globeGroup.rotation.x = Math.max(-0.85, Math.min(1.0, globeGroup.rotation.x + dy * 0.0045))
-        } else {
-          morphGroup.rotation.y = Math.max(-0.45, Math.min(0.45, morphGroup.rotation.y + dx * 0.003))
-          morphGroup.rotation.x = Math.max(-0.28, Math.min(0.28, morphGroup.rotation.x + dy * 0.0025))
-        }
-        lastX = ev.clientX
-        lastY = ev.clientY
-        dirtyRenderRef.current = true
-        return
+      if (!dragging) return
+      const dx = ev.clientX - lastX
+      const dy = ev.clientY - lastY
+      if (modeRef.current === 'globe') {
+        globeGroup.rotation.y += dx * 0.0055
+        globeGroup.rotation.x = Math.max(-0.85, Math.min(1.0, globeGroup.rotation.x + dy * 0.0045))
+      } else {
+        morphGroup.rotation.y = Math.max(-0.45, Math.min(0.45, morphGroup.rotation.y + dx * 0.003))
+        morphGroup.rotation.x = Math.max(-0.28, Math.min(0.28, morphGroup.rotation.x + dy * 0.0025))
       }
-      const hitIso = hitTestSphereCountry(ev)
-      if (hitIso !== hoveredRef.current) {
-        hoveredRef.current = hitIso
-        setHoveredIso(hitIso)
-        dirtyRenderRef.current = true
-      }
-      renderer.domElement.style.cursor = hitIso ? 'pointer' : 'grab'
+      lastX = ev.clientX
+      lastY = ev.clientY
+      dirtyRenderRef.current = true
     }
-    const onPointerLeave = () => {
-      if (hoveredRef.current !== null) {
-        hoveredRef.current = null
-        setHoveredIso(null)
-        dirtyRenderRef.current = true
-      }
-    }
-    const onPointerUp = (ev: PointerEvent) => {
-      if (dragging && !moved) {
-        const hitIso = hitTestSphereCountry(ev)
-        if (hitIso) {
-          const found = ALL_COUNTRIES.find((x) => x.iso2 === hitIso)
-          if (found) focusFnRef.current(found, false, true)
-        }
-      }
+    const onPointerUp = () => {
       dragging = false
+      renderer.domElement.style.cursor = 'grab'
     }
 
     renderer.domElement.style.cursor = 'grab'
     renderer.domElement.style.touchAction = 'none'
     renderer.domElement.addEventListener('pointerdown', onPointerDown)
     renderer.domElement.addEventListener('pointermove', onPointerMove)
-    renderer.domElement.addEventListener('pointerleave', onPointerLeave)
     window.addEventListener('pointerup', onPointerUp)
 
     const onContextLost = (ev: Event) => {
@@ -916,7 +813,8 @@ export function AsiaGlobe3D({
       if (!mountRef.current) return
       const nw = mountRef.current.clientWidth
       if (!nw || nw <= 0) return
-      const nh = compactRef.current ? 370 : 500
+      const isMobile = nw < 520
+      const nh = compactRef.current ? GLOBE_HEIGHT_COMPACT : isMobile ? Math.max(320, Math.min(390, Math.round(nw * 1.05))) : GLOBE_HEIGHT_DESKTOP
       camera.aspect = nw / nh
       camera.updateProjectionMatrix()
       renderer.setSize(nw, nh)
@@ -1043,7 +941,7 @@ export function AsiaGlobe3D({
             targetRotRef.current = null
           }
         } else if (!dragging && !isReduced && !isPaused) {
-          globeGroup.rotation.y += 0.045 * dt
+          globeGroup.rotation.y += GLOBE_ROTATION_SPEED * dt
           moving = true
         }
         morphGroup.rotation.x += (0 - morphGroup.rotation.x) * lerpAlpha
@@ -1079,28 +977,15 @@ export function AsiaGlobe3D({
       }
 
       if (mode === 'globe') {
-        // Pure border-only globe: ZERO pointer dots, stems, or pulsing dot rings!
+        // Pure border-only globe: highlight globally matched Cultural Heritage Realm borders (zero hover/pin flicker!)
         nodeGroup.visible = false
-        const selIso = selectedRef.current
-        const hovIso = hoveredRef.current
-        const filterModel = activeModelRef.current
-        const pulse = !isReduced && !isPaused ? 0.88 + Math.sin(t * 2.8) * 0.12 : 1
-        countryBorderMap.forEach((entry, iso2) => {
-          const isHov = iso2 === hovIso
-          const isSel = iso2 === selIso
-          const isModelMatch = filterModel !== 'ALL' && entry.model === filterModel
-          if (isHov) {
+        const filterRealm = activeRealmRef.current
+        countryBorderMap.forEach((entry) => {
+          const isMatch = filterRealm !== 'ALL' && entry.subregion === filterRealm
+          if (isMatch) {
             entry.lines.visible = true
-            entry.mat.color.set('#fde68a')
-            entry.mat.opacity = 1.0
-          } else if (isSel) {
-            entry.lines.visible = true
-            entry.mat.color.set(filterModel !== 'ALL' ? EMB_MODEL_COLORS[entry.model] : '#f6d893')
-            entry.mat.opacity = 0.85 * pulse
-          } else if (isModelMatch) {
-            entry.lines.visible = true
-            entry.mat.color.set(EMB_MODEL_COLORS[entry.model])
-            entry.mat.opacity = 0.72
+            entry.mat.color.set(REALM_COLORS[entry.subregion])
+            entry.mat.opacity = 0.88
           } else {
             entry.lines.visible = false
             entry.mat.opacity = 0
@@ -1155,7 +1040,6 @@ export function AsiaGlobe3D({
       window.cancelAnimationFrame(rafId)
       renderer.domElement.removeEventListener('pointerdown', onPointerDown)
       renderer.domElement.removeEventListener('pointermove', onPointerMove)
-      renderer.domElement.removeEventListener('pointerleave', onPointerLeave)
       renderer.domElement.removeEventListener('webglcontextlost', onContextLost)
       window.removeEventListener('pointerup', onPointerUp)
       window.removeEventListener('resize', syncSize)
@@ -1207,131 +1091,47 @@ export function AsiaGlobe3D({
   // Secondary lightweight effect: update highlights WITHOUT rebuilding WebGLRenderer
   useEffect(() => {
     const entries = spireMapRef.current
-    if (entries.length === 0) return
     for (const s of entries) {
-      const isSelected = s.iso2 === selectedIso
       const dimmed = activeModel !== 'ALL' && s.model !== activeModel
-      const spireLen = isSelected ? 0.165 : dimmed ? 0.04 : 0.075
-      const pinColor = isSelected ? '#f6d893' : EMB_MODEL_COLORS[s.model]
-      s.globeTip.copy(latLonToVec3(s.lat, s.lon, R_GLOBE + 0.006 + spireLen))
-      s.tipMesh.scale.setScalar(isSelected ? 1.55 : dimmed ? 0.72 : 1.0)
+      const pinColor = EMB_MODEL_COLORS[s.model]
       s.lineMat.color.set(pinColor)
-      s.lineMat.opacity = dimmed ? 0.18 : isSelected ? 1 : 0.85
+      s.lineMat.opacity = dimmed ? 0.18 : 0.85
       s.tipMat.color.set(pinColor)
       s.tipMat.opacity = dimmed ? 0.22 : 1
-      s.ringMat.color.set(isSelected ? '#e0bf78' : pinColor)
-      s.ringMat.opacity = dimmed ? 0.1 : isSelected ? 0.92 : 0.45
+      s.ringMat.color.set(pinColor)
+      s.ringMat.opacity = dimmed ? 0.1 : 0.45
     }
     if (cameraRef.current) {
-      cameraRef.current.position.set(0, 0.04, compact ? 4.45 : 4.25)
+      cameraRef.current.position.set(0, 0.04, compact ? GLOBE_CAM_Z_COMPACT : GLOBE_CAM_Z_DESKTOP)
     }
     dirtyRenderRef.current = true
-  }, [selectedIso, activeModel, compact, reduced, multiverseMode, webglOk])
+  }, [activeModel, activeRealm, compact, reduced, multiverseMode, webglOk])
 
-  const { t, tCountry } = useI18n()
-  const activeCountryLoc = tCountry(activeCountry)
-  const activeModelColor = EMB_MODEL_COLORS[activeCountry.emb.emb_model]
   return (
     <div
-      className={`globe-editorial-wrap ${compact ? 'compact' : ''} ${minimalChrome ? 'is-minimal' : ''}`}
+      className={`globe-editorial-wrap ${compact ? 'compact' : ''} is-minimal`}
       data-pins-removed="true"
+      data-country-interaction="disabled"
+      data-rotation-speed={GLOBE_ROTATION_SPEED}
       data-globe-renderer={webglOk ? 'webgl-nasa' : 'canvas2d-nasa'}
-      aria-label="Interactive 3D Golden-Boundary Earth of Asia"
+      aria-label="Interactive 3D Golden-Boundary Earth of Asia — drag to orbit"
     >
-      {/* Sleek minimal Pause / Orbit control (redundant "3D ROTATING GLOBE" label removed) */}
-      <div className={minimalChrome ? 'll-ghost-mode-bar' : 'multiverse-mode-bar'} role="group" aria-label="Globe controls">
-        <button
-          type="button"
-          className={minimalChrome ? 'll-ghost-tab ll-pause-tab' : 'multiverse-mode-btn'}
-          aria-pressed={paused}
-          aria-label={paused ? 'Resume globe auto-rotation' : 'Pause globe auto-rotation'}
-          onClick={() => setPaused((v) => !v)}
-        >
-          {paused ? <Play size={11} aria-hidden="true" /> : <Pause size={11} aria-hidden="true" />}
-          <span>{paused ? t('globe_rotate') : t('globe_pause')}</span>
-        </button>
-      </div>
-
       <div className="globe-canvas-area">
-        {!minimalChrome && (
-          <div className="litho-crop-frame" aria-hidden="true">
-            <span className="crop tl" />
-            <span className="crop tr" />
-            <span className="crop bl" />
-            <span className="crop br" />
-          </div>
-        )}
-
         {webglOk ? (
           <div ref={mountRef} className="globe-canvas-mount" />
         ) : (
           <Canvas2DGlobe3D
             compact={compact}
             activeModel={activeModel}
-            selectedIso={selectedIso}
+            activeRealm={activeRealm}
             multiverseMode="globe"
             paused={paused}
-            onHoverIso={setHoveredIso}
-            onSelectCountry={(c, viaTap) => focusCountry(c, false, viaTap)}
           />
         )}
-
-        {!minimalChrome && (
-          <div
-            style={{
-              position: 'absolute',
-              top: 8,
-              right: 10,
-              display: 'flex',
-              alignItems: 'center',
-              gap: 8,
-            }}
-          >
-            <span className="globe-orbit-hint" style={{ position: 'static' }}>
-              <RotateCw size={11} aria-hidden="true" />
-              {webglOk ? 'Drag to orbit · 50m gold borders' : 'Natural Earth 50m'}
-            </span>
-          </div>
-        )}
+        <span className="sr-only">
+          <RotateCw size={11} aria-hidden="true" />
+        </span>
       </div>
-
-      {!hideHud && (
-        <div
-          className={minimalChrome ? 'll-active-nation-line' : 'globe-glass-hud'}
-          style={{
-            borderColor: `${activeModelColor}66`,
-            boxShadow: `inset 2px 0 0 ${activeModelColor}`,
-          }}
-        >
-          <img
-            src={activeCountry?.images?.flag?.url}
-            alt=""
-            className="country-flag-img"
-            style={{ width: minimalChrome ? 32 : 42, height: minimalChrome ? 21 : 28 }}
-          />
-          <div style={{ minWidth: 0, flex: 1 }}>
-            <div style={{ fontFamily: 'var(--font-serif)', fontWeight: 600, fontSize: minimalChrome ? '1.1rem' : '1.22rem', lineHeight: 1.12, display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
-              <span>{activeCountryLoc.name}</span>
-              <span style={{ color: 'var(--atlas-gold)', fontWeight: 400, fontSize: '0.88rem', fontStyle: 'italic' }}>
-                {activeCountry.native_name}
-              </span>
-              <span className="legend-dot" style={{ width: 7, height: 7, background: activeModelColor }} />
-            </div>
-            <div style={{ fontSize: '0.72rem', color: 'rgba(246,243,235,0.72)', marginTop: 2 }}>
-              {activeCountryLoc.emb_name} · {formatPrimarySeats(activeCountry)} · {t('age_label')} {formatVotingAge(activeCountry)}
-            </div>
-          </div>
-          <button
-            type="button"
-            className={minimalChrome ? 'll-enter-link' : 'btn btn-gold btn-sm'}
-            style={{ color: minimalChrome ? activeModelColor : '#070b14', borderColor: activeModelColor }}
-            onClick={() => focusCountry(activeCountry, true)}
-            disabled={flyingTo !== null}
-          >
-            {flyingTo ? '…' : t('enter_btn')} <ArrowRight size={13} aria-hidden="true" />
-          </button>
-        </div>
-      )}
     </div>
   )
 }

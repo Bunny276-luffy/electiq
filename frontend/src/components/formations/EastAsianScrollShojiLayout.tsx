@@ -26,10 +26,10 @@ export function EastAsianScrollShojiLayout({
   onReplayCurtain,
 }: FormationProps) {
   const f = useFormationData(country, texture, surfaceMode)
-  const sidePhotoA = f.spec?.photo_url ?? f.vault[0]?.url ?? f.landmark.url
-  const sidePhotoB = f.vault[0]?.url ?? f.vault[1]?.url ?? f.landmark.url
+  const sidePhotoA = f.vault[0]?.url ?? f.landmark.url
+  const sidePhotoB = f.vault[1]?.url ?? f.vault[0]?.url ?? f.landmark.url
   const chamberMetrics = f.chambers.map((ch, idx) => ({
-    label: idx === 0 ? f.loc.chamber_name : ch.name,
+    label: f.locale === 'en' ? (ch.name || f.loc.chamber_name) : (idx === 0 ? f.loc.chamber_name : ch.name),
     seats: idx === 0 && country.legislature.elected_seats && country.legislature.elected_seats > 0
       ? country.legislature.elected_seats
       : (ch.statutory_seats ?? f.seats),
@@ -74,12 +74,12 @@ export function EastAsianScrollShojiLayout({
 
           <div className="fm02-end-stack">
             <figure className="fm02-stack-plate mv-thumb-wrap">
-              <img src={sidePhotoA} alt={f.spec?.title ?? f.loc.name} className="fm02-cover-img" loading="eager" />
-              <figcaption>{f.spec?.title ?? f.t('world_heritage')}</figcaption>
+              <img src={sidePhotoA} alt={f.vault[0]?.title ?? f.loc.capital} className="fm02-cover-img" loading="eager" />
+              <figcaption>{f.vault[0]?.title ?? f.loc.capital}</figcaption>
             </figure>
             <figure className="fm02-stack-plate mv-thumb-wrap">
-              <img src={sidePhotoB} alt={f.vault[0]?.title ?? f.loc.capital} className="fm02-cover-img" loading="eager" />
-              <figcaption>{f.vault[0]?.title ?? f.loc.capital}</figcaption>
+              <img src={sidePhotoB} alt={f.vault[1]?.title ?? f.loc.capital} className="fm02-cover-img" loading="eager" />
+              <figcaption>{f.vault[1]?.title ?? f.loc.capital}</figcaption>
             </figure>
           </div>
         </div>

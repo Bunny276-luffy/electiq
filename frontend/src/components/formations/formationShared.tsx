@@ -79,13 +79,21 @@ export function buildCountryProjection(iso2: string, capitalCoords?: { lat: numb
 
   const pathD = rings
     .map((r) => {
-      if (r.length < 3) return ''
+      if (r.length < 4) return ''
+      // Filter degenerate sliver rings with negligible projected bounding area
+      let rx0 = Infinity, rx1 = -Infinity, ry0 = Infinity, ry1 = -Infinity
+      const pts = r.map(([lon, lat]) => {
+        const p = project(lon, lat)
+        if (p[0] < rx0) rx0 = p[0]
+        if (p[0] > rx1) rx1 = p[0]
+        if (p[1] < ry0) ry0 = p[1]
+        if (p[1] > ry1) ry1 = p[1]
+        return p
+      })
+      if ((rx1 - rx0) * (ry1 - ry0) < 0.8) return ''
       return (
-        r
-          .map(([lon, lat], i) => {
-            const [x, y] = project(lon, lat)
-            return `${i === 0 ? 'M' : 'L'}${x.toFixed(1)},${y.toFixed(1)}`
-          })
+        pts
+          .map(([x, y], i) => `${i === 0 ? 'M' : 'L'}${x.toFixed(1)},${y.toFixed(1)}`)
           .join('') + 'Z'
       )
     })
@@ -351,9 +359,11 @@ export function KazakhstanReformSwitch({
           After Aug 2026 (145)
         </button>
       </div>
-      <div className="fm-kz-bars" dir="ltr">
-        <div className="fm-kz-bar" style={{ width: kzAfter ? '100%' : '66%', background: 'var(--tex-accent)' }} />
-        <span>{kzAfter ? '145 Kurultai (Unicameral)' : '98 Mäjilis (Lower) + 50 Senate (Upper)'}</span>
+      <div className="fm-kz-morph-copy" aria-live="polite">
+        <strong className="ci-kin-inline-fig tabular-nums">{kzAfter ? '145' : '148'}</strong>{' '}
+        <span className="ci-kin-italic-role">
+          {kzAfter ? 'Kurultai (Unicameral)' : '98 Mäjilis (Lower) + 50 Senate (Upper)'}
+        </span>
       </div>
       <p className="fm-muted-copy">
         {kzAfter
@@ -387,29 +397,19 @@ export function QuorumOrConsultative({
     )
   }
   return (
-    <div className="fm-quorum-wrap" dir="ltr" aria-label="Constitutional majority proportion rule">
-      <div className="fm-quorum-track">
-        <div
-          className="fm-quorum-fill"
-          style={{ width: `${Math.round((simpleMaj / seats) * 100)}%` }}
-        />
-        <span className="fm-quorum-tick" style={{ left: `${Math.round((simpleMaj / seats) * 100)}%` }} />
-        <span className="fm-quorum-tick is-super" style={{ left: `${Math.round((superMaj / seats) * 100)}%` }} />
-      </div>
-      <div className="fm-quorum-labels">
-        <div>
-          <strong className="tabular-nums">{simpleMaj}</strong>
-          <span>{t('field_simple_majority')}</span>
-        </div>
-        <div>
-          <strong className="tabular-nums">{superMaj}</strong>
-          <span>{t('field_two_thirds')}</span>
-        </div>
-        <div>
-          <strong className="tabular-nums">{seats}</strong>
-          <span>{t('field_full_chamber')}</span>
-        </div>
-      </div>
+    <div className="fm-quorum-wrap ci-kin-thresholds" aria-label="Constitutional majority thresholds">
+      <p className="ci-kin-prose-line">
+        <strong className="ci-kin-inline-fig tabular-nums">{simpleMaj}</strong>{' '}
+        <span className="ci-kin-italic-role">{t('field_simple_majority')}</span> (50% + 1)
+      </p>
+      <p className="ci-kin-prose-line">
+        <strong className="ci-kin-inline-fig is-secondary tabular-nums">{superMaj}</strong>{' '}
+        <span className="ci-kin-italic-role">{t('field_two_thirds')}</span> (2/3)
+      </p>
+      <p className="ci-kin-prose-line">
+        <strong className="ci-kin-inline-fig is-muted tabular-nums">{seats}</strong>{' '}
+        <span className="ci-kin-italic-role">{t('field_full_chamber')}</span>
+      </p>
     </div>
   )
 }

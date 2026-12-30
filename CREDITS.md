@@ -1,253 +1,248 @@
-# ElectIQ // SOVEREIGN 48 — Verified Media Credits & Attributions
+# ElectIQ // SOVEREIGN 48 — Culture, Tourism & Architectural Heritage Media Credits
 
-All **240** non-flag architectural & heritage images (`48` civic landmarks + `48` iconic cultural monuments + `144` extended archival plates) are sourced from **Wikimedia Commons** under open Creative Commons / Public Domain licenses, verified `HTTP 200 OK`, `>= 1920x1080` landscape establishing frames (`1.30 <= AR <= 2.35`), zero persons, and zero partisan party offices.
+All **240** non-flag cultural, tourism & heritage photographs (`48` iconic hero wonders + `48` heritage landmarks + `144` gallery plates) are sourced from **Wikimedia Commons** under open Creative Commons / Public Domain licenses, verified `HTTP 200 OK`, wide landscape, `>= 1920x1080`, zero floorplans/diagrams, and zero persons.
 
-## Primary Civic Landmarks & Cultural Monuments (96 Assets)
+## Verified 240 Cultural & Tourism Assets
 
 | ISO2 | Country | Slot | Title | Dimensions | Author | License | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| AE | United Arab Emirates | Civic Landmark | Sheikh Zayed Grand Mosque, Abu Dhabi | 2304x1536 |  | CC BY-SA 3.0 | [Commons]() |
-| AE | United Arab Emirates | Cultural Monument | Louvre Abu Dhabi | 1920x1280 | Matti Blume | CC BY-SA 4.0 | [Commons]() |
-| AF | Afghanistan | Civic Landmark | Darul Aman Palace (historic seat of parliament precinct), Kabul | 1920x1280 |  | CC BY 4.0 | [Commons]() |
-| AF | Afghanistan | Cultural Monument | Blue Mosque, Mazar-i-Sharif | 1920x1440 | Lukaszcom | CC BY-SA 3.0 | [Commons]() |
-| AM | Armenia | Civic Landmark | National Assembly of Armenia | 1920x1080 |  | CC BY-SA 4.0 | [Commons]() |
-| AM | Armenia | Cultural Monument | Khor Virap Monastery & Mount Ararat | 1920x1237 | Petar Milošević | CC BY-SA 4.0 | [Commons]() |
-| AZ | Azerbaijan | Civic Landmark | Flame Towers & Caspian Bay, Baku | 1920x1440 | Avisadehh | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:BAKU_AT_NIGHT_.RED_TOWERS.%D7%91%D7%90%D7%A7%D7%95_%D7%91%D7%9C%D7%99%D7%9C%D7%94_%D7%9E%D7%92%D7%93%D7%9C%D7%99%D7%9D_%D7%91%D7%90%D7%93%D7%95%D7%9D.jpg) |
-| AZ | Azerbaijan | Cultural Monument | Baku Architectural Skyline & Flame Towers | 1920x1440 | Peter in s | CC BY-SA 3.0 | [Commons]() |
-| BD | Bangladesh | Civic Landmark | Evening View of Dhaka City | 1920x1440 |  | CC BY-SA 4.0 | [Commons]() |
-| BD | Bangladesh | Cultural Monument | Lalbagh Fort, Dhaka | 1920x1280 | Pinu Rahman | CC BY-SA 4.0 | [Commons]() |
-| BH | Bahrain | Civic Landmark | Al-Qudaibiya Palace (Cabinet & National Assembly complex), Manama | 2048x1536 |  | CC0 | [Commons]() |
-| BH | Bahrain | Cultural Monument | Qal'at al-Bahrain | 2048x1146 | Martin Falbisoner | CC BY-SA 4.0 | [Commons]() |
-| BN | Brunei | Civic Landmark | Legislative Council Building (Majlis Mesyuarat Negeri), Bandar Seri | 1920x1280 |  | CC BY-SA 4.0 | [Commons]() |
-| BN | Brunei | Cultural Monument | Omar Ali Saifuddien Mosque | 1920x1280 | sam garza from Los Angeles, USA | CC BY 2.0 | [Commons]() |
-| BT | Bhutan | Civic Landmark | Thimphu civic landmark | 1920x1280 |  | CC BY-SA 4.0 | [Commons]() |
-| BT | Bhutan | Cultural Monument | Tiger's Nest (Paro Taktsang) | 1920x1257 | Original: Nina R from Africa Derivative work: UnpetitproleX | CC BY 2.0 | [Commons]() |
-| CN | China | Civic Landmark | Great Hall of the People, Beijing | 1920x1128 | xiquinhosilva | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:62880-Beijing_(28682112036).jpg) |
-| CN | China | Cultural Monument | Great Wall of China | 3008x2000 | Jakub Hałun | CC BY-SA 3.0 | [Commons]() |
-| CY | Cyprus | Civic Landmark | Nicosia Historic Ramparts | 1920x1080 |  | FAL | [Commons]() |
-| CY | Cyprus | Cultural Monument | Hala Sultan Tekke | 1920x1440 | Dickelbers | CC BY-SA 3.0 | [Commons]() |
-| GE | Georgia | Civic Landmark | Parliament of Georgia Building, Tbilisi | 2520x1680 |  | CC BY 2.0 | [Commons]() |
-| GE | Georgia | Cultural Monument | Gergeti Trinity Church | 1920x1280 | This Photo was taken by Supanut Arunoprayote. Feel free to use any of my images, but please mention me as the author and | CC BY 4.0 | [Commons]() |
-| ID | Indonesia | Civic Landmark | MPR/DPR/DPD Parliament Complex, Jakarta | 2288x1712 |  | Public domain | [Commons]() |
-| ID | Indonesia | Cultural Monument | Borobudur Temple Stupas | 1920x1371 | CEphoto, Uwe Aranas | CC BY-SA 3.0 | [Commons]() |
-| IL | Israel | Civic Landmark | The Knesset Building, Jerusalem | 2274x1514 |  | CC BY-SA 4.0 | [Commons]() |
-| IL | Israel | Cultural Monument | Old City of Jerusalem | 1920x1295 | Ludvig14 | CC BY-SA 4.0 | [Commons]() |
-| IN | India | Civic Landmark | Sansad Bhavan, New Delhi | 2808x1848 |  | CC BY-SA 4.0 | [Commons]() |
-| IN | India | Cultural Monument | Taj Mahal | 1920x1263 | Yann; edited by Jim Carter | CC BY-SA 4.0 | [Commons]() |
-| IQ | Iraq | Civic Landmark | Between Two Skies — Al-Shaheed Monument, Baghdad, Iraq | 1920x1280 |  | CC BY-SA 4.0 | [Commons]() |
-| IQ | Iraq | Cultural Monument | Great Ziggurat of Ur | 2576x1932 | en:User:Hardnfast | CC BY 3.0 | [Commons]() |
-| IR | Iran | Civic Landmark | Islamic Consultative Assembly (Majlis) Building, Tehran | 1920x1274 |  | CC BY-SA 4.0 | [Commons]() |
-| IR | Iran | Cultural Monument | Naqsh-e Jahan Square | 1920x1281 | احمد جمالی مقدم | CC BY-SA 4.0 | [Commons]() |
-| JO | Jordan | Civic Landmark | Parliament of Jordan Dome Building, Amman | 2341x1756 |  | CC0 | [Commons]() |
-| JO | Jordan | Cultural Monument | Petra Treasury (Al-Khazneh) | 1920x1281 | Susanahajer | CC BY-SA 3.0 | [Commons]() |
-| JP | Japan | Civic Landmark | National Diet | 2561x1726 |  | CC BY-SA 3.0 | [Commons]() |
-| JP | Japan | Cultural Monument | Kinkaku-ji (Golden Pavilion), Kyoto | 1920x1080 | Basile Morin | CC BY-SA 4.0 | [Commons]() |
-| KG | Kyrgyzstan | Civic Landmark | Jogorku Kenesh (White House Parliament Building), Bishkek | 1920x1439 |  | CC BY-SA 4.0 | [Commons]() |
-| KG | Kyrgyzstan | Cultural Monument | Burana Tower | 1920x1189 | Bgag | CC0 | [Commons]() |
-| KH | Cambodia | Civic Landmark | National Assembly & Phnom Penh Precinct | 1920x1280 |  | CC BY-SA 4.0 | [Commons]() |
-| KH | Cambodia | Cultural Monument | Angkor Wat | 2004x1362 | Bjørn Christian Tørrissen | CC BY-SA 4.0 | [Commons]() |
-| KP | North Korea | Civic Landmark | Supreme People's Assembly | 3366x1469 |  | CC BY-SA 3.0 | [Commons]() |
-| KP | North Korea | Cultural Monument | Arch of Triumph (Pyongyang) | 1920x1280 | Martin Cígler | CC BY-SA 3.0 | [Commons]() |
-| KR | South Korea | Civic Landmark | National Assembly Proceeding Hall, Seoul | 2272x1704 |  | CC BY-SA 2.5 | [Commons]() |
-| KR | South Korea | Cultural Monument | Gyeongbokgung Palace | 1920x1280 | 서울관광 아카이브 | KOGL Type 1 | [Commons]() |
-| KW | Kuwait | Civic Landmark | Kuwait City Civic Skyline, Kuwait | 1920x1347 |  | CC BY 4.0 | [Commons]() |
-| KW | Kuwait | Cultural Monument | Kuwait Towers | 1920x1279 | Zairon | CC BY 4.0 | [Commons]() |
-| KZ | Kazakhstan | Civic Landmark | Palace of Peace and Reconciliation (state assembly landmark), Astana | 1920x1276 |  | CC BY-SA 2.0 | [Commons]() |
-| KZ | Kazakhstan | Cultural Monument | Mausoleum of Khoja Ahmed Yasawi | 1920x1227 | Petar Milošević | CC BY-SA 4.0 | [Commons]() |
-| LA | Laos | Civic Landmark | National Assembly | 1920x1440 |  | CC BY-SA 2.0 | [Commons]() |
-| LA | Laos | Cultural Monument | Pha That Luang, Vientiane | 2560x1244 | Coalfruit1012 | CC0 | [Commons]() |
-| LB | Lebanon | Civic Landmark | Temple of Jupiter, Baalbek | 2048x1536 |  | CC BY-SA 2.5 | [Commons]() |
-| LB | Lebanon | Cultural Monument | Baalbek Roman Sanctuaries | 1920x1436 | Lodo from Moscow, Russia | CC BY-SA 2.0 | [Commons]() |
-| LK | Sri Lanka | Civic Landmark | Parliament of Sri Lanka, Sri Jayawardenepura Kotte | 1920x1081 |  | CC0 | [Commons]() |
-| LK | Sri Lanka | Cultural Monument | Sigiriya Rock Fortress | 2048x1365 | Wrobell | CC BY-SA 3.0 | [Commons]() |
-| MM | Myanmar | Civic Landmark | Lower House Session Hall (Pyithu Hluttaw), Naypyidaw | 1920x1280 |  | CC BY-SA 3.0 | [Commons]() |
-| MM | Myanmar | Cultural Monument | Bagan Temple Plain | 1920x1277 | Jakub Hałun | CC BY-SA 4.0 | [Commons]() |
-| MN | Mongolia | Civic Landmark | Government Palace (Töriin Ordon — seat of State Great Khural) | 1920x1280 |  | CC BY 4.0 | [Commons]() |
-| MN | Mongolia | Cultural Monument | Erdene Zuu Monastery | 1920x1282 | Marcin Konsek | CC BY-SA 4.0 | [Commons]() |
-| MV | Maldives | Civic Landmark | Malé Kyšice, obecní úřad, evropské volby | 2848x2136 |  | CC BY-SA 3.0 | [Commons]() |
-| MV | Maldives | Cultural Monument | Old Friday Mosque (Malé) | 1920x1123 | Zairon | CC BY-SA 4.0 | [Commons]() |
-| MY | Malaysia | Civic Landmark | Kuala Lumpur Malaysia Bangunan Parlimen Malaysia | 1920x1280 |  | CC BY-SA 3.0 | [Commons]() |
-| MY | Malaysia | Cultural Monument | Petronas Twin Towers, Kuala Lumpur | 1920x1440 | ELIZABETH XIONG | CC BY 4.0 | [Commons]() |
-| NP | Nepal | Civic Landmark | Federal Parliament Building (ICC), Kathmandu | 1920x1080 |  | CC BY-SA 4.0 | [Commons]() |
-| NP | Nepal | Cultural Monument | Boudhanath Stupa | 1920x1280 | Nabin K. Sapkota | CC BY-SA 4.0 | [Commons]() |
-| OM | Oman | Civic Landmark | Majlis Oman complex & Al-Bustan civic precinct, Muscat | 2816x1872 |  | CC BY-SA 3.0 | [Commons]() |
-| OM | Oman | Cultural Monument | Sultan Qaboos Grand Mosque | 1920x1173 | Francesco Bini | CC BY-SA 4.0 | [Commons]() |
-| PH | Philippines | Civic Landmark | Manila Skyline | 1920x1440 |  | CC BY-SA 4.0 | [Commons]() |
-| PH | Philippines | Cultural Monument | San Agustin Church, Manila | 1920x1425 | Diego Delso | CC BY-SA 4.0 | [Commons]() |
-| PK | Pakistan | Civic Landmark | Pakistani Parliament House, Islamabad8 | 2272x1704 |  | CC BY-SA 3.0 | [Commons]() |
-| PK | Pakistan | Cultural Monument | Badshahi Mosque, Lahore | 2592x1728 | Romero Maia | CC BY-SA 4.0 | [Commons]() |
-| PS | Palestine | Civic Landmark | Old City of Bethlehem | 1920x1280 |  | Public domain | [Commons]() |
-| PS | Palestine | Cultural Monument | Church of the Nativity | 1920x1275 | Neil Ward | CC BY 2.0 | [Commons]() |
-| QA | Qatar | Civic Landmark | Amiri Diwan (official seat of state governance), Doha | 1920x1280 |  | CC BY-SA 2.0 | [Commons]() |
-| QA | Qatar | Cultural Monument | Museum of Islamic Art, Doha | 2490x1787 | Michael Coghlan | CC BY-SA 2.0 | [Commons]() |
-| SA | Saudi Arabia | Civic Landmark | Riyadh Skyline | 1920x1080 |  | CC BY-SA 4.0 | [Commons]() |
-| SA | Saudi Arabia | Cultural Monument | Al-Ula Hegra Monoliths | 1920x1281 | Ahmad AlHasanat | CC BY-SA 4.0 | [Commons]() |
-| SG | Singapore | Civic Landmark | National Gallery Singapore (Supreme Court Wing) | 1920x1280 |  | CC BY-SA 3.0 | [Commons]() |
-| SG | Singapore | Cultural Monument | Marina Bay Supertree Grove | 1920x1280 | Shiny Things. | CC BY 2.0 | [Commons]() |
-| SY | Syria | Civic Landmark | Umayyad Mosque, Damascus | 3056x2054 |  | CC BY-SA 3.0 | [Commons]() |
-| SY | Syria | Cultural Monument | Krak des Chevaliers | 1920x1286 | Gianfranco Gazzetti | CC BY-SA 4.0 | [Commons]() |
-| TH | Thailand | Civic Landmark | Sappaya-Sapasathan (National Assembly of Thailand), Bangkok | 1920x1280 |  | CC BY 4.0 | [Commons]() |
-| TH | Thailand | Cultural Monument | Wat Arun (Temple of Dawn) | 1920x1281 | Mastertongapollo | CC BY-SA 4.0 | [Commons]() |
-| TJ | Tajikistan | Civic Landmark | Supreme Assembly | 1920x1440 |  | CC BY-SA 4.0 | [Commons]() |
-| TJ | Tajikistan | Cultural Monument | Hisor Fortress | 1920x1280 | Maris Teteris | CC BY 3.0 | [Commons]() |
-| TL | Timor-Leste | Civic Landmark | National Parliament Building, Dili | 1920x1283 |  | CC BY-SA 4.0 | [Commons]() |
-| TL | Timor-Leste | Cultural Monument | Motael Church | 1920x1280 | Bahnfrend | CC BY-SA 4.0 | [Commons]() |
-| TM | Turkmenistan | Civic Landmark | Independence Monument, Ashgabat | 3531x2604 |  | CC BY 4.0 | [Commons]() |
-| TM | Turkmenistan | Cultural Monument | Neutrality Monument, Ashgabat | 1920x1280 | Juris Paiders | CC BY 2.0 | [Commons]() |
-| TR | Turkey | Civic Landmark | Grand National Assembly of Turkey | 1920x1440 |  | Public domain | [Commons]() |
-| TR | Turkey | Cultural Monument | Hagia Sophia | 2048x1238 | Adli Wahid | CC BY-SA 3.0 | [Commons]() |
-| UZ | Uzbekistan | Civic Landmark | Tashkent Civic Architecture | 1920x1130 |  | CC0 | [Commons]() |
-| UZ | Uzbekistan | Cultural Monument | Registan of Samarkand | 1920x1440 | Bobyrr | CC BY-SA 4.0 | [Commons]() |
-| VN | Vietnam | Civic Landmark | National Assembly of Vietnam | 1920x1286 |  | CC BY-SA 4.0 | [Commons]() |
-| VN | Vietnam | Cultural Monument | Imperial City of Huế | 1920x1080 | This Photo was taken by Supanut Arunoprayote. Feel free to use any of my images, but please mention me as the author and | CC BY 4.0 | [Commons]() |
-| YE | Yemen | Civic Landmark | Dar al-Hajar, Wadi Dhahr | 1920x1280 |  | CC BY 2.0 | [Commons]() |
-| YE | Yemen | Cultural Monument | Old City of Sana'a | 2048x1349 | Hamza Shiban | CC BY-SA 3.0 | [Commons]() |
-
-## Extended Archival Media Vault (144 Assets)
-
-| ISO2 | Country | Role | Title | Dimensions | Author | License | Source |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| AE | United Arab Emirates | civic_seat | Artificial Archipelagos, Dubai, United Arab Emirates ISS022-E- lrg | 1920x1275 | Member of the Expedition 22 crew. | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Artificial_Archipelagos,_Dubai,_United_Arab_Emirates_ISS022-E-024940_lrg.jpg) |
-| AE | United Arab Emirates | judicial_or_chamber | Dubai, United Arab Emirates (Unsplash suv4vuJsH6g) | 1920x1275 | Caleb Whiting dogbear869 | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Dubai,_United_Arab_Emirates_(Unsplash_suv4vuJsH6g).jpg) |
-| AE | United Arab Emirates | cultural_monument | Burj Khalifa & Downtown Dubai | 1920x1280 | Tim Reckmann from Hamm, Deutschland | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Dubai_Skyline_mit_Burj_Khalifa_(18241030269).jpg) |
-| AF | Afghanistan | civic_seat | Arg Presidential Palace, Kabul | 1920x1280 | U.S. Secretary of Defense | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:200229-D-AP390-1529_(49603221753).jpg) |
-| AF | Afghanistan | judicial_or_chamber | Great Mosque of Herat | 2016x1388 | पाटलिपुत्र | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Friday_Mosque,_Herat.png) |
-| AF | Afghanistan | cultural_monument | Minaret of Jam, Ghor | 1920x1280 | Todd Huffman from Phoenix, AZ | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:View_of_Herat_Citadel_from_atop_the_premises.jpg) |
-| AM | Armenia | civic_seat | Republic Square, Yerevan | 1920x1281 | Yerevantsi | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Demonstration,_Republic_Sq._Yerevan,_Apr_20,_2018.jpg) |
-| AM | Armenia | judicial_or_chamber | Matenadaran, Yerevan, Armenia | 1920x1399 | Petar Milošević | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Matenadaran,_Yerevan,_Armenia_(%D5%84%D5%A1%D5%BF%D5%A5%D5%B6%D5%A1%D5%A4%D5%A1%D6%80%D5%A1%D5%B6%D0%B1,_2026).jpg) |
-| AM | Armenia | cultural_monument | Mount Ararat and the Yerevan skyline | 1920x1280 | Սէրուժ Ուրիշեան (Serouj Ourishian) | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Mount_Ararat_and_the_Yerevan_skyline.jpg) |
-| AZ | Azerbaijan | civic_seat | Heydar Aliyev Center, Baku | 1920x1440 | Mahmoodrezamo | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Heydar_Aliev_Interior_2.jpg) |
-| AZ | Azerbaijan | judicial_or_chamber | Old City of Baku (Icherisheher) | 1920x1413 | Ludvig14 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Baku_BoyukGalaStreet42_004_2206.jpg) |
-| AZ | Azerbaijan | cultural_monument | Palace of the Shirvanshahs | 1920x1162 | Urek Meniashvili | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Palace_of_Shirvanshahs_common.JPG) |
-| BD | Bangladesh | civic_seat | Sunrise from Dhaka City | 1920x1440 | S.M.M.Musabbir Uddin | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Sunrise_from_Dhaka_City.jpg) |
-| BD | Bangladesh | judicial_or_chamber | Dhaka City Building | 1920x1440 | S.M.M.Musabbir Uddin | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Dhaka_City_Building.jpg) |
-| BD | Bangladesh | cultural_monument | Dhaka night view photo | 1920x1439 | Asm Dip | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Dhaka_night_view_photo.jpg) |
-| BH | Bahrain | civic_seat | Bahrain World Trade Center | 2048x1365 | B.alotaby | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Bahrain_World_trade_Center_.jpg) |
-| BH | Bahrain | judicial_or_chamber | Manama Al Baraka Bank Building | 1920x1423 | Zairon | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Manama_Al_Baraka_Bank_Building_11.jpg) |
-| BH | Bahrain | cultural_monument | Bab Al Bahrain, Manama | 1920x1420 | Diego Delso | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Bab_Al_Bahrain,_Manama,_Bar%C3%A9in,_2024-08-18,_DD_72.jpg) |
-| BN | Brunei | civic_seat | Bandar Seri Begawan | 1920x1280 | Pangalau | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Bandar_Seri_Begawan_24_December_2022_08.jpg) |
-| BN | Brunei | judicial_or_chamber | Sultan Omar Ali Saifuddien Mosque, Brunei | 2400x1701 | Bernard Spragg. NZ from Christchurch, New Zealand | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Sultan_Omar_Ali_Saifuddien_Mosque,_Brunei;_2009.jpg) |
-| BN | Brunei | cultural_monument | Jame' Asr Hassanil Bolkiah Mosque | 1920x1271 | Jorge Láscar from Melbourne, Australia | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:%22Symmetry%22_-_Jame%27Asr_Hassanil_Bolkiah_Mosque_(18404370090).jpg) |
-| BT | Bhutan | civic_seat | Tashichho Dzong, Thimphu | 1920x1280 | Bernard Gagnon | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Simtokha_Dzong,_Bhutan_01.jpg) |
-| BT | Bhutan | judicial_or_chamber | Punakha Dzong, Bhutan | 2560x1291 | Bernard Gagnon | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Punakha_Dzong,_Bhutan_02.jpg) |
-| BT | Bhutan | cultural_monument | National Memorial Chorten, Thimphu | 1920x1280 | Bernard Gagnon | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:National_Memorial_Chorten,_Thimphu_01.jpg) |
-| CN | China | civic_seat | Beijing Central Business District | 2000x1500 | star5112 | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:3_Temple_of_Heaven.jpg) |
-| CN | China | judicial_or_chamber | Restored British Supreme Court for China Building in Shanghai | 2560x1920 | Shanghai88 | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Restored_British_Supreme_Court_for_China_Building_in_Shanghai.jpg) |
-| CN | China | cultural_monument | Temple of Heaven, Beijing | 1920x1280 | Lloyd Tudor | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Temple_of_Heaven,_Beijing_-_February_2024.jpg) |
-| CY | Cyprus | civic_seat | Kyrenia Castle | 1920x1200 | A.Savin | FAL | [Commons](https://commons.wikimedia.org/wiki/File:Kyrenia_01-2017_img02_Castle_exterior.jpg) |
-| CY | Cyprus | judicial_or_chamber | St. Hilarion Castle | 1920x1440 | Dickelbers | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Hilarion_kasteel.jpg) |
-| CY | Cyprus | cultural_monument | Markideio Theatre, Paphos, Cyprus - cropped | 1920x1080 | Michal Klajban | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Markideio_Theatre,_Paphos,_Cyprus_-_cropped.jpg) |
-| GE | Georgia | civic_seat | Tbilisi Old Town Skyline | 1920x1280 | Alexey Komarov | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:View_of_Tbilisi_from_Tabori_Church_2023-10-08-2.jpg) |
-| GE | Georgia | judicial_or_chamber | Tbilisi, Łaźnie siarkowe w Abanotubani | 1920x1280 | Marcin Konsek | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2014_Tbilisi,_%C5%81a%C5%BAnie_siarkowe_w_Abanotubani_(01).jpg) |
-| GE | Georgia | cultural_monument | Catedral de Sioni, Tiflis, Georgia | 1920x1319 | Diego Delso | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Catedral_de_Sioni,_Tiflis,_Georgia,_2016-09-29,_DD_97-99_HDR.jpg) |
-| ID | Indonesia | civic_seat | Bank Bumi Daya Building, Jakarta | 1920x1285 | Sabung.hamster | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Bank_Bumi_Daya_Building,_Jakarta_Dec._2012.jpg) |
-| ID | Indonesia | judicial_or_chamber | Jakarta Indonesia Colonial-houses-in-Kota-Jakarta | 1920x1280 | CEphoto, Uwe Aranas | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Jakarta_Indonesia_Colonial-houses-in-Kota-Jakarta-02.jpg) |
-| ID | Indonesia | cultural_monument | Modern Minangkabau Indonesian Architecture, Matraman, Jakarta | 2551x1913 | Gunawan Kartapranata | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Modern_Minangkabau_Indonesian_Architecture,_Matraman,_Jakarta.JPG) |
-| IL | Israel | civic_seat | Azrieli Center, Tel Aviv | 2048x1536 | Ori~ | Attribution | [Commons](https://commons.wikimedia.org/wiki/File:Azrieli_023.jpg) |
-| IL | Israel | judicial_or_chamber | Supreme Court of Israel, Jerusalem | 1920x1268 | Moshe Milner | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_An_aerial_photo_of_the_supreme_court_building.jpg) |
-| IL | Israel | cultural_monument | Western Wall Plaza, Jerusalem | 2592x1944 | Golasso | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Westernwall2.jpg) |
-| IN | India | civic_seat | Rashtrapati Bhavan Exterior, New Delhi | 1920x1274 | Scott Dexter from Brooklyn, USA | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Rashtrapati_Bhavan_Wide_New_Delhi_India.jpg) |
-| IN | India | judicial_or_chamber | Supreme Court of India, New Delhi | 1920x1440 | Pinakpani | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Building_of_The_Supreme_Court_of_India.jpg) |
-| IN | India | cultural_monument | Lotus Temple, New Delhi | 1920x1280 | Wiki-uk | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:104-Lotus-Temple-Information-Centre.JPG) |
-| IQ | Iraq | civic_seat | Al-Shaheed Monument, Baghdad | 2157x1617 | Taifshakir | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Monument_of_martyr.jpg) |
-| IQ | Iraq | judicial_or_chamber | Mustansiriya Madrasah, Baghdad | 1920x1280 | Samir Al-Ibrahem | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Al-Mustansriah_School_-_Dome.jpg) |
-| IQ | Iraq | cultural_monument | Citadel of Erbil | 2500x1750 | jan kurdistani | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Hawler_Castle.jpg) |
-| IR | Iran | civic_seat | Azadi Tower, Tehran | 1920x1280 | Safa.daneshvar | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:040509-AzadiTower-IMG_8560-2.jpg) |
-| IR | Iran | judicial_or_chamber | Milad Tower, Tehran | 1920x1440 | Toyota 1999 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Milad_tower2023.jpg) |
-| IR | Iran | cultural_monument | Azadi Tower, Tehran | 1920x1080 | Blondinrikard Fröberg from Göteborg, Sweden | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Azadi_Tower_(29358497718).jpg) |
-| JO | Jordan | civic_seat | THE "GOVERNMENT HOUSE" IN AMMAN, TRANSJORDAN. בית הממשל ( ארמון ) ברבת | 1920x1280 | Zoltan Kluger | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:THE_%22GOVERNMENT_HOUSE%22_IN_AMMAN,_TRANSJORDAN._%D7%91%D7%99%D7%AA_%D7%94%D7%9E%D7%9E%D7%A9%D7%9C_(_%D7%90%D7%A8%D7%9E%D7%95%D7%9F_)_%D7%91%D7%A8%D7%91%D7%AA_%D7%A2%D7%9E%D7%95%D7%9F,_%D7%99%D7%A8%D7%93%D7%9F..jpg) |
-| JO | Jordan | judicial_or_chamber | Amman Building NRHP Spokane County, WA | 1920x1440 | Jon Roanhaus | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Amman_Building_NRHP_87000086_Spokane_County,_WA.jpg) |
-| JO | Jordan | cultural_monument | Roman Theatre, Amman | 1920x1335 | Bernard Gagnon | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Roman_theater_of_Amman_01.jpg) |
-| JP | Japan | civic_seat | Himeji Castle | 2256x1684 | Gorgo | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Himeji_Castle_0804_1.jpg) |
-| JP | Japan | judicial_or_chamber | Supreme Court of Japan, Tokyo | 2560x1163 | Big Ben in Japan from Kawasaki, Japan | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Japan_(10357245203).jpg) |
-| JP | Japan | cultural_monument | Itsukushima Shrine, Miyajima | 1920x1440 | redlegsfan21 | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Itsukushima_Shrine_Torii_Gate_%2813890465459%29.jpg) |
-| KG | Kyrgyzstan | civic_seat | Ala-Too Square, Bishkek | 1920x1080 | t_y_l | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Bishkek_P9170507_014_(40103613941).jpg) |
-| KG | Kyrgyzstan | judicial_or_chamber | Osh Bazaar & Sulaiman-Too | 1920x1280 | Adam Harangozó | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Building_at_Sulayman_Mountain_in_Osh.jpg) |
-| KG | Kyrgyzstan | cultural_monument | Tash Rabat Caravanserai | 1920x1279 | WikiTofu | CC BY-SA 3.0 de | [Commons](https://commons.wikimedia.org/wiki/File:Tash_Rabat.JPG) |
-| KH | Cambodia | civic_seat | Angkor SiemReap Cambodia Tha-Prom-Temple | 1920x1280 | CEphoto, Uwe Aranas | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Angkor_SiemReap_Cambodia_Tha-Prom-Temple-01.jpg) |
-| KH | Cambodia | judicial_or_chamber | Angkor Wat Temple Complex | 1920x1395 | Jakub Hałun | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:20171129_Wat_Preah_Prom_Rath_Siem_Reap_6207_DxO.jpg) |
-| KH | Cambodia | cultural_monument | Bayon Temple, Angkor Thom | 2560x1156 | Diego Delso | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Bayon,_Angkor_Thom,_Camboya,_2013-08-17,_DD_37.JPG) |
-| KP | North Korea | civic_seat | Juche Tower & Taedong River | 1920x1143 | Bjørn Christian Tørrissen | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Juche-Tower-From-GPS.jpg) |
-| KP | North Korea | judicial_or_chamber | Arch of Triumph in Pyongyang | 1920x1080 | Jan Engelhardt | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Arch_of_Triumph_in_Pyongyang_01.jpg) |
-| KP | North Korea | cultural_monument | Panorama from the Pyongyang Arch of Triumph | 1920x1080 | Jan Engelhardt | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Panorama_from_the_Pyongyang_Arch_of_Triumph_-_03.jpg) |
-| KR | South Korea | civic_seat | Gyedong-gil street with climbing plants at golden hour in Seoul South | 1920x1143 | Basile Morin | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Gyedong-gil_street_with_climbing_plants_at_golden_hour_in_Seoul_South_Korea.jpg) |
-| KR | South Korea | judicial_or_chamber | Huijeongdang Hall interior through open doors at Changdeokgung Palace | 1920x1378 | Basile Morin | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Huijeongdang_Hall_interior_through_open_doors_at_Changdeokgung_Palace_in_Seoul.jpg) |
-| KR | South Korea | cultural_monument | Burimun gate and pine under blue sky at Beomeosa temple in Busan | 1920x1280 | Basile Morin | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Burimun_gate_and_pine_under_blue_sky_at_Beomeosa_temple_in_Busan,_South_Korea.jpg) |
-| KW | Kuwait | civic_seat | Grand Mosque of Kuwait | 1920x1210 | Zairon | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Kuwait_City_Grand_Mosque_Exterior_South_Facade_5.jpg) |
-| KW | Kuwait | judicial_or_chamber | Al Hamra Tower, Kuwait City | 1920x1212 | Zairon | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Kuwait_City_Grand_Mosque_Exterior_South_Facade_6.jpg) |
-| KW | Kuwait | cultural_monument | Sheikh Jaber Al-Ahmad Cultural Centre | 1920x1440 | Fawaz | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Kuwait_highway.jpg) |
-| KZ | Kazakhstan | civic_seat | Academy of Science, Almaty | 1920x1280 | Togzhan Ibrayeva | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:The_Academy_of_Science_of_Kazakhstan_in_Almaty.jpg) |
-| KZ | Kazakhstan | judicial_or_chamber | Astana | 1920x1280 | Ilya Varlamov | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Astana_-_190217_DSC_3875.jpg) |
-| KZ | Kazakhstan | cultural_monument | Baiterek Tower, Astana | 1920x1275 | Ken and Nyetta | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:View_from_Bayterek_tower.jpg) |
-| LA | Laos | civic_seat | Haw Phra Kaew, Laos | 2560x1714 | Alcyon | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Vat_Phra_K%C3%A8o.JPG) |
-| LA | Laos | judicial_or_chamber | Reception lounge at Amantaka luxury Resort & Hotel at blue hour in | 1920x1280 | Basile Morin | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Reception_lounge_at_Amantaka_luxury_Resort_%26_Hotel_at_blue_hour_in_Luang_Prabang_Laos.jpg) |
-| LA | Laos | cultural_monument | Praying bhikkhus inside Wat Sensoukharam in Luang Prabang Laos | 1920x1359 | Basile Morin | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Praying_bhikkhus_inside_Wat_Sensoukharam_in_Luang_Prabang_Laos.jpg) |
-| LB | Lebanon | civic_seat | Mohammad Al-Amin Mosque, Beirut | 2048x1536 | antomoro | FAL | [Commons](https://commons.wikimedia.org/wiki/File:Beyrouth_Mohammad_Al-Amin_Mosque_97.jpg) |
-| LB | Lebanon | judicial_or_chamber | St Georges Bay Towers and Marina | 1920x1440 | Wusel007 | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:St_Georges_Bay_Towers_and_Marina.JPG) |
-| LB | Lebanon | cultural_monument | Beirut Museum | 2048x1536 | Elie plus (talk) | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Beirut_Museum.jpg) |
-| LK | Sri Lanka | civic_seat | Temple of the Tooth, Kandy | 1920x1277 | Wouter Hagens | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Dalada_Maligawa_Sri_Lanka_G.jpg) |
-| LK | Sri Lanka | judicial_or_chamber | Galle Dutch Fort | 1920x1440 | Dan Lundberg | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:20160130_Sri_Lanka_4290_Galle_sRGB_(25650030142).jpg) |
-| LK | Sri Lanka | cultural_monument | Sigiriya Rock Fortress | 2592x1944 | Bernard Gagnon | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Sigiriya_02.jpg) |
-| MM | Myanmar | civic_seat | Yangon, Inland Water Transport Building, Myanmar, Burma | 1920x1440 | Vyacheslav Argenberg | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Yangon,_Inland_Water_Transport_Building,_Myanmar,_Burma.jpg) |
-| MM | Myanmar | judicial_or_chamber | Yangon, Rangoon, Colonial architecture, Myanmar | 1920x1440 | Vyacheslav Argenberg | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Yangon,_Rangoon,_Colonial_architecture,_Myanmar.jpg) |
-| MM | Myanmar | cultural_monument | Yangon, Colonial architecture, Strand Road, Myanmar | 1920x1440 | Vyacheslav Argenberg | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Yangon,_Colonial_architecture,_Strand_Road,_Myanmar.jpg) |
-| MN | Mongolia | civic_seat | Sükhbaatar Square, Ulaanbaatar | 1920x1080 | Orgio89 | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:20250524_Ulaanbaatar_Marathon_2025_56.jpg) |
-| MN | Mongolia | judicial_or_chamber | Ulaanbaatar ensemble | 1920x1280 | Tum113 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Ulaanbaatar_ensemble.jpg) |
-| MN | Mongolia | cultural_monument | Gandantegchinlen Monastery | 1920x1440 | David Berkowitz | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Gandantegchinlen_Monastery,_Ulan_Bator-3.jpg) |
-| MV | Maldives | civic_seat | Islamic Centre, Malé | 2560x1310 | Shahee Ilyas | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Mal%C3%A9.jpg) |
-| MV | Maldives | judicial_or_chamber | Old Friday Mosque, Malé | 1920x1080 | M.SaameeMilandhoo | CC BY 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Ferry_-_panoramio_-_M.SaameeMilandhoo.jpg) |
-| MV | Maldives | cultural_monument | Sinamalé Bridge & Lagoon | 1920x1280 | Panda 51 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Sinamal%C3%A9_Bridge.jpg) |
-| MY | Malaysia | civic_seat | Kuala Lumpur Malaysia-Department-of-Survey-and-Mapping-Malaysia | 1920x1146 | CEphoto, Uwe Aranas | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_Malaysia-Department-of-Survey-and-Mapping-Malaysia-00.jpg) |
-| MY | Malaysia | judicial_or_chamber | Kuala Lumpur, Narodowe Muzeum Włókiennictwa | 1920x1380 | Marcin Konsek | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2016_Kuala_Lumpur,_Narodowe_Muzeum_W%C5%82%C3%B3kiennictwa.jpg) |
-| MY | Malaysia | cultural_monument | Sultan Abdul Samad Building, Kuala Lumpur | 1920x1081 | Renek78 | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:February_2026_-_Sultan_Abdul_Samad_Building_01.jpg) |
-| NP | Nepal | civic_seat | A building on a street towards Kathmandu Durbar Sq | 1920x1440 | Chainwit. | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:A_building_on_a_street_towards_Kathmandu_Durbar_Sq.jpg) |
-| NP | Nepal | judicial_or_chamber | View of Patan Durbar Square, Nepal | 1920x1280 | Safalphotos | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:View_of_Patan_Durbar_Square,_Nepal.jpg) |
-| NP | Nepal | cultural_monument | Swayambhunath temple - an ancient religious architecture of Nepal | 1920x1280 | Nirmal Dulal | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Swayambhunath_temple_-_an_ancient_religious_architecture_of_Nepal.jpg) |
-| OM | Oman | civic_seat | Villach Sankt Martin Waldfriedhof Denkmal von Valentin Oman | 1920x1281 | Johann Jaritz | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Villach_Sankt_Martin_Waldfriedhof_Denkmal_von_Valentin_Oman_09102021_1600.jpg) |
-| OM | Oman | judicial_or_chamber | Embassy of Oman, Washington | 1920x1440 | Josh Carolina | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Embassy_of_Oman,_Washington.jpg) |
-| OM | Oman | cultural_monument | Nizwa Fort, Oman | 1920x1440 | Francisco Anzola | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Bahla_Fort.jpg) |
-| PH | Philippines | civic_seat | Manila Philippines The-old-Post-Office-Building | 1920x1280 | CEphoto, Uwe Aranas | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Manila_Philippines_The-old-Post-Office-Building-01.jpg) |
-| PH | Philippines | judicial_or_chamber | Polytechnic University of the Philippines - College of Engineering | 1920x1446 | Ralff Nestor Nacor | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Polytechnic_University_of_the_Philippines_-_College_of_Engineering_and_Architecture,_Pureza,_Santa_Mesa,_Manila,_Jun_2026.jpg) |
-| PH | Philippines | cultural_monument | Old Congress Building, Manila | 1920x1080 | Bahnfrend | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Old_Congress_Building,_Manila,_2018_(01).jpg) |
-| PK | Pakistan | civic_seat | Blue Hour at Pakistan Monument | 1920x1280 | Muhammad Ashar | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Blue_Hour_at_Pakistan_Monument.jpg) |
-| PK | Pakistan | judicial_or_chamber | Architecture of naran valley | 1920x1275 | Adilriaz786 | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Architecture_of_naran_valley.JPG) |
-| PK | Pakistan | cultural_monument | PK Chaukhandi Necropolis near Karachi | 1920x1080 | A.Savin | FAL | [Commons](https://commons.wikimedia.org/wiki/File:PK_Chaukhandi_Necropolis_near_Karachi_asv2020-02_img07.jpg) |
-| PS | Palestine | civic_seat | Hisham's Palace, Jericho | 2024x1532 | Arabischer Mosaizist um 735 | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Arabischer_Mosaizist_um_735_001.jpg) |
-| PS | Palestine | judicial_or_chamber | The Jacir Palace, Bethlehem | 1920x1280 | PalFest | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:The_Jacir_Palace,_Bethlehem.jpg) |
-| PS | Palestine | cultural_monument | מערה בתל מרשה | 1920x1280 | Tomere | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:%D7%9E%D7%A2%D7%A8%D7%94_%D7%91%D7%AA%D7%9C_%D7%9E%D7%A8%D7%A9%D7%94.jpg) |
-| QA | Qatar | civic_seat | Sky View Doha City | 1920x1280 | Md Nahid Islam | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Sky_View_Doha_City.jpg) |
-| QA | Qatar | judicial_or_chamber | National Museum of Qatar | 1920x1440 | RoseCottage | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:National_Museum_of_Qatar_-_Visuals.jpg) |
-| QA | Qatar | cultural_monument | Skyline of Doha West Bay | 2048x1365 | Ceslou | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Skyline_of_Doha_West_Bay.jpg) |
-| SA | Saudi Arabia | civic_seat | Al Masmak Palace, Riyadh | 1920x1277 | Francisco Anzola | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Masmak_Fort_%2812753717253%29.jpg) |
-| SA | Saudi Arabia | judicial_or_chamber | Riyadh Civic Skyline, Saudi Arabia | 2560x1440 | B.alotaby | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg) |
-| SA | Saudi Arabia | cultural_monument | Al-Balad, Jeddah (UNESCO) | 1920x1280 | Francisco Anzola | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Old_Jeddah_%28Al_Balad%29_architecture_3_Feb_2022.jpg) |
-| SG | Singapore | civic_seat | Skylines of the Central Business District, Singapore at dusk | 1920x1280 | Basile Morin | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Skylines_of_the_Central_Business_District,_Singapore_at_dusk.jpg) |
-| SG | Singapore | judicial_or_chamber | Aerial photographs of The Fullerton Hotel of Singapore at night | 1920x1080 | Basile Morin | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Aerial_photographs_of_The_Fullerton_Hotel_of_Singapore_at_night.jpg) |
-| SG | Singapore | cultural_monument | Esplanade Theatres on the Bay Singapore at blue hour | 1920x1280 | Basile Morin | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Esplanade_Theatres_on_the_Bay_Singapore_at_blue_hour.jpg) |
-| SY | Syria | civic_seat | Umayyad Mosque, Damascus | 1920x1290 | Bernard Gagnon | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Umayyad_Mosque,_Damascus.jpg) |
-| SY | Syria | judicial_or_chamber | Citadel of Aleppo | 2048x1536 | No machine-readable author provided. Heretiq assumed (based on copyright claims). | CC BY-SA 2.5 | [Commons](https://commons.wikimedia.org/wiki/File:AleppoAyyubidPalace.jpg) |
-| SY | Syria | cultural_monument | Ancient City of Palmyra | 1920x1296 | Bernard Gagnon | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Palmyra_03.jpg) |
-| TH | Thailand | civic_seat | Grand Palace, Bangkok | 1920x1278 | Preecha.MJ | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:0005574_-_Wat_Phra_Kaew_006.jpg) |
-| TH | Thailand | judicial_or_chamber | Democracy Monument, Bangkok | 2560x1709 | Nawit science | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:010-Democracy_Monument.jpg) |
-| TH | Thailand | cultural_monument | Ayutthaya Historical Park | 1920x1440 | Christophe95 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Ayutthaya_World_Heritage_sign.jpg) |
-| TJ | Tajikistan | civic_seat | Palace of the Nation, Dushanbe | 1920x1440 | Шухрат Саъдиев | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:-Rudaki_in_Park_Dushanbe_city.jpg) |
-| TJ | Tajikistan | judicial_or_chamber | National Library of Tajikistan | 1920x1280 | Шухрат Саъдиев | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%B1%D0%B8%D0%B1%D0%BB%D0%B8%D0%BE%D1%82%D0%B5%D0%BA%D0%B0_%D0%A2%D0%B0%D0%B4%D0%B6%D0%B8%D0%BA%D0%B8%D1%81%D1%82%D0%B0%D0%BD%D0%B0_-_%D0%9F%D0%BE%D1%81%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D0%B5_%D0%B1%D0%B8%D0%B1%D0%BB%D0%B8%D0%BE%D1%82%D0%B5%D0%BA%D0%B8_%D1%81%D0%BE_%D1%81%D1%82%D0%BE%D1%80%D0%BE%D0%BD%D1%8B_%D0%9F%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B0_%D0%A2%D0%B0%D0%B4%D0%B6%D0%B8%D0%BA%D0%B8%D1%81%D1%82%D0%B0%D0%BD%D0%B0_%D0%AD._%D0%A0%D0%B0%D1%85%D0%BC%D0%BE%D0%BD%D0%B0.JPG) |
-| TJ | Tajikistan | cultural_monument | Panorama with buildings, Dushanbe | 1920x1280 | Adam Harangozó | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Panorama_with_buildings,_Dushanbe.jpg) |
-| TL | Timor-Leste | civic_seat | Cristo Rei of Dili | 1920x1090 | Bro. Jeffrey Pioquinto, SJ from Dublin, Ireland, Philippines | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Cristo_Rei_(31988940360).jpg) |
-| TL | Timor-Leste | judicial_or_chamber | Cristo Rei of Dili | 2816x2112 | yeowatzup | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Dili,_East_Timor_(313435231).jpg) |
-| TL | Timor-Leste | cultural_monument | Areia Branca Dili Timor Leste | 1920x1241 | Philip Nalangan | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Areia_Branca_Dili_Timor_Leste.jpg) |
-| TM | Turkmenistan | civic_seat | Ashgabat White Marble Skyline | 1920x1300 | John Pavelka from Austin, TX, USA | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:View_of_Ashgabat_(42376779291).jpg) |
-| TM | Turkmenistan | judicial_or_chamber | Neutrality-Road-Ashgabat-2015 | 1920x1412 | Bjørn Christian Tørrissen | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Neutrality-Road-Ashgabat-2015.JPG) |
-| TM | Turkmenistan | cultural_monument | Turkmenbashi Ruhy Mosque | 1920x1280 | John Pavelka from Austin, TX, USA | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Inner_Dome_of_Turabeg_Khanym_Mausoluem_(27574334687).jpg) |
-| TR | Turkey | civic_seat | Turkey. Ankara. Main boulevard to Yeni Shehir showing govt. (i.e | 1920x1426 | Matson Collection | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Turkey._Ankara._Main_boulevard_to_Yeni_Shehir_showing_govt._(i.e.,_government)_buildings_LOC_matpc.16730.jpg) |
-| TR | Turkey | judicial_or_chamber | Ankara Republic Museum | 1920x1200 | A.Savin | FAL | [Commons](https://commons.wikimedia.org/wiki/File:Ankara_asv2021-10_img73_Republic_Museum.jpg) |
-| TR | Turkey | cultural_monument | Kommagene Kingdom Mount Nemrut Ruins | 1920x1280 | Theugursevinc | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Kommagene_Kingdom_Mount_Nemrut_Ruins.jpg) |
-| UZ | Uzbekistan | civic_seat | Museum Ulugh Beg Observatory, Samarkand (Uzbekistan) | 1920x1351 | Petar Milošević | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Museum_Ulugh_Beg_Observatory,_Samarkand_(Uzbekistan).jpg) |
-| UZ | Uzbekistan | judicial_or_chamber | Iwan of Devonaboy Jome Mosque, Andijan, Uzbekistan | 1920x1449 | Petar Milošević | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Iwan_of_Devonaboy_Jome_Mosque,_Andijan,_Uzbekistan_(2025).jpg) |
-| UZ | Uzbekistan | cultural_monument | Registan Square, Samarkand | 1920x1440 | Fabio Achilli from Milano, Italy | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Registan_Street,_Samarkand,_Uzbekistan_(6134467798).jpg) |
-| VN | Vietnam | civic_seat | Ho Chi Minh Mausoleum & Ba Đình Square | 1920x1289 | shi zhao | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_Mausoleum.jpg) |
-| VN | Vietnam | judicial_or_chamber | Temple of Literature, Hanoi | 2592x1209 | The original uploader was Chuoibk at English Wikipedia. | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Hanoi_Temple_of_Literature_(cropped).jpg) |
-| VN | Vietnam | cultural_monument | Presidential Palace of Vietnam | 2592x1944 | Jorge Láscar | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Presidential_Palace_of_Vietnam.jpg) |
-| YE | Yemen | civic_seat | Embassy of Yemen in Moscow, building | 2332x1728 | User:Kalan | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Embassy_of_Yemen_in_Moscow,_building.jpg) |
-| YE | Yemen | judicial_or_chamber | Street Scene Aden Yemen | 2000x1316 | Jialiang Gao www.peace-on-earth.org | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Street_Scene_Aden_Yemen.jpg) |
-| YE | Yemen | cultural_monument | Al-Saleh Mosque, Sana'a | 2048x1536 | الدياني | CC BY 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:-%D8%A7%D9%84%D8%AF%D9%8A%D8%A7%D9%86%D9%8A_-_panoramio.jpg) |
+| AF | Afghanistan | heritage_landmark | Blue Mosque, Mazar-i-Sharif | 1920x1213 | ISAF Headquarters Public Affairs Office from Kabul, Afghanistan | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Blue_Mosque_in_Mazar-e-Sharif.jpg) |
+| AF | Afghanistan | hero_wonder | Darul Aman Palace, Kabul | 1920x1280 | Qasimmirzaie | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Darulaman_palace.jpg) |
+| AF | Afghanistan | gallery_0 | Great Mosque of Herat | 1920x1276 | koldo hormaza from madrid, españa | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Friday_Mosque_in_Herat,_Afghanistan.jpg) |
+| AF | Afghanistan | gallery_1 | Herat Citadel, Afghanistan | 1920x1280 | Todd Huffman from Phoenix, AZ | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:View_of_Herat_Citadel_from_atop_the_premises.jpg) |
+| AF | Afghanistan | gallery_2 | Minaret of Jam, Ghor | 1920x1280 | AhmadElhan | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Jam_minaret_ghor_province_Afghanistan.jpg) |
+| BD | Bangladesh | heritage_landmark | Sundarbans | 1920x1280 | Kingshuk Mondal | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:A_Sailboat_in_Sundarbans,_West_Bengal,_India_07.jpg) |
+| BD | Bangladesh | hero_wonder | Sixty Dome Mosque, Bagerhat | 5811x3084 | মোয়ায মাহমুদ | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Sixty_Dome_Mosque,Bagerhat.jpg) |
+| BD | Bangladesh | gallery_0 | Sundarbans | 1920x1210 | Fabian Lambeck | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Axishirsche_in_den_Sundarbans.JPG) |
+| BD | Bangladesh | gallery_1 | Sundarbans | 1920x1280 | Arne Hückelheim | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:FarmHouseSunderban.JPG) |
+| BD | Bangladesh | gallery_2 | Bangladesh | 1920x1283 | Mahbub Hossain Shaheed (mahosha) | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Ahsan_Manzil-Front_View.jpg) |
+| BT | Bhutan | heritage_landmark | Rinpung Dzong | 1920x1280 | Bernard Gagnon | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Rinpung_Dzong,_Bhutan_17.jpg) |
+| BT | Bhutan | hero_wonder | Rinpung Dzong | 1920x1280 | Bernard Gagnon | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Rinpung_Dzong,_Bhutan_01.jpg) |
+| BT | Bhutan | gallery_0 | Bhutan | 1920x1280 | Bernard Gagnon | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Chimi_Lhakhang,_Bhutan_02.jpg) |
+| BT | Bhutan | gallery_1 | Bhutan | 4266x2020 | Bernard Gagnon | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Druk_Wangyal_Chortens,_Bhutan_01.jpg) |
+| BT | Bhutan | gallery_2 | Bhutan | 3528x1877 | Bernard Gagnon | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Tashichho_Dzong,_Bhutan_02.jpg) |
+| IN | India | heritage_landmark | Amber Fort & Sandstone Heritage | 1920x1440 | LaxmanJangidMokhampura | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Amber_Fort_Jaipur_Rajasthan.jpg) |
+| IN | India | hero_wonder | Taj Mahal, Agra | 1920x1263 | Yann ; edited by Jim Carter | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Taj_Mahal_(Edited).jpeg) |
+| IN | India | gallery_0 | Ajanta Caves | 1920x1280 | Photo Dharma from Sadao, Thailand | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:013_Cave_19,_Buddha_Meditating_(33535639164).jpg) |
+| IN | India | gallery_1 | Hawa Mahal, Jaipur | 1920x1440 | Chainwit. | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:East_facade_Hawa_Mahal_Jaipur_from_ground_level_(July_2022)_-_img_01.jpg) |
+| IN | India | gallery_2 | Ajanta Caves | 1920x1280 | Photo Dharma from Sadao, Thailand | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:017_Cave_16,_Colonnaned_Hall_(34141160892).jpg) |
+| IR | Iran | heritage_landmark | Shoushtar Historical Hydraulic System | 1920x1280 | Aminjm | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Electrical_Biuld_03.jpg) |
+| IR | Iran | hero_wonder | Persepolis | 1920x1275 | A.Davey from Portland, Oregon, EE UU | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Door-Post_Socket_(4690606141).jpg) |
+| IR | Iran | gallery_0 | Shoushtar Historical Hydraulic System | 1920x1080 | Wojciech Kocot | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Irnq040-Shustar-Rzymakie_budowle_wodne.jpg) |
+| IR | Iran | gallery_1 | Shoushtar Historical Hydraulic System | 1920x1280 | Elaheabed | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Sazehaye_Abi_(3).jpg) |
+| IR | Iran | gallery_2 | Shoushtar Historical Hydraulic System | 1920x1134 | Elaheabed | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Sazehaye_Abi_(5).jpg) |
+| MV | Maldives | heritage_landmark | Malé | 1920x1280 | Shahee Ilyas | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Male-total.jpg) |
+| MV | Maldives | hero_wonder | Malé | 5451x2790 | Shahee Ilyas | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Mal%C3%A9.jpg) |
+| MV | Maldives | gallery_0 | Malé | 1920x1272 | Ibrahim Asad | CC BY 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Male_City_Aerial,_The_Capital_city_of_Maldives_-_panoramio.jpg) |
+| MV | Maldives | gallery_1 | Maldives | 4582x2451 | Zairon | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Malediven_R%C3%BCckflug_Hulhumale_6.jpg) |
+| MV | Maldives | gallery_2 | Malé | 1920x1280 | Panda 51 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Sinamal%C3%A9_Bridge.jpg) |
+| NP | Nepal | heritage_landmark | Annapurna | 3205x1500 | Solundir | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Annapurna_Massif_Aerial_View.jpg) |
+| NP | Nepal | hero_wonder | Annapurna | 1920x1228 | Tanweer Morshed | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Annapurna_I_during_sunrise.jpg) |
+| NP | Nepal | gallery_0 | Nepal | 4093x2143 | Bibek Raj Pandeya | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:BRP_Lumbini_Mayadevi_temple.jpg) |
+| NP | Nepal | gallery_1 | Nepal | 1920x1280 | Sunuwargr | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Boudhanath_Stupa_%E2%80%93_A_Sacred_Buddhist_Monument_of_Kathmandu,_Nepal.jpg) |
+| NP | Nepal | gallery_2 | Nepal | 1920x1221 | Vadim Tolbatov | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Chitwan_swamp.jpg) |
+| PK | Pakistan | heritage_landmark | Pakistan | 1920x1208 | Ali Mujtaba | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Ali_Mujtaba_WLM2017_FAISAL_MOSQUE_019.jpg) |
+| PK | Pakistan | hero_wonder | Shah Jahan Mosque, Thatta | 1920x1281 | Asultan | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Shah_Jehan_Mosque,_Thatta,_Sindh..jpg) |
+| PK | Pakistan | gallery_0 | Pakistan | 1920x1280 | Romero Maia | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Badshahi_Mosque_front_picture.jpg) |
+| PK | Pakistan | gallery_1 | Pakistan | 1920x1280 | Fassifarooq | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Derawar_Fort,_Bahawalpur_I.jpg) |
+| PK | Pakistan | gallery_2 | Pakistan | 1920x1273 | FaizanAhmad | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Hunza_Valley_HDR.jpg) |
+| LK | Sri Lanka | heritage_landmark | Anuradhapura | 1920x1403 | Wimukthi Bandara | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Jetavanaramaya_Stupa_profile.jpg) |
+| LK | Sri Lanka | hero_wonder | Anuradhapura | 5254x2898 | Nicolas Chadeville | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Abhayagiri_Dagoba_in_Anuradhapura,_Sri_Lanka.jpg) |
+| LK | Sri Lanka | gallery_0 | Nine Arches Bridge | 1920x1280 | Deitel55 | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:NineArchesBridge.JPG) |
+| LK | Sri Lanka | gallery_1 | Sri Lanka | 1920x1332 | Bernard Gagnon | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Polonnaruwa_01.jpg) |
+| LK | Sri Lanka | gallery_2 | Sri Lanka | 1920x1280 | Wrobell | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Sigiriya_(141688197).jpeg) |
+| CN | China | heritage_landmark | Great Hall & Tiananmen, Beijing | 1920x1128 | xiquinhosilva | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:62880-Beijing_(28682112036).jpg) |
+| CN | China | hero_wonder | Forbidden City | 1920x1274 | ScareCriterion12 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2020%E5%8C%97%E4%BA%AC%E5%A4%A9%E5%AE%89%E9%97%A8.jpg) |
+| CN | China | gallery_0 | Forbidden City | 1920x1080 | Wikibphil | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Cit%C3%A9_interdite_Porte_du_midi_vue_de_la_Cour_int%C3%A9rieure.jpg) |
+| CN | China | gallery_1 | Great Wall of China (Jinshanling) | 1920x1280 | Luka Peternel | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Jinshanling-facing-east-2019-Luka-Peternel.jpg) |
+| CN | China | gallery_2 | Forbidden City | 1920x1276 | Vaiz Ha | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Dragon_Throne_Palace_of_Heavenly_Purity_Forbidden_City_Beijing.jpg) |
+| JP | Japan | heritage_landmark | Byōdō-in | 1920x1280 | 663highland | CC BY 2.5 | [Commons](https://commons.wikimedia.org/wiki/File:Byodoin_Uji_Kyoto09n4380.jpg) |
+| JP | Japan | hero_wonder | Byōdō-in | 1920x1278 | 663highland | CC BY 2.5 | [Commons](https://commons.wikimedia.org/wiki/File:Byodoin_Uji_Kyoto07s3s4592.jpg) |
+| JP | Japan | gallery_0 | Byōdō-in | 1920x1280 | Oilstreet | CC BY 2.5 | [Commons](https://commons.wikimedia.org/wiki/File:Kiyomizu-dera_in_Kyoto-r.jpg) |
+| JP | Japan | gallery_1 | Byōdō-in | 5377x2812 | Martin Falbisoner | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Phoenix_Hall,_Byodo-in,_November_2016_-01.jpg) |
+| JP | Japan | gallery_2 | Kenroku-en | 1920x1276 | 663highland | CC BY 2.5 | [Commons](https://commons.wikimedia.org/wiki/File:131109_Kenrokuen_Kanazawa_Ishikawa_pref_Japan01s3.jpg) |
+| KP | North Korea | heritage_landmark | Mansudae Hall, Pyongyang | 1920x1280 | Roman Harak | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Mansudae_Assembly_Hall.jpg) |
+| KP | North Korea | hero_wonder | Arch of Triumph, Pyongyang | 1920x1280 | Martin Cígler | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:V%C3%ADt%C4%9Bzn%C3%BD_oblouk_-_panoramio_(1).jpg) |
+| KP | North Korea | gallery_0 | Pyongyang | 1920x1274 | 李卓霖 | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Juche_Tower_(7399212056).jpg) |
+| KP | North Korea | gallery_1 | Pyongyang Monumental Hall | 1920x1440 | Kok Leng Yeo from Singapore, Singapore | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Mansudae_Grand_Monument.jpg) |
+| KP | North Korea | gallery_2 | North Korea | 1920x1080 | 魯班 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Koryo_Songgyungwan_University.jpg) |
+| KR | South Korea | heritage_landmark | Bulguksa | 1920x1155 | Bernard Gagnon | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Birojeon,_Bulguksa_02.jpg) |
+| KR | South Korea | hero_wonder | Bulguksa | 1920x1116 | Bernard Gagnon | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Birojeon,_Bulguksa_01.jpg) |
+| KR | South Korea | gallery_0 | Bulguksa | 1920x1159 | Bernard Gagnon | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Bulguksa_01.jpg) |
+| KR | South Korea | gallery_1 | Bulguksa | 1920x1280 | Own work | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Bulguksa_8379.jpg) |
+| KR | South Korea | gallery_2 | Haeinsa | 1920x1103 | Bernard Gagnon | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Daejeokgwangjeon_02.jpg) |
+| MN | Mongolia | heritage_landmark | Lake Khövsgöl | 8256x4304 | NASA Johnson Space Center | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Iss071e133413_(cropped).jpg) |
+| MN | Mongolia | hero_wonder | Orkhon Valley | 1920x1202 | Bernard Gagnon | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Gol_Zuu_Temple_04.jpg) |
+| MN | Mongolia | gallery_0 | Lake Khövsgöl | 1920x1280 | Mongolia Expeditions… | CC BY 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:%D0%9C%D0%9E%D0%94%D0%9E%D0%9D_%D0%A5%D2%AE%D0%99_%D0%90%D0%A0%D0%90%D0%9B_-_panoramio.jpg) |
+| MN | Mongolia | gallery_1 | Mongolia | 1920x1280 | Christopher Michel | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Flaming_cliffs_5.jpg) |
+| MN | Mongolia | gallery_2 | Mongolia | 1920x1276 | Vaiz Ha | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Genghis_Khan_Equestrian_Statue,_photo_by_Vaiz_Ha.jpg) |
+| BN | Brunei | heritage_landmark | Kampong Ayer | 1920x1280 | Yu Chu Chin | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Bandar_Seri_Begawan_23_February_2023_07.jpg) |
+| BN | Brunei | hero_wonder | Istana Nurul Iman | 6608x3567 | Pangalau | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Aerial_view_of_Brunei_23_September_2024_11.jpg) |
+| BN | Brunei | gallery_0 | Kampong Ayer | 1920x1280 | Yu Chu Chin | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Kampong_Ayer,_Brunei_in_January_2026_(DSCF1416).jpg) |
+| BN | Brunei | gallery_1 | Kampong Ayer | 1920x1278 | Mstyslav Chernov | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Kampong_Ayer,_Water_Village,_Mosque._Brunei,_Southeast_Asia.jpg) |
+| BN | Brunei | gallery_2 | Kampong Ayer | 1920x1280 | Jorge Láscar from Melbourne, Australia | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Kampong_Ayer_(18593536531).jpg) |
+| KH | Cambodia | heritage_landmark | Angkor Wat | 1920x1080 | This Photo was taken by Supanut Arunoprayote . Feel free to use any of my images, but please mention me as the author an | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Angkor_(IV).jpg) |
+| KH | Cambodia | hero_wonder | Angkor Wat | 1920x1280 | Marcin Konsek | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2016_Angkor,_Angkor_Wat,_G%C5%82%C3%B3wna_%C5%9Bwi%C4%85tynia_(27).jpg) |
+| KH | Cambodia | gallery_0 | Angkor Wat | 1920x1275 | LBM1948 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Angkor_Wat,_foso_03.jpg) |
+| KH | Cambodia | gallery_1 | Angkor Wat | 1920x1305 | Bjørn Christian Tørrissen | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Angkor_Wat.jpg) |
+| KH | Cambodia | gallery_2 | Angkor Wat | 1920x1280 | lumoplank | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Angkor_Wat_from_Phnom_Bakheng.jpg) |
+| ID | Indonesia | heritage_landmark | Borobudur | 1920x1280 | CEphoto, Uwe Aranas | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Borobudur-Temple-Park_Indonesia_Stupas-of-Borobudur-06.jpg) |
+| ID | Indonesia | hero_wonder | Prambanan Temple Complex, Yogyakarta | 5703x2658 | CEphoto, Uwe Aranas | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Yogyakarta_Indonesia_Prambanan-temple-complex-02.jpg) |
+| ID | Indonesia | gallery_0 | Borobudur | 1920x1260 | Gunawan Kartapranata | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Borobudur_Bombing_1985.jpg) |
+| ID | Indonesia | gallery_1 | Indonesia | 1920x1152 | Jorge Franganillo | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Ke%27te%27_Kesu%27_1.jpg) |
+| ID | Indonesia | gallery_2 | Indonesia | 1920x1280 | Grayswoodsurrey | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:TanahLot_2014.JPG) |
+| LA | Laos | heritage_landmark | Plain of Jars | 1920x1272 | Jakub Hałun | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:20171115_Plain_of_Jars_Site_1_Laos_2521_DxO.jpg) |
+| LA | Laos | hero_wonder | Plain of Jars | 1920x1272 | Jakub Hałun | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:20171115_Plain_of_Jars_Laos_2540_DxO.jpg) |
+| LA | Laos | gallery_0 | Wat Xieng Thong | 1920x1280 | Balon Greyjoy | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:20191212_Wat_Xieng_Thong_temple-1.jpg) |
+| LA | Laos | gallery_1 | Wat Xieng Thong | 5682x2841 | Basile Morin | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Buddhist_monks_cleaning_the_yard_at_Wat_Xieng_Thong_temple.jpg) |
+| LA | Laos | gallery_2 | Wat Xieng Thong | 1920x1143 | Basile Morin | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Temple_Wat_Xieng_Thong_-_Luang_Prabang_-_Laos.jpg) |
+| MY | Malaysia | heritage_landmark | Mount Kinabalu | 1920x1282 | kallerna | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Rainforest_cloud_forming_Kinabalu_Sabah_Borneo_Kampong_Kundasang_2.jpg) |
+| MY | Malaysia | hero_wonder | Mount Kinabalu | 1920x1382 | kallerna | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Laban_Rata_Mount_Kinabalu_2.jpg) |
+| MY | Malaysia | gallery_0 | Mount Kinabalu | 6000x3000 | kallerna | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:St._John%27s_Peak_Mount_Kinabalu_3.jpg) |
+| MY | Malaysia | gallery_1 | Mount Kinabalu | 1920x1280 | kallerna | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Trail_Mount_Kinabalu_4.jpg) |
+| MY | Malaysia | gallery_2 | Mount Kinabalu | 1920x1280 | kallerna | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Trail_Mount_Kinabalu_8.jpg) |
+| MM | Myanmar | heritage_landmark | Bagan | 4000x2248 | Vyacheslav Argenberg | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Bagan,_Myanmar,_Ancient_temples_at_sunset.jpg) |
+| MM | Myanmar | hero_wonder | Bagan | 1920x1270 | Wikimedia Commons Contributor | Attribution | [Commons](https://commons.wikimedia.org/wiki/File:Bagan,_Hpaya-thon-zu-Group.JPG) |
+| MM | Myanmar | gallery_0 | Bagan | 4000x2248 | Vyacheslav Argenberg | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Bagan,_Myanmar,_Bagan_landscape_at_sunset,_mystery_and_magic.jpg) |
+| MM | Myanmar | gallery_1 | Bagan | 4000x2248 | Vyacheslav Argenberg | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Bagan,_Myanmar,_Htilominlo_Temple_and_other_Buddhist_stupas_in_Bagan_plain.jpg) |
+| MM | Myanmar | gallery_2 | Bagan | 1920x1280 | Vyacheslav Argenberg | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Bagan,_Myanmar,_Thatbyinnyu_Temple.jpg) |
+| PH | Philippines | heritage_landmark | Mayon | 1920x1260 | Wikimedia Commons Contributor | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Mayon_1928_1.jpg) |
+| PH | Philippines | hero_wonder | Banaue Rice Terraces | 1920x1280 | User: (WT-shared) Roundtheworld at wts wikivoyage | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Banaue-terrace.JPG) |
+| PH | Philippines | gallery_0 | Mayon | 1920x1280 | Jaycee Esmeria | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Mayon_Volcano_eruption_at_Daraga_Church.jpg) |
+| PH | Philippines | gallery_1 | Rizal Park | 1920x1281 | Jethrude Hipolito | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Bougainvillea_in_Rizal_Park.jpg) |
+| PH | Philippines | gallery_2 | Rizal Park | 6000x3224 | Adamdaley | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Jose_Rizal_National_Monument.jpg) |
+| SG | Singapore | heritage_landmark | Sri Mariamman Temple, Singapore | 4000x1868 | Wombatjpw | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:20250629_procession.jpg) |
+| SG | Singapore | hero_wonder | Sri Mariamman Temple, Singapore | 4000x1868 | Wombatjpw | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:20250629_ceiling.jpg) |
+| SG | Singapore | gallery_0 | Supertree Grove, Gardens by the Bay | 1920x1280 | Shiny Things . | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Supertree_Grove,_Gardens_by_the_Bay,_Singapore_-_20120712-02.jpg) |
+| SG | Singapore | gallery_1 | Singapore | 1920x1280 | Basile Morin | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:ArtScience_Museum,_Marina_Bay_Sands,_Singapore.jpg) |
+| SG | Singapore | gallery_2 | Singapore | 1920x1280 | kallerna | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Lau_Pa_Sat_Singapore_2.jpg) |
+| TH | Thailand | heritage_landmark | Thailand | 1920x1280 | Vyacheslav Argenberg | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Dramatic_karst_landscape_of_Phang_Nga_Bay,_Thailand.jpg) |
+| TH | Thailand | hero_wonder | Wat Phra Kaew | 7556x3765 | BerryJ | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:06-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%A3%E0%B8%B1%E0%B8%95%E0%B8%99%E0%B8%A8%E0%B8%B2%E0%B8%AA%E0%B8%94%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1.jpg) |
+| TH | Thailand | gallery_0 | Thailand | 1920x1080 | Average trinmo | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Wat_Chaiwatthanaram_by_drone.jpg) |
+| TH | Thailand | gallery_1 | Thailand | 3395x1867 | Original image: Ninara from Helsinki, Finland. Edit: TSP | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Wat_Phra_Kaew_by_Ninara_TSP_edit_crop.jpg) |
+| TH | Thailand | gallery_2 | Thailand | 1920x1280 | Khunkay | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Wat_srichum_03.jpg) |
+| TL | Timor-Leste | heritage_landmark | Dili | 1920x1279 | Bahnfrend | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Casa_Europa,_Dili,_2023_(01).jpg) |
+| TL | Timor-Leste | hero_wonder | Dili | 1920x1371 | Naval Surface Warriors | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:110623-F-HS649-551_(5881875275).jpg) |
+| TL | Timor-Leste | gallery_0 | Dili | 5184x2912 | Torbenbrinker | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:DiliMercadoMunicipal.jpg) |
+| TL | Timor-Leste | gallery_1 | Timor-Leste | 1920x1087 | Bahnfrend | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Government_Palace,_Dili,_2023_(02).jpg) |
+| TL | Timor-Leste | gallery_2 | Timor-Leste | 1920x1279 | Bahnfrend | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Immaculate_Conception_Cathedral_(Dili),_2023_(04).jpg) |
+| VN | Vietnam | heritage_landmark | Hạ Long Bay | 1920x1347 | Taewangkorea | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Ha_Long_Bay_in_2019.jpg) |
+| VN | Vietnam | hero_wonder | Hạ Long Bay | 1920x1311 | Rod Waddington from Kergunyah, Australia | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Dragon_Mountain_(29843112887).jpg) |
+| VN | Vietnam | gallery_0 | Hạ Long Bay | 1920x1280 | Vyacheslav Argenberg | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Halong_Bay,_Rock_formations_in_fog.jpg) |
+| VN | Vietnam | gallery_1 | Hạ Long Bay | 1920x1280 | YangChen(TW) from Taichung, TAIWAN | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Hang_s%E1%BB%ADng_s%E1%BB%91t_(41120154705).jpg) |
+| VN | Vietnam | gallery_2 | Hạ Long Bay | 1920x1323 | Saaremees | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Limestone_Cliffs-Halong_Bay_Vietnam-Andres_Larin.jpg) |
+| KZ | Kazakhstan | heritage_landmark | Charyn Canyon | 1920x1213 | Marat Rysbekov | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:32_%D0%A7%D0%B0%D1%80%D1%8B%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D0%BD%D1%8C%D0%BE%D0%BD.jpg) |
+| KZ | Kazakhstan | hero_wonder | Charyn Canyon | 1920x1270 | Marat Rysbekov | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:24_%D0%92_%D0%B4%D0%BE%D0%BB%D0%B8%D0%BD%D0%B5_%D0%B7%D0%B0%D0%BC%D0%BA%D0%BE%D0%B2.jpg) |
+| KZ | Kazakhstan | gallery_0 | Charyn Canyon | 1920x1192 | Marat Rysbekov | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:40_%D0%A7%D0%B0%D1%80%D1%8B%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D0%BD%D1%8C%D0%BE%D0%BD.jpg) |
+| KZ | Kazakhstan | gallery_1 | Charyn Canyon | 1920x1280 | Marat Rysbekov | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:44_%D0%92_%D0%A7%D0%B0%D1%80%D1%8B%D0%BD%D1%81%D0%BA%D0%BE%D0%BC_%D0%BA%D0%B0%D0%BD%D1%8C%D0%BE%D0%BD%D0%B5.jpg) |
+| KZ | Kazakhstan | gallery_2 | Charyn Canyon | 1920x1201 | Marat Rysbekov | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:45_%D0%92_%D0%A7%D0%B0%D1%80%D1%8B%D0%BD%D1%81%D0%BA%D0%BE%D0%BC_%D0%BA%D0%B0%D0%BD%D1%8C%D0%BE%D0%BD%D0%B5.jpg) |
+| KG | Kyrgyzstan | heritage_landmark | Bishkek | 1920x1131 | Ninara from Helsinki, Finland | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Bishkek,_Kyrgyzstan_(44662092801).jpg) |
+| KG | Kyrgyzstan | hero_wonder | Burana Tower, Chuy Valley | 1920x1189 | Bgag | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Burana_Tower,_Kyrgyzstan_01.jpg) |
+| KG | Kyrgyzstan | gallery_0 | Bishkek | 1920x1080 | t_y_l | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Bishkek_P9170507_014_(40103613941).jpg) |
+| KG | Kyrgyzstan | gallery_1 | Kyrgyzstan Highland Panorama | 1920x1080 | A.Savin | FAL | [Commons](https://commons.wikimedia.org/wiki/File:Osh_03-2016_img06_Sulayman_Mountain.jpg) |
+| KG | Kyrgyzstan | gallery_2 | Tien-Shan Valley Heritage | 1920x1440 | Firespeaker | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Tash_Rabat_in_mountains.jpg) |
+| TJ | Tajikistan | heritage_landmark | Kulob | 1920x1286 | Bertramz | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Kulob,ul-Somoni.jpg) |
+| TJ | Tajikistan | hero_wonder | Lake Iskanderkul, Fann Mountains | 1920x1280 | Rjruiziii | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Iskander-kul,_Tajikistan.JPG) |
+| TJ | Tajikistan | gallery_0 | Kulob | 1920x1280 | Maris Teteris | CC BY 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Kulob_2700_th_Anniversary_monument_-_panoramio.jpg) |
+| TJ | Tajikistan | gallery_1 | Panjakent | 1920x1249 | Bertramz | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Panjakent,RudakiMuseum.jpg) |
+| TJ | Tajikistan | gallery_2 | Tajikistan | 1920x1280 | Adam Harangozó | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Panorama_with_buildings,_Dushanbe.jpg) |
+| TM | Turkmenistan | heritage_landmark | Konye-Urgench, Turkmenistan | 1920x1280 | John Pavelka from Austin, TX, USA | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Inner_Dome_of_Turabeg_Khanym_Mausoluem_(27574334687).jpg) |
+| TM | Turkmenistan | hero_wonder | Ashgabat | 2519x1253 | Bayram A | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:10_%C3%9Dyl_Abadanchylyk_Avenue2.jpg) |
+| TM | Turkmenistan | gallery_0 | Ashgabat | 1920x1275 | NASA Astronauts | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Ashgabat,_Turkmenistan_Astronaut_Imagery.JPG) |
+| TM | Turkmenistan | gallery_1 | Ashgabat | 2646x1223 | Bayram A | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Ashgabat-Garashsyzlyk_Av,.jpg) |
+| TM | Turkmenistan | gallery_2 | Ashgabat | 1920x1280 | Juris Paiders | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Ashgabat_IMG_5819_(26111153395).jpg) |
+| UZ | Uzbekistan | heritage_landmark | Gur-e-Amir | 1920x1104 | Bgag | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Gur-e_Amir_01.jpg) |
+| UZ | Uzbekistan | hero_wonder | Gur-e-Amir | 1920x1280 | Willard84 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:ShrineofAmirTimur.jpg) |
+| UZ | Uzbekistan | gallery_0 | Registan | 1920x1101 | Bgag | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Registan_02.jpg) |
+| UZ | Uzbekistan | gallery_1 | Registan | 1920x1372 | Bgag | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Sher-Dor_Madrasa_02.jpg) |
+| UZ | Uzbekistan | gallery_2 | Registan | 1920x1242 | Bernard Gagnon | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Tilya-Kori_Madrasa_01.jpg) |
+| AM | Armenia | heritage_landmark | Lake Sevan | 1920x1280 | Vladimir Pankratov | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Berdkunq_fortress_and_Lake_Sevan.jpg) |
+| AM | Armenia | hero_wonder | Lake Sevan | 1920x1399 | Xelgen | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:3_Armenian_Gulls_-_front,_back_and_side_views.jpg) |
+| AM | Armenia | gallery_0 | Lake Sevan | 1920x1307 | Earth Science and Remote Sensing Unit , Lyndon B. Johnson Space Center | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:ISS006-E-42481_-_View_of_Armenia.jpg) |
+| AM | Armenia | gallery_1 | Lake Sevan | 1920x1278 | Celstrzel | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Klasztor_Sewanawank_-_wycieczka_WikiCamp_2017.jpg) |
+| AM | Armenia | gallery_2 | Lake Sevan | 1920x1291 | Travis K. Witt | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Kotavank_November.JPG) |
+| AZ | Azerbaijan | heritage_landmark | Baku Bay & Skyline, Azerbaijan | 1920x1080 | Presidential Press and Information Office | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Baku_city_at_night.jpg) |
+| AZ | Azerbaijan | hero_wonder | Azerbaijan | 1920x1276 | Nick Taylor | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Ateshgah_Fire_Temple.jpg) |
+| AZ | Azerbaijan | gallery_0 | Azerbaijan | 1920x1331 | Rəcəb Yaxşı | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Qobustan_giri%C5%9F_qayas%C4%B1_2026_(1).jpg) |
+| AZ | Azerbaijan | gallery_1 | Azerbaijan | 1920x1280 | Frokor | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Yanar_Dagh.JPG) |
+| AZ | Azerbaijan | gallery_2 | Palace of the Shirvanshahs | 1920x1162 | Urek Meniashvili | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Palace_of_Shirvanshahs_common.JPG) |
+| BH | Bahrain | heritage_landmark | Arad Fort | 1920x1263 | WikiLover3000 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Arad_Fort_at_Noon.jpg) |
+| BH | Bahrain | hero_wonder | Al Fateh Grand Mosque | 1920x1280 | XIDME | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:AlFatehMosque.jpg) |
+| BH | Bahrain | gallery_0 | Arad Fort | 4544x2280 | Zairon | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Arad_Qalat_Arad_Exterior_05.jpg) |
+| BH | Bahrain | gallery_1 | Riffa Fort | 1920x1095 | Unknown, created c.1870 | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Riffa_Fort_Bahrain_1870.jpg) |
+| BH | Bahrain | gallery_2 | Tree of Life (Bahrain) | 1920x1401 | Zairon | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Bahrain_Tree_of_Life_20.jpg) |
+| CY | Cyprus | heritage_landmark | Cyprus | 1920x1280 | A.Savin | FAL | [Commons](https://commons.wikimedia.org/wiki/File:Episkopi_01-2017_img06_Kourion.jpg) |
+| CY | Cyprus | hero_wonder | Hala Sultan Tekke, Larnaca | 1920x1440 | Dickelbers | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Hala_Sultan_Tekke_Larnaca_1.JPG) |
+| CY | Cyprus | gallery_0 | Cyprus | 1920x1200 | A.Savin | FAL | [Commons](https://commons.wikimedia.org/wiki/File:Kyrenia_01-2017_img04_view_from_castle_bastion.jpg) |
+| CY | Cyprus | gallery_1 | Cyprus | 1920x1280 | A.Savin | FAL | [Commons](https://commons.wikimedia.org/wiki/File:Larnaca_01-2017_img27_Finikoudes.jpg) |
+| CY | Cyprus | gallery_2 | Cyprus | 1920x1080 | PomposPompou | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Nicosia%27s_skyline_2024.jpg) |
+| GE | Georgia | heritage_landmark | Gelati Monastery | 1920x1208 | Marcin Konsek | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2014_Imeretia,_Gelati,_Monastyr_Gelati_(44).jpg) |
+| GE | Georgia | hero_wonder | Gelati Monastery | 1920x1280 | Marcin Konsek | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2014_Imeretia,_Gelati,_Monastyr_Gelati_(02).jpg) |
+| GE | Georgia | gallery_0 | Gelati Monastery | 1920x1305 | Jon Gudorf Photography | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Frescoes_in_chapel._Gelati_monastery,_Kutaisi,_Georgia.jpg) |
+| GE | Georgia | gallery_1 | Gelati Monastery | 1920x1280 | Arian Zwegers from Brussels, Belgium | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Gelati_Monastery,_Cathedral_of_the_Virgin_(35923031712).jpg) |
+| GE | Georgia | gallery_2 | Georgia | 1920x1280 | Marcin Konsek | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2014_Kutaisi,_Katedra_Bagrati_(19).jpg) |
+| IQ | Iraq | heritage_landmark | Hatra | 1920x1282 | Osama Shukir Muhammed Amin FRCP(Glasg) | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:From_left_to_right,_an_unidentified_ruler,_Hermes,_a_female_deity,_and_Sanatruq_I.From_Hatra._Erbil_Civilization_Museum.jpg) |
+| IQ | Iraq | hero_wonder | Hatra | 1920x1266 | Osama Shukir Muhammed Amin FRCP(Glasg) | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Door_lintel_from_Hatra._2nd-3rd_century_AD._Sulaymaniyah_Museum,_Iraqi_Kurdistan.jpg) |
+| IQ | Iraq | gallery_0 | Hatra | 1920x1118 | Véronique Dauge | CC BY-SA 3.0 igo | [Commons](https://commons.wikimedia.org/wiki/File:Hatra-109726.jpg) |
+| IQ | Iraq | gallery_1 | Hatra | 1920x1113 | Véronique Dauge | CC BY-SA 3.0 igo | [Commons](https://commons.wikimedia.org/wiki/File:Hatra-109728.jpg) |
+| IQ | Iraq | gallery_2 | Hatra | 2100x1168 | Véronique Dauge | CC BY-SA 3.0 igo | [Commons](https://commons.wikimedia.org/wiki/File:Hatra-109736.jpg) |
+| IL | Israel | heritage_landmark | Church of the Holy Sepulchre | 1920x1282 | Bahnfrend | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Arches_of_the_Virgin,_2019_(01).jpg) |
+| IL | Israel | hero_wonder | Church of the Holy Sepulchre | 1920x1275 | Jlascar | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Aedicule_which_supposedly_encloses_the_tomb_of_Jesus-LR1.jpg) |
+| IL | Israel | gallery_0 | Church of the Holy Sepulchre | 1920x1275 | Jorge Láscar from Australia | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Church_of_the_Holy_Sepulchre_(10805156123).jpg) |
+| IL | Israel | gallery_1 | Church of the Holy Sepulchre | 1920x1251 | Gerd Eichmann | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Church_of_the_Holy_Sepulchre_by_Gerd_Eichmann_(cropped).jpg) |
+| IL | Israel | gallery_2 | Church of the Holy Sepulchre | 1920x1280 | Victorgrigas | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Crusader_Graffiti_in_the_Church_of_the_holy_supulchure_Jerusalem_Victor_2011_-1-21.jpg) |
+| JO | Jordan | heritage_landmark | Petra | 1920x1281 | hikinginjordan | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:31_Petra_Monastery_Trail_-_Magnificent_Views_in_Petra_-_panoramio.jpg) |
+| JO | Jordan | hero_wonder | Petra | 1920x1285 | Jean Housen | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:20100926_petra150.JPG) |
+| JO | Jordan | gallery_0 | Petra | 1920x1320 | JoTB | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Al-Siq_2.jpg) |
+| JO | Jordan | gallery_1 | Petra | 1920x1280 | Azurfrog | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Al_Deir_Petra.JPG) |
+| JO | Jordan | gallery_2 | Petra | 1920x1281 | Susanahajer | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Al_khazneh.jpg) |
+| KW | Kuwait | heritage_landmark | Kuwait City | 1920x1212 | Zairon | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Kuwait_City_Grand_Mosque_Exterior_South_Facade_6.jpg) |
+| KW | Kuwait | hero_wonder | Kuwait | 1920x1210 | Zairon | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Kuwait_City_Grand_Mosque_Exterior_South_Facade_5.jpg) |
+| KW | Kuwait | gallery_0 | Kuwait | 1920x1347 | Zairon | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Kuwait_City_Skyline_1.jpg) |
+| KW | Kuwait | gallery_1 | Souq Al-Mubarakiya | 1920x1312 | Zairon | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Kuwait_City_Souq_al-Mubarakeya_at_Night_01.jpg) |
+| KW | Kuwait | gallery_2 | Al Shaheed Park | 1920x1280 | Coretto958 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Pathway_with_lights_and_trees_in_Al_Shaheed_Park,_Kuwait.jpg) |
+| LB | Lebanon | heritage_landmark | Temple of Jupiter, Baalbek | 1920x1080 | Paul Saad | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Baalbeck_Temple.jpg) |
+| LB | Lebanon | hero_wonder | Temple of Bacchus, Baalbek | 1920x1436 | Lodo from Moscow, Russia | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Temple_of_Bacchus,_Baalbek,_Lebanon_(49890013476).jpg) |
+| LB | Lebanon | gallery_0 | Lebanon | 1920x1280 | Amalmc | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Batroun_port_IMG_1038.jpg) |
+| LB | Lebanon | gallery_1 | Lebanon | 1920x1422 | Joyjabb | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:CF008854.jpg) |
+| LB | Lebanon | gallery_2 | Lebanon | 3000x1644 | Richardsaad75 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Platinum_Tower_3_-_Beirut_-_Nabil_Gholam_Achitects.jpg) |
+| OM | Oman | heritage_landmark | Jebel Akhdar (Oman) | 1920x1238 | DEMIS Mapserver, पाटलिपुत्र | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:West_Asia_non_political_with_water_system.jpg) |
+| OM | Oman | hero_wonder | Jebel Akhdar (Oman) | 7625x3758 | Philipp Weigell | CC BY 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Jebel_Akhdar_view.jpg) |
+| OM | Oman | gallery_0 | Jebel Akhdar (Oman) | 1920x1307 | Rod Waddington from Kergunyah, Australia | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Yemen_Highlands_(10263628893).jpg) |
+| OM | Oman | gallery_1 | Oman | 1920x1280 | Andries Oudshoorn | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Nakhal_Fort_(2).jpg) |
+| OM | Oman | gallery_2 | Oman | 1920x1280 | Andries Oudshoorn | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Nizwa_(5).jpg) |
+| PS | Palestine | heritage_landmark | Church of the Nativity | 1920x1280 | Batsopoulos | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:3B0A7916.jpg) |
+| PS | Palestine | hero_wonder | Battir | 1920x1280 | Hagai Agmon-Snir حچاي اچمون-سنير חגי אגמון-שניר | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:BattirVillageJan212023.jpg) |
+| PS | Palestine | gallery_0 | Church of the Nativity | 1920x1280 | Bukvoed | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Bethlehem-Nativity-140.jpg) |
+| PS | Palestine | gallery_1 | Church of the Nativity | 1920x1385 | Unknown author Unknown author | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Church_of_nativity_1880s.jpg) |
+| PS | Palestine | gallery_2 | Church of the Nativity | 1920x1391 | Wikimedia Commons Contributor | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Church_of_the_Nativity,_Bethlehem,_Palestine_04155u_original.jpg) |
+| QA | Qatar | heritage_landmark | Zubarah | 1920x1294 | Raytohgraphy | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Al_Zubara_Fort_3.jpg) |
+| QA | Qatar | hero_wonder | Qatar | 1920x1281 | Mehmet Lutfi | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Al_Khor_Towers_Picture_2.jpg) |
+| QA | Qatar | gallery_0 | Qatar | 1920x1171 | Ziad Hunesh | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Barzan_towers_3.jpg) |
+| QA | Qatar | gallery_1 | Qatar | 1920x1343 | km2bp @ Mapillary.com | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Building_under_construction_at_Qanat_Quartier_in_The_Pearl-Qatar.jpg) |
+| QA | Qatar | gallery_2 | Qatar | 1920x1280 | Spetsnaz 1991 | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:DOha_corniche_view1.jpg) |
+| SA | Saudi Arabia | heritage_landmark | Masmak Fort, Riyadh | 1920x1277 | Francisco Anzola | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Masmak_Fort_(12753717253).jpg) |
+| SA | Saudi Arabia | hero_wonder | Prophet's Mosque | 1920x1280 | Konevi | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Al-Masjid_An-Nabawi_(Bird%27s_Eye_View).jpg) |
+| SA | Saudi Arabia | gallery_0 | Saudi Arabia | 1920x1280 | Sammy Six | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Al_Ula_(6748577917).jpg) |
+| SA | Saudi Arabia | gallery_1 | Saudi Arabia | 1920x1080 | Richard Mortel | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Ushaiger_Heritage_Village,_Najd,_Saudi_Arabia.jpg) |
+| SA | Saudi Arabia | gallery_2 | Desert Sandstone Cliffs, Arabia | 1920x1440 | xorge | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:28_Wadi_Rum_(119)_(13250645684).jpg) |
+| SY | Syria | heritage_landmark | Damascus | 1920x1280 | monisbu | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:BankSharqAndBlueTower.jpg) |
+| SY | Syria | hero_wonder | Syria | 1920x1278 | Dosseman | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Aleppo_Citadel_entrance_-_seen_from_southeast_9933.jpg) |
+| SY | Syria | gallery_0 | Syria | 1920x1278 | Dosseman | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Damascus_Azem_Palace_reception_hall_(qa%27a)_5104.jpg) |
+| SY | Syria | gallery_1 | Syria | 4000x2248 | Vyacheslav Argenberg | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Hama,_Panoramic_view,_Syria.jpg) |
+| SY | Syria | gallery_2 | Syria | 1920x1286 | Gianfranco Gazzetti | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:KRAK_DES_CHEVALIERS_-_GAR_-_6-00.jpg) |
+| TR | Turkey | heritage_landmark | Galata Tower | 1920x1281 | ERHAN ALICI | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:GALATA_KULES%C4%B0.jpg) |
+| TR | Turkey | hero_wonder | Ephesus | 1920x1280 | Ronan Reinart | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Ephesus_Terrace_Houses.jpg) |
+| TR | Turkey | gallery_0 | Galata Tower | 1920x1280 | MAST Asansör | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Galata_Tower-renovated_elevators_(5th_floor).jpg) |
+| TR | Turkey | gallery_1 | Turkey | 1920x1280 | Arian Zwegers from Brussels, Belgium | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Cappadocia_balloon_trip,_Ortahisar_Castle_(11893715185).jpg) |
+| TR | Turkey | gallery_2 | Turkey | 1920x1275 | Teomancimit | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe,_Urfa.jpg) |
+| AE | United Arab Emirates | heritage_landmark | Al Jahili Fort, Al Ain | 1920x1278 | Ointerone | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Al_Jahili_Fort_-_L1031274.jpg) |
+| AE | United Arab Emirates | hero_wonder | Burj Khalifa & Dubai Skyline | 1920x1282 | imran shahabuddin | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Burj_Khalifa_(worlds_tallest_building)_and_the_Dubai_skyline_(25781049892).jpg) |
+| AE | United Arab Emirates | gallery_0 | United Arab Emirates | 5726x3143 | Wadiia | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Abu_dhabi_skylines_2014.jpg) |
+| AE | United Arab Emirates | gallery_1 | Emirates Palace, Abu Dhabi | 1920x1255 | imran shahabuddin | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Emirates_Palace.jpg) |
+| AE | United Arab Emirates | gallery_2 | Al Ain | 1920x1277 | Emad Alsharif 88 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Abu_Dhabi_University_Al_Ain_Campus.jpg) |
+| YE | Yemen | heritage_landmark | Socotra | 1920x1282 | Rod Waddington from Kergunyah, Australia | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Dragons_Blood_Tree,_Socotra_Island_(10941931846).jpg) |
+| YE | Yemen | hero_wonder | Socotra | 1920x1285 | Gerry &amp; Bonni | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Dixam_canyon_(6407166887).jpg) |
+| YE | Yemen | gallery_0 | Socotra | 1920x1122 | Rod Waddington from Kergunyah, Australia | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Mosque,_Hadibo,_Socotra_Island_(11007460353).jpg) |
+| YE | Yemen | gallery_1 | Socotra | 1920x1107 | Hardscarf | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Qalansyah_-_men_at_the_market_square.jpg) |
+| YE | Yemen | gallery_2 | Socotra | 1920x1280 | Gerry &amp; Bonni | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Socotra_-_Stop_for_a_stretch_(6407189003).jpg) |

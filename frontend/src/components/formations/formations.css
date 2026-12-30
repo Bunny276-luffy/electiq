@@ -7,8 +7,71 @@
 .fm-root {
   background: var(--tex-bg);
   color: var(--tex-ink);
+  font-family: var(--country-body-font, inherit);
   overflow-x: clip;
   position: relative;
+}
+
+/* ── 5 Distinct Per-Country Section Divider & Separation Styles ── */
+[data-divider-style='whitespace_gap'] .fm-tex-section + .fm-tex-section {
+  border-top: none;
+  padding-top: 28px;
+}
+[data-divider-style='dotted_manuscript'] .fm-tex-section + .fm-tex-section {
+  border-top: 1px dotted color-mix(in srgb, var(--tex-accent) 42%, transparent);
+}
+[data-divider-style='double_editorial'] .fm-tex-section + .fm-tex-section {
+  border-top: 3px double color-mix(in srgb, var(--tex-accent) 36%, var(--tex-border));
+}
+[data-divider-style='chamfered_bracket'] .fm-tex-section + .fm-tex-section::before {
+  content: '';
+  display: block;
+  width: min(86%, 1080px);
+  height: 10px;
+  margin-inline: auto;
+  border-top: 1px solid color-mix(in srgb, var(--tex-accent) 38%, transparent);
+  border-inline: 1px solid color-mix(in srgb, var(--tex-accent) 38%, transparent);
+  pointer-events: none;
+}
+[data-divider-style='soft_gradient_fade'] .fm-tex-section + .fm-tex-section::before {
+  content: '';
+  display: block;
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent 0%, color-mix(in srgb, var(--tex-accent) 34%, transparent) 50%, transparent 100%);
+  pointer-events: none;
+}
+
+/* ── 4 Distinct Per-Country Entrance Motion Curves ── */
+@keyframes fmBlurDissolve {
+  from { opacity: 0; filter: blur(6px); transform: translateY(10px); }
+  to { opacity: 1; filter: blur(0px); transform: translateY(0); }
+}
+@keyframes fmMaskRise {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fmShojiGlide {
+  from { opacity: 0; transform: translateX(-18px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+@keyframes fmScaleSettle {
+  from { opacity: 0; transform: scale(0.975); }
+  to { opacity: 1; transform: scale(1); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  [data-entrance-motion='blur_dissolve'] .fm-inner {
+    animation: fmBlurDissolve 0.72s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  [data-entrance-motion='mask_rise'] .fm-inner {
+    animation: fmMaskRise 0.68s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  [data-entrance-motion='shoji_glide'] .fm-inner {
+    animation: fmShojiGlide 0.74s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  [data-entrance-motion='scale_settle'] .fm-inner {
+    animation: fmScaleSettle 0.64s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
 }
 
 .fm-tex-section {
@@ -426,16 +489,17 @@
 
 .fm-vault-thumb-wrap {
   position: relative;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 3 / 2;
   overflow: hidden;
   width: 100%;
+  background: #0a0e16;
 }
 
 .fm-vault-thumb {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center bottom;
+  object-position: center 38%;
   display: block;
 }
 
@@ -950,19 +1014,20 @@
 .fm03-horizon-panorama {
   position: relative;
   width: 100%;
-  max-width: 1440px;
-  aspect-ratio: 21 / 9;
-  min-height: 280px;
-  max-height: 540px;
+  max-width: 1280px;
+  aspect-ratio: 16 / 10;
+  max-height: 620px;
+  margin-inline: auto;
   overflow: hidden;
-  border-top: 1px solid var(--tex-accent);
-  border-bottom: 1px solid var(--tex-accent);
+  background: color-mix(in srgb, var(--tex-elevated) 72%, #090c12);
+  border-top: 1px solid var(--tex-border);
+  border-bottom: 1px solid var(--tex-border);
 }
 .fm03-horizon-img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 56%;
+  object-position: center 38%;
   display: block;
 }
 .fm03-horizon-rule {
@@ -1137,19 +1202,18 @@
 }
 .fm04-letterbox-wrap {
   position: relative;
-  width: 100%;
-  aspect-ratio: 21 / 8.5;
-  min-height: 240px;
-  max-height: 460px;
+  width: min(100%, 960px);
+  margin-inline: auto;
+  aspect-ratio: 3 / 2;
+  max-height: 640px;
   overflow: hidden;
-  border-top: 2px solid var(--tex-accent);
-  border-bottom: 2px solid var(--tex-accent);
+  background: transparent;
 }
 .fm04-letterbox-img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  object-position: center 62%;
+  object-fit: contain;
+  object-position: center;
   display: block;
 }
 .fm04-letterbox-cap {
@@ -1169,6 +1233,12 @@
   gap: 16px;
   border-bottom: 1px solid var(--tex-border);
 }
+.fm04-telemetry-strip > div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
 @media (max-width: 720px) {
   .fm04-telemetry-strip {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1178,6 +1248,7 @@
   display: block;
   font-family: var(--font-serif);
   font-size: 1.8rem;
+  line-height: 1.15;
   color: var(--tex-ink);
 }
 .fm04-craft-val {
@@ -1516,12 +1587,12 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center bottom;
+  object-position: center 38%;
   display: block;
 }
-.fm06-terrace-step.step-low { aspect-ratio: 3 / 3.4; }
-.fm06-terrace-step.step-mid { aspect-ratio: 3 / 4.0; }
-.fm06-terrace-step.step-high { aspect-ratio: 3 / 4.6; }
+.fm06-terrace-step.step-low { aspect-ratio: 3 / 2; }
+.fm06-terrace-step.step-mid { aspect-ratio: 16 / 10; }
+.fm06-terrace-step.step-high { aspect-ratio: 4 / 3; }
 .fm06-sanctuary-grid {
   display: grid;
   grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.85fr);
@@ -2382,56 +2453,417 @@
   max-height: 300px;
 }
 
-/* ==================== SCULPTED ARCHITECTURAL CHAMBER INSTRUMENTS ==================== */
-.ci-arch-canvas-wrap {
-  width: 100%;
-  max-width: 280px;
-  margin-inline: auto;
+.fm01-hero-grid.is-clean-single {
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 1120px;
 }
-.ci-arch-canvas-wrap.is-wide {
-  max-width: 440px;
+
+/* ==================== INDIA CONTEMPORARY SOVEREIGN ARCHITECTURAL MONOGRAPH (IN) ==================== */
+.is-monograph-india {
+  background: #0c1017;
+  color: #f3ece1;
 }
-.ci-sculpt-svg {
+.is-monograph-india .fm01-title {
+  color: #f3ece1;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+.is-monograph-india .fm01-native {
+  color: #c87d55;
+}
+.is-monograph-india .fm01-gazette-nav {
+  background: #0c1017;
+  border-top: 1px solid rgba(243, 236, 225, 0.14);
+  border-bottom: 1px solid rgba(243, 236, 225, 0.14);
+}
+.is-monograph-india .fm01-mandate,
+.is-monograph-india .fm01-territory,
+.is-monograph-india .fm01-rules {
+  background: #0c1017;
+}
+.is-monograph-india .fm01-territory {
+  border-top: 1px solid rgba(243, 236, 225, 0.1);
+  border-bottom: 1px solid rgba(243, 236, 225, 0.1);
+}
+.is-monograph-india .fm-section-heading,
+.is-monograph-india .ci-ed-chamber-name {
+  color: #f3ece1;
+}
+.is-monograph-india .fm01-story-card {
+  background: transparent;
+  border-color: rgba(243, 236, 225, 0.12);
+}
+.is-monograph-india .fm01-mandate-photo-wrap {
+  border-color: rgba(243, 236, 225, 0.12);
+  border-radius: 4px;
+  background: #10151f;
+}
+.is-monograph-india .fm01-mandate-photo {
+  object-fit: contain;
   width: 100%;
   height: auto;
-  display: block;
+  max-height: 520px;
 }
-.ci-sculpt-legend {
+.is-monograph-india .fm-roman {
+  color: #c87d55;
+}
+
+/* ==================== EDITORIAL CONSTITUTIONAL STATEMENT & HORIZONTAL LEDGER ==================== */
+.ci-ed-root {
+  margin-top: 12px;
+  display: grid;
+  gap: 20px;
+}
+.ci-ed-root.is-centered {
+  text-align: center;
+  justify-items: center;
+}
+.ci-ed-toggle {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+.ci-ed-statement-wrap {
+  display: grid;
+  gap: 18px;
+}
+.ci-ed-headline {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 14px 22px;
+}
+.ci-ed-headline.is-centered {
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+.ci-ed-num,
+.ci-ed-hero-num,
+.ci-ed-ledger-val,
+.ci-ed-inline-fig {
+  font-variant-numeric: lining-nums tabular-nums !important;
+  font-feature-settings: "lnum" 1, "tnum" 1 !important;
+}
+.ci-ed-hero-num {
+  font-family: var(--country-display-font, var(--font-serif));
+  font-size: clamp(3.6rem, 6.8vw, 5.4rem);
+  font-weight: 500;
+  line-height: 0.9;
+  letter-spacing: -0.025em;
+  color: var(--tex-accent);
+}
+.ci-ed-title-stack {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+}
+.ci-ed-chamber-name {
+  font-family: var(--country-display-font, var(--font-serif));
+  font-size: clamp(1.35rem, 2.3vw, 1.95rem);
+  font-weight: 500;
+  line-height: 1.15;
+  color: var(--tex-ink);
+  margin: 0;
+}
+.ci-ed-chamber-sub {
+  font-family: var(--country-body-font, inherit);
+  font-size: 0.86rem;
+  font-style: italic;
+  color: var(--tex-muted);
+}
+.ci-ed-prose {
+  font-family: var(--country-body-font, inherit);
+  font-size: clamp(0.95rem, 1.25vw, 1.06rem);
+  line-height: 1.72;
+  color: var(--tex-ink);
+  max-width: 58ch;
+  margin: 0;
+}
+.ci-ed-prose.is-centered {
+  margin-inline: auto;
+  text-align: center;
+}
+.ci-ed-inline-fig {
+  font-family: var(--country-display-font, var(--font-serif));
+  font-size: 1.18em;
+  font-weight: 600;
+  color: var(--tex-accent);
+}
+.ci-ed-inline-fig.is-secondary {
+  color: var(--tex-secondary);
+}
+.ci-ed-consult {
+  display: grid;
+  gap: 8px;
+}
+.ci-ed-consult.is-centered {
+  justify-items: center;
+}
+.ci-ed-ledger {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(128px, 1fr));
+  gap: 14px 24px;
+  padding-top: 16px;
+  border-top: 1px solid color-mix(in srgb, var(--tex-accent) 28%, var(--tex-border));
+  width: 100%;
+}
+.ci-ed-ledger.is-centered {
+  max-width: 480px;
+}
+.ci-ed-ledger-cell {
+  display: grid;
+  gap: 3px;
+  align-content: start;
+}
+.ci-ed-ledger-kicker {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.62rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--tex-muted);
+}
+.ci-ed-ledger-val {
+  font-family: var(--country-display-font, var(--font-serif));
+  font-size: clamp(1.65rem, 2.6vw, 2.15rem);
+  font-weight: 600;
+  line-height: 1.05;
+  color: var(--tex-accent);
+}
+.ci-ed-ledger-val.is-secondary {
+  color: var(--tex-secondary);
+}
+.ci-ed-ledger-note {
+  font-size: 0.78rem;
+  color: var(--tex-muted);
+  font-style: italic;
+}
+
+/* ==================== END EDITORIAL LEDGER ==================== */
+.ci-kin-root {
+  margin-top: 18px;
+  display: grid;
+  gap: 24px;
+  padding-block: 10px;
+}
+.ci-kin-num {
+  font-family: var(--country-display-font, var(--font-serif));
+  font-variant-numeric: tabular-nums;
+  line-height: 0.9;
+}
+.ci-kin-colossal {
+  font-family: var(--country-display-font, var(--font-serif));
+  font-size: clamp(4.2rem, 8.8vw, 7.2rem);
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  line-height: 0.88;
+  color: var(--tex-ink);
+}
+.ci-kin-colossal.is-accent {
+  color: var(--tex-accent);
+}
+.ci-kin-hero-num {
+  font-family: var(--country-display-font, var(--font-serif));
+  font-size: clamp(2.8rem, 5.2vw, 4.4rem);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 0.92;
+  color: var(--tex-ink);
+}
+.ci-kin-hero-num.is-accent {
+  color: var(--tex-accent);
+}
+.ci-kin-mid-num {
+  font-family: var(--country-display-font, var(--font-serif));
+  font-size: clamp(1.9rem, 3.2vw, 2.7rem);
+  font-weight: 500;
+  line-height: 1;
+  color: var(--tex-accent);
+  margin-inline-end: 6px;
+}
+.ci-kin-mid-num.is-secondary {
+  color: var(--tex-secondary);
+}
+.ci-kin-mid-num.is-muted {
+  color: var(--tex-ink);
+}
+.ci-kin-hero-lockup {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 14px 22px;
+}
+.ci-kin-hero-lockup.is-centered {
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+}
+.ci-kin-hero-caption-stack {
+  display: grid;
+  gap: 4px;
+}
+.ci-kin-hero-word {
+  font-family: var(--country-display-font, var(--font-serif));
+  font-size: clamp(1.2rem, 2vw, 1.65rem);
+  font-style: italic;
+  font-weight: 400;
+  color: var(--tex-muted);
+  line-height: 1.2;
+}
+.ci-kin-italic-sub {
+  font-family: var(--country-body-font, var(--font-serif));
+  font-size: 0.92rem;
+  font-style: italic;
+  color: var(--tex-muted);
+}
+.ci-kin-kicker-soft {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.66rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--tex-accent);
+}
+.ci-kin-shoji-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+  align-items: start;
+}
+.ci-kin-editorial-col {
+  display: grid;
+  gap: 16px;
+}
+.ci-kin-swiss-header {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+}
+.ci-kin-thresholds {
+  display: grid;
+  gap: 12px;
+}
+.ci-kin-thresholds.is-centered-pair {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 14px 20px;
-  font-size: 0.78rem;
+  gap: 16px 34px;
 }
-.ci-sculpt-legend > div {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
+.ci-kin-thresholds.is-airy-stack {
+  gap: 16px;
 }
-.ci-sculpt-legend strong {
+.ci-kin-thresholds.is-inline-flow {
+  gap: 10px;
+}
+.ci-kin-prose,
+.ci-kin-prose-line {
+  font-family: var(--country-body-font, inherit);
+  font-size: clamp(0.96rem, 1.35vw, 1.12rem);
+  line-height: 1.72;
   color: var(--tex-ink);
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.85rem;
+  margin: 0;
 }
-.ci-sculpt-legend small {
+.ci-kin-prose.is-lead {
+  font-size: clamp(1.05rem, 1.55vw, 1.24rem);
+}
+.ci-kin-prose.is-centered {
+  text-align: center;
+  max-width: 58ch;
+  margin-inline: auto;
+}
+.ci-kin-prose.is-editorial-flow {
+  max-width: 54ch;
+}
+.ci-kin-inline-fig {
+  font-family: var(--country-display-font, var(--font-serif));
+  font-size: 1.55em;
+  font-weight: 600;
+  color: var(--tex-accent);
+  line-height: 1;
+}
+.ci-kin-inline-fig.is-secondary {
+  color: var(--tex-secondary);
+}
+.ci-kin-inline-fig.is-muted {
+  color: var(--tex-ink);
+}
+.ci-kin-italic-role {
+  font-style: italic;
+  color: var(--tex-ink);
+  font-weight: 500;
+}
+.ci-kin-inline-lbl {
+  font-size: 0.88em;
   color: var(--tex-muted);
+}
+.ci-kin-consult {
+  display: grid;
+  gap: 8px;
+  padding-top: 8px;
+}
+.ci-kin-consult.is-centered {
+  justify-items: center;
+  text-align: center;
+  max-width: 54ch;
+  margin-inline: auto;
+}
+.ci-kin-terrace-stack {
+  display: grid;
+  gap: 18px;
+}
+.ci-kin-terrace-step {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+}
+.ci-kin-terrace-step.is-step-2 {
+  padding-inline-start: clamp(0px, 4vw, 36px);
+}
+.ci-kin-terrace-step.is-step-3 {
+  padding-inline-start: clamp(0px, 8vw, 72px);
+}
+.ci-kin-kz-stage {
+  display: grid;
+  gap: 18px;
+  padding-block: 10px;
+}
+.ci-kin-equation {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 14px 22px;
+}
+.ci-kin-term {
+  display: grid;
+  gap: 3px;
+}
+.ci-kin-word-em {
+  font-family: var(--country-display-font, var(--font-serif));
+  font-size: 1.05rem;
+  font-style: italic;
+  color: var(--tex-ink);
+}
+.ci-kin-caption {
   font-family: 'JetBrains Mono', monospace;
-  font-size: 0.6rem;
-  letter-spacing: 0.08em;
+  font-size: 0.64rem;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
+  color: var(--tex-muted);
 }
-.ci-gem {
-  width: 8px;
-  height: 8px;
-  border-radius: 999px;
-  display: inline-block;
+.ci-kin-operator {
+  font-family: var(--country-display-font, var(--font-serif));
+  font-size: clamp(2rem, 3.6vw, 3rem);
+  color: var(--tex-muted);
+  font-weight: 400;
+  padding-inline: 2px;
 }
-.ci-gem.is-accent { background: var(--tex-accent); }
-.ci-gem.is-secondary { background: var(--tex-secondary); }
-.ci-gem.is-muted { background: var(--tex-border); }
-.ci-morph-group {
-  transition: opacity 0.35s ease, transform 0.35s ease;
+.fm-kz-morph-copy {
+  font-size: 0.96rem;
+  color: var(--tex-ink);
 }
+/* ==================== END KINETIC TYPOGRAPHY INSTRUMENTS ==================== */
 
 /* ==================== FORMATION 09 — NabataeanColonnadeLayout (JO) ==================== */
 .fm09-hero {

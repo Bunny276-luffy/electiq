@@ -146,13 +146,17 @@ export function AsiaHubPage() {
           >
             <AsiaGlobe3D
               minimalChrome
+              hideHud
               activeModel={atlas.activeModel}
-              selectedIso2={atlas.selectedIso}
-              onSelectCountry={atlas.setSelectedIso}
-              onTapPreview={(c) => atlas.onTapPreview(c)}
+              activeRealm={atlas.activeRealm}
             />
-            <div style={{ marginTop: 12, width: '100%', display: 'flex', justifyContent: 'center' }}>
-              <GovernanceLegendBar activeModel={atlas.activeModel} setActiveModel={atlas.setActiveModel} />
+            <div style={{ marginTop: 14, width: '100%', display: 'flex', justifyContent: 'center' }}>
+              <GovernanceLegendBar
+                activeModel={atlas.activeModel}
+                setActiveModel={atlas.setActiveModel}
+                activeRealm={atlas.activeRealm}
+                setActiveRealm={atlas.setActiveRealm}
+              />
             </div>
           </motion.div>
         </div>
@@ -165,7 +169,7 @@ export function AsiaHubPage() {
             <ArrowDown size={13} aria-hidden="true" />
           </a>
           <a href="#directory" className="ll-cue-enter">
-            48 Monuments →
+            48 Cultural Wonders →
           </a>
         </div>
       </section>

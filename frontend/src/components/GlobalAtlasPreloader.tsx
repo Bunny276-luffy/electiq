@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { motion } from 'framer-motion'
+import { AnimatePresence, motion } from 'framer-motion'
 import { ArrowDown } from 'lucide-react'
 import { ALL_COUNTRIES } from '../data/electoralData'
 import { ASIA_GEO } from '../data/asiaGeoData'
@@ -7,7 +7,9 @@ import { useMotion } from '../context/MotionContext'
 import { triggerOverlayExitScrollReset, useOverlayScrollLock } from '../utils/overlayScrollLock'
 import type { CountryRecord, Subregion } from '../types/electiq'
 
-export const GLOBAL_PRELOADER_DURATION_MS = 60000 // 60 seconds = 1.25s per country across all 48 nations
+// 14 Multi-Monument Editorial Mosaic Chapters × 1,450ms ≈ 20.3 seconds total
+export const CHAPTER_DURATION_MS = 1450
+export const GLOBAL_PRELOADER_DURATION_MS = 14 * CHAPTER_DURATION_MS // 20,300ms
 
 export interface GlobalAtlasPreloaderProps {
   onEnter: () => void
@@ -22,11 +24,10 @@ interface ReelSlide {
   landmarkTitle: string
   flagUrl: string
   photoUrl: string
-  coordsLabel: string
   silhouettePath: string
 }
 
-// Lead with iconic zero-person wonders (incl. JO Wadi Rum & CN Jinshanling Great Wall inside the first 10s)
+// Lead chapter openers with iconic zero-person wonders
 const ANCHOR_OPENER_ISOS = [
   'IN', 'JP', 'JO', 'CN', 'KH', 'UZ', 'BT', 'ID',
   'PK', 'SA', 'LK', 'KR', 'IR', 'AE', 'NP', 'TH',
@@ -71,15 +72,15 @@ function getCountrySilhouettePath(iso2: string): string {
   const spanLat = Math.max(0.35, maxLat - minLat)
   const cosLat = Math.max(0.35, Math.cos((((minLat + maxLat) / 2) * Math.PI) / 180))
   const effLon = spanLon * cosLat
-  const W = 88
-  const H = 64
-  const pad = 6
+  const W = 72
+  const H = 52
+  const pad = 5
   const scale = Math.min((W - pad * 2) / effLon, (H - pad * 2) / spanLat)
   const cx = (minLon + maxLon) / 2
   const cy = (minLat + maxLat) / 2
   const d = rings
     .map((r) => {
-      if (r.length < 3) return ''
+      if (r.length < 4) return ''
       return (
         r
           .map(([lon, lat], i) => {
@@ -94,13 +95,6 @@ function getCountrySilhouettePath(iso2: string): string {
     .join(' ')
   SILHOUETTE_CACHE.set(iso2, d)
   return d
-}
-
-function formatCoords(coords?: { lat: number; lon: number } | null): string {
-  if (!coords || !Number.isFinite(coords.lat) || !Number.isFinite(coords.lon)) return ''
-  const latDir = coords.lat >= 0 ? 'N' : 'S'
-  const lonDir = coords.lon >= 0 ? 'E' : 'W'
-  return `${Math.abs(coords.lat).toFixed(2)}° ${latDir}, ${Math.abs(coords.lon).toFixed(2)}° ${lonDir}`
 }
 
 function buildAll48Reel(): ReelSlide[] {
@@ -148,46 +142,56 @@ function buildAll48Reel(): ReelSlide[] {
       landmarkTitle: title,
       flagUrl: c.images.flag.url,
       photoUrl: rawUrl,
-      coordsLabel: formatCoords(c.capital_coords),
       silhouettePath: getCountrySilhouettePath(c.iso2),
     }
   })
 }
 
 /**
- * Full-Bleed "The Living Atlas" Editorial Cinema Opening Film (100vw × 100vh, 60s):
- * - National Geographic / Criterion / Apple TV cartographic film aesthetic.
- * - ZERO rounded card box, ZERO neon badges, ZERO audio-equalizer bars, ZERO reset glitches!
- * - Single monotonic non-resetting timer anchored in startTimeRef inside useEffect(..., []).
- * - Double-buffered GPU crossfade + subtle slow Ken-Burns drift + embedded golden SVG country silhouette.
- * - 3-layer overlay scroll isolation with 650ms post-exit trackpad-inertia absorber (scrollY === 0).
+ * Partition 48 sovereign countries into EXACTLY 14 balanced editorial mosaic chapters
+ * of 3 to 4 countries each: 6 chapters of 4 + 8 chapters of 3 = 48 countries!
+ */
+function buildMosaicChapters(slides: ReelSlide[]): ReelSlide[][] {
+  // Alternating rhythm: 4, 3, 4, 3, 4, 3, 4, 3, 4, 3, 4, 3, 3, 3 (sum = 48, 14 chapters)
+  const sizes = [4, 3, 4, 3, 4, 3, 4, 3, 4, 3, 4, 3, 3, 3]
+  const chapters: ReelSlide[][] = []
+  let cursor = 0
+  for (const sz of sizes) {
+    chapters.push(slides.slice(cursor, cursor + sz))
+    cursor += sz
+  }
+  return chapters
+}
+
+/**
+ * Multi-Monument Editorial Mosaic Opening Showreel (100vw × 100vh, 14 chapters ≈ 20.3s):
+ * - Displays 3 to 4 countries' iconic wonders simultaneously in balanced aspect-matched frames.
+ * - Zero cropping of roofs/domes (framed uncropped establishing view with 16px–20px dark museum gutters).
+ * - Each plate renders Flag, Country Name, Native Script, Monument Name, and golden border mini-silhouette.
+ * - Zero-lag GPU crossfades, Skip Intro button, and strict scrollY === 0 scroll-to-open lock.
  */
 export function GlobalAtlasPreloader({ onEnter, forcedProgress }: GlobalAtlasPreloaderProps) {
   const { reduced } = useMotion()
   const slides = useMemo(() => buildAll48Reel(), [])
+  const chapters = useMemo(() => buildMosaicChapters(slides), [slides])
   const [progressPct, setProgressPct] = useState<number>(forcedProgress ?? 0)
-  const [activeIndex, setActiveIndex] = useState<number>(() =>
+  const [chapterIndex, setChapterIndex] = useState<number>(() =>
     typeof forcedProgress === 'number'
-      ? Math.min(47, Math.floor((Math.max(0, Math.min(100, forcedProgress)) / 100) * 48))
+      ? Math.min(chapters.length - 1, Math.floor((Math.max(0, Math.min(100, forcedProgress)) / 100) * chapters.length))
       : 0
   )
-  const [loadedIsoSet, setLoadedIsoSet] = useState<Set<string>>(() => new Set())
-  const [prevRendered, setPrevRendered] = useState<ReelSlide | null>(null)
   const [exiting, setExiting] = useState<boolean>(false)
 
-  // Stable refs so the monotonic timer NEVER resets on image loads or parent re-renders
   const startTimeRef = useRef<number | null>(null)
   const manualOffsetRef = useRef<boolean>(false)
-  const activeIdxRef = useRef<number>(activeIndex)
-  const slidesRef = useRef<ReelSlide[]>(slides)
-  const loadedIsoSetRef = useRef<Set<string>>(loadedIsoSet)
+  const chapterIdxRef = useRef<number>(chapterIndex)
+  const chaptersRef = useRef<ReelSlide[][]>(chapters)
   const forcedProgressRef = useRef<number | undefined>(forcedProgress)
   const decodedRef = useRef<Set<string>>(new Set())
   const enteredRef = useRef<boolean>(false)
   const onEnterRef = useRef(onEnter)
 
-  slidesRef.current = slides
-  loadedIsoSetRef.current = loadedIsoSet
+  chaptersRef.current = chapters
   forcedProgressRef.current = forcedProgress
   onEnterRef.current = onEnter
 
@@ -198,70 +202,50 @@ export function GlobalAtlasPreloader({ onEnter, forcedProgress }: GlobalAtlasPre
     triggerOverlayExitScrollReset(650)
     window.setTimeout(() => {
       onEnterRef.current()
-    }, reduced ? 60 : 520)
+    }, reduced ? 60 : 480)
   }
 
-  // 3-layer capture-phase scroll isolation + 650ms post-exit inertia absorber
   useOverlayScrollLock(true, 650, triggerPortalExit)
 
-  // Rolling pre-decode: current + next 4 slides ahead via Image.decode()
+  // Rolling pre-decode: current + next 2 mosaic chapters (up to 12 photos ahead)
   useEffect(() => {
-    for (let offset = 0; offset <= 4; offset++) {
-      const idx = activeIndex + offset
-      if (idx >= slides.length) break
-      const s = slides[idx]
-      if (decodedRef.current.has(s.photoUrl)) continue
-      decodedRef.current.add(s.photoUrl)
-      if (typeof Image !== 'undefined') {
-        const img = new Image()
-        img.decoding = 'async'
-        img.src = s.photoUrl
-        const markReady = () => {
-          setLoadedIsoSet((prev) => {
-            if (prev.has(s.iso2)) return prev
-            const next = new Set(prev)
-            next.add(s.iso2)
-            return next
-          })
-        }
-        img.onload = markReady
-        if (typeof img.decode === 'function') {
-          img.decode().then(markReady).catch(() => {})
+    for (let offset = 0; offset <= 2; offset++) {
+      const ch = chapters[chapterIndex + offset]
+      if (!ch) break
+      for (const s of ch) {
+        if (decodedRef.current.has(s.photoUrl)) continue
+        decodedRef.current.add(s.photoUrl)
+        if (typeof Image !== 'undefined') {
+          const img = new Image()
+          img.decoding = 'async'
+          img.src = s.photoUrl
+          if (typeof img.decode === 'function') {
+            img.decode().catch(() => {})
+          }
         }
       }
     }
-  }, [activeIndex, slides])
+  }, [chapterIndex, chapters])
 
-  // Keyboard navigation (ArrowLeft / ArrowRight step through slides; scroll/Down/Space/Enter/Esc enter)
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
-      const all = slidesRef.current
+      const total = chaptersRef.current.length
       if (e.key === 'ArrowRight') {
         e.preventDefault()
         manualOffsetRef.current = true
-        const nextIdx = Math.min(all.length - 1, activeIdxRef.current + 1)
-        const outgoing = all[activeIdxRef.current]
-        if (outgoing && loadedIsoSetRef.current.has(outgoing.iso2)) {
-          setPrevRendered(outgoing)
-        }
-        activeIdxRef.current = nextIdx
-        setActiveIndex(nextIdx)
-        setProgressPct(Math.round(((nextIdx + 1) / all.length) * 100))
+        const nextIdx = Math.min(total - 1, chapterIdxRef.current + 1)
+        chapterIdxRef.current = nextIdx
+        setChapterIndex(nextIdx)
+        setProgressPct(Math.round(((nextIdx + 1) / total) * 100))
       } else if (e.key === 'ArrowLeft') {
         e.preventDefault()
         manualOffsetRef.current = true
-        const nextIdx = Math.max(0, activeIdxRef.current - 1)
-        const outgoing = all[activeIdxRef.current]
-        if (outgoing && loadedIsoSetRef.current.has(outgoing.iso2)) {
-          setPrevRendered(outgoing)
-        }
-        activeIdxRef.current = nextIdx
-        setActiveIndex(nextIdx)
-        setProgressPct(Math.round(((nextIdx + 1) / all.length) * 100))
-      } else if (['ArrowDown', 'PageDown', 'Space', ' ', 'Enter'].includes(e.key)) {
+        const nextIdx = Math.max(0, chapterIdxRef.current - 1)
+        chapterIdxRef.current = nextIdx
+        setChapterIndex(nextIdx)
+        setProgressPct(Math.round(((nextIdx + 1) / total) * 100))
+      } else if (['ArrowDown', 'PageDown', 'Space', ' ', 'Enter'].includes(e.key) || e.key === 'Escape') {
         e.preventDefault()
-        triggerPortalExit()
-      } else if (e.key === 'Escape') {
         triggerPortalExit()
       }
     }
@@ -270,17 +254,16 @@ export function GlobalAtlasPreloader({ onEnter, forcedProgress }: GlobalAtlasPre
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
 
-  // Handle explicit forcedProgress prop (for deterministic visual/test snapshots)
   useEffect(() => {
     if (typeof forcedProgress !== 'number') return
     const clamped = Math.max(0, Math.min(100, forcedProgress))
     setProgressPct(clamped)
-    const idx = Math.min(47, Math.floor((clamped / 100) * 48))
-    activeIdxRef.current = idx
-    setActiveIndex(idx)
-  }, [forcedProgress])
+    const idx = Math.min(chapters.length - 1, Math.floor((clamped / 100) * chapters.length))
+    chapterIdxRef.current = idx
+    setChapterIndex(idx)
+  }, [forcedProgress, chapters.length])
 
-  // Single strictly monotonic 60,000ms timer — ZERO reactive dependencies so it NEVER resets!
+  // Single strictly monotonic ~20.3s timer — ZERO resets on image load!
   useEffect(() => {
     if (typeof forcedProgressRef.current === 'number') return
     let cancelled = false
@@ -290,57 +273,61 @@ export function GlobalAtlasPreloader({ onEnter, forcedProgress }: GlobalAtlasPre
       startTimeRef.current = Date.now()
     }
 
-    const tick = () => {
+    let intervalId = 0
+    const tick = (fromRaf: boolean) => {
       if (cancelled || manualOffsetRef.current) return
       const t0 = startTimeRef.current ?? Date.now()
       const elapsed = Math.max(0, Date.now() - t0)
       const frac = Math.min(1, elapsed / GLOBAL_PRELOADER_DURATION_MS)
       const pct = Math.round(frac * 100)
-      const all = slidesRef.current
+      const all = chaptersRef.current
       const idx = Math.min(all.length - 1, Math.floor(frac * all.length))
 
       if (pct !== lastPct) {
         lastPct = pct
         setProgressPct(pct)
       }
-      if (idx !== activeIdxRef.current) {
-        const outgoing = all[activeIdxRef.current]
-        if (outgoing && loadedIsoSetRef.current.has(outgoing.iso2)) {
-          setPrevRendered(outgoing)
-        }
-        activeIdxRef.current = idx
-        setActiveIndex(idx)
+      if (idx !== chapterIdxRef.current) {
+        chapterIdxRef.current = idx
+        setChapterIndex(idx)
       }
-      if (frac < 1) {
-        rafId = window.requestAnimationFrame(tick)
+      if (frac >= 1) {
+        window.clearInterval(intervalId)
+        rafId = 0
+      } else if (fromRaf) {
+        rafId = window.requestAnimationFrame(() => tick(true))
       }
     }
-    rafId = window.requestAnimationFrame(tick)
+    rafId = window.requestAnimationFrame(() => tick(true))
+    intervalId = window.setInterval(() => tick(false), 100)
     return () => {
       cancelled = true
-      window.cancelAnimationFrame(rafId)
+      if (rafId) window.cancelAnimationFrame(rafId)
+      window.clearInterval(intervalId)
     }
   }, [])
 
   const ready = progressPct >= 100
-  const current = slides[activeIndex] ?? slides[0]
-  const currentLoaded = loadedIsoSet.has(current.iso2)
-  const showPrev = prevRendered && prevRendered.iso2 !== current.iso2 && loadedIsoSet.has(prevRendered.iso2)
+  const activeChapter = chapters[chapterIndex] ?? chapters[0]
+  const countLabel = activeChapter.length
 
   return (
     <motion.div
-      className={`la-root ${exiting ? 'is-exiting' : ''} ${ready ? 'is-finale' : ''} ${reduced ? 'is-reduced' : ''}`}
+      className={`la-root is-mosaic ${exiting ? 'is-exiting' : ''} ${ready ? 'is-finale' : ''} ${reduced ? 'is-reduced' : ''}`}
       data-global-opening="true"
-      data-overture-mode="living-atlas-film"
+      data-overture-mode="living-atlas-mosaic"
       data-preloader-ready={ready ? 'true' : 'false'}
       data-preloader-progress={progressPct}
       data-preloader-duration-ms={GLOBAL_PRELOADER_DURATION_MS}
       data-reel-count={slides.length}
-      data-active-iso={current.iso2}
-      data-active-index={activeIndex + 1}
+      data-chapter-count={chapters.length}
+      data-active-chapter={chapterIndex + 1}
+      data-active-plate-count={countLabel}
+      data-active-iso={activeChapter[0]?.iso2 ?? 'IN'}
+      data-active-index={Math.min(48, chapters.slice(0, chapterIndex).reduce((a, b) => a + b.length, 0) + 1)}
       role="dialog"
       aria-modal="true"
-      aria-label="ElectIQ — The Living Atlas opening film of 48 Asian nations"
+      aria-label="ElectIQ — The Living Atlas multi-monument opening mosaic of 48 Asian nations"
       tabIndex={0}
       initial={{ opacity: 1 }}
       exit={{ opacity: 0, transition: { duration: 0.4 } }}
@@ -352,44 +339,8 @@ export function GlobalAtlasPreloader({ onEnter, forcedProgress }: GlobalAtlasPre
         pointerEvents: exiting ? 'none' : 'auto',
       }}
     >
-      {/* Full-Bleed Edge-to-Edge Double-Buffered Architectural Photography (100vw × 100vh) */}
-      <div className="la-photo-stage" data-fullbleed-stage="true" aria-hidden="true">
-        {showPrev && prevRendered && (
-          <img
-            key={`prev-${prevRendered.iso2}`}
-            src={prevRendered.photoUrl}
-            alt=""
-            className="la-bg-img is-outgoing"
-            decoding="async"
-            draggable={false}
-          />
-        )}
-        <img
-          key={`curr-${current.iso2}`}
-          src={current.photoUrl}
-          alt={`${current.name} — ${current.landmarkTitle}`}
-          className={`la-bg-img is-incoming ${currentLoaded ? 'is-loaded' : ''}`}
-          decoding="async"
-          draggable={false}
-          onLoad={() => {
-            setLoadedIsoSet((prev) => {
-              if (prev.has(current.iso2)) return prev
-              const next = new Set(prev)
-              next.add(current.iso2)
-              return next
-            })
-          }}
-        />
-      </div>
-
-      {/* Soft editorial cinema scrim — pure edge readability while leaving the monument radiant */}
-      <div className="la-scrim" aria-hidden="true" />
-
-      {/* Delicate 1px inset museum frame (24px desktop / 14px mobile) */}
-      <div className="la-museum-frame" aria-hidden="true" />
-
-      {/* Minimal Cartographic Top Masthead */}
-      <header className="la-topbar">
+      {/* Top Minimal Masthead */}
+      <header className="la-mosaic-topbar">
         <div className="la-masthead">
           <span className="la-masthead-brand">ElectIQ</span>
           <span className="la-masthead-sep" aria-hidden="true">—</span>
@@ -397,11 +348,9 @@ export function GlobalAtlasPreloader({ onEnter, forcedProgress }: GlobalAtlasPre
         </div>
 
         <div className="la-topbar-end">
-          {current.coordsLabel && (
-            <span className="la-coords tabular-nums" dir="ltr">
-              {current.coordsLabel}
-            </span>
-          )}
+          <span className="la-coords tabular-nums" dir="ltr">
+            Chapter {String(chapterIndex + 1).padStart(2, '0')} / {chapters.length}
+          </span>
           <button
             type="button"
             className="la-skip-link"
@@ -414,49 +363,73 @@ export function GlobalAtlasPreloader({ onEnter, forcedProgress }: GlobalAtlasPre
         </div>
       </header>
 
-      {/* Bottom Editorial Margin: Start Plate + End Horizon Line */}
-      <footer className="la-bottom">
-        {/* Bottom-Start Editorial Atlas Plate with Embedded Golden Vector Country Silhouette */}
-        <div className="la-plate" key={`plate-${current.iso2}`}>
-          <div className="la-plate-identity">
-            <div className="la-plate-eyebrow">
-              <img src={current.flagUrl} alt="" className="la-flag" draggable={false} />
-              <span className="la-subregion">{current.subregion}</span>
-            </div>
+      {/* Center Frameless Multi-Monument Editorial Mosaic (overlapping GPU crossfade — ZERO black gaps!) */}
+      <div className="la-mosaic-stage" data-fullbleed-stage="true" style={{ position: 'relative' }}>
+        <AnimatePresence mode="sync" initial={false}>
+          <motion.div
+            key={`ch-${chapterIndex}`}
+            className={`la-mosaic-grid is-frameless count-${countLabel}`}
+            style={{ position: 'absolute', inset: 0 }}
+            initial={reduced ? undefined : { opacity: 0, y: 12, scale: 0.986 }}
+            animate={{ opacity: 1, y: 0, scale: 1 }}
+            exit={reduced ? undefined : { opacity: 0, y: -10, scale: 1.012 }}
+            transition={{ duration: reduced ? 0 : 0.55, ease: [0.22, 1, 0.36, 1] }}
+          >
+            {activeChapter.map((item) => (
+              <figure key={item.iso2} className="la-tile is-frameless" data-mosaic-tile={item.iso2}>
+                <div className="la-tile-media is-frameless">
+                  <img
+                    src={item.photoUrl}
+                    alt={`${item.name} — ${item.landmarkTitle}`}
+                    className="la-tile-img"
+                    decoding="async"
+                    draggable={false}
+                  />
+                  <div className="la-tile-scrim" aria-hidden="true" />
+                </div>
 
-            <div className="la-country-row">
-              <h2 className="la-country-name">{current.name}</h2>
-              <span className="la-native-name notranslate" translate="no">
-                {current.nativeName}
-              </span>
-            </div>
+                <figcaption className="la-tile-meta">
+                  <div className="la-tile-info">
+                    <div className="la-plate-eyebrow">
+                      <img src={item.flagUrl} alt="" className="la-flag" draggable={false} />
+                      <span className="la-subregion">{item.subregion}</span>
+                    </div>
+                    <div className="la-tile-names">
+                      <h2 className="la-tile-country">{item.name}</h2>
+                      <span className="la-tile-native notranslate" translate="no">
+                        {item.nativeName}
+                      </span>
+                    </div>
+                    <p className="la-tile-landmark">{item.landmarkTitle}</p>
+                  </div>
 
-            <div className="la-caption-row">
-              <p className="la-caption">
-                <span>{current.landmarkTitle}</span>
-                <span className="la-caption-dot" aria-hidden="true">·</span>
-                <span>{current.subregion}</span>
-              </p>
-            </div>
-          </div>
+                  {item.silhouettePath && (
+                    <div className="la-tile-silhouette" data-country-silhouette={item.iso2} aria-hidden="true">
+                      <svg viewBox="0 0 72 52" className="la-silhouette-svg">
+                        <path
+                          d={item.silhouettePath}
+                          fill="rgba(224, 191, 120, 0.14)"
+                          stroke="rgba(235, 206, 146, 0.9)"
+                          strokeWidth={1.3}
+                          strokeLinejoin="round"
+                          strokeLinecap="round"
+                        />
+                      </svg>
+                    </div>
+                  )}
+                </figcaption>
+              </figure>
+            ))}
+          </motion.div>
+        </AnimatePresence>
+      </div>
 
-          {current.silhouettePath && (
-            <div className="la-silhouette-wrap" data-country-silhouette={current.iso2} aria-hidden="true">
-              <svg viewBox="0 0 88 64" className="la-silhouette-svg">
-                <path
-                  d={current.silhouettePath}
-                  fill="rgba(224, 191, 120, 0.14)"
-                  stroke="rgba(235, 206, 146, 0.88)"
-                  strokeWidth={1.35}
-                  strokeLinejoin="round"
-                  strokeLinecap="round"
-                />
-              </svg>
-            </div>
-          )}
-        </div>
+      {/* Bottom Minimal Atlas Horizon Line + Progress */}
+      <footer className="la-mosaic-footer">
+        <span className="la-mosaic-footer-note">
+          48 Sovereign Asian Nations · {countLabel} Monuments Shown
+        </span>
 
-        {/* Bottom-End Minimal Atlas Horizon Hairline Progress Rule */}
         <div className="la-horizon-block">
           {ready && (
             <button
@@ -480,7 +453,7 @@ export function GlobalAtlasPreloader({ onEnter, forcedProgress }: GlobalAtlasPre
 
           <div className="la-horizon-meta tabular-nums" dir="ltr">
             <span className="la-index-count">
-              {String(activeIndex + 1).padStart(2, '0')} / {slides.length}
+              {String(chapterIndex + 1).padStart(2, '0')} / {chapters.length}
             </span>
             <span className="la-pct-value" aria-live="polite">
               {String(progressPct).padStart(progressPct === 100 ? 3 : 2, '0')}%

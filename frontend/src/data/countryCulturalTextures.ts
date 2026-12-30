@@ -121,13 +121,13 @@ function mixHex(hexA: string, hexB: string, ratioB: number): string {
 const RAW_TEXTURES: Record<string, RawTextureSpec> = {
   // ── SOUTH ASIA (9) ──────────────────────────────────────────────────────────
   IN: {
-    craftName: 'Agra Sandstone & Mughal Jaali',
-    originNote: 'Carved red sandstone latticework paired with deep indigo Deccan dye',
+    craftName: 'Dholpur Basalt & Muted Sandstone Monograph',
+    originNote: 'Architectural basalt-slate paired with Dholpur sandstone ivory and muted terracotta-copper',
     surfaceMode: 'dark',
-    frameStyle: 'scalloped_arch',
-    pattern: { kind: 'jaali_lattice', tileSize: 56, strokeWidth: 0.9, rotation: 0, secondaryScale: 0.56, dotRadius: 1.5, opacityLight: 0.14, opacityDark: 0.18 },
-    lightBg: '#FAF3EA', lightElevated: '#FFFDF9', lightInk: '#261812', lightMuted: '#5C3D31', lightAccent: '#9A3412', lightSecondary: '#3730A3',
-    darkBg: '#16111F', darkElevated: '#21192E', darkInk: '#FBF3E8', darkMuted: '#D6BFA8', darkAccent: '#F5B076', darkSecondary: '#A5B4FC',
+    frameStyle: 'stepped_plinth',
+    pattern: { kind: 'ashlar_stone', tileSize: 64, strokeWidth: 0.72, rotation: 0, secondaryScale: 0.5, dotRadius: 1.0, opacityLight: 0.08, opacityDark: 0.1 },
+    lightBg: '#F6F2EC', lightElevated: '#FFFDF9', lightInk: '#14171D', lightMuted: '#4A4E57', lightAccent: '#9A5232', lightSecondary: '#5A4A3A',
+    darkBg: '#0C1017', darkElevated: '#131924', darkInk: '#F3ECE1', darkMuted: '#B8B2A7', darkAccent: '#C87D55', darkSecondary: '#D8C7B2',
   },
   PK: {
     craftName: 'Multan Blue Glazed Terracotta & Ajrak Block-Weave',

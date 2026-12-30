@@ -77,14 +77,14 @@ export function NabataeanColonnadeLayout({
 
           <figure className="fm09-facade-bleed">
             <img
-              src={f.spec?.photo_url ?? f.landmark.url}
-              alt={f.spec?.title ?? f.loc.name}
+              src={f.landmark.url}
+              alt={f.landmark.label ?? f.loc.name}
               className="fm09-facade-img"
               loading="eager"
             />
             <figcaption className="fm09-facade-cap">
-              <span className="fm-kicker">{f.t('world_heritage')}</span>
-              <span>{f.spec?.title ?? f.loc.capital}</span>
+              <span className="fm-kicker">{f.loc.capital}</span>
+              <span>{f.landmark.label ?? f.loc.name}</span>
             </figcaption>
           </figure>
         </div>

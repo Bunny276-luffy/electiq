@@ -1,6 +1,6 @@
 import { ExternalLink } from 'lucide-react'
 import { CountryLanguageBar } from '../CountryLanguageBar'
-import { CulturalMaterialSwatch, CulturalTextureLayer } from '../CulturalTextureLayer'
+import { CulturalTextureLayer } from '../CulturalTextureLayer'
 import { ChamberInstrument } from '../instruments/ChamberInstruments'
 import { StyledTerritoryMap } from '../instruments/CartographyStyles'
 import {
@@ -27,7 +27,7 @@ export function SteppeHorizonReformLayout({
 }: FormationProps) {
   const f = useFormationData(country, texture, surfaceMode)
   const chamberMetrics = f.chambers.map((ch, idx) => ({
-    label: idx === 0 ? f.loc.chamber_name : ch.name,
+    label: f.locale === 'en' ? (ch.name || f.loc.chamber_name) : (idx === 0 ? f.loc.chamber_name : ch.name),
     seats: idx === 0 && country.legislature.elected_seats && country.legislature.elected_seats > 0
       ? country.legislature.elected_seats
       : (ch.statutory_seats ?? f.seats),
@@ -69,7 +69,7 @@ export function SteppeHorizonReformLayout({
           <div><span className="fm-kicker">{f.t('est')}</span><strong className="tabular-nums">{f.founded}</strong></div>
           <div><span className="fm-kicker">{f.t('field_full_chamber')}</span><strong className="tabular-nums">{f.seats > 0 ? f.seats : '—'}</strong></div>
           <div><span className="fm-kicker">{f.t('age_label')}</span><strong className="tabular-nums">{f.votingAge}</strong></div>
-          <div><span className="fm-kicker">{country.iso2}</span><strong className="fm04-craft-val"><CulturalMaterialSwatch texture={texture} mode={surfaceMode} size={18} instanceId="f4-sw" /> {f.loc.capital}</strong></div>
+          <div><span className="fm-kicker">Capital</span><strong className="fm04-craft-val">{f.loc.capital}</strong></div>
         </div>
       </section>
 
@@ -119,7 +119,7 @@ export function SteppeHorizonReformLayout({
         <div className="fm-inner fm04-inverted-split">
           <div className="fm04-scale-start">
             <div className="fm-kicker">{country.legislature.structure} · {country.legislature.electoral_system_type} · {f.termText}</div>
-            <h2 className="fm-section-heading">{f.safeIdx === 0 ? f.loc.chamber_name : (f.activeChamber?.name ?? f.loc.chamber_name)}</h2>
+            <h2 className="fm-section-heading">{f.locale === 'en' ? (f.activeChamber?.name || f.loc.chamber_name) : (f.safeIdx === 0 ? f.loc.chamber_name : (f.activeChamber?.name ?? f.loc.chamber_name))}</h2>
             <p className="fm-muted-copy" style={{ marginBottom: 16 }}>{f.adminSentence}</p>
             <ChamberInstrument
               variant="kurultai_morph"

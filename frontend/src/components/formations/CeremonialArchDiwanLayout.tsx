@@ -109,7 +109,7 @@ export function CeremonialArchDiwanLayout({
           <div className="fm03-triptych">
             <aside className="fm03-triptych-col">
               <div className="fm-kicker">{f.t('field_admin_territory')}</div>
-              <h3 className="fm03-subhead">{f.adminSentence}</h3>
+              <h3 className="fm03-subhead tabular-nums">{f.adminSentence}</h3>
               <p className="fm-muted-copy">{f.loc.capital} · {f.formatSubregion(country.subregion)}</p>
               <div className="fm-kicker" style={{ marginTop: 18 }}>{f.t('field_voter_registry')}</div>
               <p className="fm-body-copy">{f.loc.voter_registry_model}</p>

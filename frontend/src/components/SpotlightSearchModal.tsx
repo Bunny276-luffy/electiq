@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { ArrowRight, Search, X } from 'lucide-react'
 import { ALL_COUNTRIES } from '../data/electoralData'
+import { getCountryCulture } from '../data/countryCulture48'
 import { useI18n } from '../i18n/I18nContext'
 
 interface SpotlightSearchModalProps {
@@ -19,8 +20,9 @@ export function SpotlightSearchModal({ open, onClose }: SpotlightSearchModalProp
   const matches = useMemo(() => {
     const q = query.trim().toLowerCase()
     if (!q) return ALL_COUNTRIES.slice(0, 12)
-    return ALL_COUNTRIES.filter(
-      (c) =>
+    return ALL_COUNTRIES.filter((c) => {
+      const cult = getCountryCulture(c.iso2)
+      return (
         c.name.toLowerCase().includes(q) ||
         tCountry(c).name.toLowerCase().includes(q) ||
         c.native_name.toLowerCase().includes(q) ||
@@ -28,12 +30,12 @@ export function SpotlightSearchModal({ open, onClose }: SpotlightSearchModalProp
         c.iso3.toLowerCase().includes(q) ||
         c.capital.toLowerCase().includes(q) ||
         c.subregion.toLowerCase().includes(q) ||
-        c.emb.name.toLowerCase().includes(q) ||
-        tCountry(c).emb_name.toLowerCase().includes(q) ||
-        c.emb.emb_model.toLowerCase().includes(q) ||
-        (c.specialty?.title?.toLowerCase().includes(q) ?? false) ||
-        c.legislature.electoral_system_type.toLowerCase().includes(q)
-    ).slice(0, 14)
+        cult.wonderName.toLowerCase().includes(q) ||
+        cult.craftName.toLowerCase().includes(q) ||
+        cult.scripts.toLowerCase().includes(q) ||
+        cult.festival.toLowerCase().includes(q)
+      )
+    }).slice(0, 14)
   }, [query, tCountry])
 
   useEffect(() => {

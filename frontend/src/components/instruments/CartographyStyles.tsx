@@ -80,29 +80,18 @@ export function StyledTerritoryMap({
           </>
         )}
 
-        {styleVariant === 'compass_medallion' && (
-          <>
-            <circle cx={cx} cy={cy} r="184" fill="none" stroke="var(--tex-accent)" strokeWidth="1.4" />
-            <circle cx={cx} cy={cy} r="172" fill="none" stroke="var(--tex-border)" strokeWidth="0.9" strokeDasharray="3 6" />
-            {Array.from({ length: 24 }).map((_, i) => {
-              const a = (i * 15 * Math.PI) / 180
-              const r1 = i % 6 === 0 ? 166 : 176
-              const r2 = 184
-              return (
-                <line
-                  key={i}
-                  x1={cx + r1 * Math.cos(a)}
-                  y1={cy + r1 * Math.sin(a)}
-                  x2={cx + r2 * Math.cos(a)}
-                  y2={cy + r2 * Math.sin(a)}
-                  stroke="var(--tex-accent)"
-                  strokeWidth={i % 6 === 0 ? 1.8 : 0.9}
-                />
-              )
-            })}
-            <text x={cx} y={cy - 189} textAnchor="middle" fill="var(--tex-accent)" fontSize="9.5" fontFamily="JetBrains Mono, monospace">N</text>
-            <text x={cx} y={cy + 197} textAnchor="middle" fill="var(--tex-accent)" fontSize="9.5" fontFamily="JetBrains Mono, monospace">S</text>
-          </>
+        {/* Clean open-canvas sovereign map framing (zero rifle-scope circles or inward tick crosshairs!) */}
+        {styleVariant === 'compass_medallion' && coords && (
+          <text
+            x="18"
+            y={proj.H - 16}
+            fill="var(--tex-muted)"
+            fontSize="9.5"
+            fontFamily="JetBrains Mono, monospace"
+            letterSpacing="1.2"
+          >
+            {latStr} · {lonStr}
+          </text>
         )}
 
         {styleVariant === 'contour_rings' && (

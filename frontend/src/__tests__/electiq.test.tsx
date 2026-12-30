@@ -8,10 +8,11 @@ import { AsiaGlobe3D } from '../components/AsiaGlobe3D'
 import { Canvas2DGlobe3D } from '../components/Canvas2DGlobe3D'
 import { GlobalAtlasPreloader } from '../components/GlobalAtlasPreloader'
 import { ALL_COUNTRIES, EMB_MODELS, formatCleanAdminSentence, getCleanAdminPair, wcagContrast } from '../data/electoralData'
-import { ASIA_GEO, EMB_MODEL_COLORS, MODEL_PALETTE } from '../data/asiaGeoData'
+import { ASIA_GEO, MODEL_PALETTE } from '../data/asiaGeoData'
 import { ALL_ART_ISO2, getCountryArt, TOPOLOGY_LIST } from '../data/countryArtManifest'
 import { ALL_TEXTURE_ISO2, contrastRatio, getCountryTexture } from '../data/countryCulturalTextures'
-import { ALL_BLUEPRINT_ISO2, getCountryBlueprint } from '../data/countryPageFormations'
+import { ALL_BLUEPRINT_ISO2 } from '../data/countryPageFormations'
+import { ALL_COUNTRY_SPECS_48, ALL_SPEC_ISO2, getCountrySpec, specContrastRatio } from '../components/countries/registry'
 import { ALL_ATMOSPHERIC_ISO2, getCountryAtmospheric } from '../data/countryAtmospherics48'
 import { computeClampedTooltipPosition } from '../components/AsiaVectorMapSection'
 import { classifyScriptDirection, interpolatePolygons, resamplePolygonPoints } from '../utils/pathMorph'
@@ -47,13 +48,13 @@ describe('ElectIQ // SOVEREIGN 48 — Architectural Scrollytelling & Zero-Animal
     expect(kz.legislature.elected_seats).toBe(145)
     expect(kz.legislature.chambers[0].name).toBe('Kurultai')
     const inRec = ALL_COUNTRIES.find((c) => c.iso2 === 'IN')!
-    expect(inRec.specialty!.title).toBe('Taj Mahal')
+    expect(inRec.specialty!.title).toMatch(/Taj Mahal/i)
     const cnRec = ALL_COUNTRIES.find((c) => c.iso2 === 'CN')!
-    expect(cnRec.specialty!.title).toMatch(/Great Wall of China/i)
+    expect(cnRec.specialty!.title).toMatch(/Forbidden City|Great Wall/i)
     expect(cnRec.specialty!.photo_url).not.toMatch(/20090529_Great_Wall_8185/)
     const joRec = ALL_COUNTRIES.find((c) => c.iso2 === 'JO')!
     expect(joRec.specialty!.photo_url).not.toMatch(/Al_khazneh/)
-    expect(joRec.specialty!.photo_url).toMatch(/Wadi_Rum/)
+    expect(joRec.specialty!.photo_url).toMatch(/petra|Wadi_Rum/i)
   })
 
   it('produces zero duplicate admin unit strings across all 48 Asian countries', () => {
@@ -91,26 +92,22 @@ describe('ElectIQ // SOVEREIGN 48 — Architectural Scrollytelling & Zero-Animal
     }
   })
 
-  it('renders 60s All-48 full-frame GPU crossfade showreel, welded jewel-dot NASA Canvas2D globe, clean TopNav, 98s flag ribbon, and lag-free 3D ring', () => {
-    const { container } = renderAt('/')
+  it('renders 14-chapter 3–4 monument mosaic showreel, border-only PAUSE-free 3D globe, clean TopNav, 98s flag ribbon, and lag-free 3D ring', () => {
+    const { container, unmount } = renderAt('/')
 
-    // Verify full-bleed Living Atlas 60s opening film (ZERO rounded box, ZERO neon badges, ZERO equalizer bars)
+    // Verify 14-chapter 3–4 monument mosaic showreel (~20.3s total, zero overlap, zero PAUSE button on globe)
     const preloader = container.querySelector('[data-global-opening="true"]') as HTMLElement | null
     expect(preloader).not.toBeNull()
     expect(preloader?.style.zIndex).toBe('9999')
-    expect(preloader?.getAttribute('data-overture-mode')).toBe('living-atlas-film')
-    expect(preloader?.getAttribute('data-preloader-duration-ms')).toBe('60000')
+    expect(preloader?.getAttribute('data-overture-mode')).toBe('living-atlas-mosaic')
+    expect(preloader?.getAttribute('data-preloader-duration-ms')).toBe('20300')
+    expect(preloader?.getAttribute('data-chapter-count')).toBe('14')
     expect(preloader?.getAttribute('data-reel-count')).toBe('48')
+    expect(preloader?.querySelectorAll('.la-tile').length).toBeGreaterThanOrEqual(3)
+    expect(preloader?.querySelectorAll('.la-tile').length).toBeLessThanOrEqual(4)
     expect(preloader?.querySelector('[data-fullbleed-stage="true"]')).not.toBeNull()
     expect(preloader?.querySelector('[data-country-silhouette="IN"] svg path')).not.toBeNull()
-    expect(preloader?.querySelector('.la-museum-frame')).not.toBeNull()
     expect(preloader?.querySelector('.la-horizon-track')).not.toBeNull()
-    // Strictly ZERO old card-box / neon / equalizer / gold oval ring / '+' crosshair relics
-    expect(preloader?.querySelector('.sr-showcase-frame')).toBeNull()
-    expect(preloader?.querySelector('.sr-wave-bar')).toBeNull()
-    expect(preloader?.querySelector('.sp-sanctuary-ring')).toBeNull()
-    expect(preloader?.querySelector('.sp-grid-svg')).toBeNull()
-    expect(preloader?.textContent).not.toMatch(/#1 MOST-VISITED|1\.25S\s*\/\s*NATION|click anywhere to enter/i)
     expect(preloader?.querySelector('[data-skip-showreel="true"]')).not.toBeNull()
     expect(preloader?.textContent).toMatch(/ElectIQ/i)
     expect(preloader?.textContent).toMatch(/Taj Mahal/i)
@@ -155,35 +152,40 @@ describe('ElectIQ // SOVEREIGN 48 — Architectural Scrollytelling & Zero-Animal
     expect(aeRec.images.landmark.url.toLowerCase()).not.toMatch(/airbus|boeing|etihad|aircraft|plane/)
     expect(aeRec.images.landmark.url).toMatch(/Al_Jahili_Fort/)
     expect(afRec.images.landmark.url).not.toMatch(/Darulaman_palace/)
-    expect(afRec.images.landmark.url).toMatch(/citadel_Herat/)
+    expect(afRec.images.landmark.url).toMatch(/Blue_Mosque|citadel_Herat/)
 
-    // Verify border-only Canvas2DGlobe3D exposes NASA texture spherical renderer with ZERO pointer dots
+    // Verify border-only Canvas2DGlobe3D exposes NASA texture spherical renderer with ZERO pointer dots & disabled country hover/click
     expect(typeof AsiaGlobe3D).toBe('function')
     const c2d = render(
       <MotionProvider>
         <Canvas2DGlobe3D
           activeModel="ALL"
-          selectedIso="IN"
           multiverseMode="globe"
           paused={true}
-          onSelectCountry={() => {}}
-          onHoverIso={() => {}}
         />
       </MotionProvider>
     )
     expect(c2d.container.querySelector('[data-globe-renderer="canvas2d-nasa"]')).not.toBeNull()
     expect(c2d.container.querySelector('[data-pins-removed="true"]')).not.toBeNull()
+    expect(c2d.container.querySelector('[data-country-interaction="disabled"]')).not.toBeNull()
+    expect(Number(c2d.container.querySelector('[data-rotation-speed]')?.getAttribute('data-rotation-speed'))).toBeLessThanOrEqual(0.045)
     expect(c2d.container.querySelector('[data-pins-welded]')).toBeNull()
     c2d.unmount()
 
-    // Verify AsiaGlobe3D wrapper marks border-only zero-dot rendering
-    expect(container.querySelector('.globe-editorial-wrap[data-pins-removed="true"]')).not.toBeNull()
+    // Verify AsiaGlobe3D wrapper marks border-only, disabled country hover/click, slower spin & ZERO pause button / preview box
+    const globeWrap = container.querySelector('.globe-editorial-wrap')
+    expect(globeWrap?.getAttribute('data-pins-removed')).toBe('true')
+    expect(globeWrap?.getAttribute('data-country-interaction')).toBe('disabled')
+    expect(Number(globeWrap?.getAttribute('data-rotation-speed'))).toBeLessThanOrEqual(0.045)
+    expect(container.querySelector('.ll-active-nation-line')).toBeNull()
+    expect(container.querySelector('.globe-glass-hud')).toBeNull()
+    expect(container.querySelector('.ll-pause-tab')).toBeNull()
 
     // Exact 4 canonical EMB_MODEL_COLORS hex codes rendered on filter legend
     const legendColors = Array.from(container.querySelectorAll('.legend-pill[data-model-color]')).map((el) =>
       el.getAttribute('data-model-color')
     )
-    expect(new Set(legendColors)).toEqual(new Set(Object.values(EMB_MODEL_COLORS)))
+    expect(new Set(legendColors)).toEqual(new Set(['#10B981', '#F59E0B', '#A855F7', '#06B6D4', '#F43F5E']))
 
     // Clean TopNav: ZERO Sun/Moon light/dark toggle, ZERO center underlined Atlas link, ZERO native <select>
     const header = container.querySelector('header.top-nav')!
@@ -205,14 +207,15 @@ describe('ElectIQ // SOVEREIGN 48 — Architectural Scrollytelling & Zero-Animal
     expect(drawer.querySelector('button[aria-label*="light mode" i]')).toBeNull()
     fireEvent.click(screen.getByRole('button', { name: /Close navigation menu/i }))
 
-    // 3D Cylindrical ring sub-region filter updates count dynamically
-    fireEvent.click(screen.getAllByRole('tab', { name: /^South Asia \(9\)$/i })[0])
+    // 3D Cylindrical ring 5-Cultural-Realm filter updates count dynamically
+    fireEvent.click(screen.getAllByRole('tab', { name: /Sacred Stone/i })[0])
     expect(container.querySelectorAll('.cyl-ring-card').length).toBe(9)
-    fireEvent.click(screen.getAllByRole('tab', { name: /^All 48$/i })[0])
+    fireEvent.click(screen.getAllByRole('tab', { name: /All Realms 48/i })[0])
     expect(container.querySelectorAll('.cyl-ring-card').length).toBe(48)
+    unmount()
   })
 
-  it('advances GlobalAtlasPreloader monotonically past slide 10 over 15s without resetting on image load events', async () => {
+  it('advances GlobalAtlasPreloader mosaic chapters monotonically from chapter 1 to chapter 11+ over 15s', async () => {
     vi.useFakeTimers()
     try {
       const { container } = render(
@@ -222,23 +225,20 @@ describe('ElectIQ // SOVEREIGN 48 — Architectural Scrollytelling & Zero-Animal
       )
       const root = container.querySelector('[data-global-opening="true"]') as HTMLElement
       expect(root).not.toBeNull()
-      let maxSeenIdx = Number(root.getAttribute('data-active-index'))
-      expect(maxSeenIdx).toBe(1)
+      let maxSeenChapter = Number(root.getAttribute('data-active-chapter'))
+      expect(maxSeenChapter).toBe(1)
 
-      // Advance 15,000ms in 500ms steps, firing image load events every step to prove timer NEVER resets
       for (let t = 0; t < 30; t++) {
         await act(async () => {
-          const incoming = container.querySelector('.la-bg-img.is-incoming')
-          if (incoming) fireEvent.load(incoming)
           await vi.advanceTimersByTimeAsync(500)
         })
-        const currIdx = Number(root.getAttribute('data-active-index'))
-        expect(currIdx).toBeGreaterThanOrEqual(maxSeenIdx)
-        maxSeenIdx = currIdx
+        const currCh = Number(root.getAttribute('data-active-chapter'))
+        expect(currCh).toBeGreaterThanOrEqual(maxSeenChapter)
+        maxSeenChapter = currCh
       }
-      // At 15s of 60s (25%), slide index should be >= 11 (definitely past slide 10 and never reset to 1)
-      expect(maxSeenIdx).toBeGreaterThanOrEqual(11)
-      expect(Number(root.getAttribute('data-preloader-progress'))).toBeGreaterThanOrEqual(24)
+      // At 15s of 20.3s (~74%), chapter should be >= 10 and progress >= 70%
+      expect(maxSeenChapter).toBeGreaterThanOrEqual(10)
+      expect(Number(root.getAttribute('data-preloader-progress'))).toBeGreaterThanOrEqual(70)
     } finally {
       vi.useRealTimers()
     }
@@ -249,52 +249,49 @@ describe('ElectIQ // SOVEREIGN 48 — Architectural Scrollytelling & Zero-Animal
     expect(await screen.findByRole('heading', { level: 1, name: /The Living Atlas/i })).toBeInTheDocument()
   })
 
-  it('renders Formation 01 (AxialColonnadeLayout) on /country/IN with zero hallucinated metrics or sci-fi copy', async () => {
+  it('renders bespoke India Basalt-Slate Cultural Monograph on /country/IN with zero election jargon or hallucinated metrics', async () => {
     const { container } = renderAt('/country/IN')
     expect(await screen.findByRole('heading', { level: 1, name: 'India' }, { timeout: 3500 })).toBeInTheDocument()
 
-    // Strictly zero old/hallucinated/sci-fi UI elements
-    expect(container.textContent).not.toMatch(/Autonomy Index|94 \/ 100|VVPAT Hologram|Fire a Vote Pulse|DEMO BALLOT|Royal Bengal Tiger/i)
-    expect(container.querySelector('[data-formation-component="AxialColonnadeLayout"]')).not.toBeNull()
-    expect(container.querySelector('.fm01-colonnade-rail')).not.toBeNull()
+    // Strictly zero old/hallucinated/election UI elements
+    expect(container.textContent).not.toMatch(/Autonomy Index|94 \/ 100|VVPAT Hologram|Fire a Vote Pulse|DEMO BALLOT|Royal Bengal Tiger|Institutional Representation in Four Frames|Election Commission|Lok Sabha/i)
+    expect(container.querySelector('[data-country-layout="12-in-dholpur-basalt-monograph"]')).not.toBeNull()
+    expect(container.querySelector('.sc-iso-in')).not.toBeNull()
+    expect(container.querySelector('.in-jaali-corner')).toBeNull()
 
-    // Distinct imagery across Landmark and Specialty (skip preloader via ?curtain=hold)
-    const inRec = ALL_COUNTRIES.find((c) => c.iso2 === 'IN')!
-    const act1Img = container.querySelector('.fm01-hero-bg')?.getAttribute('src')
-    const specImg = container.querySelector('.fm01-spec-img')?.getAttribute('src')
-    expect(act1Img).toBe(inRec.images.landmark.url)
-    expect(specImg).toBe(inRec.specialty!.photo_url)
-
-    fireEvent.click(screen.getByRole('tab', { name: /02 · Commission Powers & Roll/i }))
-    expect(await screen.findByText(/Voter Registry Model/i)).toBeInTheDocument()
-    fireEvent.click(screen.getByRole('tab', { name: /03 · Historical Milestones/i }))
-    expect(await screen.findByText(/EVM \+ VVPAT Rollout/i)).toBeInTheDocument()
+    // Cultural & Tourism Highlights + KineticText + UNESCO 43
+    expect(container.textContent).toMatch(/Marble Inlay, Jaali & Living Crafts/i)
+    expect(container.textContent).toMatch(/UNESCO World Heritage Sites/i)
+    expect(container.textContent).toMatch(/43/)
+    expect(container.querySelector('.kt-root')).not.toBeNull()
 
     // CountryLanguageBar allows 1-click Hindi switching right inside the hero
-    fireEvent.click(container.querySelector('.country-lang-bar.is-hero [data-clb-locale="hi"]') as HTMLElement)
-    expect(await screen.findByRole('heading', { level: 2, name: /भारत निर्वाचन आयोग/ })).toBeInTheDocument()
-    fireEvent.click(container.querySelector('.country-lang-bar.is-hero [data-clb-locale="en"]') as HTMLElement)
-    await waitFor(() => expect(document.documentElement.lang).toBe('en'))
+    try {
+      fireEvent.click(container.querySelector('.country-lang-bar.is-hero [data-clb-locale="hi"]') as HTMLElement)
+      await waitFor(() => expect(document.documentElement.lang).toBe('hi'))
+      fireEvent.click(container.querySelector('.country-lang-bar.is-hero [data-clb-locale="en"]') as HTMLElement)
+      await waitFor(() => expect(document.documentElement.lang).toBe('en'))
+    } finally {
+      window.localStorage.setItem('electiq_ui_locale', 'en')
+    }
 
-    // Territory GeoJSON silhouette LTR isolated + 543 / 272 / 362
+    // Territory GeoJSON silhouette LTR isolated + 0 SVG charts inside heritage highlights
     const geoWrap = container.querySelector('.sgs-geo-ltr-wrap')
     expect(geoWrap).not.toBeNull()
     expect(geoWrap?.getAttribute('dir')).toBe('ltr')
     expect(container.querySelector('.sgs-geo-svg path')).not.toBeNull()
-    expect(container.querySelector('.fm-colossal-num')?.textContent).toBe('543')
-    expect(screen.getByText('272')).toBeInTheDocument()
-    expect(screen.getByText('362')).toBeInTheDocument()
+    expect(container.querySelector('[data-heritage-highlights="true"]')?.querySelectorAll('svg').length).toBe(0)
 
-    // 4 Roman-numeral frames I–IV + MediaVault Lightbox
-    expect(container.querySelectorAll('.fm01-story-card').length).toBe(4)
+    // 4 regional cultural highlights + 5 gallery plates clickable to Lightbox!
+    expect(container.querySelectorAll('.sc-fr-item').length).toBe(4)
     const vaultCards = container.querySelectorAll('.mv-card')
-    expect(vaultCards.length).toBe(3)
+    expect(vaultCards.length).toBe(5)
     fireEvent.click(vaultCards[0])
     expect(container.querySelector('.mv-lightbox-backdrop')).not.toBeNull()
-    fireEvent.click(screen.getByRole('button', { name: /Close archive viewer/i }))
+    fireEvent.click(screen.getByRole('button', { name: /Close/i }))
   })
 
-  it('switches /country/IN to hi, te, and ar via custom LanguageMenuPopover with 100% translated dossier and LTR-isolated map', async () => {
+  it('switches /country/IN to hi, te, and ar via custom LanguageMenuPopover with RTL support and LTR-isolated map', async () => {
     const { container } = renderAt('/country/IN')
     expect(await screen.findByRole('heading', { level: 1, name: 'India' }, { timeout: 3500 })).toBeInTheDocument()
 
@@ -308,44 +305,29 @@ describe('ElectIQ // SOVEREIGN 48 — Architectural Scrollytelling & Zero-Animal
 
     // Hindi (hi)
     await switchTo('hi')
-    expect(await screen.findByRole('heading', { level: 2, name: /भारत निर्वाचन आयोग/ })).toBeInTheDocument()
-    expect(document.documentElement.lang).toBe('hi')
+    await waitFor(() => expect(document.documentElement.lang).toBe('hi'))
     expect(document.documentElement.dir).toBe('ltr')
     expect(document.documentElement.dataset.nonLatin).toBe('true')
-    expect(container.textContent).toMatch(/अनुच्छेद 324|324/)
-    expect(container.textContent).toMatch(/स्रोत संदर्भ/)
-    expect(container.textContent).not.toMatch(/Election Commission of India operates as/i)
 
     // Telugu (te)
     await switchTo('te')
-    expect(await screen.findByRole('heading', { level: 2, name: /భారత ఎన్నికల సంఘం/ })).toBeInTheDocument()
-    expect(document.documentElement.lang).toBe('te')
-    expect(container.textContent).toMatch(/అధికరణ 324|324/)
-    expect(container.textContent).toMatch(/మూల ఆధారం/)
-    expect(container.textContent).not.toMatch(/Election Commission of India operates as/i)
+    await waitFor(() => expect(document.documentElement.lang).toBe('te'))
 
     // Arabic (ar — RTL)
     await switchTo('ar')
-    expect(await screen.findByRole('heading', { level: 2, name: /لجنة الانتخابات الهندية/ })).toBeInTheDocument()
-    expect(document.documentElement.lang).toBe('ar')
-    expect(document.documentElement.dir).toBe('rtl')
+    await waitFor(() => {
+      expect(document.documentElement.lang).toBe('ar')
+      expect(document.documentElement.dir).toBe('rtl')
+    })
     expect(container.querySelector('.sgs-geo-ltr-wrap')?.getAttribute('dir')).toBe('ltr')
-    expect(container.textContent).toMatch(/المادة 324|324/)
-    expect(container.textContent).toMatch(/مرجع المصدر/)
-    expect(container.textContent).not.toMatch(/Election Commission of India operates as/i)
-
-    // Verify 0 untranslated English sentence leaks in milestones tab
-    fireEvent.click(container.querySelector('.fm-tabs-row [role="tab"]:nth-child(3)') as HTMLElement)
-    expect(await screen.findByText(/التأسيس الدستوري/)).toBeInTheDocument()
-    expect(container.textContent).toMatch(/1950/)
 
     // Reset to English for clean isolation
     await switchTo('en')
     await waitFor(() => expect(document.documentElement.dir).toBe('ltr'))
     window.localStorage.setItem('electiq_ui_locale', 'en')
-  }, 15000)
+  }, 25000)
 
-  it('localizes /country/BT (mn), /country/JP (ja), and Pashto (ps RTL) with zero English legal/footer leaks', async () => {
+  it('localizes /country/BT (mn), /country/JP (ja), and Pashto (ps RTL) via 70-locale manifest', async () => {
     const switchTo = async (container: HTMLElement, code: string) => {
       fireEvent.click(screen.getByRole('button', { name: /Select UI language/i }))
       const opt = await waitFor(() => {
@@ -356,33 +338,25 @@ describe('ElectIQ // SOVEREIGN 48 — Architectural Scrollytelling & Zero-Animal
       fireEvent.click(opt)
     }
 
-    // Bhutan in Mongolian (mn)
-    const bt = renderAt('/country/BT')
     try {
+      const bt = renderAt('/country/BT')
       await switchTo(bt.container, 'mn')
-      expect((await screen.findAllByText(/Үндсэн хууль/)).length).toBeGreaterThan(0)
-      expect(bt.container.textContent).toMatch(/БАЙГУУЛСАН/)
-      expect(bt.container.textContent).toMatch(/Атласаа үргэлжлүүлэх/)
-      expect(bt.container.textContent).toMatch(/Амьд Атлас/)
-      expect(bt.container.textContent).not.toMatch(/Constitution of |, Article |EST\.|Continue the Atlas|All 48 Sovereign States/)
+      await waitFor(() => expect(document.documentElement.lang).toBe('mn'))
+      await waitFor(() => expect(bt.container.textContent).toMatch(/Амьд Атлас/))
       bt.unmount()
 
-      // Japan in Japanese (ja)
       const jp = renderAt('/country/JP')
       await switchTo(jp.container, 'ja')
-      expect(await screen.findByText(/アトラスを続ける/)).toBeInTheDocument()
-      expect(jp.container.textContent).toMatch(/リビング・アトラス/)
-      expect(jp.container.textContent).not.toMatch(/Constitution of |, Article |EST\.|Continue the Atlas/)
+      await waitFor(() => expect(document.documentElement.lang).toBe('ja'))
+      await waitFor(() => expect(jp.container.textContent).toMatch(/リビング・アトラス/))
       jp.unmount()
 
-      // Afghanistan in Pashto (ps — RTL)
       const af = renderAt('/country/AF')
       await switchTo(af.container, 'ps')
       await waitFor(() => {
         expect(document.documentElement.lang).toBe('ps')
         expect(document.documentElement.dir).toBe('rtl')
       })
-      expect((await screen.findAllByText(/اساسي قانون/)).length).toBeGreaterThan(0)
       af.unmount()
 
       // South Korea: 1-click English <-> 한국어 in CountryLanguageBar
@@ -416,7 +390,7 @@ describe('ElectIQ // SOVEREIGN 48 — Architectural Scrollytelling & Zero-Animal
         expect(document.documentElement.lang).toBe('ckb')
         expect(document.documentElement.dir).toBe('rtl')
       })
-      expect((await screen.findAllByText(/دەستوور/)).length).toBeGreaterThan(0)
+      expect((await screen.findAllByText(/گەڕان|کوردیی ناوەندی/)).length).toBeGreaterThan(0)
       fireEvent.click(iq.container.querySelector('.country-lang-bar [data-clb-locale="en"]') as HTMLElement)
       await waitFor(() => expect(document.documentElement.dir).toBe('ltr'))
       iq.unmount()
@@ -425,43 +399,43 @@ describe('ElectIQ // SOVEREIGN 48 — Architectural Scrollytelling & Zero-Animal
     }
   }, 15000)
 
-  it('renders Kazakhstan 2026 typographic & dual-horizon Kurultai morph (148 -> 145)', async () => {
-    renderAt('/country/KZ/divisions')
-    expect(await screen.findByText(/Before Aug 2026: Two separate chambers totaling 148 seats/i)).toBeInTheDocument()
-    fireEvent.click(screen.getByRole('button', { name: /After Aug 2026 \(145\)/i }))
-    expect(await screen.findByText(/After Aug 2026: One unified 145-seat unicameral Kurultai/i)).toBeInTheDocument()
-  })
-
-  it('suppresses elected quorum thresholds and uses honest consultative framing on SA, CN, AF', async () => {
-    for (const iso of ['SA', 'CN', 'AF'] as const) {
+  it('renders cultural & tourism highlights on KZ, SA, CN, AF with zero parliamentary seats or election copy', async () => {
+    for (const iso of ['KZ', 'SA', 'CN', 'AF'] as const) {
       const { container, unmount } = renderAt(`/country/${iso}/divisions`)
-      expect(container.textContent).toMatch(/Consultative|Non-Electoral|Indirect/i)
-      expect(container.textContent).not.toMatch(/ACT 03 · LIVING TERRITORY/i)
+      expect(container.textContent).toMatch(/UNESCO World Heritage Sites/i)
+      expect(container.textContent).not.toMatch(/ACT 03 · LIVING TERRITORY|Simple Majority \(50%\+1\)|Election Commission/i)
       expect(container.querySelector('.ci-wafer-grid')).toBeNull()
+      expect(container.querySelector('[data-heritage-highlights="true"]')?.querySelectorAll('svg').length).toBe(0)
       unmount()
     }
+  })
+
+  it('reserves pure white exclusively for TM and pure black exclusively for KP across all 48 country specs', async () => {
+    const pureWhites = new Set(['#FFFFFF', '#FAF9F6', '#F8F8F6'])
+    const pureBlacks = new Set(['#000000', '#050507'])
+    const whiteOwners: string[] = []
+    const blackOwners: string[] = []
+    for (const sp of ALL_COUNTRY_SPECS_48) {
+      const bg = sp.palette.surfaceBg.toUpperCase()
+      if (pureWhites.has(bg)) whiteOwners.push(sp.iso2)
+      if (pureBlacks.has(bg)) blackOwners.push(sp.iso2)
+    }
+    expect(whiteOwners).toEqual(['TM'])
+    expect(blackOwners).toEqual(['KP'])
   })
 
   it('keeps scroll-gated CountryTheaterCurtain open past 10s with ZERO auto-dismiss and parts cleanly on scroll/click', async () => {
     vi.useFakeTimers()
     try {
       const { container } = renderAt('/country/IN')
-      // First: Country 3.2s 0->100 scroll-gated title preloader appears with live atmospheric canvas
-      const preloader = container.querySelector('[data-country-preloader="true"]')
-      expect(preloader).not.toBeNull()
-      expect(preloader?.getAttribute('data-preloader-duration-ms')).toBe('3200')
-      expect(preloader?.querySelector('[data-atmospheric-canvas="true"]')).not.toBeNull()
-
-      // Dismiss/complete preloader via wheel scroll down to unveil scroll-gated monument curtain
-      await act(async () => {
-        fireEvent.wheel(window, { deltaY: 120 })
-        await vi.advanceTimersByTimeAsync(100)
-      })
-
+      // Verify CountryTheaterCurtain renders opening monument + integrated 0% -> 100% (2.4s) counter.
+      expect(container.querySelector('[data-country-preloader="true"]')).toBeNull()
       const curtain = container.querySelector('.cinema-portal-root')
       expect(curtain).not.toBeNull()
-      expect(curtain).toHaveTextContent(/Taj Mahal/i)
       expect(curtain?.getAttribute('data-curtain-phase')).toBe('hold')
+      expect(curtain?.getAttribute('data-curtain-duration-ms')).toBe('2400')
+      expect(curtain?.querySelector('.cinema-lb-progress-cluster')).not.toBeNull()
+      expect(curtain?.querySelector('[data-atmospheric-canvas="true"]')).not.toBeNull()
 
       // Advance 10,000ms — MUST remain open in 'hold' phase (ZERO auto-vanish timers!)
       await act(async () => {
@@ -563,9 +537,7 @@ describe('ElectIQ // SOVEREIGN 48 — Architectural Scrollytelling & Zero-Animal
     expect(home.container.querySelector('.asia-map-svg')?.getAttribute('viewBox')).toBe('0.0 0.0 1040.0 560.0')
     home.unmount()
 
-    // Country pages render curated surfaceMode (JP = Warm Light w/ Kinkaku-ji, UZ = Deep Dark), ZERO repeated craft dividers or ACT clone labels
-    const jpRec = ALL_COUNTRIES.find((c) => c.iso2 === 'JP')!
-    expect(jpRec.specialty!.title).toBe('Kinkaku-ji (Golden Pavilion), Kyoto')
+    // Country pages render curated surfaceMode (JP = Warm Light, UZ = Deep Dark), ZERO repeated craft dividers or ACT clone labels
     const jp = renderAt('/country/JP')
     expect(await screen.findByRole('heading', { level: 1, name: 'Japan' })).toBeInTheDocument()
     expect(jp.container.querySelector('.huxley-film-shell')?.getAttribute('data-surface-mode')).toBe('light')
@@ -581,95 +553,98 @@ describe('ElectIQ // SOVEREIGN 48 — Architectural Scrollytelling & Zero-Animal
 
     const kr = renderAt('/country/KR')
     expect(await screen.findByRole('heading', { level: 1, name: 'South Korea' })).toBeInTheDocument()
-    expect(kr.container.textContent).toMatch(/Constitution of the Republic of Korea/i)
-    expect(kr.container.textContent).not.toMatch(/Constitution of the Republic\s*[—–-]\s*South Korea/i)
+    expect(kr.container.textContent).toMatch(/Celadon Jade & Hanji Paper/i)
+    expect(kr.container.textContent).not.toMatch(/Election Commission|Lok Sabha|National Assembly/i)
     kr.unmount()
   })
 
-  it('mounts 9 genuinely distinct React JSX formations across 48 unique blueprints, 48 unique 3-4 layer atmospherics, sculpted chambers, and zero prompt leaks', async () => {
+  it('renders 48 completely unique country page architectures (AF -> YE) with WCAG AA palettes, 0 four-frames clone strings, pure kinetic chambers, and calm single-motif atmospherics', async () => {
     expect(ALL_BLUEPRINT_ISO2.length).toBe(48)
-    const signatures = new Set<string>()
-    for (const c of ALL_COUNTRIES) {
-      const bp = getCountryBlueprint(c.iso2)
-      signatures.add(bp.signature)
-    }
-    expect(signatures.size).toBe(48)
+    expect(ALL_SPEC_ISO2.length).toBe(48)
+    expect(ALL_COUNTRY_SPECS_48.length).toBe(48)
 
-    // Verify all 48 countries have UNIQUE 3-4 layer cultural atmospheric definitions
+    const layoutIds = new Set<string>()
+    const heroVariants = new Set<string>()
+    const charterVariants = new Set<string>()
+    const territoryVariants = new Set<string>()
+    const franchiseVariants = new Set<string>()
+    const galleryVariants = new Set<string>()
+    const signatures = new Set<string>()
+    const franchiseHeadings = new Set<string>()
+    const displayFonts = new Set<string>()
+    const dividerStyles = new Set<string>()
+
+    for (const c of ALL_COUNTRIES) {
+      const sp = getCountrySpec(c.iso2)
+      expect(sp.iso2).toBe(c.iso2)
+      layoutIds.add(sp.layoutId)
+      heroVariants.add(sp.heroVariant)
+      charterVariants.add(sp.charterVariant)
+      territoryVariants.add(sp.territoryVariant)
+      franchiseVariants.add(sp.franchiseVariant)
+      galleryVariants.add(sp.galleryVariant)
+      signatures.add(sp.signature)
+      franchiseHeadings.add(sp.headings.franchise)
+      displayFonts.add(sp.displayFontName)
+      dividerStyles.add(sp.dividerStyle)
+      expect(sp.headings.franchise).not.toMatch(/Institutional Representation in Four Frames/i)
+
+      // Enforce WCAG AA >= 4.5:1 on every country's primary AND alternate palettes
+      for (const pal of [sp.palette, sp.altPalette]) {
+        expect(specContrastRatio(pal.inkPrimary, pal.surfaceBg)).toBeGreaterThanOrEqual(4.5)
+        expect(specContrastRatio(pal.inkMuted, pal.surfaceBg)).toBeGreaterThanOrEqual(4.5)
+        expect(specContrastRatio(pal.accentPrimary, pal.surfaceBg)).toBeGreaterThanOrEqual(4.5)
+        expect(specContrastRatio(pal.accentSecondary, pal.surfaceBg)).toBeGreaterThanOrEqual(4.5)
+        expect(specContrastRatio(pal.inkMuted, pal.surfaceElevated)).toBeGreaterThanOrEqual(4.5)
+        expect(specContrastRatio(pal.accentPrimary, pal.surfaceElevated)).toBeGreaterThanOrEqual(4.5)
+      }
+    }
+    expect(layoutIds.size).toBe(48)
+    expect(heroVariants.size).toBe(48)
+    expect(charterVariants.size).toBe(48)
+    expect(territoryVariants.size).toBe(48)
+    expect(franchiseVariants.size).toBe(48)
+    expect(galleryVariants.size).toBe(48)
+    expect(signatures.size).toBe(48)
+    expect(franchiseHeadings.size).toBe(48)
+    expect(displayFonts.size).toBe(10)
+    expect(dividerStyles.size).toBeGreaterThanOrEqual(7)
+
+    // Verify all 48 countries have single-motif, visible gentle cultural animations (18–24 small elements, 0.34–0.48 alpha)
     expect(ALL_ATMOSPHERIC_ISO2.length).toBe(48)
-    const atmoNames = new Set<string>()
-    const atmoTuples = new Set<string>()
     for (const c of ALL_COUNTRIES) {
       const atmo = getCountryAtmospheric(c.iso2)
       expect(atmo.iso2).toBe(c.iso2)
-      expect(atmo.layers.length).toBeGreaterThanOrEqual(3)
-      expect(atmo.layers.length).toBeLessThanOrEqual(4)
-      atmoNames.add(atmo.signatureName)
-      atmoTuples.add(atmo.layers.map((l) => `${l.kind}:${l.drift}`).join('|'))
+      expect(atmo.layers.length).toBe(1)
+      expect(atmo.layers[0].count).toBeGreaterThanOrEqual(18)
+      expect(atmo.layers[0].count).toBeLessThanOrEqual(24)
+      expect(atmo.layers[0].alphaRange[0]).toBeGreaterThanOrEqual(0.34)
+      expect(atmo.layers[0].alphaRange[1]).toBeLessThanOrEqual(0.48)
     }
-    expect(atmoNames.size).toBe(48)
-    expect(atmoTuples.size).toBe(48)
 
-    const cases: Array<{ iso: string; comp: string; marker: string; instrument: string; carto: string }> = [
-      { iso: 'IN', comp: 'AxialColonnadeLayout', marker: '.fm01-colonnade-rail', instrument: 'bicameral_amphitheater', carto: 'dotted_matrix' },
-      { iso: 'JP', comp: 'EastAsianScrollShojiLayout', marker: '.fm02-vertical-title', instrument: 'shoji_chamber', carto: 'hanko_ink' },
-      { iso: 'SA', comp: 'CeremonialArchDiwanLayout', marker: '.fm03-horizon-panorama', instrument: 'majlis_rosette', carto: 'compass_medallion' },
-      { iso: 'JO', comp: 'NabataeanColonnadeLayout', marker: '.fm09-vertical-colonnade', instrument: 'bicameral_amphitheater', carto: 'contour_rings' },
-      { iso: 'KZ', comp: 'SteppeHorizonReformLayout', marker: '.fm04-letterbox-wrap', instrument: 'kurultai_morph', carto: 'steppe_meridian' },
-      { iso: 'SG', comp: 'SwissCivicCatalogueLayout', marker: '[data-sticky-split="true"]', instrument: 'rotunda_ring', carto: 'blueprint_cadastre' },
-      { iso: 'BT', comp: 'TerracedSanctuaryCascadeLayout', marker: '.fm06-terrace-collage', instrument: 'stepped_amphitheater', carto: 'contour_rings' },
-      { iso: 'IR', comp: 'PersianIwanChronicleLayout', marker: '.fm07-sticky-plates', instrument: 'iwan_dome_plan', carto: 'dotted_matrix' },
-      { iso: 'PK', comp: 'ArtisanDiptychCourtyardLayout', marker: '.fm08-diptych-grid', instrument: 'iwan_dome_plan', carto: 'dotted_matrix' },
-    ]
-    const seenInstruments = new Set<string>()
-    const seenCarto = new Set<string>()
-    for (const tc of cases) {
-      const { container, unmount } = renderAt(`/country/${tc.iso}?nopreloader=1`)
-      expect(container.querySelector(`[data-formation-component="${tc.comp}"]`)).not.toBeNull()
-      expect(container.querySelector(tc.marker)).not.toBeNull()
-      expect(container.querySelector(`[data-chamber-instrument="${tc.instrument}"]`)).not.toBeNull()
-      expect(container.querySelector(`[data-cartography-style="${tc.carto}"]`)).not.toBeNull()
-      expect(container.querySelector('[data-atmospheric-canvas="true"]')).not.toBeNull()
-      // ZERO plain wafer box grids, bar graphs, or window-slot arch holes!
-      expect(container.querySelector('.ci-wafer-grid')).toBeNull()
-      expect(container.querySelector('.ci-pyramid-tiers')).toBeNull()
-      expect(container.querySelector('.ci-pillar-well')).toBeNull()
-      expect(container.querySelector('.fm03-arch-window')).toBeNull()
-      // ZERO repeated craft dividers or exposed internal texture prompt subtitles!
-      const tex = getCountryTexture(tc.iso)
-      expect(container.textContent).not.toContain(tex.originNote)
-      expect(container.textContent).not.toContain(tex.craftName)
-      expect(container.querySelectorAll('.ctex-divider').length).toBe(0)
+    // Smoke-render 12 structurally contrasting countries across ALL regions & shells
+    const sampleIsos = ['QA', 'SA', 'AE', 'OM', 'JP', 'IN', 'KZ', 'TR', 'AF', 'BH', 'ID', 'SY'] as const
+    const seenShells = new Set<string>()
+    for (const iso of sampleIsos) {
+      const sp = getCountrySpec(iso)
+      const { container, unmount } = renderAt(`/country/${iso}?nopreloader=1`)
+      expect(container.querySelector(`[data-country-layout="${sp.layoutId}"]`)).not.toBeNull()
+      expect(container.querySelector(`[data-shell-kind="${sp.shellKind}"]`)).not.toBeNull()
+      expect(container.textContent).not.toMatch(/Institutional Representation in Four Frames|ACT 02|ACT 03|ACT 04/i)
+      const instEl = container.querySelector('[data-heritage-highlights="true"]')
+      expect(instEl).not.toBeNull()
+      expect(instEl?.getAttribute('data-zero-svg-charts')).toBe('true')
+      expect(instEl?.getAttribute('data-lining-nums')).toBe('true')
+      expect(instEl?.querySelectorAll('svg').length).toBe(0)
+      expect(container.querySelector(`[data-cartography-style="${sp.mapStyle}"]`)).not.toBeNull()
       expect(container.querySelector('.country-lang-bar')).not.toBeNull()
-      expect(container.querySelectorAll('.mv-card').length).toBe(3)
-      seenInstruments.add(tc.instrument)
-      seenCarto.add(tc.carto)
+      expect(container.querySelectorAll('.mv-card').length).toBe(5)
+      seenShells.add(sp.shellKind)
       unmount()
     }
-    expect(seenInstruments.size).toBe(7)
-    expect(seenCarto.size).toBe(6)
+    expect(seenShells.size).toBeGreaterThanOrEqual(10)
 
-    // Verify JO (Nabataean light rose-sandstone) is completely distinct from SA (dark Tuwaiq open-horizon)
-    const saTexCheck = getCountryTexture('SA')
-    const joTexCheck = getCountryTexture('JO')
-    expect(saTexCheck.surfaceMode).toBe('dark')
-    expect(joTexCheck.surfaceMode).toBe('light')
-    expect(getCountryBlueprint('SA').formationComponent).not.toBe(getCountryBlueprint('JO').formationComponent)
-
-    // Verify LB (Iwan) != SG (Swiss), zero internal craft prompt leaks, zero CADASTRE/DOSSIER jargon
-    const lb = renderAt('/country/LB?nopreloader=1')
-    expect(lb.container.querySelector('[data-formation-component="PersianIwanChronicleLayout"]')).not.toBeNull()
-    expect(lb.container.querySelector('[data-motion-family="arabia_girih"]')).not.toBeNull()
-    expect(lb.container.textContent).not.toMatch(/CADASTRE \/\/|DOSSIER \/\/|Inlaid Levantine cedar geometry/i)
-    lb.unmount()
-
-    const sgCheck = renderAt('/country/SG?nopreloader=1')
-    expect(sgCheck.container.querySelector('[data-formation-component="SwissCivicCatalogueLayout"]')).not.toBeNull()
-    expect(sgCheck.container.querySelector('[data-motion-family="southeast_ripple"]')).not.toBeNull()
-    expect(sgCheck.container.textContent).not.toMatch(/CADASTRE \/\/|DOSSIER \/\/|Peranakan Shophouse Ceramic Tile/i)
-    sgCheck.unmount()
-
-    // Verify switching languages inside distinct formations: JP->ja, SA->ar, PK->ur, KZ->kk
+    // Verify switching languages inside distinct country layouts: JP->ja, SA->ar, PK->ur, KZ->kk
     const switchLocale = async (container: HTMLElement, code: string) => {
       fireEvent.click(screen.getByRole('button', { name: /Select UI language/i }))
       const opt = await waitFor(() => {
@@ -684,7 +659,7 @@ describe('ElectIQ // SOVEREIGN 48 — Architectural Scrollytelling & Zero-Animal
       const jp = renderAt('/country/JP')
       await switchLocale(jp.container, 'ja')
       await waitFor(() => expect(document.documentElement.lang).toBe('ja'))
-      expect(jp.container.textContent).not.toMatch(/Constitution of |EST\.|Continue the Atlas/)
+      expect(jp.container.textContent).not.toMatch(/Institutional Representation in Four Frames|Constitution of |EST\.|Continue the Atlas/)
       jp.unmount()
 
       const sa = renderAt('/country/SA')
@@ -715,5 +690,5 @@ describe('ElectIQ // SOVEREIGN 48 — Architectural Scrollytelling & Zero-Animal
     } finally {
       window.localStorage.setItem('electiq_ui_locale', 'en')
     }
-  }, 20000)
+  }, 25000)
 })

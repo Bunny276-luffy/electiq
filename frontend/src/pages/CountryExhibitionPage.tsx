@@ -9,27 +9,17 @@ import {
 } from '../data/electoralData'
 import { getCountryArt } from '../data/countryArtManifest'
 import { getCountryTexture } from '../data/countryCulturalTextures'
-import { getCountryBlueprint, type FormationId } from '../data/countryPageFormations'
+import { getCountryBlueprint } from '../data/countryPageFormations'
+import { getCountrySpec } from '../components/countries/registry'
+import { SovereignCountryLayout } from '../components/countries/SovereignCountryLayout'
+import '../components/formations/formations.css'
+import '../components/countries/countries.css'
 import { useTheme } from '../context/ThemeContext'
 import { useMotion } from '../context/MotionContext'
 import { CountryTheaterCurtain } from '../components/CountryTheaterCurtain'
-import { CountryTitlePreloader } from '../components/CountryTitlePreloader'
 import { CountryAtmosphericCanvas } from '../components/CountryAtmosphericCanvas'
 import { CulturalMotionEngine } from '../components/CulturalMotionEngine'
-import { CountryFormationRenderer } from '../components/formations/CountryFormationRenderer'
 import { NationFilmstrip } from '../components/NationFilmstrip'
-
-const FORMATION_DISPLAY_FONT: Record<FormationId, string> = {
-  1: "'Playfair Display', Georgia, serif",
-  2: "'Shippori Mincho', 'Cormorant Garamond', Georgia, serif",
-  3: "'Cinzel', 'Cormorant Garamond', Georgia, serif",
-  4: "'Space Grotesk', 'Plus Jakarta Sans', sans-serif",
-  5: "'Plus Jakarta Sans', 'Space Grotesk', sans-serif",
-  6: "'Fraunces', 'Cormorant Garamond', Georgia, serif",
-  7: "'Cormorant Garamond', Georgia, serif",
-  8: "'Playfair Display', 'Cinzel', Georgia, serif",
-  9: "'Cormorant Garamond', 'Cinzel', Georgia, serif",
-}
 
 export type ChapterId = 'overview' | 'formation' | 'divisions' | 'rules'
 
@@ -58,41 +48,35 @@ export function CountryExhibitionPage() {
   const curtainParam = new URLSearchParams(location.search).get('curtain')
   const forcedPhase = curtainParam === 'hold' || curtainParam === 'parting' ? curtainParam : undefined
   const skipPreloaderParam = new URLSearchParams(location.search).get('nopreloader') === '1'
-  const [titlePreloaderOpen, setTitlePreloaderOpen] = useState<boolean>(
-    () => !reduced && !forcedPhase && !skipPreloaderParam && initialChapter === 'overview'
-  )
   const [curtainOpen, setCurtainOpen] = useState<boolean>(
-    () => !reduced && (Boolean(forcedPhase) || initialChapter === 'overview')
+    () => !reduced && (Boolean(forcedPhase) || (!skipPreloaderParam && initialChapter === 'overview'))
   )
   const [curtainKey, setCurtainKey] = useState(0)
 
   useEffect(() => {
     const ch = routeToChapter(location.pathname)
-    if (!reduced && (Boolean(forcedPhase) || ch === 'overview')) {
-      setTitlePreloaderOpen(!forcedPhase && !skipPreloaderParam && ch === 'overview')
+    if (!reduced && (Boolean(forcedPhase) || (!skipPreloaderParam && ch === 'overview'))) {
       setCurtainOpen(true)
       setCurtainKey((k) => k + 1)
     } else {
-      setTitlePreloaderOpen(false)
       setCurtainOpen(false)
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [iso2, forcedPhase, skipPreloaderParam])
 
   const filmstripWrapRef = useRef<HTMLDivElement | null>(null)
-  const handleTitlePreloaderDone = useCallback(() => setTitlePreloaderOpen(false), [])
   const handleCurtainComplete = useCallback(() => setCurtainOpen(false), [])
 
   useEffect(() => {
     if (!country) return
     const p = getPalette(country, mode)
-    const tex = getCountryTexture(country.iso2)
-    const effMode = hasManualOverride ? mode : tex.surfaceMode
-    const texPal = effMode === 'dark' ? tex.dark : tex.light
-    document.documentElement.style.setProperty('--country-primary', texPal.accentPrimary)
-    document.documentElement.style.setProperty('--country-accent', texPal.accentSecondary)
-    document.documentElement.style.setProperty('--country-glow', tex.dark.accentPrimary)
-    document.documentElement.style.setProperty('--country-secondary', texPal.accentSecondary)
+    const spec = getCountrySpec(country.iso2)
+    const effMode = hasManualOverride ? mode : spec.surfaceMode
+    const specPal = effMode === spec.surfaceMode ? spec.palette : spec.altPalette
+    document.documentElement.style.setProperty('--country-primary', specPal.accentPrimary)
+    document.documentElement.style.setProperty('--country-accent', specPal.accentSecondary)
+    document.documentElement.style.setProperty('--country-glow', spec.palette.accentPrimary)
+    document.documentElement.style.setProperty('--country-secondary', specPal.accentSecondary)
     document.documentElement.style.setProperty('--country-on-primary', effMode === 'dark' ? '#070b14' : p.text_on_primary_hex)
     document.title = `${country.name} (${country.native_name}) — ElectIQ // SOVEREIGN 48`
     return () => {
@@ -139,35 +123,37 @@ export function CountryExhibitionPage() {
   const art = getCountryArt(country)
   const texture = getCountryTexture(country.iso2)
   const blueprint = getCountryBlueprint(country.iso2)
-  const activeSurfaceMode = hasManualOverride ? mode : texture.surfaceMode
-  const texPal = activeSurfaceMode === 'dark' ? texture.dark : texture.light
+  const spec = getCountrySpec(country.iso2)
+  const activeSurfaceMode = hasManualOverride ? mode : spec.surfaceMode
+  const specPal = activeSurfaceMode === spec.surfaceMode ? spec.palette : spec.altPalette
   const ipuSnapshotDate = getLatestIpuSnapshotDate(country)
 
   const cssVars = {
-    '--bg': texPal.surfaceBg,
-    '--bg-elevated': texPal.surfaceElevated,
-    '--text': texPal.inkPrimary,
-    '--text-muted': texPal.inkMuted,
-    '--border': texPal.borderColor,
-    '--border-strong': texPal.borderColor,
-    '--tex-bg': texPal.surfaceBg,
-    '--tex-elevated': texPal.surfaceElevated,
-    '--tex-ink': texPal.inkPrimary,
-    '--tex-muted': texPal.inkMuted,
-    '--tex-accent': texPal.accentPrimary,
-    '--tex-secondary': texPal.accentSecondary,
-    '--tex-border': texPal.borderColor,
-    '--country-primary': texPal.accentPrimary,
-    '--country-accent': texPal.accentSecondary,
-    '--country-glow': texture.dark.accentPrimary,
-    '--country-secondary': texPal.accentSecondary,
-    '--country-cta-bg': texture.light.accentPrimary,
-    '--country-cta-text': '#ffffff',
-    '--country-surface': texture.light.surfaceBg,
-    '--country-surface-tint': texture.light.accentPrimary,
-    '--country-surface-dark-tint': texture.dark.surfaceBg,
-    '--country-display-font': FORMATION_DISPLAY_FONT[blueprint.formationId],
-    '--font-country-display': FORMATION_DISPLAY_FONT[blueprint.formationId],
+    '--bg': specPal.surfaceBg,
+    '--bg-elevated': specPal.surfaceElevated,
+    '--text': specPal.inkPrimary,
+    '--text-muted': specPal.inkMuted,
+    '--border': specPal.borderColor,
+    '--border-strong': specPal.borderColor,
+    '--tex-bg': specPal.surfaceBg,
+    '--tex-elevated': specPal.surfaceElevated,
+    '--tex-ink': specPal.inkPrimary,
+    '--tex-muted': specPal.inkMuted,
+    '--tex-accent': specPal.accentPrimary,
+    '--tex-secondary': specPal.accentSecondary,
+    '--tex-border': specPal.borderColor,
+    '--country-primary': specPal.accentPrimary,
+    '--country-accent': specPal.accentSecondary,
+    '--country-glow': spec.palette.accentPrimary,
+    '--country-secondary': specPal.accentSecondary,
+    '--country-cta-bg': specPal.accentPrimary,
+    '--country-cta-text': activeSurfaceMode === 'dark' ? '#070b14' : '#ffffff',
+    '--country-surface': spec.surfaceMode === 'light' ? spec.palette.surfaceBg : spec.altPalette.surfaceBg,
+    '--country-surface-tint': specPal.accentPrimary,
+    '--country-surface-dark-tint': spec.surfaceMode === 'dark' ? spec.palette.surfaceBg : spec.altPalette.surfaceBg,
+    '--country-display-font': spec.displayFontStack,
+    '--font-country-display': spec.displayFontStack,
+    '--country-body-font': spec.bodyFontStack,
     '--country-on-primary': activeSurfaceMode === 'dark' ? '#070b14' : '#ffffff',
   } as CSSProperties
 
@@ -181,54 +167,46 @@ export function CountryExhibitionPage() {
         data-surface-mode={activeSurfaceMode}
         data-frame-style={texture.frameStyle}
         data-craft={texture.craftName}
-        data-formation-id={blueprint.formationId}
-        data-blueprint={blueprint.signature}
+        data-formation-id={spec.order}
+        data-country-layout={spec.layoutId}
+        data-display-font={spec.displayFontName}
+        data-body-font={spec.bodyFontName}
+        data-divider-style={spec.dividerStyle}
+        data-entrance-motion={blueprint.entranceMotion}
+        data-blueprint={spec.signature}
         style={cssVars}
         initial={reduced ? undefined : { opacity: 0.92 }}
         animate={{ opacity: 1 }}
         exit={reduced ? undefined : { opacity: 0.88 }}
         transition={{ duration: reduced ? 0 : 0.22, ease: [0.22, 1, 0.36, 1] }}
       >
-        {/* Solid Cultural-Surface 0 -> 100 Pre-Opening Title Loader */}
-        <AnimatePresence>
-          {titlePreloaderOpen && !reduced && (
-            <CountryTitlePreloader
-              key={`ctp-${country.iso2}-${curtainKey}`}
-              country={country}
-              palette={texPal}
-              surfaceMode={activeSurfaceMode}
-              displayFont={FORMATION_DISPLAY_FONT[blueprint.formationId]}
-              onComplete={handleTitlePreloaderDone}
-            />
-          )}
-        </AnimatePresence>
-
-        {/* Scroll-Gated Opening Monument Screen (only active once preloader reveals) */}
+        {/* Stage 1 of 2: Full-Bleed Heritage Monument Opening Page with 0% -> 100% Counter */}
         <CountryTheaterCurtain
           key={`${country.iso2}-${curtainKey}`}
           country={country}
-          open={curtainOpen && !titlePreloaderOpen}
+          open={curtainOpen}
           forcedPhase={forcedPhase}
           onComplete={handleCurtainComplete}
         />
 
-        {/* Continuous 60 FPS Bespoke 48-Country Atmospheric Animation Overlay */}
+        {/* Continuous 60 FPS Visible Single-Motif Cultural Atmospheric Overlay */}
         <CountryAtmosphericCanvas
           iso2={country.iso2}
           lightSurface={activeSurfaceMode === 'light'}
-          opacity={activeSurfaceMode === 'light' ? 0.72 : 0.85}
+          opacity={1}
           zIndex={6}
           mode="page"
         />
 
         <CulturalMotionEngine iso2={country.iso2} />
 
-        {/* Genuine 8-Architecture Multi-Layout Engine (48 unique composite blueprints, ZERO shared rails!) */}
-        <CountryFormationRenderer
+        {/* 48 Completely Unique Individual Country Architectures (AF -> YE, ZERO shared templates!) */}
+        <SovereignCountryLayout
           country={country}
           texture={texture}
           surfaceMode={activeSurfaceMode}
           blueprint={blueprint}
+          spec={spec}
           ipuSnapshotDate={ipuSnapshotDate}
           onReplayCurtain={() => {
             setCurtainKey((k) => k + 1)

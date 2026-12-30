@@ -3,15 +3,13 @@ import { Link } from 'react-router-dom'
 import { ArrowLeft, ArrowRight, Search, X } from 'lucide-react'
 import {
   ALL_COUNTRIES,
-  EMB_MODELS,
-  SUBREGIONS,
-  formatPrimarySeats,
-  getGovernanceCounts,
   getSubregionCounts,
 } from '../data/electoralData'
-import { ASIA_GEO, EMB_MODEL_COLORS, MODEL_PALETTE } from '../data/asiaGeoData'
+import { ASIA_GEO } from '../data/asiaGeoData'
+import { HERITAGE_REALMS, REALM_BY_SUBREGION } from '../data/heritageRealms'
+import { getCountryCulture } from '../data/countryCulture48'
 import { useI18n } from '../i18n/I18nContext'
-import type { CountryRecord, EmbModel, Subregion } from '../types/electiq'
+import type { CountryRecord, Subregion } from '../types/electiq'
 
 interface MiniMapData {
   pathD: string
@@ -110,9 +108,8 @@ function modularOffset(index: number, focus: number, total: number): number {
  * - Smooth spring-damped drag-to-spin, mouse-wheel horizontal/shift scrub, side-card click-to-focus, ← / → arrows.
  */
 export function ArchitecturalAtlasExplorer() {
-  const { t, tCountry, formatSubregion, formatModel } = useI18n()
+  const { t, tCountry } = useI18n()
   const [subregion, setSubregion] = useState<Subregion | 'ALL'>('ALL')
-  const [modelFilter, setModelFilter] = useState<EmbModel | 'ALL'>('ALL')
   const [query, setQuery] = useState('')
   const [, setTargetFocus] = useState(0)
   const [smoothFocus, setSmoothFocus] = useState(0)
@@ -128,23 +125,23 @@ export function ArchitecturalAtlasExplorer() {
   })
 
   const subCounts = useMemo(() => getSubregionCounts(), [])
-  const govCounts = useMemo(() => getGovernanceCounts(), [])
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase()
     return ALL_COUNTRIES.filter((c) => {
       if (subregion !== 'ALL' && c.subregion !== subregion) return false
-      if (modelFilter !== 'ALL' && c.emb.emb_model !== modelFilter) return false
       if (!q) return true
+      const cult = getCountryCulture(c.iso2)
       return (
         c.name.toLowerCase().includes(q) ||
         c.native_name.toLowerCase().includes(q) ||
         c.capital.toLowerCase().includes(q) ||
-        c.emb.name.toLowerCase().includes(q) ||
+        cult.wonderName.toLowerCase().includes(q) ||
+        cult.craftName.toLowerCase().includes(q) ||
         c.iso2.toLowerCase().includes(q)
       )
     }).sort((a, b) => a.name.localeCompare(b.name))
-  }, [subregion, modelFilter, query])
+  }, [subregion, query])
 
   useEffect(() => {
     const updateR = () => setRadius(window.innerWidth <= 720 ? 480 : 760)
@@ -158,7 +155,7 @@ export function ArchitecturalAtlasExplorer() {
     smoothRef.current = 0
     setTargetFocus(0)
     setSmoothFocus(0)
-  }, [subregion, modelFilter, query, filtered.length])
+  }, [subregion, query, filtered.length])
 
   // Spring-damped continuous 60 FPS ring rotation
   useEffect(() => {
@@ -221,7 +218,6 @@ export function ArchitecturalAtlasExplorer() {
 
   const resetAll = () => {
     setSubregion('ALL')
-    setModelFilter('ALL')
     setQuery('')
   }
 
@@ -270,7 +266,7 @@ export function ArchitecturalAtlasExplorer() {
         </div>
 
         <div className="axe-filter-rail is-compact">
-          <div className="axe-pill-group" role="tablist" aria-label="Filter by UN sub-region">
+          <div className="axe-pill-group" role="tablist" aria-label="Filter by 5 Cultural Heritage Realms">
             <button
               type="button"
               role="tab"
@@ -280,32 +276,19 @@ export function ArchitecturalAtlasExplorer() {
             >
               {t('legend_all')} 48
             </button>
-            {SUBREGIONS.map((sr) => (
+            {HERITAGE_REALMS.map((realm) => (
               <button
-                key={sr}
+                key={realm.id}
                 type="button"
                 role="tab"
-                aria-selected={subregion === sr}
-                className={`gallery-filter-pill ${subregion === sr ? 'is-active' : ''}`}
-                onClick={() => setSubregion(sr)}
+                aria-selected={subregion === realm.id}
+                className={`axe-model-pill ${subregion === realm.id ? 'is-active' : ''}`}
+                style={subregion === realm.id ? { borderColor: realm.color, color: realm.color } : undefined}
+                onClick={() => setSubregion(subregion === realm.id ? 'ALL' : realm.id)}
               >
-                {formatSubregion(sr)} ({subCounts[sr]})
-              </button>
-            ))}
-          </div>
-
-          <div className="axe-pill-group" role="group" aria-label="Filter by Election Commission model">
-            {EMB_MODELS.map((m) => (
-              <button
-                key={m}
-                type="button"
-                className={`axe-model-pill ${modelFilter === m ? 'is-active' : ''}`}
-                style={modelFilter === m ? { borderColor: EMB_MODEL_COLORS[m], color: EMB_MODEL_COLORS[m] } : undefined}
-                onClick={() => setModelFilter(modelFilter === m ? 'ALL' : m)}
-              >
-                <span className="legend-dot" style={{ width: 6, height: 6, background: EMB_MODEL_COLORS[m] }} />
-                <span>{formatModel(m, true)}</span>
-                <span className="tabular-nums" style={{ opacity: 0.7 }}>{govCounts[m]}</span>
+                <span className="legend-dot" style={{ width: 6, height: 6, background: realm.color }} />
+                <span>{realm.short}</span>
+                <span className="tabular-nums" style={{ opacity: 0.7 }}>{subCounts[realm.id]}</span>
               </button>
             ))}
           </div>
@@ -339,8 +322,10 @@ export function ArchitecturalAtlasExplorer() {
             const isFront = absDiff < 0.45
             const depthOpacity = Math.max(0.32, 1 - absDiff * 0.2)
             const brightness = Math.max(0.55, 1 - absDiff * 0.14)
-            const modelColor = MODEL_PALETTE[c.emb.emb_model].stroke
+            const realmMeta = REALM_BY_SUBREGION[c.subregion]
+            const modelColor = realmMeta.color
             const loc = tCountry(c)
+            const cult = getCountryCulture(c.iso2)
 
             return (
               <article
@@ -397,14 +382,14 @@ export function ArchitecturalAtlasExplorer() {
                     <div className="axe-plate-head">
                       <img src={c.images.flag.url} alt="" className="axe-plate-flag" draggable={false} />
                       <h3 className="axe-plate-name">{loc.name}</h3>
-                      <span className="legend-dot axe-plate-dot" style={{ background: modelColor }} title={c.emb.emb_model} />
+                      <span className="legend-dot axe-plate-dot" style={{ background: modelColor }} title={realmMeta.title} />
                     </div>
                     <div className="axe-plate-native notranslate" translate="no" style={{ color: modelColor }}>
                       {c.native_name}
                     </div>
-                    <div className="axe-plate-emb">{loc.emb_name}</div>
+                    <div className="axe-plate-emb">{cult.craftName}</div>
                     <div className="axe-plate-foot">
-                      <span>{formatPrimarySeats(c)}</span>
+                      <span>{cult.wonderName}</span>
                       <span className="axe-plate-enter" style={{ color: isFront ? '#f6e7c4' : modelColor }}>
                         {isFront ? `${t('enter_btn')} →` : 'Center ↺'}
                       </span>
