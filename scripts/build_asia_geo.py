@@ -2,7 +2,7 @@
 
 Outputs:
   - F:/FIXPROJECT/electiq-main/frontend/src/data/asia_geo.json
-  - F:/ELECTIQ_DATA/asia_geo.json (cache copy if accessible)
+  - data/asia_geo.json (cache copy if accessible)
 
 Every one of the 48 sovereign Asian states in asia_electoral_commissions.json
 is mapped by ISO-3166 numeric code to its Natural Earth 50m geometry.
@@ -20,7 +20,7 @@ ROOT = Path(r"F:\FIXPROJECT\electiq-main")
 WORLD_50M = ROOT / "frontend" / "node_modules" / "world-atlas" / "countries-50m.json"
 DATASET = ROOT / "frontend" / "src" / "data" / "asia_electoral_commissions.json"
 OUT_FRONTEND = ROOT / "frontend" / "src" / "data" / "asia_geo.json"
-OUT_CACHE = Path(r"F:\ELECTIQ_DATA\asia_geo.json")
+OUT_CACHE = Path(__file__).resolve().parents[1] / "data" / "asia_geo.json"
 
 ISO2_TO_NUMERIC: dict[str, str] = {
     "AF": "004",
@@ -287,7 +287,7 @@ def main() -> None:
         OUT_CACHE.write_text(text, encoding="utf-8")
         print(f"Cached {OUT_CACHE}")
     except PermissionError as exc:
-        print(f"Skipped F:\\ELECTIQ_DATA cache (sandbox): {exc}")
+        print(f"Skipped data/ cache (sandbox): {exc}")
 
 
 if __name__ == "__main__":

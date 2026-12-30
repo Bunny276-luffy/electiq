@@ -2,7 +2,6 @@ import { useRef } from 'react'
 import { motion, useScroll, useTransform } from 'framer-motion'
 import { ExternalLink, FileCheck2, Scale, Users, Vote } from 'lucide-react'
 import { formatVerifiedDate } from '../../data/electoralData'
-import { getCountryArt } from '../../data/countryArtManifest'
 import { useMotion } from '../../context/MotionContext'
 import { useI18n } from '../../i18n/I18nContext'
 import { MediaVaultLightbox } from './MediaVaultLightbox'
@@ -25,7 +24,6 @@ export function CivicBallotFilmstrip({ country }: CivicBallotFilmstripProps) {
   const { reduced } = useMotion()
   const { t, tCountry } = useI18n()
   const loc = tCountry(country)
-  const art = getCountryArt(country)
   const wrapRef = useRef<HTMLElement>(null)
 
   const { scrollYProgress } = useScroll({
@@ -212,7 +210,7 @@ export function CivicBallotFilmstrip({ country }: CivicBallotFilmstripProps) {
         <motion.div
           className="cbf-progress-fill"
           style={{
-            background: `linear-gradient(90deg, ${art.accentDark}, ${art.secondaryHex})`,
+            background: 'linear-gradient(90deg, var(--tex-accent), var(--tex-secondary))',
             scaleX: reduced ? 1 : beamScale,
           }}
         />
@@ -225,10 +223,10 @@ export function CivicBallotFilmstrip({ country }: CivicBallotFilmstripProps) {
           return (
             <article key={frame.roman} role="listitem" className="cbf-frame">
               <div className="cbf-frame-top">
-                <span className="cbf-roman" style={{ color: art.accentDark }}>
+                <span className="cbf-roman" style={{ color: 'var(--tex-accent)' }}>
                   {frame.roman}
                 </span>
-                <Icon size={18} className="cbf-icon" style={{ color: art.accentDark }} aria-hidden="true" />
+                <Icon size={18} className="cbf-icon" style={{ color: 'var(--tex-accent)' }} aria-hidden="true" />
               </div>
               <div className="cbf-frame-kicker">{frame.kicker}</div>
               <h3 className="cbf-frame-title">{frame.title}</h3>
@@ -252,7 +250,7 @@ export function CivicBallotFilmstrip({ country }: CivicBallotFilmstripProps) {
             target="_blank"
             rel="noopener noreferrer"
             className="cbf-portal-btn"
-            style={{ borderColor: art.accentDark, color: art.accentDark }}
+            style={{ borderColor: 'var(--tex-accent)', color: 'var(--tex-accent)' }}
           >
             {t('official_portal_btn')} <ExternalLink size={13} aria-hidden="true" />
           </a>

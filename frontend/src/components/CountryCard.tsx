@@ -12,19 +12,20 @@ interface CountryCardProps {
 }
 
 /**
- * Sovereign Nation Directory Card — clean architectural civic framing with
- * subtle dark-masked landmark silhouette glow on hover. ZERO animal backgrounds or labels.
+ * Clean Obsidian Sovereign Nation Card:
+ * ZERO empty window/swatch boxes, ZERO linear/crosshatch stripes.
+ * Shows ONLY the flag, country name, 4-color Election Commission dot, heritage title, and subtle photo glow on hover.
  */
 export function CountryCard({ country }: CountryCardProps) {
   const { mode } = useTheme()
-  const { t, tCountry, formatModel, formatSubregion } = useI18n()
+  const { tCountry, formatModel, formatSubregion } = useI18n()
   const loc = tCountry(country)
   const color = getModelColor(country.emb.emb_model, mode)
   const heritage = country.specialty
 
   return (
     <Link to={`/country/${country.iso2}`} className="country-tile country-tile-vivid">
-      {/* Subtle dark-masked architectural silhouette backdrop on hover */}
+      {/* Subtle architectural photo glow on hover */}
       <div className="country-tile-media" aria-hidden="true">
         <img
           src={country.images.landmark.url}
@@ -46,7 +47,7 @@ export function CountryCard({ country }: CountryCardProps) {
             transition={{ type: 'spring', stiffness: 300, damping: 28 }}
           />
           <span className="model-dot-pill" style={{ color }}>
-            <span className="legend-dot" style={{ width: 6, height: 6, background: color }} />
+            <span className="legend-dot" style={{ width: 7, height: 7, background: color }} />
             {formatModel(country.emb.emb_model, true)}
           </span>
         </div>
@@ -60,7 +61,7 @@ export function CountryCard({ country }: CountryCardProps) {
           {loc.emb_name}
           {heritage?.title && (
             <div style={{ fontSize: '0.75rem', marginTop: 4, color: mode === 'dark' ? 'var(--atlas-gold)' : '#7E5A1B', fontWeight: 500 }}>
-              {t('heritage_prefix')}: {heritage.title}
+              {heritage.title}
             </div>
           )}
         </div>

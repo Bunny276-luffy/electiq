@@ -9,7 +9,7 @@ Strict acceptance gate on ALL 48 countries × 5 non-flag slots (landmark, specia
   4. Full-HD landscape framing: width >= 1920, height >= 1080, 1.30 <= (width / height) <= 2.35.
   5. HTTP 200 OK, bitmap JPEG/PNG only, 5 completely distinct URLs per country.
   6. Clean editorial titles with ZERO trailing camera digits (0804 1, 0123, (1), img3, DSC_, dates).
-  7. Updates F:\\ELECTIQ_DATA\\raw\\image_http_checks.json AND regenerates CREDITS.md.
+  7. Updates data/raw/image_http_checks.json AND regenerates CREDITS.md.
 """
 from __future__ import annotations
 
@@ -23,7 +23,7 @@ import httpx
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DS_PATH = REPO_ROOT / "frontend" / "src" / "data" / "asia_electoral_commissions.json"
-CHK_PATH = Path(r"F:\ELECTIQ_DATA\raw\image_http_checks.json")
+CHK_PATH = Path(__file__).resolve().parents[1] / "data" / "raw" / "image_http_checks.json"
 CREDITS_PATH = REPO_ROOT / "CREDITS.md"
 API = "https://commons.wikimedia.org/w/api.php"
 HEADERS = {"User-Agent": "ElectIQ-UNESCOAudit/3.0 (https://github.com/Bunny276-luffy/electiq; civic-education)"}

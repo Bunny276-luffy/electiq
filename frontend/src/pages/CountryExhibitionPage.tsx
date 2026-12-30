@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState, type CSSProperties } from 'react'
-import { Link, useLocation, useNavigate, useParams } from 'react-router-dom'
+import { Link, useLocation, useParams } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
 import { ArrowLeft } from 'lucide-react'
 import {
@@ -8,26 +8,30 @@ import {
   getPalette,
 } from '../data/electoralData'
 import { getCountryArt } from '../data/countryArtManifest'
+import { getCountryTexture } from '../data/countryCulturalTextures'
+import { getCountryBlueprint, type FormationId } from '../data/countryPageFormations'
 import { useTheme } from '../context/ThemeContext'
 import { useMotion } from '../context/MotionContext'
-import { useI18n } from '../i18n/I18nContext'
-import { CountryOvertureHero } from '../components/CountryOvertureHero'
 import { CountryTheaterCurtain } from '../components/CountryTheaterCurtain'
-import { FilmProgressRail } from '../components/FilmProgressRail'
-import { CulturalMandateBackdrop } from '../components/editorial/CulturalMandateBackdrop'
-import { SovereignGeographyStage } from '../components/editorial/SovereignGeographyStage'
-import { CivicBallotFilmstrip } from '../components/editorial/CivicBallotFilmstrip'
+import { CountryTitlePreloader } from '../components/CountryTitlePreloader'
+import { CountryAtmosphericCanvas } from '../components/CountryAtmosphericCanvas'
+import { CulturalMotionEngine } from '../components/CulturalMotionEngine'
+import { CountryFormationRenderer } from '../components/formations/CountryFormationRenderer'
 import { NationFilmstrip } from '../components/NationFilmstrip'
-import { SourcesList } from '../components/SourcesList'
+
+const FORMATION_DISPLAY_FONT: Record<FormationId, string> = {
+  1: "'Playfair Display', Georgia, serif",
+  2: "'Shippori Mincho', 'Cormorant Garamond', Georgia, serif",
+  3: "'Cinzel', 'Cormorant Garamond', Georgia, serif",
+  4: "'Space Grotesk', 'Plus Jakarta Sans', sans-serif",
+  5: "'Plus Jakarta Sans', 'Space Grotesk', sans-serif",
+  6: "'Fraunces', 'Cormorant Garamond', Georgia, serif",
+  7: "'Cormorant Garamond', Georgia, serif",
+  8: "'Playfair Display', 'Cinzel', Georgia, serif",
+  9: "'Cormorant Garamond', 'Cinzel', Georgia, serif",
+}
 
 export type ChapterId = 'overview' | 'formation' | 'divisions' | 'rules'
-
-const FILM_ACTS: Array<{ id: ChapterId; num: string; label: string }> = [
-  { id: 'overview', num: '01', label: 'Entrance' },
-  { id: 'formation', num: '02', label: 'Mandate & Soul' },
-  { id: 'divisions', num: '03', label: 'Territory & Scale' },
-  { id: 'rules', num: '04', label: 'Citizen Franchise' },
-]
 
 function routeToChapter(pathname: string): ChapterId {
   if (pathname.endsWith('/divisions')) return 'divisions'
@@ -39,16 +43,24 @@ function routeToChapter(pathname: string): ChapterId {
 export function CountryExhibitionPage() {
   const { iso2 } = useParams<{ iso2: string }>()
   const location = useLocation()
-  const navigate = useNavigate()
-  const { mode } = useTheme()
+  const { mode, manualVersion } = useTheme()
   const { reduced } = useMotion()
-  const { t } = useI18n()
   const country = getCountryByIso2(iso2)
   const initialChapter = routeToChapter(location.pathname)
-  const [activeChapter, setActiveChapter] = useState<ChapterId>(initialChapter)
-  const [railHidden, setRailHidden] = useState(false)
+
+  const baseManualVersionRef = useRef<number>(manualVersion)
+  useEffect(() => {
+    baseManualVersionRef.current = manualVersion
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [iso2])
+  const hasManualOverride = manualVersion > baseManualVersionRef.current
+
   const curtainParam = new URLSearchParams(location.search).get('curtain')
   const forcedPhase = curtainParam === 'hold' || curtainParam === 'parting' ? curtainParam : undefined
+  const skipPreloaderParam = new URLSearchParams(location.search).get('nopreloader') === '1'
+  const [titlePreloaderOpen, setTitlePreloaderOpen] = useState<boolean>(
+    () => !reduced && !forcedPhase && !skipPreloaderParam && initialChapter === 'overview'
+  )
   const [curtainOpen, setCurtainOpen] = useState<boolean>(
     () => !reduced && (Boolean(forcedPhase) || initialChapter === 'overview')
   )
@@ -57,44 +69,40 @@ export function CountryExhibitionPage() {
   useEffect(() => {
     const ch = routeToChapter(location.pathname)
     if (!reduced && (Boolean(forcedPhase) || ch === 'overview')) {
+      setTitlePreloaderOpen(!forcedPhase && !skipPreloaderParam && ch === 'overview')
       setCurtainOpen(true)
       setCurtainKey((k) => k + 1)
     } else {
+      setTitlePreloaderOpen(false)
       setCurtainOpen(false)
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [iso2, forcedPhase])
+  }, [iso2, forcedPhase, skipPreloaderParam])
 
-  const sectionRefs = useRef<Record<ChapterId, HTMLElement | null>>({
-    overview: null,
-    formation: null,
-    divisions: null,
-    rules: null,
-  })
   const filmstripWrapRef = useRef<HTMLDivElement | null>(null)
+  const handleTitlePreloaderDone = useCallback(() => setTitlePreloaderOpen(false), [])
+  const handleCurtainComplete = useCallback(() => setCurtainOpen(false), [])
 
   useEffect(() => {
     if (!country) return
     const p = getPalette(country, mode)
-    const art = getCountryArt(country)
-    document.documentElement.style.setProperty('--country-primary', mode === 'dark' ? art.accentDark : art.accentLight)
-    document.documentElement.style.setProperty('--country-accent', art.secondaryHex)
-    document.documentElement.style.setProperty('--country-glow', art.accentDark)
-    document.documentElement.style.setProperty('--country-secondary', art.secondaryHex)
-    document.documentElement.style.setProperty('--country-on-primary', p.text_on_primary_hex)
+    const tex = getCountryTexture(country.iso2)
+    const effMode = hasManualOverride ? mode : tex.surfaceMode
+    const texPal = effMode === 'dark' ? tex.dark : tex.light
+    document.documentElement.style.setProperty('--country-primary', texPal.accentPrimary)
+    document.documentElement.style.setProperty('--country-accent', texPal.accentSecondary)
+    document.documentElement.style.setProperty('--country-glow', tex.dark.accentPrimary)
+    document.documentElement.style.setProperty('--country-secondary', texPal.accentSecondary)
+    document.documentElement.style.setProperty('--country-on-primary', effMode === 'dark' ? '#070b14' : p.text_on_primary_hex)
     document.title = `${country.name} (${country.native_name}) — ElectIQ // SOVEREIGN 48`
     return () => {
       document.title = 'ElectIQ // SOVEREIGN 48 — Spatial Civic Atlas of Asia'
     }
-  }, [country, mode])
-
-  const skipScrollEffectRef = useRef(false)
-  const handleCurtainComplete = useCallback(() => setCurtainOpen(false), [])
+  }, [country, mode, hasManualOverride])
 
   const scrollToSectionCleanly = useCallback((el: HTMLElement | null) => {
     if (!el || typeof window === 'undefined') return
-    const top = Math.max(0, Math.round(el.getBoundingClientRect().top + window.scrollY - 108))
-    if (top === 0 && window.scrollY === 0) return
+    const top = Math.max(0, Math.round(el.getBoundingClientRect().top + window.scrollY - 84))
     const lenis = (window as unknown as { __electiqLenis?: { scrollTo: (y: number, opts?: { immediate?: boolean; force?: boolean }) => void } | null }).__electiqLenis
     if (lenis && typeof lenis.scrollTo === 'function') {
       lenis.scrollTo(top, { immediate: true, force: true })
@@ -105,49 +113,12 @@ export function CountryExhibitionPage() {
   }, [])
 
   useEffect(() => {
-    if (skipScrollEffectRef.current) {
-      skipScrollEffectRef.current = false
-      return
-    }
     const targetChapter = routeToChapter(location.pathname)
-    setActiveChapter(targetChapter)
     if (targetChapter !== 'overview') {
-      const el = sectionRefs.current[targetChapter] ?? document.getElementById(targetChapter)
-      if (el) {
-        const id = window.setTimeout(() => scrollToSectionCleanly(el), 90)
-        return () => window.clearTimeout(id)
-      }
+      const id = window.setTimeout(() => scrollToSectionCleanly(document.getElementById(targetChapter)), 90)
+      return () => window.clearTimeout(id)
     }
   }, [location.pathname, iso2, scrollToSectionCleanly])
-
-  useEffect(() => {
-    if (typeof window === 'undefined') return
-    const onScroll = () => {
-      const anchor = window.innerHeight * 0.34
-      let current: ChapterId = 'overview'
-      for (const ch of FILM_ACTS) {
-        const el = sectionRefs.current[ch.id] ?? document.getElementById(ch.id)
-        if (!el) continue
-        if (el.getBoundingClientRect().top <= anchor) {
-          current = ch.id
-        }
-      }
-      setActiveChapter(current)
-
-      // Hide right-edge chapter rail whenever the "Continue the Atlas" gallery / footer enters view
-      const stripEl = filmstripWrapRef.current
-      if (stripEl) {
-        setRailHidden(stripEl.getBoundingClientRect().top < window.innerHeight * 0.82)
-      }
-    }
-    onScroll()
-    window.addEventListener('scroll', onScroll, { passive: true })
-    window.addEventListener('resize', onScroll, { passive: true })
-    return () => {
-      window.removeEventListener('scroll', onScroll)
-      window.removeEventListener('resize', onScroll)
-    }
-  }, [iso2])
 
   if (!country) {
     return (
@@ -166,35 +137,39 @@ export function CountryExhibitionPage() {
   }
 
   const art = getCountryArt(country)
-  const verifiedLabel = t('verified_label')
+  const texture = getCountryTexture(country.iso2)
+  const blueprint = getCountryBlueprint(country.iso2)
+  const activeSurfaceMode = hasManualOverride ? mode : texture.surfaceMode
+  const texPal = activeSurfaceMode === 'dark' ? texture.dark : texture.light
   const ipuSnapshotDate = getLatestIpuSnapshotDate(country)
-  const readablePrimary = mode === 'dark' ? art.accentDark : art.accentLight
 
   const cssVars = {
-    '--country-primary': readablePrimary,
-    '--country-accent': art.secondaryHex,
-    '--country-glow': art.accentDark,
-    '--country-secondary': art.secondaryHex,
-    '--country-cta-bg': art.accentLight,
+    '--bg': texPal.surfaceBg,
+    '--bg-elevated': texPal.surfaceElevated,
+    '--text': texPal.inkPrimary,
+    '--text-muted': texPal.inkMuted,
+    '--border': texPal.borderColor,
+    '--border-strong': texPal.borderColor,
+    '--tex-bg': texPal.surfaceBg,
+    '--tex-elevated': texPal.surfaceElevated,
+    '--tex-ink': texPal.inkPrimary,
+    '--tex-muted': texPal.inkMuted,
+    '--tex-accent': texPal.accentPrimary,
+    '--tex-secondary': texPal.accentSecondary,
+    '--tex-border': texPal.borderColor,
+    '--country-primary': texPal.accentPrimary,
+    '--country-accent': texPal.accentSecondary,
+    '--country-glow': texture.dark.accentPrimary,
+    '--country-secondary': texPal.accentSecondary,
+    '--country-cta-bg': texture.light.accentPrimary,
     '--country-cta-text': '#ffffff',
-    '--country-surface': art.surfaceLightHex,
-    '--country-surface-tint': art.accentLight,
-    '--country-surface-dark-tint': art.surfaceDarkHex,
-    '--country-display-font': art.displayFont,
-    '--country-on-primary': mode === 'dark' ? '#070b14' : '#ffffff',
+    '--country-surface': texture.light.surfaceBg,
+    '--country-surface-tint': texture.light.accentPrimary,
+    '--country-surface-dark-tint': texture.dark.surfaceBg,
+    '--country-display-font': FORMATION_DISPLAY_FONT[blueprint.formationId],
+    '--font-country-display': FORMATION_DISPLAY_FONT[blueprint.formationId],
+    '--country-on-primary': activeSurfaceMode === 'dark' ? '#070b14' : '#ffffff',
   } as CSSProperties
-
-  const jumpToChapter = (id: ChapterId) => {
-    setActiveChapter(id)
-    const targetPath = id === 'overview' ? `/country/${country.iso2}` : `/country/${country.iso2}/${id}`
-    if (location.pathname !== targetPath) {
-      skipScrollEffectRef.current = true
-      navigate(targetPath, { replace: true })
-    }
-    const el = sectionRefs.current[id] ?? document.getElementById(id)
-    scrollToSectionCleanly(el)
-    window.setTimeout(() => scrollToSectionCleanly(document.getElementById(id)), 40)
-  }
 
   return (
     <AnimatePresence mode="wait">
@@ -203,99 +178,65 @@ export function CountryExhibitionPage() {
         className="huxley-film-shell"
         data-topology={art.topologyId}
         data-shader-engine={art.shaderEngine}
+        data-surface-mode={activeSurfaceMode}
+        data-frame-style={texture.frameStyle}
+        data-craft={texture.craftName}
+        data-formation-id={blueprint.formationId}
+        data-blueprint={blueprint.signature}
         style={cssVars}
-        initial={reduced ? undefined : { opacity: 0.9 }}
+        initial={reduced ? undefined : { opacity: 0.92 }}
         animate={{ opacity: 1 }}
-        exit={reduced ? undefined : { opacity: 0.85 }}
-        transition={{ duration: reduced ? 0 : 0.25, ease: [0.22, 1, 0.36, 1] }}
+        exit={reduced ? undefined : { opacity: 0.88 }}
+        transition={{ duration: reduced ? 0 : 0.22, ease: [0.22, 1, 0.36, 1] }}
       >
+        {/* Solid Cultural-Surface 0 -> 100 Pre-Opening Title Loader */}
+        <AnimatePresence>
+          {titlePreloaderOpen && !reduced && (
+            <CountryTitlePreloader
+              key={`ctp-${country.iso2}-${curtainKey}`}
+              country={country}
+              palette={texPal}
+              surfaceMode={activeSurfaceMode}
+              displayFont={FORMATION_DISPLAY_FONT[blueprint.formationId]}
+              onComplete={handleTitlePreloaderDone}
+            />
+          )}
+        </AnimatePresence>
+
+        {/* Scroll-Gated Opening Monument Screen (only active once preloader reveals) */}
         <CountryTheaterCurtain
           key={`${country.iso2}-${curtainKey}`}
           country={country}
-          open={curtainOpen}
+          open={curtainOpen && !titlePreloaderOpen}
           forcedPhase={forcedPhase}
           onComplete={handleCurtainComplete}
         />
 
-        {/* Compact Right-Edge Rail — hides cleanly inside "Continue the Atlas" & Footer! */}
-        {!railHidden && (
-          <FilmProgressRail
-            chapters={FILM_ACTS}
-            activeId={activeChapter}
-            onJump={(id) => jumpToChapter(id as ChapterId)}
-          />
-        )}
+        {/* Continuous 60 FPS Bespoke 48-Country Atmospheric Animation Overlay */}
+        <CountryAtmosphericCanvas
+          iso2={country.iso2}
+          lightSurface={activeSurfaceMode === 'light'}
+          opacity={activeSurfaceMode === 'light' ? 0.72 : 0.85}
+          zIndex={6}
+          mode="page"
+        />
 
-        {/* ACT 01 — Bright Full-Bleed Country Entrance Hero (UNTOUCHED) */}
-        <div
-          id="overview"
-          data-chapter="overview"
-          ref={(el) => {
-            sectionRefs.current.overview = el
+        <CulturalMotionEngine iso2={country.iso2} />
+
+        {/* Genuine 8-Architecture Multi-Layout Engine (48 unique composite blueprints, ZERO shared rails!) */}
+        <CountryFormationRenderer
+          country={country}
+          texture={texture}
+          surfaceMode={activeSurfaceMode}
+          blueprint={blueprint}
+          ipuSnapshotDate={ipuSnapshotDate}
+          onReplayCurtain={() => {
+            setCurtainKey((k) => k + 1)
+            setCurtainOpen(true)
           }}
-        >
-          <CountryOvertureHero
-            country={country}
-            skipEntrance={initialChapter !== 'overview'}
-            onExploreDossier={() => jumpToChapter('formation')}
-            onReplayCurtain={() => {
-              setCurtainKey((k) => k + 1)
-              setCurtainOpen(true)
-            }}
-          />
-        </div>
+        />
 
-        {/* ACT 02 — Full-Bleed Architectural Soul & Constitutional Referee */}
-        <section
-          id="formation"
-          data-chapter="formation"
-          ref={(el) => {
-            sectionRefs.current.formation = el
-          }}
-          className="huxley-film-act-fullbleed"
-        >
-          <CulturalMandateBackdrop country={country} />
-        </section>
-
-        {/* ACT 03 — Living Territory (GeoJSON) & Legislative Scale */}
-        <section
-          id="divisions"
-          data-chapter="divisions"
-          ref={(el) => {
-            sectionRefs.current.divisions = el
-          }}
-          className="huxley-film-act huxley-act-obsidian"
-        >
-          <div className="huxley-act-inner">
-            <SovereignGeographyStage country={country} />
-          </div>
-        </section>
-
-        {/* ACT 04 — The Citizen Franchise (4-Frame Cinema Storyboard) */}
-        <section
-          id="rules"
-          data-chapter="rules"
-          ref={(el) => {
-            sectionRefs.current.rules = el
-          }}
-          className="huxley-film-act"
-        >
-          <div className="huxley-act-inner">
-            <CivicBallotFilmstrip country={country} />
-            <div style={{ marginTop: 56 }}>
-              <SourcesList
-                sources={country.sources}
-                dataNotes={country.data_notes}
-                ipuSnapshotDate={ipuSnapshotDate}
-              />
-              <p style={{ marginTop: 18, fontSize: '0.75rem', color: 'var(--text-muted)', fontStyle: 'italic' }}>
-                {verifiedLabel}
-              </p>
-            </div>
-          </div>
-        </section>
-
-        {/* Pre-Footer 5-Subregion Portrait Gallery (UNTOUCHED — rail hides before entering!) */}
+        {/* Pre-Footer 5-Subregion Portrait Gallery */}
         <div ref={filmstripWrapRef}>
           <NationFilmstrip current={country} />
         </div>

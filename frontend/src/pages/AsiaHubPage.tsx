@@ -1,67 +1,44 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { AnimatePresence, motion, useScroll, useTransform } from 'framer-motion'
-import { ArrowDown, ArrowRight, Search } from 'lucide-react'
+import { ArrowDown, ArrowRight } from 'lucide-react'
 import {
-  ALL_COUNTRIES,
-  EMB_MODELS,
-  SUBREGIONS,
-  getGovernanceCounts,
-  getSubregionCounts,
-} from '../data/electoralData'
-import { MODEL_PALETTE } from '../data/asiaGeoData'
-import {
-  AsiaFlatMapSection,
   GovernanceLegendBar,
   MobileTapPreviewSheet,
   useSharedAsiaAtlas,
 } from '../components/UnifiedGlobeAtlas'
+import { AsiaVectorMapSection } from '../components/AsiaVectorMapSection'
 import { AsiaGlobe3D } from '../components/AsiaGlobe3D'
 import { PryzmOpticalStage } from '../components/PryzmOpticalStage'
-import { ArchitecturalGalleryStrip } from '../components/ArchitecturalGalleryStrip'
+import { ArchitecturalAtlasExplorer } from '../components/ArchitecturalAtlasExplorer'
 import { FlagMarqueeRibbon } from '../components/FlagMarqueeRibbon'
-import { CountryCard } from '../components/CountryCard'
+import { GlobalAtlasPreloader } from '../components/GlobalAtlasPreloader'
 import { useMotion } from '../context/MotionContext'
 import { useI18n } from '../i18n/I18nContext'
-import type { EmbModel, Subregion } from '../types/electiq'
 
 let hasShownPreloader = false
 
 export function AsiaHubPage() {
   const { reduced } = useMotion()
-  const { t, formatModel, formatSubregion } = useI18n()
+  const { t } = useI18n()
   const atlas = useSharedAsiaAtlas()
   const heroRef = useRef<HTMLElement>(null)
 
-  const [preloaderCount, setPreloaderCount] = useState(0)
   const [preloaderDone, setPreloaderDone] = useState(() => hasShownPreloader || reduced)
 
-  const [subregion, setSubregion] = useState<Subregion | 'ALL'>('ALL')
-  const [modelFilter, setModelFilter] = useState<EmbModel | 'ALL'>('ALL')
-  const [query, setQuery] = useState('')
-
-  const govCounts = useMemo(() => getGovernanceCounts(), [])
-  const subCounts = useMemo(() => getSubregionCounts(), [])
-
-  // Choreographed 0.8s Architectural Counter Preloader (00 -> 48)
-  useEffect(() => {
-    if (preloaderDone) return
+  const handleEnterAtlas = () => {
     hasShownPreloader = true
-    const start = performance.now()
-    const dur = 720
-    let rafId = 0
-    const tick = (now: number) => {
-      const p = Math.min(1, (now - start) / dur)
-      setPreloaderCount(Math.round(p * 48))
-      if (p < 1) {
-        rafId = window.requestAnimationFrame(tick)
-      } else {
-        window.setTimeout(() => setPreloaderDone(true), 100)
-      }
+    setPreloaderDone(true)
+    if (typeof window !== 'undefined') {
+      window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior })
+      window.requestAnimationFrame(() => {
+        window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior })
+      })
+      window.setTimeout(() => {
+        window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior })
+      }, 60)
     }
-    rafId = window.requestAnimationFrame(tick)
-    return () => window.cancelAnimationFrame(rafId)
-  }, [preloaderDone])
+  }
 
   // Subtle parallax depth on scroll (NEVER hides headline behind globe!)
   const { scrollYProgress } = useScroll({
@@ -71,40 +48,12 @@ export function AsiaHubPage() {
   const titleY = useTransform(scrollYProgress, [0, 1], ['0%', '-12%'])
   const globeScale = useTransform(scrollYProgress, [0, 1], [1, 1.07])
 
-  const filtered = useMemo(() => {
-    const q = query.trim().toLowerCase()
-    return ALL_COUNTRIES.filter((c) => {
-      if (subregion !== 'ALL' && c.subregion !== subregion) return false
-      if (modelFilter !== 'ALL' && c.emb.emb_model !== modelFilter) return false
-      if (!q) return true
-      return (
-        c.name.toLowerCase().includes(q) ||
-        c.native_name.toLowerCase().includes(q) ||
-        c.capital.toLowerCase().includes(q) ||
-        c.emb.name.toLowerCase().includes(q) ||
-        c.legislature.electoral_system_type.toLowerCase().includes(q) ||
-        c.iso2.toLowerCase().includes(q)
-      )
-    })
-  }, [subregion, modelFilter, query])
-
   return (
     <div className="ll-home-root">
-      {/* Crisp 0.8s Architectural Counter Preloader */}
+      {/* Solid Opaque (#04060B, z-index 9999) Global 3.2s 0 -> 100 Scroll-Gated Preloader */}
       <AnimatePresence>
         {!preloaderDone && (
-          <motion.div
-            className="ll-preloader"
-            initial={{ opacity: 1 }}
-            exit={{ opacity: 0, transition: { duration: 0.4, ease: [0.65, 0, 0.35, 1] } }}
-            onClick={() => setPreloaderDone(true)}
-            aria-hidden="true"
-          >
-            <div className="ll-preloader-num tabular-nums">
-              {String(preloaderCount).padStart(2, '0')}
-            </div>
-            <div className="ll-preloader-cap">SOVEREIGN STATES · ASIA</div>
-          </motion.div>
+          <GlobalAtlasPreloader onEnter={handleEnterAtlas} />
         )}
       </AnimatePresence>
 
@@ -116,6 +65,53 @@ export function AsiaHubPage() {
           colorC="#0f766e"
           preferCss
         />
+
+        {/* Architectural Cartographic Depth: Celestial Meridian Rings, Coordinate Ticks & Starlight */}
+        <div className="ll-hero-carto-bg" aria-hidden="true">
+          <svg viewBox="0 0 1440 900" className="ll-hero-carto-svg" preserveAspectRatio="xMidYMid slice">
+            <defs>
+              <radialGradient id="llHeroAura" cx="68%" cy="46%" r="48%">
+                <stop offset="0%" stopColor="rgba(224,191,120,0.12)" />
+                <stop offset="45%" stopColor="rgba(59,130,246,0.06)" />
+                <stop offset="100%" stopColor="rgba(4,6,11,0)" />
+              </radialGradient>
+              <linearGradient id="llHorizonLink" x1="8%" y1="50%" x2="88%" y2="50%">
+                <stop offset="0%" stopColor="rgba(224,191,120,0)" />
+                <stop offset="36%" stopColor="rgba(224,191,120,0.22)" />
+                <stop offset="68%" stopColor="rgba(224,191,120,0.12)" />
+                <stop offset="100%" stopColor="rgba(224,191,120,0)" />
+              </linearGradient>
+            </defs>
+            <rect width="1440" height="900" fill="url(#llHeroAura)" />
+            {/* Concentric celestial astrolabe & meridian rings anchored behind Earth */}
+            <circle cx="965" cy="415" r="310" fill="none" stroke="rgba(224,191,120,0.14)" strokeWidth="0.8" />
+            <circle cx="965" cy="415" r="368" fill="none" stroke="rgba(224,191,120,0.09)" strokeWidth="0.7" strokeDasharray="3 9" />
+            <circle cx="965" cy="415" r="442" fill="none" stroke="rgba(148,184,235,0.07)" strokeWidth="0.7" />
+            <ellipse cx="965" cy="415" rx="520" ry="188" fill="none" stroke="rgba(224,191,120,0.08)" strokeWidth="0.7" transform="rotate(-14 965 415)" />
+            {/* Subtle connecting meridian hairline bridging masthead to Earth */}
+            <line x1="70" y1="415" x2="1370" y2="415" stroke="url(#llHorizonLink)" strokeWidth="0.8" />
+            {/* Coordinate tick marks */}
+            {Array.from({ length: 24 }).map((_, i) => {
+              const ang = (i * 15 * Math.PI) / 180
+              const x1 = 965 + Math.cos(ang) * 358
+              const y1 = 415 + Math.sin(ang) * 358
+              const x2 = 965 + Math.cos(ang) * (i % 3 === 0 ? 378 : 370)
+              const y2 = 415 + Math.sin(ang) * (i % 3 === 0 ? 378 : 370)
+              return <line key={i} x1={x1} y1={y1} x2={x2} y2={y2} stroke="rgba(224,191,120,0.2)" strokeWidth={i % 3 === 0 ? '1' : '0.6'} />
+            })}
+            {/* Fine deep-space starlight particles */}
+            {[
+              [92, 118, 1.3], [184, 240, 0.9], [268, 96, 1.1], [352, 690, 1.2], [440, 180, 0.85],
+              [520, 740, 1.0], [608, 142, 1.4], [642, 588, 0.9], [760, 108, 1.0], [820, 790, 1.1],
+              [1180, 128, 1.3], [1264, 224, 0.95], [1330, 610, 1.2], [1380, 340, 0.8], [148, 560, 1.0],
+              [480, 310, 0.8], [1215, 720, 1.05], [705, 290, 0.85], [305, 790, 0.9], [1085, 92, 1.15],
+            ].map(([cx, cy, r], idx) => (
+              <circle key={idx} cx={cx} cy={cy} r={r} fill={idx % 3 === 0 ? '#f6e7c4' : '#cbdcf7'} opacity={idx % 2 === 0 ? '0.48' : '0.28'} />
+            ))}
+          </svg>
+          <div className="ll-hero-coord-label ll-coord-nw">35°N · 105°E — ASIA MERIDIAN</div>
+          <div className="ll-hero-coord-label ll-coord-sw">01°N – 55°N · 26°E – 145°E</div>
+        </div>
 
         <div className="ll-split-stage">
           {/* LEFT: 100% Unobstructed Foreground Display Masthead */}
@@ -168,14 +164,14 @@ export function AsiaHubPage() {
             <span>{t('scroll_explore')}</span>
             <ArrowDown size={13} aria-hidden="true" />
           </a>
-          <Link to="/knowledge" className="ll-cue-enter">
-            {t('nav_knowledge')} →
-          </Link>
+          <a href="#directory" className="ll-cue-enter">
+            48 Monuments →
+          </a>
         </div>
       </section>
 
-      {/* INTERACTIVE 2D ASIA VECTOR MAP */}
-      <AsiaFlatMapSection {...atlas} />
+      {/* INTEGRATED 2-COLUMN INTERACTIVE 2D ASIA VECTOR MAP + DOCKED INSPECTOR */}
+      <AsiaVectorMapSection {...atlas} />
 
       <MobileTapPreviewSheet
         tapPreview={atlas.tapPreview}
@@ -186,106 +182,8 @@ export function AsiaHubPage() {
       {/* SLEEK 48-FLAG & SPECIALTY INFINITE RIBBON */}
       <FlagMarqueeRibbon />
 
-      {/* ASYMMETRIC ARCHITECTURAL GALLERY STRIP */}
-      <ArchitecturalGalleryStrip />
-
-      {/* COMPLETE 48-COUNTRY DIRECTORY */}
-      <section className="atlas-directory-section" id="directory" aria-labelledby="directory-heading">
-        <div className="container">
-          <div style={{ marginBottom: 32, display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', flexWrap: 'wrap', gap: 18 }}>
-            <div>
-              <div className="eyebrow-ink">{t('dir_eyebrow')}</div>
-              <h2
-                id="directory-heading"
-                style={{ fontFamily: 'var(--font-serif)', fontSize: 'clamp(2.1rem, 3.6vw, 3.1rem)', fontWeight: 500, marginTop: 8 }}
-              >
-                {t('dir_title')}
-              </h2>
-            </div>
-
-            <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
-              <button
-                type="button"
-                className={`tab-btn ${modelFilter === 'ALL' ? 'active' : ''}`}
-                onClick={() => setModelFilter('ALL')}
-              >
-                {t('dir_all_models')}
-              </button>
-              {EMB_MODELS.map((m) => (
-                <button
-                  key={m}
-                  type="button"
-                  className={`tab-btn ${modelFilter === m ? 'active' : ''}`}
-                  onClick={() => setModelFilter(modelFilter === m ? 'ALL' : m)}
-                >
-                  <span className="legend-dot" style={{ width: 6, height: 6, background: MODEL_PALETTE[m].badge, display: 'inline-block', marginInlineEnd: 6 }} />
-                  {formatModel(m, true)} ({govCounts[m]})
-                </button>
-              ))}
-            </div>
-          </div>
-
-          <div className="directory-controls">
-            <div className="subregion-tabs" role="tablist" aria-label="Filter by UN sub-region">
-              <button
-                type="button"
-                role="tab"
-                aria-selected={subregion === 'ALL'}
-                className={`tab-btn ${subregion === 'ALL' ? 'active' : ''}`}
-                onClick={() => setSubregion('ALL')}
-              >
-                {t('legend_all')} 48
-              </button>
-              {SUBREGIONS.map((sr) => (
-                <button
-                  key={sr}
-                  type="button"
-                  role="tab"
-                  aria-selected={subregion === sr}
-                  className={`tab-btn ${subregion === sr ? 'active' : ''}`}
-                  onClick={() => setSubregion(sr)}
-                >
-                  {formatSubregion(sr)} ({subCounts[sr]})
-                </button>
-              ))}
-            </div>
-
-            <div className="search-input-wrap">
-              <Search size={14} aria-hidden="true" style={{ opacity: 0.6 }} />
-              <input
-                type="text"
-                value={query}
-                onChange={(e) => setQuery(e.target.value)}
-                placeholder={t('dir_search_ph')}
-                aria-label={t('nav_search')}
-              />
-            </div>
-          </div>
-
-          <div className="hairline-directory">
-            {filtered.map((c) => (
-              <CountryCard key={c.iso2} country={c} />
-            ))}
-          </div>
-
-          {filtered.length === 0 && (
-            <div style={{ padding: '48px 20px', textAlign: 'center', color: 'var(--text-muted)' }}>
-              {t('dir_empty')}{' '}
-              <button
-                type="button"
-                onClick={() => {
-                  setSubregion('ALL')
-                  setModelFilter('ALL')
-                  setQuery('')
-                }}
-                style={{ border: 'none', background: 'none', color: 'var(--country-primary)', textDecoration: 'underline', cursor: 'pointer' }}
-              >
-                {t('dir_reset')}
-              </button>
-            </div>
-          )}
-        </div>
-      </section>
+      {/* UNIFIED SPATIAL ARCHITECTURAL + MINI-MAP ATLAS EXPLORER (replaces duplicate 48-text-card directory!) */}
+      <ArchitecturalAtlasExplorer />
     </div>
   )
 }

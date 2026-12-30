@@ -19,7 +19,7 @@ from typing import Any
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DATASET_PATH = REPO_ROOT / "frontend" / "src" / "data" / "asia_electoral_commissions.json"
-WD_EMB_CACHE = Path(r"F:\ELECTIQ_DATA\raw\wd_embs.json")
+WD_EMB_CACHE = Path(__file__).resolve().parents[1] / "data" / "raw" / "wd_embs.json"
 
 # Verified authentic native-script EMB titles for flagship & major Asian commissions
 VERIFIED_NATIVE_EMB: dict[str, str] = {

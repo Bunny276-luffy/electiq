@@ -2,7 +2,6 @@ import { useEffect, useMemo, useState } from 'react'
 import { motion } from 'framer-motion'
 import { ASIA_GEO } from '../../data/asiaGeoData'
 import { formatCleanAdminSentence, formatTermYears } from '../../data/electoralData'
-import { getCountryArt } from '../../data/countryArtManifest'
 import { useMotion } from '../../context/MotionContext'
 import { useI18n } from '../../i18n/I18nContext'
 import type { CountryRecord } from '../../types/electiq'
@@ -103,7 +102,6 @@ export function SovereignGeographyStage({ country }: SovereignGeographyStageProp
   const { reduced } = useMotion()
   const { t, tCountry } = useI18n()
   const loc = tCountry(country)
-  const art = getCountryArt(country)
   const [chamberIdx, setChamberIdx] = useState(0)
   const [kzAfter, setKzAfter] = useState(false)
 
@@ -179,17 +177,17 @@ export function SovereignGeographyStage({ country }: SovereignGeographyStageProp
                   cy={proj.capY}
                   r="74"
                   fill="none"
-                  stroke={art.accentDark}
-                  strokeOpacity="0.22"
+                  stroke="var(--tex-accent)"
+                  strokeOpacity="0.32"
                   strokeWidth="1"
                   strokeDasharray="4 8"
                 />
               )}
               <motion.path
                 d={proj.pathD}
-                fill={`${art.accentDark}14`}
-                stroke={art.accentDark}
-                strokeWidth="2"
+                fill="color-mix(in srgb, var(--tex-accent) 12%, transparent)"
+                stroke="var(--tex-accent)"
+                strokeWidth="2.1"
                 strokeLinejoin="round"
                 initial={reduced ? undefined : { pathLength: 0, opacity: 0.35 }}
                 whileInView={{ pathLength: 1, opacity: 1 }}
@@ -197,21 +195,22 @@ export function SovereignGeographyStage({ country }: SovereignGeographyStageProp
                 transition={{ duration: reduced ? 0 : 1.35, ease: [0.22, 1, 0.36, 1] }}
               />
               <g>
-                <circle cx={proj.capX} cy={proj.capY} r="14" fill="none" stroke={art.secondaryHex} strokeOpacity="0.55" strokeWidth="1" />
-                <circle cx={proj.capX} cy={proj.capY} r="4.5" fill={art.accentDark} />
+                <circle cx={proj.capX} cy={proj.capY} r="14" fill="none" stroke="var(--tex-secondary)" strokeOpacity="0.7" strokeWidth="1.2" />
+                <circle cx={proj.capX} cy={proj.capY} r="4.5" fill="var(--tex-accent)" />
                 <line
                   x1={proj.capX}
                   y1={proj.capY}
                   x2={Math.min(proj.W - 140, proj.capX + 54)}
                   y2={Math.max(44, proj.capY - 36)}
-                  stroke="rgba(248, 250, 252, 0.42)"
-                  strokeWidth="1"
+                  stroke="var(--tex-muted)"
+                  strokeWidth="1.1"
                 />
                 <text
                   x={Math.min(proj.W - 134, proj.capX + 60)}
                   y={Math.max(40, proj.capY - 32)}
-                  fill="#f8fafc"
+                  fill="var(--tex-ink)"
                   fontSize="12"
+                  fontWeight="600"
                   fontFamily="JetBrains Mono, monospace"
                   letterSpacing="1.2"
                 >
@@ -223,7 +222,7 @@ export function SovereignGeographyStage({ country }: SovereignGeographyStageProp
           )}
 
           <div className="sgs-territory-caption">
-            <span className="sgs-cap-rule" style={{ background: art.accentDark }} aria-hidden="true" />
+            <span className="sgs-cap-rule" style={{ background: 'var(--tex-accent)' }} aria-hidden="true" />
             <div>
               <div className="sgs-cap-kicker">{t('field_admin_territory')}</div>
               <div className="sgs-cap-val">{adminSentence}</div>
@@ -264,7 +263,7 @@ export function SovereignGeographyStage({ country }: SovereignGeographyStageProp
               key={`${country.iso2}-${safeIdx}-${seats}`}
               className="sgs-colossal-num tabular-nums"
               dir="ltr"
-              style={{ color: art.accentDark }}
+              style={{ color: 'var(--tex-accent)' }}
               initial={reduced ? undefined : { opacity: 0.3, y: 18 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: reduced ? 0 : 0.5, ease: [0.22, 1, 0.36, 1] }}
@@ -288,7 +287,7 @@ export function SovereignGeographyStage({ country }: SovereignGeographyStageProp
               <div className="sgs-optical-rule">
                 <div
                   className="sgs-optical-fill"
-                  style={{ width: `${Math.round((simpleMaj / seats) * 100)}%`, background: art.accentDark }}
+                  style={{ width: `${Math.round((simpleMaj / seats) * 100)}%`, background: 'var(--tex-accent)' }}
                 />
                 <span className="sgs-optical-tick is-maj" style={{ left: `${Math.round((simpleMaj / seats) * 100)}%` }} />
                 <span className="sgs-optical-tick is-super" style={{ left: `${Math.round((superMaj / seats) * 100)}%` }} />
@@ -369,7 +368,7 @@ export function SovereignGeographyStage({ country }: SovereignGeographyStageProp
                   animate={reduced ? undefined : { width: kzAfter ? '100%' : '66%' }}
                   transition={{ duration: reduced ? 0 : 0.65, ease: [0.22, 1, 0.36, 1] }}
                 >
-                  <div className="sgs-kz-line-bar" style={{ background: art.accentDark }} />
+                  <div className="sgs-kz-line-bar" style={{ background: 'var(--tex-accent)' }} />
                   <span className="tabular-nums">
                     {kzAfter ? '145 Kurultai (Unicameral)' : '98 Mäjilis (Lower)'}
                   </span>
@@ -379,7 +378,7 @@ export function SovereignGeographyStage({ country }: SovereignGeographyStageProp
                   animate={reduced ? undefined : { opacity: kzAfter ? 0 : 1, height: kzAfter ? 0 : 'auto' }}
                   transition={{ duration: reduced ? 0 : 0.45 }}
                 >
-                  <div className="sgs-kz-line-bar" style={{ width: '34%', background: art.secondaryHex }} />
+                  <div className="sgs-kz-line-bar" style={{ width: '34%', background: 'var(--tex-secondary)' }} />
                   <span className="tabular-nums">50 Senate (Upper)</span>
                 </motion.div>
               </div>

@@ -247,15 +247,22 @@ export function I18nProvider({ children }: { children: ReactNode }) {
         return typeof v === 'string' ? v : sr
       },
       tCountry: (country) => {
-        const loc = bundle.countries?.[country.iso2]
-        if (loc) return loc
+        const rawLoc = bundle.countries?.[country.iso2]
+        const fixCitation = (cit: string) =>
+          country.iso2 === 'KR' && /Constitution of the Republic\s*[—–-]\s*South Korea/i.test(cit)
+            ? 'Constitution of the Republic of Korea'
+            : cit
+        if (rawLoc) {
+          const normalized = fixCitation(rawLoc.legal_citation)
+          return normalized === rawLoc.legal_citation ? rawLoc : { ...rawLoc, legal_citation: normalized }
+        }
         return EN_BUNDLE.countries[country.iso2] ?? {
           name: country.name,
           capital: country.capital,
           emb_name: country.emb.name,
           emb_native: country.emb_dossier?.official_native_name ?? country.emb.name,
           chamber_name: country.legislature.chambers[0]?.name ?? country.name,
-          legal_citation: country.emb.constitutional_basis.split(';')[0].trim(),
+          legal_citation: fixCitation(country.emb.constitutional_basis.split(';')[0].trim()),
           legal_summary: country.emb_dossier?.legal_instrument.summary ?? '',
           elections_conducted: country.emb_dossier?.operational_mandate.elections_conducted ?? '',
           voter_registry_model: country.emb_dossier?.operational_mandate.voter_registry_model ?? '',

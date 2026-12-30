@@ -7,7 +7,7 @@ Audits & upgrades ALL 240 non-flag photographs across all 48 sovereign Asian nat
   - 144 media_vault (3 distinct extra plates per country — Act 02 backdrop & Act 04 archive)
 
 Strict gates:
-  - Raw metadata cache in F:\\ELECTIQ_DATA\\raw\\media_1080p_cache.json
+  - Raw metadata cache in data/raw/media_1080p_cache.json
   - mime in {image/jpeg, image/png} (no svg/gif/tif/webm)
   - Original clarity >= 1920x1080 (Full-HD 1080p+), resolved URL uses iiurlwidth=1920
     (or original URL when 1920 <= width <= 2880)
@@ -33,7 +33,7 @@ import httpx
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DATASET_PATH = REPO_ROOT / "frontend" / "src" / "data" / "asia_electoral_commissions.json"
 CREDITS_PATH = REPO_ROOT / "CREDITS.md"
-CACHE_PATH = Path(r"F:\ELECTIQ_DATA\raw\media_1080p_cache.json")
+CACHE_PATH = Path(__file__).resolve().parents[1] / "data" / "raw" / "media_1080p_cache.json"
 COMMONS_API = "https://commons.wikimedia.org/w/api.php"
 HEADERS = {
     "User-Agent": "ElectIQ-1080pMediaPipeline/1.0 (https://github.com/Bunny276-luffy/electiq; civic-education)"

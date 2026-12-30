@@ -2,7 +2,7 @@
 """
 ElectIQ Step 1: Authoritative Asian Electoral Dataset & Wikimedia Commons Pipeline.
 
-Fetches, caches (F:\\ELECTIQ_DATA\\raw\\), verifies, and exports structured data
+Fetches, caches (data/raw/), verifies, and exports structured data
 for all 48 sovereign Asian countries (47 UN Member States in Asia + UN non-member
 observer State of Palestine) across the 5 UN M49 sub-regions:
   - South Asia (9)
@@ -50,7 +50,7 @@ from data_reference_asia import (
 
 # --- Paths ---
 REPO_ROOT = Path(__file__).resolve().parent.parent
-DATA_CACHE_DIR = Path(r"F:\ELECTIQ_DATA")
+DATA_CACHE_DIR = Path(__file__).resolve().parents[1] / "data"
 RAW_CACHE_DIR = DATA_CACHE_DIR / "raw"
 OUTPUT_JSON = REPO_ROOT / "frontend" / "src" / "data" / "asia_electoral_commissions.json"
 CREDITS_MD = REPO_ROOT / "CREDITS.md"

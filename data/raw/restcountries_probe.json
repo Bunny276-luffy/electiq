@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-27T14:55:32.080371+00:00",
+  "url": "https://restcountries.com/v3.1/region/asia?fields=cca2,cca3,name,subregion,capital",
+  "final_url": "https://files-03.restcountries.com/countries.00/legacy.json?fields=cca2,cca3,name,subregion,capital",
+  "status_code": 200,
+  "usable": false,
+  "response_excerpt": {
+    "success": false,
+    "data": null,
+    "errors": [
+      {
+        "message": "This API version has been deprecated. Please visit https://restcountries.com/docs/countries/legacy-api-deprecation to migrate to our new version (v5).",
+        "code": "countries.version_deprecated"
+      }
+    ]
+  }
+}

@@ -8,7 +8,7 @@ Strategy (ultra-reliable & zero fake URLs):
 2. Fetch exact author, license, dimensions, and Commons description URL via
    Wikimedia Commons API (imageinfo + extmetadata).
 3. Fallback to Commons generator=search if a summary lacks a landscape bitmap.
-4. Save raw cache to F:/ELECTIQ_DATA/raw/fauna_cache.json.
+4. Save raw cache to data/raw/fauna_cache.json.
 5. Attach images.wildlife to all 48 countries in frontend/src/data/asia_electoral_commissions.json
    and update the Wildlife Attribution table in CREDITS.md.
 """
@@ -27,7 +27,7 @@ import httpx
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DATASET_PATH = REPO_ROOT / "frontend" / "src" / "data" / "asia_electoral_commissions.json"
 CREDITS_PATH = REPO_ROOT / "CREDITS.md"
-CACHE_PATH = Path(r"F:\ELECTIQ_DATA\raw\fauna_cache.json")
+CACHE_PATH = Path(__file__).resolve().parents[1] / "data" / "raw" / "fauna_cache.json"
 WIKI_SUMMARY = "https://en.wikipedia.org/api/rest_v1/page/summary/"
 COMMONS_API = "https://commons.wikimedia.org/w/api.php"
 

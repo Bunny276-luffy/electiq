@@ -18,7 +18,7 @@ import httpx
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DATASET_PATH = REPO_ROOT / "frontend" / "src" / "data" / "asia_electoral_commissions.json"
 CREDITS_PATH = REPO_ROOT / "CREDITS.md"
-CACHE_PATH = Path(r"F:\ELECTIQ_DATA\raw\architecture_specialties_cache.json")
+CACHE_PATH = Path(__file__).resolve().parents[1] / "data" / "raw" / "architecture_specialties_cache.json"
 WIKI_API = "https://en.wikipedia.org/w/api.php"
 COMMONS_API = "https://commons.wikimedia.org/w/api.php"
 HEADERS = {

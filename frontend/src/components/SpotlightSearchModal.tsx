@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
-import { ArrowRight, BookOpen, Search, X } from 'lucide-react'
+import { ArrowRight, Search, X } from 'lucide-react'
 import { ALL_COUNTRIES } from '../data/electoralData'
 import { useI18n } from '../i18n/I18nContext'
 
@@ -112,21 +112,6 @@ export function SpotlightSearchModal({ open, onClose }: SpotlightSearchModalProp
             aria-label={t('close_lightbox')}
           >
             <X size={14} aria-hidden="true" />
-          </button>
-        </div>
-
-        <div
-          style={{
-            display: 'flex',
-            gap: 8,
-            flexWrap: 'wrap',
-            padding: '10px 16px',
-            borderBottom: '1px solid var(--border)',
-          }}
-        >
-          <button type="button" className="tab-btn" onClick={() => go('/knowledge')}>
-            <BookOpen size={12} aria-hidden="true" style={{ marginInlineEnd: 5, verticalAlign: '-2px' }} />
-            {t('search_quiz_cta')}
           </button>
         </div>
 

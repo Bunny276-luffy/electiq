@@ -200,9 +200,10 @@ export function PryzmOpticalStage({
     const start = performance.now()
     const draw = (now: number) => {
       if (!gl) return
+      rafId = window.requestAnimationFrame(draw)
+      if (document.hidden) return
       gl.uniform1f(uTime, (now - start) / 1000)
       gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4)
-      rafId = window.requestAnimationFrame(draw)
     }
     rafId = window.requestAnimationFrame(draw)
 

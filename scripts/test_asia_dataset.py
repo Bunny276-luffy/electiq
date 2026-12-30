@@ -29,7 +29,7 @@ import pytest
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DATASET_PATH = REPO_ROOT / "frontend" / "src" / "data" / "asia_electoral_commissions.json"
 CREDITS_PATH = REPO_ROOT / "CREDITS.md"
-HTTP_CHECKS_PATH = Path(r"F:\ELECTIQ_DATA\raw\image_http_checks.json")
+HTTP_CHECKS_PATH = Path(__file__).resolve().parents[1] / "data" / "raw" / "image_http_checks.json"
 
 EXPECTED_SUBREGIONS = {
     "South Asia": 9,
@@ -578,4 +578,75 @@ def test_segment_2_70_locales_and_zero_english_leaks(countries: list[dict]) -> N
     assert "اساسي قانون" in ps_af["legal_citation"]
     assert by_iso["CN"]["legislature"]["active_current_seats"] == 2977
     assert by_iso["CN"]["legislature"]["elected_seats"] == 3000
+
+
+def test_authentic_native_names_and_zero_person_az(countries: list[dict]) -> None:
+    """Verify authentic native endonyms across all 48 nations and person-free AZ photo replacement."""
+    by_iso = {c["iso2"]: c for c in countries}
+    expected = {
+        "CN": "中华人民共和国",
+        "BN": "Negara Brunei Darussalam",
+        "GE": "საქართველო",
+        "BH": "مملكة البحرين",
+        "BT": "འབྲུག་ཡུལ",
+        "QA": "دولة قطر",
+        "JO": "المملكة الأردنية الهاشمية",
+        "KH": "កម្ពុជា",
+        "AF": "افغانستان",
+        "AZ": "Azərbaycan",
+    }
+    banned_substrings = ("snowflake", "black brunei", "contact")
+    for c in countries:
+        nn = (c.get("native_name") or "").strip()
+        assert nn, f"{c['iso2']}: empty native_name"
+        for bad in banned_substrings:
+            assert bad not in nn.lower(), f"{c['iso2']}: corrupted native_name {nn!r}"
+    for iso, want in expected.items():
+        assert by_iso[iso]["native_name"] == want, f"{iso}: expected {want!r}, got {by_iso[iso]['native_name']!r}"
+
+    # Verify AZ pedestrian plaza photo is completely replaced with CC0 zero-person Flame Towers night reflection
+    az_img = by_iso["AZ"]["images"]["landmark"]
+    assert "Baku_15_08_56_060000" not in az_img["url"], "AZ pedestrian plaza photo must be replaced"
+    assert az_img["http_status"] == 200
+    assert (az_img.get("width") or 0) >= 1920 and (az_img.get("height") or 0) >= 1080
+    assert "BAKU_AT_NIGHT_.RED_TOWERS" in az_img["url"]
+    assert az_img["license"] == "CC0"
+
+    # Verify CN Young Pioneers photo is replaced with CC BY 2.0 zero-person Great Hall of the People exterior
+    cn_img = by_iso["CN"]["images"]["landmark"]
+    assert "Young_Pioneers" not in cn_img["url"], "CN photo with uniformed people must be replaced"
+    assert "62880-Beijing" in cn_img["url"]
+    assert cn_img["http_status"] == 200
+    assert (cn_img.get("width") or 0) >= 1920 and (cn_img.get("height") or 0) >= 1080
+    assert cn_img["license"] == "CC BY 2.0"
+
+    # Verify AE airplane photo is replaced with zero-person Al Jahili Fort exterior
+    ae_img = by_iso["AE"]["images"]["landmark"]
+    for bad in ("airbus", "boeing", "etihad", "aircraft", "plane"):
+        assert bad not in ae_img["url"].lower(), f"AE landmark contains aircraft term {bad!r}: {ae_img['url']}"
+    assert "Al_Jahili_Fort" in ae_img["url"]
+    assert ae_img["http_status"] == 200
+    assert (ae_img.get("width") or 0) >= 1920 and (ae_img.get("height") or 0) >= 1080
+
+    # Verify AF Darul Aman Palace (people walking on driveway) is replaced with zero-person Herat Citadel
+    af_img = by_iso["AF"]["images"]["landmark"]
+    assert "Darulaman_palace" not in af_img["url"], "AF photo with pedestrians must be replaced"
+    assert "citadel_Herat" in af_img["url"]
+    assert af_img["http_status"] == 200
+    assert (af_img.get("width") or 0) >= 1920 and (af_img.get("height") or 0) >= 1080
+
+    # Verify ZERO external cache folder references exist anywhere in scripts/*.py
+    ext_token = "ELECTIQ_" + "DATA"
+    for py in sorted((REPO_ROOT / "scripts").glob("*.py")):
+        assert ext_token not in py.read_text(encoding="utf-8"), f"External data ref still in {py.name}"
+
+    # Verify JO & CN tourist specialty photos are replaced with zero-person Wadi Rum & Jinshanling Great Wall
+    jo_sp = by_iso["JO"]["specialty"]
+    assert "Al_khazneh" not in jo_sp["photo_url"], "JO Petra tourist photo must be replaced"
+    assert "Wadi_Rum" in jo_sp["photo_url"] and jo_sp["http_status"] == 200
+    cn_sp = by_iso["CN"]["specialty"]
+    assert "20090529_Great_Wall_8185" not in cn_sp["photo_url"], "CN tourist Great Wall photo must be replaced"
+    assert "Jinshanling-facing-east-2019" in cn_sp["photo_url"] and cn_sp["http_status"] == 200
+
+
 

@@ -1,0 +1,71 @@
+{
+  "generated_at": "2026-12-27T18:42:40.021233+00:00",
+  "total_countries": 48,
+  "subregions": {
+    "South Asia": 9,
+    "East Asia": 5,
+    "Southeast Asia": 11,
+    "Central Asia": 5,
+    "West Asia": 18
+  },
+  "completeness": {
+    "ipu_country_profile": 48,
+    "ipu_active_or_suspended_chambers": 47,
+    "official_parliament_url": 47,
+    "wikidata_emb_qid": 14,
+    "emb_official_website_from_wd": 9,
+    "emb_founded_year_documented": 44,
+    "emb_founded_year_na_or_undoc": 4,
+    "flag_http_200": 48,
+    "landmark_http_200": 48,
+    "wcag_light_and_dark_pass": 48,
+    "turnout_not_applicable": 11,
+    "turnout_not_available_from_api": 37,
+    "countries_with_zero_sources": 0
+  },
+  "warnings": [],
+  "missing_ipu_chambers": [
+    "PS"
+  ],
+  "missing_official_parliament_url": [
+    "PS"
+  ],
+  "missing_wikidata_emb_qid": [
+    "AF",
+    "BD",
+    "BT",
+    "MV",
+    "NP",
+    "PK",
+    "LK",
+    "CN",
+    "JP",
+    "KP",
+    "MN",
+    "BN",
+    "KH",
+    "ID",
+    "LA",
+    "MY",
+    "MM",
+    "SG",
+    "TH",
+    "VN",
+    "TJ",
+    "AM",
+    "BH",
+    "CY",
+    "JO",
+    "KW",
+    "LB",
+    "OM",
+    "PS",
+    "QA",
+    "SA",
+    "SY",
+    "AE",
+    "YE"
+  ],
+  "unique_ambient_flows": 48,
+  "unique_border_patterns": 48
+}

@@ -3,6 +3,8 @@ import { AnimatePresence, motion, useScroll, useTransform } from 'framer-motion'
 import { ExternalLink } from 'lucide-react'
 import { formatFoundedYear } from '../../data/electoralData'
 import { getCountryArt } from '../../data/countryArtManifest'
+import { getCountryTexture, type SurfaceMode } from '../../data/countryCulturalTextures'
+import { CulturalMaterialSwatch, CulturalTextureLayer } from '../CulturalTextureLayer'
 import { useMotion } from '../../context/MotionContext'
 import { useI18n } from '../../i18n/I18nContext'
 import { CountryLanguageBar } from '../CountryLanguageBar'
@@ -10,6 +12,7 @@ import type { CountryRecord } from '../../types/electiq'
 
 interface CulturalMandateBackdropProps {
   country: CountryRecord
+  surfaceMode?: SurfaceMode
 }
 
 type DossierTab = 'charter' | 'powers' | 'timeline'
@@ -21,10 +24,12 @@ type DossierTab = 'charter' | 'powers' | 'timeline'
  * and per-country Official Native Script <-> UI Locale toggle.
  * ZERO invented numeric scores, ZERO battery bars, ZERO animal photos.
  */
-export function CulturalMandateBackdrop({ country }: CulturalMandateBackdropProps) {
+export function CulturalMandateBackdrop({ country, surfaceMode }: CulturalMandateBackdropProps) {
   const { reduced } = useMotion()
   const { t, formatModel, tCountry, getEntityLabels } = useI18n()
   const art = getCountryArt(country)
+  const texture = getCountryTexture(country.iso2)
+  const effMode = surfaceMode ?? texture.surfaceMode
   const stageRef = useRef<HTMLElement>(null)
   const [tab, setTab] = useState<DossierTab>('charter')
 
@@ -70,13 +75,43 @@ export function CulturalMandateBackdrop({ country }: CulturalMandateBackdropProp
           decoding="async"
           style={reduced ? undefined : { y: imgY, scale: imgScale }}
         />
-        <div className="cmb-bg-flutes" />
+        <div
+          className="cmb-bg-tint"
+          style={{
+            background: `linear-gradient(135deg, ${texture.dark.surfaceBg}d9 0%, ${texture.dark.surfaceElevated}a8 52%, ${texture.dark.surfaceBg}f0 100%)`,
+          }}
+        />
+        <CulturalTextureLayer
+          texture={texture}
+          mode="dark"
+          instanceId="act02"
+          intensity={1.25}
+        />
         <div className="cmb-bg-vignette" />
       </div>
 
       <div className="cmb-content">
         <div className="cmb-top-row">
-          <div className="cmb-eyebrow">{t('act02_eyebrow')}</div>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 14, flexWrap: 'wrap' }}>
+            <div className="cmb-eyebrow">{t('act02_eyebrow')}</div>
+            <span
+              className="cmb-material-pill"
+              style={{
+                borderColor: `${texture.dark.accentPrimary}66`,
+                color: texture.dark.inkPrimary,
+                background: `${texture.dark.surfaceElevated}cc`,
+              }}
+              title={texture.originNote}
+            >
+              <CulturalMaterialSwatch
+                texture={texture}
+                mode={effMode}
+                size={18}
+                instanceId="act02-pill"
+              />
+              <span>{texture.craftName}</span>
+            </span>
+          </div>
 
           {/* Prominent Per-Country English <-> National & Regional Language Bar */}
           <CountryLanguageBar iso2={country.iso2} countryName={loc.name} variant="dossier" />

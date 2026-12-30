@@ -5,9 +5,7 @@ import {
   ChevronDown,
   Globe2,
   Menu,
-  Moon,
   Search,
-  Sun,
   Volume2,
   VolumeX,
   X,
@@ -15,7 +13,6 @@ import {
 import { AnimatePresence, motion } from 'framer-motion'
 import { ALL_COUNTRIES, getCountryByIso2 } from '../data/electoralData'
 import { getCountryArt } from '../data/countryArtManifest'
-import { useTheme } from '../context/ThemeContext'
 import { useMotion } from '../context/MotionContext'
 import { useAtlasStore } from '../store/useAtlasStore'
 import { useI18n } from '../i18n/I18nContext'
@@ -24,7 +21,6 @@ import { playCurtainWhoosh, playNavClick } from '../utils/webAudio'
 import { SpotlightSearchModal } from './SpotlightSearchModal'
 
 export function TopNav() {
-  const { mode, toggleMode } = useTheme()
   const { motion: motionPref, toggleMotion } = useMotion()
   const { t, tCountry } = useI18n()
   const soundEnabled = useAtlasStore((s) => s.soundEnabled)
@@ -130,15 +126,6 @@ export function TopNav() {
               <div className="brand-sub">SOVEREIGN 48</div>
             </div>
           </Link>
-
-          <nav className="nav-links editorial-nav-links" aria-label="Primary navigation">
-            <Link to="/" className={`editorial-nav-link ${location.pathname === '/' ? 'active' : ''}`}>
-              {t('nav_atlas')}
-            </Link>
-            <Link to="/knowledge" className={`editorial-nav-link ${location.pathname === '/knowledge' ? 'active' : ''}`}>
-              {t('nav_knowledge')}
-            </Link>
-          </nav>
 
           <div className="nav-actions">
             <button
@@ -251,16 +238,6 @@ export function TopNav() {
               >
                 <Activity size={14} style={{ opacity: motionPref === 'reduced' ? 0.45 : 1 }} aria-hidden="true" />
               </button>
-
-              <button
-                type="button"
-                className="nav-cluster-btn"
-                onClick={toggleMode}
-                title={mode === 'dark' ? 'Switch to Light Mode' : 'Switch to Dark Mode'}
-                aria-label={mode === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
-              >
-                {mode === 'dark' ? <Sun size={14} aria-hidden="true" /> : <Moon size={14} aria-hidden="true" />}
-              </button>
             </div>
 
             {/* Responsive Mobile / Tablet Hamburger Trigger (< 960px) */}
@@ -291,16 +268,6 @@ export function TopNav() {
             role="dialog"
             aria-label="Mobile navigation menu"
           >
-            <nav className="mobile-drawer-links" aria-label="Mobile primary navigation">
-              <Link to="/" className={`mobile-drawer-link ${location.pathname === '/' ? 'active' : ''}`} onClick={() => setDrawerOpen(false)}>
-                <span>01</span>
-                <strong>{t('nav_atlas')}</strong>
-              </Link>
-              <Link to="/knowledge" className={`mobile-drawer-link ${location.pathname === '/knowledge' ? 'active' : ''}`} onClick={() => setDrawerOpen(false)}>
-                <span>02</span>
-                <strong>{t('nav_knowledge')}</strong>
-              </Link>
-            </nav>
             <div className="mobile-drawer-meta">
               <button
                 type="button"

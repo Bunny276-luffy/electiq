@@ -1,0 +1,138 @@
+{
+  "AF": {
+    "orig": "http://www.parliament.af/",
+    "https_try": "https://www.parliament.af/",
+    "status": null,
+    "final_url": null,
+    "error": "ConnectError: [Errno 11001] getaddrinfo failed",
+    "upgrade_ok": false
+  },
+  "BD": {
+    "orig": "http://www.parliament.gov.bd/",
+    "https_try": "https://www.parliament.gov.bd/",
+    "status": null,
+    "final_url": null,
+    "error": "ConnectTimeout: _ssl.c:1064: The handshake operation timed out",
+    "upgrade_ok": false
+  },
+  "NP": {
+    "orig": "http://www.parliament.gov.np",
+    "https_try": "https://www.parliament.gov.np",
+    "status": null,
+    "final_url": null,
+    "error": "ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local ",
+    "upgrade_ok": false
+  },
+  "CN": {
+    "orig": "http://www.npc.gov.cn/",
+    "https_try": "https://www.npc.gov.cn/",
+    "status": null,
+    "final_url": null,
+    "error": "ConnectError: [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:108",
+    "upgrade_ok": false
+  },
+  "KP": {
+    "orig": "http://www.naenara.com.kp/main/index/en/politics?arg_val=leader3",
+    "https_try": "https://www.naenara.com.kp/main/index/en/politics?arg_val=leader3",
+    "status": null,
+    "final_url": null,
+    "error": "ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local ",
+    "upgrade_ok": false
+  },
+  "KR": {
+    "orig": "http://www.assembly.go.kr",
+    "https_try": "https://www.assembly.go.kr",
+    "status": 200,
+    "final_url": "https://www.assembly.go.kr",
+    "error": null,
+    "upgrade_ok": true
+  },
+  "MN": {
+    "orig": "http://www.parliament.mn/",
+    "https_try": "https://www.parliament.mn/",
+    "status": 200,
+    "final_url": "https://parliament.mn/",
+    "error": null,
+    "upgrade_ok": true
+  },
+  "BN": {
+    "orig": "http://www.majlis-mesyuarat.gov.bn",
+    "https_try": "https://www.majlis-mesyuarat.gov.bn",
+    "status": 200,
+    "final_url": "https://www.majlis-mesyuarat.gov.bn",
+    "error": null,
+    "upgrade_ok": true
+  },
+  "KH": {
+    "orig": "http://en.nac.org.kh/",
+    "https_try": "https://en.nac.org.kh/",
+    "status": 200,
+    "final_url": "https://en.nac.org.kh/",
+    "error": null,
+    "upgrade_ok": true
+  },
+  "MY": {
+    "orig": "http://www.parlimen.gov.my",
+    "https_try": "https://www.parlimen.gov.my",
+    "status": null,
+    "final_url": null,
+    "error": "ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local ",
+    "upgrade_ok": false
+  },
+  "KG": {
+    "orig": "http://www.kenesh.kg/",
+    "https_try": "https://www.kenesh.kg/",
+    "status": 200,
+    "final_url": "https://kenesh.kg/",
+    "error": null,
+    "upgrade_ok": true
+  },
+  "AM": {
+    "orig": "http://www.parliament.am",
+    "https_try": "https://www.parliament.am",
+    "status": 200,
+    "final_url": "https://www.parliament.am/hy/",
+    "error": null,
+    "upgrade_ok": true
+  },
+  "AZ": {
+    "orig": "http://www.msk.gov.az",
+    "https_try": "https://www.msk.gov.az",
+    "status": 200,
+    "final_url": "https://www.msk.gov.az",
+    "error": null,
+    "upgrade_ok": true
+  },
+  "KW": {
+    "orig": "http://www.kna.kw/",
+    "https_try": "https://www.kna.kw/",
+    "status": 200,
+    "final_url": "https://www.kna.kw/",
+    "error": null,
+    "upgrade_ok": true
+  },
+  "TR": {
+    "orig": "http://www.tbmm.gov.tr",
+    "https_try": "https://www.tbmm.gov.tr",
+    "status": 200,
+    "final_url": "https://www.tbmm.gov.tr",
+    "error": null,
+    "upgrade_ok": true
+  },
+  "AE": {
+    "orig": "http://www.almajles.gov.ae/",
+    "https_try": "https://www.almajles.gov.ae/",
+    "status": null,
+    "final_url": null,
+    "error": "ConnectTimeout: timed out",
+    "upgrade_ok": false
+  },
+  "YE": {
+    "orig": "http://parliament-ye.com/",
+    "https_try": "https://parliament-ye.com/",
+    "status": 200,
+    "final_url": "https://parliament-ye.com/",
+    "error": null,
+    "upgrade_ok": true
+  }
+}

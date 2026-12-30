@@ -1,8 +1,10 @@
 import { useEffect, useRef, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
-import { X } from 'lucide-react'
+import { ArrowDown } from 'lucide-react'
 import { getCountryIdentity } from '../data/countryIdentity'
+import { CountryAtmosphericCanvas } from './CountryAtmosphericCanvas'
 import { useMotion } from '../context/MotionContext'
+import { triggerOverlayExitScrollReset, useOverlayScrollLock } from '../utils/overlayScrollLock'
 import type { CountryRecord } from '../types/electiq'
 
 interface CountryTheaterCurtainProps {
@@ -13,9 +15,10 @@ interface CountryTheaterCurtainProps {
 }
 
 /**
- * Uncovered Full-Bleed Cultural Monument Cinema Portal.
- * ZERO animal/wildlife references — frames the nation's iconic architectural
- * heritage monument with a smooth radial iris depth transition.
+ * Scroll-Driven Full-Bleed Heritage Monument Opening Page.
+ * ZERO auto-dismiss timers! Stays visible indefinitely until the visitor
+ * intentionally scrolls down (wheel / touch swipe / ArrowDown / PageDown / Space / Enter)
+ * or clicks the "Scroll to Enter" cue.
  */
 export function CountryTheaterCurtain({
   country,
@@ -25,14 +28,10 @@ export function CountryTheaterCurtain({
 }: CountryTheaterCurtainProps) {
   const { reduced } = useMotion()
   const [phase, setPhase] = useState<'hold' | 'parting'>(forcedPhase ?? 'hold')
-  const completedRef = useRef(false)
+  const partingRef = useRef(false)
   const onCompleteRef = useRef(onComplete)
   onCompleteRef.current = onComplete
-  const fireComplete = () => {
-    if (completedRef.current) return
-    completedRef.current = true
-    onCompleteRef.current()
-  }
+
   const identity = getCountryIdentity(country)
   const spec = country.specialty
   const heroImg = spec?.photo_url ?? country.images.landmark.url
@@ -42,9 +41,22 @@ export function CountryTheaterCurtain({
   const creditAuthor = spec?.author ?? country.images.landmark.photographer_or_author
   const creditLicense = spec?.license ?? country.images.landmark.license
 
+  const triggerOpen = () => {
+    if (partingRef.current || forcedPhase) return
+    partingRef.current = true
+    setPhase('parting')
+    triggerOverlayExitScrollReset(650)
+    window.setTimeout(() => {
+      onCompleteRef.current()
+    }, 760)
+  }
+
+  useOverlayScrollLock(open && !reduced && !forcedPhase, 650, triggerOpen, 450)
+
   useEffect(() => {
     if (!open) {
-      completedRef.current = false
+      partingRef.current = false
+      setPhase('hold')
       return
     }
     if (reduced) {
@@ -55,14 +67,20 @@ export function CountryTheaterCurtain({
       setPhase(forcedPhase)
       return
     }
-    completedRef.current = false
+    partingRef.current = false
     setPhase('hold')
-    const tPortal = window.setTimeout(() => setPhase('parting'), 1250)
-    const tDone = window.setTimeout(() => fireComplete(), 2200)
-    return () => {
-      window.clearTimeout(tPortal)
-      window.clearTimeout(tDone)
+
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (['ArrowDown', 'PageDown', 'Space', ' ', 'Enter'].includes(e.key)) {
+        e.preventDefault()
+        triggerOpen()
+      }
     }
+    window.addEventListener('keydown', onKeyDown)
+    return () => {
+      window.removeEventListener('keydown', onKeyDown)
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [open, country.iso2, reduced, forcedPhase])
 
   const isParting = phase === 'parting'
@@ -74,19 +92,17 @@ export function CountryTheaterCurtain({
           className="cinema-portal-root"
           role="dialog"
           aria-modal="true"
-          aria-label={`${country.name} cultural monument cinema portal — ${titleLabel}`}
+          aria-label={`${country.name} cultural monument opening screen — ${titleLabel}`}
           data-curtain-phase={phase}
           data-country={country.iso2}
-          onClick={() => {
-            if (!forcedPhase) fireComplete()
-          }}
-          initial={{ opacity: 0.92 }}
+          initial={{ opacity: 1 }}
           animate={{
             opacity: isParting ? 0 : 1,
-            clipPath: isParting ? 'circle(0% at 50% 50%)' : 'circle(150% at 50% 50%)',
+            y: isParting ? '-6%' : '0%',
+            clipPath: isParting ? 'inset(0 0 100% 0)' : 'inset(0 0 0% 0)',
           }}
           exit={{ opacity: 0 }}
-          transition={{ duration: isParting ? 0.92 : 0.45, ease: [0.72, 0, 0.22, 1] }}
+          transition={{ duration: isParting ? 0.75 : 0.35, ease: [0.65, 0, 0.25, 1] }}
         >
           <motion.img
             src={heroImg}
@@ -96,33 +112,32 @@ export function CountryTheaterCurtain({
             decoding="async"
             {...({ fetchpriority: 'high' } as Record<string, string>)}
             initial={{ scale: 1.0 }}
-            animate={{ scale: isParting ? 1.28 : 1.07 }}
-            transition={{ duration: isParting ? 0.9 : 1.3, ease: [0.22, 1, 0.36, 1] }}
+            animate={{ scale: isParting ? 1.12 : 1.04 }}
+            transition={{ duration: isParting ? 0.75 : 14, ease: 'easeOut' }}
           />
 
           <div
             className="cinema-portal-scrim"
             aria-hidden="true"
             style={{
-              background: 'linear-gradient(12deg, rgba(6,10,20,0.82) 0%, rgba(6,10,20,0.22) 34%, transparent 62%)',
+              background: 'linear-gradient(18deg, rgba(6,10,20,0.86) 0%, rgba(6,10,20,0.28) 42%, rgba(6,10,20,0.18) 100%)',
             }}
           />
 
-          <motion.div
-            className="cinema-portal-ring"
-            aria-hidden="true"
-            style={{ borderColor: identity.glow }}
-            initial={{ scale: 0.88, opacity: 0 }}
-            animate={{ scale: isParting ? 1.35 : 1.02, opacity: isParting ? 0.9 : 0.28 }}
-            transition={{ duration: 0.85 }}
+          <CountryAtmosphericCanvas
+            iso2={country.iso2}
+            lightSurface={false}
+            opacity={0.78}
+            zIndex={3}
+            densityScale={0.85}
+            mode="page"
           />
 
           <motion.div
             className="cinema-letterbox-bar"
             initial={{ opacity: 0, y: 18 }}
-            animate={{ opacity: isParting ? 0 : 1, y: isParting ? 12 : 0 }}
-            transition={{ duration: 0.48, ease: [0.22, 1, 0.36, 1] }}
-            onClick={(e) => e.stopPropagation()}
+            animate={{ opacity: isParting ? 0 : 1, y: isParting ? -14 : 0 }}
+            transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
           >
             <img
               src={country.images.flag.url}
@@ -148,15 +163,16 @@ export function CountryTheaterCurtain({
 
           <button
             type="button"
-            className="theater-skip-btn"
+            className="curtain-scroll-cue-btn"
+            data-curtain-enter="true"
             onClick={(e) => {
               e.stopPropagation()
-              fireComplete()
+              triggerOpen()
             }}
-            aria-label={`Skip ${country.name} opening portal`}
+            aria-label={`Scroll or click to enter ${country.name}`}
           >
-            <X size={13} aria-hidden="true" />
-            <span>Skip Opening</span>
+            <span>Scroll to Enter {country.name}</span>
+            <ArrowDown size={15} aria-hidden="true" />
           </button>
         </motion.div>
       )}

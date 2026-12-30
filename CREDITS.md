@@ -12,8 +12,8 @@ All **240** non-flag architectural & heritage images (`48` civic landmarks + `48
 | AF | Afghanistan | Cultural Monument | Blue Mosque, Mazar-i-Sharif | 1920x1440 | Lukaszcom | CC BY-SA 3.0 | [Commons]() |
 | AM | Armenia | Civic Landmark | National Assembly of Armenia | 1920x1080 |  | CC BY-SA 4.0 | [Commons]() |
 | AM | Armenia | Cultural Monument | Khor Virap Monastery & Mount Ararat | 1920x1237 | Petar Milošević | CC BY-SA 4.0 | [Commons]() |
-| AZ | Azerbaijan | Civic Landmark | National Assembly (Milli Majlis) Building, Baku | 1920x1440 |  | CC BY-SA 4.0 | [Commons]() |
-| AZ | Azerbaijan | Cultural Monument | Flame Towers of Baku | 1920x1440 | Peter in s | CC BY-SA 3.0 | [Commons]() |
+| AZ | Azerbaijan | Civic Landmark | Flame Towers & Caspian Bay, Baku | 1920x1440 | Avisadehh | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:BAKU_AT_NIGHT_.RED_TOWERS.%D7%91%D7%90%D7%A7%D7%95_%D7%91%D7%9C%D7%99%D7%9C%D7%94_%D7%9E%D7%92%D7%93%D7%9C%D7%99%D7%9D_%D7%91%D7%90%D7%93%D7%95%D7%9D.jpg) |
+| AZ | Azerbaijan | Cultural Monument | Baku Architectural Skyline & Flame Towers | 1920x1440 | Peter in s | CC BY-SA 3.0 | [Commons]() |
 | BD | Bangladesh | Civic Landmark | Evening View of Dhaka City | 1920x1440 |  | CC BY-SA 4.0 | [Commons]() |
 | BD | Bangladesh | Cultural Monument | Lalbagh Fort, Dhaka | 1920x1280 | Pinu Rahman | CC BY-SA 4.0 | [Commons]() |
 | BH | Bahrain | Civic Landmark | Al-Qudaibiya Palace (Cabinet & National Assembly complex), Manama | 2048x1536 |  | CC0 | [Commons]() |
@@ -22,7 +22,7 @@ All **240** non-flag architectural & heritage images (`48` civic landmarks + `48
 | BN | Brunei | Cultural Monument | Omar Ali Saifuddien Mosque | 1920x1280 | sam garza from Los Angeles, USA | CC BY 2.0 | [Commons]() |
 | BT | Bhutan | Civic Landmark | Thimphu civic landmark | 1920x1280 |  | CC BY-SA 4.0 | [Commons]() |
 | BT | Bhutan | Cultural Monument | Tiger's Nest (Paro Taktsang) | 1920x1257 | Original: Nina R from Africa Derivative work: UnpetitproleX | CC BY 2.0 | [Commons]() |
-| CN | China | Civic Landmark | Great Hall of the People, Beijing | 1920x1280 |  | CC BY-SA 3.0 | [Commons]() |
+| CN | China | Civic Landmark | Great Hall of the People, Beijing | 1920x1128 | xiquinhosilva | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:62880-Beijing_(28682112036).jpg) |
 | CN | China | Cultural Monument | Great Wall of China | 3008x2000 | Jakub Hałun | CC BY-SA 3.0 | [Commons]() |
 | CY | Cyprus | Civic Landmark | Nicosia Historic Ramparts | 1920x1080 |  | FAL | [Commons]() |
 | CY | Cyprus | Cultural Monument | Hala Sultan Tekke | 1920x1440 | Dickelbers | CC BY-SA 3.0 | [Commons]() |
@@ -41,7 +41,7 @@ All **240** non-flag architectural & heritage images (`48` civic landmarks + `48
 | JO | Jordan | Civic Landmark | Parliament of Jordan Dome Building, Amman | 2341x1756 |  | CC0 | [Commons]() |
 | JO | Jordan | Cultural Monument | Petra Treasury (Al-Khazneh) | 1920x1281 | Susanahajer | CC BY-SA 3.0 | [Commons]() |
 | JP | Japan | Civic Landmark | National Diet | 2561x1726 |  | CC BY-SA 3.0 | [Commons]() |
-| JP | Japan | Cultural Monument | Mount Fuji & Chureito Pagoda | 1920x1080 | Basile Morin | CC BY-SA 4.0 | [Commons]() |
+| JP | Japan | Cultural Monument | Kinkaku-ji (Golden Pavilion), Kyoto | 1920x1080 | Basile Morin | CC BY-SA 4.0 | [Commons]() |
 | KG | Kyrgyzstan | Civic Landmark | Jogorku Kenesh (White House Parliament Building), Bishkek | 1920x1439 |  | CC BY-SA 4.0 | [Commons]() |
 | KG | Kyrgyzstan | Cultural Monument | Burana Tower | 1920x1189 | Bgag | CC0 | [Commons]() |
 | KH | Cambodia | Civic Landmark | National Assembly & Phnom Penh Precinct | 1920x1280 |  | CC BY-SA 4.0 | [Commons]() |
@@ -56,7 +56,7 @@ All **240** non-flag architectural & heritage images (`48` civic landmarks + `48
 | KZ | Kazakhstan | Cultural Monument | Mausoleum of Khoja Ahmed Yasawi | 1920x1227 | Petar Milošević | CC BY-SA 4.0 | [Commons]() |
 | LA | Laos | Civic Landmark | National Assembly | 1920x1440 |  | CC BY-SA 2.0 | [Commons]() |
 | LA | Laos | Cultural Monument | Pha That Luang, Vientiane | 2560x1244 | Coalfruit1012 | CC0 | [Commons]() |
-| LB | Lebanon | Civic Landmark | Parliament of Lebanon | 2048x1536 |  | CC BY-SA 2.5 | [Commons]() |
+| LB | Lebanon | Civic Landmark | Temple of Jupiter, Baalbek | 2048x1536 |  | CC BY-SA 2.5 | [Commons]() |
 | LB | Lebanon | Cultural Monument | Baalbek Roman Sanctuaries | 1920x1436 | Lodo from Moscow, Russia | CC BY-SA 2.0 | [Commons]() |
 | LK | Sri Lanka | Civic Landmark | Parliament of Sri Lanka, Sri Jayawardenepura Kotte | 1920x1081 |  | CC0 | [Commons]() |
 | LK | Sri Lanka | Cultural Monument | Sigiriya Rock Fortress | 2048x1365 | Wrobell | CC BY-SA 3.0 | [Commons]() |
@@ -82,7 +82,7 @@ All **240** non-flag architectural & heritage images (`48` civic landmarks + `48
 | QA | Qatar | Cultural Monument | Museum of Islamic Art, Doha | 2490x1787 | Michael Coghlan | CC BY-SA 2.0 | [Commons]() |
 | SA | Saudi Arabia | Civic Landmark | Riyadh Skyline | 1920x1080 |  | CC BY-SA 4.0 | [Commons]() |
 | SA | Saudi Arabia | Cultural Monument | Al-Ula Hegra Monoliths | 1920x1281 | Ahmad AlHasanat | CC BY-SA 4.0 | [Commons]() |
-| SG | Singapore | Civic Landmark | Parliament of Singapore | 1920x1280 |  | CC BY-SA 3.0 | [Commons]() |
+| SG | Singapore | Civic Landmark | National Gallery Singapore (Supreme Court Wing) | 1920x1280 |  | CC BY-SA 3.0 | [Commons]() |
 | SG | Singapore | Cultural Monument | Marina Bay Supertree Grove | 1920x1280 | Shiny Things. | CC BY 2.0 | [Commons]() |
 | SY | Syria | Civic Landmark | Umayyad Mosque, Damascus | 3056x2054 |  | CC BY-SA 3.0 | [Commons]() |
 | SY | Syria | Cultural Monument | Krak des Chevaliers | 1920x1286 | Gianfranco Gazzetti | CC BY-SA 4.0 | [Commons]() |

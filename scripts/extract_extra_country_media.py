@@ -11,7 +11,7 @@ Roles per country:
   - cultural_monument: iconic UNESCO monument, historic fortress, mosque/temple/palace, or archival civic site
 
 Strict gates:
-  - Raw API JSON cache in F:\\ELECTIQ_DATA\\raw\\media_vault_cache.json
+  - Raw API JSON cache in data/raw/media_vault_cache.json
   - mime in {image/jpeg, image/png} (ban .svg, .gif, .tif, .webm)
   - original width >= 1000 and height >= 600
   - Banned filename/title/category regex (flags, coats of arms, logos, stamps, maps, portraits, animals)
@@ -36,7 +36,7 @@ import httpx
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DATASET_PATH = REPO_ROOT / "frontend" / "src" / "data" / "asia_electoral_commissions.json"
 CREDITS_PATH = REPO_ROOT / "CREDITS.md"
-CACHE_PATH = Path(r"F:\ELECTIQ_DATA\raw\media_vault_cache.json")
+CACHE_PATH = Path(__file__).resolve().parents[1] / "data" / "raw" / "media_vault_cache.json"
 COMMONS_API = "https://commons.wikimedia.org/w/api.php"
 HEADERS = {
     "User-Agent": "ElectIQ-MediaVault/5.0 (https://github.com/Bunny276-luffy/electiq; civic-education)"

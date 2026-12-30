@@ -2,7 +2,7 @@
 Curate 48 iconic National Specialty photographs (power fauna + world-famous
 architectural wonders + natural marvels) from Wikipedia REST API v1 & Wikimedia Commons.
 
-Stores raw cache in F:/ELECTIQ_DATA/raw/specialties_cache.json, attaches
+Stores raw cache in data/raw/specialties_cache.json, attaches
 `specialty` to every country in frontend/src/data/asia_electoral_commissions.json,
 and updates CREDITS.md with full photographer & license attribution.
 """
@@ -21,7 +21,7 @@ import httpx
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DATASET_PATH = REPO_ROOT / "frontend" / "src" / "data" / "asia_electoral_commissions.json"
 CREDITS_PATH = REPO_ROOT / "CREDITS.md"
-CACHE_PATH = Path(r"F:\ELECTIQ_DATA\raw\specialties_cache.json")
+CACHE_PATH = Path(__file__).resolve().parents[1] / "data" / "raw" / "specialties_cache.json"
 WIKI_SUMMARY = "https://en.wikipedia.org/api/rest_v1/page/summary/"
 COMMONS_API = "https://commons.wikimedia.org/w/api.php"
 HEADERS = {

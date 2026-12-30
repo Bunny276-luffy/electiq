@@ -5,7 +5,7 @@ Task 3 — Deterministic Offline 32-Locale Full-Content Localization Pipeline.
 1. Queries Wikidata SPARQL for multilingual labels across ALL 32 official Asian &
    Global languages for all 48 sovereign Asian nations (Country Name, Capital City,
    Legislature, and EMB where QID is present), caching in:
-     F:\\ELECTIQ_DATA\\raw\\wikidata_32_locales.json
+     data/raw/wikidata_32_locales.json
 2. Compiles 32 complete UTF-8 JSON bundles under:
      frontend/src/i18n/locales/[code].json
    translating ALL static UI strings + ALL 48 countries' dynamic dossier prose,
@@ -32,7 +32,7 @@ ALL_32 = ALL_38
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DATASET_PATH = REPO_ROOT / "frontend" / "src" / "data" / "asia_electoral_commissions.json"
-CACHE_PATH = Path(r"F:\ELECTIQ_DATA\raw\wikidata_32_locales.json")
+CACHE_PATH = Path(__file__).resolve().parents[1] / "data" / "raw" / "wikidata_32_locales.json"
 OUT_DIR = REPO_ROOT / "frontend" / "src" / "i18n" / "locales"
 SPARQL_URL = "https://query.wikidata.org/sparql"
 HEADERS = {

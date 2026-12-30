@@ -18,6 +18,7 @@ import { getCountryArt } from '../data/countryArtManifest'
 import { useMotion } from '../context/MotionContext'
 import { useI18n } from '../i18n/I18nContext'
 import { useAtlasStore } from '../store/useAtlasStore'
+import { findAsiaCountryAtLatLon, localUnitVecToLatLon } from '../utils/asiaPointInPolygon'
 import { playNavClick } from '../utils/webAudio'
 import { Canvas2DGlobe3D } from './Canvas2DGlobe3D'
 import type { CountryRecord, EmbModel, Subregion } from '../types/electiq'
@@ -306,6 +307,9 @@ export function AsiaGlobe3D({
   const navTimerRef = useRef<number | null>(null)
 
   const spireMapRef = useRef<SpireEntry[]>([])
+  const countryBorderMapRef = useRef<
+    Map<string, { lines: THREE.LineSegments; mat: THREE.LineBasicMaterial; model: EmbModel }>
+  >(new Map())
   const cameraRef = useRef<THREE.PerspectiveCamera | null>(null)
   const rendererRef = useRef<THREE.WebGLRenderer | null>(null)
   const focusFnRef = useRef<(c: CountryRecord, navigateAfter?: boolean, viaTap?: boolean) => void>(() => {})
@@ -316,6 +320,12 @@ export function AsiaGlobe3D({
   compactRef.current = compact
 
   const selectedIso = selectedIso2 ?? internalIso
+  const selectedRef = useRef<string>(selectedIso)
+  const hoveredRef = useRef<string | null>(hoveredIso)
+  const activeModelRef = useRef<EmbModel | 'ALL'>(activeModel)
+  selectedRef.current = selectedIso
+  hoveredRef.current = hoveredIso
+  activeModelRef.current = activeModel
 
   const countriesWithCoords = useMemo(
     () => ALL_COUNTRIES.filter((c) => Boolean(c.capital_coords)),
@@ -437,13 +447,37 @@ export function AsiaGlobe3D({
     camera.position.set(0, 0.04, compactRef.current ? 4.45 : 4.25)
     cameraRef.current = camera
 
-    scene.add(new THREE.AmbientLight(0xd9e2f2, 0.9))
-    const key = new THREE.DirectionalLight(0xf6e6c2, 1.08)
-    key.position.set(4, 3, 5)
+    scene.add(new THREE.AmbientLight(0xd9e6ff, 0.78))
+    const key = new THREE.DirectionalLight(0xfff1d6, 1.48)
+    key.position.set(4.5, 2.8, 5.2)
     scene.add(key)
-    const rim = new THREE.DirectionalLight(0x6e9bd1, 0.45)
-    rim.position.set(-4, -1, -3)
+    const rim = new THREE.DirectionalLight(0x4b89dc, 0.68)
+    rim.position.set(-4.5, -1.2, -3.5)
     scene.add(rim)
+
+    // Subtle 3D Deep-Space Starfield surrounding the planet
+    const starPositions = new Float32Array(420 * 3)
+    for (let i = 0; i < 420; i++) {
+      const u = ((i * 73.13) % 1000) / 1000
+      const v = ((i * 191.71) % 1000) / 1000
+      const theta = u * Math.PI * 2
+      const phi = Math.acos(2 * v - 1)
+      const rad = 5.2 + ((i * 29) % 100) * 0.04
+      starPositions[i * 3] = rad * Math.sin(phi) * Math.cos(theta)
+      starPositions[i * 3 + 1] = rad * Math.cos(phi)
+      starPositions[i * 3 + 2] = rad * Math.sin(phi) * Math.sin(theta)
+    }
+    const starGeo = new THREE.BufferGeometry()
+    starGeo.setAttribute('position', new THREE.BufferAttribute(starPositions, 3))
+    const starMat = new THREE.PointsMaterial({
+      color: 0xe6eefc,
+      size: 0.032,
+      transparent: true,
+      opacity: 0.62,
+      depthWrite: false,
+    })
+    const starField = new THREE.Points(starGeo, starMat)
+    scene.add(starField)
 
     const globeGroup = new THREE.Group()
     const asiaCenter = latLonToVec3(27, 84, 1)
@@ -456,22 +490,61 @@ export function AsiaGlobe3D({
     const morphGroup = new THREE.Group()
     scene.add(morphGroup)
 
+    // Photorealistic NASA Planetary Earth (self-hosted in /textures/ — zero CORS latency!)
     const texture = buildGoldenEarthTexture()
     const maxAniso =
       typeof renderer.capabilities?.getMaxAnisotropy === 'function'
         ? renderer.capabilities.getMaxAnisotropy()
         : 1
     texture.anisotropy = Math.min(4, Math.max(1, maxAniso))
-    const sphereGeo = new THREE.SphereGeometry(R_GLOBE, 64, 48)
+    const sphereGeo = new THREE.SphereGeometry(R_GLOBE, 72, 54)
     const sphereMat = new THREE.MeshPhongMaterial({
       map: texture,
-      shininess: 22,
-      specular: new THREE.Color(0x283852),
+      shininess: 32,
+      specular: new THREE.Color(0x3a6494),
+      emissive: new THREE.Color(0xffc966),
+      emissiveIntensity: 0.0,
       transparent: true,
-      opacity: reducedRef.current ? 1 : 0.35,
+      opacity: reducedRef.current ? 1 : 0.45,
     })
     const sphereMesh = new THREE.Mesh(sphereGeo, sphereMat)
+    sphereMesh.rotation.set(0, 0, 0)
     globeGroup.add(sphereMesh)
+
+    const loader = new THREE.TextureLoader()
+    const extraTextures: THREE.Texture[] = []
+    loader.load('/textures/earth-blue-marble.jpg', (dayTex) => {
+      dayTex.colorSpace = THREE.SRGBColorSpace
+      dayTex.anisotropy = Math.min(4, Math.max(1, maxAniso))
+      extraTextures.push(dayTex)
+      sphereMat.map = dayTex
+      sphereMat.color.set(0x8cb0d9) // subtle deep-space dusk tint
+      sphereMat.needsUpdate = true
+      dirtyRenderRef.current = true
+    })
+    loader.load('/textures/earth-night.jpg', (nightTex) => {
+      nightTex.colorSpace = THREE.SRGBColorSpace
+      nightTex.anisotropy = Math.min(4, Math.max(1, maxAniso))
+      extraTextures.push(nightTex)
+      sphereMat.emissiveMap = nightTex
+      sphereMat.emissive.set(0xffd07a)
+      sphereMat.emissiveIntensity = 0.78
+      sphereMat.needsUpdate = true
+      dirtyRenderRef.current = true
+    })
+    loader.load('/textures/earth-topology.png', (bumpTex) => {
+      extraTextures.push(bumpTex)
+      sphereMat.bumpMap = bumpTex
+      sphereMat.bumpScale = 0.048
+      sphereMat.needsUpdate = true
+      dirtyRenderRef.current = true
+    })
+    loader.load('/textures/earth-water.png', (specTex) => {
+      extraTextures.push(specTex)
+      sphereMat.specularMap = specTex
+      sphereMat.needsUpdate = true
+      dirtyRenderRef.current = true
+    })
 
     const goldLines = buildGoldenAsiaBoundaryLines(R_GLOBE + 0.005)
     const goldMat = goldLines.material as THREE.LineBasicMaterial
@@ -480,6 +553,55 @@ export function AsiaGlobe3D({
       goldLines.geometry.setDrawRange(0, 0)
     }
     globeGroup.add(goldLines)
+
+    // Per-country sovereign border highlights (ZERO pointer dots/pins on the 3D Earth!)
+    const countryBorderMap = new Map<string, { lines: THREE.LineSegments; mat: THREE.LineBasicMaterial; model: EmbModel }>()
+    const countryBorderGeos: THREE.BufferGeometry[] = []
+    const countryBorderMats: THREE.Material[] = []
+    const countryModelByIso = new Map<string, EmbModel>(ALL_COUNTRIES.map((c) => [c.iso2, c.emb.emb_model]))
+
+    const pushBorderRing = (pts: number[], ring: Position[], radius: number) => {
+      for (let i = 0; i < ring.length - 1; i++) {
+        const [lon1, lat1] = ring[i]
+        const [lon2, lat2] = ring[i + 1]
+        if (Math.abs(lon2 - lon1) > 180) continue
+        const a = latLonToVec3(lat1, lon1, radius)
+        const b = latLonToVec3(lat2, lon2, radius)
+        pts.push(a.x, a.y, a.z, b.x, b.y, b.z)
+      }
+    }
+
+    for (const f of ASIA_GEO.features) {
+      const iso2 = (f.properties as { iso2?: string })?.iso2
+      const g = f.geometry
+      if (!iso2 || !g) continue
+      const model = countryModelByIso.get(iso2)
+      if (!model) continue
+      const pts: number[] = []
+      if (g.type === 'Polygon') {
+        for (const r of g.coordinates) pushBorderRing(pts, r, R_GLOBE + 0.009)
+      } else if (g.type === 'MultiPolygon') {
+        for (const poly of g.coordinates) {
+          for (const r of poly) pushBorderRing(pts, r, R_GLOBE + 0.009)
+        }
+      }
+      if (pts.length === 0) continue
+      const bGeo = new THREE.BufferGeometry()
+      bGeo.setAttribute('position', new THREE.Float32BufferAttribute(pts, 3))
+      const bMat = new THREE.LineBasicMaterial({
+        color: 0xfde68a,
+        transparent: true,
+        opacity: 0,
+        depthTest: true,
+      })
+      const bLines = new THREE.LineSegments(bGeo, bMat)
+      bLines.visible = false
+      globeGroup.add(bLines)
+      countryBorderMap.set(iso2, { lines: bLines, mat: bMat, model })
+      countryBorderGeos.push(bGeo)
+      countryBorderMats.push(bMat)
+    }
+    countryBorderMapRef.current = countryBorderMap
 
     const gratPts: number[] = []
     for (let lat = -60; lat <= 60; lat += 30) {
@@ -527,13 +649,13 @@ export function AsiaGlobe3D({
         gl_FragColor = vec4(glowColor, alpha);
       }
     `
-    const atmoGeo = new THREE.SphereGeometry(R_GLOBE * 1.12, 64, 48)
+    const atmoGeo = new THREE.SphereGeometry(R_GLOBE * 1.13, 64, 48)
     const atmoMat = new THREE.ShaderMaterial({
       vertexShader: fresnelVertex,
       fragmentShader: fresnelFragment,
       uniforms: {
-        glowColor: { value: new THREE.Color(0xc9a45c) },
-        intensity: { value: 0.92 },
+        glowColor: { value: new THREE.Color(0x3b82f6) },
+        intensity: { value: 0.95 },
       },
       blending: THREE.AdditiveBlending,
       side: THREE.BackSide,
@@ -543,12 +665,12 @@ export function AsiaGlobe3D({
     const atmoMesh = new THREE.Mesh(atmoGeo, atmoMat)
     scene.add(atmoMesh)
 
-    const hazeGeo = new THREE.SphereGeometry(R_GLOBE * 1.18, 48, 36)
+    const hazeGeo = new THREE.SphereGeometry(R_GLOBE * 1.19, 48, 36)
     const hazeMat = new THREE.ShaderMaterial({
       vertexShader: fresnelVertex,
       fragmentShader: fresnelFragment,
       uniforms: {
-        glowColor: { value: new THREE.Color(0x2d4b7c) },
+        glowColor: { value: new THREE.Color(0xe0bf78) },
         intensity: { value: 0.42 },
       },
       blending: THREE.AdditiveBlending,
@@ -619,26 +741,28 @@ export function AsiaGlobe3D({
     }
     morphGroup.add(clusterRingGroup)
 
-    // 48 Sovereign Nodes (reparented smoothly via world-space blend between Globe <-> Subregions <-> Clusters!)
+    // 48 Sovereign Jewel Pinpoints flushed directly onto the Earth surface (1.003 * R_GLOBE)
+    // — ZERO tall floating sticks projecting into space! Pulse ring visible ONLY on selected/hovered country.
     const hitTargets: THREE.Mesh[] = []
-    const hitGeo = new THREE.SphereGeometry(0.068, 8, 8)
+    const hitGeo = new THREE.SphereGeometry(0.044, 8, 8)
     const hitMat = new THREE.MeshBasicMaterial({ visible: false })
-    const tipGeo = new THREE.SphereGeometry(0.024, 12, 12)
-    const ringGeo = new THREE.RingGeometry(0.024, 0.04, 24)
+    const tipGeo = new THREE.SphereGeometry(R_GLOBE * 0.011, 14, 14)
+    const ringGeo = new THREE.RingGeometry(R_GLOBE * 0.016, R_GLOBE * 0.024, 24)
     const spireGeos: THREE.BufferGeometry[] = []
     const spireEntries: SpireEntry[] = []
     const pulseRings: Array<{ mesh: THREE.Mesh; phase: number }> = []
     const up = new THREE.Vector3(0, 0, 1)
 
-    // Dedicated nodeGroup inside scene (world space) so every node morphs freely across all 3 modes!
     const nodeGroup = new THREE.Group()
-    scene.add(nodeGroup)
+    nodeGroup.visible = false
+    globeGroup.add(nodeGroup)
 
     for (let idx = 0; idx < countriesWithCoords.length; idx++) {
       const c = countriesWithCoords[idx]
       const { lat, lon } = c.capital_coords!
-      const baseLocal = latLonToVec3(lat, lon, R_GLOBE + 0.006)
-      const tipLocal = latLonToVec3(lat, lon, R_GLOBE + 0.006 + 0.075)
+      const baseLocal = latLonToVec3(lat, lon, R_GLOBE * 1.003)
+      const tipLocal = latLonToVec3(lat, lon, R_GLOBE * 1.005)
+      const normalLocal = baseLocal.clone().normalize()
       const subTarget = morphTargets.subPosMap.get(c.iso2) ?? new THREE.Vector3()
       const clTarget = morphTargets.clusterPosMap.get(c.iso2) ?? new THREE.Vector3()
       const pinColor = MODEL_PALETTE[c.emb.emb_model].stroke
@@ -647,6 +771,7 @@ export function AsiaGlobe3D({
       const lMat = new THREE.LineBasicMaterial({ color: pinColor, transparent: true, opacity: 0.85 })
       spireGeos.push(lGeo)
       const lineObj = new THREE.Line(lGeo, lMat)
+      lineObj.visible = false
       nodeGroup.add(lineObj)
 
       const tMat = new THREE.MeshBasicMaterial({ color: pinColor, transparent: true, opacity: 1 })
@@ -658,10 +783,12 @@ export function AsiaGlobe3D({
         color: pinColor,
         side: THREE.DoubleSide,
         transparent: true,
-        opacity: 0.45,
+        opacity: 0.72,
       })
       const ring = new THREE.Mesh(ringGeo, rMat)
-      ring.position.copy(baseLocal)
+      ring.position.copy(latLonToVec3(lat, lon, R_GLOBE * 1.006))
+      ring.quaternion.setFromUnitVectors(up, normalLocal)
+      ring.visible = false
       nodeGroup.add(ring)
       pulseRings.push({ mesh: ring, phase: idx * 0.35 })
 
@@ -707,6 +834,20 @@ export function AsiaGlobe3D({
       pointer.y = -((ev.clientY - rect.top) / Math.max(1, rect.height)) * 2 + 1
     }
 
+    const hitTestSphereCountry = (ev: PointerEvent): string | null => {
+      updatePointer(ev)
+      if (!Number.isFinite(pointer.x) || !Number.isFinite(pointer.y)) return null
+      raycaster.setFromCamera(pointer, camera)
+      const hits = raycaster.intersectObject(sphereMesh, false)
+      if (hits.length === 0) return null
+      globeGroup.updateMatrixWorld()
+      const localPt = hits[0].point.clone()
+      sphereMesh.worldToLocal(localPt)
+      const ll = localUnitVecToLatLon(localPt.x, localPt.y, localPt.z)
+      if (!ll) return null
+      return findAsiaCountryAtLatLon(ll.lat, ll.lon)
+    }
+
     const onPointerDown = (ev: PointerEvent) => {
       dragging = true
       moved = false
@@ -732,24 +873,25 @@ export function AsiaGlobe3D({
         dirtyRenderRef.current = true
         return
       }
-      updatePointer(ev)
-      raycaster.setFromCamera(pointer, camera)
-      const hits = raycaster.intersectObjects(hitTargets)
-      if (hits.length > 0) {
-        setHoveredIso(hits[0].object.userData.iso2 as string)
-        renderer.domElement.style.cursor = 'pointer'
-      } else {
+      const hitIso = hitTestSphereCountry(ev)
+      if (hitIso !== hoveredRef.current) {
+        hoveredRef.current = hitIso
+        setHoveredIso(hitIso)
+        dirtyRenderRef.current = true
+      }
+      renderer.domElement.style.cursor = hitIso ? 'pointer' : 'grab'
+    }
+    const onPointerLeave = () => {
+      if (hoveredRef.current !== null) {
+        hoveredRef.current = null
         setHoveredIso(null)
-        renderer.domElement.style.cursor = 'grab'
+        dirtyRenderRef.current = true
       }
     }
     const onPointerUp = (ev: PointerEvent) => {
       if (dragging && !moved) {
-        updatePointer(ev)
-        raycaster.setFromCamera(pointer, camera)
-        const hits = raycaster.intersectObjects(hitTargets)
-        if (hits.length > 0) {
-          const hitIso = hits[0].object.userData.iso2 as string
+        const hitIso = hitTestSphereCountry(ev)
+        if (hitIso) {
           const found = ALL_COUNTRIES.find((x) => x.iso2 === hitIso)
           if (found) focusFnRef.current(found, false, true)
         }
@@ -761,6 +903,7 @@ export function AsiaGlobe3D({
     renderer.domElement.style.touchAction = 'none'
     renderer.domElement.addEventListener('pointerdown', onPointerDown)
     renderer.domElement.addEventListener('pointermove', onPointerMove)
+    renderer.domElement.addEventListener('pointerleave', onPointerLeave)
     window.addEventListener('pointerup', onPointerUp)
 
     const onContextLost = (ev: Event) => {
@@ -814,7 +957,7 @@ export function AsiaGlobe3D({
       const dt = lastFrame ? Math.min((now - lastFrame) / 1000, 0.05) : 1 / 60
       lastFrame = now
 
-      if (!inViewRef.current && !dragging && !targetRotRef.current && !dirtyRenderRef.current) return
+      if (document.hidden || (!inViewRef.current && !dragging && !targetRotRef.current && !dirtyRenderRef.current)) return
 
       if (!start) start = now
       const t = (now - start) / 1000
@@ -855,7 +998,11 @@ export function AsiaGlobe3D({
       }
 
       const scaleTarget = mode === 'globe' ? 1 : 0.28
-      sphereMesh.scale.setScalar(sphereMesh.scale.x + (scaleTarget - sphereMesh.scale.x) * lerpAlpha)
+      if (mode === 'globe') {
+        sphereMesh.scale.setScalar(1)
+      } else {
+        sphereMesh.scale.setScalar(sphereMesh.scale.x + (scaleTarget - sphereMesh.scale.x) * lerpAlpha)
+      }
       sphereMat.opacity = (settled ? 1 : 0.45 + Math.min(1, (t - 0.45) / 0.65) * 0.55) * globeOpacityBlend
       sphereMat.depthWrite = globeOpacityBlend > 0.35
       globeGroup.visible = globeOpacityBlend > 0.06
@@ -906,47 +1053,93 @@ export function AsiaGlobe3D({
         moving = true
       }
 
-      // Compute world matrix once and smoothly morph all 48 sovereign nodes
-      globeGroup.updateMatrixWorld(true)
-      morphGroup.updateMatrixWorld(true)
-      const qGlobe = globeGroup.quaternion
-      const qMorph = morphGroup.quaternion
-
-      for (let i = 0; i < spireEntries.length; i++) {
-        const s = spireEntries[i]
+      // Reparent nodeGroup cleanly: inside globeGroup for locked zero-lag rotation,
+      // or in world scene when morphing to Sub-Regions / Clusters.
+      const desiredParent = mode === 'globe' ? globeGroup : scene
+      if (nodeGroup.parent !== desiredParent) {
+        desiredParent.add(nodeGroup)
         if (mode === 'globe') {
-          tempBase.copy(s.globeBase).applyQuaternion(qGlobe)
-          tempTip.copy(s.globeTip).applyQuaternion(qGlobe)
-          tempNormal.copy(tempBase).normalize()
-        } else if (mode === 'subregions') {
-          tempTip.copy(s.subregionPos).applyMatrix4(morphGroup.matrixWorld)
-          tempBase.copy(tempTip).add(new THREE.Vector3(0, 0, -0.055))
-          tempNormal.set(0, 0, 1).applyQuaternion(qMorph)
-        } else {
-          tempTip.copy(s.clusterPos).applyMatrix4(morphGroup.matrixWorld)
-          tempBase.copy(tempTip).add(new THREE.Vector3(0, 0, -0.055))
-          tempNormal.set(0, 0, 1).applyQuaternion(qMorph)
+          for (let i = 0; i < spireEntries.length; i++) {
+            const s = spireEntries[i]
+            s.currBase.copy(s.globeBase)
+            s.currTip.copy(s.globeTip)
+            const posAttr = s.line.geometry.getAttribute('position') as THREE.BufferAttribute
+            posAttr.setXYZ(0, s.globeBase.x, s.globeBase.y, s.globeBase.z)
+            posAttr.setXYZ(1, s.globeTip.x, s.globeTip.y, s.globeTip.z)
+            posAttr.needsUpdate = true
+            s.tipMesh.position.copy(s.globeTip)
+            s.hitMesh.position.copy(s.globeTip)
+            s.ringMesh.position.copy(s.globeBase)
+            tempNormal.copy(s.globeBase).normalize()
+            quat.setFromUnitVectors(up, tempNormal)
+            s.ringMesh.quaternion.copy(quat)
+          }
         }
+        moving = true
+      }
 
-        s.currBase.lerp(tempBase, lerpAlpha)
-        s.currTip.lerp(tempTip, lerpAlpha)
-        if (s.currTip.distanceToSquared(tempTip) > 0.00001) moving = true
+      if (mode === 'globe') {
+        // Pure border-only globe: ZERO pointer dots, stems, or pulsing dot rings!
+        nodeGroup.visible = false
+        const selIso = selectedRef.current
+        const hovIso = hoveredRef.current
+        const filterModel = activeModelRef.current
+        const pulse = !isReduced && !isPaused ? 0.88 + Math.sin(t * 2.8) * 0.12 : 1
+        countryBorderMap.forEach((entry, iso2) => {
+          const isHov = iso2 === hovIso
+          const isSel = iso2 === selIso
+          const isModelMatch = filterModel !== 'ALL' && entry.model === filterModel
+          if (isHov) {
+            entry.lines.visible = true
+            entry.mat.color.set('#fde68a')
+            entry.mat.opacity = 1.0
+          } else if (isSel) {
+            entry.lines.visible = true
+            entry.mat.color.set(filterModel !== 'ALL' ? EMB_MODEL_COLORS[entry.model] : '#f6d893')
+            entry.mat.opacity = 0.85 * pulse
+          } else if (isModelMatch) {
+            entry.lines.visible = true
+            entry.mat.color.set(EMB_MODEL_COLORS[entry.model])
+            entry.mat.opacity = 0.72
+          } else {
+            entry.lines.visible = false
+            entry.mat.opacity = 0
+          }
+        })
+        if (!isReduced && !isPaused) moving = true
+      } else {
+        morphGroup.updateMatrixWorld(true)
+        const qMorph = morphGroup.quaternion
+        for (let i = 0; i < spireEntries.length; i++) {
+          const s = spireEntries[i]
+          if (mode === 'subregions') {
+            tempTip.copy(s.subregionPos).applyMatrix4(morphGroup.matrixWorld)
+          } else {
+            tempTip.copy(s.clusterPos).applyMatrix4(morphGroup.matrixWorld)
+          }
+          tempBase.copy(tempTip).add(new THREE.Vector3(0, 0, -0.055))
+          tempNormal.set(0, 0, 1).applyQuaternion(qMorph)
 
-        const posAttr = s.line.geometry.getAttribute('position') as THREE.BufferAttribute
-        posAttr.setXYZ(0, s.currBase.x, s.currBase.y, s.currBase.z)
-        posAttr.setXYZ(1, s.currTip.x, s.currTip.y, s.currTip.z)
-        posAttr.needsUpdate = true
+          s.currBase.lerp(tempBase, lerpAlpha)
+          s.currTip.lerp(tempTip, lerpAlpha)
+          if (s.currTip.distanceToSquared(tempTip) > 0.00001) moving = true
 
-        s.tipMesh.position.copy(s.currTip)
-        s.hitMesh.position.copy(s.currTip)
-        s.ringMesh.position.copy(mode === 'globe' ? s.currBase : s.currTip)
-        quat.setFromUnitVectors(up, tempNormal)
-        s.ringMesh.quaternion.copy(quat)
+          const posAttr = s.line.geometry.getAttribute('position') as THREE.BufferAttribute
+          posAttr.setXYZ(0, s.currBase.x, s.currBase.y, s.currBase.z)
+          posAttr.setXYZ(1, s.currTip.x, s.currTip.y, s.currTip.z)
+          posAttr.needsUpdate = true
 
-        if (!isReduced && !isPaused) {
-          const sc = 0.85 + Math.sin(t * 2.1 + pulseRings[i].phase) * 0.28
-          s.ringMesh.scale.set(sc, sc, 1)
-          moving = true
+          s.tipMesh.position.copy(s.currTip)
+          s.hitMesh.position.copy(s.currTip)
+          s.ringMesh.position.copy(s.currTip)
+          quat.setFromUnitVectors(up, tempNormal)
+          s.ringMesh.quaternion.copy(quat)
+
+          if (!isReduced && !isPaused) {
+            const sc = 0.85 + Math.sin(t * 2.1 + pulseRings[i].phase) * 0.28
+            s.ringMesh.scale.set(sc, sc, 1)
+            moving = true
+          }
         }
       }
 
@@ -962,14 +1155,21 @@ export function AsiaGlobe3D({
       window.cancelAnimationFrame(rafId)
       renderer.domElement.removeEventListener('pointerdown', onPointerDown)
       renderer.domElement.removeEventListener('pointermove', onPointerMove)
+      renderer.domElement.removeEventListener('pointerleave', onPointerLeave)
       renderer.domElement.removeEventListener('webglcontextlost', onContextLost)
       window.removeEventListener('pointerup', onPointerUp)
       window.removeEventListener('resize', syncSize)
       texture.dispose()
+      extraTextures.forEach((tx) => tx.dispose())
+      starGeo.dispose()
+      starMat.dispose()
       sphereGeo.dispose()
       sphereMat.dispose()
       goldLines.geometry.dispose()
       goldMat.dispose()
+      countryBorderGeos.forEach((g) => g.dispose())
+      countryBorderMats.forEach((m) => m.dispose())
+      countryBorderMapRef.current = new Map()
       gratGeo.dispose()
       gratMat.dispose()
       atmoGeo.dispose()
@@ -1030,25 +1230,16 @@ export function AsiaGlobe3D({
 
   const { t, tCountry } = useI18n()
   const activeCountryLoc = tCountry(activeCountry)
+  const activeModelColor = EMB_MODEL_COLORS[activeCountry.emb.emb_model]
   return (
     <div
       className={`globe-editorial-wrap ${compact ? 'compact' : ''} ${minimalChrome ? 'is-minimal' : ''}`}
+      data-pins-removed="true"
+      data-globe-renderer={webglOk ? 'webgl-nasa' : 'canvas2d-nasa'}
       aria-label="Interactive 3D Golden-Boundary Earth of Asia"
     >
-      {/* Simplified Controls: ONLY 3D Rotating Globe + Pause/Rotate + Jump to 2D Vector Atlas */}
-      <div className={minimalChrome ? 'll-ghost-mode-bar' : 'multiverse-mode-bar'} role="group" aria-label="Globe and map controls">
-        <a
-          href="#asia-map"
-          className={minimalChrome ? 'll-ghost-tab active' : 'multiverse-mode-btn active'}
-        >
-          <span>{t('globe_label')}</span>
-        </a>
-        <a
-          href="#asia-map"
-          className={minimalChrome ? 'll-ghost-tab' : 'multiverse-mode-btn'}
-        >
-          <span>{t('hero_vector')}</span>
-        </a>
+      {/* Sleek minimal Pause / Orbit control (redundant "3D ROTATING GLOBE" label removed) */}
+      <div className={minimalChrome ? 'll-ghost-mode-bar' : 'multiverse-mode-bar'} role="group" aria-label="Globe controls">
         <button
           type="button"
           className={minimalChrome ? 'll-ghost-tab ll-pause-tab' : 'multiverse-mode-btn'}
@@ -1105,27 +1296,35 @@ export function AsiaGlobe3D({
       </div>
 
       {!hideHud && (
-        <div className={minimalChrome ? 'll-active-nation-line' : 'globe-glass-hud'}>
+        <div
+          className={minimalChrome ? 'll-active-nation-line' : 'globe-glass-hud'}
+          style={{
+            borderColor: `${activeModelColor}66`,
+            boxShadow: `inset 2px 0 0 ${activeModelColor}`,
+          }}
+        >
           <img
             src={activeCountry?.images?.flag?.url}
             alt=""
             className="country-flag-img"
-            style={{ width: minimalChrome ? 30 : 42, height: minimalChrome ? 20 : 28 }}
+            style={{ width: minimalChrome ? 32 : 42, height: minimalChrome ? 21 : 28 }}
           />
           <div style={{ minWidth: 0, flex: 1 }}>
-            <div style={{ fontFamily: 'var(--font-serif)', fontWeight: 600, fontSize: minimalChrome ? '1.08rem' : '1.22rem', lineHeight: 1.1 }}>
-              {activeCountryLoc.name}{' '}
+            <div style={{ fontFamily: 'var(--font-serif)', fontWeight: 600, fontSize: minimalChrome ? '1.1rem' : '1.22rem', lineHeight: 1.12, display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
+              <span>{activeCountryLoc.name}</span>
               <span style={{ color: 'var(--atlas-gold)', fontWeight: 400, fontSize: '0.88rem', fontStyle: 'italic' }}>
                 {activeCountry.native_name}
               </span>
+              <span className="legend-dot" style={{ width: 7, height: 7, background: activeModelColor }} />
             </div>
-            <div style={{ fontSize: '0.72rem', color: 'rgba(246,243,235,0.68)', marginTop: 2 }}>
+            <div style={{ fontSize: '0.72rem', color: 'rgba(246,243,235,0.72)', marginTop: 2 }}>
               {activeCountryLoc.emb_name} · {formatPrimarySeats(activeCountry)} · {t('age_label')} {formatVotingAge(activeCountry)}
             </div>
           </div>
           <button
             type="button"
             className={minimalChrome ? 'll-enter-link' : 'btn btn-gold btn-sm'}
+            style={{ color: minimalChrome ? activeModelColor : '#070b14', borderColor: activeModelColor }}
             onClick={() => focusCountry(activeCountry, true)}
             disabled={flyingTo !== null}
           >

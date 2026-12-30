@@ -5,7 +5,7 @@ Build 48 Wikidata-verified multilingual entity label bundles (`en`, `hi`, `ar`,
 for Country Name, Capital City, Official EMB Title, and Legislative Chamber Names.
 
 Outputs:
-  - Raw cache: F:\\ELECTIQ_DATA\\raw\\multilingual_wd_cache.json
+  - Raw cache: data/raw/multilingual_wd_cache.json
   - App bundle: frontend/src/data/multilingual_labels.json
 """
 
@@ -20,7 +20,7 @@ import httpx
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DATASET_PATH = REPO_ROOT / "frontend" / "src" / "data" / "asia_electoral_commissions.json"
-CACHE_PATH = Path(r"F:\ELECTIQ_DATA\raw\multilingual_wd_cache.json")
+CACHE_PATH = Path(__file__).resolve().parents[1] / "data" / "raw" / "multilingual_wd_cache.json"
 OUT_PATH = REPO_ROOT / "frontend" / "src" / "data" / "multilingual_labels.json"
 SPARQL_URL = "https://query.wikidata.org/sparql"
 HEADERS = {

@@ -16,7 +16,6 @@ export function Footer() {
         </div>
         <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
           <Link to="/" style={{ color: 'var(--atlas-gold)' }}>{t('nav_atlas')} <span dir="ltr" style={{ unicodeBidi: 'isolate' }}>(48)</span></Link>
-          <Link to="/knowledge" style={{ color: 'var(--atlas-ivory)' }}>{t('nav_knowledge')} <span dir="ltr" style={{ unicodeBidi: 'isolate' }}>(48)</span></Link>
           <p style={{ fontSize: '0.75rem', opacity: 0.65, marginTop: 4 }}>
             {t('footer_verify')}
           </p>

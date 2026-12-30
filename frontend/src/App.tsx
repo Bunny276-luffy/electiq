@@ -9,9 +9,6 @@ import { AsiaHubPage } from './pages/AsiaHubPage'
 const CountryExhibitionPage = lazy(() =>
   import('./pages/CountryExhibitionPage').then((m) => ({ default: m.CountryExhibitionPage }))
 )
-const KnowledgeHubPage = lazy(() =>
-  import('./pages/KnowledgeHubPage').then((m) => ({ default: m.KnowledgeHubPage }))
-)
 
 function RouteFallback() {
   return (
@@ -76,20 +73,7 @@ export function App() {
             </>
           }
         />
-        <Route
-          path="/knowledge"
-          element={
-            <>
-              <TopNav />
-              <main className="main-content">
-                <Suspense fallback={<RouteFallback />}>
-                  <KnowledgeHubPage />
-                </Suspense>
-              </main>
-              <Footer />
-            </>
-          }
-        />
+        <Route path="/knowledge" element={<Navigate to="/" replace />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
       </ErrorBoundary>
