@@ -41,12 +41,9 @@ export function CountryTheaterCurtain({
 
   const identity = getCountryIdentity(country)
   const spec = country.specialty
-  const heroImg = spec?.photo_url ?? country.images.landmark.url
   const titleLabel = spec?.title ?? country.name
   const subLabel = spec?.subtitle ?? country.official_name
   const categoryLabel = spec?.category ?? 'Civic Heritage'
-  const creditAuthor = spec?.author ?? country.images.landmark.photographer_or_author
-  const creditLicense = spec?.license ?? country.images.landmark.license
 
   const triggerOpen = () => {
     if (partingRef.current || forcedPhase) return
@@ -69,10 +66,6 @@ export function CountryTheaterCurtain({
     }
     setProgress(0)
 
-    // Preload main hero landmark image while visitor views opening monument
-    const preloadImg = new Image()
-    preloadImg.src = country.images.landmark.url
-
     let cancelled = false
     const start = performance.now()
     let rafId = 0
@@ -94,7 +87,7 @@ export function CountryTheaterCurtain({
       cancelled = true
       window.cancelAnimationFrame(rafId)
     }
-  }, [open, country.iso2, country.images.landmark.url, reduced, forcedPhase])
+  }, [open, country.iso2, reduced, forcedPhase])
 
   useEffect(() => {
     if (!open) {
@@ -151,16 +144,13 @@ export function CountryTheaterCurtain({
           exit={{ opacity: 0 }}
           transition={{ duration: isParting ? 0.75 : 0.35, ease: [0.65, 0, 0.25, 1] }}
         >
-          <motion.img
-            src={heroImg}
-            alt={titleLabel}
+          <div
             className="cinema-portal-img"
-            loading="eager"
-            decoding="async"
-            {...({ fetchpriority: 'high' } as Record<string, string>)}
-            initial={{ scale: 1.0 }}
-            animate={{ scale: isParting ? 1.12 : 1.04 }}
-            transition={{ duration: isParting ? 0.75 : 14, ease: 'easeOut' }}
+            data-curtain-skeleton="true"
+            aria-hidden="true"
+            style={{
+              background: `radial-gradient(circle at 58% 42%, color-mix(in srgb, ${identity.glow} 24%, #0b1120) 0%, #070b14 68%)`,
+            }}
           />
 
           <div
@@ -202,7 +192,7 @@ export function CountryTheaterCurtain({
                 </span>
               </div>
               <div className="cinema-lb-sub">
-                {subLabel} · Photo: {creditAuthor} ({creditLicense})
+                {subLabel} · Architectural Skeleton · Stage 4C
               </div>
             </div>
 

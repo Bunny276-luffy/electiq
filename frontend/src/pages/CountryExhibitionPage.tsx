@@ -14,12 +14,12 @@ import { getCountrySpec } from '../components/countries/registry'
 import { SovereignCountryLayout } from '../components/countries/SovereignCountryLayout'
 import '../components/formations/formations.css'
 import '../components/countries/countries.css'
+import '../components/countries/stage4c.css'
 import { useTheme } from '../context/ThemeContext'
 import { useMotion } from '../context/MotionContext'
 import { CountryTheaterCurtain } from '../components/CountryTheaterCurtain'
 import { CountryAtmosphericCanvas } from '../components/CountryAtmosphericCanvas'
 import { CulturalMotionEngine } from '../components/CulturalMotionEngine'
-import { NationFilmstrip } from '../components/NationFilmstrip'
 
 export type ChapterId = 'overview' | 'formation' | 'divisions' | 'rules'
 
@@ -200,7 +200,7 @@ export function CountryExhibitionPage() {
 
         <CulturalMotionEngine iso2={country.iso2} />
 
-        {/* 48 Completely Unique Individual Country Architectures (AF -> YE, ZERO shared templates!) */}
+        {/* 48 Completely Unique Individual Country Architectures (AF -> YE, 5-Section Skeleton) */}
         <SovereignCountryLayout
           country={country}
           texture={texture}
@@ -213,11 +213,7 @@ export function CountryExhibitionPage() {
             setCurtainOpen(true)
           }}
         />
-
-        {/* Pre-Footer 5-Subregion Portrait Gallery */}
-        <div ref={filmstripWrapRef}>
-          <NationFilmstrip current={country} />
-        </div>
+        <div ref={filmstripWrapRef} aria-hidden="true" style={{ display: 'none' }} />
       </motion.div>
     </AnimatePresence>
   )

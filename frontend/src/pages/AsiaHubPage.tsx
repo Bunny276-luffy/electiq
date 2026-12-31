@@ -13,6 +13,9 @@ import { PryzmOpticalStage } from '../components/PryzmOpticalStage'
 import { ArchitecturalAtlasExplorer } from '../components/ArchitecturalAtlasExplorer'
 import { FlagMarqueeRibbon } from '../components/FlagMarqueeRibbon'
 import { GlobalAtlasPreloader } from '../components/GlobalAtlasPreloader'
+import { MediaSlotPlaceholder } from '../components/MediaSlotPlaceholder'
+import { GLOBAL_AUDIO_META, formatDurationLabel } from '../data/countryAudioMeta'
+import { GLOBAL_AUDIO_BADGE_LABEL, GLOBAL_AUDIO_SLOT_ID } from '../data/countrySkeletonSlots'
 import { useMotion } from '../context/MotionContext'
 import { useI18n } from '../i18n/I18nContext'
 
@@ -136,6 +139,18 @@ export function AsiaHubPage() {
               <a href="#asia-map" className="ll-secondary-link">
                 {t('hero_vector')}
               </a>
+            </div>
+            <div className="ll-global-audio-wrap">
+              <MediaSlotPlaceholder
+                slotId={GLOBAL_AUDIO_SLOT_ID}
+                kind="audio"
+                badgeLabel={GLOBAL_AUDIO_BADGE_LABEL}
+                label={GLOBAL_AUDIO_META.title}
+                meta={`${GLOBAL_AUDIO_META.instrument} · ${formatDurationLabel(GLOBAL_AUDIO_META.durationSec)}`}
+                aspect="global-audio"
+                compact
+                className="ll-global-audio-slot"
+              />
             </div>
           </motion.div>
 

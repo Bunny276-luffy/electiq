@@ -1,18 +1,26 @@
-import { ExternalLink } from 'lucide-react'
+import { Link } from 'react-router-dom'
+import { ArrowRight, ExternalLink, Compass, Calendar, Layers } from 'lucide-react'
 import { CountryLanguageBar } from '../CountryLanguageBar'
 import { CulturalTextureLayer } from '../CulturalTextureLayer'
 import { StyledTerritoryMap } from '../instruments/CartographyStyles'
 import { KineticText } from '../KineticText'
+import { MediaSlotPlaceholder } from '../MediaSlotPlaceholder'
 import { getCountryCulture } from '../../data/countryCulture48'
+import { formatDurationLabel, getCountryAudioMeta } from '../../data/countryAudioMeta'
 import { REALM_BY_SUBREGION } from '../../data/heritageRealms'
+import { getCountryArt } from '../../data/countryArtManifest'
+import { useAtlasStore } from '../../store/useAtlasStore'
+import { playCurtainWhoosh } from '../../utils/webAudio'
 import {
-  FormationLightboxModal,
   ReplayPortalButton,
   useFormationData,
   type FormationProps,
 } from '../formations/formationShared'
+import {
+  buildCountrySkeletonContent,
+  getCountrySkeletonFormation,
+} from './countrySkeletonProfile'
 import type { CountryLayoutSpec } from './countrySpecs48'
-import type { MediaVaultAsset } from '../../types/electiq'
 
 export interface SovereignCountryProps extends FormationProps {
   spec: CountryLayoutSpec
@@ -21,23 +29,71 @@ export interface SovereignCountryProps extends FormationProps {
 export type CountryViewData = ReturnType<typeof useFormationData>
 
 /**
- * Resolve bespoke heading text: use each country's unique authored cultural heading in English,
- * and clean localized section labels in the 69 non-English locales.
+ * Resolve bespoke heading text for the 5-stage cultural architecture.
  */
-export function resolveHeading(
+export function resolveSectionHeading(
   spec: CountryLayoutSpec,
-  key: 'charter' | 'territory' | 'franchise' | 'gallery',
+  section: 2 | 3 | 4 | 5,
   f: CountryViewData
 ): string {
-  if (f.locale === 'en') return spec.headings[key]
-  if (key === 'charter') return f.t('field_elections_conducted')
-  if (key === 'territory') return f.t('field_admin_territory')
-  if (key === 'franchise') return f.t('act04_title')
-  return f.t('archival_plates_title')
+  if (f.locale === 'en') {
+    if (section === 2) return spec.headings.charter
+    if (section === 3) return spec.headings.territory
+    if (section === 4) return spec.headings.gallery
+    return `${f.loc.name} — Enduring Cultural Spirit`
+  }
+  if (section === 2) return f.t('field_elections_conducted')
+  if (section === 3) return f.t('field_admin_territory')
+  if (section === 4) return f.t('archival_plates_title')
+  return f.t('continue_atlas')
 }
 
 export function getTrueChamberTitle(iso2: string): string {
   return getCountryCulture(iso2).wonderName
+}
+
+export function SubtleTexture({
+  texture,
+  surfaceMode,
+  id,
+  intensity = 0.42,
+}: {
+  texture: SovereignCountryProps['texture']
+  surfaceMode: SovereignCountryProps['surfaceMode']
+  id: string
+  intensity?: number
+}) {
+  return (
+    <CulturalTextureLayer
+      texture={texture}
+      mode={surfaceMode}
+      instanceId={id}
+      intensity={intensity}
+    />
+  )
+}
+
+/**
+ * Deterministic Section 1 Country Audio Slot (`${ISO2}-AUDIO-01`).
+ * Displays metadata label only — zero `<audio>` playback mounted in Stage 4C.
+ */
+export function CountryAudioSlot({
+  country,
+}: {
+  country: SovereignCountryProps['country']
+}) {
+  const audioMeta = getCountryAudioMeta(country.iso2)
+  const iso = country.iso2.toUpperCase()
+  return (
+    <MediaSlotPlaceholder
+      slotId={`${iso}-AUDIO-01`}
+      kind="audio"
+      label={audioMeta.title}
+      meta={`${audioMeta.instrument} · ${formatDurationLabel(audioMeta.durationSec)} ambient slot`}
+      aspect="audio-bar"
+      className="sc-audio-slot"
+    />
+  )
 }
 
 export function MetaHeaderRow({
@@ -58,8 +114,16 @@ export function MetaHeaderRow({
   return (
     <div className="sc-meta-stack">
       <div className="sc-eyebrow-row">
-        <img src={f.flagUrl} alt={`Flag of ${f.loc.name}`} className="sc-flag-img" />
-        <span className="legend-dot" style={{ width: 7, height: 7, background: realm.color, borderRadius: '50%', flexShrink: 0 }} />
+        <span className="sc-section-num tabular-nums">01</span>
+        <img
+          src={f.flagUrl}
+          alt={`Flag of ${f.loc.name}`}
+          className="sc-flag-img"
+        />
+        <span
+          className="legend-dot"
+          style={{ width: 7, height: 7, background: realm.color, borderRadius: '50%', flexShrink: 0 }}
+        />
         <span className="sc-kicker">
           {realm.short} · {f.loc.capital} · {cult.bestSeason}
         </span>
@@ -79,72 +143,15 @@ export function MetaHeaderRow({
         <CountryLanguageBar iso2={country.iso2} countryName={f.loc.name} variant={variant} />
         <ReplayPortalButton onClick={onReplayCurtain} />
       </div>
+      <CountryAudioSlot country={country} />
     </div>
   )
 }
 
 /**
- * Replaces legislative seat diagrams with concise, kinetic Cultural & Tourism Highlights!
- * Zero parliamentary seat counts, zero SVGs, lining tabular numerals enforced!
+ * STRICTLY SECTION 1 ONLY: Country Border Outline (`asia_geo.json`) + Capital Pinpoint.
+ * Never rendered inside Sections 2, 3, 4, or 5!
  */
-export function ChamberAndThresholds({
-  country,
-  spec,
-}: {
-  f: CountryViewData
-  country: SovereignCountryProps['country']
-  spec: CountryLayoutSpec
-  showTitle?: boolean
-}) {
-  const cult = getCountryCulture(country.iso2)
-  const realm = REALM_BY_SUBREGION[country.subregion]
-  return (
-    <div
-      className={`ci-root ci-ed-root is-${spec.chamberVariant}`}
-      data-heritage-highlights="true"
-      data-zero-svg-charts="true"
-      data-lining-nums="true"
-    >
-      <div className="ci-ed-headline">
-        <span
-          className="ci-ed-num ci-ed-hero-num is-accent tabular-nums"
-          aria-label={cult.unescoCount > 0 ? `${cult.unescoCount} UNESCO Sites` : `${cult.highlights.length} Signature Heritage Highlights`}
-        >
-          {cult.unescoCount > 0 ? cult.unescoCount : cult.highlights.length}
-        </span>
-        <div className="ci-ed-title-stack">
-          <h3 className="ci-ed-chamber-name">
-            {cult.unescoCount > 0 ? 'UNESCO World Heritage Sites' : 'Signature Heritage Highlights'}
-          </h3>
-          <span className="ci-ed-chamber-sub">{realm.title}</span>
-        </div>
-      </div>
-
-      <KineticText as="p" className="ci-ed-prose" splitLines delay={0.06}>
-        {cult.regionsSummary}
-      </KineticText>
-
-      <div className="ci-ed-ledger">
-        <div className="ci-ed-ledger-cell">
-          <span className="ci-ed-ledger-kicker">Best Season</span>
-          <strong className="ci-ed-ledger-val" style={{ fontSize: '1.15rem' }}>{cult.bestSeason}</strong>
-          <span className="ci-ed-ledger-note">Ideal travel window</span>
-        </div>
-        <div className="ci-ed-ledger-cell">
-          <span className="ci-ed-ledger-kicker">Signature Festival</span>
-          <strong className="ci-ed-ledger-val is-secondary" style={{ fontSize: '1.15rem' }}>{cult.festival}</strong>
-          <span className="ci-ed-ledger-note">Annual tradition</span>
-        </div>
-        <div className="ci-ed-ledger-cell">
-          <span className="ci-ed-ledger-kicker">Writing System</span>
-          <strong className="ci-ed-ledger-val" style={{ fontSize: '1.15rem' }}>{cult.scripts}</strong>
-          <span className="ci-ed-ledger-note">{cult.languagesLabel}</span>
-        </div>
-      </div>
-    </div>
-  )
-}
-
 export function MapBlock({
   f,
   country,
@@ -156,7 +163,11 @@ export function MapBlock({
 }) {
   const cult = getCountryCulture(country.iso2)
   return (
-    <div className="sc-map-frame">
+    <div className="sc-map-frame" data-country-outline-map="true" data-map-section="1">
+      <div className="sc-map-label-row">
+        <span className="sc-kicker">Sovereign Outline · Capital Pinpoint</span>
+        <span className="sc-map-iso tabular-nums">{country.iso2}</span>
+      </div>
       <StyledTerritoryMap
         styleVariant={spec.mapStyle}
         iso2={country.iso2}
@@ -172,7 +183,11 @@ export function MapBlock({
   )
 }
 
-export function CharterBlock({
+/**
+ * Compact Capital City Spotlight & Overview structural text slots inside Section 1.
+ * Zero `"0 UNESCO"` counters! Zero SVG charts!
+ */
+export function CapitalAndOverviewPanel({
   f,
   country,
   spec,
@@ -182,324 +197,506 @@ export function CharterBlock({
   spec: CountryLayoutSpec
 }) {
   const cult = getCountryCulture(country.iso2)
-  const heading = resolveHeading(spec, 'charter', f)
-  const v = spec.charterVariant
-
-  // Concise Swiss / numbered heritage table
-  if (v === 'swiss_table_01_04' || v === 'swiss_table_01_03' || v === 'numbered_statutory_idx') {
-    const rows = [
-      { num: '01', kicker: 'Iconic Wonder', title: cult.wonderName, body: cult.wonderSummary },
-      { num: '02', kicker: 'Traditional Craft', title: cult.craftName, body: cult.craftSummary },
-      { num: '03', kicker: 'Scripts & Languages', title: cult.scripts, body: `${cult.languagesLabel} — ${cult.culturalSpirit}` },
-      { num: '04', kicker: 'Festival & Season', title: cult.festival, body: `Recommended visiting season: ${cult.bestSeason}.` },
-    ]
-    const activeRows = v === 'swiss_table_01_03' ? rows.slice(0, 3) : rows
-    return (
-      <section id="formation" data-chapter="formation" className={`sc-section sc-charter is-${v}`}>
-        <KineticText as="h2" className="sc-section-title">{heading}</KineticText>
-        <div className="sc-table-rows">
-          {activeRows.map((r) => (
-            <div key={r.num} className="sc-table-row">
-              <span className="sc-row-num tabular-nums">{r.num}</span>
-              <span className="sc-row-kicker">{r.kicker}</span>
-              <div className="sc-row-content">
-                <strong className="sc-lead-line">{r.title}</strong>
-                <KineticText as="p" className="sc-body-copy">{r.body}</KineticText>
-              </div>
-            </div>
-          ))}
-        </div>
-      </section>
-    )
-  }
-
-  // Concise 3-column cultural strip / broadsheet
-  if (
-    v === 'gazette_vertical_rules' ||
-    v === 'iznik_3col_paper' ||
-    v === 'coastal_3col' ||
-    v === 'nomad_3col_strip' ||
-    v === 'tais_3col_strip' ||
-    v === 'frankincense_3card' ||
-    v === 'ribbon_3_tile' ||
-    v === 'xuan_tabular_ledger'
-  ) {
-    return (
-      <section id="formation" data-chapter="formation" className={`sc-section sc-charter is-${v}`}>
-        <KineticText as="h2" className="sc-section-title">{heading}</KineticText>
-        <div className="sc-charter-3col">
-          <article className="sc-charter-col">
-            <span className="sc-kicker">Iconic Wonder · {cult.wonderEra}</span>
-            <strong className="sc-lead-line">{cult.wonderName}</strong>
-            <KineticText as="p" className="sc-body-copy">{cult.wonderSummary}</KineticText>
-          </article>
-          <article className="sc-charter-col">
-            <span className="sc-kicker">Living Craft Tradition</span>
-            <strong className="sc-lead-line">{cult.craftName}</strong>
-            <KineticText as="p" className="sc-body-copy" delay={0.06}>{cult.craftSummary}</KineticText>
-          </article>
-          <article className="sc-charter-col">
-            <span className="sc-kicker">Script &amp; Cultural Spirit</span>
-            <strong className="sc-lead-line">{cult.scripts}</strong>
-            <KineticText as="p" className="sc-body-copy" delay={0.12}>{cult.culturalSpirit}</KineticText>
-          </article>
-        </div>
-      </section>
-    )
-  }
-
-  // Single-column essay / carved decree / centered monument
-  if (
-    v === 'essay_64ch' ||
-    v === 'carved_decree_single' ||
-    v === 'centered_essay' ||
-    v === 'monolith_single_col' ||
-    v === 'golden_rule_center' ||
-    v === 'marble_axial_center' ||
-    v === 'royal_decree_banner'
-  ) {
-    const centered = v !== 'essay_64ch' && v !== 'carved_decree_single'
-    return (
-      <section id="formation" data-chapter="formation" className={`sc-section sc-charter is-${v} ${centered ? 'is-centered' : ''}`}>
-        <div className="sc-essay-col">
-          <KineticText as="h2" className="sc-section-title">{heading}</KineticText>
-          <span className="sc-kicker">{cult.wonderEra} · {cult.wonderName}</span>
-          <KineticText as="p" className="sc-body-copy" splitLines>{cult.wonderSummary}</KineticText>
-          <span className="sc-kicker sc-mt">Signature Craft — {cult.craftName}</span>
-          <KineticText as="p" className="sc-body-copy" delay={0.08}>{cult.craftSummary}</KineticText>
-          <p className="sc-body-copy sc-muted">
-            <strong>{cult.scripts}</strong> ({cult.languagesLabel}) · {cult.culturalSpirit}
-          </p>
-        </div>
-      </section>
-    )
-  }
-
-  // Concise 2-column split (Wonder & Craft)
-  return (
-    <section id="formation" data-chapter="formation" className={`sc-section sc-charter is-${v}`}>
-      <KineticText as="h2" className="sc-section-title">{heading}</KineticText>
-      <div className="sc-charter-split">
-        <div className="sc-charter-primary">
-          <span className="sc-kicker">Chapter I · Iconic Wonder ({cult.wonderEra})</span>
-          <strong className="sc-lead-line">{cult.wonderName}</strong>
-          <KineticText as="p" className="sc-body-copy" splitLines>{cult.wonderSummary}</KineticText>
-        </div>
-        <div className="sc-charter-secondary">
-          <span className="sc-kicker">Chapter II · Living Craft &amp; Script</span>
-          <strong className="sc-lead-line">{cult.craftName}</strong>
-          <KineticText as="p" className="sc-body-copy" delay={0.06}>{cult.craftSummary}</KineticText>
-          <p className="sc-body-copy sc-muted">
-            <strong>{cult.scripts}</strong> · {cult.languagesLabel}
-          </p>
-        </div>
-      </div>
-    </section>
-  )
-}
-
-export function TerritoryBlock({
-  f,
-  country,
-  spec,
-}: {
-  f: CountryViewData
-  country: SovereignCountryProps['country']
-  spec: CountryLayoutSpec
-}) {
-  const heading = resolveHeading(spec, 'territory', f)
-  const v = spec.territoryVariant
-  const mapFirst =
-    v === 'sticky_left_map' ||
-    v === 'map_left_500_right' ||
-    v === 'left_fixed_plate_map' ||
-    v === 'glacier_sticky_left' ||
-    v === 'panorama_top_map' ||
-    v === 'top_wide_peninsula_map'
-  const stackedCenter =
-    v === 'centered_circular_atoll' ||
-    v === 'marble_axial_seats' ||
-    v === 'monolith_center_seats' ||
-    v === 'pagoda_fade_center' ||
-    v === 'panorama_top_map' ||
-    v === 'top_wide_peninsula_map' ||
-    v === 'coastal_concentric_map'
+  const realm = REALM_BY_SUBREGION[country.subregion]
+  const hasUnesco = cult.unescoCount > 0
 
   return (
-    <section id="divisions" data-chapter="divisions" className={`sc-section sc-territory is-${v} ${stackedCenter ? 'is-stacked-center' : ''}`}>
-      <KineticText as="h2" className="sc-section-title">{heading}</KineticText>
-      <div className={`sc-territory-grid ${stackedCenter ? 'is-stacked' : mapFirst ? 'is-map-first' : 'is-prose-first'}`}>
-        {mapFirst || stackedCenter ? (
-          <>
-            <MapBlock f={f} country={country} spec={spec} />
-            <div className="sc-territory-prose">
-              <ChamberAndThresholds f={f} country={country} spec={spec} />
-            </div>
-          </>
-        ) : (
-          <>
-            <div className="sc-territory-prose">
-              <ChamberAndThresholds f={f} country={country} spec={spec} />
-            </div>
-            <MapBlock f={f} country={country} spec={spec} />
-          </>
-        )}
-      </div>
-    </section>
-  )
-}
-
-export function FranchiseBlock({
-  f,
-  country,
-  spec,
-}: {
-  f: CountryViewData
-  country: SovereignCountryProps['country']
-  spec: CountryLayoutSpec
-}) {
-  const cult = getCountryCulture(country.iso2)
-  const heading = resolveHeading(spec, 'franchise', f)
-  const v = spec.franchiseVariant
-
-  return (
-    <section id="rules" data-chapter="rules" className={`sc-section sc-franchise is-${v}`}>
-      <KineticText as="h2" className="sc-section-title">{heading}</KineticText>
-      <div className={`sc-franchise-layout is-${v}`} role="list">
-        {cult.highlights.map((hl, idx) => (
-          <article key={hl.title} role="listitem" className={`sc-fr-item step-${idx + 1}`}>
-            <span className="sc-fr-index tabular-nums">{String(idx + 1).padStart(2, '0')}</span>
-            <div className="sc-fr-body">
-              <span className="sc-kicker">{hl.kicker}</span>
-              <h3 className="sc-fr-title">{hl.title}</h3>
-              <KineticText as="p" className="sc-body-copy sc-muted" delay={idx * 0.04}>
-                {hl.detail}
-              </KineticText>
-            </div>
-          </article>
-        ))}
-      </div>
-    </section>
-  )
-}
-
-export function GalleryBlock({
-  f,
-  country,
-  spec,
-}: {
-  f: CountryViewData
-  country: SovereignCountryProps['country']
-  spec: CountryLayoutSpec
-}) {
-  const heading = resolveHeading(spec, 'gallery', f)
-  const v = spec.galleryVariant
-
-  // Present ALL 5 verified 1080p cultural & tourism photographs cleanly with Lightbox!
-  const allPlates: MediaVaultAsset[] = [
-    ...(country.specialty?.photo_url
-      ? [{
-          id: `${country.iso2.toLowerCase()}-hero-wonder`,
-          role: 'cultural_monument' as const,
-          title: country.specialty.title,
-          url: country.specialty.photo_url,
-          width: country.specialty.width ?? 1920,
-          height: country.specialty.height ?? 1280,
-          author: country.specialty.author,
-          license: country.specialty.license,
-          commons_page: country.specialty.commons_page_url || '',
-        }]
-      : []),
-    {
-      id: `${country.iso2.toLowerCase()}-heritage-landmark`,
-      role: 'civic_seat' as const,
-      title: country.images.landmark.label ?? country.capital,
-      url: country.images.landmark.url,
-      width: country.images.landmark.width ?? 1920,
-      height: country.images.landmark.height ?? 1280,
-      author: country.images.landmark.photographer_or_author || 'Wikimedia Commons',
-      license: country.images.landmark.license,
-      commons_page: country.images.landmark.commons_page_url || '',
-    },
-    ...f.vault,
-  ]
-
-  const roleLabel = (idx: number) => {
-    if (idx === 0) return 'Iconic Wonder'
-    if (idx === 1) return 'Heritage Landmark'
-    return 'Cultural Plate'
-  }
-
-  return (
-    <section className={`sc-section sc-gallery is-${v}`} aria-label={heading}>
-      <KineticText as="h2" className="sc-section-title">{heading}</KineticText>
-      <div className={`sc-vault-grid is-${v}`} role="list">
-        {allPlates.map((item, idx) => (
-          <button
-            key={item.id}
-            type="button"
-            role="listitem"
-            className={`sc-vault-card mv-card plate-${idx + 1}`}
-            onClick={() => f.setLightboxIdx(idx)}
-            aria-label={`Inspect ${item.title} (${roleLabel(idx)})`}
-          >
-            <div className="sc-vault-media mv-thumb-wrap">
-              <img src={item.url} alt={item.title} className="sc-vault-img" loading="lazy" decoding="async" />
-              <span className="mv-role-tag">{roleLabel(idx)}</span>
-            </div>
-            <div className="sc-vault-meta">
-              <span className="sc-vault-num tabular-nums">{String(idx + 1).padStart(2, '0')}</span>
-              <div className="sc-vault-title">{item.title}</div>
-              <div className="sc-vault-credit">{item.author} · {item.license}</div>
-            </div>
-          </button>
-        ))}
-      </div>
-      <FormationLightboxModal vault={allPlates} activeIdx={f.lightboxIdx} setActiveIdx={f.setLightboxIdx} />
-    </section>
-  )
-}
-
-export function SourcesBlock({
-  f,
-  country,
-}: {
-  f: CountryViewData
-  country: SovereignCountryProps['country']
-  ipuSnapshotDate?: string | null
-}) {
-  const cult = getCountryCulture(country.iso2)
-  return (
-    <div className="sc-sources-wrap">
-      <div className="fm-portal-strip">
-        <div>
-          <div className="fm-kicker">{f.t('official_authority')}</div>
-          <div className="fm-portal-name">{f.loc.name} — {cult.wonderName}</div>
+    <div
+      className={`ci-root ci-ed-root sc-capital-panel is-${spec.chamberVariant}`}
+      data-heritage-highlights="true"
+      data-zero-svg-charts="true"
+      data-lining-nums="true"
+    >
+      <div className="sc-cap-head">
+        <span className="sc-kicker">Capital Spotlight &amp; Overview</span>
+        <div className="sc-cap-title-row">
+          <strong className="sc-cap-city">{f.loc.capital}</strong>
+          <span className="sc-cap-realm">{realm.title}</span>
         </div>
-        <a
-          href={`https://en.wikipedia.org/wiki/${encodeURIComponent(country.name.replace(/ /g, '_'))}`}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="fm-portal-btn"
-        >
-          {f.t('official_portal_btn')} <ExternalLink size={13} aria-hidden="true" />
-        </a>
       </div>
-      <p className="fm-verified-note">
-        All photography sourced fresh from Wikimedia Commons under open Creative Commons licenses (CREDITS.md).
-      </p>
+
+      <KineticText as="p" className="ci-ed-prose sc-overview-prose" splitLines delay={0.05}>
+        {cult.regionsSummary}
+      </KineticText>
+
+      <div className="ci-ed-ledger sc-cap-ledger">
+        <div className="ci-ed-ledger-cell">
+          <span className="ci-ed-ledger-kicker">Best Season</span>
+          <strong className="ci-ed-ledger-val sc-cap-val">{cult.bestSeason}</strong>
+          <span className="ci-ed-ledger-note">Ideal travel window</span>
+        </div>
+        <div className="ci-ed-ledger-cell">
+          <span className="ci-ed-ledger-kicker">Writing System</span>
+          <strong className="ci-ed-ledger-val sc-cap-val">{cult.scripts}</strong>
+          <span className="ci-ed-ledger-note">{cult.languagesLabel}</span>
+        </div>
+        <div className="ci-ed-ledger-cell">
+          <span className="ci-ed-ledger-kicker">
+            {hasUnesco ? 'UNESCO World Heritage' : 'Heritage Focus'}
+          </span>
+          <strong className="ci-ed-ledger-val is-secondary sc-cap-val tabular-nums">
+            {hasUnesco ? `${cult.unescoCount} Listed` : 'National Sites'}
+          </strong>
+          <span className="ci-ed-ledger-note">
+            {hasUnesco ? 'Cultural & natural sites' : 'Signature landmarks'}
+          </span>
+        </div>
+      </div>
     </div>
   )
 }
 
-export function SubtleTexture({
+/**
+ * Hero Stage Media Pair: `${ISO2}-HERO-IMAGE-01` + `${ISO2}-HERO-VIDEO-01`
+ * (Both locked at 16:10 or 3:2 aspect ratios inside Section 1!)
+ */
+export function HeroMediaSlots({
+  country,
+  f,
+  imageAspect = '16/10',
+  layout = 'pair',
+}: {
+  country: SovereignCountryProps['country']
+  f: CountryViewData
+  imageAspect?: '16/10' | '3/2'
+  layout?: 'pair' | 'stacked' | 'wide-lead'
+}) {
+  const cult = getCountryCulture(country.iso2)
+  const iso = country.iso2.toUpperCase()
+  return (
+    <div className={`sc-hero-slots is-${layout}`}>
+      <MediaSlotPlaceholder
+        slotId={`${iso}-HERO-IMAGE-01`}
+        kind="image"
+        label={cult.wonderName}
+        meta={`Primary landmark plate · ${f.loc.capital}, ${f.loc.name}`}
+        aspect={imageAspect}
+        stamp="MAIN"
+      />
+      <MediaSlotPlaceholder
+        slotId={`${iso}-HERO-VIDEO-01`}
+        kind="video"
+        label={`${f.loc.name} Ambient Horizon`}
+        meta={`Architectural motion plate · ${cult.bestSeason}`}
+        aspect="16/10"
+        stamp="LOOP"
+      />
+    </div>
+  )
+}
+
+/**
+ * ── SECTION 2: Foundational Root Cultures, Diversity & 3 Major Festivals ──
+ * Texture Shift: Subtle woven artisan textile / handmade paper / craft grain
+ */
+export function Section2RootCultures({
+  f,
+  country,
+  spec,
   texture,
   surfaceMode,
-  id,
 }: {
+  f: CountryViewData
+  country: SovereignCountryProps['country']
+  spec: CountryLayoutSpec
   texture: SovereignCountryProps['texture']
   surfaceMode: SovereignCountryProps['surfaceMode']
-  id: string
 }) {
-  return <CulturalTextureLayer texture={texture} mode={surfaceMode} instanceId={id} intensity={0.42} />
+  const cult = getCountryCulture(country.iso2)
+  const formation = getCountrySkeletonFormation(spec)
+  const content = buildCountrySkeletonContent(country, cult, f.loc.name, f.loc.capital)
+  const heading = resolveSectionHeading(spec, 2, f)
+
+  return (
+    <section
+      id="formation"
+      data-section="2"
+      data-chapter="formation"
+      data-section-texture="artisan_weave"
+      data-root-layout={formation.rootCultureLayout}
+      className={`sc-section sc-sec-2 sc-tex-artisan-weave is-${formation.rootCultureLayout}`}
+      aria-labelledby={`sec2-title-${country.iso2}`}
+    >
+      <SubtleTexture
+        texture={texture}
+        surfaceMode={surfaceMode}
+        id={`sec2-tex-${country.iso2}`}
+        intensity={0.55}
+      />
+      <div className="sc-inner sc-sec-inner">
+        <div className="sc-sec-head">
+          <div className="sc-sec-kicker-row">
+            <span className="sc-section-num tabular-nums">02</span>
+            <Layers size={13} className="sc-sec-icon" aria-hidden="true" />
+            <span className="sc-kicker">Foundational Root Cultures · Living Crafts · Festivals</span>
+          </div>
+          <KineticText as="h2" className="sc-section-title">
+            {heading}
+          </KineticText>
+        </div>
+
+        {/* Origin & Mother Cultural Lineages */}
+        <div className={`sc-lineages-wrap is-${formation.rootCultureLayout}`} data-origin-lineages="true">
+          <div className="sc-subhead-row">
+            <span className="sc-kicker">Origin &amp; Mother Cultural Lineages</span>
+            <span className="sc-stage-pill">STAGE 4D PROSE SLOT</span>
+          </div>
+
+          <div className={`sc-lineages-grid is-${formation.rootCultureLayout}`}>
+            {content.lineages.map((lin, idx) => (
+              <article key={lin.index} className={`sc-lineage-card step-${idx + 1}`} data-prose-slot={`lineage-${idx + 1}`}>
+                <span className="sc-lineage-idx tabular-nums">{lin.index}</span>
+                <div className="sc-lineage-body">
+                  <span className="sc-kicker">{lin.kicker}</span>
+                  <h3 className="sc-lineage-title">{lin.title}</h3>
+                  <KineticText as="p" className="sc-body-copy sc-muted" delay={idx * 0.05}>
+                    {lin.detail}
+                  </KineticText>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+
+        {/* Living Craft & Script Showcase Panel */}
+        <div className="sc-craft-panel" data-craft-panel="true">
+          <div className="sc-craft-col">
+            <span className="sc-kicker">Living Craft Tradition</span>
+            <strong className="sc-lead-line">{cult.craftName}</strong>
+            <KineticText as="p" className="sc-body-copy" splitLines>
+              {cult.craftSummary}
+            </KineticText>
+          </div>
+          <div className="sc-craft-col">
+            <span className="sc-kicker">Scripts &amp; Literary Voice</span>
+            <strong className="sc-lead-line">{cult.scripts}</strong>
+            <p className="sc-body-copy sc-muted">{cult.languagesLabel}</p>
+            <KineticText as="p" className="sc-body-copy" delay={0.08}>
+              {cult.culturalSpirit}
+            </KineticText>
+          </div>
+        </div>
+
+        {/* 3 Major National Festival Structural Cards */}
+        <div className="sc-festivals-wrap" data-festivals-grid="true">
+          <div className="sc-subhead-row">
+            <Calendar size={13} className="sc-sec-icon" aria-hidden="true" />
+            <span className="sc-kicker">3 Major National Festivals &amp; Seasonal Gatherings</span>
+          </div>
+          <div className="sc-festivals-grid">
+            {content.festivals.map((fest, idx) => (
+              <article key={fest.index} className="sc-festival-card" data-festival-index={idx + 1}>
+                <div className="sc-fest-top">
+                  <span className="sc-fest-num tabular-nums">{fest.index}</span>
+                  <span className="sc-fest-season">{fest.seasonTag}</span>
+                </div>
+                <h3 className="sc-fest-title">{fest.title}</h3>
+                <KineticText as="p" className="sc-body-copy sc-muted" delay={idx * 0.04}>
+                  {fest.detail}
+                </KineticText>
+              </article>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+  )
+}
+
+/**
+ * ── SECTION 3: Top 5 Most-Visited Places (2026 Ranked #01 to #05) ──────────
+ * Texture Shift: Airy scenic horizon gallery surface
+ * Mounts `${ISO2}-VISITED-01` .. `${ISO2}-VISITED-05`
+ */
+export function Section3MostVisited({
+  f,
+  country,
+  spec,
+}: {
+  f: CountryViewData
+  country: SovereignCountryProps['country']
+  spec: CountryLayoutSpec
+}) {
+  const cult = getCountryCulture(country.iso2)
+  const formation = getCountrySkeletonFormation(spec)
+  const content = buildCountrySkeletonContent(country, cult, f.loc.name, f.loc.capital)
+  const heading = resolveSectionHeading(spec, 3, f)
+
+  return (
+    <section
+      id="divisions"
+      data-section="3"
+      data-chapter="divisions"
+      data-section-texture="horizon_gallery"
+      data-visited-layout={formation.visitedLayout}
+      className={`sc-section sc-sec-3 sc-tex-horizon-gallery is-${formation.visitedLayout}`}
+      aria-labelledby={`sec3-title-${country.iso2}`}
+    >
+      <div className="sc-inner sc-sec-inner">
+        <div className="sc-sec-head">
+          <div className="sc-sec-kicker-row">
+            <span className="sc-section-num tabular-nums">03</span>
+            <Compass size={13} className="sc-sec-icon" aria-hidden="true" />
+            <span className="sc-kicker">Top 5 Most-Visited Places · 2026 Ranked #01–#05</span>
+          </div>
+          <KineticText as="h2" className="sc-section-title">
+            {heading}
+          </KineticText>
+          <p className="sc-sec-lead-note">
+            Composition: <strong className="sc-mono-inline">{formation.visitedLayout.replace(/_/g, ' ')}</strong> · Ranked architectural gallery awaiting Stage 4D prose &amp; Stage 4E photography.
+          </p>
+        </div>
+
+        <div className={`sc-visited-grid is-${formation.visitedLayout}`} role="list">
+          {content.visitedPlaces.map((place, idx) => (
+            <article
+              key={place.slotId}
+              role="listitem"
+              className={`sc-visited-card is-rank-${idx + 1}`}
+              data-visited-rank={idx + 1}
+            >
+              <div className="sc-visited-media">
+                <MediaSlotPlaceholder
+                  slotId={place.slotId}
+                  kind="image"
+                  label={place.placeTitle}
+                  meta={place.regionBadge}
+                  aspect={idx === 0 && formation.visitedLayout === 'hero_plus_2x2' ? '16/10' : '3/2'}
+                  stamp={place.rank}
+                />
+              </div>
+              <div className="sc-visited-meta">
+                <div className="sc-visited-badges">
+                  <span className="sc-rank-badge tabular-nums">{place.rank}</span>
+                  <span className="sc-region-badge">{place.regionBadge}</span>
+                  <span className="sc-season-badge">{place.bestSeason}</span>
+                </div>
+                <h3 className="sc-visited-title" data-prose-slot={`visited-title-${idx + 1}`}>
+                  {place.structuredLocation}
+                </h3>
+                <KineticText as="p" className="sc-body-copy sc-muted" delay={idx * 0.04}>
+                  {place.insight}
+                </KineticText>
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+  )
+}
+
+/**
+ * ── SECTION 4: 5 Main Heritage & Historical Sites ─────────────────────────
+ * Texture Shift: Carved stone / archival museum monograph surface
+ * Mounts `${ISO2}-HERITAGE-01` .. `${ISO2}-HERITAGE-05`
+ * Zero `"0 UNESCO"` counters!
+ */
+export function Section4HeritageSites({
+  f,
+  country,
+  spec,
+}: {
+  f: CountryViewData
+  country: SovereignCountryProps['country']
+  spec: CountryLayoutSpec
+}) {
+  const cult = getCountryCulture(country.iso2)
+  const formation = getCountrySkeletonFormation(spec)
+  const content = buildCountrySkeletonContent(country, cult, f.loc.name, f.loc.capital)
+  const heading = resolveSectionHeading(spec, 4, f)
+  const hasUnesco = cult.unescoCount > 0
+
+  return (
+    <section
+      id="rules"
+      data-section="4"
+      data-chapter="rules"
+      data-section-texture="carved_stone"
+      data-heritage-layout={formation.heritageLayout}
+      className={`sc-section sc-sec-4 sc-tex-carved-stone is-${formation.heritageLayout}`}
+      aria-labelledby={`sec4-title-${country.iso2}`}
+    >
+      <div className="sc-inner sc-sec-inner">
+        <div className="sc-sec-head sc-sec-head-split">
+          <div>
+            <div className="sc-sec-kicker-row">
+              <span className="sc-section-num tabular-nums">04</span>
+              <span className="sc-kicker">5 Main Heritage &amp; Historical Sites</span>
+            </div>
+            <KineticText as="h2" className="sc-section-title">
+              {heading}
+            </KineticText>
+          </div>
+          {hasUnesco ? (
+            <div className="sc-unesco-summary-pill tabular-nums" data-unesco-pill="true">
+              UNESCO Listed · {cult.unescoCount}
+            </div>
+          ) : (
+            <div className="sc-unesco-summary-pill is-national" data-national-heritage-pill="true">
+              National Heritage Monograph
+            </div>
+          )}
+        </div>
+
+        <div className={`sc-heritage-grid is-${formation.heritageLayout}`} role="list">
+          {content.heritageSites.map((site, idx) => (
+            <article
+              key={site.slotId}
+              role="listitem"
+              className={`sc-heritage-card is-plate-${idx + 1}`}
+              data-heritage-index={idx + 1}
+            >
+              <div className="sc-heritage-media">
+                <MediaSlotPlaceholder
+                  slotId={site.slotId}
+                  kind="image"
+                  label={site.siteTitle}
+                  meta={site.eraLabel}
+                  aspect="16/10"
+                  stamp={site.roman}
+                />
+              </div>
+              <div className="sc-heritage-meta">
+                <div className="sc-heritage-top">
+                  <span className="sc-roman-num tabular-nums">{site.roman}</span>
+                  <span className="sc-era-tag" data-prose-slot={`heritage-era-${idx + 1}`}>
+                    {site.eraLabel}
+                  </span>
+                  {site.showUnescoPill && (
+                    <span className="sc-unesco-inline-pill">UNESCO</span>
+                  )}
+                </div>
+                <h3 className="sc-heritage-title" data-prose-slot={`heritage-title-${idx + 1}`}>
+                  {site.siteTitle}
+                </h3>
+                <KineticText as="p" className="sc-body-copy sc-muted" delay={idx * 0.04}>
+                  {site.significance}
+                </KineticText>
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+  )
+}
+
+/**
+ * ── SECTION 5: Conclusion & Enduring Cultural Spirit ──────────────────────
+ * Texture Shift: Serene twilight horizon colophon
+ * Includes smooth "Explore Neighboring Asian Portals" strip (zero monument photos, zero SVG maps!)
+ */
+export function Section5Conclusion({
+  f,
+  country,
+  spec,
+}: {
+  f: CountryViewData
+  country: SovereignCountryProps['country']
+  spec: CountryLayoutSpec
+}) {
+  const cult = getCountryCulture(country.iso2)
+  const formation = getCountrySkeletonFormation(spec)
+  const content = buildCountrySkeletonContent(country, cult, f.loc.name, f.loc.capital)
+  const triggerWipe = useAtlasStore((s) => s.triggerWipe)
+
+  return (
+    <section
+      id="conclusion"
+      data-section="5"
+      data-chapter="conclusion"
+      data-section-texture="twilight_colophon"
+      data-conclusion-layout={formation.conclusionLayout}
+      className={`sc-section sc-sec-5 sc-tex-twilight-colophon is-${formation.conclusionLayout}`}
+      aria-label={`${f.loc.name} conclusion and neighboring Asian portals`}
+    >
+      <div className="sc-inner sc-sec-inner">
+        <div className={`sc-conclusion-band is-${formation.conclusionLayout}`}>
+          <div className="sc-conclusion-copy">
+            <div className="sc-sec-kicker-row">
+              <span className="sc-section-num tabular-nums">05</span>
+              <span className="sc-kicker">Conclusion &amp; Enduring Cultural Spirit</span>
+            </div>
+            <KineticText as="h2" className="sc-conclusion-quote" splitLines>
+              {cult.culturalSpirit}
+            </KineticText>
+            <KineticText as="p" className="sc-body-copy sc-muted" delay={0.1}>
+              {`${f.loc.name} (${country.native_name}) — ${cult.tagline}. Structural skeleton verified for Stage 4D official prose and Stage 4E media mounting.`}
+            </KineticText>
+          </div>
+
+          <div className="sc-colophon-card">
+            <div className="sc-colophon-row">
+              <span className="sc-kicker">Capital</span>
+              <strong>{f.loc.capital}</strong>
+            </div>
+            <div className="sc-colophon-row">
+              <span className="sc-kicker">Living Craft</span>
+              <strong>{cult.craftName}</strong>
+            </div>
+            <div className="sc-colophon-row">
+              <span className="sc-kicker">Skeleton Slots</span>
+              <strong className="tabular-nums">13 Verified</strong>
+            </div>
+            <a
+              href={`https://en.wikipedia.org/wiki/${encodeURIComponent(country.name.replace(/ /g, '_'))}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="fm-portal-btn sc-colophon-link"
+            >
+              {f.t('official_portal_btn')} <ExternalLink size={13} aria-hidden="true" />
+            </a>
+          </div>
+        </div>
+
+        {/* Neighboring Asian Portals Strip (pure typographic architectural cards — ZERO monument photos or SVG maps!) */}
+        <div className="sc-neighbors-wrap" aria-label="Explore Neighboring Asian Portals">
+          <div className="sc-neighbors-head">
+            <div>
+              <span className="sc-kicker">{f.t('across_5_subregions')}</span>
+              <h3 className="sc-neighbors-title">Explore Neighboring Asian Portals</h3>
+            </div>
+            <Link to="/#directory" className="sc-inline-link">
+              {f.t('all_48_states')} <ArrowRight size={13} aria-hidden="true" />
+            </Link>
+          </div>
+
+          <div className="sc-neighbors-grid">
+            {content.neighborPortals.map((nc, idx) => {
+              const nArt = getCountryArt(nc)
+              const nRealm = REALM_BY_SUBREGION[nc.subregion]
+              const nLoc = f.tCountry ? f.tCountry(nc) : { name: nc.name, capital: nc.capital }
+              return (
+                <Link
+                  key={nc.iso2}
+                  to={`/country/${nc.iso2}`}
+                  className="sc-neighbor-card"
+                  style={{ '--nb-accent': nRealm.color } as React.CSSProperties}
+                  onClick={() => {
+                    triggerWipe(nArt.wipeStyle, nArt.accentLight, nArt.secondaryHex, nLoc.name)
+                    playCurtainWhoosh()
+                  }}
+                >
+                  <div className="sc-nb-accent-bar" aria-hidden="true" />
+                  <div className="sc-nb-top">
+                    <span className="sc-nb-idx tabular-nums">0{idx + 1}</span>
+                    <span className="sc-nb-iso tabular-nums">{nc.iso2}</span>
+                  </div>
+                  <div className="sc-nb-name">{nLoc.name}</div>
+                  <div className="sc-nb-native notranslate" translate="no">
+                    {nc.native_name}
+                  </div>
+                  <div className="sc-nb-foot">
+                    <span>{nRealm.short}</span>
+                    <ArrowRight size={12} aria-hidden="true" />
+                  </div>
+                </Link>
+              )
+            })}
+          </div>
+        </div>
+      </div>
+    </section>
+  )
 }
