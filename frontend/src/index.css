@@ -130,6 +130,16 @@ img {
 .fm-roman,
 .ci-ed-num,
 .ci-ed-ledger-val,
+.sc-margin-big-num,
+.sc-pull-num,
+.sc-fr-index,
+.sc-vault-num,
+.sc-tl-year,
+.sc-row-num,
+.font-serif,
+h1,
+h2,
+h3,
 [data-chamber-instrument] strong {
   font-variant-numeric: lining-nums tabular-nums !important;
   font-feature-settings: "lnum" 1, "tnum" 1 !important;

@@ -143,8 +143,12 @@ export function SovereignCountryLayout(props: SovereignCountryProps) {
         </section>
         <div className="sc-inner sc-essay-outer">
           <aside className="sc-margin-float-rail" aria-hidden="false">
-            <span className="sc-margin-big-num tabular-nums">{cult.unescoCount}</span>
-            <span className="sc-kicker">UNESCO Sites</span>
+            <span className="sc-margin-big-num tabular-nums">
+              {cult.unescoCount > 0 ? cult.unescoCount : cult.highlights.length}
+            </span>
+            <span className="sc-kicker">
+              {cult.unescoCount > 0 ? 'UNESCO Sites' : 'Heritage Highlights'}
+            </span>
             <span className="sc-margin-sub">{cult.bestSeason}</span>
           </aside>
           <div className="sc-essay-body-stream">
@@ -478,8 +482,12 @@ export function SovereignCountryLayout(props: SovereignCountryProps) {
               <div className="sc-gazette-head">
                 <MetaHeaderRow f={f} country={country} spec={spec} onReplayCurtain={onReplayCurtain} variant="dossier" />
                 <div className="sc-gazette-pull">
-                  <span className="sc-pull-num tabular-nums">{cult.unescoCount}</span>
-                  <span className="sc-kicker">UNESCO World Heritage</span>
+                  <span className="sc-pull-num tabular-nums">
+                    {cult.unescoCount > 0 ? cult.unescoCount : cult.highlights.length}
+                  </span>
+                  <span className="sc-kicker">
+                    {cult.unescoCount > 0 ? 'UNESCO World Heritage' : 'Heritage Highlights'}
+                  </span>
                 </div>
               </div>
               <div className="sc-lead-photo-wrap is-16-10">
@@ -517,7 +525,11 @@ export function SovereignCountryLayout(props: SovereignCountryProps) {
             <span className="sc-photo-cap">{landmarkAlt}</span>
           </div>
           <div className="sc-telemetry-4">
-            <div><span className="sc-kicker">UNESCO Sites</span><strong className="tabular-nums">{cult.unescoCount}</strong></div>
+            {cult.unescoCount > 0 ? (
+              <div><span className="sc-kicker">UNESCO Sites</span><strong className="tabular-nums">{cult.unescoCount}</strong></div>
+            ) : (
+              <div><span className="sc-kicker">Heritage Highlights</span><strong className="tabular-nums">{cult.highlights.length}</strong></div>
+            )}
             <div><span className="sc-kicker">Best Season</span><strong>{cult.bestSeason}</strong></div>
             <div><span className="sc-kicker">Craft Tradition</span><strong style={{ fontSize: '1.1rem' }}>{cult.craftName}</strong></div>
             <div><span className="sc-kicker">Capital</span><strong>{f.loc.capital}</strong></div>

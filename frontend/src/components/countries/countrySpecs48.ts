@@ -695,7 +695,7 @@ const RAW_SPECS: RawCountryDef[] = [
     sectionOrder: ['charter', 'territory', 'franchise', 'gallery'],
     divider: 'single_hairline', map: 'steppe_meridian', chamber: 'kurultai_morph',
     display: 'SpaceGrotesk', body: 'Inter',
-    bg: '#EDF2F3', elev: '#DFE7EA', ink: '#0F222B', muted: '#435A64', accent: '#0C6A82', secondary: '#8E6212',
+    bg: '#DCEAF0', elev: '#CCE0E8', ink: '#0F222B', muted: '#374E58', accent: '#0B5E74', secondary: '#7D5410',
     headings: { charter: 'Felt Shyrdak & Silver Craft', territory: 'Steppe Canyons & Alpine Lakes', franchise: 'Wide-Horizon Silk Road Trail', gallery: 'Turkistan & Charyn Panorama' },
   },
   // 20. KW — Kuwait

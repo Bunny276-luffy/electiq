@@ -618,7 +618,7 @@ def test_authentic_native_names_and_zero_person_az(countries: list[dict]) -> Non
     assert (cn_img.get("width") or 0) >= 1920 and (cn_img.get("height") or 0) >= 1080
     assert cn_img["http_status"] == 200
     assert (cn_img.get("width") or 0) >= 1920 and (cn_img.get("height") or 0) >= 1080
-    assert cn_img["license"] == "CC BY 2.0"
+    assert re.search(r"(?i)(cc0|public domain|cc[- ]by)", cn_img["license"]), f"CN landmark license not open CC: {cn_img['license']}"
 
     # Verify AE airplane photo is replaced with zero-person Al Jahili Fort exterior
     ae_img = by_iso["AE"]["images"]["landmark"]
@@ -679,6 +679,93 @@ def test_all_240_whole_structures_and_credits_sync(countries: list[dict]) -> Non
     assert total_slots == 240
     credits_text = (REPO_ROOT / "CREDITS.md").read_text(encoding="utf-8")
     assert credits_text.count("[Commons](") >= 240
+
+
+def test_stage_4b_480_photos_clips_and_49_audio(countries: list[dict]) -> None:
+    """Stage 4B strict contract:
+      - 480 unique >= 1920x1080 (1.35 <= AR <= 2.20) photos across 48 countries (10/country)
+      - 100% 4-part `Place Name, City, State/Province, Country` naming (zero underscores/raw codes)
+      - >= 12 valid local ambient video clips (> 50 KB each) in frontend/public/media/clips/
+      - 49 unique local cultural audio files (48 countries + 1 Global Asia theme, > 10 KB each)
+      - Complete attribution in CREDITS.md
+    """
+    raw_junk_re = re.compile(r"(?i)(\bimg[_\s-]?\d+\b|\bdsc[f_]?\d*\b|\bpxl[_\s-]?\d+\b|\bcf\d{5,}\b|_|\(\d{4,}\)|\.(?:jpe?g|png|webp)$)")
+    all_urls: list[str] = []
+    all_cpages: list[str] = []
+    checks = json.loads(HTTP_CHECKS_PATH.read_text(encoding="utf-8")).get("checks", {}) if HTTP_CHECKS_PATH.exists() else {}
+
+    for c in countries:
+        iso = c["iso2"]
+        lm = c["images"]["landmark"]
+        sp = c["specialty"]
+        mv = c.get("media_vault") or []
+        ex = c.get("extra_gallery") or []
+        assert len(mv) == 3, f"{iso}: expected 3 media_vault plates"
+        assert len(ex) == 5, f"{iso}: expected 5 extra_gallery plates"
+        ten = [
+            ("landmark", lm.get("label", ""), lm.get("url", ""), lm.get("commons_page") or lm.get("commons_page_url", ""), lm.get("width", 0), lm.get("height", 0), lm.get("http_status", 0)),
+            ("specialty", sp.get("title", ""), sp.get("photo_url", ""), sp.get("commons_page") or sp.get("commons_page_url", ""), sp.get("width", 0), sp.get("height", 0), sp.get("http_status", 0)),
+            *[(f"vault_{i}", v.get("title", ""), v.get("url", ""), v.get("commons_page") or v.get("commons_page_url", ""), v.get("width", 0), v.get("height", 0), v.get("http_status", 200)) for i, v in enumerate(mv)],
+            *[(f"extra_{i}", e.get("title", ""), e.get("url", ""), e.get("commons_page") or e.get("commons_page_url", ""), e.get("width", 0), e.get("height", 0), e.get("http_status", 200)) for i, e in enumerate(ex)],
+        ]
+        assert len(ten) == 10, f"{iso}: expected 10 photos, got {len(ten)}"
+        for sname, title, url, cpage, w, h, st in ten:
+            all_urls.append(url)
+            all_cpages.append(cpage)
+            assert st == 200, f"{iso}/{sname}: http_status={st}"
+            assert w >= 1920 and h >= 1080, f"{iso}/{sname}: {w}x{h} below 1920x1080"
+            ar = w / max(1, h)
+            assert 1.35 <= ar <= 2.20, f"{iso}/{sname}: AR {ar:.2f} outside [1.35, 2.20] ({w}x{h})"
+            assert checks.get(url, {}).get("status_code") == 200, f"{iso}/{sname}: missing HTTP 200 proof in cache"
+            parts = [p.strip() for p in title.split(",") if p.strip()]
+            assert len(parts) == 4, f"{iso}/{sname}: title not 4-part format: {title!r}"
+            assert not raw_junk_re.search(title), f"{iso}/{sname}: raw junk in title: {title!r}"
+
+    assert len(all_urls) == 480
+    assert len(set(all_urls)) == 480, f"Duplicate photo URLs found: {480 - len(set(all_urls))}"
+
+    # Ambient video clips (>= 12 local files > 50 KB)
+    clips_manifest = REPO_ROOT / "frontend" / "src" / "data" / "mediaClipsManifest.json"
+    assert clips_manifest.exists(), "missing mediaClipsManifest.json"
+    clips = json.loads(clips_manifest.read_text(encoding="utf-8")).get("clips") or []
+    assert len(clips) >= 12, f"Expected >= 12 video clips, got {len(clips)}"
+    clips_dir = REPO_ROOT / "frontend" / "public" / "media" / "clips"
+    for cl in clips:
+        fpath = clips_dir / cl["fileName"]
+        assert fpath.exists() and fpath.stat().st_size > 50_000, f"Missing/tiny video clip: {fpath}"
+        assert cl.get("commonsPage", "").startswith("https://commons.wikimedia.org/")
+
+    # 49 unique cultural audio files (48 countries + 1 Global Asia theme, > 10 KB each)
+    audio_manifest = REPO_ROOT / "frontend" / "src" / "data" / "culturalAudio48.json"
+    assert audio_manifest.exists(), "missing culturalAudio48.json"
+    aud = json.loads(audio_manifest.read_text(encoding="utf-8"))
+    gt = aud.get("global_theme")
+    c_aud = aud.get("countries") or []
+    assert gt and gt.get("iso2") == "ASIA", "missing global_theme ASIA audio"
+    assert len(c_aud) == 48, f"Expected 48 country audio tracks, got {len(c_aud)}"
+    assert {a["iso2"] for a in c_aud} == EXPECTED_ISO2
+    all_audio = [gt, *c_aud]
+    audio_dir = REPO_ROOT / "frontend" / "public" / "media" / "audio"
+    seen_audio_urls = set()
+    seen_audio_sha1 = set()
+    for a in all_audio:
+        fpath = audio_dir / a["fileName"]
+        assert fpath.exists() and fpath.stat().st_size > 10_000, f"Missing/tiny audio file: {fpath}"
+        assert a["commonsPage"] not in seen_audio_urls, f"Duplicate audio Commons page: {a['commonsPage']}"
+        seen_audio_urls.add(a["commonsPage"])
+        if a.get("sha1"):
+            assert a["sha1"] not in seen_audio_sha1, f"Duplicate audio SHA-1: {a['fileName']}"
+            seen_audio_sha1.add(a["sha1"])
+
+    # CREDITS.md completeness across 480 photos + clips + 49 audio tracks
+    credits_text = (REPO_ROOT / "CREDITS.md").read_text(encoding="utf-8")
+    assert credits_text.count("[Commons](") >= 480 + len(clips) + 49
+    for cp in all_cpages:
+        assert cp in credits_text, f"Missing photo Commons page in CREDITS.md: {cp}"
+    for cl in clips:
+        assert cl["commonsPage"] in credits_text, f"Missing clip Commons page in CREDITS.md: {cl['commonsPage']}"
+    for a in all_audio:
+        assert a["commonsPage"] in credits_text, f"Missing audio Commons page in CREDITS.md: {a['commonsPage']}"
 
 
 

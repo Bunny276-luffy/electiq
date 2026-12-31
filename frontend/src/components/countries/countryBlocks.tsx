@@ -106,11 +106,16 @@ export function ChamberAndThresholds({
       data-lining-nums="true"
     >
       <div className="ci-ed-headline">
-        <span className="ci-ed-num ci-ed-hero-num is-accent tabular-nums" aria-label={`${cult.unescoCount} UNESCO Sites`}>
-          {cult.unescoCount}
+        <span
+          className="ci-ed-num ci-ed-hero-num is-accent tabular-nums"
+          aria-label={cult.unescoCount > 0 ? `${cult.unescoCount} UNESCO Sites` : `${cult.highlights.length} Signature Heritage Highlights`}
+        >
+          {cult.unescoCount > 0 ? cult.unescoCount : cult.highlights.length}
         </span>
         <div className="ci-ed-title-stack">
-          <h3 className="ci-ed-chamber-name">UNESCO World Heritage Sites</h3>
+          <h3 className="ci-ed-chamber-name">
+            {cult.unescoCount > 0 ? 'UNESCO World Heritage Sites' : 'Signature Heritage Highlights'}
+          </h3>
           <span className="ci-ed-chamber-sub">{realm.title}</span>
         </div>
       </div>

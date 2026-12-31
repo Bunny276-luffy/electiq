@@ -163,6 +163,7 @@ export interface CountryRecord {
   }
   specialty?: SpecialtyAsset
   media_vault?: MediaVaultAsset[]
+  extra_gallery?: MediaVaultAsset[]
   emb_dossier?: EmbDossier
   theme: CountryTheme
   sources: SourceCitation[]

@@ -548,10 +548,17 @@ export function AsiaVectorMapSection({
                   <dt>Capital</dt>
                   <dd className="is-clamped-1">{loc.capital}</dd>
                 </div>
-                <div>
-                  <dt>UNESCO Sites</dt>
-                  <dd className="tabular-nums is-clamped-1">{activeCult.unescoCount}</dd>
-                </div>
+                {activeCult.unescoCount > 0 ? (
+                  <div>
+                    <dt>UNESCO Sites</dt>
+                    <dd className="tabular-nums is-clamped-1">{activeCult.unescoCount}</dd>
+                  </div>
+                ) : (
+                  <div>
+                    <dt>Best Season</dt>
+                    <dd className="is-clamped-1">{activeCult.bestSeason.split('/')[0].trim()}</dd>
+                  </div>
+                )}
                 <div>
                   <dt>Script</dt>
                   <dd className="is-clamped-1">{activeCult.scripts.split(' ')[0]}</dd>
