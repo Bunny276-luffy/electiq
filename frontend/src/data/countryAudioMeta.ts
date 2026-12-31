@@ -1,4 +1,4 @@
-import rawAudio from './culturalAudio48.json'
+import { GLOBAL_PORTAL_AUDIO, getCountryPortal } from './countryCulturalPortals48'
 
 export interface AudioTrackMeta {
   iso2: string
@@ -7,51 +7,31 @@ export interface AudioTrackMeta {
   durationSec: number
 }
 
-interface RawAudioCatalog {
-  global_theme: {
-    iso2: string
-    title: string
-    instrument: string
-    durationSec: number
-  }
-  countries: Array<{
-    iso2: string
-    title: string
-    instrument: string
-    durationSec: number
-  }>
-}
-
-const catalog = rawAudio as RawAudioCatalog
-
 export const GLOBAL_AUDIO_META: AudioTrackMeta = {
   iso2: 'GLOBAL',
-  title: catalog.global_theme.title,
-  instrument: catalog.global_theme.instrument,
-  durationSec: Math.round(catalog.global_theme.durationSec),
+  title: GLOBAL_PORTAL_AUDIO.title,
+  instrument: GLOBAL_PORTAL_AUDIO.instrument,
+  durationSec: Math.round(GLOBAL_PORTAL_AUDIO.durationSec),
 }
 
-const AUDIO_META_MAP = new Map<string, AudioTrackMeta>(
-  catalog.countries.map((c) => [
-    c.iso2.toUpperCase(),
-    {
-      iso2: c.iso2.toUpperCase(),
-      title: c.title,
-      instrument: c.instrument,
-      durationSec: Math.round(c.durationSec),
-    },
-  ])
-)
-
 export function getCountryAudioMeta(iso2: string): AudioTrackMeta {
-  return (
-    AUDIO_META_MAP.get(iso2.toUpperCase()) ?? {
-      iso2: iso2.toUpperCase(),
-      title: `Ambient Heritage of ${iso2.toUpperCase()}`,
+  try {
+    const portal = getCountryPortal(iso2)
+    return {
+      iso2: portal.iso2,
+      title: portal.heroMedia.audioTitle,
+      instrument: portal.heroMedia.audioInstrument,
+      durationSec: Math.round(portal.heroMedia.audioDurationSec),
+    }
+  } catch {
+    const upper = iso2.toUpperCase()
+    return {
+      iso2: upper,
+      title: `Traditional Ensemble — Heritage Soundscape, ${upper}`,
       instrument: 'Traditional Ensemble',
       durationSec: 120,
     }
-  )
+  }
 }
 
 export function formatDurationLabel(sec: number): string {

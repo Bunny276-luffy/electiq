@@ -147,7 +147,7 @@ export const COUNTRY_CULTURE_48: Record<string, CountryCultureProfile> = {
     wonderSummary: 'From sweeping alpine stone ridges to glazed-yellow imperial roofs and mist-washed karst peaks, China preserves unmatched architectural breadth.',
     craftName: 'Xuan Paper, Porcelain & Mortise Joinery', craftSummary: 'Interlocking dougong timber brackets, blue-and-white Jingdezhen ceramics, and ink-wash landscape artistry.',
     scripts: 'Chinese Characters (Hanzi)', languagesLabel: 'Mandarin Chinese', culturalSpirit: 'Balance between monumental imperial geometry and tranquil scholar-garden minimalism.',
-    unescoCount: 59, bestSeason: 'Apr – May / Sep – Oct', festival: 'Lunar New Year & Mid-Autumn',
+    unescoCount: 61, bestSeason: 'Apr – May / Sep – Oct', festival: 'Lunar New Year & Mid-Autumn',
     regionsSummary: 'Stretching from Beijing’s imperial axes and Xi’an’s ancient walls to Suzhou’s canals and Huangshan’s granite spires.',
     highlights: [
       { kicker: 'Imperial Axis', title: 'Temple of Heaven', detail: 'Circular azure-tiled roof crafted without a single iron nail.' },
@@ -192,7 +192,7 @@ export const COUNTRY_CULTURE_48: Record<string, CountryCultureProfile> = {
     wonderSummary: 'From rock-cut basalt temples and inlaid white marble domes to Himalayan monasteries and coastal spice harbors, India spans an unmatched architectural spectrum.',
     craftName: 'Marble Pietra Dura & Sandstone Jaali', craftSummary: 'Translucent carved lattice screens, hand-blocked textiles, bronze casting, and geometric stepwell hydraulics.',
     scripts: 'Devanagari & 21 Scheduled Scripts', languagesLabel: 'Hindi · English · 22 Official', culturalSpirit: 'Pluralistic vibrancy celebrating classical ragas, sacred rivers, and enduring artisan guilds.',
-    unescoCount: 43, bestSeason: 'Oct – Mar', festival: 'Diwali & Holi',
+    unescoCount: 45, bestSeason: 'Oct – Mar', festival: 'Diwali & Holi',
     regionsSummary: 'Connecting Agra’s marble symmetry, Jaipur’s sandstone forts, Hampi’s boulder temples, and Kerala’s serene backwaters.',
     highlights: [
       { kicker: 'Marble Icon', title: 'Taj Mahal', detail: 'Flawless inlaid symmetry glowing gently across garden pools.' },
@@ -222,7 +222,7 @@ export const COUNTRY_CULTURE_48: Record<string, CountryCultureProfile> = {
     wonderSummary: 'Cobalt-and-turquoise muqarnas vaults, mirror-mosaic palaces, and ancient carved limestone terraces anchor one of the world’s oldest continuous civilizations.',
     craftName: 'Haft-Rang Tile & Miniature Painting', craftSummary: 'Seven-color glazed mosaics, inlaid khatam marquetry, and hand-knotted silk garden carpets.',
     scripts: 'Persian Script (Nasta’liq)', languagesLabel: 'Persian', culturalSpirit: 'Poetic grace celebrated in classical verse, courtyard fountains, and saffron tea.',
-    unescoCount: 28, bestSeason: 'Mar – May / Sep – Nov', festival: 'Nowruz Spring Equinox',
+    unescoCount: 30, bestSeason: 'Mar – May / Sep – Nov', festival: 'Nowruz Spring Equinox',
     regionsSummary: 'Linking Isfahan’s tiled bridges, Shiraz’s rose gardens, Yazd’s desert windcatchers, and Tehran’s royal halls.',
     highlights: [
       { kicker: 'Ancient Terrace', title: 'Persepolis', detail: 'Limestone columns framing sweeping reliefs across Fars plains.' },
@@ -267,7 +267,7 @@ export const COUNTRY_CULTURE_48: Record<string, CountryCultureProfile> = {
     wonderSummary: 'Delicate cypress temples, gleaming white plaster castles, and raked Zen stone gardens shift in color with cherry blossom spring and crimson autumn.',
     craftName: 'Washi Paper, Kintsugi & Joinery', craftSummary: 'Translucent mulberry paper, gold-lacquer ceramic mending, and serene tea-house woodwork embody wabi-sabi poise.',
     scripts: 'Kanji, Hiragana & Katakana', languagesLabel: 'Japanese', culturalSpirit: 'Quiet reverence for seasonal impermanence, clean proportion, and master craftsmanship.',
-    unescoCount: 26, bestSeason: 'Mar – May / Oct – Nov', festival: 'Hanami & Gion Matsuri',
+    unescoCount: 27, bestSeason: 'Mar – May / Oct – Nov', festival: 'Hanami & Gion Matsuri',
     regionsSummary: 'From Kyoto’s moss temples and Mount Fuji’s mirrored lakes to Himeji’s white battlements and Seto Island shrines.',
     highlights: [
       { kicker: 'White Heron', title: 'Himeji Castle', detail: 'Layered plaster gables rising cleanly above spring blossoms.' },
@@ -297,7 +297,7 @@ export const COUNTRY_CULTURE_48: Record<string, CountryCultureProfile> = {
     wonderSummary: 'Across boundless Central Asian skies, sculpted canyon valleys and emerald alpine lakes frame turquoise-tiled Silk Road sanctuaries and sleek steppe landmarks.',
     craftName: 'Felt Shyrdak & Silver Jewelry', craftSummary: 'Bold curvilinear felt tapestries and intricately etched silver bracelets celebrate nomadic artistry.',
     scripts: 'Cyrillic & Latin Kazakh', languagesLabel: 'Kazakh · Russian', culturalSpirit: 'Wide-horizon optimism rooted in hospitality, eagle heritage, and soaring steppe landscapes.',
-    unescoCount: 6, bestSeason: 'May – Jun / Sep – Oct', festival: 'Nauryz Spring Celebration',
+    unescoCount: 7, bestSeason: 'May – Jun / Sep – Oct', festival: 'Nauryz Spring Celebration',
     regionsSummary: 'From Turkistan’s cobalt domes and Charyn Canyon to Almaty’s alpine lakes and Astana’s futuristic skyline.',
     highlights: [
       { kicker: 'Turquoise Dome', title: 'Yasawi Mausoleum', detail: 'Geometric brick inscriptions beneath Central Asia’s largest dome.' },
@@ -567,7 +567,7 @@ export const COUNTRY_CULTURE_48: Record<string, CountryCultureProfile> = {
     wonderSummary: 'Curved dark-tiled palace eaves, tranquil lotus pavilions, and jade-green temple terraces nestle naturally against dramatic forested granite ridges.',
     craftName: 'Celadon Pottery & Hanji Paper', craftSummary: 'Translucent mulberry hanji screens, inlaid celadon ceramics, and mother-of-pearl lacquerwork define quiet elegance.',
     scripts: 'Hangul Script', languagesLabel: 'Korean', culturalSpirit: 'Poised balance between historic palace serenity and razor-sharp contemporary craft.',
-    unescoCount: 16, bestSeason: 'Apr – May / Sep – Nov', festival: 'Chuseok & Lotus Lantern Festival',
+    unescoCount: 17, bestSeason: 'Apr – May / Sep – Nov', festival: 'Chuseok & Lotus Lantern Festival',
     regionsSummary: 'From Seoul’s palace axes and Bukchon alleys to Gyeongju’s ancient tombs and Jeju’s volcanic sea cones.',
     highlights: [
       { kicker: 'Royal Court', title: 'Gyeongbokgung', detail: 'Painted dancheong timber roofs framed by granite mountain peaks.' },
@@ -627,7 +627,7 @@ export const COUNTRY_CULTURE_48: Record<string, CountryCultureProfile> = {
     wonderSummary: 'Porcelain-encrusted river spires glimmer across Bangkok’s dawn tide alongside serene brick ruins in Sukhothai and emerald limestone bays.',
     craftName: 'Benjarong Porcelain & Gold Leaf', craftSummary: 'Five-color enameled ceramics, silk weaving, and delicate carved temple gables define Siamese elegance.',
     scripts: 'Thai Script', languagesLabel: 'Thai', culturalSpirit: 'Luminous poise expressed in lotus offerings, graceful hospitality, and radiant river architecture.',
-    unescoCount: 8, bestSeason: 'Nov – Feb', festival: 'Loy Krathong & Songkran',
+    unescoCount: 9, bestSeason: 'Nov – Feb', festival: 'Loy Krathong & Songkran',
     regionsSummary: 'From Bangkok’s gilded river temples and Chiang Mai’s misty ridges to southern limestone sea karsts.',
     highlights: [
       { kicker: 'Dawn Spire', title: 'Wat Arun', detail: 'Porcelain floral mosaics towering softly above the Chao Phraya.' },
@@ -702,7 +702,7 @@ export const COUNTRY_CULTURE_48: Record<string, CountryCultureProfile> = {
     wonderSummary: 'Three monumental madrasahs dressed in intricate lapis, azure, and gold tilework form the glittering heart of the historic Silk Road.',
     craftName: 'Rishtan Ceramic Glaze & Suzani Silk', craftSummary: 'Natural ash-blue pottery glazes and sunlit floral embroidered wall hangings carry vibrant oasis color.',
     scripts: 'Latin & Cyrillic Uzbek', languagesLabel: 'Uzbek · Russian', culturalSpirit: 'Timeless crossroads warmth welcoming travelers beneath vaulted blue portals and fragrant mulberry shade.',
-    unescoCount: 7, bestSeason: 'Apr – Jun / Sep – Oct', festival: 'Sharq Taronalari Music Festival',
+    unescoCount: 8, bestSeason: 'Apr – Jun / Sep – Oct', festival: 'Sharq Taronalari Music Festival',
     regionsSummary: 'Linking Samarkand’s grand plazas, Bukhara’s brick courtyards, Khiva’s walled oasis, and Tashkent’s tiled metro.',
     highlights: [
       { kicker: 'Cobalt Trio', title: 'Registan Square', detail: 'Symmetrical towering iwans shimmering with star-patterned faience.' },
@@ -717,7 +717,7 @@ export const COUNTRY_CULTURE_48: Record<string, CountryCultureProfile> = {
     wonderSummary: 'Jade-green limestone islands mirror floating mist across northern bays, paired with golden lantern towns and serene scholar-temple courtyards.',
     craftName: 'Son Mai Lacquer & Silk Lanterns', craftSummary: 'Multi-layered tree-resin lacquer inlaid with eggshell and mother-of-pearl sits beside glowing Hội An silk.',
     scripts: 'Latin Quốc Ngữ', languagesLabel: 'Vietnamese', culturalSpirit: 'Poetic balance of emerald water, subtle incense calm, and refined coastal warmth.',
-    unescoCount: 8, bestSeason: 'Oct – Apr', festival: 'Tết & Lantern Full Moon',
+    unescoCount: 9, bestSeason: 'Oct – Apr', festival: 'Tết & Lantern Full Moon',
     regionsSummary: 'From Hạ Long’s dramatic sea spires and Hanoi’s tree-lined lakes to Huế’s imperial moats and Tràng An’s caves.',
     highlights: [
       { kicker: 'Emerald Sea', title: 'Hạ Long Bay', detail: 'Thousands of mist-draped limestone islets rising from jade waters.' },

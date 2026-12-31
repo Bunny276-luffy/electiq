@@ -5,6 +5,7 @@ import { useMotion } from '../context/MotionContext'
 export interface KineticTextProps {
   children: string
   as?: 'h1' | 'h2' | 'h3' | 'p' | 'span'
+  id?: string
   className?: string
   delay?: number
   /** Split into masked lines (sentence/clause chunks) for editorial upward reveal */
@@ -22,6 +23,7 @@ const EASE = [0.22, 1, 0.36, 1] as const
 export function KineticText({
   children,
   as = 'p',
+  id,
   className = '',
   delay = 0,
   splitLines = false,
@@ -38,7 +40,7 @@ export function KineticText({
   const Tag = as
 
   if (reduced) {
-    return <Tag className={className}>{children}</Tag>
+    return <Tag id={id} className={className}>{children}</Tag>
   }
 
   const lines = splitLines
@@ -46,7 +48,7 @@ export function KineticText({
     : [children]
 
   return (
-    <Tag className={`kt-root ${className}`.trim()}>
+    <Tag id={id} className={`kt-root ${className}`.trim()}>
       <span ref={ref} className="kt-probe">
         {lines.map((line, i) => (
           <span key={i} className="kt-mask" style={{ display: splitLines ? 'block' : 'inline-block', overflow: 'hidden', verticalAlign: 'bottom' }}>

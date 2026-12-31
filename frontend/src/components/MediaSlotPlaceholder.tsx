@@ -54,6 +54,7 @@ export function MediaSlotPlaceholder({
         data-slot-id={slotId}
         data-slot-kind="audio"
         data-slot-aspect={aspect}
+        data-target-label={label}
         role="region"
         aria-label={`${label} (${slotId})`}
       >
@@ -88,6 +89,7 @@ export function MediaSlotPlaceholder({
       data-slot-id={slotId}
       data-slot-kind={kind}
       data-slot-aspect={aspect}
+      data-target-label={label}
       style={aspectRatioCss ? { aspectRatio: aspectRatioCss } : undefined}
       role="img"
       aria-label={`${label} — placeholder slot ${slotId}`}

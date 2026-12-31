@@ -1,7 +1,8 @@
-import type { CountryRecord, Subregion } from '../../types/electiq'
+import type { CountryRecord } from '../../types/electiq'
 import type { CountryCultureProfile } from '../../data/countryCulture48'
 import type { CountryLayoutSpec } from './countrySpecs48'
 import { ALL_COUNTRIES, SUBREGIONS } from '../../data/electoralData'
+import { getCountryPortal, type OfficialSource } from '../../data/countryCulturalPortals48'
 
 export type VisitedGridLayout =
   | 'hero_plus_2x2'
@@ -82,7 +83,6 @@ const CONCLUSION_CYCLE: ConclusionLayout[] = [
  */
 export function getCountrySkeletonFormation(spec: CountryLayoutSpec): CountrySkeletonFormation {
   const idx = Math.max(0, spec.order - 1)
-  // Offset prime strides so consecutive alphabetical neighbors never match across sections
   const visitedLayout = VISITED_CYCLE[(idx * 2 + (spec.shellKind.length % 5)) % VISITED_CYCLE.length]
   const heritageLayout = HERITAGE_CYCLE[(idx * 3 + (spec.dividerStyle.length % 5)) % HERITAGE_CYCLE.length]
 
@@ -99,7 +99,12 @@ export function getCountrySkeletonFormation(spec: CountryLayoutSpec): CountrySke
   }
 
   const conclusionLayout = CONCLUSION_CYCLE[(idx + (spec.surfaceMode === 'dark' ? 1 : 0)) % CONCLUSION_CYCLE.length]
-  const displayScales = ['clamp(2.35rem, 5.1vw, 4.3rem)', 'clamp(2.55rem, 5.7vw, 4.75rem)', 'clamp(2.25rem, 4.8vw, 4.05rem)', 'clamp(2.65rem, 6vw, 5.1rem)']
+  const displayScales = [
+    'clamp(2.35rem, 5.1vw, 4.3rem)',
+    'clamp(2.55rem, 5.7vw, 4.75rem)',
+    'clamp(2.25rem, 4.8vw, 4.05rem)',
+    'clamp(2.65rem, 6vw, 5.1rem)',
+  ]
   const displayScaleRem = displayScales[idx % displayScales.length]
   const proseMeasureCh = [60, 64, 68, 56][idx % 4]
 
@@ -142,19 +147,10 @@ export interface HeritageSiteSlot {
   index: string
   slotId: string
   siteTitle: string
+  structuredLocation: string
   eraLabel: string
   significance: string
   showUnescoPill: boolean
-}
-
-const ROMANS = ['I', 'II', 'III', 'IV', 'V']
-
-const SUBREGION_LINEAGE_ROOTS: Record<Subregion, [string, string, string]> = {
-  'South Asia': ['River-Valley & Classical Root', 'Highland & Coastal Exchange', 'Living Pluralistic Synthesis'],
-  'East Asia': ['Imperial & Scholarly Tradition', 'Timber, Ink & Ceramic Lineage', 'Contemporary Craft Continuity'],
-  'West Asia': ['Ancient Caravan & Oasis Root', 'Geometric Stone & Calligraphy', 'Maritime & Courtyard Heritage'],
-  'Central Asia': ['Nomadic Steppe & Oral Epic', 'Silk Road Oasis & Glazed Brick', 'Mountain Pass Craft Tradition'],
-  'Southeast Asia': ['Sacred Temple & Hydraulic Root', 'Spice-Route Maritime Exchange', 'Island Loom & Shadow Theater'],
 }
 
 const PREFERRED_NEIGHBORS: Record<string, string[]> = {
@@ -168,7 +164,6 @@ const PREFERRED_NEIGHBORS: Record<string, string[]> = {
 export function getNeighboringPortals(current: CountryRecord): CountryRecord[] {
   const picks: CountryRecord[] = []
   const used = new Set<string>([current.iso2])
-  // Always span all 5 Asian subregions for rich cultural cross-navigation
   for (const sr of SUBREGIONS) {
     const candidates = (PREFERRED_NEIGHBORS[sr] ?? []).filter((iso) => !used.has(iso))
     const chosen =
@@ -184,153 +179,63 @@ export function getNeighboringPortals(current: CountryRecord): CountryRecord[] {
   return picks.slice(0, 5)
 }
 
-function dedupNames(items: Array<{ title: string; detail: string; kicker: string }>): Array<{ title: string; detail: string; kicker: string }> {
-  const seen = new Set<string>()
-  const out: Array<{ title: string; detail: string; kicker: string }> = []
-  for (const item of items) {
-    const norm = item.title.trim().toLowerCase()
-    if (!norm || seen.has(norm)) continue
-    seen.add(norm)
-    out.push(item)
-  }
-  return out
-}
-
+/**
+ * Stage 4D: Populates ALL 5 sections directly from verified official-portal records
+ * in `asiaCulturalPortals48.json` (zero Wikipedia/Wikimedia/Wikidata prose,
+ * exact 1-to-1 binding of all 10 verified Stage 4B 1080p photos per nation!).
+ */
 export function buildCountrySkeletonContent(
   country: CountryRecord,
-  cult: CountryCultureProfile,
-  localizedName: string,
-  localizedCapital: string
+  _cult?: CountryCultureProfile,
+  _localizedName?: string,
+  _localizedCapital?: string
 ): {
+  officialSources: OfficialSource[]
   lineages: RootLineageSlot[]
   festivals: FestivalSlot[]
   visitedPlaces: VisitedPlaceSlot[]
   heritageSites: HeritageSiteSlot[]
   neighborPortals: CountryRecord[]
 } {
-  const iso = country.iso2.toUpperCase()
-  const [rootA, rootB, rootC] = SUBREGION_LINEAGE_ROOTS[country.subregion]
+  const portal = getCountryPortal(country.iso2)
 
-  const lineages: RootLineageSlot[] = [
-    {
-      index: '01',
-      kicker: rootA,
-      title: `Primary Mother Culture — ${cult.wonderEra}`,
-      detail: `Structural lineage slot tracing the foundational civilization behind ${localizedName}'s earliest monuments, settlement geography, and sacred aesthetics (deep prose arrives in Stage 4D).`,
-    },
-    {
-      index: '02',
-      kicker: rootB,
-      title: `Regional Traditions & ${cult.craftName}`,
-      detail: cult.craftSummary,
-    },
-    {
-      index: '03',
-      kicker: rootC,
-      title: `${cult.scripts} · ${cult.languagesLabel}`,
-      detail: cult.culturalSpirit,
-    },
-  ]
+  const lineages: RootLineageSlot[] = portal.rootCultures.map((rc) => ({
+    index: rc.index,
+    kicker: rc.eraOrOrigin,
+    title: rc.title,
+    detail: rc.detail,
+  }))
 
-  const primaryFest = cult.festival || `${localizedName} Heritage Season`
-  const festivals: FestivalSlot[] = [
-    {
-      index: '01',
-      seasonTag: cult.bestSeason,
-      title: primaryFest,
-      detail: `National signature gathering celebrating ${localizedName}'s seasonal rhythms, traditional music, and communal craft heritage.`,
-    },
-    {
-      index: '02',
-      seasonTag: 'Regional Cycle · 4D Slot',
-      title: `${localizedName} Harvest & Craft Festival`,
-      detail: `Structured slot reserved for Stage 4D official tourism curation covering provincial music, costume, and culinary rites.`,
-    },
-    {
-      index: '03',
-      seasonTag: 'Sacred & Civic Calendar · 4D Slot',
-      title: `${localizedCapital} Heritage & Arts Week`,
-      detail: `Structured slot reserved for Stage 4D verified calendar notes highlighting contemporary performing arts and lantern/procession gatherings.`,
-    },
-  ]
+  const festivals: FestivalSlot[] = portal.festivals.map((fest) => ({
+    index: fest.index,
+    seasonTag: fest.season,
+    title: fest.name,
+    detail: fest.celebration,
+  }))
 
-  // Build exactly 5 unique Top Most-Visited Places (2026 Ranked #01 -> #05)
-  const visitedCandidates = dedupNames([
-    {
-      kicker: 'Signature Destination',
-      title: cult.wonderName.split('&')[0].trim(),
-      detail: cult.wonderSummary,
-    },
-    ...cult.highlights.map((h) => ({ kicker: h.kicker, title: h.title, detail: h.detail })),
-    {
-      kicker: 'Capital Precinct',
-      title: `${localizedCapital} Historic Quarter`,
-      detail: `Gateway civic district connecting ${localizedName}'s living markets, museums, and architectural corridors.`,
-    },
-    {
-      kicker: 'Cultural Corridor',
-      title: `${localizedName} Scenic Heritage Route`,
-      detail: cult.regionsSummary,
-    },
-  ])
+  const visitedPlaces: VisitedPlaceSlot[] = portal.mostVisited5.map((v) => ({
+    rank: v.rank,
+    slotId: v.slotId,
+    placeTitle: v.placeName,
+    structuredLocation: v.photoTitle,
+    regionBadge: v.regionBadge,
+    bestSeason: v.bestSeason,
+    insight: v.insight,
+  }))
 
-  const visitedPlaces: VisitedPlaceSlot[] = Array.from({ length: 5 }, (_, i) => {
-    const item = visitedCandidates[i] ?? {
-      kicker: `Destination ${i + 1}`,
-      title: `${localizedName} Landmark ${i + 1}`,
-      detail: cult.regionsSummary,
-    }
-    const cityGuess = i === 0 || i === 4 ? localizedCapital : `${localizedName} Region`
-    return {
-      rank: `#0${i + 1}`,
-      slotId: `${iso}-VISITED-0${i + 1}`,
-      placeTitle: item.title,
-      structuredLocation: `${item.title}, ${cityGuess}, ${country.subregion}, ${localizedName}`,
-      regionBadge: item.kicker,
-      bestSeason: cult.bestSeason,
-      insight: item.detail,
-    }
-  })
-
-  // Build exactly 5 distinct Heritage & Historical Sites
-  const heritageCandidates = dedupNames([
-    {
-      kicker: cult.wonderEra,
-      title: cult.wonderName,
-      detail: cult.wonderSummary,
-    },
-    ...cult.highlights
-      .slice()
-      .reverse()
-      .map((h) => ({ kicker: `${cult.wonderEra} · ${h.kicker}`, title: h.title, detail: h.detail })),
-    ...(country.specialty?.title
-      ? [{ kicker: cult.wonderEra, title: country.specialty.title, detail: cult.wonderSummary }]
-      : []),
-    {
-      kicker: 'Archival Site',
-      title: `${localizedCapital} Historic Ensemble`,
-      detail: `Preserved architectural fabric documenting ${localizedName}'s craft guilds, masonry, and ceremonial heritage.`,
-    },
-  ])
-
-  const heritageSites: HeritageSiteSlot[] = Array.from({ length: 5 }, (_, i) => {
-    const item = heritageCandidates[i] ?? {
-      kicker: cult.wonderEra,
-      title: `${localizedName} Heritage Monument ${i + 1}`,
-      detail: cult.wonderSummary,
-    }
-    return {
-      roman: ROMANS[i],
-      index: `0${i + 1}`,
-      slotId: `${iso}-HERITAGE-0${i + 1}`,
-      siteTitle: item.title,
-      eraLabel: item.kicker,
-      significance: item.detail,
-      showUnescoPill: cult.unescoCount > 0 && i < Math.min(cult.unescoCount, 3),
-    }
-  })
+  const heritageSites: HeritageSiteSlot[] = portal.heritageSites5.map((h) => ({
+    roman: h.roman,
+    index: h.index,
+    slotId: h.slotId,
+    siteTitle: h.siteName,
+    structuredLocation: h.photoTitle,
+    eraLabel: h.era,
+    significance: h.significance,
+    showUnescoPill: h.isUnesco,
+  }))
 
   return {
+    officialSources: portal.officialSources,
     lineages,
     festivals,
     visitedPlaces,

@@ -265,10 +265,10 @@ describe('ElectIQ // SOVEREIGN 48 — Architectural Scrollytelling & Zero-Animal
     expect(container.querySelector('.sc-iso-in')).not.toBeNull()
     expect(container.querySelector('.in-jaali-corner')).toBeNull()
 
-    // Cultural & Tourism Highlights + KineticText + UNESCO 43
+    // Cultural & Tourism Highlights + KineticText + UNESCO 45 (2026 WHC)
     expect(container.textContent).toMatch(/Marble Inlay, Jaali & Living Crafts/i)
     expect(container.textContent).toMatch(/UNESCO World Heritage/i)
-    expect(container.textContent).toMatch(/43/)
+    expect(container.textContent).toMatch(/45/)
     expect(container.querySelector('.kt-root')).not.toBeNull()
 
     // CountryLanguageBar allows 1-click Hindi switching right inside the hero
@@ -301,6 +301,9 @@ describe('ElectIQ // SOVEREIGN 48 — Architectural Scrollytelling & Zero-Animal
     ]))
     expect(container.querySelectorAll('video, audio').length).toBe(0)
     expect(container.textContent).not.toMatch(/\b0\s+UNESCO\b/i)
+    expect(container.querySelectorAll('a[href*="wikipedia.org"], a[href*="wikimedia.org"], a[href*="wikidata.org"]').length).toBe(0)
+    expect(container.querySelectorAll('[data-official-sources="true"]').length).toBeGreaterThanOrEqual(2)
+    expect(container.querySelectorAll('[data-official-source-url^="https://"]').length).toBeGreaterThanOrEqual(4)
     expect(container.querySelectorAll('.sc-visited-card').length).toBe(5)
     expect(container.querySelectorAll('.sc-heritage-card').length).toBe(5)
     expect(container.querySelectorAll('.sc-festival-card').length).toBe(3)

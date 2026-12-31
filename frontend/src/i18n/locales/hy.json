@@ -22,7 +22,7 @@
     "act03_eyebrow": "ԳԼՈՒԽ 03 · ՏԱՐԱԾՔ ԵՎ ՕՐԵՆՍԴԻՐ ՄԱՍՇՏԱԲ",
     "act04_eyebrow": "ԳԼՈՒԽ 04 · ՔԱՂԱՔԱՑԻԱԿԱՆ ԸՆՏՐԱԿԱՆ ԻՐԱՎՈՒՆՔ",
     "act04_title": "Ընտրողների ցուցակից մինչև մանդատ",
-    "act04_title_consult": "Ընտրողների ցուցակից մինչև մանդատ",
+    "act04_title_consult": "Մշակութային ժառանգության չորս սյուն",
     "tab_charter": "01 · Սահմանադրական հիմք",
     "tab_powers": "02 · Լիազորություններ և ցուցակ",
     "tab_timeline": "03 · Պատմական փուլեր",
@@ -51,7 +51,7 @@
     "age_label": "Տարիք",
     "open_btn": "Բացել",
     "enter_btn": "Մուտք",
-    "non_electoral_badge": "Խորհրդատվական / ՏԻՄ",
+    "non_electoral_badge": "ԿԵՆԴԱՆԻ ԺԱՌԱՆԳՈՒԹՅՈՒՆ",
     "non_electoral_note": "Խորհրդատվական / ՏԻՄ",
     "models": {
       "Independent Commission": "Անկախ հանձնաժողով",
@@ -70,7 +70,7 @@
     "all_48_states": "Բոլոր 48 ինքնիշխան պետությունները",
     "footer_tagline": "Կենդանի ատլաս",
     "footer_about": "Թվային թանգարան և սահմանադրական ատլաս Ասիայի բոլոր 48 ինքնիշխան պետությունների համար:",
-    "footer_verify": "Քվեարկության կարգը միշտ ճշտեք պաշտոնական ընտրական մարմինների հետ:",
+    "footer_verify": "Պլանավորեք ըստ սեզոնի և հարգեք պահպանման կանոնները։",
     "footer_nav_atlas": "Atlas Entrance (48 Nations)",
     "footer_nav_knowledge": "Սովորել և թեստ (48)",
     "gallery_eyebrow": "Plate III · Civic Architecture & Heritage",
@@ -104,7 +104,34 @@
     "sr_Central Asia": "Կենտրոնական Ասիա",
     "sr_West Asia": "Արևմտյան Ասիա",
     "verified_label": "Հաստատված Դեկտեմբեր 2026",
-    "sources_heading": "Հիմնական աղբյուրներ"
+    "sources_heading": "Պաշտոնական զբոսաշրջային և ժառանգության աղբյուրներ",
+    "s1_map_kicker": "Երկրի ուրվագիծ · Մայրաքաղաքի կետ",
+    "s1_capital_kicker": "Մայրաքաղաքի ակնարկ և նկարագիր",
+    "s1_best_season": "Լավագույն սեզոն",
+    "s1_ideal_window": "Ճամփորդության իդեալական շրջան",
+    "s1_writing_system": "Գրային համակարգ",
+    "s1_unesco_label": "ՅՈՒՆԵՍԿՕ-ի համաշխարհային ժառանգություն",
+    "s1_heritage_focus": "Ժառանգության ուղղություն",
+    "s1_national_sites": "Ազգային վայրեր",
+    "s1_cultural_natural": "Մշակութային և բնական վայրեր",
+    "s1_signature_landmarks": "Խորհրդանշական հուշարձաններ",
+    "s1_official_sources": "Պաշտոնական աղբյուրներ",
+    "s2_kicker": "Արմատային մշակույթներ · Արհեստներ · Տոներ",
+    "s2_origin_lineages": "Ծագումն ու մայր մշակութային ավանդույթները",
+    "s2_living_craft": "Կենդանի արհեստագործական ավանդույթ",
+    "s2_scripts_voice": "Գիր և գրական ձայն",
+    "s2_festivals_kicker": "3 խոշոր ազգային տոն և սեզոնային հավաք",
+    "s3_kicker": "Ամենաայցելվող 5 վայրեր · 2026 #01–#05",
+    "s3_subhead": "Պաշտոնական ուղղություններ՝ ըստ 2026 թ․ այցելությունների։",
+    "s4_kicker": "5 գլխավոր պատմամշակութային վայրեր",
+    "s4_national_monograph": "Ազգային ժառանգության ակնարկ",
+    "s4_unesco_pill": "ՅՈՒՆԵՍԿՕ",
+    "s5_kicker": "Եզրակացություն և հարատև մշակութային ոգի",
+    "s5_capital_label": "Մայրաքաղաք",
+    "s5_craft_label": "Կենդանի արհեստ",
+    "s5_slots_label": "Ստուգված մեդիա դաշտեր",
+    "s5_official_portals": "Երկրի պաշտոնական պորտալներ",
+    "s5_neighbors_title": "Բացահայտեք հարևան ասիական պորտալները"
   },
   "countries": {
     "AE": {
@@ -163,7 +190,26 @@
           "title": "Արաբական Միացյալ Էմիրություններ — Խորհրդատվական / ՏԻՄ",
           "body": "Աբու Դաբի (2019-11-01)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "Nov–Mar",
+        "unescoCount": 1,
+        "officialSources": [
+          {
+            "authority": "UAE Federal Government Tourism Guide",
+            "url": "https://u.ae/en/information-and-services/visiting-and-exploring-the-uae"
+          },
+          {
+            "authority": "Visit Abu Dhabi (Official Tourism)",
+            "url": "https://visitabudhabi.ae"
+          },
+          {
+            "authority": "Visit Dubai (Official Tourism)",
+            "url": "https://www.visitdubai.com"
+          }
+        ],
+        "tagline": "Desert Wind Towers, Oasis Forts & Sky-Piercing Geometry"
+      }
     },
     "AF": {
       "name": "Աֆղանստան",
@@ -221,7 +267,22 @@
           "title": "Աֆղանստան — Խորհրդատվական / ՏԻՄ",
           "body": "Քաբուլ (2018-10-01)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "Apr–Jun / Sep–Oct",
+        "unescoCount": 2,
+        "officialSources": [
+          {
+            "authority": "Visit Afghanistan Official Guide",
+            "url": "https://lets-visit-afghanistan.com"
+          },
+          {
+            "authority": "UNESCO World Heritage Centre — Afghanistan",
+            "url": "https://whc.unesco.org/en/statesparties/af"
+          }
+        ],
+        "tagline": "Azure Tilework, Hindu Kush Valleys & Silk Road Citadels"
+      }
     },
     "AM": {
       "name": "Հայաստան",
@@ -279,7 +340,22 @@
           "title": "Հայաստան — Անկախ հանձնաժողով",
           "body": "Երևան (2026-06-07)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "May–Jun / Sep–Oct",
+        "unescoCount": 3,
+        "officialSources": [
+          {
+            "authority": "Armenia Travel (Tourism Committee)",
+            "url": "https://armenia.travel"
+          },
+          {
+            "authority": "UNESCO World Heritage Centre — Armenia",
+            "url": "https://whc.unesco.org/en/statesparties/am"
+          }
+        ],
+        "tagline": "Pink Volcanic Tuff, Canyon Monasteries & Apricot Duduk"
+      }
     },
     "AZ": {
       "name": "Ադրբեջան",
@@ -337,7 +413,22 @@
           "title": "Ադրբեջան — Անկախ հանձնաժողով",
           "body": "Բաքու (2005-01-01)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "Apr–Jun / Sep–Oct",
+        "unescoCount": 5,
+        "officialSources": [
+          {
+            "authority": "Azerbaijan Travel (Tourism Board)",
+            "url": "https://azerbaijan.travel"
+          },
+          {
+            "authority": "UNESCO World Heritage Centre — Azerbaijan",
+            "url": "https://whc.unesco.org/en/statesparties/az"
+          }
+        ],
+        "tagline": "Caspian Flame, Shebeke Glass & Silk Road Palaces"
+      }
     },
     "BD": {
       "name": "Բանգլադեշ",
@@ -395,7 +486,22 @@
           "title": "Բանգլադեշ — Անկախ հանձնաժողով",
           "body": "Դաքքա (2026-02-12)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "Nov–Feb",
+        "unescoCount": 3,
+        "officialSources": [
+          {
+            "authority": "Beautiful Bangladesh (Tourism Board)",
+            "url": "https://beautifulbangladesh.gov.bd"
+          },
+          {
+            "authority": "UNESCO World Heritage Centre — Bangladesh",
+            "url": "https://whc.unesco.org/en/statesparties/bd"
+          }
+        ],
+        "tagline": "Terracotta Mosques, Monsoon Deltas & Handloom Muslin"
+      }
     },
     "BH": {
       "name": "Բահրեյն",
@@ -453,7 +559,22 @@
           "title": "Բահրեյն — Կառավարական / Նախարարություն",
           "body": "Մանամա (2022-11-01)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "Nov–Mar",
+        "unescoCount": 3,
+        "officialSources": [
+          {
+            "authority": "Visit Bahrain (Official Tourism Portal)",
+            "url": "https://visitbahrain.bh"
+          },
+          {
+            "authority": "UNESCO World Heritage Centre — Bahrain",
+            "url": "https://whc.unesco.org/en/statesparties/bh"
+          }
+        ],
+        "tagline": "Dilmun Harbors, Natural Pearling & Coral-Stone Forts"
+      }
     },
     "BN": {
       "name": "Բրունեյ",
@@ -506,7 +627,22 @@
           "title": "Բրունեյ — Խորհրդատվական / ՏԻՄ",
           "body": "Բանդար Սերի Բեգավան (2023-05-01)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "Jan–May",
+        "unescoCount": 0,
+        "officialSources": [
+          {
+            "authority": "Tourism Development Department, Brunei",
+            "url": "https://www.tourism.gov.bn"
+          },
+          {
+            "authority": "Explore Brunei (Official Gov Guide)",
+            "url": "https://www.explorebrunei.gov.bn"
+          }
+        ],
+        "tagline": "Golden Lagoon Domes, Water Villages & Borneo Rainforests"
+      }
     },
     "BT": {
       "name": "Բութան",
@@ -564,7 +700,22 @@
           "title": "Բութան — Անկախ հանձնաժողով",
           "body": "Թհիմփհու (2018-10-01)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "Mar–May / Sep–Nov",
+        "unescoCount": 0,
+        "officialSources": [
+          {
+            "authority": "Department of Tourism, Bhutan",
+            "url": "https://bhutan.travel"
+          },
+          {
+            "authority": "Ministry of Foreign Affairs, Bhutan",
+            "url": "https://www.mfa.gov.bt"
+          }
+        ],
+        "tagline": "Cliffside Dzongs, Cypress Joinery & Living Himalayan Arts"
+      }
     },
     "CN": {
       "name": "Չինաստան",
@@ -622,7 +773,22 @@
           "title": "Չինաստան — Կառավարական / Նախարարություն",
           "body": "Պեկին (2020-01-01)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "Apr–May / Sep–Oct",
+        "unescoCount": 61,
+        "officialSources": [
+          {
+            "authority": "Travel China (Official Tourism Office)",
+            "url": "https://www.travelchina.org.cn"
+          },
+          {
+            "authority": "UNESCO World Heritage Centre — China",
+            "url": "https://whc.unesco.org/en/statesparties/cn"
+          }
+        ],
+        "tagline": "Imperial Timber Axes, Calligraphic Peaks & Classical Gardens"
+      }
     },
     "CY": {
       "name": "Կիպրոս",
@@ -680,7 +846,22 @@
           "title": "Կիպրոս — Կառավարական / Նախարարություն",
           "body": "Նիկոսիա (2021-06-01)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "Apr–Jun / Sep–Nov",
+        "unescoCount": 3,
+        "officialSources": [
+          {
+            "authority": "Visit Cyprus (Deputy Ministry of Tourism)",
+            "url": "https://www.visitcyprus.com"
+          },
+          {
+            "authority": "UNESCO World Heritage Centre — Cyprus",
+            "url": "https://whc.unesco.org/en/statesparties/cy"
+          }
+        ],
+        "tagline": "Sun-Bleached Limestone, Olive Groves & Sea Amphitheaters"
+      }
     },
     "GE": {
       "name": "Վրաստան",
@@ -738,7 +919,22 @@
           "title": "Վրաստանի կենտրոնական ընտրական հանձնաժողով",
           "body": "Թբիլիսի (2005-01-01)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "May–Jun / Sep–Oct",
+        "unescoCount": 4,
+        "officialSources": [
+          {
+            "authority": "Georgia Travel (National Tourism Admin)",
+            "url": "https://georgia.travel"
+          },
+          {
+            "authority": "UNESCO World Heritage Centre — Georgia",
+            "url": "https://whc.unesco.org/en/statesparties/ge"
+          }
+        ],
+        "tagline": "High Caucasus Towers, Polyphonic Song & Ancient Clay Wine"
+      }
     },
     "ID": {
       "name": "Ինդոնեզիա",
@@ -796,7 +992,22 @@
           "title": "Ինդոնեզիա — Անկախ հանձնաժողով",
           "body": "Ջակարտա (2024-02-01)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "Apr–Oct",
+        "unescoCount": 10,
+        "officialSources": [
+          {
+            "authority": "Wonderful Indonesia (Ministry of Tourism)",
+            "url": "https://www.indonesia.travel"
+          },
+          {
+            "authority": "UNESCO World Heritage Centre — Indonesia",
+            "url": "https://whc.unesco.org/en/statesparties/id"
+          }
+        ],
+        "tagline": "Volcanic Stone Mandalas, Spice Islands & Living Batik"
+      }
     },
     "IL": {
       "name": "Իսրայել",
@@ -854,7 +1065,22 @@
           "title": "Իսրայել — Խառը վերահսկողություն",
           "body": "Երուսաղեմ (2005-01-01)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "Mar–May / Oct–Nov",
+        "unescoCount": 9,
+        "officialSources": [
+          {
+            "authority": "Go Israel (Ministry of Tourism)",
+            "url": "https://goisrael.com"
+          },
+          {
+            "authority": "UNESCO World Heritage Centre — Israel",
+            "url": "https://whc.unesco.org/en/statesparties/il"
+          }
+        ],
+        "tagline": "Honed Limestone, Desert Craters & Mediterranean Ports"
+      }
     },
     "IN": {
       "name": "Հնդկաստան",
@@ -912,7 +1138,26 @@
           "title": "Հնդկաստան — Անկախ հանձնաժողով",
           "body": "Նյու Դելի (2022-08-01)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "Oct–Mar",
+        "unescoCount": 45,
+        "officialSources": [
+          {
+            "authority": "Incredible India (Ministry of Tourism)",
+            "url": "https://www.incredibleindia.gov.in"
+          },
+          {
+            "authority": "Ministry of Tourism, Government of India",
+            "url": "https://tourism.gov.in"
+          },
+          {
+            "authority": "UNESCO World Heritage Centre — India",
+            "url": "https://whc.unesco.org/en/statesparties/in"
+          }
+        ],
+        "tagline": "Carved Sandstone, Marble Symmetry & Living Classical Traditions"
+      }
     },
     "IQ": {
       "name": "Իրաք",
@@ -970,7 +1215,22 @@
           "title": "Իրաք — Անկախ հանձնաժողով",
           "body": "Բաղդադ (2022-01-01)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "Oct–Apr",
+        "unescoCount": 6,
+        "officialSources": [
+          {
+            "authority": "Iraq Official eVisa & Travel Guide",
+            "url": "https://evisa.iq"
+          },
+          {
+            "authority": "UNESCO World Heritage Centre — Iraq",
+            "url": "https://whc.unesco.org/en/statesparties/iq"
+          }
+        ],
+        "tagline": "Cradle of Writing, Vaulted Brick & Twin-River Marshes"
+      }
     },
     "IR": {
       "name": "Իրան",
@@ -1028,7 +1288,22 @@
           "title": "Իրան — Խառը վերահսկողություն",
           "body": "Թեհրան (2022-05-01)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "Mar–May / Sep–Nov",
+        "unescoCount": 30,
+        "officialSources": [
+          {
+            "authority": "Visit Iran (Official Tourism Portal)",
+            "url": "https://www.visitiran.ir"
+          },
+          {
+            "authority": "UNESCO World Heritage Centre — Iran",
+            "url": "https://whc.unesco.org/en/statesparties/ir"
+          }
+        ],
+        "tagline": "Turquoise Muqarnas, Persian Gardens & Ancient Hydraulic Genius"
+      }
     },
     "JO": {
       "name": "Հորդանան",
@@ -1086,7 +1361,22 @@
           "title": "Հորդանան — Անկախ հանձնաժողով",
           "body": "Ամման (2024-10-01)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "Mar–May / Sep–Nov",
+        "unescoCount": 7,
+        "officialSources": [
+          {
+            "authority": "Visit Jordan (Jordan Tourism Board)",
+            "url": "https://visitjordan.com"
+          },
+          {
+            "authority": "UNESCO World Heritage Centre — Jordan",
+            "url": "https://whc.unesco.org/en/statesparties/jo"
+          }
+        ],
+        "tagline": "Rose-Red Sandstone, Desert Canyons & Starlit Silence"
+      }
     },
     "JP": {
       "name": "Ճապոնիա",
@@ -1144,7 +1434,22 @@
           "title": "Ճապոնիա — Կառավարական / Նախարարություն",
           "body": "Տոկիո (2022-07-01)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "Mar–May / Oct–Nov",
+        "unescoCount": 27,
+        "officialSources": [
+          {
+            "authority": "Japan National Tourism Organization",
+            "url": "https://www.japan.travel"
+          },
+          {
+            "authority": "UNESCO World Heritage Centre — Japan",
+            "url": "https://whc.unesco.org/en/statesparties/jp"
+          }
+        ],
+        "tagline": "Hinoki Timber, Washi Craft & Seasonal Garden Serenity"
+      }
     },
     "KG": {
       "name": "Ղրղզստան",
@@ -1202,7 +1507,22 @@
           "title": "Ղրղզստան — Անկախ հանձնաժողով",
           "body": "Բիշքեկ (2021-11-01)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "Jun–Sep",
+        "unescoCount": 3,
+        "officialSources": [
+          {
+            "authority": "Department of Tourism, Kyrgyzstan",
+            "url": "https://tourism.gov.kg"
+          },
+          {
+            "authority": "UNESCO World Heritage Centre — Kyrgyzstan",
+            "url": "https://whc.unesco.org/en/statesparties/kg"
+          }
+        ],
+        "tagline": "Celestial Tien-Shan Peaks, Alpine Lakes & Yurt Craft"
+      }
     },
     "KH": {
       "name": "Կամբոջա",
@@ -1260,7 +1580,26 @@
           "title": "Կամբոջա — Անկախ հանձնաժողով",
           "body": "Պնոմպեն (2019-12-01)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "Nov–Mar",
+        "unescoCount": 4,
+        "officialSources": [
+          {
+            "authority": "Cambodia Tourism Board (Official)",
+            "url": "https://ctb.gov.kh"
+          },
+          {
+            "authority": "Ministry of Tourism, Cambodia",
+            "url": "https://tourism.gov.kh"
+          },
+          {
+            "authority": "UNESCO World Heritage Centre — Cambodia",
+            "url": "https://whc.unesco.org/en/statesparties/kh"
+          }
+        ],
+        "tagline": "Laterite Moats, Sandstone Bas-Reliefs & Lotus Symmetry"
+      }
     },
     "KP": {
       "name": "Կորեայի Ժողովրդա-Դեմոկրատական Հանրապետություն",
@@ -1313,7 +1652,22 @@
           "title": "Կորեայի Ժողովրդա-Դեմոկրատական Հանրապետություն — Կառավարական / Նախարարություն",
           "body": "Փհենյան (2005-01-01)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "May–Jun / Sep–Oct",
+        "unescoCount": 2,
+        "officialSources": [
+          {
+            "authority": "National Tourism Administration, DPRK",
+            "url": "https://www.tourismdprk.gov.kp"
+          },
+          {
+            "authority": "UNESCO World Heritage Centre — DPR Korea",
+            "url": "https://whc.unesco.org/en/statesparties/kp"
+          }
+        ],
+        "tagline": "Granite Peaks, Caldera Lakes & Koryo Heritage"
+      }
     },
     "KR": {
       "name": "Հարավային Կորեա",
@@ -1371,7 +1725,22 @@
           "title": "Հարավային Կորեա — Անկախ հանձնաժողով",
           "body": "Սեուլ (2005-01-01)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "Apr–May / Sep–Nov",
+        "unescoCount": 17,
+        "officialSources": [
+          {
+            "authority": "VisitKorea (Korea Tourism Organization)",
+            "url": "https://english.visitkorea.or.kr"
+          },
+          {
+            "authority": "UNESCO World Heritage Centre — Republic of Korea",
+            "url": "https://whc.unesco.org/en/statesparties/kr"
+          }
+        ],
+        "tagline": "Celadon Jade, Hanji Paper & Timber Palace Harmony"
+      }
     },
     "KW": {
       "name": "Քուվեյթ",
@@ -1429,7 +1798,22 @@
           "title": "Քուվեյթ — Կառավարական / Նախարարություն",
           "body": "Էլ Քուվեյթ (2024-02-01)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "Nov–Mar",
+        "unescoCount": 0,
+        "officialSources": [
+          {
+            "authority": "Visit Kuwait (Official State Platform)",
+            "url": "https://visitkuwait.gov.kw"
+          },
+          {
+            "authority": "Kuwait Government Online Portal",
+            "url": "https://www.e.gov.kw"
+          }
+        ],
+        "tagline": "Pearl Horizons, Teak Dhow Craft & Gulf Modernism"
+      }
     },
     "KZ": {
       "name": "Ղազախստան",
@@ -1487,7 +1871,22 @@
           "title": "Ղազախստան — Անկախ հանձնաժողով",
           "body": "Աստանա (2026-07-01)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "May–Jun / Sep–Oct",
+        "unescoCount": 7,
+        "officialSources": [
+          {
+            "authority": "Kazakhstan Travel (Official Tourism Board)",
+            "url": "https://kazakhstan.travel"
+          },
+          {
+            "authority": "UNESCO World Heritage Centre — Kazakhstan",
+            "url": "https://whc.unesco.org/en/statesparties/kz"
+          }
+        ],
+        "tagline": "Boundless Steppe, Red Canyons & Turquoise Timurid Domes"
+      }
     },
     "LA": {
       "name": "Լաոս",
@@ -1540,7 +1939,22 @@
           "title": "Լաոս — Կառավարական / Նախարարություն",
           "body": "Վիենտյան (2026-02-22)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "Nov–Mar",
+        "unescoCount": 3,
+        "officialSources": [
+          {
+            "authority": "Visit Laos (Ministry of Information, Culture & Tourism)",
+            "url": "https://www.visitlaos.org"
+          },
+          {
+            "authority": "UNESCO World Heritage Centre — Lao PDR",
+            "url": "https://whc.unesco.org/en/statesparties/la"
+          }
+        ],
+        "tagline": "Golden Stupas, Mekong Tranquility & Handloom Silk"
+      }
     },
     "LB": {
       "name": "Լիբանան",
@@ -1598,7 +2012,22 @@
           "title": "Լիբանան — Խառը վերահսկողություն",
           "body": "Բեյրութ (2020-01-01)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "Apr–Jun / Sep–Nov",
+        "unescoCount": 6,
+        "officialSources": [
+          {
+            "authority": "Ministry of Tourism, Lebanon",
+            "url": "https://mot.gov.lb"
+          },
+          {
+            "authority": "UNESCO World Heritage Centre — Lebanon",
+            "url": "https://whc.unesco.org/en/statesparties/lb"
+          }
+        ],
+        "tagline": "Cedar Valleys, Honey-Limestone Temples & Phoenician Ports"
+      }
     },
     "LK": {
       "name": "Շրի Լանկա",
@@ -1656,7 +2085,22 @@
           "title": "Շրի Լանկա — Անկախ հանձնաժողով",
           "body": "Կոլոմբո (2005-01-01)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "Dec–Apr (West/South) · May–Sep (East)",
+        "unescoCount": 8,
+        "officialSources": [
+          {
+            "authority": "Sri Lanka Tourism Promotion Bureau",
+            "url": "https://www.srilanka.travel"
+          },
+          {
+            "authority": "UNESCO World Heritage Centre — Sri Lanka",
+            "url": "https://whc.unesco.org/en/statesparties/lk"
+          }
+        ],
+        "tagline": "Ancient Stupas, Cloud-Forest Hills & Coastal Spice Forts"
+      }
     },
     "MM": {
       "name": "Մյանմա",
@@ -1714,7 +2158,22 @@
           "title": "Մյանմա — Կառավարական / Նախարարություն",
           "body": "Նայպյիդաու (2022-03-01)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "Nov–Feb",
+        "unescoCount": 2,
+        "officialSources": [
+          {
+            "authority": "Ministry of Hotels & Tourism, Myanmar",
+            "url": "https://tourism.gov.mm"
+          },
+          {
+            "authority": "UNESCO World Heritage Centre — Myanmar",
+            "url": "https://whc.unesco.org/en/statesparties/mm"
+          }
+        ],
+        "tagline": "Golden Stupas, Brick Temple Plains & Lacquer Craft"
+      }
     },
     "MN": {
       "name": "Մոնղոլիա",
@@ -1772,7 +2231,22 @@
           "title": "Մոնղոլիա — Անկախ հանձնաժողով",
           "body": "Ուլան Բատոր (2024-06-01)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "Jun–Sep",
+        "unescoCount": 6,
+        "officialSources": [
+          {
+            "authority": "Go Mongolia (Official Tourism Portal)",
+            "url": "https://www.gomongolia.gov.mn"
+          },
+          {
+            "authority": "UNESCO World Heritage Centre — Mongolia",
+            "url": "https://whc.unesco.org/en/statesparties/mn"
+          }
+        ],
+        "tagline": "Eternal Blue Skies, Steppe Monasteries & Nomadic Harmony"
+      }
     },
     "MV": {
       "name": "Մալդիվներ",
@@ -1830,7 +2304,22 @@
           "title": "Մալդիվներ — Անկախ հանձնաժողով",
           "body": "Մալե (2024-04-01)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "Nov–Apr",
+        "unescoCount": 0,
+        "officialSources": [
+          {
+            "authority": "Visit Maldives (Official Tourism Corp)",
+            "url": "https://visitmaldives.com"
+          },
+          {
+            "authority": "Ministry of Tourism, Maldives",
+            "url": "https://www.tourism.gov.mv"
+          }
+        ],
+        "tagline": "Coral Stone Craft, Turquoise Atolls & Ocean Heritage"
+      }
     },
     "MY": {
       "name": "Մալայզիա",
@@ -1888,7 +2377,26 @@
           "title": "Մալայզիա — Անկախ հանձնաժողով",
           "body": "Կուալա Լումպուր (2022-12-01)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "Mar–Oct",
+        "unescoCount": 5,
+        "officialSources": [
+          {
+            "authority": "Tourism Malaysia (Official Portal)",
+            "url": "https://www.malaysia.travel"
+          },
+          {
+            "authority": "Ministry of Tourism, Arts & Culture (MOTAC)",
+            "url": "https://www.motac.gov.my"
+          },
+          {
+            "authority": "UNESCO World Heritage Centre — Malaysia",
+            "url": "https://whc.unesco.org/en/statesparties/my"
+          }
+        ],
+        "tagline": "Twin Star Spires, Heritage Shophouses & Borneo Peaks"
+      }
     },
     "NP": {
       "name": "Նեպալ",
@@ -1946,7 +2454,22 @@
           "title": "Նեպալ — Անկախ հանձնաժողով",
           "body": "Կատմանդու (2026-01-25)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "Oct–Nov / Mar–May",
+        "unescoCount": 4,
+        "officialSources": [
+          {
+            "authority": "Nepal Tourism Board (Official Portal)",
+            "url": "https://ntb.gov.np"
+          },
+          {
+            "authority": "UNESCO World Heritage Centre — Nepal",
+            "url": "https://whc.unesco.org/en/statesparties/np"
+          }
+        ],
+        "tagline": "Carved Newar Pagodas, Sacred Stupas & Soaring Himalaya"
+      }
     },
     "OM": {
       "name": "Օման",
@@ -2004,7 +2527,26 @@
           "title": "Օման — Կառավարական / Նախարարություն",
           "body": "Մասկատ (2023-11-01)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "Oct–Mar",
+        "unescoCount": 5,
+        "officialSources": [
+          {
+            "authority": "Ministry of Heritage & Tourism, Oman",
+            "url": "https://mht.gov.om"
+          },
+          {
+            "authority": "Oman Government Portal",
+            "url": "https://www.gov.om"
+          },
+          {
+            "authority": "UNESCO World Heritage Centre — Oman",
+            "url": "https://whc.unesco.org/en/statesparties/om"
+          }
+        ],
+        "tagline": "Frankincense Coasts, Emerald Wadis & Honey-Sand Forts"
+      }
     },
     "PH": {
       "name": "Ֆիլիպիններ",
@@ -2062,7 +2604,26 @@
           "title": "Ֆիլիպիններ — Անկախ հանձնաժողով",
           "body": "Մանիլա (2025-05-12)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "Dec–May",
+        "unescoCount": 6,
+        "officialSources": [
+          {
+            "authority": "Department of Tourism, Philippines",
+            "url": "https://tourism.gov.ph"
+          },
+          {
+            "authority": "Tourism Promotions Board, Philippines",
+            "url": "https://tpb.gov.ph"
+          },
+          {
+            "authority": "UNESCO World Heritage Centre — Philippines",
+            "url": "https://whc.unesco.org/en/statesparties/ph"
+          }
+        ],
+        "tagline": "Emerald Rice Terraces, Coral Baroque & Island Warmth"
+      }
     },
     "PK": {
       "name": "Պակիստան",
@@ -2120,7 +2681,22 @@
           "title": "Պակիստան — Անկախ հանձնաժողով",
           "body": "Իսլամաբադ (2024-04-01)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "Oct–Apr (Plains) · May–Oct (North)",
+        "unescoCount": 6,
+        "officialSources": [
+          {
+            "authority": "Pakistan Tourism Development Corporation",
+            "url": "https://tourism.gov.pk"
+          },
+          {
+            "authority": "UNESCO World Heritage Centre — Pakistan",
+            "url": "https://whc.unesco.org/en/statesparties/pk"
+          }
+        ],
+        "tagline": "Indus Antiquity, Mughal Red Sandstone & Karakoram Valleys"
+      }
     },
     "PS": {
       "name": "Պաղեստին",
@@ -2173,7 +2749,22 @@
           "title": "Պաղեստին — Անկախ հանձնաժողով",
           "body": "Ռամալա (2026-12-27)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "Mar–May / Sep–Nov",
+        "unescoCount": 5,
+        "officialSources": [
+          {
+            "authority": "Ministry of Tourism & Antiquities, Palestine",
+            "url": "https://tourism.ps"
+          },
+          {
+            "authority": "UNESCO World Heritage Centre — Palestine",
+            "url": "https://whc.unesco.org/en/statesparties/ps"
+          }
+        ],
+        "tagline": "Ancient Olive Terraces, Tatreez Stitch & Golden Stone"
+      }
     },
     "QA": {
       "name": "Կատար",
@@ -2231,7 +2822,22 @@
           "title": "Կատար — Խորհրդատվական / ՏԻՄ",
           "body": "Դոհա (2025-11-13)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "Nov–Mar",
+        "unescoCount": 1,
+        "officialSources": [
+          {
+            "authority": "Visit Qatar (Qatar Tourism)",
+            "url": "https://visitqatar.com"
+          },
+          {
+            "authority": "UNESCO World Heritage Centre — Qatar",
+            "url": "https://whc.unesco.org/en/statesparties/qa"
+          }
+        ],
+        "tagline": "Limestone Museums, Pearl Coasts & Desert Rose Geometry"
+      }
     },
     "SA": {
       "name": "Սաուդյան Արաբիա",
@@ -2284,7 +2890,26 @@
           "title": "Սաուդյան Արաբիա — Խորհրդատվական / ՏԻՄ",
           "body": "Ալ-Ռիադ (2020-10-01)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "Nov–Mar (Plains) · Jun–Sep (Asir Peaks)",
+        "unescoCount": 8,
+        "officialSources": [
+          {
+            "authority": "Visit Saudi (Official Tourism Portal)",
+            "url": "https://www.visitsaudi.com"
+          },
+          {
+            "authority": "Ministry of Tourism, Saudi Arabia",
+            "url": "https://www.tourism.sa"
+          },
+          {
+            "authority": "UNESCO World Heritage Centre — Saudi Arabia",
+            "url": "https://whc.unesco.org/en/statesparties/sa"
+          }
+        ],
+        "tagline": "Nabataean Cliffs, Najdi Mud Brick & Red Sea Horizons"
+      }
     },
     "SG": {
       "name": "Սինգապուր",
@@ -2342,7 +2967,22 @@
           "title": "Սինգապուր — Կառավարական / Նախարարություն",
           "body": "Սինգապուր (2025-05-03)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "Feb–Apr (Year-round)",
+        "unescoCount": 1,
+        "officialSources": [
+          {
+            "authority": "Visit Singapore (Tourism Board)",
+            "url": "https://www.visitsingapore.com"
+          },
+          {
+            "authority": "UNESCO World Heritage Centre — Singapore",
+            "url": "https://whc.unesco.org/en/statesparties/sg"
+          }
+        ],
+        "tagline": "Garden Skyways, Peranakan Tiles & Maritime Precision"
+      }
     },
     "SY": {
       "name": "Սիրիա",
@@ -2395,7 +3035,22 @@
           "title": "Սիրիա — Խորհրդատվական / ՏԻՄ",
           "body": "Դամասկոս (2025-12-18)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "Mar–May / Sep–Nov",
+        "unescoCount": 6,
+        "officialSources": [
+          {
+            "authority": "Ministry of Tourism, Syria",
+            "url": "https://mots.gov.sy"
+          },
+          {
+            "authority": "UNESCO World Heritage Centre — Syria",
+            "url": "https://whc.unesco.org/en/statesparties/sy"
+          }
+        ],
+        "tagline": "Ablaq Striped Stone, Colonnades & Oasis Antiquities"
+      }
     },
     "TH": {
       "name": "Թաիլանդ",
@@ -2453,7 +3108,22 @@
           "title": "Թաիլանդ — Անկախ հանձնաժողով",
           "body": "Բանգկոկ (2024-07-26)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "Nov–Feb",
+        "unescoCount": 9,
+        "officialSources": [
+          {
+            "authority": "Tourism Authority of Thailand",
+            "url": "https://www.tourismthailand.org"
+          },
+          {
+            "authority": "UNESCO World Heritage Centre — Thailand",
+            "url": "https://whc.unesco.org/en/statesparties/th"
+          }
+        ],
+        "tagline": "Gilded Spires, Emerald Limestone Bays & Silk Craft"
+      }
     },
     "TJ": {
       "name": "Տաջիկստան",
@@ -2511,7 +3181,22 @@
           "title": "Տաջիկստան — Կառավարական / Նախարարություն",
           "body": "Դուշանբե (2021-12-01)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "Jun–Sep",
+        "unescoCount": 4,
+        "officialSources": [
+          {
+            "authority": "See Tajikistan (Tourism Committee)",
+            "url": "https://seetajikistan.com"
+          },
+          {
+            "authority": "UNESCO World Heritage Centre — Tajikistan",
+            "url": "https://whc.unesco.org/en/statesparties/tj"
+          }
+        ],
+        "tagline": "Pamir Sky Valleys, Fann Lakes & Classical Persian Verse"
+      }
     },
     "TL": {
       "name": "Արևելյան Թիմոր",
@@ -2569,7 +3254,22 @@
           "title": "Արևելյան Թիմոր — Անկախ հանձնաժողով",
           "body": "Դիլի (2007-06-01)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "May–Nov",
+        "unescoCount": 0,
+        "officialSources": [
+          {
+            "authority": "Timor-Leste Official Tourism Guide",
+            "url": "https://timorleste.tl"
+          },
+          {
+            "authority": "Government of Timor-Leste Portal",
+            "url": "https://timor-leste.gov.tl"
+          }
+        ],
+        "tagline": "Sacred Uma Lulik Roofs, Coral Coasts & Woven Tais"
+      }
     },
     "TM": {
       "name": "Թուրքմենստան",
@@ -2627,7 +3327,22 @@
           "title": "Թուրքմենստան — Կառավարական / Նախարարություն",
           "body": "Աշխաբադ (2005-01-01)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "Apr–May / Sep–Oct",
+        "unescoCount": 5,
+        "officialSources": [
+          {
+            "authority": "State Committee for Tourism, Turkmenistan",
+            "url": "https://tourism.gov.tm"
+          },
+          {
+            "authority": "UNESCO World Heritage Centre — Turkmenistan",
+            "url": "https://whc.unesco.org/en/statesparties/tm"
+          }
+        ],
+        "tagline": "Parthian Fortresses, White Marble & Tekke Carpet Geometry"
+      }
     },
     "TR": {
       "name": "Թուրքիա",
@@ -2685,7 +3400,22 @@
           "title": "Թուրքիա — Անկախ հանձնաժողով",
           "body": "Անկարա (2018-06-01)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "Apr–May / Sep–Oct",
+        "unescoCount": 21,
+        "officialSources": [
+          {
+            "authority": "GoTürkiye (Official Tourism Portal)",
+            "url": "https://www.goturkiye.com"
+          },
+          {
+            "authority": "UNESCO World Heritage Centre — Türkiye",
+            "url": "https://whc.unesco.org/en/statesparties/tr"
+          }
+        ],
+        "tagline": "Iznik Cobalt, Limestone Terraces & Twin-Continent Grace"
+      }
     },
     "UZ": {
       "name": "Ուզբեկստան",
@@ -2743,7 +3473,22 @@
           "title": "Ուզբեկստան — Անկախ հանձնաժողով",
           "body": "Տաշքենդ (2024-11-01)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "Apr–May / Sep–Oct",
+        "unescoCount": 8,
+        "officialSources": [
+          {
+            "authority": "Uzbekistan Travel (Official Tourism Portal)",
+            "url": "https://uzbekistan.travel"
+          },
+          {
+            "authority": "UNESCO World Heritage Centre — Uzbekistan",
+            "url": "https://whc.unesco.org/en/statesparties/uz"
+          }
+        ],
+        "tagline": "Cobalt Mosaic Madrasas, Silk Road Plazas & Golden Craft"
+      }
     },
     "VN": {
       "name": "Վիետնամ",
@@ -2796,7 +3541,22 @@
           "title": "Վիետնամ — Կառավարական / Նախարարություն",
           "body": "Հանոյ (2021-03-01)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "Oct–Apr (North/South) · Feb–May (Central)",
+        "unescoCount": 9,
+        "officialSources": [
+          {
+            "authority": "Vietnam National Authority of Tourism",
+            "url": "https://vietnam.travel"
+          },
+          {
+            "authority": "UNESCO World Heritage Centre — Vietnam",
+            "url": "https://whc.unesco.org/en/statesparties/vn"
+          }
+        ],
+        "tagline": "Limestone Bays, Lantern Towns & Lacquer Silk Craft"
+      }
     },
     "YE": {
       "name": "Եմեն",
@@ -2854,7 +3614,22 @@
           "title": "Եմեն — Անկախ հանձնաժողով",
           "body": "Սանաա (2019-03-01)"
         }
-      ]
+      ],
+      "portal": {
+        "bestSeason": "Oct–Mar",
+        "unescoCount": 5,
+        "officialSources": [
+          {
+            "authority": "Yemen Tourism Promotion Board",
+            "url": "https://www.yementourism.com"
+          },
+          {
+            "authority": "UNESCO World Heritage Centre — Yemen",
+            "url": "https://whc.unesco.org/en/statesparties/ye"
+          }
+        ],
+        "tagline": "Stained-Glass Tower Houses, Dragon's Blood Trees & Spice Coasts"
+      }
     }
   }
 }

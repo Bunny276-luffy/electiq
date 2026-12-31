@@ -130,6 +130,33 @@ export interface LocaleBundle {
     'sr_West Asia': string
     verified_label: string
     sources_heading: string
+    s1_map_kicker: string
+    s1_capital_kicker: string
+    s1_best_season: string
+    s1_ideal_window: string
+    s1_writing_system: string
+    s1_unesco_label: string
+    s1_heritage_focus: string
+    s1_national_sites: string
+    s1_cultural_natural: string
+    s1_signature_landmarks: string
+    s1_official_sources: string
+    s2_kicker: string
+    s2_origin_lineages: string
+    s2_living_craft: string
+    s2_scripts_voice: string
+    s2_festivals_kicker: string
+    s3_kicker: string
+    s3_subhead: string
+    s4_kicker: string
+    s4_national_monograph: string
+    s4_unesco_pill: string
+    s5_kicker: string
+    s5_capital_label: string
+    s5_craft_label: string
+    s5_slots_label: string
+    s5_official_portals: string
+    s5_neighbors_title: string
     models: Record<EmbModel, string>
     models_short: Record<EmbModel, string>
   }
