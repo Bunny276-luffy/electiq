@@ -1,24 +1,30 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties } from 'react'
 import { useLocation } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
+import Lenis from 'lenis'
+import { ExternalLink, ShieldCheck } from 'lucide-react'
 import type { CountryRecord } from '../types/electiq'
 import type { CountryTechManifest } from '../data/asia48TechManifest'
 import { getCountryPortal } from '../data/countryCulturalPortals48'
-import { formatShortCredit, getCountryPhotoPool, type ResolvedPhoto } from '../components/countries/countryMediaResolver'
+import {
+  formatShortCredit,
+  getCountryPhotoPool,
+  getCountryVideoClipMeta,
+  type ResolvedPhoto,
+} from '../components/countries/countryMediaResolver'
 import { PersistentWebGLStage } from './PersistentWebGLStage'
 import { ParticleOverlayCanvas } from './ParticleOverlayCanvas'
-import { TransitionCurtainPass } from './TransitionCurtainPass'
 import { Stage01OpeningGate } from './stages/Stage01OpeningGate'
-import { Stage02CapitalSoul } from './stages/Stage02CapitalSoul'
-import { Stage03DestinationsReel, type DestinationReelItem } from './stages/Stage03DestinationsReel'
-import { Stage04HeritageShowcase, type HeritageReelItem } from './stages/Stage04HeritageShowcase'
-import { Stage05CulturesFestivals } from './stages/Stage05CulturesFestivals'
-import { Stage06CuisinesFinale } from './stages/Stage06CuisinesFinale'
+import { SplitHorizonPanoramaStage } from '../components/exhibitions/SplitHorizonPanoramaStage'
+import { LivingMotionFilmStage } from '../components/exhibitions/LivingMotionFilmStage'
+import { ExhibitionRenderer } from '../components/exhibitions/ExhibitionRenderer'
+import { MediaVaultLightbox } from '../components/exhibitions/MediaVaultLightbox'
+import type { ExhibitionPlate } from '../components/exhibitions/types'
+import { KineticDisplayTitle } from '../components/KineticTypography'
 import { useMotion } from '../context/MotionContext'
 import { forceReleaseOverlayScrollLock } from '../utils/overlayScrollLock'
+import '../components/exhibitions/exhibitions.css'
 import './asiatica.css'
-
-export type StageNum = 1 | 2 | 3 | 4 | 5 | 6
 
 export type LayoutArchetype =
   | 'mandala'
@@ -42,18 +48,32 @@ export function getVisualArchetype(manifest: CountryTechManifest): LayoutArchety
   return 'atrium'
 }
 
-function parseInitialStage(pathname: string): StageNum {
-  if (/\/(capital|soul)\/?$/.test(pathname)) return 2
-  if (/\/(destinations|regions|divisions)\/?$/.test(pathname)) return 3
-  if (/\/(heritage|rules)\/?$/.test(pathname)) return 4
-  if (/\/(culture|crafts|festivals|formation)\/?$/.test(pathname)) return 5
-  if (/\/(almanac|cuisine|cuisines)\/?$/.test(pathname)) return 6
-  return 1
+type ChapterId = 'overview' | 'motion-film' | 'destinations' | 'heritage' | 'festivals' | 'cuisine'
+
+const CHAPTERS: Array<{ id: ChapterId; label: string }> = [
+  { id: 'overview', label: 'Overview' },
+  { id: 'motion-film', label: 'Motion Film' },
+  { id: 'destinations', label: 'Destinations' },
+  { id: 'heritage', label: 'Heritage' },
+  { id: 'festivals', label: 'Festivals' },
+  { id: 'cuisine', label: 'Cuisine' },
+]
+
+function parseInitialChapter(pathname: string): ChapterId | null {
+  if (/\/(capital|soul)\/?$/.test(pathname)) return 'overview'
+  if (/\/(motion-film|film|video)\/?$/.test(pathname)) return 'motion-film'
+  if (/\/(destinations|regions|divisions)\/?$/.test(pathname)) return 'destinations'
+  if (/\/(heritage|rules)\/?$/.test(pathname)) return 'heritage'
+  if (/\/(culture|crafts|festivals|formation)\/?$/.test(pathname)) return 'festivals'
+  if (/\/(almanac|cuisine|cuisines)\/?$/.test(pathname)) return 'cuisine'
+  return null
 }
 
 function pickCapitalPhoto(
   capital: string,
-  portalCapitalPhoto: { title: string; url: string; width: number; height: number; author: string; license: string; commonsPage: string } | undefined,
+  portalCapitalPhoto:
+    | { title: string; url: string; width: number; height: number; author: string; license: string; commonsPage: string }
+    | undefined,
   heroUrl: string,
   pool: Record<string, ResolvedPhoto>
 ): ResolvedPhoto {
@@ -77,19 +97,27 @@ function pickCapitalPhoto(
   return capMatch ?? entries[0] ?? pool.LM
 }
 
+const HERITAGE_HEADLINES = [
+  'Sacred & Architectural Lineage',
+  'Living Stone & Memory',
+  'Citadels, Sanctuaries & Vaults',
+  'Monumental Craft in Stone & Light',
+  'Timeless Places of Heritage',
+  'Enduring Architectural Voices',
+]
+
 export interface AsiaticaCountryPortalProps {
   country: CountryRecord
   manifest: CountryTechManifest
 }
 
-const TOTAL_PAGES = 6
-
 /**
- * ASIATICA // 48 — Strictly 6 Full-Screen Pages (01 -> 06)
- * • Ironclad `1 Gesture = Exactly 1 Page` inertia-draining wheel/trackpad lock
- * • ZERO multi-scroll sub-steps, ZERO page skipping, ZERO click traps
- * • Zero duplicate image URLs across Stages 01–05
- * • 8 distinct per-country spatial layout archetypes
+ * ASIATICA // 48 — Single Continuous Long-Scroll Monograph Page
+ * • Initial 100vh Opening Gate curtain on arrival (scrollY === 0 lock, dismissed on first scroll/click)
+ * • Fluid Lenis vertical scrolling down Overview → 16:9 Living Motion Film → Destinations → Heritage → Festivals → Cuisine
+ * • Zero locked 100vh slide hijacks, zero squished slivers, zero tilted overlaps
+ * • Balanced 3-column Festivals row & 2×2 Cuisines spread
+ * • Full click-to-open MediaVaultLightbox on every photograph
  */
 export function AsiaticaCountryPortal({ country, manifest }: AsiaticaCountryPortalProps) {
   const location = useLocation()
@@ -97,6 +125,7 @@ export function AsiaticaCountryPortal({ country, manifest }: AsiaticaCountryPort
   const archetype = useMemo(() => getVisualArchetype(manifest), [manifest])
   const portal = useMemo(() => getCountryPortal(country.iso2), [country.iso2])
   const pool = useMemo(() => getCountryPhotoPool(country), [country])
+  const clipMeta = useMemo(() => getCountryVideoClipMeta(country.iso2), [country.iso2])
 
   const heroPhoto = useMemo(
     () => pool[portal.heroMedia.imageKey] ?? pool.SP ?? pool.LM,
@@ -108,82 +137,93 @@ export function AsiaticaCountryPortal({ country, manifest }: AsiaticaCountryPort
     [portal.capital, portal.capitalPhoto, heroPhoto.url, pool]
   )
 
-  // Deduplicated Destinations (Page 03) — excludes Stage 01 hero & Stage 02 capital photo
-  const destItems = useMemo<DestinationReelItem[]>(() => {
+  // Deduplicated Destinations (5 full-frame plates)
+  const destPlates = useMemo<ExhibitionPlate[]>(() => {
     const reserved = new Set<string>([heroPhoto.url, capitalPhoto.url])
     const seen = new Set<string>()
-    const out: DestinationReelItem[] = []
+    const out: ExhibitionPlate[] = []
 
-    const pushItem = (id: string, title: string, region: string, season: string, insight: string, p: ResolvedPhoto) => {
+    const pushPlate = (
+      id: string,
+      title: string,
+      region: string,
+      season: string,
+      insight: string,
+      p: ResolvedPhoto
+    ) => {
       if (seen.has(p.url)) return
       seen.add(p.url)
-      out.push({ id, rank: String(out.length + 1).padStart(2, '0'), title, region, season, insight, url: p.url, credit: formatShortCredit(p) })
+      out.push({
+        id,
+        kicker: `#${String(out.length + 1).padStart(2, '0')} · ${region} · ${season}`,
+        title,
+        description: insight,
+        url: p.url,
+        alt: title,
+        credit: formatShortCredit(p),
+        commonsPage: p.commonsPage,
+        license: p.license,
+      })
     }
 
     for (const mv of portal.mostVisited5) {
       const p = pool[mv.photoKey] ?? pool.LM
-      // Restore IN #01 Taj Mahal using distinct sunrise photo so Page 01 & Page 03 never share the same URL!
       if (country.iso2 === 'IN' && mv.rank === '#01' && portal.destTajPhoto?.url) {
         const dt = portal.destTajPhoto
-        pushItem(
-          mv.slotId,
-          mv.photoTitle,
-          mv.regionBadge,
-          mv.bestSeason,
-          mv.insight,
-          {
-            key: 'SP',
-            title: dt.title,
-            url: dt.url,
-            width: dt.width,
-            height: dt.height,
-            author: dt.author,
-            license: dt.license,
-            commonsPage: dt.commonsPage,
-          }
-        )
+        pushPlate(mv.slotId, mv.photoTitle, mv.regionBadge, mv.bestSeason, mv.insight, {
+          key: 'SP',
+          title: dt.title,
+          url: dt.url,
+          width: dt.width,
+          height: dt.height,
+          author: dt.author,
+          license: dt.license,
+          commonsPage: dt.commonsPage,
+        })
         continue
       }
       if (reserved.has(p.url)) continue
-      pushItem(mv.slotId, mv.photoTitle, mv.regionBadge, mv.bestSeason, mv.insight, p)
+      pushPlate(mv.slotId, mv.photoTitle, mv.regionBadge, mv.bestSeason, mv.insight, p)
     }
-    // Fill up to 5 cards from unused pool entries if hero/capital trimmed too many
+
     if (out.length < 5) {
       for (const p of Object.values(pool)) {
         if (out.length >= 5) break
         if (reserved.has(p.url) || seen.has(p.url)) continue
-        pushItem(`dest-fill-${p.key}`, p.title, portal.subregion, portal.bestSeason, portal.overview, p)
+        pushPlate(`dest-fill-${p.key}`, p.title, portal.subregion, portal.bestSeason, portal.overview, p)
       }
     }
     return out.slice(0, 5)
-  }, [portal, pool, heroPhoto.url, capitalPhoto.url])
+  }, [country.iso2, portal, pool, heroPhoto.url, capitalPhoto.url])
 
-  // Deduplicated Heritage (Page 04) — excludes Stage 01 hero & Stage 02 capital, prefers distinct URLs from Stage 03
-  const herItems = useMemo<HeritageReelItem[]>(() => {
+  // Deduplicated Heritage (4 full-frame plates)
+  const heritagePlates = useMemo<ExhibitionPlate[]>(() => {
     const reserved = new Set<string>([heroPhoto.url, capitalPhoto.url])
-    const destSet = new Set(destItems.map((d) => d.url))
+    const destSet = new Set(destPlates.map((d) => d.url))
     const seen = new Set<string>()
-    const primary: HeritageReelItem[] = []
-    const secondary: HeritageReelItem[] = []
+    const primary: ExhibitionPlate[] = []
+    const secondary: ExhibitionPlate[] = []
 
     for (const h of portal.heritageSites5) {
       const p = pool[h.photoKey] ?? pool.SP ?? pool.LM
       if (reserved.has(p.url) || seen.has(p.url)) continue
       seen.add(p.url)
-      const item: HeritageReelItem = {
+      const plate: ExhibitionPlate = {
         id: h.slotId,
-        roman: h.roman,
+        kicker: `${h.roman} · ${h.era}`,
         title: h.photoTitle,
-        era: h.era,
-        significance: h.significance,
-        isUnesco: h.isUnesco,
-        photo: p,
+        description: h.significance,
+        url: p.url,
+        alt: h.photoTitle,
+        badge: h.isUnesco ? 'UNESCO' : undefined,
+        credit: formatShortCredit(p),
+        commonsPage: p.commonsPage,
+        license: p.license,
       }
-      if (destSet.has(p.url)) secondary.push(item)
-      else primary.push(item)
+      if (destSet.has(p.url)) secondary.push(plate)
+      else primary.push(plate)
     }
 
-    // Also pull unused pool photos before reusing any Stage 03 image
     for (const p of Object.values(pool)) {
       if (primary.length >= 4) break
       if (reserved.has(p.url) || destSet.has(p.url) || seen.has(p.url)) continue
@@ -191,93 +231,138 @@ export function AsiaticaCountryPortal({ country, manifest }: AsiaticaCountryPort
       const romans = ['I', 'II', 'III', 'IV', 'V']
       primary.push({
         id: `her-fill-${p.key}`,
-        roman: romans[primary.length] ?? 'V',
+        kicker: `${romans[primary.length] ?? 'V'} · ${portal.subregion}`,
         title: p.title,
-        era: portal.subregion,
-        significance: portal.capitalStory,
-        isUnesco: false,
-        photo: p,
+        description: portal.capitalStory,
+        url: p.url,
+        alt: p.title,
+        credit: formatShortCredit(p),
+        commonsPage: p.commonsPage,
+        license: p.license,
       })
     }
 
     return [...primary, ...secondary].slice(0, 4)
-  }, [portal, pool, heroPhoto.url, capitalPhoto.url, destItems])
+  }, [portal, pool, heroPhoto.url, capitalPhoto.url, destPlates])
 
-  // Stage 05 excludes all URLs used in Stages 01–04
-  const excludedForStage5 = useMemo(() => {
-    const s = new Set<string>([heroPhoto.url, capitalPhoto.url])
-    destItems.forEach((d) => s.add(d.url))
-    herItems.forEach((h) => s.add(h.photo.url))
-    return s
-  }, [heroPhoto.url, capitalPhoto.url, destItems, herItems])
+  // Festivals (clean 3-column row, excludes Stages 01–04 URLs when picking fallbacks)
+  const festivalPlates = useMemo<ExhibitionPlate[]>(() => {
+    const usedSoFar = new Set<string>([heroPhoto.url, capitalPhoto.url])
+    destPlates.forEach((d) => usedSoFar.add(d.url))
+    heritagePlates.forEach((h) => usedSoFar.add(h.url))
+    const unusedPool = Object.values(pool).filter((p) => !usedSoFar.has(p.url))
+    const fallbackList = unusedPool.length > 0 ? unusedPool : Object.values(pool)
+    let fbIdx = 0
 
-  const [stage, setStage] = useState<StageNum>(() => parseInitialStage(location.pathname))
-  const [direction, setDirection] = useState<1 | -1>(1)
-  const [wiping, setWiping] = useState(false)
-
-  // Ironclad inertia-draining gesture lock refs
-  const lockUntilRef = useRef<number>(0)
-  const gestureActiveRef = useRef<boolean>(false)
-  const gestureIdleTimerRef = useRef<number | null>(null)
-  const stageRef = useRef<StageNum>(stage)
-  stageRef.current = stage
-
-  const touchStartRef = useRef<{ x: number; y: number } | null>(null)
-  const wipeTimerRef = useRef<number | null>(null)
-  const swapTimerRef = useRef<number | null>(null)
-
-  const goToStage = useCallback(
-    (nextRaw: number) => {
-      const next = Math.max(1, Math.min(TOTAL_PAGES, nextRaw)) as StageNum
-      const cur = stageRef.current
-      if (next === cur) return
-
-      setDirection(next > cur ? 1 : -1)
-      if (wipeTimerRef.current) window.clearTimeout(wipeTimerRef.current)
-      if (swapTimerRef.current) window.clearTimeout(swapTimerRef.current)
-
-      if (!reduced) {
-        setWiping(true)
-        swapTimerRef.current = window.setTimeout(() => {
-          setStage(next)
-        }, 150)
-        wipeTimerRef.current = window.setTimeout(() => {
-          setWiping(false)
-        }, 390)
-      } else {
-        setStage(next)
+    return portal.festivals.slice(0, 3).map((f, i) => {
+      let url = f.photoUrl
+      let credit = f.credit
+      let commonsPage = f.commonsPage
+      if (!url) {
+        const fb = fallbackList[fbIdx % fallbackList.length] ?? pool.LM
+        url = fb.url
+        credit = formatShortCredit(fb)
+        commonsPage = fb.commonsPage
+        fbIdx++
       }
-    },
-    [reduced]
+      return {
+        id: `${country.iso2}-fest-${i}`,
+        kicker: `${String(i + 1).padStart(2, '0')} · ${f.season}`,
+        title: f.name,
+        description: f.celebration,
+        url,
+        alt: `${f.name} — ${country.name}`,
+        credit,
+        commonsPage,
+        license: f.license,
+      }
+    })
+  }, [country.iso2, country.name, portal.festivals, pool, heroPhoto.url, capitalPhoto.url, destPlates, heritagePlates])
+
+  // Cuisines (balanced 2×2 spread = 4 items)
+  const cuisinePlates = useMemo<ExhibitionPlate[]>(() => {
+    return (portal.cuisines ?? []).slice(0, 4).map((dish, idx) => ({
+      id: `${country.iso2}-dish-${idx}`,
+      kicker: `${String(idx + 1).padStart(2, '0')} · ${dish.regionOrOrigin}`,
+      title: dish.name,
+      description: dish.description,
+      url: dish.photoUrl || pool.LM.url,
+      alt: `${dish.name} — ${country.name}`,
+      credit: dish.credit,
+      commonsPage: dish.commonsPage,
+      license: dish.license,
+    }))
+  }, [country.iso2, country.name, portal.cuisines, pool.LM.url])
+
+  // Unified lightbox state across every photograph on the page
+  const [lightboxState, setLightboxState] = useState<{ items: ExhibitionPlate[]; index: number } | null>(null)
+  const openLightbox = useCallback((items: ExhibitionPlate[], index: number) => {
+    if (items.length === 0) return
+    setLightboxState({ items, index })
+  }, [])
+
+  const heroPlate = useMemo<ExhibitionPlate>(
+    () => ({
+      id: `${country.iso2}-hero`,
+      kicker: `${manifest.subregion} · ${portal.capital}`,
+      title: portal.heroMedia.imageTitle,
+      description: portal.tagline,
+      url: heroPhoto.url,
+      alt: portal.heroMedia.imageTitle,
+      credit: formatShortCredit(heroPhoto),
+      commonsPage: heroPhoto.commonsPage,
+      license: heroPhoto.license,
+    }),
+    [country.iso2, manifest.subregion, portal.capital, portal.heroMedia.imageTitle, portal.tagline, heroPhoto]
   )
 
-  // Reset cleanly when switching countries
-  useEffect(() => {
-    const start = parseInitialStage(location.pathname)
-    setStage(start)
-    stageRef.current = start
-    lockUntilRef.current = 0
-    gestureActiveRef.current = false
-    window.scrollTo(0, 0)
-  }, [country.iso2, location.pathname])
+  const capitalPlate = useMemo<ExhibitionPlate>(
+    () => ({
+      id: `${country.iso2}-capital`,
+      kicker: `Capital · ${portal.capital}`,
+      title: capitalPhoto.title,
+      description: portal.capitalStory,
+      url: capitalPhoto.url,
+      alt: capitalPhoto.title,
+      credit: formatShortCredit(capitalPhoto),
+      commonsPage: capitalPhoto.commonsPage,
+      license: capitalPhoto.license,
+    }),
+    [country.iso2, portal.capital, portal.capitalStory, capitalPhoto]
+  )
 
-  // Lock viewport strictly to 100vw × 100vh (and release any lingering Global showreel wheel lock!)
+  // Initial 100vh Opening Gate Curtain — dismissed on first scroll/wheel/key/touch/click
+  const initialDeepChapter = parseInitialChapter(location.pathname)
+  const [curtainDismissed, setCurtainDismissed] = useState<boolean>(() => Boolean(initialDeepChapter))
+  const [scrollProgress, setScrollProgress] = useState(0)
+  const [activeChapter, setActiveChapter] = useState<ChapterId>(initialDeepChapter ?? 'overview')
+  const lenisRef = useRef<Lenis | null>(null)
+  const curtainDismissedRef = useRef(curtainDismissed)
+  curtainDismissedRef.current = curtainDismissed
+
+  // Ensure any lingering global overlay lock is released & unlock natural vertical scrolling
   useEffect(() => {
     forceReleaseOverlayScrollLock()
-    const prevHtmlOv = document.documentElement.style.overflow
-    const prevBodyOv = document.body.style.overflow
-    document.documentElement.style.overflow = 'hidden'
-    document.body.style.overflow = 'hidden'
+    document.documentElement.style.overflow = ''
+    document.body.style.overflow = ''
     return () => {
-      document.documentElement.style.overflow = prevHtmlOv
-      document.body.style.overflow = prevBodyOv
-      if (wipeTimerRef.current) window.clearTimeout(wipeTimerRef.current)
-      if (swapTimerRef.current) window.clearTimeout(swapTimerRef.current)
-      if (gestureIdleTimerRef.current) window.clearTimeout(gestureIdleTimerRef.current)
+      document.documentElement.style.overflow = ''
+      document.body.style.overflow = ''
     }
   }, [])
 
-  // Update page title cleanly
+  // Reset state on country navigation
+  useEffect(() => {
+    const deep = parseInitialChapter(location.pathname)
+    setCurtainDismissed(Boolean(deep))
+    curtainDismissedRef.current = Boolean(deep)
+    setActiveChapter(deep ?? 'overview')
+    setScrollProgress(0)
+    setLightboxState(null)
+    window.scrollTo(0, 0)
+  }, [country.iso2, location.pathname])
+
+  // Page title
   useEffect(() => {
     document.title = `${country.name} (${manifest.nativeName}) — ASIATICA // 48`
     return () => {
@@ -285,75 +370,137 @@ export function AsiaticaCountryPortal({ country, manifest }: AsiaticaCountryPort
     }
   }, [country.name, manifest.nativeName])
 
-  // Ironclad 1-Gesture = Exactly-1-Page wheel/trackpad/keyboard/touch handler
+  // Initialize Lenis smooth vertical scrolling (continuous long-scroll, zero 100vh slide hijack!)
   useEffect(() => {
-    const triggerStep = (delta: 1 | -1) => {
-      const now = Date.now()
-      if (now < lockUntilRef.current) return
-      lockUntilRef.current = now + 900
-      goToStage(stageRef.current + delta)
+    if (reduced || typeof window === 'undefined') return
+    let lenis: Lenis | null = null
+    let rafId = 0
+    try {
+      lenis = new Lenis({
+        duration: 1.05,
+        easing: (t) => 1 - Math.pow(1 - t, 3),
+        smoothWheel: true,
+        touchMultiplier: 1.4,
+      })
+      lenisRef.current = lenis
+      ;(window as unknown as { __electiqLenis?: Lenis | null }).__electiqLenis = lenis
+
+      const raf = (time: number) => {
+        lenis?.raf(time)
+        rafId = window.requestAnimationFrame(raf)
+      }
+      rafId = window.requestAnimationFrame(raf)
+    } catch {
+      lenisRef.current = null
+    }
+
+    return () => {
+      if (rafId) window.cancelAnimationFrame(rafId)
+      lenis?.destroy()
+      lenisRef.current = null
+      if ((window as unknown as { __electiqLenis?: Lenis | null }).__electiqLenis === lenis) {
+        ;(window as unknown as { __electiqLenis?: Lenis | null }).__electiqLenis = null
+      }
+    }
+  }, [reduced, country.iso2])
+
+  // Hold scrollY === 0 while the initial 100vh Opening Gate is visible, dismiss on first gesture!
+  useEffect(() => {
+    if (curtainDismissed) return
+    window.scrollTo(0, 0)
+    lenisRef.current?.stop?.()
+
+    const dismiss = () => {
+      if (curtainDismissedRef.current) return
+      curtainDismissedRef.current = true
+      setCurtainDismissed(true)
+      window.scrollTo(0, 0)
+      lenisRef.current?.start?.()
     }
 
     const onWheel = (e: WheelEvent) => {
-      const dx = Number(e.deltaX) || 0
-      const dy = Number(e.deltaY) || 0
-      const primary = Math.abs(dx) > Math.abs(dy) ? dx : dy
-      if (Math.abs(primary) < 22) return
+      if (Math.abs(e.deltaY) < 8) return
       e.preventDefault()
-
-      // Extend inertia-draining idle timer on every event in the same burst
-      if (gestureIdleTimerRef.current) window.clearTimeout(gestureIdleTimerRef.current)
-      gestureIdleTimerRef.current = window.setTimeout(() => {
-        gestureActiveRef.current = false
-      }, 180)
-
-      // Drain all trailing trackpad deceleration / burst events
-      if (gestureActiveRef.current || Date.now() < lockUntilRef.current) return
-
-      gestureActiveRef.current = true
-      triggerStep(primary > 0 ? 1 : -1)
+      dismiss()
     }
-
+    const onTouchMove = () => dismiss()
     const onKey = (e: KeyboardEvent) => {
       const tag = (e.target as HTMLElement | null)?.tagName
       if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return
-      if (['ArrowDown', 'ArrowRight', 'PageDown'].includes(e.key) || (e.key === ' ' && tag !== 'A')) {
+      if (['ArrowDown', 'PageDown', ' ', 'Enter', 'Escape'].includes(e.key)) {
         e.preventDefault()
-        triggerStep(1)
-      } else if (['ArrowUp', 'ArrowLeft', 'PageUp'].includes(e.key)) {
-        e.preventDefault()
-        triggerStep(-1)
+        dismiss()
       }
     }
 
-    const onTouchStart = (e: TouchEvent) => {
-      const t = e.touches[0]
-      if (t) touchStartRef.current = { x: t.clientX, y: t.clientY }
-    }
-
-    const onTouchEnd = (e: TouchEvent) => {
-      const s = touchStartRef.current
-      const t = e.changedTouches[0]
-      touchStartRef.current = null
-      if (!s || !t) return
-      const dx = s.x - t.clientX
-      const dy = s.y - t.clientY
-      const primary = Math.abs(dx) > Math.abs(dy) ? dx : dy
-      if (primary > 36) triggerStep(1)
-      else if (primary < -36) triggerStep(-1)
-    }
-
+    const prevOv = document.body.style.overflow
+    document.body.style.overflow = 'hidden'
     window.addEventListener('wheel', onWheel, { passive: false })
+    window.addEventListener('touchmove', onTouchMove, { passive: true })
     window.addEventListener('keydown', onKey)
-    window.addEventListener('touchstart', onTouchStart, { passive: true })
-    window.addEventListener('touchend', onTouchEnd, { passive: true })
+
     return () => {
+      document.body.style.overflow = prevOv
       window.removeEventListener('wheel', onWheel)
+      window.removeEventListener('touchmove', onTouchMove)
       window.removeEventListener('keydown', onKey)
-      window.removeEventListener('touchstart', onTouchStart)
-      window.removeEventListener('touchend', onTouchEnd)
+      lenisRef.current?.start?.()
     }
-  }, [goToStage])
+  }, [curtainDismissed])
+
+  // Scroll to deep-linked chapter on initial load (e.g. /country/IN/destinations)
+  useEffect(() => {
+    const deep = parseInitialChapter(location.pathname)
+    if (!deep || deep === 'overview') return
+    const timer = window.setTimeout(() => {
+      const el = document.getElementById(deep)
+      if (!el) return
+      if (lenisRef.current) lenisRef.current.scrollTo(el, { offset: -76, immediate: true })
+      else el.scrollIntoView({ behavior: 'auto', block: 'start' })
+    }, 120)
+    return () => window.clearTimeout(timer)
+  }, [location.pathname, country.iso2])
+
+  // Continuous scroll progress hairline + active chapter spy
+  useEffect(() => {
+    const onScroll = () => {
+      const doc = document.documentElement
+      const maxScroll = Math.max(1, doc.scrollHeight - window.innerHeight)
+      setScrollProgress(Math.max(0, Math.min(1, window.scrollY / maxScroll)))
+
+      const probeY = window.scrollY + 220
+      let current: ChapterId = 'overview'
+      for (const ch of CHAPTERS) {
+        const el = document.getElementById(ch.id)
+        if (el && el.offsetTop <= probeY) {
+          current = ch.id
+        }
+      }
+      setActiveChapter(current)
+    }
+
+    onScroll()
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => window.removeEventListener('scroll', onScroll)
+  }, [country.iso2, curtainDismissed])
+
+  const jumpToChapter = useCallback((id: ChapterId) => {
+    if (!curtainDismissedRef.current) {
+      curtainDismissedRef.current = true
+      setCurtainDismissed(true)
+      lenisRef.current?.start?.()
+    }
+    setActiveChapter(id)
+    window.setTimeout(() => {
+      const el = document.getElementById(id)
+      if (!el) return
+      if (lenisRef.current) {
+        lenisRef.current.scrollTo(el, { offset: -84, duration: 0.9 })
+      } else {
+        el.scrollIntoView({ behavior: 'smooth', block: 'start' })
+      }
+    }, 30)
+  }, [])
 
   const cssVars = useMemo(
     () =>
@@ -370,112 +517,322 @@ export function AsiaticaCountryPortal({ country, manifest }: AsiaticaCountryPort
     [manifest]
   )
 
-  const progressFrac = (stage - 1) / (TOTAL_PAGES - 1)
+  const destMethod = manifest.pageMethods[1]
+  const heritageMethod = manifest.pageMethods[2]
+  const heritageHeading = HERITAGE_HEADLINES[manifest.order % HERITAGE_HEADLINES.length]
 
   return (
     <div
-      className={`as-deck-shell as-arch-${archetype}`}
+      className={`as-long-shell as-arch-${archetype}`}
       data-asiatica-portal={manifest.iso2}
-      data-presentation-deck="true"
+      data-long-scroll-portal="true"
       data-surface-mode={manifest.surfaceMode}
-      data-active-stage={stage}
-      data-active-step={stage}
-      data-total-steps={TOTAL_PAGES}
       data-archetype={archetype}
+      data-curtain-active={curtainDismissed ? 'false' : 'true'}
       style={cssVars}
     >
       <PersistentWebGLStage manifest={manifest} />
-      <ParticleOverlayCanvas manifest={manifest} scrollProgress={progressFrac} />
-      <TransitionCurtainPass active={wiping} manifest={manifest} />
+      <ParticleOverlayCanvas manifest={manifest} scrollProgress={scrollProgress} />
 
-      {/* Top Subtle Presentation Progress Hairline */}
-      <div className="as-deck-progress" aria-hidden="true">
+      {/* Razor-Thin Continuous Top Scroll-Progress Hairline */}
+      <div className="as-scroll-progress" aria-hidden="true">
         <div
-          className="as-deck-progress-fill"
-          style={{ transform: `scaleX(${Math.max(0.04, progressFrac)})` }}
+          className="as-scroll-progress-fill"
+          style={{ transform: `scaleX(${Math.max(0.02, scrollProgress)})` }}
         />
       </div>
 
-      {/* Active Full-Screen 100vw × 100vh Stage (EXACTLY 6 Pages!) */}
-      <div className="as-deck-viewport">
-        <AnimatePresence mode="wait" custom={direction}>
-          <motion.div
-            key={`${manifest.iso2}-st${stage}`}
-            className="as-deck-slide"
-            initial={
-              reduced
-                ? { opacity: 0 }
-                : archetype === 'emakimono'
-                  ? { opacity: 0, x: direction > 0 ? -40 : 40 }
-                  : { opacity: 0, y: direction > 0 ? 28 : -28 }
-            }
-            animate={{ opacity: 1, x: 0, y: 0 }}
-            exit={
-              reduced
-                ? { opacity: 0 }
-                : archetype === 'emakimono'
-                  ? { opacity: 0, x: direction > 0 ? 40 : -40 }
-                  : { opacity: 0, y: direction > 0 ? -28 : 28 }
-            }
-            transition={{ duration: reduced ? 0.14 : 0.34, ease: [0.22, 1, 0.36, 1] }}
+      {/* Subtle Floating Quick-Jump Chapter Anchors */}
+      <nav className="as-chapter-nav" aria-label={`${country.name} chapter navigation`}>
+        {CHAPTERS.map((ch) => (
+          <button
+            key={ch.id}
+            type="button"
+            className={`as-chapter-pill ${activeChapter === ch.id ? 'is-active' : ''}`}
+            onClick={() => jumpToChapter(ch.id)}
+            aria-current={activeChapter === ch.id ? 'location' : undefined}
           >
-            {stage === 1 && (
-              <Stage01OpeningGate country={country} manifest={manifest} archetype={archetype} />
-            )}
-            {stage === 2 && (
-              <Stage02CapitalSoul
-                country={country}
-                manifest={manifest}
-                archetype={archetype}
-                capitalPhoto={capitalPhoto}
-              />
-            )}
-            {stage === 3 && (
-              <Stage03DestinationsReel
-                country={country}
-                manifest={manifest}
-                archetype={archetype}
-                items={destItems}
-              />
-            )}
-            {stage === 4 && (
-              <Stage04HeritageShowcase
-                country={country}
-                manifest={manifest}
-                archetype={archetype}
-                items={herItems}
-              />
-            )}
-            {stage === 5 && (
-              <Stage05CulturesFestivals
-                country={country}
-                manifest={manifest}
-                archetype={archetype}
-                excludedUrls={excludedForStage5}
-              />
-            )}
-            {stage === 6 && (
-              <Stage06CuisinesFinale country={country} manifest={manifest} archetype={archetype} />
-            )}
-          </motion.div>
-        </AnimatePresence>
-      </div>
+            {ch.label}
+          </button>
+        ))}
+      </nav>
 
-      {/* Pure Passive Right-Edge 6-Page Progress Rail (zero buttons, zero arrows!) */}
-      <aside className="as-passive-rail" aria-hidden="true">
-        <div className="as-passive-dots">
-          {[1, 2, 3, 4, 5, 6].map((n) => (
-            <span
-              key={n}
-              className={`as-passive-dot ${n === stage ? 'is-active' : n < stage ? 'is-done' : ''}`}
-              style={n <= stage ? { background: manifest.accentHex } : undefined}
+      {/* Initial 100vh Opening Gate Curtain (dismissed on first scroll/click) */}
+      <AnimatePresence>
+        {!curtainDismissed && (
+          <motion.div
+            key={`${manifest.iso2}-curtain`}
+            className="as-curtain-overlay"
+            initial={{ opacity: 1 }}
+            exit={reduced ? { opacity: 0 } : { opacity: 0, y: '-8%' }}
+            transition={{ duration: reduced ? 0.16 : 0.55, ease: [0.22, 1, 0.36, 1] }}
+            onClick={() => jumpToChapter('overview')}
+          >
+            <Stage01OpeningGate
+              country={country}
+              manifest={manifest}
+              archetype={archetype}
+              onOpenHeroLightbox={() => openLightbox([heroPlate], 0)}
             />
-          ))}
-        </div>
-        <span className="as-passive-rail-stage">
-          {String(stage).padStart(2, '0')} / 06
-        </span>
-      </aside>
+          </motion.div>
+        )}
+      </AnimatePresence>
+
+      {/* Single Seamless Continuous Long-Scroll Monograph */}
+      <article className="as-long-article" aria-hidden={!curtainDismissed ? true : undefined}>
+        {/* 01 — Compact Hero Masthead + Capital & Civilizational Soul */}
+        <section id="overview" className="as-long-section as-long-overview" data-stage="1" data-chapter="overview">
+          <div className="as-long-hero-banner">
+            <button
+              type="button"
+              className="ex-plate-btn as-long-hero-btn"
+              onClick={() => openLightbox([heroPlate], 0)}
+              aria-label={`View full photograph: ${heroPlate.title}`}
+            >
+              <div className="as-long-hero-frame">
+                <img
+                  src={heroPhoto.url}
+                  alt={portal.heroMedia.imageTitle}
+                  className="as-cover-img"
+                  loading="eager"
+                  decoding="sync"
+                />
+                <div className="as-long-hero-scrim" aria-hidden="true" />
+              </div>
+            </button>
+            <div className="as-long-hero-heading">
+              <div className="as-s1-eyebrow">
+                <img src={country.images.flag.url} alt={`Flag of ${country.name}`} className="as-flag" />
+                <span className="as-kicker">{manifest.subregion} · {portal.capital}</span>
+              </div>
+              <KineticDisplayTitle as="h1" immediate className="as-long-h1">
+                {country.name}
+              </KineticDisplayTitle>
+              <div className="as-s1-native notranslate" translate="no" style={{ color: manifest.accentHex }}>
+                {manifest.nativeName}
+              </div>
+              <p className="as-long-tagline">{portal.tagline}</p>
+            </div>
+          </div>
+
+          <div className="as-long-capital-wrap" data-stage="2">
+            <SplitHorizonPanoramaStage
+              capital={portal.capital}
+              capitalStory={portal.capitalStory}
+              overview={portal.overview}
+              scripts={portal.scripts}
+              languagesLabel={portal.languagesLabel}
+              bestSeason={portal.bestSeason}
+              leadPhoto={capitalPhoto}
+              archetype={archetype}
+              countryIso2={country.iso2}
+              reduced={reduced}
+              onOpenCapitalLightbox={() => openLightbox([capitalPlate], 0)}
+            />
+          </div>
+        </section>
+
+        {/* 02 — Prominent Un-Dimmed 16:9 Living Motion Film Stage */}
+        <section id="motion-film" className="as-long-section as-long-film-section" data-chapter="motion-film">
+          <header className="as-long-section-header">
+            <span className="as-kicker">02 · Living Motion Film</span>
+            <KineticDisplayTitle as="h2" immediate className="as-stage-title-sm">
+              {`${country.name} in Motion`}
+            </KineticDisplayTitle>
+            <p className="as-long-section-sub">
+              {clipMeta?.isVerifiedScenic
+                ? 'Verified scenic ambient loop sourced from Wikimedia Commons.'
+                : 'Curated 16:9 optical parallax cinema plate rendered over a verified high-resolution landscape.'}
+            </p>
+          </header>
+
+          <LivingMotionFilmStage
+            iso2={country.iso2}
+            countryName={country.name}
+            clip={clipMeta}
+            fallbackImageUrl={heroPhoto.url}
+            fallbackTitle={portal.heroMedia.imageTitle}
+            fallbackCredit={formatShortCredit(heroPhoto)}
+            accentHex={manifest.accentHex}
+            reduced={reduced}
+          />
+        </section>
+
+        {/* 03 — Iconic & Most-Visited Destinations (varied image-safe choreography) */}
+        <section
+          id="destinations"
+          className="as-long-section"
+          data-stage="3"
+          data-chapter="destinations"
+          data-visual-method={destMethod}
+          data-destinations-bento={country.iso2}
+        >
+          <header className="as-long-section-header">
+            <span className="as-kicker">03 · Iconic &amp; Most-Visited Destinations</span>
+            <KineticDisplayTitle as="h2" immediate className="as-stage-title-sm">
+              {`${country.name} — Signature Horizons`}
+            </KineticDisplayTitle>
+          </header>
+
+          <ExhibitionRenderer
+            method={destMethod}
+            items={destPlates}
+            accentHex={manifest.accentHex}
+            secondaryHex={manifest.secondaryHex}
+            stageKey={`${country.iso2}-dest`}
+            reduced={reduced}
+            nativeHint={manifest.nativeName}
+            onOpenLightbox={(_p, idx, list) => openLightbox(list, idx)}
+          />
+        </section>
+
+        {/* 04 — Architectural & Cultural Heritage (distinct image-safe choreography) */}
+        <section
+          id="heritage"
+          className="as-long-section"
+          data-stage="4"
+          data-chapter="heritage"
+          data-visual-method={heritageMethod}
+          data-heritage-gallery={country.iso2}
+        >
+          <header className="as-long-section-header">
+            <span className="as-kicker">04 · Architectural &amp; Cultural Heritage</span>
+            <KineticDisplayTitle as="h2" immediate className="as-stage-title-sm">
+              {heritageHeading}
+            </KineticDisplayTitle>
+          </header>
+
+          <ExhibitionRenderer
+            method={heritageMethod}
+            items={heritagePlates}
+            accentHex={manifest.accentHex}
+            secondaryHex={manifest.secondaryHex}
+            stageKey={`${country.iso2}-her`}
+            reduced={reduced}
+            nativeHint={manifest.nativeName}
+            onOpenLightbox={(_p, idx, list) => openLightbox(list, idx)}
+          />
+        </section>
+
+        {/* 05 — Living Cultures, Crafts & Festivals (clean 3-column row) */}
+        <section id="festivals" className="as-long-section" data-stage="5" data-chapter="festivals">
+          <header className="as-long-section-header">
+            <span className="as-kicker">05 · Living Cultures, Crafts &amp; Festivals</span>
+            <KineticDisplayTitle as="h2" immediate className="as-stage-title-sm">
+              {portal.livingCrafts.name}
+            </KineticDisplayTitle>
+            <p className="as-long-section-sub">{portal.livingCrafts.summary}</p>
+          </header>
+
+          <div className="ex-festival-grid" data-festivals-grid={country.iso2}>
+            {festivalPlates.map((item, idx) => (
+              <motion.article
+                key={item.id}
+                className="ex-grid-card"
+                initial={reduced ? undefined : { opacity: 0, y: 18 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, amount: 0.14 }}
+                transition={{ duration: 0.42, delay: idx * 0.06, ease: [0.22, 1, 0.36, 1] }}
+              >
+                <button
+                  type="button"
+                  className="ex-plate-btn"
+                  onClick={() => openLightbox(festivalPlates, idx)}
+                  aria-label={`View full photograph: ${item.title}`}
+                >
+                  <div className="ex-frame-16x10">
+                    <img src={item.url} alt={item.alt} className="as-cover-img" loading="lazy" decoding="async" />
+                  </div>
+                </button>
+                <div className="ex-plate-copy">
+                  <span className="as-kicker">{item.kicker}</span>
+                  <h3 className="ex-plate-title">{item.title}</h3>
+                  <p className="ex-plate-desc">{item.description}</p>
+                  {item.credit && <span className="as-credit-mini">{item.credit}</span>}
+                </div>
+              </motion.article>
+            ))}
+          </div>
+        </section>
+
+        {/* 06 — National Cuisines (balanced 2×2 culinary spread) & Official Portals Finale */}
+        <section id="cuisine" className="as-long-section as-long-finale" data-stage="6" data-chapter="cuisine">
+          <header className="as-long-section-header is-row">
+            <div>
+              <span className="as-kicker">06 · National Cuisines &amp; Official Portals</span>
+              <KineticDisplayTitle as="h2" immediate className="as-stage-title-sm">
+                {`Taste of ${country.name}`}
+              </KineticDisplayTitle>
+            </div>
+            <div className="as-s6-header-links">
+              <span className="as-kicker-row">
+                <ShieldCheck size={12} aria-hidden="true" />
+                <span className="as-kicker">Official Portals</span>
+              </span>
+              <div className="as-s6-link-row">
+                {portal.officialSources.slice(0, 3).map((src) => (
+                  <a
+                    key={src.url}
+                    href={src.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="as-official-pill"
+                  >
+                    <span>{src.authority}</span>
+                    <ExternalLink size={11} aria-hidden="true" />
+                  </a>
+                ))}
+              </div>
+            </div>
+          </header>
+
+          <div className="ex-cuisine-grid" data-cuisines-grid={country.iso2}>
+            {cuisinePlates.map((item, idx) => (
+              <motion.article
+                key={item.id}
+                className="ex-grid-card"
+                initial={reduced ? undefined : { opacity: 0, y: 18 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, amount: 0.14 }}
+                transition={{ duration: 0.42, delay: (idx % 2) * 0.06, ease: [0.22, 1, 0.36, 1] }}
+              >
+                <button
+                  type="button"
+                  className="ex-plate-btn"
+                  onClick={() => openLightbox(cuisinePlates, idx)}
+                  aria-label={`View full photograph: ${item.title}`}
+                >
+                  <div className="ex-frame-16x10">
+                    <img src={item.url} alt={item.alt} className="as-cover-img" loading="lazy" decoding="async" />
+                  </div>
+                </button>
+                <div className="ex-plate-copy">
+                  <span className="as-kicker">{item.kicker}</span>
+                  <h3 className="ex-plate-title">{item.title}</h3>
+                  <p className="ex-plate-desc">{item.description}</p>
+                  {item.credit && <span className="as-credit-mini">{item.credit}</span>}
+                </div>
+              </motion.article>
+            ))}
+          </div>
+
+          {portal.conclusion && (
+            <footer className="as-long-conclusion">
+              <blockquote className="as-lead-prose">{portal.conclusion.quote}</blockquote>
+              <p className="as-body-prose" style={{ marginTop: 10 }}>{portal.conclusion.reflection}</p>
+            </footer>
+          )}
+        </section>
+      </article>
+
+      <MediaVaultLightbox
+        items={lightboxState?.items ?? []}
+        activeIndex={lightboxState?.index ?? null}
+        onClose={() => setLightboxState(null)}
+        onChangeIndex={(nextIdx) =>
+          setLightboxState((prev) => (prev ? { ...prev, index: nextIdx } : prev))
+        }
+      />
     </div>
   )
 }

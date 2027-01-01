@@ -19,7 +19,9 @@
       "sizeBytes": 7633508,
       "motionScore": 62.68,
       "frameCount": 1812,
-      "subregion": "West Asia"
+      "subregion": "West Asia",
+      "isVerifiedScenic": false,
+      "fallbackMode": "optical_cinema_motion_stage"
     },
     {
       "iso2": "AF",
@@ -38,7 +40,9 @@
       "sizeBytes": 7698358,
       "motionScore": 23.18,
       "frameCount": 4020,
-      "subregion": "South Asia"
+      "subregion": "South Asia",
+      "isVerifiedScenic": false,
+      "fallbackMode": "optical_cinema_motion_stage"
     },
     {
       "iso2": "AM",
@@ -57,7 +61,9 @@
       "motionScore": 85.91,
       "frameCount": 468,
       "subregion": "West Asia",
-      "country": "Armenia"
+      "country": "Armenia",
+      "isVerifiedScenic": false,
+      "fallbackMode": "optical_cinema_motion_stage"
     },
     {
       "iso2": "AZ",
@@ -76,7 +82,8 @@
       "motionScore": 14.6,
       "frameCount": 208,
       "subregion": "West Asia",
-      "country": "Azerbaijan"
+      "country": "Azerbaijan",
+      "isVerifiedScenic": true
     },
     {
       "iso2": "BD",
@@ -95,7 +102,9 @@
       "sizeBytes": 7088411,
       "motionScore": 76.83,
       "frameCount": 1678,
-      "subregion": "South Asia"
+      "subregion": "South Asia",
+      "isVerifiedScenic": false,
+      "fallbackMode": "optical_cinema_motion_stage"
     },
     {
       "iso2": "BH",
@@ -114,7 +123,8 @@
       "motionScore": 13.04,
       "frameCount": 123,
       "subregion": "West Asia",
-      "country": "Bahrain"
+      "country": "Bahrain",
+      "isVerifiedScenic": true
     },
     {
       "iso2": "BN",
@@ -133,7 +143,9 @@
       "sizeBytes": 2616720,
       "motionScore": 31.49,
       "frameCount": 375,
-      "subregion": "Southeast Asia"
+      "subregion": "Southeast Asia",
+      "isVerifiedScenic": false,
+      "fallbackMode": "optical_cinema_motion_stage"
     },
     {
       "iso2": "BT",
@@ -152,7 +164,9 @@
       "sizeBytes": 10043667,
       "motionScore": 96.35,
       "frameCount": 496,
-      "subregion": "South Asia"
+      "subregion": "South Asia",
+      "isVerifiedScenic": false,
+      "fallbackMode": "optical_cinema_motion_stage"
     },
     {
       "iso2": "CN",
@@ -171,7 +185,8 @@
       "sizeBytes": 5313750,
       "motionScore": 15.24,
       "frameCount": 123,
-      "subregion": "East Asia"
+      "subregion": "East Asia",
+      "isVerifiedScenic": true
     },
     {
       "iso2": "CY",
@@ -190,7 +205,8 @@
       "motionScore": 68.89,
       "frameCount": 1710,
       "subregion": "West Asia",
-      "country": "Cyprus"
+      "country": "Cyprus",
+      "isVerifiedScenic": true
     },
     {
       "iso2": "GE",
@@ -209,7 +225,8 @@
       "sizeBytes": 8657852,
       "motionScore": 109.27,
       "frameCount": 538,
-      "subregion": "West Asia"
+      "subregion": "West Asia",
+      "isVerifiedScenic": true
     },
     {
       "iso2": "ID",
@@ -228,7 +245,8 @@
       "motionScore": 87.27,
       "frameCount": 1529,
       "subregion": "Southeast Asia",
-      "country": "Indonesia"
+      "country": "Indonesia",
+      "isVerifiedScenic": true
     },
     {
       "iso2": "IL",
@@ -247,7 +265,9 @@
       "motionScore": 140.52,
       "frameCount": 675,
       "subregion": "West Asia",
-      "country": "Israel"
+      "country": "Israel",
+      "isVerifiedScenic": false,
+      "fallbackMode": "optical_cinema_motion_stage"
     },
     {
       "iso2": "IN",
@@ -266,7 +286,8 @@
       "motionScore": 53.52,
       "frameCount": 430,
       "subregion": "South Asia",
-      "country": "India"
+      "country": "India",
+      "isVerifiedScenic": true
     },
     {
       "iso2": "IQ",
@@ -285,7 +306,9 @@
       "sizeBytes": 8791013,
       "motionScore": 145.33,
       "frameCount": 1302,
-      "subregion": "West Asia"
+      "subregion": "West Asia",
+      "isVerifiedScenic": false,
+      "fallbackMode": "optical_cinema_motion_stage"
     },
     {
       "iso2": "IR",
@@ -304,7 +327,8 @@
       "motionScore": 38.69,
       "frameCount": 803,
       "subregion": "South Asia",
-      "country": "Iran"
+      "country": "Iran",
+      "isVerifiedScenic": true
     },
     {
       "iso2": "JO",
@@ -323,7 +347,8 @@
       "motionScore": 18.64,
       "frameCount": 371,
       "subregion": "West Asia",
-      "country": "Jordan"
+      "country": "Jordan",
+      "isVerifiedScenic": true
     },
     {
       "iso2": "JP",
@@ -342,7 +367,9 @@
       "motionScore": 43.17,
       "frameCount": 345,
       "subregion": "East Asia",
-      "country": "Japan"
+      "country": "Japan",
+      "isVerifiedScenic": false,
+      "fallbackMode": "optical_cinema_motion_stage"
     },
     {
       "iso2": "KG",
@@ -361,7 +388,9 @@
       "sizeBytes": 3173911,
       "motionScore": 17.78,
       "frameCount": 153,
-      "subregion": "Central Asia"
+      "subregion": "Central Asia",
+      "isVerifiedScenic": false,
+      "fallbackMode": "optical_cinema_motion_stage"
     },
     {
       "iso2": "KH",
@@ -380,7 +409,8 @@
       "motionScore": 45.64,
       "frameCount": 317,
       "subregion": "Southeast Asia",
-      "country": "Cambodia"
+      "country": "Cambodia",
+      "isVerifiedScenic": true
     },
     {
       "iso2": "KP",
@@ -399,7 +429,9 @@
       "motionScore": 136.55,
       "frameCount": 446,
       "subregion": "East Asia",
-      "country": "North Korea"
+      "country": "North Korea",
+      "isVerifiedScenic": false,
+      "fallbackMode": "optical_cinema_motion_stage"
     },
     {
       "iso2": "KR",
@@ -418,7 +450,8 @@
       "motionScore": 13.67,
       "frameCount": 123,
       "subregion": "East Asia",
-      "country": "South Korea"
+      "country": "South Korea",
+      "isVerifiedScenic": true
     },
     {
       "iso2": "KW",
@@ -437,7 +470,8 @@
       "motionScore": 14.84,
       "frameCount": 123,
       "subregion": "West Asia",
-      "country": "Kuwait"
+      "country": "Kuwait",
+      "isVerifiedScenic": true
     },
     {
       "iso2": "KZ",
@@ -456,7 +490,9 @@
       "motionScore": 42.56,
       "frameCount": 585,
       "subregion": "Central Asia",
-      "country": "Kazakhstan"
+      "country": "Kazakhstan",
+      "isVerifiedScenic": false,
+      "fallbackMode": "optical_cinema_motion_stage"
     },
     {
       "iso2": "LA",
@@ -475,7 +511,9 @@
       "motionScore": 24.1,
       "frameCount": 375,
       "subregion": "Southeast Asia",
-      "country": "Laos"
+      "country": "Laos",
+      "isVerifiedScenic": false,
+      "fallbackMode": "optical_cinema_motion_stage"
     },
     {
       "iso2": "LB",
@@ -494,7 +532,9 @@
       "motionScore": 26.76,
       "frameCount": 313,
       "subregion": "West Asia",
-      "country": "Lebanon"
+      "country": "Lebanon",
+      "isVerifiedScenic": false,
+      "fallbackMode": "optical_cinema_motion_stage"
     },
     {
       "iso2": "LK",
@@ -513,7 +553,8 @@
       "sizeBytes": 2679618,
       "motionScore": 74.79,
       "frameCount": 598,
-      "subregion": "South Asia"
+      "subregion": "South Asia",
+      "isVerifiedScenic": true
     },
     {
       "iso2": "MM",
@@ -532,7 +573,8 @@
       "motionScore": 28.82,
       "frameCount": 898,
       "subregion": "Southeast Asia",
-      "country": "Myanmar"
+      "country": "Myanmar",
+      "isVerifiedScenic": true
     },
     {
       "iso2": "MN",
@@ -551,7 +593,9 @@
       "motionScore": 41.96,
       "frameCount": 1811,
       "subregion": "East Asia",
-      "country": "Mongolia"
+      "country": "Mongolia",
+      "isVerifiedScenic": false,
+      "fallbackMode": "optical_cinema_motion_stage"
     },
     {
       "iso2": "MV",
@@ -570,7 +614,9 @@
       "sizeBytes": 8911836,
       "motionScore": 172.37,
       "frameCount": 1712,
-      "subregion": "South Asia"
+      "subregion": "South Asia",
+      "isVerifiedScenic": false,
+      "fallbackMode": "optical_cinema_motion_stage"
     },
     {
       "iso2": "MY",
@@ -589,7 +635,8 @@
       "sizeBytes": 5287949,
       "motionScore": 33.49,
       "frameCount": 123,
-      "subregion": "Southeast Asia"
+      "subregion": "Southeast Asia",
+      "isVerifiedScenic": true
     },
     {
       "iso2": "NP",
@@ -608,7 +655,8 @@
       "sizeBytes": 5320873,
       "motionScore": 125.81,
       "frameCount": 807,
-      "subregion": "South Asia"
+      "subregion": "South Asia",
+      "isVerifiedScenic": true
     },
     {
       "iso2": "OM",
@@ -627,7 +675,9 @@
       "motionScore": 156.33,
       "frameCount": 1405,
       "subregion": "West Asia",
-      "country": "Oman"
+      "country": "Oman",
+      "isVerifiedScenic": false,
+      "fallbackMode": "optical_cinema_motion_stage"
     },
     {
       "iso2": "PH",
@@ -646,7 +696,8 @@
       "sizeBytes": 5006527,
       "motionScore": 52.0,
       "frameCount": 267,
-      "subregion": "Southeast Asia"
+      "subregion": "Southeast Asia",
+      "isVerifiedScenic": true
     },
     {
       "iso2": "PK",
@@ -665,7 +716,9 @@
       "sizeBytes": 11037012,
       "motionScore": 88.77,
       "frameCount": 2538,
-      "subregion": "South Asia"
+      "subregion": "South Asia",
+      "isVerifiedScenic": false,
+      "fallbackMode": "optical_cinema_motion_stage"
     },
     {
       "iso2": "PS",
@@ -684,7 +737,8 @@
       "motionScore": 139.97,
       "frameCount": 1505,
       "subregion": "West Asia",
-      "country": "Palestine"
+      "country": "Palestine",
+      "isVerifiedScenic": true
     },
     {
       "iso2": "QA",
@@ -703,7 +757,8 @@
       "motionScore": 11.17,
       "frameCount": 123,
       "subregion": "West Asia",
-      "country": "Qatar"
+      "country": "Qatar",
+      "isVerifiedScenic": true
     },
     {
       "iso2": "SA",
@@ -722,7 +777,9 @@
       "motionScore": 75.09,
       "frameCount": 677,
       "subregion": "West Asia",
-      "country": "Saudi Arabia"
+      "country": "Saudi Arabia",
+      "isVerifiedScenic": false,
+      "fallbackMode": "optical_cinema_motion_stage"
     },
     {
       "iso2": "SG",
@@ -741,7 +798,8 @@
       "motionScore": 23.06,
       "frameCount": 829,
       "subregion": "Southeast Asia",
-      "country": "Singapore"
+      "country": "Singapore",
+      "isVerifiedScenic": true
     },
     {
       "iso2": "SY",
@@ -760,7 +818,9 @@
       "sizeBytes": 9422974,
       "motionScore": 28.31,
       "frameCount": 1845,
-      "subregion": "West Asia"
+      "subregion": "West Asia",
+      "isVerifiedScenic": false,
+      "fallbackMode": "optical_cinema_motion_stage"
     },
     {
       "iso2": "TH",
@@ -779,7 +839,8 @@
       "motionScore": 30.62,
       "frameCount": 371,
       "subregion": "Southeast Asia",
-      "country": "Thailand"
+      "country": "Thailand",
+      "isVerifiedScenic": true
     },
     {
       "iso2": "TJ",
@@ -798,7 +859,8 @@
       "sizeBytes": 7644146,
       "motionScore": 121.03,
       "frameCount": 469,
-      "subregion": "Central Asia"
+      "subregion": "Central Asia",
+      "isVerifiedScenic": true
     },
     {
       "iso2": "TL",
@@ -817,7 +879,9 @@
       "motionScore": 113.04,
       "frameCount": 698,
       "subregion": "Southeast Asia",
-      "country": "Timor-Leste"
+      "country": "Timor-Leste",
+      "isVerifiedScenic": false,
+      "fallbackMode": "optical_cinema_motion_stage"
     },
     {
       "iso2": "TM",
@@ -836,7 +900,9 @@
       "sizeBytes": 1584935,
       "motionScore": 22.82,
       "frameCount": 155,
-      "subregion": "Central Asia"
+      "subregion": "Central Asia",
+      "isVerifiedScenic": false,
+      "fallbackMode": "optical_cinema_motion_stage"
     },
     {
       "iso2": "TR",
@@ -855,7 +921,8 @@
       "motionScore": 131.18,
       "frameCount": 741,
       "subregion": "West Asia",
-      "country": "Turkey"
+      "country": "Turkey",
+      "isVerifiedScenic": true
     },
     {
       "iso2": "UZ",
@@ -874,7 +941,8 @@
       "sizeBytes": 11805493,
       "motionScore": 27.39,
       "frameCount": 371,
-      "subregion": "Central Asia"
+      "subregion": "Central Asia",
+      "isVerifiedScenic": true
     },
     {
       "iso2": "VN",
@@ -893,7 +961,8 @@
       "sizeBytes": 5540549,
       "motionScore": 20.29,
       "frameCount": 123,
-      "subregion": "Southeast Asia"
+      "subregion": "Southeast Asia",
+      "isVerifiedScenic": true
     },
     {
       "iso2": "YE",
@@ -912,7 +981,11 @@
       "sizeBytes": 9448808,
       "motionScore": 71.62,
       "frameCount": 694,
-      "subregion": "West Asia"
+      "subregion": "West Asia",
+      "isVerifiedScenic": false,
+      "fallbackMode": "optical_cinema_motion_stage"
     }
-  ]
+  ],
+  "verifiedScenicCount": 25,
+  "opticalFallbackCount": 23
 }

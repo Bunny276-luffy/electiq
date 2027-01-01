@@ -146,13 +146,11 @@ export interface KineticFontConfig {
 }
 
 export type MultiImageMethod =
-  | 'accordion_louver'
-  | 'hover_index'
-  | 'floating_spread'
-  | 'triptych_windows'
-  | 'fanned_deck'
-  | 'editorial_bento'
-  | 'orbital_ring'
+  | 'sticky_monograph'
+  | 'zigzag_broadsheet'
+  | 'panoramic_museum'
+  | 'cinema_reel'
+  | 'stepped_spread'
 
 export type PageVisualMethod = MultiImageMethod | 'split_horizon'
 
@@ -165,28 +163,26 @@ export type CountryPageMethods = [
 ]
 
 const EXPLICIT_PAGE_METHODS: Record<string, CountryPageMethods> = {
-  IN: ['split_horizon', 'accordion_louver', 'hover_index', 'triptych_windows', 'editorial_bento'],
-  JP: ['split_horizon', 'hover_index', 'floating_spread', 'accordion_louver', 'fanned_deck'],
-  AZ: ['split_horizon', 'floating_spread', 'accordion_louver', 'triptych_windows', 'hover_index'],
-  MN: ['split_horizon', 'editorial_bento', 'orbital_ring', 'triptych_windows', 'fanned_deck'],
-  SA: ['split_horizon', 'fanned_deck', 'editorial_bento', 'accordion_louver', 'floating_spread'],
-  QA: ['split_horizon', 'hover_index', 'orbital_ring', 'accordion_louver', 'editorial_bento'],
-  UZ: ['split_horizon', 'orbital_ring', 'hover_index', 'triptych_windows', 'floating_spread'],
+  IN: ['split_horizon', 'sticky_monograph', 'zigzag_broadsheet', 'panoramic_museum', 'stepped_spread'],
+  JP: ['split_horizon', 'cinema_reel', 'sticky_monograph', 'stepped_spread', 'zigzag_broadsheet'],
+  AZ: ['split_horizon', 'panoramic_museum', 'cinema_reel', 'zigzag_broadsheet', 'sticky_monograph'],
+  MN: ['split_horizon', 'zigzag_broadsheet', 'panoramic_museum', 'cinema_reel', 'stepped_spread'],
+  SA: ['split_horizon', 'stepped_spread', 'sticky_monograph', 'panoramic_museum', 'cinema_reel'],
+  QA: ['split_horizon', 'cinema_reel', 'zigzag_broadsheet', 'sticky_monograph', 'panoramic_museum'],
+  UZ: ['split_horizon', 'panoramic_museum', 'stepped_spread', 'cinema_reel', 'zigzag_broadsheet'],
 }
 
 const PERMUTATION_BANK_48: Array<[MultiImageMethod, MultiImageMethod, MultiImageMethod, MultiImageMethod]> = [
-  ['accordion_louver', 'hover_index', 'triptych_windows', 'editorial_bento'],
-  ['hover_index', 'floating_spread', 'accordion_louver', 'fanned_deck'],
-  ['floating_spread', 'accordion_louver', 'triptych_windows', 'hover_index'],
-  ['editorial_bento', 'orbital_ring', 'triptych_windows', 'fanned_deck'],
-  ['fanned_deck', 'editorial_bento', 'accordion_louver', 'floating_spread'],
-  ['orbital_ring', 'hover_index', 'fanned_deck', 'editorial_bento'],
-  ['accordion_louver', 'floating_spread', 'triptych_windows', 'fanned_deck'],
-  ['hover_index', 'orbital_ring', 'triptych_windows', 'editorial_bento'],
-  ['floating_spread', 'fanned_deck', 'accordion_louver', 'hover_index'],
-  ['editorial_bento', 'hover_index', 'triptych_windows', 'floating_spread'],
-  ['fanned_deck', 'accordion_louver', 'triptych_windows', 'orbital_ring'],
-  ['orbital_ring', 'floating_spread', 'accordion_louver', 'hover_index'],
+  ['sticky_monograph', 'zigzag_broadsheet', 'panoramic_museum', 'stepped_spread'],
+  ['cinema_reel', 'sticky_monograph', 'stepped_spread', 'zigzag_broadsheet'],
+  ['panoramic_museum', 'cinema_reel', 'zigzag_broadsheet', 'sticky_monograph'],
+  ['zigzag_broadsheet', 'panoramic_museum', 'cinema_reel', 'stepped_spread'],
+  ['stepped_spread', 'sticky_monograph', 'panoramic_museum', 'cinema_reel'],
+  ['cinema_reel', 'zigzag_broadsheet', 'sticky_monograph', 'panoramic_museum'],
+  ['panoramic_museum', 'stepped_spread', 'cinema_reel', 'zigzag_broadsheet'],
+  ['sticky_monograph', 'panoramic_museum', 'stepped_spread', 'cinema_reel'],
+  ['zigzag_broadsheet', 'cinema_reel', 'panoramic_museum', 'sticky_monograph'],
+  ['stepped_spread', 'zigzag_broadsheet', 'cinema_reel', 'sticky_monograph'],
 ]
 
 export function getCountryPageMethods(iso2: string, order: number): CountryPageMethods {

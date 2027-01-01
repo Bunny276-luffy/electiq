@@ -1,5 +1,5 @@
 import type { CountryRecord } from '../../types/electiq'
-import rawClips from '../../data/mediaClipsManifest.json'
+import rawClips from '../../data/mediaClips48Manifest.json'
 
 export interface ResolvedPhoto {
   key: 'LM' | 'SP' | 'V0' | 'V1' | 'V2' | 'E0' | 'E1' | 'E2' | 'E3' | 'E4'
@@ -13,12 +13,39 @@ export interface ResolvedPhoto {
   commonsPage: string
 }
 
+export interface VideoClipMeta {
+  iso2: string
+  title: string
+  location?: string
+  fileName: string
+  fileUrl: string
+  author: string
+  license: string
+  commonsUrl: string
+  durationSec: number
+  width: number
+  height: number
+  subregion?: string
+  isVerifiedScenic: boolean
+  fallbackMode?: string
+}
+
 interface RawClipEntry {
   iso2: string
   title: string
+  location?: string
   fileName: string
   fileUrl?: string
+  author?: string
+  license?: string
+  commonsUrl?: string
+  commonsPage?: string
+  durationSec?: number
+  width?: number
+  height?: number
   subregion?: string
+  isVerifiedScenic?: boolean
+  fallbackMode?: string
 }
 
 const CLIPS_LIST = ((rawClips as { clips?: RawClipEntry[] }).clips ?? [])
@@ -84,14 +111,39 @@ export function getCountryPhotoPool(country: CountryRecord): Record<string, Reso
 }
 
 /**
- * Returns the verified local scenic/architectural `.webm` ambient loop URL
- * for any country registered inside `mediaClipsManifest.json`.
+ * Returns full video metadata for a country, including `isVerifiedScenic` so
+ * off-topic fallback clips never play in `<video>` elements.
+ */
+export function getCountryVideoClipMeta(iso2: string): VideoClipMeta | undefined {
+  const clip = CLIP_BY_ISO.get(iso2.toUpperCase())
+  if (!clip) return undefined
+  return {
+    iso2: clip.iso2.toUpperCase(),
+    title: clip.title,
+    location: clip.location,
+    fileName: clip.fileName,
+    fileUrl: clip.fileUrl || `/media/clips/${clip.fileName}`,
+    author: clip.author || 'Wikimedia Commons',
+    license: clip.license || 'CC BY-SA',
+    commonsUrl: clip.commonsUrl || clip.commonsPage || 'https://commons.wikimedia.org/',
+    durationSec: clip.durationSec || 0,
+    width: clip.width || 0,
+    height: clip.height || 0,
+    subregion: clip.subregion,
+    isVerifiedScenic: clip.isVerifiedScenic !== false,
+    fallbackMode: clip.fallbackMode,
+  }
+}
+
+/**
+ * Returns the local scenic `.webm` URL ONLY if `isVerifiedScenic === true`.
+ * Off-topic fallback clips return `undefined` so callers show the living
+ * Optical Cinema Motion Stage instead.
  */
 export function getCountryVideoClipUrl(iso2: string): string | undefined {
-  const upper = iso2.toUpperCase()
-  const clip = CLIP_BY_ISO.get(upper)
-  if (!clip) return undefined
-  return clip.fileUrl || `/media/clips/${clip.fileName}`
+  const meta = getCountryVideoClipMeta(iso2)
+  if (!meta || !meta.isVerifiedScenic) return undefined
+  return meta.fileUrl
 }
 
 export function formatShortCredit(photo: ResolvedPhoto): string {

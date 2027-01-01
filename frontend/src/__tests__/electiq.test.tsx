@@ -255,14 +255,16 @@ describe('ElectIQ // SOVEREIGN 48 — Architectural Scrollytelling & Zero-Animal
     expect(await screen.findByRole('heading', { level: 1, name: /The Living Atlas/i })).toBeInTheDocument()
   })
 
-  it('renders unified India 6-stage presentation deck on /country/IN with zero election jargon, charts, or toys', async () => {
+  it('renders unified India continuous long-scroll monograph on /country/IN with 16:9 LivingMotionFilmStage and zero election jargon', async () => {
     const { container } = renderAt('/country/IN')
     expect(await screen.findByRole('heading', { level: 1, name: 'India' }, { timeout: 5000 })).toBeInTheDocument()
 
     expect(container.textContent).not.toMatch(/Autonomy Index|94 \/ 100|VVPAT Hologram|Fire a Vote Pulse|DEMO BALLOT|Royal Bengal Tiger|Institutional Representation in Four Frames|Election Commission|Lok Sabha/i)
     expect(container.querySelector('[data-asiatica-portal="IN"]')).not.toBeNull()
-    expect(container.querySelector('[data-presentation-deck="true"]')).not.toBeNull()
-    expect(container.querySelector('.as-passive-rail')).not.toBeNull()
+    expect(container.querySelector('[data-long-scroll-portal="true"]')).not.toBeNull()
+    expect(container.querySelector('[data-living-motion-film="IN"]')).not.toBeNull()
+    expect(container.querySelector('.as-chapter-nav')).not.toBeNull()
+    expect(container.querySelector('.as-passive-rail')).toBeNull()
     expect(container.querySelectorAll('audio[data-sound-engine="true"]').length).toBe(1)
     expect(container.querySelector('.as-v4-geo-svg')).toBeNull()
     expect(container.querySelector('.as-craft-canvas')).toBeNull()
@@ -370,11 +372,14 @@ describe('ElectIQ // SOVEREIGN 48 — Architectural Scrollytelling & Zero-Animal
     expect(blackOwners).toEqual(['KP'])
   })
 
-  it('mounts silent atmospheric 6-stage presentation deck without blocking curtains on /country/IN', async () => {
+  it('mounts silent atmospheric long-scroll monograph with LivingMotionFilmStage on /country/IN', async () => {
     const { container } = renderAt('/country/IN')
-    await waitFor(() => expect(container.querySelector('[data-presentation-deck="true"]')).not.toBeNull(), { timeout: 5000 })
+    await waitFor(() => expect(container.querySelector('[data-long-scroll-portal="true"]')).not.toBeNull(), { timeout: 5000 })
     expect(container.querySelector('.cinema-portal-root')).toBeNull()
-    expect(container.querySelector('.as-passive-rail')).not.toBeNull()
+    expect(container.querySelector('[data-living-motion-film="IN"]')).not.toBeNull()
+    expect(container.querySelector('.as-scroll-progress')).not.toBeNull()
+    expect(container.querySelector('.as-chapter-nav')).not.toBeNull()
+    expect(container.querySelector('.as-passive-rail')).toBeNull()
   })
 
   it('redirects /knowledge cleanly to / with pure static SPA routing and zero quiz/chat routes', async () => {
@@ -537,13 +542,15 @@ describe('ElectIQ // SOVEREIGN 48 — Architectural Scrollytelling & Zero-Animal
       expect(atmo.layers[0].alphaRange[1]).toBeLessThanOrEqual(0.48)
     }
 
-    // Smoke-render 12 structurally contrasting countries inside 6-stage presentation deck
+    // Smoke-render 12 structurally contrasting countries inside continuous long-scroll monograph
     const sampleIsos = ['QA', 'SA', 'AE', 'OM', 'JP', 'IN', 'KZ', 'TR', 'AF', 'BH', 'ID', 'SY'] as const
     for (const iso of sampleIsos) {
       const { container, unmount } = renderAt(`/country/${iso}`)
       await waitFor(() => expect(container.querySelector(`[data-asiatica-portal="${iso}"]`)).not.toBeNull(), { timeout: 5000 })
-      expect(container.querySelector('[data-presentation-deck="true"]')).not.toBeNull()
-      expect(container.querySelector('.as-passive-rail')).not.toBeNull()
+      expect(container.querySelector('[data-long-scroll-portal="true"]')).not.toBeNull()
+      expect(container.querySelector(`[data-living-motion-film="${iso}"]`)).not.toBeNull()
+      expect(container.querySelector('.as-chapter-nav')).not.toBeNull()
+      expect(container.querySelector('.as-passive-rail')).toBeNull()
       expect(container.querySelectorAll('audio[data-sound-engine="true"]').length).toBe(1)
       expect(container.querySelector('.as-v4-geo-svg')).toBeNull()
       expect(container.querySelector('.as-craft-canvas')).toBeNull()

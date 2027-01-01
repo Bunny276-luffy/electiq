@@ -10,20 +10,15 @@ export interface SplitHorizonPanoramaStageProps {
   languagesLabel: string
   bestSeason: string
   leadPhoto: ResolvedPhoto
-  videoUrl?: string
   archetype: string
   countryIso2: string
   reduced?: boolean
+  onOpenCapitalLightbox?: () => void
 }
 
 /**
- * Exhibition Engine 8 — SplitHorizonPanoramaStage (Dedicated Page 02 Capital Stage)
- * Varies architectural composition distinctly per country archetype:
- *   - horizon: Top full-width panorama + bottom 2-column masthead
- *   - mandala: Arched lotus portal left + copy right
- *   - emakimono: Vertical Byobu split (copy left + crimson spine + sharp frame right)
- *   - steppe: Diagonal offset copy left + wide frame right
- *   - monolith: Chamfered canyon monolith left + copy right
+ * Clean unobstructed 16:10 / 3:2 Capital & Civilizational Soul introduction.
+ * Videos live exclusively inside the dedicated un-dimmed 16:9 LivingMotionFilmStage below.
  */
 export function SplitHorizonPanoramaStage({
   capital,
@@ -33,10 +28,10 @@ export function SplitHorizonPanoramaStage({
   languagesLabel,
   bestSeason,
   leadPhoto,
-  videoUrl,
   archetype,
   countryIso2,
   reduced = false,
+  onOpenCapitalLightbox,
 }: SplitHorizonPanoramaStageProps) {
   return (
     <div
@@ -44,43 +39,38 @@ export function SplitHorizonPanoramaStage({
       data-exhibition-method="split_horizon"
     >
       <div className="as-s2-visual">
-        <motion.figure
-          className="as-s2-frame-main"
-          data-capital-photo={countryIso2}
-          initial={reduced ? undefined : { opacity: 0, scale: 0.96, y: 14 }}
-          animate={{ opacity: 1, scale: 1, y: 0 }}
-          transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
+        <button
+          type="button"
+          className="ex-plate-btn"
+          onClick={onOpenCapitalLightbox}
+          aria-label={`View full photograph: ${leadPhoto.title}`}
         >
-          <img
-            src={leadPhoto.url}
-            alt={leadPhoto.title}
-            className={`as-cover-img ${!reduced ? 'is-slow-drift' : ''}`}
-            loading="eager"
-            decoding="async"
-          />
-          {videoUrl && !reduced && (
-            <video
-              src={videoUrl}
-              poster={leadPhoto.url}
-              autoPlay
-              muted
-              loop
-              playsInline
-              preload="auto"
-              className="as-s2-video-overlay"
-              data-ambient-video-stage2={countryIso2}
+          <motion.figure
+            className="as-s2-frame-main"
+            data-capital-photo={countryIso2}
+            initial={reduced ? undefined : { opacity: 0, y: 16 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.16 }}
+            transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
+          >
+            <img
+              src={leadPhoto.url}
+              alt={leadPhoto.title}
+              className="as-cover-img"
+              loading="eager"
+              decoding="async"
             />
-          )}
-        </motion.figure>
-        <span className="as-credit-mini">{leadPhoto.title}</span>
+          </motion.figure>
+        </button>
+        <span className="as-s2-caption">{leadPhoto.title}</span>
       </div>
 
       <div className="as-s2-copy">
-        <span className="as-kicker">02 · Capital &amp; Civilizational Soul</span>
+        <span className="as-kicker">01 · Capital &amp; Civilizational Soul</span>
         <KineticDisplayTitle as="h2" immediate className="as-stage-title">
           {capital}
         </KineticDisplayTitle>
-        <KineticEditorialProse as="p" className="as-lead-prose" delay={0.08}>
+        <KineticEditorialProse as="p" className="as-lead-prose" delay={0.06}>
           {capitalStory}
         </KineticEditorialProse>
         <p className="as-body-prose">{overview}</p>

@@ -1,7 +1,7 @@
 import type { CountryRecord } from '../../types/electiq'
 import type { CountryTechManifest } from '../../data/asia48TechManifest'
 import { getCountryPortal } from '../../data/countryCulturalPortals48'
-import { getCountryPhotoPool, getCountryVideoClipUrl, type ResolvedPhoto } from '../../components/countries/countryMediaResolver'
+import { getCountryPhotoPool, type ResolvedPhoto } from '../../components/countries/countryMediaResolver'
 import { SplitHorizonPanoramaStage } from '../../components/exhibitions/SplitHorizonPanoramaStage'
 import { useMotion } from '../../context/MotionContext'
 
@@ -21,7 +21,6 @@ export function Stage02CapitalSoul({ country, archetype, capitalPhoto }: Stage02
   const portal = getCountryPortal(country.iso2)
   const pool = getCountryPhotoPool(country)
   const leadPhoto = capitalPhoto ?? pool.LM ?? pool.SP
-  const videoUrl = getCountryVideoClipUrl(country.iso2)
 
   return (
     <section className={`as-stage as-stage-02 as-arch-${archetype}`} data-stage="2" data-visual-method="split_horizon">
@@ -33,7 +32,6 @@ export function Stage02CapitalSoul({ country, archetype, capitalPhoto }: Stage02
         languagesLabel={portal.languagesLabel}
         bestSeason={portal.bestSeason}
         leadPhoto={leadPhoto}
-        videoUrl={videoUrl}
         archetype={archetype}
         countryIso2={country.iso2}
         reduced={reduced}

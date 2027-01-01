@@ -63,19 +63,21 @@ describe('ASIATICA // 48 — Full-Viewport 6-Stage Motion-Graphics Presentation 
     expect(PARTICLE_MOTIFS_48.TH.drawKey).toBe('sky_lantern')
     expect(PARTICLE_MOTIFS_48.PS.drawKey).toBe('olive_leaf')
 
-    // CRITICAL: For ALL 48 countries, Pages 02..06 MUST use 5 strictly DISTINCT visual representation methods!
+    // CRITICAL: For ALL 48 countries, sections MUST use 5 strictly DISTINCT image-safe methods!
     for (const c of ASIA48_TECH_MANIFEST) {
       expect(c.pageMethods.length).toBe(5)
       expect(new Set(c.pageMethods).size).toBe(5)
     }
     const byIso = Object.fromEntries(ASIA48_TECH_MANIFEST.map((c) => [c.iso2, c]))
-    expect(byIso.IN.pageMethods).toEqual(['split_horizon', 'accordion_louver', 'hover_index', 'triptych_windows', 'editorial_bento'])
-    expect(byIso.JP.pageMethods).toEqual(['split_horizon', 'hover_index', 'floating_spread', 'accordion_louver', 'fanned_deck'])
-    expect(byIso.AZ.pageMethods).toEqual(['split_horizon', 'floating_spread', 'accordion_louver', 'triptych_windows', 'hover_index'])
+    expect(byIso.IN.pageMethods).toEqual(['split_horizon', 'sticky_monograph', 'zigzag_broadsheet', 'panoramic_museum', 'stepped_spread'])
+    expect(byIso.JP.pageMethods).toEqual(['split_horizon', 'cinema_reel', 'sticky_monograph', 'stepped_spread', 'zigzag_broadsheet'])
+    expect(byIso.AZ.pageMethods).toEqual(['split_horizon', 'panoramic_museum', 'cinema_reel', 'zigzag_broadsheet', 'sticky_monograph'])
 
-    // Verify AZ & JP photo-caption alignment fixes
+    // Verify AZ & JP photo-caption alignment fixes (single Shirvanshahs slot in AZ!)
+    const azHer0 = getCountryPortal('AZ').heritageSites5.find((h) => h.photoKey === 'V2')
+    expect(azHer0?.photoTitle).toMatch(/Shirvanshahs/i)
     const azV0 = getCountryPortal('AZ').mostVisited5.find((m) => m.photoKey === 'V0')
-    expect(azV0?.photoTitle).toMatch(/Shirvanshahs/i)
+    expect(azV0?.photoTitle).toMatch(/Heydar Aliyev/i)
     const jpSp = getCountryPortal('JP').heritageSites5.find((h) => h.photoKey === 'SP')
     expect(jpSp?.photoTitle).toMatch(/Phoenix Hall/i)
 
@@ -85,91 +87,69 @@ describe('ASIATICA // 48 — Full-Viewport 6-Stage Motion-Graphics Presentation 
     expect(mnKhon?.significance).not.toMatch(/lava terraces/i)
   })
 
-  it('enforces strictly 6 pages (1 Gesture = Exactly 1 Page) with inertia-draining wheel burst lock and zero duplicates', async () => {
+  it('renders continuous long-scroll India monograph with LivingMotionFilmStage, 3-col Festivals, 2x2 Cuisines, and lightbox', async () => {
     const { container } = renderAt('/country/IN')
 
-    await waitFor(() => expect(container.querySelector('[data-presentation-deck="true"]')).not.toBeNull(), { timeout: 5000 })
-    const deck = container.querySelector('[data-presentation-deck="true"]') as HTMLElement
-    expect(deck.getAttribute('data-active-stage')).toBe('1')
-    expect(deck.getAttribute('data-total-steps')).toBe('6')
+    await waitFor(() => expect(container.querySelector('[data-long-scroll-portal="true"]')).not.toBeNull(), { timeout: 5000 })
+    const shell = container.querySelector('[data-long-scroll-portal="true"]') as HTMLElement
+    expect(shell.getAttribute('data-curtain-active')).toBe('true')
 
-    // Assert zero manual click widgets & zero overlapping Stage-02 thumbnail & zero 2D charts/toys
-    expect(container.querySelector('.as-circle-btn')).toBeNull()
-    expect(container.querySelector('.as-s3-thumb')).toBeNull()
-    expect(container.querySelector('.as-s4-item')).toBeNull()
-    expect(container.querySelector('.as-rail-arrow')).toBeNull()
-    expect(container.querySelector('.as-s2-frame-accent')).toBeNull()
+    // Assert zero removed widgets & zero passive 01/06 slide-lock rail
+    expect(container.querySelector('.as-passive-rail')).toBeNull()
+    expect(container.querySelector('[data-exhibition-method="accordion_louver"]')).toBeNull()
+    expect(container.querySelector('[data-exhibition-method="fanned_deck"]')).toBeNull()
     expect(container.querySelector('.as-craft-canvas')).toBeNull()
     expect(container.querySelector('.as-v4-geo-svg')).toBeNull()
     expect(container.querySelector('.as-climate-svg')).toBeNull()
-    expect(container.querySelector('.as-flavor-bars')).toBeNull()
-    expect(container.querySelector('.as-scroll-whisper')).not.toBeNull()
-    expect(container.querySelector('.as-passive-rail')).not.toBeNull()
+    expect(container.querySelector('.as-chapter-nav')).not.toBeNull()
+    expect(container.querySelector('.as-scroll-progress')).not.toBeNull()
 
     // Country page exposes volume popover slider at 0.55 default
     expect(container.querySelector('[data-topnav-audio="true"]')).not.toBeNull()
     const audioEl = container.querySelector('audio[data-sound-engine="true"]')
     expect(Number(audioEl?.getAttribute('data-default-volume'))).toBeCloseTo(0.55, 2)
 
-    // Collect hero URL & verify rapid 10-event wheel burst advances strictly 1 -> 2 (NEVER skips!)
-    const heroImg = container.querySelector('.as-s1-photo') as HTMLImageElement
-    const seenUrls = new Set<string>([heroImg?.src ?? ''])
+    // Dismiss initial 100vh opening gate on first wheel down
+    const ev = new Event('wheel', { bubbles: true, cancelable: true })
+    Object.defineProperty(ev, 'deltaY', { value: 120 })
+    window.dispatchEvent(ev)
+    await waitFor(() => expect(shell.getAttribute('data-curtain-active')).toBe('false'), { timeout: 2000 })
 
-    const fireWheelDown = () => {
-      const ev = new Event('wheel', { bubbles: true, cancelable: true })
-      Object.defineProperty(ev, 'deltaY', { value: 120 })
-      Object.defineProperty(ev, 'deltaX', { value: 0 })
-      window.dispatchEvent(ev)
-    }
+    // Verify 16:9 LivingMotionFilmStage + verified scenic video for IN + pause toggle
+    const film = container.querySelector('[data-living-motion-film="IN"]') as HTMLElement
+    expect(film).not.toBeNull()
+    expect(film.getAttribute('data-film-mode')).toBe('verified-video')
+    const pauseBtn = film.querySelector('.lmf-toggle') as HTMLElement
+    fireEvent.click(pauseBtn)
+    expect(film.getAttribute('data-film-paused')).toBe('true')
 
-    for (let b = 0; b < 10; b++) {
-      fireWheelDown()
-    }
-    await waitFor(() => expect(deck.getAttribute('data-active-stage')).toBe('2'), { timeout: 2500 })
-    await waitFor(() => expect(container.querySelector('[data-capital-photo="IN"] img')).not.toBeNull(), { timeout: 2000 })
+    // Verify capital, destinations, heritage, 3-col festivals, and 2x2 cuisines all mounted on one continuous page
+    expect(container.querySelector('[data-capital-photo="IN"] img')).not.toBeNull()
+    expect(container.querySelector('[data-destinations-bento="IN"]')?.getAttribute('data-visual-method')).toBe('sticky_monograph')
+    expect(container.querySelector('[data-heritage-gallery="IN"]')?.getAttribute('data-visual-method')).toBe('zigzag_broadsheet')
+    expect(container.querySelectorAll('[data-festivals-grid="IN"] .ex-grid-card').length).toBe(3)
+    expect(container.querySelectorAll('[data-cuisines-grid="IN"] .ex-grid-card').length).toBe(4)
 
-    // New Delhi Page 02 photo must be in Delhi (NOT Mysore Palace!)
-    const capImg = container.querySelector('[data-capital-photo="IN"] img') as HTMLImageElement
-    expect(capImg).not.toBeNull()
-    expect(capImg.alt).not.toMatch(/Mysore/i)
-    expect(capImg.alt).toMatch(/Delhi|India Gate|Humayun|Qutub/i)
-    expect(seenUrls.has(capImg.src)).toBe(false)
-    seenUrls.add(capImg.src)
-
-    // Advance strictly 1 page per gesture across 2 -> 3 -> 4 -> 5 -> 6 (4 more gestures = 5 total!)
-    for (const expectedStage of ['3', '4', '5', '6']) {
-      await new Promise((r) => setTimeout(r, 980))
-      fireWheelDown()
-      await waitFor(() => expect(deck.getAttribute('data-active-stage')).toBe(expectedStage), { timeout: 2000 })
-      await waitFor(() => expect(container.querySelector(`.as-stage[data-stage="${expectedStage}"]`)).not.toBeNull(), { timeout: 2000 })
-
-      if (expectedStage === '3') {
-        const s3 = container.querySelector('.as-stage[data-stage="3"]') as HTMLElement
-        expect(s3.getAttribute('data-visual-method')).toBe('accordion_louver')
-        expect(container.querySelector('[data-exhibition-method="accordion_louver"]')).not.toBeNull()
-        expect(s3.textContent).toMatch(/#01/)
-        expect(s3.textContent).toMatch(/Taj Mahal/i)
-      }
-      if (expectedStage === '4') {
-        expect(container.textContent).not.toMatch(/45 UNESCO Heritage Realms/i)
-        const s4 = container.querySelector('.as-stage[data-stage="4"]') as HTMLElement
-        expect(s4.getAttribute('data-visual-method')).toBe('hover_index')
-        expect(container.querySelector('[data-exhibition-method="hover_index"]')).not.toBeNull()
-      }
-      if (expectedStage === '5') {
-        const s5 = container.querySelector('.as-stage[data-stage="5"]') as HTMLElement
-        expect(s5.getAttribute('data-visual-method')).toBe('triptych_windows')
-        expect(container.querySelector('[data-exhibition-method="triptych_windows"]')).not.toBeNull()
-      }
-    }
-    const s6 = container.querySelector('.as-stage[data-stage="6"]') as HTMLElement
-    expect(s6.getAttribute('data-visual-method')).toBe('editorial_bento')
-    expect(container.querySelector('[data-exhibition-method="editorial_bento"]')).not.toBeNull()
+    // Verify click-to-open MediaVaultLightbox works
+    const firstDestBtn = container.querySelector('[data-destinations-bento="IN"] .ex-plate-btn') as HTMLElement
+    fireEvent.click(firstDestBtn)
+    await waitFor(() => expect(container.querySelector('[data-media-lightbox="true"]')).not.toBeNull())
+    fireEvent.keyDown(window, { key: 'Escape' })
+    await waitFor(() => expect(container.querySelector('[data-media-lightbox="true"]')).toBeNull())
   }, 20000)
+
+  it('renders living optical motion stage (zero off-topic video) on scarce countries like AF', async () => {
+    const { container } = renderAt('/country/AF')
+    await waitFor(() => expect(container.querySelector('[data-living-motion-film="AF"]')).not.toBeNull(), { timeout: 5000 })
+    const film = container.querySelector('[data-living-motion-film="AF"]') as HTMLElement
+    expect(film.getAttribute('data-film-mode')).toBe('optical-cinema-stage')
+    expect(film.querySelector('video')).toBeNull()
+    expect(film.querySelector('.lmf-optical')).not.toBeNull()
+  })
 
   it('toggles Cinema / Editorial reduced-motion mode cleanly from TopNav', async () => {
     const { container } = renderAt('/country/JP')
-    await waitFor(() => expect(container.querySelector('[data-presentation-deck="true"]')).not.toBeNull(), { timeout: 5000 })
+    await waitFor(() => expect(container.querySelector('[data-long-scroll-portal="true"]')).not.toBeNull(), { timeout: 5000 })
 
     const toggle = container.querySelector('[data-motion-toggle="true"]') as HTMLElement
     expect(toggle.getAttribute('aria-pressed')).toBe('false')

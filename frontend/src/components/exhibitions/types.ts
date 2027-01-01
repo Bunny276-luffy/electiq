@@ -7,6 +7,8 @@ export interface ExhibitionPlate {
   alt: string
   badge?: string
   credit?: string
+  commonsPage?: string
+  license?: string
 }
 
 export interface ExhibitionStageProps {
@@ -16,4 +18,5 @@ export interface ExhibitionStageProps {
   stageKey: string
   reduced?: boolean
   nativeHint?: string
+  onOpenLightbox?: (plate: ExhibitionPlate, index: number, list: ExhibitionPlate[]) => void
 }

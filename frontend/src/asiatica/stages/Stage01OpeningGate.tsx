@@ -3,7 +3,7 @@ import { motion } from 'framer-motion'
 import type { CountryRecord } from '../../types/electiq'
 import type { CountryTechManifest } from '../../data/asia48TechManifest'
 import { getCountryPortal } from '../../data/countryCulturalPortals48'
-import { getCountryPhotoPool, getCountryVideoClipUrl } from '../../components/countries/countryMediaResolver'
+import { getCountryPhotoPool } from '../../components/countries/countryMediaResolver'
 import { KineticDisplayTitle, KineticEditorialProse } from '../../components/KineticTypography'
 import { useMotion } from '../../context/MotionContext'
 
@@ -11,19 +11,19 @@ export interface Stage01Props {
   country: CountryRecord
   manifest: CountryTechManifest
   archetype: string
+  onOpenHeroLightbox?: () => void
 }
 
 /**
- * Stage 01 — Opening Sanctuary Gate (100vw × 100vh)
- * Full-bleed hero + ambient <video> (where available) + button-free
- * delicate animated scroll-line whisper (100% scroll/slide driven!).
+ * Initial 100vh Opening Sanctuary Gate (CountryTheaterCurtain / Hero Banner).
+ * Clean unobstructed 1080p hero plate (no off-topic video overlay — video lives
+ * inside the dedicated un-dimmed 16:9 LivingMotionFilmStage directly below).
  */
-export function Stage01OpeningGate({ country, manifest, archetype }: Stage01Props) {
+export function Stage01OpeningGate({ country, manifest, archetype, onOpenHeroLightbox }: Stage01Props) {
   const { reduced } = useMotion()
   const portal = getCountryPortal(country.iso2)
   const pool = getCountryPhotoPool(country)
   const heroPhoto = pool[portal.heroMedia.imageKey] ?? pool.SP ?? pool.LM
-  const videoUrl = getCountryVideoClipUrl(country.iso2)
   const [tilt, setTilt] = useState({ x: 0, y: 0 })
 
   const handleMove = (e: React.MouseEvent<HTMLElement>) => {
@@ -39,6 +39,7 @@ export function Stage01OpeningGate({ country, manifest, archetype }: Stage01Prop
     <section
       className={`as-stage as-stage-01 as-arch-${archetype}`}
       data-stage="1"
+      data-country-curtain="true"
       onMouseMove={handleMove}
       onMouseLeave={() => setTilt({ x: 0, y: 0 })}
     >
@@ -53,26 +54,13 @@ export function Stage01OpeningGate({ country, manifest, archetype }: Stage01Prop
             transform: reduced ? 'none' : `scale(1.05) translate3d(${-tilt.x * 0.5}px, ${-tilt.y * 0.5}px, 0)`,
           }}
         />
-        {videoUrl && !reduced && (
-          <video
-            src={videoUrl}
-            poster={heroPhoto.url}
-            autoPlay
-            muted
-            loop
-            playsInline
-            preload="auto"
-            className="as-s1-video"
-            data-ambient-video={country.iso2}
-          />
-        )}
         <div
           className="as-s1-scrim"
           style={{
             background:
               manifest.surfaceMode === 'light'
-                ? `linear-gradient(108deg, color-mix(in srgb, ${manifest.bgHex} 92%, transparent) 0%, color-mix(in srgb, ${manifest.bgHex} 66%, transparent) 46%, color-mix(in srgb, ${manifest.bgHex} 18%, transparent) 100%)`
-                : `linear-gradient(108deg, color-mix(in srgb, ${manifest.bgHex} 92%, transparent) 0%, color-mix(in srgb, ${manifest.bgHex} 62%, transparent) 46%, color-mix(in srgb, ${manifest.bgHex} 20%, transparent) 100%)`,
+                ? `linear-gradient(108deg, color-mix(in srgb, ${manifest.bgHex} 92%, transparent) 0%, color-mix(in srgb, ${manifest.bgHex} 64%, transparent) 46%, color-mix(in srgb, ${manifest.bgHex} 18%, transparent) 100%)`
+                : `linear-gradient(108deg, color-mix(in srgb, ${manifest.bgHex} 92%, transparent) 0%, color-mix(in srgb, ${manifest.bgHex} 60%, transparent) 46%, color-mix(in srgb, ${manifest.bgHex} 18%, transparent) 100%)`,
           }}
         />
       </div>
@@ -122,17 +110,22 @@ export function Stage01OpeningGate({ country, manifest, archetype }: Stage01Prop
           {portal.tagline}
         </KineticEditorialProse>
 
-        {/* Delicate button-free animated scroll-line whisper */}
         <div className="as-scroll-whisper" aria-hidden="true">
           <span className="as-whisper-line">
             <span className="as-whisper-pulse" style={{ background: manifest.accentHex }} />
           </span>
-          <span className="as-whisper-label">Scroll or slide</span>
+          <span className="as-whisper-label">Scroll to explore</span>
         </div>
       </div>
 
       <div className="as-stage-caption">
-        <span>{portal.heroMedia.imageTitle}</span>
+        {onOpenHeroLightbox ? (
+          <button type="button" className="as-caption-link" onClick={onOpenHeroLightbox}>
+            {portal.heroMedia.imageTitle}
+          </button>
+        ) : (
+          <span>{portal.heroMedia.imageTitle}</span>
+        )}
       </div>
     </section>
   )

@@ -1,21 +1,17 @@
-import { AccordionLouverGallery } from './AccordionLouverGallery'
-import { HoverIndexMorphStage } from './HoverIndexMorphStage'
-import { FloatingArtSpreadCanvas } from './FloatingArtSpreadCanvas'
-import { TriptychParallaxWindows } from './TriptychParallaxWindows'
-import { FannedDepthDeck } from './FannedDepthDeck'
-import { EditorialBentoShowcase } from './EditorialBentoShowcase'
-import { Orbital3DRingStage } from './Orbital3DRingStage'
+import { StickyMonographGallery } from './StickyMonographGallery'
+import { ZigZagBroadsheetGallery } from './ZigZagBroadsheetGallery'
+import { PanoramicMuseumGallery } from './PanoramicMuseumGallery'
+import { CinemaReelGallery } from './CinemaReelGallery'
+import { SteppedSpreadGallery } from './SteppedSpreadGallery'
 import type { ExhibitionStageProps } from './types'
 import './exhibitions.css'
 
 export type MultiImageMethod =
-  | 'accordion_louver'
-  | 'hover_index'
-  | 'floating_spread'
-  | 'triptych_windows'
-  | 'fanned_deck'
-  | 'editorial_bento'
-  | 'orbital_ring'
+  | 'sticky_monograph'
+  | 'zigzag_broadsheet'
+  | 'panoramic_museum'
+  | 'cinema_reel'
+  | 'stepped_spread'
 
 export type PageVisualMethod = MultiImageMethod | 'split_horizon'
 
@@ -24,26 +20,22 @@ export interface ExhibitionRendererProps extends ExhibitionStageProps {
 }
 
 /**
- * Dispatches the assigned non-slider Awwwards exhibition engine for Pages 03–06.
- * Within every country, all 5 methods (Page 02–06) are strictly distinct!
+ * Dispatches one of 5 image-safe, unobstructed, full-frame editorial flows.
+ * Zero squished slivers, zero tilted overlaps, zero truncated titles!
  */
 export function ExhibitionRenderer({ method, ...props }: ExhibitionRendererProps) {
   switch (method) {
-    case 'accordion_louver':
-      return <AccordionLouverGallery {...props} />
-    case 'hover_index':
-      return <HoverIndexMorphStage {...props} />
-    case 'floating_spread':
-      return <FloatingArtSpreadCanvas {...props} />
-    case 'triptych_windows':
-      return <TriptychParallaxWindows {...props} />
-    case 'fanned_deck':
-      return <FannedDepthDeck {...props} />
-    case 'editorial_bento':
-      return <EditorialBentoShowcase {...props} />
-    case 'orbital_ring':
-      return <Orbital3DRingStage {...props} />
+    case 'sticky_monograph':
+      return <StickyMonographGallery {...props} />
+    case 'zigzag_broadsheet':
+      return <ZigZagBroadsheetGallery {...props} />
+    case 'panoramic_museum':
+      return <PanoramicMuseumGallery {...props} />
+    case 'cinema_reel':
+      return <CinemaReelGallery {...props} />
+    case 'stepped_spread':
+      return <SteppedSpreadGallery {...props} />
     default:
-      return <AccordionLouverGallery {...props} />
+      return <ZigZagBroadsheetGallery {...props} />
   }
 }
