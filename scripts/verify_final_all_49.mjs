@@ -78,7 +78,7 @@ def audit_page(page, route, code, desktop=True):
                 errs.append(f"preloader_scroll_lock_failed_scrollY={sy}")
             skip = page.locator('[data-skip-showreel="true"]')
             if skip.count():
-                skip.first.click(timeout=3000)
+                skip.first.click(timeout=2000, force=True)
                 page.wait_for_timeout(750)
         scroll_full(page)
         page.wait_for_timeout(400)
