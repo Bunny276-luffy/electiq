@@ -18,6 +18,7 @@
   position: relative;
   width: 100%;
   min-height: 100vh;
+  overflow-x: clip;
   background: var(--as-bg);
   color: var(--as-ink);
   font-family: var(--as-font-body, 'Inter', system-ui, sans-serif);
@@ -485,8 +486,8 @@
 /* ── Page 02: 8 Distinct Capital & Soul Compositions ─────────────────────── */
 .as-s2-grid {
   display: grid;
-  grid-template-columns: auto minmax(0, 1fr);
-  gap: clamp(36px, 5.5vw, 78px);
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: clamp(32px, 5vw, 72px);
   align-items: center;
 }
 
@@ -524,7 +525,7 @@
   gap: clamp(22px, 3.2vh, 32px);
   justify-items: center;
 }
-.as-s2-layout-horizon .as-s2-visual { width: 100%; align-items: center; }
+.as-s2-layout-horizon .as-s2-visual { width: min(100%, 820px); align-items: stretch; }
 .as-s2-layout-horizon .as-s2-frame-main {
   width: min(74vw, 860px);
   max-height: 36vh;
@@ -556,7 +557,7 @@
 
 /* 3) EMAKIMONO (JP, KR, CN, KP): Shoji Photo-Right, Straight Sharp Framing */
 .as-s2-layout-emakimono {
-  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
 }
 .as-s2-layout-emakimono .as-s2-visual { order: 2; }
 .as-s2-layout-emakimono .as-s2-copy { order: 1; border-inline-start: 2px solid var(--as-accent); padding-inline-start: 26px; }
@@ -564,19 +565,18 @@
 
 /* 4) STEPPE (MN, KZ, KG, TJ, TM): Copy Left, Diagonal Wide Offset Panorama Right */
 .as-s2-layout-steppe {
-  grid-template-columns: minmax(0, 0.9fr) auto;
-  align-items: end;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  align-items: center;
 }
-.as-s2-layout-steppe .as-s2-visual { order: 2; transform: translateY(-18px); }
+.as-s2-layout-steppe .as-s2-visual { order: 2; }
 .as-s2-layout-steppe .as-s2-copy { order: 1; }
 .as-s2-layout-steppe .as-s2-frame-main {
-  width: min(46vw, 540px);
   border-radius: 6px 40px 6px 40px;
 }
 
 /* 5) MONOLITH (SA, JO, AE, OM): Sculpted Chamfered Canyon Monolith */
 .as-s2-layout-monolith {
-  grid-template-columns: auto minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
 }
 .as-s2-layout-monolith .as-s2-frame-main {
   width: min(40vw, 460px);
@@ -592,7 +592,7 @@
 
 /* 7) VAULT (UZ, IR, AF, PK, IQ, SY, YE, PS, LB, CY): Pointed Arch Iwan */
 .as-s2-layout-vault {
-  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
 }
 .as-s2-layout-vault .as-s2-visual { order: 2; }
 .as-s2-layout-vault .as-s2-copy { order: 1; }
@@ -1360,7 +1360,12 @@
   .as-s2-layout-steppe .as-s2-frame-main,
   .as-s2-layout-monolith .as-s2-frame-main {
     width: 100%;
-    height: 220px;
+    height: auto;
+    aspect-ratio: 16 / 10;
+  }
+  .as-s2-facts {
+    grid-template-columns: 1fr;
+    gap: 10px;
   }
   .as-passive-rail {
     inset-inline-end: auto;

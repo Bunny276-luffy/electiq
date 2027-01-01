@@ -1,4 +1,3 @@
-import { motion } from 'framer-motion'
 import type { ExhibitionStageProps } from './types'
 
 /**
@@ -10,7 +9,6 @@ export function StickyMonographGallery({
   items,
   accentHex,
   stageKey,
-  reduced = false,
   nativeHint,
   onOpenLightbox,
 }: ExhibitionStageProps) {
@@ -54,14 +52,7 @@ export function StickyMonographGallery({
 
       <div className="ex-monograph-stack">
         {items.map((item, idx) => (
-          <motion.article
-            key={item.id}
-            className="ex-monograph-plate"
-            initial={reduced ? undefined : { opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.16 }}
-            transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
-          >
+          <article key={item.id} className="ex-monograph-plate">
             <button
               type="button"
               className="ex-plate-btn"
@@ -69,7 +60,7 @@ export function StickyMonographGallery({
               aria-label={`View full photograph: ${item.title}`}
             >
               <div className="ex-frame-16x10">
-                <img src={item.url} alt={item.alt} className="as-cover-img" loading="lazy" decoding="async" />
+                <img src={item.url} alt={item.alt} className="as-cover-img" loading="eager" decoding="async" />
               </div>
             </button>
             <div className="ex-plate-copy">
@@ -81,7 +72,7 @@ export function StickyMonographGallery({
               <p className="ex-plate-desc">{item.description}</p>
               {item.credit && <span className="as-credit-mini">{item.credit}</span>}
             </div>
-          </motion.article>
+          </article>
         ))}
       </div>
     </div>

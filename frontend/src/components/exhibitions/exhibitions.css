@@ -99,7 +99,7 @@
 /* ── Prominent 16:9 Living Motion Film Stage ─────────────────────────────── */
 .lmf-root {
   width: 100%;
-  max-width: 1080px;
+  max-width: 1040px;
   margin-inline: auto;
   display: flex;
   flex-direction: column;
@@ -513,6 +513,14 @@
   align-items: start;
 }
 
+.ex-stepped-card.is-span-full {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: clamp(22px, 3.5vw, 44px);
+  align-items: center;
+}
+
 .ex-stepped-card.is-stepped-down {
   margin-top: clamp(28px, 5vh, 56px);
 }
@@ -695,6 +703,7 @@
 @media (max-width: 720px) {
   .ex-panmuseum-grid,
   .ex-stepped-root,
+  .ex-stepped-card.is-span-full,
   .ex-cuisine-grid {
     grid-template-columns: 1fr;
   }

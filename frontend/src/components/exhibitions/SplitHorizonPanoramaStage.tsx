@@ -1,4 +1,3 @@
-import { motion } from 'framer-motion'
 import type { ResolvedPhoto } from '../countries/countryMediaResolver'
 import { KineticDisplayTitle, KineticEditorialProse } from '../KineticTypography'
 
@@ -30,7 +29,6 @@ export function SplitHorizonPanoramaStage({
   leadPhoto,
   archetype,
   countryIso2,
-  reduced = false,
   onOpenCapitalLightbox,
 }: SplitHorizonPanoramaStageProps) {
   return (
@@ -45,13 +43,9 @@ export function SplitHorizonPanoramaStage({
           onClick={onOpenCapitalLightbox}
           aria-label={`View full photograph: ${leadPhoto.title}`}
         >
-          <motion.figure
+          <figure
             className="as-s2-frame-main"
             data-capital-photo={countryIso2}
-            initial={reduced ? undefined : { opacity: 0, y: 16 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.16 }}
-            transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
           >
             <img
               src={leadPhoto.url}
@@ -60,7 +54,7 @@ export function SplitHorizonPanoramaStage({
               loading="eager"
               decoding="async"
             />
-          </motion.figure>
+          </figure>
         </button>
         <span className="as-s2-caption">{leadPhoto.title}</span>
       </div>

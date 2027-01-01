@@ -1,18 +1,17 @@
-import { motion } from 'framer-motion'
 import type { ExhibitionStageProps } from './types'
 
 /**
  * Editorial Choreography 5 — Stepped Shoji / Terrace Editorial Spread
- * Calm, spacious 2-column stepped horizontal offset with zero overlap and full 16:10 plates.
+ * Calm, spacious 2-column stepped horizontal offset with zero overlap, zero empty grid holes, and full 16:10 plates.
  */
 export function SteppedSpreadGallery({
   items,
   accentHex,
   stageKey,
-  reduced = false,
   onOpenLightbox,
 }: ExhibitionStageProps) {
   if (items.length === 0) return null
+  const hasOddLead = items.length % 2 === 1
 
   return (
     <div
@@ -21,15 +20,13 @@ export function SteppedSpreadGallery({
       data-stage-key={stageKey}
     >
       {items.map((item, idx) => {
-        const isOffset = idx % 2 === 1
+        const isSpanFull = hasOddLead && idx === 0
+        const pairIdx = hasOddLead ? idx - 1 : idx
+        const isOffset = !isSpanFull && pairIdx % 2 === 1
         return (
-          <motion.article
+          <article
             key={item.id}
-            className={`ex-stepped-card ${isOffset ? 'is-stepped-down' : ''}`}
-            initial={reduced ? undefined : { opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.14 }}
-            transition={{ duration: 0.44, delay: isOffset ? 0.06 : 0, ease: [0.22, 1, 0.36, 1] }}
+            className={`ex-stepped-card ${isSpanFull ? 'is-span-full' : ''} ${isOffset ? 'is-stepped-down' : ''}`}
           >
             <button
               type="button"
@@ -38,7 +35,7 @@ export function SteppedSpreadGallery({
               aria-label={`View full photograph: ${item.title}`}
             >
               <div className="ex-frame-16x10">
-                <img src={item.url} alt={item.alt} className="as-cover-img" loading="lazy" decoding="async" />
+                <img src={item.url} alt={item.alt} className="as-cover-img" loading="eager" decoding="async" />
               </div>
             </button>
             <div className="ex-plate-copy">
@@ -53,7 +50,7 @@ export function SteppedSpreadGallery({
               <p className="ex-plate-desc">{item.description}</p>
               {item.credit && <span className="as-credit-mini">{item.credit}</span>}
             </div>
-          </motion.article>
+          </article>
         )
       })}
     </div>

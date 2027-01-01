@@ -115,10 +115,11 @@ describe('ASIATICA // 48 — Full-Viewport 6-Stage Motion-Graphics Presentation 
     window.dispatchEvent(ev)
     await waitFor(() => expect(shell.getAttribute('data-curtain-active')).toBe('false'), { timeout: 2000 })
 
-    // Verify 16:9 LivingMotionFilmStage + verified scenic video for IN + pause toggle
+    // Verify 16:9 LivingMotionFilmStage on IN uses optical-cinema-stage (no marina road traffic video) + pause toggle
     const film = container.querySelector('[data-living-motion-film="IN"]') as HTMLElement
     expect(film).not.toBeNull()
-    expect(film.getAttribute('data-film-mode')).toBe('verified-video')
+    expect(film.getAttribute('data-film-mode')).toBe('optical-cinema-stage')
+    expect(film.querySelector('video')).toBeNull()
     const pauseBtn = film.querySelector('.lmf-toggle') as HTMLElement
     fireEvent.click(pauseBtn)
     expect(film.getAttribute('data-film-paused')).toBe('true')

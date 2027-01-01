@@ -1,14 +1,12 @@
-import { motion } from 'framer-motion'
 import type { ExhibitionStageProps } from './types'
 
 /**
- * Editorial Choreography 3 — Panoramic Lead Horizon + 2×2 Museum Plates
- * Lead full-width 16:9 panoramic plate followed by a balanced 2×2 grid of 16:10 museum plates.
+ * Editorial Choreography 3 — Panoramic Lead Horizon + Balanced Museum Plates
+ * Lead full-width 16:9 panoramic plate followed by a balanced 1x3 or 2x2 grid of 16:10 museum plates.
  */
 export function PanoramicMuseumGallery({
   items,
   stageKey,
-  reduced = false,
   onOpenLightbox,
 }: ExhibitionStageProps) {
   if (items.length === 0) return null
@@ -20,13 +18,7 @@ export function PanoramicMuseumGallery({
       data-exhibition-method="panoramic_museum"
       data-stage-key={stageKey}
     >
-      <motion.article
-        className="ex-panmuseum-lead"
-        initial={reduced ? undefined : { opacity: 0, y: 18 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, amount: 0.14 }}
-        transition={{ duration: 0.48, ease: [0.22, 1, 0.36, 1] }}
-      >
+      <article className="ex-panmuseum-lead">
         <button
           type="button"
           className="ex-plate-btn"
@@ -34,7 +26,7 @@ export function PanoramicMuseumGallery({
           aria-label={`View full photograph: ${lead.title}`}
         >
           <div className="ex-frame-16x9">
-            <img src={lead.url} alt={lead.alt} className="as-cover-img" loading="lazy" decoding="async" />
+            <img src={lead.url} alt={lead.alt} className="as-cover-img" loading="eager" decoding="async" />
           </div>
         </button>
         <div className="ex-panmuseum-lead-copy">
@@ -50,21 +42,14 @@ export function PanoramicMuseumGallery({
             {lead.credit && <span className="as-credit-mini">{lead.credit}</span>}
           </div>
         </div>
-      </motion.article>
+      </article>
 
       {rest.length > 0 && (
         <div className={`ex-panmuseum-grid ${rest.length === 3 ? 'is-cols-3' : 'is-cols-2'}`}>
           {rest.map((item, offsetIdx) => {
             const idx = offsetIdx + 1
             return (
-              <motion.article
-                key={item.id}
-                className="ex-museum-card"
-                initial={reduced ? undefined : { opacity: 0, y: 18 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.14 }}
-                transition={{ duration: 0.42, delay: Math.min(offsetIdx * 0.06, 0.18), ease: [0.22, 1, 0.36, 1] }}
-              >
+              <article key={item.id} className="ex-museum-card">
                 <button
                   type="button"
                   className="ex-plate-btn"
@@ -72,7 +57,7 @@ export function PanoramicMuseumGallery({
                   aria-label={`View full photograph: ${item.title}`}
                 >
                   <div className="ex-frame-16x10">
-                    <img src={item.url} alt={item.alt} className="as-cover-img" loading="lazy" decoding="async" />
+                    <img src={item.url} alt={item.alt} className="as-cover-img" loading="eager" decoding="async" />
                   </div>
                 </button>
                 <div className="ex-plate-copy">
@@ -84,7 +69,7 @@ export function PanoramicMuseumGallery({
                   <p className="ex-plate-desc">{item.description}</p>
                   {item.credit && <span className="as-credit-mini">{item.credit}</span>}
                 </div>
-              </motion.article>
+              </article>
             )
           })}
         </div>

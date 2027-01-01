@@ -105,7 +105,7 @@ export function CinemaReelGallery({
                   src={item.url}
                   alt={item.alt}
                   className="as-cover-img"
-                  loading="lazy"
+                  loading="eager"
                   decoding="async"
                   draggable={false}
                 />

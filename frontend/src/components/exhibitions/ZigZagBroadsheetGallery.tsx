@@ -1,4 +1,3 @@
-import { motion } from 'framer-motion'
 import type { ExhibitionStageProps } from './types'
 
 /**
@@ -9,7 +8,6 @@ export function ZigZagBroadsheetGallery({
   items,
   accentHex,
   stageKey,
-  reduced = false,
   onOpenLightbox,
 }: ExhibitionStageProps) {
   if (items.length === 0) return null
@@ -23,13 +21,9 @@ export function ZigZagBroadsheetGallery({
       {items.map((item, idx) => {
         const isReversed = idx % 2 === 1
         return (
-          <motion.article
+          <article
             key={item.id}
             className={`ex-zigzag-row ${isReversed ? 'is-reversed' : ''}`}
-            initial={reduced ? undefined : { opacity: 0, y: 22 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.16 }}
-            transition={{ duration: 0.48, ease: [0.22, 1, 0.36, 1] }}
           >
             <button
               type="button"
@@ -38,7 +32,7 @@ export function ZigZagBroadsheetGallery({
               aria-label={`View full photograph: ${item.title}`}
             >
               <div className="ex-frame-3x2">
-                <img src={item.url} alt={item.alt} className="as-cover-img" loading="lazy" decoding="async" />
+                <img src={item.url} alt={item.alt} className="as-cover-img" loading="eager" decoding="async" />
               </div>
             </button>
 
@@ -54,7 +48,7 @@ export function ZigZagBroadsheetGallery({
               <p className="ex-plate-desc">{item.description}</p>
               {item.credit && <span className="as-credit-mini">{item.credit}</span>}
             </div>
-          </motion.article>
+          </article>
         )
       })}
     </div>

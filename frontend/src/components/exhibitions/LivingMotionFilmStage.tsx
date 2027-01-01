@@ -90,9 +90,6 @@ export function LivingMotionFilmStage({
               loading="eager"
               decoding="async"
             />
-            <div className="lmf-optical-depth" aria-hidden="true">
-              <img src={fallbackImageUrl} alt="" className="lmf-optical-echo" aria-hidden="true" />
-            </div>
             <div
               className="lmf-light-rays"
               aria-hidden="true"

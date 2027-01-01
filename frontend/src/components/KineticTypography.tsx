@@ -121,11 +121,11 @@ export function KineticDisplayTitle({
                   transformOrigin: '50% 100%',
                   willChange: 'transform, opacity',
                 }}
-                initial={{ y: '108%', rotateX: 12, opacity: 0.01 }}
+                initial={{ y: '108%', rotateX: 12, opacity: 1 }}
                 animate={
                   shouldShow
                     ? { y: '0%', rotateX: 0, opacity: 1 }
-                    : { y: '108%', rotateX: 12, opacity: 0.01 }
+                    : { y: '108%', rotateX: 12, opacity: 1 }
                 }
                 transition={{
                   duration: 0.72,
@@ -191,8 +191,8 @@ export function KineticEditorialProse({
               display: splitSentences ? 'inline-block' : 'inline',
               willChange: 'transform, opacity',
             }}
-            initial={{ y: 22, opacity: 0 }}
-            animate={visible ? { y: 0, opacity: 1 } : { y: 22, opacity: 0 }}
+            initial={{ y: 12, opacity: 1 }}
+            animate={visible ? { y: 0, opacity: 1 } : { y: 12, opacity: 1 }}
             transition={{
               duration: 0.68,
               delay: delay + Math.min(i, 6) * 0.08,
@@ -244,8 +244,8 @@ export function KineticRankFigure({
         <motion.span
           className="krf-val"
           style={{ display: 'inline-block', willChange: 'transform, opacity' }}
-          initial={{ y: '92%', opacity: 0 }}
-          animate={visible ? { y: '0%', opacity: 1 } : { y: '92%', opacity: 0 }}
+          initial={{ y: '92%', opacity: 1 }}
+          animate={visible ? { y: '0%', opacity: 1 } : { y: '92%', opacity: 1 }}
           transition={{ duration: 0.56, delay, ease: EASE_OUT_EXPO as [number, number, number, number] }}
         >
           {value}

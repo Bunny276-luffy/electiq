@@ -137,7 +137,7 @@ export function AsiaticaCountryPortal({ country, manifest }: AsiaticaCountryPort
     [portal.capital, portal.capitalPhoto, heroPhoto.url, pool]
   )
 
-  // Deduplicated Destinations (5 full-frame plates)
+  // Deduplicated Destinations (4 full-frame plates — reserves 10th pool photo for LivingMotionFilmStage)
   const destPlates = useMemo<ExhibitionPlate[]>(() => {
     const reserved = new Set<string>([heroPhoto.url, capitalPhoto.url])
     const seen = new Set<string>()
@@ -167,34 +167,21 @@ export function AsiaticaCountryPortal({ country, manifest }: AsiaticaCountryPort
     }
 
     for (const mv of portal.mostVisited5) {
+      if (out.length >= 4) break
       const p = pool[mv.photoKey] ?? pool.LM
-      if (country.iso2 === 'IN' && mv.rank === '#01' && portal.destTajPhoto?.url) {
-        const dt = portal.destTajPhoto
-        pushPlate(mv.slotId, mv.photoTitle, mv.regionBadge, mv.bestSeason, mv.insight, {
-          key: 'SP',
-          title: dt.title,
-          url: dt.url,
-          width: dt.width,
-          height: dt.height,
-          author: dt.author,
-          license: dt.license,
-          commonsPage: dt.commonsPage,
-        })
-        continue
-      }
       if (reserved.has(p.url)) continue
       pushPlate(mv.slotId, mv.photoTitle, mv.regionBadge, mv.bestSeason, mv.insight, p)
     }
 
-    if (out.length < 5) {
+    if (out.length < 4) {
       for (const p of Object.values(pool)) {
-        if (out.length >= 5) break
+        if (out.length >= 4) break
         if (reserved.has(p.url) || seen.has(p.url)) continue
         pushPlate(`dest-fill-${p.key}`, p.title, portal.subregion, portal.bestSeason, portal.overview, p)
       }
     }
-    return out.slice(0, 5)
-  }, [country.iso2, portal, pool, heroPhoto.url, capitalPhoto.url])
+    return out.slice(0, 4)
+  }, [portal, pool, heroPhoto.url, capitalPhoto.url])
 
   // Deduplicated Heritage (4 full-frame plates)
   const heritagePlates = useMemo<ExhibitionPlate[]>(() => {
@@ -331,9 +318,23 @@ export function AsiaticaCountryPortal({ country, manifest }: AsiaticaCountryPort
     [country.iso2, portal.capital, portal.capitalStory, capitalPhoto]
   )
 
+  // Dedicated distinct 1080p gallery plate for LivingMotionFilmStage (NEVER repeats Hero or any visible card!)
+  const motionFallbackPhoto = useMemo<ResolvedPhoto>(() => {
+    const used = new Set<string>([heroPhoto.url, capitalPhoto.url])
+    destPlates.forEach((d) => used.add(d.url))
+    heritagePlates.forEach((h) => used.add(h.url))
+    festivalPlates.forEach((f) => used.add(f.url))
+    cuisinePlates.forEach((c) => used.add(c.url))
+    const unused = Object.values(pool).find((p) => p.url && !used.has(p.url))
+    if (unused) return unused
+    const diffFromHero = Object.values(pool).find((p) => p.url && p.url !== heroPhoto.url && p.url !== capitalPhoto.url)
+    return diffFromHero ?? capitalPhoto
+  }, [pool, heroPhoto.url, capitalPhoto, destPlates, heritagePlates, festivalPlates, cuisinePlates])
+
   // Initial 100vh Opening Gate Curtain — dismissed on first scroll/wheel/key/touch/click
   const initialDeepChapter = parseInitialChapter(location.pathname)
-  const [curtainDismissed, setCurtainDismissed] = useState<boolean>(() => Boolean(initialDeepChapter))
+  const skipCurtainQuery = location.search.includes('nopreloader=1')
+  const [curtainDismissed, setCurtainDismissed] = useState<boolean>(() => Boolean(initialDeepChapter || skipCurtainQuery))
   const [scrollProgress, setScrollProgress] = useState(0)
   const [activeChapter, setActiveChapter] = useState<ChapterId>(initialDeepChapter ?? 'overview')
   const lenisRef = useRef<Lenis | null>(null)
@@ -354,13 +355,14 @@ export function AsiaticaCountryPortal({ country, manifest }: AsiaticaCountryPort
   // Reset state on country navigation
   useEffect(() => {
     const deep = parseInitialChapter(location.pathname)
-    setCurtainDismissed(Boolean(deep))
-    curtainDismissedRef.current = Boolean(deep)
+    const skip = Boolean(deep || location.search.includes('nopreloader=1'))
+    setCurtainDismissed(skip)
+    curtainDismissedRef.current = skip
     setActiveChapter(deep ?? 'overview')
     setScrollProgress(0)
     setLightboxState(null)
     window.scrollTo(0, 0)
-  }, [country.iso2, location.pathname])
+  }, [country.iso2, location.pathname, location.search])
 
   // Page title
   useEffect(() => {
@@ -650,9 +652,9 @@ export function AsiaticaCountryPortal({ country, manifest }: AsiaticaCountryPort
             iso2={country.iso2}
             countryName={country.name}
             clip={clipMeta}
-            fallbackImageUrl={heroPhoto.url}
-            fallbackTitle={portal.heroMedia.imageTitle}
-            fallbackCredit={formatShortCredit(heroPhoto)}
+            fallbackImageUrl={motionFallbackPhoto.url}
+            fallbackTitle={motionFallbackPhoto.title}
+            fallbackCredit={formatShortCredit(motionFallbackPhoto)}
             accentHex={manifest.accentHex}
             reduced={reduced}
           />
@@ -726,14 +728,7 @@ export function AsiaticaCountryPortal({ country, manifest }: AsiaticaCountryPort
 
           <div className="ex-festival-grid" data-festivals-grid={country.iso2}>
             {festivalPlates.map((item, idx) => (
-              <motion.article
-                key={item.id}
-                className="ex-grid-card"
-                initial={reduced ? undefined : { opacity: 0, y: 18 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.14 }}
-                transition={{ duration: 0.42, delay: idx * 0.06, ease: [0.22, 1, 0.36, 1] }}
-              >
+              <article key={item.id} className="ex-grid-card">
                 <button
                   type="button"
                   className="ex-plate-btn"
@@ -741,7 +736,7 @@ export function AsiaticaCountryPortal({ country, manifest }: AsiaticaCountryPort
                   aria-label={`View full photograph: ${item.title}`}
                 >
                   <div className="ex-frame-16x10">
-                    <img src={item.url} alt={item.alt} className="as-cover-img" loading="lazy" decoding="async" />
+                    <img src={item.url} alt={item.alt} className="as-cover-img" loading="eager" decoding="async" />
                   </div>
                 </button>
                 <div className="ex-plate-copy">
@@ -750,7 +745,7 @@ export function AsiaticaCountryPortal({ country, manifest }: AsiaticaCountryPort
                   <p className="ex-plate-desc">{item.description}</p>
                   {item.credit && <span className="as-credit-mini">{item.credit}</span>}
                 </div>
-              </motion.article>
+              </article>
             ))}
           </div>
         </section>
@@ -788,14 +783,7 @@ export function AsiaticaCountryPortal({ country, manifest }: AsiaticaCountryPort
 
           <div className="ex-cuisine-grid" data-cuisines-grid={country.iso2}>
             {cuisinePlates.map((item, idx) => (
-              <motion.article
-                key={item.id}
-                className="ex-grid-card"
-                initial={reduced ? undefined : { opacity: 0, y: 18 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.14 }}
-                transition={{ duration: 0.42, delay: (idx % 2) * 0.06, ease: [0.22, 1, 0.36, 1] }}
-              >
+              <article key={item.id} className="ex-grid-card">
                 <button
                   type="button"
                   className="ex-plate-btn"
@@ -803,7 +791,7 @@ export function AsiaticaCountryPortal({ country, manifest }: AsiaticaCountryPort
                   aria-label={`View full photograph: ${item.title}`}
                 >
                   <div className="ex-frame-16x10">
-                    <img src={item.url} alt={item.alt} className="as-cover-img" loading="lazy" decoding="async" />
+                    <img src={item.url} alt={item.alt} className="as-cover-img" loading="eager" decoding="async" />
                   </div>
                 </button>
                 <div className="ex-plate-copy">
@@ -812,7 +800,7 @@ export function AsiaticaCountryPortal({ country, manifest }: AsiaticaCountryPort
                   <p className="ex-plate-desc">{item.description}</p>
                   {item.credit && <span className="as-credit-mini">{item.credit}</span>}
                 </div>
-              </motion.article>
+              </article>
             ))}
           </div>
 
