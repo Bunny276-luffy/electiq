@@ -6,6 +6,7 @@ import { REALM_BY_SUBREGION, REALM_COLORS } from '../data/heritageRealms'
 import { getCountryCulture } from '../data/countryCulture48'
 import { useI18n } from '../i18n/I18nContext'
 import { HeritageRealmLegendBar } from './UnifiedGlobeAtlas'
+import { KineticDisplayTitle } from './KineticTypography'
 import type { CountryRecord, EmbModel, Subregion } from '../types/electiq'
 
 export const MAP_W = 1040
@@ -296,9 +297,9 @@ export function AsiaVectorMapSection({
           <div className="map-cmd-title-row">
             <div>
               <div className="eyebrow">{t('map_eyebrow')}</div>
-              <h2 id="flat-map-heading" className="dual-flat-map-title">
+              <KineticDisplayTitle as="h2" id="flat-map-heading" className="dual-flat-map-title">
                 {t('map_title')}
-              </h2>
+              </KineticDisplayTitle>
             </div>
             <HeritageRealmLegendBar activeRealm={currRealm} setActiveRealm={updateRealm} />
           </div>

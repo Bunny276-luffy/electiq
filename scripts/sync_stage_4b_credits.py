@@ -70,10 +70,27 @@ def main() -> None:
             f"| {au['iso2']} | {clean_cell(au['country'])} | {clean_cell(au['instrument'])} | {clean_cell(au['title'])} | `{clean_cell(au['fileName'])}` | {au.get('durationSec', 0)}s | {clean_cell(au['author'])} | {clean_cell(au['license'])} | [Commons]({clean_cell(au['commonsPage'])}) |"
         )
 
+    portals_path = ROOT / "frontend" / "src" / "data" / "asiaCulturalPortals48.json"
+    cuisine_rows = []
+    festival_rows = []
+    if portals_path.exists():
+        portals_data = json.loads(portals_path.read_text(encoding="utf-8"))
+        for iso, pdata in sorted(portals_data.get("countries", {}).items()):
+            cname = pdata.get("name", iso)
+            for dish in pdata.get("cuisines", []):
+                cuisine_rows.append(
+                    f"| {iso} | {clean_cell(cname)} | {clean_cell(dish.get('name'))} | {clean_cell(dish.get('regionOrOrigin'))} | {dish.get('width', 0)}x{dish.get('height', 0)} | {clean_cell(dish.get('author'))} | {clean_cell(dish.get('license'))} | [Commons]({clean_cell(dish.get('commonsPage'))}) |"
+                )
+            for fest in pdata.get("festivals", []):
+                if fest.get("commonsPage"):
+                    festival_rows.append(
+                        f"| {iso} | {clean_cell(cname)} | {clean_cell(fest.get('name'))} | {clean_cell(fest.get('season'))} | {fest.get('width', 0)}x{fest.get('height', 0)} | {clean_cell(fest.get('author'))} | {clean_cell(fest.get('license'))} | [Commons]({clean_cell(fest.get('commonsPage'))}) |"
+                    )
+
     lines = [
-        "# ElectIQ // SOVEREIGN 48 — Complete Media, Video & Cultural Audio Credits",
+        "# ASIATICA // 48 — Complete Media, Video, Cuisine & Cultural Audio Credits",
         "",
-        f"All **{len(photo_rows)}** cultural, tourism & heritage photographs (`48 × 10`), **{len(clip_rows)}** ambient landmark video clips, and **{len(audio_rows)}** cultural audio tracks (`48` nations + `1` Global Asia theme) are sourced from **Wikimedia Commons** under open Creative Commons / Public Domain licenses.",
+        f"All **{len(photo_rows)}** cultural, tourism & heritage photographs (`48 × 10`), **{len(cuisine_rows)}** national cuisine photographs, **{len(clip_rows)}** ambient landmark video clips, and **{len(audio_rows)}** cultural audio tracks (`48` nations + `1` Global Asia theme) are sourced from **Wikimedia Commons** under open Creative Commons / Public Domain licenses.",
         "",
         "Every photograph title follows strict `Place Name, City, State/Province, Country` formatting, `>= 1920x1080`, `1.35 <= AR <= 2.20`, `HTTP 200 OK`, zero duplicate URLs, and zero duplicate SHA-1 hashes.",
         "",
@@ -95,9 +112,21 @@ def main() -> None:
         "| --- | --- | --- | --- | --- | --- | --- | --- | --- |",
         *audio_rows,
         "",
+        f"## 4. Verified National Cuisine Photographs ({len(cuisine_rows)})",
+        "",
+        "| ISO2 | Country | Dish | Region / Origin | Dimensions | Author | License | Source |",
+        "| --- | --- | --- | --- | --- | --- | --- | --- |",
+        *cuisine_rows,
+        "",
+        f"## 5. Verified Festival & Living Craft Photographs ({len(festival_rows)})",
+        "",
+        "| ISO2 | Country | Festival | Season | Dimensions | Author | License | Source |",
+        "| --- | --- | --- | --- | --- | --- | --- | --- |",
+        *festival_rows,
+        "",
     ]
     CREDITS_PATH.write_text("\n".join(lines), encoding="utf-8")
-    print(f"Synced CREDITS.md: {len(photo_rows)} photos + {len(clip_rows)} video clips + {len(audio_rows)} audio tracks")
+    print(f"Synced CREDITS.md: {len(photo_rows)} photos + {len(cuisine_rows)} cuisine + {len(festival_rows)} festival + {len(clip_rows)} video clips + {len(audio_rows)} audio tracks")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,1182 @@
+/* ═══════════════════════════════════════════════════════════════════════════
+   ASIATICA // 48 — Strictly 6-Page 100vw × 100vh Spatial Presentation Deck
+   • 1 Gesture = Exactly 1 Page (01 → 02 → 03 → 04 → 05 → 06)
+   • 8 genuinely distinct per-country spatial layout archetypes
+   • Balanced jewel proportions & 42%–48% generous editorial whitespace
+   • Zero click traps, zero arrows, zero tabs, zero charts!
+   • 0px horizontal overflow @ 360×800
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+.main-content.is-presentation {
+  padding: 0;
+  margin: 0;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+}
+
+.as-deck-shell {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  background: var(--as-bg);
+  color: var(--as-ink);
+  font-family: var(--as-font-body, 'Inter', system-ui, sans-serif);
+}
+
+.as-deck-shell * { box-sizing: border-box; }
+
+/* ── Top Progress Hairline ────────────────────────────────────────────────── */
+.as-deck-progress {
+  position: fixed;
+  top: 66px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  z-index: 62;
+  background: color-mix(in srgb, var(--as-accent) 16%, transparent);
+  pointer-events: none;
+}
+
+.as-deck-progress-fill {
+  width: 100%;
+  height: 100%;
+  transform-origin: left center;
+  background: linear-gradient(90deg, var(--as-accent), var(--as-secondary));
+  transition: transform 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ── Pure Passive Right-Edge 6-Page Dot Rail (zero buttons/arrows!) ───────── */
+.as-passive-rail {
+  position: fixed;
+  inset-inline-end: clamp(16px, 2vw, 28px);
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 56;
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.as-passive-dots {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.as-passive-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--as-ink) 22%, transparent);
+  transition: height 0.32s cubic-bezier(0.22, 1, 0.36, 1), background 0.32s ease, opacity 0.32s ease;
+}
+
+.as-passive-dot.is-active {
+  height: 22px;
+}
+
+.as-passive-rail-stage {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.56rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--as-muted);
+  white-space: nowrap;
+}
+
+/* ── Viewport & Stage Container ───────────────────────────────────────────── */
+.as-deck-viewport { position: relative; z-index: 10; width: 100%; height: 100%; }
+.as-deck-slide { width: 100%; height: 100%; }
+
+.as-stage {
+  position: relative;
+  width: min(100%, 1340px);
+  margin-inline: auto;
+  height: 100%;
+  padding: clamp(86px, 10.5vh, 108px) clamp(28px, 5.5vw, 84px) clamp(38px, 5.5vh, 58px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: clamp(20px, 3.2vh, 34px);
+  overflow: hidden;
+}
+
+.as-cover-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 40%;
+  display: block;
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes asKenBurns {
+  0% { transform: scale(1.02) translate3d(0, 0, 0); }
+  50% { transform: scale(1.07) translate3d(-1%, -0.7%, 0); }
+  100% { transform: scale(1.02) translate3d(0, 0, 0); }
+}
+
+.is-ken-burns { animation: asKenBurns 22s ease-in-out infinite; }
+.is-slow-drift { animation: asKenBurns 28s ease-in-out infinite reverse; }
+
+/* ── Shared Typography ───────────────────────────────────────────────────── */
+.as-kicker {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--as-accent);
+}
+
+.as-kicker-row { display: inline-flex; align-items: center; gap: 6px; color: var(--as-accent); }
+
+.as-stage-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 28px;
+  flex-shrink: 0;
+}
+
+.as-stage-title {
+  font-family: var(--as-font-display, Georgia, serif);
+  font-size: clamp(2.2rem, 4.4vw, 3.7rem);
+  font-weight: 600;
+  line-height: 1.04;
+  margin: 6px 0 0;
+  color: var(--as-ink);
+}
+
+.as-stage-title-sm {
+  font-family: var(--as-font-display, Georgia, serif);
+  font-size: clamp(1.65rem, 2.8vw, 2.45rem);
+  font-weight: 600;
+  line-height: 1.08;
+  margin: 5px 0 0;
+  color: var(--as-ink);
+}
+
+.as-stage-sub-inline {
+  max-width: 42ch;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: var(--as-muted);
+  margin: 0;
+  text-align: end;
+}
+
+.as-lead-prose {
+  font-size: clamp(0.98rem, 1.24vw, 1.12rem);
+  line-height: 1.58;
+  color: var(--as-ink);
+  margin: 0;
+}
+
+.as-body-prose { font-size: 0.9rem; line-height: 1.62; color: var(--as-muted); margin: 0; }
+.as-inline-meta { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+
+.as-unesco-chip {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.56rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--as-accent) 18%, transparent);
+  color: var(--as-accent);
+}
+
+.as-credit-mini {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.6rem;
+  color: var(--as-muted);
+  opacity: 0.78;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ── Page 01: Opening Sanctuary Gate ──────────────────────────────────────── */
+.as-stage-01 {
+  width: 100vw;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  justify-content: center;
+}
+
+.as-s1-media { position: absolute; inset: 0; z-index: 0; overflow: hidden; }
+.as-s1-photo, .as-s1-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%; }
+.as-s1-video { opacity: 0.88; }
+.as-s1-scrim { position: absolute; inset: 0; }
+
+.as-s1-crest {
+  position: absolute;
+  inset-inline-end: clamp(7%, 10vw, 14%);
+  top: 50%;
+  width: min(320px, 26vw);
+  margin-top: min(-160px, -13vw);
+  z-index: 2;
+  pointer-events: none;
+}
+
+.as-s1-crest-svg { width: 100%; height: auto; }
+.as-s1-content { position: relative; z-index: 3; max-width: 760px; padding-inline: clamp(32px, 6.5vw, 96px); }
+.as-s1-eyebrow { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+
+.as-flag {
+  width: 32px;
+  height: 22px;
+  object-fit: cover;
+  border-radius: 4px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.as-s1-title {
+  font-family: var(--as-font-display, Georgia, serif);
+  font-size: clamp(3.3rem, 8vw, 6.6rem);
+  font-weight: 600;
+  line-height: 0.94;
+  margin: 0;
+  color: var(--as-ink);
+  letter-spacing: -0.02em;
+}
+
+.as-s1-native { font-family: var(--as-font-display, Georgia, serif); font-size: clamp(1.5rem, 3.1vw, 2.65rem); font-style: italic; margin-top: 12px; }
+.as-s1-tagline { font-size: clamp(1.04rem, 1.4vw, 1.24rem); line-height: 1.56; color: var(--as-muted); max-width: 48ch; margin: 20px 0 0; }
+
+.as-scroll-whisper { display: inline-flex; align-items: center; gap: 14px; margin-top: 38px; pointer-events: none; }
+.as-whisper-line { position: relative; width: 2px; height: 44px; border-radius: 999px; background: color-mix(in srgb, var(--as-ink) 20%, transparent); overflow: hidden; }
+
+@keyframes asWhisperFlow {
+  0% { transform: translateY(-100%); opacity: 0; }
+  35% { opacity: 1; }
+  100% { transform: translateY(210%); opacity: 0; }
+}
+
+.as-whisper-pulse { position: absolute; top: 0; left: 0; width: 100%; height: 48%; border-radius: 999px; animation: asWhisperFlow 1.9s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+.as-whisper-label { font-family: 'JetBrains Mono', monospace; font-size: 0.66rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--as-muted); }
+
+.as-stage-caption {
+  position: absolute;
+  bottom: 24px;
+  inset-inline-start: clamp(32px, 6.5vw, 96px);
+  z-index: 3;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.64rem;
+  color: var(--as-muted);
+}
+
+/* ── Page 02: 8 Distinct Capital & Soul Compositions ─────────────────────── */
+.as-s2-grid {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: clamp(36px, 5.5vw, 78px);
+  align-items: center;
+}
+
+.as-s2-visual { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+
+.as-s2-frame-main {
+  position: relative;
+  margin: 0;
+  width: min(44vw, 520px);
+  max-height: 44vh;
+  aspect-ratio: 16 / 10;
+  border-radius: 20px;
+  overflow: hidden;
+  background: var(--as-elev);
+  box-shadow: 0 24px 56px rgba(0, 0, 0, 0.24);
+}
+
+.as-s2-video-overlay { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.92; }
+.as-s2-copy { display: flex; flex-direction: column; gap: 16px; max-width: 54ch; }
+
+.as-s2-facts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  padding-top: 14px;
+  border-top: 1px solid color-mix(in srgb, var(--as-ink) 14%, transparent);
+}
+
+.as-s2-facts > div { display: flex; flex-direction: column; gap: 3px; }
+.as-s2-facts strong { font-size: 0.86rem; color: var(--as-ink); }
+
+/* 1) HORIZON (AZ, TR, GE, AM): Panoramic Top Banner + Bottom Horizontal Columns */
+.as-s2-layout-horizon {
+  grid-template-columns: 1fr;
+  gap: clamp(22px, 3.2vh, 32px);
+  justify-items: center;
+}
+.as-s2-layout-horizon .as-s2-visual { width: 100%; align-items: center; }
+.as-s2-layout-horizon .as-s2-frame-main {
+  width: min(74vw, 860px);
+  max-height: 36vh;
+  aspect-ratio: 21 / 9;
+  border-radius: 36px 8px 36px 8px;
+}
+.as-s2-layout-horizon .as-s2-copy {
+  max-width: 860px;
+  width: 100%;
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: 14px 36px;
+  align-items: start;
+}
+.as-s2-layout-horizon .as-s2-copy > .as-kicker,
+.as-s2-layout-horizon .as-s2-copy > .as-stage-title { grid-column: 1; }
+.as-s2-layout-horizon .as-s2-copy > .as-lead-prose { grid-column: 2; grid-row: 1 / span 2; }
+.as-s2-layout-horizon .as-s2-copy > .as-body-prose { grid-column: 2; }
+.as-s2-layout-horizon .as-s2-facts { grid-column: 1 / -1; }
+
+/* 2) MANDALA (IN, NP, BT, LK): Arched Lotus Portal Frame Left */
+.as-s2-layout-mandala .as-s2-frame-main {
+  border-radius: 220px 220px 18px 18px;
+  width: min(38vw, 440px);
+  max-height: 45vh;
+  aspect-ratio: 4 / 3;
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--as-accent) 42%, transparent), 0 28px 60px rgba(0, 0, 0, 0.3);
+}
+
+/* 3) EMAKIMONO (JP, KR, CN, KP): Shoji Photo-Right, Straight Sharp Framing */
+.as-s2-layout-emakimono {
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+.as-s2-layout-emakimono .as-s2-visual { order: 2; }
+.as-s2-layout-emakimono .as-s2-copy { order: 1; border-inline-start: 2px solid var(--as-accent); padding-inline-start: 26px; }
+.as-s2-layout-emakimono .as-s2-frame-main { border-radius: 3px; }
+
+/* 4) STEPPE (MN, KZ, KG, TJ, TM): Copy Left, Diagonal Wide Offset Panorama Right */
+.as-s2-layout-steppe {
+  grid-template-columns: minmax(0, 0.9fr) auto;
+  align-items: end;
+}
+.as-s2-layout-steppe .as-s2-visual { order: 2; transform: translateY(-18px); }
+.as-s2-layout-steppe .as-s2-copy { order: 1; }
+.as-s2-layout-steppe .as-s2-frame-main {
+  width: min(46vw, 540px);
+  border-radius: 6px 40px 6px 40px;
+}
+
+/* 5) MONOLITH (SA, JO, AE, OM): Sculpted Chamfered Canyon Monolith */
+.as-s2-layout-monolith {
+  grid-template-columns: auto minmax(0, 1fr);
+}
+.as-s2-layout-monolith .as-s2-frame-main {
+  width: min(40vw, 460px);
+  border-radius: 4px;
+  clip-path: polygon(6% 0, 100% 0, 100% 88%, 94% 100%, 0 100%, 0 12%);
+}
+
+/* 6) CANTILEVER (QA, BH, KW, SG, IL): Elevated Diagonal Wing */
+.as-s2-layout-cantilever .as-s2-frame-main {
+  border-radius: 30px 4px 30px 4px;
+  transform: rotate(-1.2deg);
+}
+
+/* 7) VAULT (UZ, IR, AF, PK, IQ, SY, YE, PS, LB, CY): Pointed Arch Iwan */
+.as-s2-layout-vault {
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+.as-s2-layout-vault .as-s2-visual { order: 2; }
+.as-s2-layout-vault .as-s2-copy { order: 1; }
+.as-s2-layout-vault .as-s2-frame-main {
+  border-radius: 160px 160px 24px 24px;
+  border: 1px solid color-mix(in srgb, var(--as-secondary) 38%, transparent);
+}
+
+/* 8) ATRIUM (ID, TH, VN, MY, PH, KH, MM, LA, BN, TL, BD, MV): Layered Frame */
+.as-s2-layout-atrium .as-s2-frame-main {
+  border-radius: 14px 48px 14px 48px;
+}
+
+/* ── Pages 03 & 04: Single-Screen Multi-Plate Editorial Bento Galleries ──── */
+.as-bento-grid,
+.as-her-grid {
+  display: grid;
+  gap: clamp(20px, 2.4vw, 32px);
+  width: 100%;
+  align-items: start;
+}
+
+.as-bento-grid.count-4,
+.as-her-grid.count-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.as-bento-grid.count-3,
+.as-her-grid.count-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.as-bento-grid.count-2,
+.as-her-grid.count-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.as-bento-grid.count-1,
+.as-her-grid.count-1 { grid-template-columns: minmax(0, 480px); }
+
+/* Distinct spatial arrangements across archetypes for Pages 03 & 04 */
+.as-bento-mandala.count-4,
+.as-her-steppe.count-4 {
+  grid-template-columns: 1.35fr 1fr 1fr 1fr;
+}
+.as-bento-mandala .is-pos-0 .as-bento-media,
+.as-her-steppe .is-pos-0 .as-her-media {
+  max-height: 31vh;
+}
+
+.as-her-mandala.count-4 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px 36px;
+}
+.as-her-mandala .as-her-card {
+  display: grid;
+  grid-template-columns: 44% minmax(0, 1fr);
+  gap: 16px;
+  align-items: center;
+}
+.as-her-mandala .as-her-media { max-height: 21vh; }
+
+.as-bento-horizon.count-4 .is-pos-1,
+.as-bento-horizon.count-4 .is-pos-3 { transform: translateY(22px); }
+
+.as-her-horizon.count-4 {
+  grid-template-columns: 1fr 1.28fr 1.28fr 1fr;
+}
+.as-her-horizon .is-pos-1 .as-her-media,
+.as-her-horizon .is-pos-2 .as-her-media { max-height: 28vh; }
+
+.as-her-emakimono.count-4 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px 40px;
+}
+.as-her-emakimono .as-her-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 46%;
+  gap: 16px;
+  align-items: center;
+}
+.as-her-emakimono .as-her-media { order: 2; max-height: 21vh; border-radius: 3px; }
+.as-her-emakimono .as-jewel-meta { order: 1; text-align: end; }
+
+.as-bento-steppe.count-4 .is-pos-0,
+.as-bento-steppe.count-4 .is-pos-2 { transform: translateY(18px); }
+
+.as-bento-monolith.count-4 {
+  grid-template-columns: 1.25fr 0.9fr 0.9fr 1.25fr;
+}
+.as-bento-monolith .as-bento-media,
+.as-her-monolith .as-her-media {
+  border-radius: 4px;
+  clip-path: polygon(0 0, 94% 0, 100% 10%, 100% 100%, 6% 100%, 0 90%);
+}
+
+.as-bento-card,
+.as-her-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.as-bento-media,
+.as-her-media {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  max-height: clamp(148px, 22vh, 210px);
+  border-radius: 16px;
+  overflow: hidden;
+  background: var(--as-elev);
+  box-shadow: 0 16px 38px rgba(0, 0, 0, 0.22);
+}
+
+.as-bento-meta { display: flex; flex-direction: column; gap: 4px; }
+
+/* ── Pages 05 & 06: Compact Jewel Horizontal Gallery (24vh Max!) ────────── */
+.as-jewel-grid {
+  display: grid;
+  gap: clamp(24px, 3vw, 42px);
+  width: 100%;
+  align-items: start;
+}
+
+.as-jewel-grid.count-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.as-jewel-grid.count-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.as-jewel-grid.count-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.as-jewel-grid.count-1 { grid-template-columns: minmax(0, 420px); }
+
+.as-jewel-card { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+
+.as-jewel-media {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  max-height: clamp(155px, 23vh, 218px);
+  border-radius: 16px;
+  overflow: hidden;
+  background: var(--as-elev);
+  box-shadow: 0 16px 38px rgba(0, 0, 0, 0.2);
+}
+
+.as-jewel-meta { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+
+.as-jewel-title {
+  font-family: var(--as-font-display, Georgia, serif);
+  font-size: clamp(0.98rem, 1.25vw, 1.18rem);
+  font-weight: 600;
+  line-height: 1.22;
+  margin: 0;
+  color: var(--as-ink);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.as-jewel-desc {
+  font-size: 0.8rem;
+  line-height: 1.46;
+  color: var(--as-muted);
+  margin: 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.as-s5-lineages {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  padding-top: 16px;
+  border-top: 1px solid color-mix(in srgb, var(--as-ink) 12%, transparent);
+}
+.as-s5-lin-item { display: flex; flex-direction: column; gap: 3px; }
+.as-s5-lin-item strong { font-size: 0.9rem; }
+
+.as-s6-finale-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  padding-top: 16px;
+  border-top: 1px solid color-mix(in srgb, var(--as-ink) 12%, transparent);
+}
+.as-s6-etiquette { max-width: 48ch; display: flex; flex-direction: column; gap: 4px; }
+.as-s6-tip { font-size: 0.86rem; color: var(--as-ink); margin: 0; }
+.as-s6-links { display: flex; flex-direction: column; gap: 8px; }
+.as-s6-link-row { display: flex; flex-wrap: wrap; gap: 10px; }
+
+.as-official-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--as-accent) 44%, transparent);
+  color: var(--as-ink);
+  text-decoration: none;
+  font-size: 0.78rem;
+  font-weight: 500;
+}
+.as-official-pill:hover { background: color-mix(in srgb, var(--as-accent) 16%, transparent); }
+
+/* Shape accents across gallery families */
+.as-arch-emakimono .as-bento-media,
+.as-arch-emakimono .as-her-media,
+.as-arch-emakimono .as-jewel-media { border-radius: 3px; }
+
+.as-arch-cantilever .as-bento-media,
+.as-arch-cantilever .as-her-media,
+.as-arch-cantilever .as-jewel-media { border-radius: 26px 6px 26px 6px; }
+
+.as-arch-horizon .as-bento-media,
+.as-arch-horizon .as-her-media,
+.as-arch-horizon .as-jewel-media { border-radius: 28px 8px 28px 8px; }
+
+.as-arch-vault .as-bento-media,
+.as-arch-vault .as-her-media,
+.as-arch-vault .as-jewel-media { border-radius: 28px 28px 10px 10px; }
+
+/* ── Page 02: Enlarged Balanced Capital Plate (clamp 480px–720px × 310px–450px) */
+.as-s2-frame-main {
+  position: relative;
+  margin: 0;
+  width: clamp(460px, 46vw, 680px);
+  height: clamp(290px, 44vh, 420px);
+  border-radius: 20px;
+  overflow: hidden;
+  background: var(--as-elev);
+  box-shadow: 0 24px 56px rgba(0, 0, 0, 0.28);
+}
+
+.as-s2-layout-mandala .as-s2-frame-main {
+  border-radius: 240px 240px 20px 20px;
+  width: clamp(420px, 42vw, 580px);
+  height: clamp(300px, 45vh, 430px);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--as-accent) 42%, transparent), 0 28px 60px rgba(0, 0, 0, 0.3);
+}
+
+.as-s2-layout-horizon .as-s2-frame-main {
+  width: clamp(500px, 68vw, 880px);
+  height: clamp(270px, 38vh, 360px);
+  aspect-ratio: auto;
+  border-radius: 36px 8px 36px 8px;
+}
+
+.as-s2-layout-steppe .as-s2-frame-main {
+  width: clamp(460px, 48vw, 680px);
+  height: clamp(290px, 44vh, 420px);
+  border-radius: 6px 40px 6px 40px;
+}
+
+.as-s2-layout-monolith .as-s2-frame-main {
+  width: clamp(440px, 44vw, 620px);
+  height: clamp(290px, 44vh, 420px);
+  border-radius: 4px;
+  clip-path: polygon(6% 0, 100% 0, 100% 88%, 94% 100%, 0 100%, 0 12%);
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   Large-Format Kinetic Horizontal Motion Sliders (Pages 03, 04, 05, 06)
+   • Commanding active focal plate: width clamp(460px, 50vw, 740px), height clamp(300px, 48vh, 460px)
+   • Peek-ahead neighbor slides in 3D perspective / parallax depth
+   • Zero "..." mid-word text truncation!
+   ═══════════════════════════════════════════════════════════════════════════ */
+.as-stage-slider {
+  padding-top: clamp(82px, 9.8vh, 98px);
+  padding-bottom: clamp(28px, 4.2vh, 44px);
+  gap: clamp(14px, 2.2vh, 22px);
+  justify-content: center;
+}
+
+.as-header-tight {
+  align-items: flex-end;
+  gap: 20px;
+}
+
+.as-s6-header-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+}
+
+.as-kms-root {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: clamp(14px, 2vh, 22px);
+  user-select: none;
+}
+
+.as-kms-stage-wrap {
+  position: relative;
+  width: 100%;
+  height: clamp(300px, 48vh, 460px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  perspective: 1300px;
+  overflow: visible;
+}
+
+.as-kms-drag-plane {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: grab;
+  touch-action: pan-y;
+}
+
+.as-kms-focal-shell {
+  position: relative;
+  z-index: 4;
+  width: clamp(460px, 50vw, 740px);
+  height: clamp(300px, 48vh, 460px);
+  perspective: 1200px;
+}
+
+.as-kms-focal-frame {
+  position: relative;
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 22px;
+  overflow: hidden;
+  background: var(--as-elev);
+  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.36);
+}
+
+.as-kms-focal-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 32%;
+  display: block;
+  pointer-events: none;
+}
+
+.as-kms-sheen {
+  position: absolute;
+  inset: -20%;
+  width: 45%;
+  transform: skewX(-22deg);
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.24), transparent);
+  pointer-events: none;
+}
+
+.as-kms-peek {
+  position: absolute;
+  z-index: 2;
+  width: clamp(360px, 38vw, 540px);
+  height: clamp(240px, 38vh, 360px);
+  border-radius: 18px;
+  overflow: hidden;
+  background: var(--as-elev);
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.26);
+  cursor: pointer;
+}
+
+.as-kms-peek::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: color-mix(in srgb, var(--as-bg) 34%, transparent);
+  pointer-events: none;
+}
+
+/* Archetype-differentiated slider frame shapes */
+.as-arch-emakimono .as-kms-focal-frame,
+.as-arch-emakimono .as-kms-peek { border-radius: 4px; }
+
+.as-arch-monolith .as-kms-focal-frame {
+  border-radius: 4px;
+  clip-path: polygon(0 0, 96% 0, 100% 7%, 100% 100%, 4% 100%, 0 93%);
+}
+
+.as-arch-cantilever .as-kms-focal-frame,
+.as-arch-cantilever .as-kms-peek { border-radius: 32px 6px 32px 6px; }
+
+.as-arch-horizon .as-kms-focal-frame,
+.as-arch-horizon .as-kms-peek { border-radius: 34px 10px 34px 10px; }
+
+.as-arch-vault .as-kms-focal-frame {
+  border-radius: 120px 120px 18px 18px;
+}
+
+.as-arch-mandala .as-kms-focal-frame {
+  border-radius: 26px;
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--as-accent) 32%, transparent), 0 28px 70px rgba(0, 0, 0, 0.36);
+}
+
+/* Full UNTRUNCATED Editorial Caption Bar */
+.as-kms-footer {
+  width: min(100%, 1040px);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 28px;
+  align-items: start;
+  padding-top: 12px;
+  border-top: 1px solid color-mix(in srgb, var(--as-ink) 14%, transparent);
+}
+
+.as-kms-caption {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.as-kms-title {
+  font-family: var(--as-font-display, Georgia, serif);
+  font-size: clamp(1.22rem, 1.9vw, 1.62rem);
+  font-weight: 600;
+  line-height: 1.22;
+  margin: 0;
+  color: var(--as-ink);
+  white-space: normal;
+  overflow: visible;
+}
+
+.as-kms-desc {
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: var(--as-muted);
+  margin: 0;
+  max-width: 72ch;
+  white-space: normal;
+  overflow: visible;
+}
+
+.as-kms-meter {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 7px;
+  min-width: 150px;
+  padding-top: 4px;
+}
+
+.as-kms-nums {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: var(--as-ink);
+}
+
+.as-kms-track {
+  width: 150px;
+  height: 2px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--as-ink) 16%, transparent);
+  overflow: hidden;
+}
+
+.as-kms-fill {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.36s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.as-kms-hint {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.56rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--as-muted);
+  opacity: 0.72;
+}
+
+/* ── 8 Genuinely Distinct Slider Composition Styles ────────────────────────── */
+/* 1) Asymmetric Split-Screen Vertical Stage (AZ, TR, IR, GE, AM) */
+.as-sv-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.9fr);
+  gap: clamp(32px, 4.5vw, 64px);
+  align-items: center;
+  cursor: grab;
+}
+.as-sv-frame {
+  margin: 0;
+  width: 100%;
+  height: clamp(360px, 56vh, 520px);
+  border-radius: 36px 10px 36px 10px;
+  overflow: hidden;
+  background: var(--as-elev);
+  box-shadow: 0 28px 64px rgba(0, 0, 0, 0.34);
+}
+.as-sv-copy-col {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  align-items: flex-start;
+}
+.as-sv-vertical-rail {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.as-sv-vtrack {
+  width: 3px;
+  height: 64px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--as-ink) 16%, transparent);
+  overflow: hidden;
+}
+.as-sv-vfill {
+  width: 100%;
+  border-radius: 999px;
+  transition: height 0.4s ease;
+}
+.as-sv-next-hint {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  cursor: pointer;
+  opacity: 0.78;
+  transition: opacity 0.25s ease;
+}
+.as-sv-next-hint:hover { opacity: 1; }
+.as-sv-next-hint img {
+  width: 96px;
+  height: 60px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+/* 2) Full-Bleed Background Crossfade + Floating Glass Plinth (QA, AE, SG, KW, IL) */
+.as-bp-stage {
+  position: relative;
+  width: 100%;
+  height: clamp(380px, 60vh, 540px);
+  border-radius: 28px;
+  overflow: hidden;
+  box-shadow: 0 28px 72px rgba(0, 0, 0, 0.38);
+  cursor: grab;
+}
+.as-bp-backdrop {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  width: 100%;
+  height: 100%;
+}
+.as-bp-plinth {
+  position: absolute;
+  inset-inline-start: clamp(20px, 3vw, 40px);
+  bottom: clamp(20px, 3vh, 36px);
+  max-width: min(560px, 84%);
+  padding: 20px 26px;
+  border-radius: 18px;
+  background: color-mix(in srgb, var(--as-bg) 82%, transparent);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid color-mix(in srgb, var(--as-accent) 30%, transparent);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* 3) Alternating Left/Right Zig-Zag Cinema Flip (UZ, PK, LB, IQ, YE) */
+.as-zz-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: clamp(32px, 4.5vw, 60px);
+  align-items: center;
+  cursor: grab;
+}
+.as-zz-grid.is-flipped { grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); }
+.as-zz-grid.is-flipped .as-zz-media-wrap { order: 2; }
+.as-zz-grid.is-flipped .as-zz-copy { order: 1; text-align: end; align-items: flex-end; }
+.as-zz-frame {
+  margin: 0;
+  width: 100%;
+  height: clamp(330px, 52vh, 480px);
+  border-radius: 160px 160px 20px 20px;
+  overflow: hidden;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.32);
+}
+.as-zz-copy { display: flex; flex-direction: column; gap: 18px; }
+
+/* 4) Right-to-Left Emakimono Shoji Slide (JP, KR, CN, KP) */
+.as-em-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.32fr);
+  gap: clamp(32px, 4.5vw, 64px);
+  align-items: center;
+  cursor: grab;
+}
+.as-em-copy-col {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  border-inline-start: 2px solid var(--as-accent);
+  padding-inline-start: 24px;
+}
+.as-em-frame {
+  margin: 0;
+  width: 100%;
+  height: clamp(350px, 54vh, 500px);
+  border-radius: 3px;
+  overflow: hidden;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.24);
+}
+
+/* 5) Radial Circular Iris Showcase (LK, MV, CY, BH, BD, MY, PH, KH, MM, LA, BN, TL, OM, PS) */
+.as-ir-wrap {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  cursor: grab;
+}
+.as-ir-stage {
+  width: clamp(460px, 54vw, 760px);
+  height: clamp(300px, 48vh, 460px);
+  position: relative;
+}
+.as-ir-frame {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 999px;
+  overflow: hidden;
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--as-accent) 40%, transparent), 0 26px 64px rgba(0, 0, 0, 0.32);
+}
+
+/* 6) Panoramic Horizontal Filmstrip (MN, KZ, KG, TJ, TM) */
+.as-fs-wrap {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+.as-fs-strip {
+  width: 100vw;
+  display: grid;
+  grid-template-columns: 14vw minmax(0, 1fr) 14vw;
+  gap: 18px;
+  align-items: center;
+  cursor: grab;
+}
+.as-fs-focal {
+  margin: 0;
+  width: 100%;
+  height: clamp(320px, 50vh, 460px);
+  border-radius: 8px 36px 8px 36px;
+  overflow: hidden;
+  box-shadow: 0 26px 62px rgba(0, 0, 0, 0.34);
+}
+.as-fs-wing {
+  height: clamp(230px, 36vh, 340px);
+  overflow: hidden;
+  opacity: 0.42;
+  cursor: pointer;
+}
+.as-fs-wing.is-left { border-radius: 0 24px 24px 0; }
+.as-fs-wing.is-right { border-radius: 24px 0 0 24px; }
+
+/* 7) Diagonal Perspective Depth Stack (NP, BT, JO, AF, SY) */
+.as-ds-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  gap: clamp(36px, 5vw, 72px);
+  align-items: center;
+  cursor: grab;
+}
+.as-ds-deck {
+  position: relative;
+  width: 100%;
+  height: clamp(330px, 50vh, 460px);
+}
+.as-ds-front {
+  position: relative;
+  z-index: 4;
+  margin: 0;
+  width: 88%;
+  height: 92%;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 28px 68px rgba(0, 0, 0, 0.38);
+}
+.as-ds-card {
+  position: absolute;
+  width: 86%;
+  height: 90%;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
+}
+.as-ds-card.is-back-1 { z-index: 3; right: 2%; top: 5%; opacity: 0.56; transform: rotate(2.5deg); cursor: pointer; }
+.as-ds-card.is-back-2 { z-index: 2; right: 5%; top: 9%; opacity: 0.28; transform: rotate(5deg); }
+.as-ds-copy { display: flex; flex-direction: column; gap: 18px; }
+
+/* 8) 3D Curved Cylindrical Arc Carousel (IN, TH, ID) */
+.as-kms-wrap-arc {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+.as-arc-wing {
+  position: absolute;
+  z-index: 2;
+  width: clamp(300px, 34vw, 480px);
+  height: clamp(230px, 36vh, 340px);
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+}
+.as-arc-wing.is-left { left: -2%; transform-origin: right center; }
+.as-arc-wing.is-right { right: -2%; transform-origin: left center; }
+
+@media (max-width: 900px) {
+  .as-sv-grid, .as-zz-grid, .as-zz-grid.is-flipped, .as-em-grid, .as-ds-grid {
+    grid-template-columns: 1fr !important;
+    gap: 16px;
+  }
+  .as-zz-grid.is-flipped .as-zz-media-wrap, .as-zz-grid.is-flipped .as-zz-copy {
+    order: initial; text-align: start; align-items: flex-start;
+  }
+  .as-fs-strip { grid-template-columns: 1fr; width: 100%; }
+  .as-fs-wing, .as-arc-wing, .as-ds-card, .as-sv-next-hint { display: none; }
+  .as-sv-frame, .as-zz-frame, .as-em-frame, .as-fs-focal, .as-ds-front, .as-bp-stage, .as-ir-stage {
+    width: 100%; height: 230px;
+  }
+  .as-ds-deck { height: 235px; }
+  .as-bp-plinth { position: static; max-width: 100%; margin-top: 10px; }
+}
+
+@media (max-width: 900px) {
+  .as-stage {
+    padding: 78px 18px 72px;
+    justify-content: flex-start;
+    gap: 16px;
+    overflow-y: auto;
+  }
+  .as-stage-01 { padding: 0; justify-content: center; overflow: hidden; }
+  .as-s1-crest { display: none; }
+  .as-stage-header { flex-direction: column; align-items: flex-start; gap: 8px; }
+  .as-stage-sub-inline { text-align: start; }
+
+  .as-s2-grid,
+  .as-s2-layout-horizon,
+  .as-s2-layout-horizon .as-s2-copy,
+  .as-s2-layout-emakimono,
+  .as-s2-layout-steppe,
+  .as-s2-layout-vault {
+    grid-template-columns: 1fr !important;
+    gap: 16px;
+  }
+  .as-s2-layout-horizon .as-s2-copy > .as-kicker,
+  .as-s2-layout-horizon .as-s2-copy > .as-stage-title,
+  .as-s2-layout-horizon .as-s2-copy > .as-lead-prose,
+  .as-s2-layout-horizon .as-s2-copy > .as-body-prose,
+  .as-s2-layout-horizon .as-s2-facts { grid-column: 1; grid-row: auto; }
+  .as-s2-layout-emakimono .as-s2-visual,
+  .as-s2-layout-emakimono .as-s2-copy,
+  .as-s2-layout-steppe .as-s2-visual,
+  .as-s2-layout-steppe .as-s2-copy,
+  .as-s2-layout-vault .as-s2-visual,
+  .as-s2-layout-vault .as-s2-copy { order: initial; transform: none; }
+  .as-s2-layout-cantilever .as-s2-frame-main { transform: none; }
+
+  .as-kms-stage-wrap { height: 230px; }
+  .as-kms-focal-shell { width: 100%; height: 225px; }
+  .as-kms-peek { display: none; }
+  .as-kms-footer { grid-template-columns: 1fr; gap: 12px; }
+  .as-kms-meter { align-items: flex-start; }
+  .as-s6-header-links { align-items: flex-start; }
+  .as-s2-frame-main,
+  .as-s2-layout-horizon .as-s2-frame-main,
+  .as-s2-layout-mandala .as-s2-frame-main,
+  .as-s2-layout-steppe .as-s2-frame-main,
+  .as-s2-layout-monolith .as-s2-frame-main {
+    width: 100%;
+    height: 220px;
+  }
+  .as-passive-rail {
+    inset-inline-end: auto;
+    left: 50%;
+    top: auto;
+    bottom: 12px;
+    transform: translateX(-50%);
+    flex-direction: row;
+  }
+  .as-passive-dots { flex-direction: row; }
+  .as-passive-dot.is-active { width: 20px; height: 5px; }
+}

@@ -3,6 +3,7 @@ import { Navigate, Route, Routes } from 'react-router-dom'
 import { TopNav } from './components/TopNav'
 import { Footer } from './components/Footer'
 import { CulturalCurtainWipe } from './components/CulturalCurtainWipe'
+import { SoundProvider } from './context/SoundContext'
 import { I18nProvider } from './i18n/I18nContext'
 import { AsiaHubPage } from './pages/AsiaHubPage'
 
@@ -42,6 +43,7 @@ class ErrorBoundary extends Component<{ children: ReactNode }, { hasError: boole
 export function App() {
   return (
     <I18nProvider>
+    <SoundProvider>
     <div className="app-shell">
       <CulturalCurtainWipe />
       <ErrorBoundary>
@@ -64,12 +66,11 @@ export function App() {
           element={
             <>
               <TopNav />
-              <main className="main-content">
+              <main className="main-content is-presentation">
                 <Suspense fallback={<RouteFallback />}>
                   <CountryExhibitionPage />
                 </Suspense>
               </main>
-              <Footer />
             </>
           }
         />
@@ -78,6 +79,7 @@ export function App() {
       </Routes>
       </ErrorBoundary>
     </div>
+    </SoundProvider>
     </I18nProvider>
   )
 }

@@ -91,10 +91,10 @@ SOUTHEAST_ASIA: dict[str, dict] = {
         "heritageOrder": ["V1", "E1", "E2", "E3", "E4"],
         "heritageNotes": [
             {"era": "Ancestral Village", "significance": "Boat-roofed tongkonan wooden granaries showcase Torajan geometric carving in highland South Sulawesi.", "isUnesco": False},
-            {"era": "1946 CE", "significance": "Broad mirror-pool elevation revealing harmonious Balinese royal garden geometry against volcanic hills.", "isUnesco": False},
+            {"era": "Volcanic Wonder", "significance": "Steaming crater peaks rise above sweeping sea-of-sand caldera floors at sunrise across East Java.", "isUnesco": False},
             {"era": "1888–1891 CE", "significance": "Golden Malay-Mughal palace uniting Deli timber craftsmanship with arched North Sumatran verandas.", "isUnesco": False},
-            {"era": "1633 CE", "significance": "Panoramic crater-lake view showing how Bedugul shrines celebrate sacred mountain spring irrigation.", "isUnesco": False},
-            {"era": "20th c. CE", "significance": "Expansive terrace perspective tracing Karangasem's spring-fed tiered stone ponds and carved walkways.", "isUnesco": False},
+            {"era": "Marine Reserve", "significance": "Three crescent bays of coral sand meet jagged volcanic ridges inside Komodo National Park.", "isUnesco": True},
+            {"era": "Cultural Landscape", "significance": "Emerald subak-irrigated rice paddies cascade gracefully across sunlit hillside terraces near Ubud.", "isUnesco": True},
         ],
         "conclusion": {
             "quote": "From volcanic stone stupas to coral reefs, thousands of islands sing in bronze, silk, and sunlit water.",

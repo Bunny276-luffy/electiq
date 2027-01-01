@@ -8,7 +8,7 @@ export function Footer() {
       <div className="container footer-grid">
         <div style={{ maxWidth: 620 }}>
           <div style={{ fontFamily: 'var(--font-serif)', fontSize: '1.3rem', color: 'var(--atlas-ivory)', marginBottom: 6 }}>
-            ElectIQ — <span style={{ color: 'var(--atlas-gold)', fontStyle: 'italic' }}>{t('footer_tagline')}</span>
+            ASIATICA // 48 — <span style={{ color: 'var(--atlas-gold)', fontStyle: 'italic' }}>{t('footer_tagline')}</span>
           </div>
           <p style={{ lineHeight: 1.65 }}>
             {t('footer_about')} (<code>CREDITS.md</code>)

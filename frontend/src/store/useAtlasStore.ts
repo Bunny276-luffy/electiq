@@ -18,6 +18,9 @@ interface AtlasStoreState {
   toggleSound: () => void
   setSoundEnabled: (val: boolean) => void
 
+  volume: number
+  setVolume: (val: number) => void
+
   cursorLabel: string | null
   setCursorLabel: (label: string | null) => void
 
@@ -33,13 +36,28 @@ interface AtlasStoreState {
 }
 
 const SOUND_KEY = 'electiq-sound-enabled'
+const VOLUME_KEY = 'electiq-audio-volume'
 
 function getInitialSound(): boolean {
-  if (typeof window === 'undefined') return false
+  if (typeof window === 'undefined') return true
   try {
-    return window.localStorage.getItem(SOUND_KEY) === 'true'
+    const saved = window.localStorage.getItem(SOUND_KEY)
+    return saved === null ? true : saved === 'true'
   } catch {
-    return false
+    return true
+  }
+}
+
+function getInitialVolume(): number {
+  if (typeof window === 'undefined') return 0.55
+  try {
+    const raw = window.localStorage.getItem(VOLUME_KEY)
+    if (raw === null) return 0.55
+    const n = Number(raw)
+    if (!Number.isFinite(n)) return 0.55
+    return Math.max(0, Math.min(1, n))
+  } catch {
+    return 0.55
   }
 }
 
@@ -73,6 +91,17 @@ export const useAtlasStore = create<AtlasStoreState>((set) => ({
       // ignore storage errors
     }
     set({ soundEnabled })
+  },
+
+  volume: getInitialVolume(),
+  setVolume: (val) => {
+    const clamped = Math.max(0, Math.min(1, val))
+    try {
+      window.localStorage.setItem(VOLUME_KEY, String(clamped))
+    } catch {
+      // ignore storage errors
+    }
+    set({ volume: clamped })
   },
 
   cursorLabel: null,

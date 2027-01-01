@@ -9,6 +9,7 @@ import { ASIA_GEO } from '../data/asiaGeoData'
 import { HERITAGE_REALMS, REALM_BY_SUBREGION } from '../data/heritageRealms'
 import { getCountryCulture } from '../data/countryCulture48'
 import { useI18n } from '../i18n/I18nContext'
+import { KineticDisplayTitle } from './KineticTypography'
 import type { CountryRecord, Subregion } from '../types/electiq'
 
 interface MiniMapData {
@@ -232,9 +233,9 @@ export function ArchitecturalAtlasExplorer() {
         <div className="axe-header is-compact">
           <div>
             <div className="eyebrow">{t('gallery_eyebrow')}</div>
-            <h2 id="axe-heading" className="axe-title">
+            <KineticDisplayTitle as="h2" id="axe-heading" className="axe-title">
               {t('gallery_title')}
-            </h2>
+            </KineticDisplayTitle>
           </div>
 
           <div className="axe-header-actions">

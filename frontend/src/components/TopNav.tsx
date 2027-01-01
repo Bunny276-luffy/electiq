@@ -14,6 +14,7 @@ import { AnimatePresence, motion } from 'framer-motion'
 import { ALL_COUNTRIES, getCountryByIso2 } from '../data/electoralData'
 import { getCountryArt } from '../data/countryArtManifest'
 import { useMotion } from '../context/MotionContext'
+import { useSound } from '../context/SoundContext'
 import { useAtlasStore } from '../store/useAtlasStore'
 import { useI18n } from '../i18n/I18nContext'
 import { LanguageMenuPopover } from './LanguageMenuPopover'
@@ -23,9 +24,13 @@ import { SpotlightSearchModal } from './SpotlightSearchModal'
 export function TopNav() {
   const { motion: motionPref, toggleMotion } = useMotion()
   const { t, tCountry } = useI18n()
+  const sound = useSound()
   const soundEnabled = useAtlasStore((s) => s.soundEnabled)
-  const toggleSound = useAtlasStore((s) => s.toggleSound)
   const triggerWipe = useAtlasStore((s) => s.triggerWipe)
+  const [audioHover, setAudioHover] = useState(false)
+  const [audioPinned, setAudioPinned] = useState(false)
+  const audioTipOpen = audioHover || audioPinned
+  const audioWrapRef = useRef<HTMLDivElement>(null)
   const location = useLocation()
   const navigate = useNavigate()
   const params = useParams<{ iso2?: string }>()
@@ -65,6 +70,10 @@ export function TopNav() {
       if (wrapRef.current && !wrapRef.current.contains(e.target as Node)) {
         setOpen(false)
       }
+      if (audioWrapRef.current && !audioWrapRef.current.contains(e.target as Node)) {
+        setAudioPinned(false)
+        setAudioHover(false)
+      }
     }
     const onKey = (e: KeyboardEvent) => {
       if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
@@ -75,6 +84,8 @@ export function TopNav() {
       } else if (e.key === 'Escape') {
         setOpen(false)
         setDrawerOpen(false)
+        setAudioPinned(false)
+        setAudioHover(false)
       }
     }
     document.addEventListener('mousedown', onDown)
@@ -105,11 +116,12 @@ export function TopNav() {
     } else {
       playNavClick()
     }
-    const subMatch = location.pathname.match(/^\/country\/[A-Za-z]{2}\/(divisions|formation|rules)$/)
-    if (subMatch) {
-      navigate(`/country/${iso2}/${subMatch[1]}`)
+    navigate(`/country/${iso2}`)
+    const lenis = (window as unknown as { __electiqLenis?: { scrollTo?: (y: number, opts?: { immediate?: boolean }) => void } | null }).__electiqLenis
+    if (lenis?.scrollTo) {
+      lenis.scrollTo(0, { immediate: true })
     } else {
-      navigate(`/country/${iso2}`)
+      window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior })
     }
   }
 
@@ -117,13 +129,13 @@ export function TopNav() {
     <>
       <header className={`top-nav ${isCinema ? 'cinema-nav' : ''}`}>
         <div className="top-nav-inner">
-          <Link to="/" className="brand-link" aria-label="ElectIQ Sovereign 48 home">
+          <Link to="/" className="brand-link" aria-label="ASIATICA // 48 home">
             <span className="brand-mark" aria-hidden="true">
               <Globe2 size={16} />
             </span>
             <div>
-              <div className="brand-title">ElectIQ</div>
-              <div className="brand-sub">SOVEREIGN 48</div>
+              <div className="brand-title">ASIATICA</div>
+              <div className="brand-sub">// 48</div>
             </div>
           </Link>
 
@@ -211,29 +223,99 @@ export function TopNav() {
             </div>
 
             <div className="nav-utility-cluster" role="group" aria-label="Display preferences">
-              <button
-                type="button"
-                className="nav-cluster-btn"
-                onClick={() => {
-                  toggleSound()
-                  if (!soundEnabled) window.setTimeout(() => playNavClick(), 25)
-                }}
-                title={soundEnabled ? 'Sound Effects: On' : 'Sound Effects: Muted'}
-                aria-label={soundEnabled ? 'Mute sound effects' : 'Enable sound effects'}
-                aria-pressed={soundEnabled}
+              {Boolean(currentCountry) && (
+              <div
+                ref={audioWrapRef}
+                className="nav-audio-wrap"
+                style={{ position: 'relative', display: 'inline-flex', alignItems: 'center' }}
+                onMouseEnter={() => setAudioHover(true)}
+                onMouseLeave={() => setAudioHover(false)}
               >
-                {soundEnabled ? <Volume2 size={14} style={{ color: 'var(--atlas-gold)' }} aria-hidden="true" /> : <VolumeX size={14} style={{ opacity: 0.6 }} aria-hidden="true" />}
-              </button>
+                <button
+                  type="button"
+                  className={`nav-cluster-btn nav-sound-wave-btn ${sound.isPlaying ? 'is-live' : ''}`}
+                  onClick={() => setAudioPinned((v) => !v)}
+                  title={
+                    sound.activeTrack
+                      ? `${sound.activeTrack.title} · ${sound.activeTrack.instrument}`
+                      : soundEnabled
+                        ? 'Cultural Audio: On'
+                        : 'Cultural Audio: Muted'
+                  }
+                  aria-label="Audio volume controls"
+                  aria-expanded={audioTipOpen}
+                  aria-pressed={soundEnabled}
+                  data-topnav-audio="true"
+                  data-audio-playing={sound.isPlaying ? 'true' : 'false'}
+                >
+                  {soundEnabled && sound.volume > 0.01 ? (
+                    <span className="nav-wave-eq" aria-hidden="true">
+                      <Volume2 size={14} style={{ color: 'var(--atlas-gold)' }} />
+                    </span>
+                  ) : (
+                    <VolumeX size={14} style={{ opacity: 0.6 }} aria-hidden="true" />
+                  )}
+                </button>
+                {audioTipOpen && sound.activeTrack && (
+                  <div
+                    role="dialog"
+                    aria-label="Soundtrack volume and mute"
+                    className="nav-audio-popover"
+                    data-audio-popover="true"
+                  >
+                    <div className="nav-audio-pop-head">
+                      <div>
+                        <div className="nav-audio-pop-kicker">
+                          {sound.isPlaying ? 'Now Playing' : soundEnabled ? 'Ambient Soundtrack' : 'Muted'}
+                        </div>
+                        <div className="nav-audio-pop-title">{sound.activeTrack.title}</div>
+                        <div className="nav-audio-pop-sub">{sound.activeTrack.instrument}</div>
+                      </div>
+                      <button
+                        type="button"
+                        className="nav-audio-mute-pill"
+                        onClick={() => {
+                          sound.toggleMute()
+                          if (!soundEnabled) window.setTimeout(() => playNavClick(), 25)
+                        }}
+                        aria-label={soundEnabled ? 'Mute soundtrack' : 'Unmute soundtrack'}
+                        data-audio-mute-btn="true"
+                      >
+                        {soundEnabled && sound.volume > 0.01 ? <Volume2 size={14} /> : <VolumeX size={14} />}
+                        <span>{soundEnabled && sound.volume > 0.01 ? 'Mute' : 'Unmute'}</span>
+                      </button>
+                    </div>
+                    <div className="nav-audio-slider-row">
+                      <input
+                        type="range"
+                        min={0}
+                        max={100}
+                        step={1}
+                        value={soundEnabled ? Math.round(sound.volume * 100) : 0}
+                        onChange={(e) => sound.setVolume(Number(e.target.value) / 100)}
+                        className="nav-audio-slider"
+                        aria-label="Soundtrack volume"
+                        data-audio-volume-slider="true"
+                      />
+                      <span className="nav-audio-pct">
+                        {soundEnabled ? Math.round(sound.volume * 100) : 0}%
+                      </span>
+                    </div>
+                  </div>
+                )}
+              </div>
+              )}
 
               <button
                 type="button"
                 className="nav-cluster-btn"
+                data-motion-toggle="true"
                 onClick={() => {
                   playNavClick()
                   toggleMotion()
                 }}
-                title={`Motion: ${motionPref === 'full' ? 'Cinema (Full)' : 'Quiet (Reduced)'}`}
-                aria-label={`Toggle motion preference (currently ${motionPref})`}
+                title={`Mode: ${motionPref === 'full' ? 'Cinema (Shaders On)' : 'Editorial (Reduced Motion)'}`}
+                aria-label={`Toggle Cinema / Editorial mode (currently ${motionPref === 'full' ? 'Cinema' : 'Editorial'})`}
                 aria-pressed={motionPref === 'reduced'}
               >
                 <Activity size={14} style={{ opacity: motionPref === 'reduced' ? 0.45 : 1 }} aria-hidden="true" />

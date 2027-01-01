@@ -342,9 +342,9 @@ export function GlobalAtlasPreloader({ onEnter, forcedProgress }: GlobalAtlasPre
       {/* Top Minimal Masthead */}
       <header className="la-mosaic-topbar">
         <div className="la-masthead">
-          <span className="la-masthead-brand">ElectIQ</span>
+          <span className="la-masthead-brand">ASIATICA // 48</span>
           <span className="la-masthead-sep" aria-hidden="true">—</span>
-          <span className="la-masthead-title">The Living Atlas</span>
+          <span className="la-masthead-title">Spatial Cultural Anthology</span>
         </div>
 
         <div className="la-topbar-end">

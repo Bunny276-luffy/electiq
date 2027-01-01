@@ -243,8 +243,8 @@ CENTRAL_ASIA: dict[str, dict] = {
             {"era": "1403–1404 CE", "significance": "Carved marble portal framing Samarkand's celebrated Timurid funerary sanctuary.", "isUnesco": True},
             {"era": "1619–1636 CE", "significance": "Polychrome mosaic lions and solar emblems decorating the grand east iwan of Registan Square.", "isUnesco": True},
             {"era": "1646–1660 CE", "significance": "Golden leaf-lined dome interior balancing symmetrical student courtyards facing Samarkand's square.", "isUnesco": True},
-            {"era": "5th–20th c. CE", "significance": "Outer earthen glacis revealing centuries of continuous fortification across Bukhara's oasis plain.", "isUnesco": True},
-            {"era": "1807 CE", "significance": "Quiet neighborhood angle illustrating how intimate brick gatehouses softened Bukhara's dense lanes.", "isUnesco": True},
+            {"era": "1127 CE", "significance": "Towering 45-meter brick minaret anchoring Bukhara's luminous Poi-Kalyan architectural ensemble.", "isUnesco": True},
+            {"era": "11th–15th c. CE", "significance": "Avenue of jewel-toned turquoise mausoleums rising gracefully across Samarkand's hillside necropolis.", "isUnesco": True},
         ],
         "conclusion": {
             "quote": "Every glazed brick holds clear desert sky, keeping Silk Road wonder luminous after six centuries.",

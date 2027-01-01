@@ -17,6 +17,14 @@ export interface NationalFestival {
   name: string
   season: string
   celebration: string
+  photoUrl?: string
+  width?: number
+  height?: number
+  author?: string
+  license?: string
+  commonsPage?: string
+  sourceTitle?: string
+  credit?: string
 }
 
 export interface MostVisitedPlace {
@@ -57,6 +65,32 @@ export interface HeroMediaBinding {
   audioDurationSec: number
 }
 
+export interface CuisineItem {
+  name: string
+  regionOrOrigin: string
+  description: string
+  photoUrl: string
+  width: number
+  height: number
+  author: string
+  license: string
+  commonsPage: string
+  sourceTitle?: string
+  credit: string
+}
+
+export interface CapitalPhotoBinding {
+  title: string
+  url: string
+  width: number
+  height: number
+  author: string
+  license: string
+  commonsPage: string
+  sourceTitle?: string
+  credit: string
+}
+
 export interface CountryCulturalPortal {
   iso2: string
   name: string
@@ -71,12 +105,15 @@ export interface CountryCulturalPortal {
   tagline: string
   overview: string
   capitalStory: string
+  capitalPhoto?: CapitalPhotoBinding
+  destTajPhoto?: CapitalPhotoBinding
   rootCultures: RootCultureLineage[]
   livingCrafts: { name: string; summary: string }
   literaryVoice: string
   festivals: NationalFestival[]
   mostVisited5: MostVisitedPlace[]
   heritageSites5: HeritageLandmark[]
+  cuisines?: CuisineItem[]
   conclusion: { quote: string; reflection: string }
   heroMedia: HeroMediaBinding
 }

@@ -16,10 +16,13 @@ export function SmoothScrollProvider({ children }: { children: ReactNode }) {
   const lenisRef = useRef<Lenis | null>(null)
   const prevGroupRef = useRef<string>(pageScrollGroup(pathname))
 
+  const isPresentation = /^\/country\/[A-Za-z]{2}(?:\/|$)/.test(pathname)
+
   useEffect(() => {
-    if (reduced || typeof window === 'undefined') {
+    if (reduced || isPresentation || typeof window === 'undefined') {
       lenisRef.current?.destroy()
       lenisRef.current = null
+      ;(window as unknown as { __electiqLenis?: Lenis | null }).__electiqLenis = null
       return
     }
     if (typeof window.requestAnimationFrame !== 'function') return
@@ -46,7 +49,7 @@ export function SmoothScrollProvider({ children }: { children: ReactNode }) {
       lenisRef.current = null
       ;(window as unknown as { __electiqLenis?: Lenis | null }).__electiqLenis = null
     }
-  }, [reduced])
+  }, [reduced, isPresentation])
 
   useEffect(() => {
     const nextGroup = pageScrollGroup(pathname)

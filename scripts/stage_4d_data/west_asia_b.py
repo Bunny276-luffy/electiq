@@ -243,10 +243,10 @@ WEST_ASIA_B: dict[str, dict] = {
         "heritageOrder": ["SP", "E0", "E1", "E3", "E4"],
         "heritageNotes": [
             {"era": "Early 20th c. CE", "significance": "Restored coastal watchtowers preserving traditional coral-and-gypsum masonry along Al Khor's harbor.", "isUnesco": False},
-            {"era": "2008 CE", "significance": "Broad bayfront panorama showcasing light-catching geometry inspired by classical Islamic courtyard fountains.", "isUnesco": False},
-            {"era": "Contemporary Classic", "significance": "Wide palm-framed perspective highlighting serene proportion uniting water mirrors with dressed limestone.", "isUnesco": False},
-            {"era": "Restored Heritage", "significance": "Open evening plaza framing wooden ceiling beams and shaded wind-friendly Qatari market architecture.", "isUnesco": False},
-            {"era": "Living Market", "significance": "Broad courtyard approach reflecting warm hospitality traditions anchoring Doha's cultural crossroads.", "isUnesco": False},
+            {"era": "2019 CE", "significance": "Jean Nouvel's interlocking limestone disks mirror the crystalline desert-rose mineral native to Qatar.", "isUnesco": False},
+            {"era": "2010 CE", "significance": "Seaside cultural precinct uniting a classical amphitheater, mosaic mosques, and traditional pigeon towers.", "isUnesco": False},
+            {"era": "Natural Wonder", "significance": "UNESCO-recognized desert lagoon where towering golden dunes meet calm turquoise waters of the Arabian Gulf.", "isUnesco": False},
+            {"era": "Contemporary Skyline", "significance": "Sculpted glass towers arcing along Doha's illuminated bayfront reflecting Qatar's modern architectural vision.", "isUnesco": False},
         ],
         "conclusion": {
             "quote": "Desert-rose geometry and calm harbor lights turn ancient pearling memory into sunlit museum art.",
@@ -295,9 +295,9 @@ WEST_ASIA_B: dict[str, dict] = {
         "heritageNotes": [
             {"era": "Living Heritage", "significance": "Labyrinthine mud-brick alleyways, carved cedar doors, and palm gardens enduring calmly in Ushaiger.", "isUnesco": False},
             {"era": "Highland Culture", "significance": "Cool misty junipers and stepped stone farms crowning Abha's dramatic southwestern Asir escarpment.", "isUnesco": False},
-            {"era": "1st c. CE", "significance": "Broad oasis perspective illustrating Saudi Arabia's first UNESCO-inscribed Nabataean archaeological treasure.", "isUnesco": True},
-            {"era": "7th–19th c. CE", "significance": "Panoramic elevation displaying Hijazi coral masonry engineered to ventilate historic coastal residences.", "isUnesco": True},
-            {"era": "Antiquity", "significance": "Sweeping desert massif framing carved classical pilasters etched cleanly into AlUla's living bedrock.", "isUnesco": True},
+            {"era": "15th–18th c. CE", "significance": "UNESCO-listed mud-brick birthplace of the first Saudi state showcasing Najdi triangular crenellations.", "isUnesco": True},
+            {"era": "2019 CE", "significance": "World's largest mirrored architectural hall reflecting AlUla's golden canyon cliffs seamlessly across Ashar Valley.", "isUnesco": False},
+            {"era": "Oasis Landscape", "significance": "Over two million date palms fed by natural artesian springs inside the world's largest UNESCO palm oasis.", "isUnesco": True},
         ],
         "conclusion": {
             "quote": "Timeless Nabataean cliffs meet welcoming mud-brick courtyards where coffee rises gently under desert stars.",
@@ -394,10 +394,10 @@ WEST_ASIA_B: dict[str, dict] = {
         "heritageOrder": ["V2", "E0", "E2", "E3", "E4"],
         "heritageNotes": [
             {"era": "c. 9600 BCE", "significance": "World's oldest known monumental megalithic enclosure displaying finely sculpted animal relief T-pillars.", "isUnesco": True},
-            {"era": "Natural Heritage", "significance": "Panoramic ridge framing highlighting Pamukkale's surreal alabaster travertine terraces above Hierapolis.", "isUnesco": True},
-            {"era": "Geological Wonder", "significance": "Broad valley perspective illustrating continuous calcite precipitation warming Anatolia's healing terraces.", "isUnesco": True},
+            {"era": "4th–14th c. CE", "significance": "Dramatic stone monastery nestled cleanly into a sheer vertical cliff face above Trabzon's pine valleys.", "isUnesco": False},
+            {"era": "1st c. BCE", "significance": "Colossal royal sandstone heads crowning Nemrut's 2,134-meter summit gazing silently over dawn horizons.", "isUnesco": True},
             {"era": "155 CE", "significance": "Superbly preserved Roman limestone theater famed for soaring acoustic clarity across fifteen thousand seats.", "isUnesco": False},
-            {"era": "537 CE", "significance": "Expansive skyline silhouette illustrating how cascading half-domes gracefully frame Istanbul's historic peninsula.", "isUnesco": True},
+            {"era": "15th–19th c. CE", "significance": "Imperial Ottoman palace overlooking both Bosphorus and Golden Horn through tiled courtyards and treasuries.", "isUnesco": True},
         ],
         "conclusion": {
             "quote": "Golden domes hover above twin seas where warm tea glasses unite ancient Anatolia with tomorrow.",

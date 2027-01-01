@@ -191,11 +191,11 @@ SOUTH_ASIA: dict[str, dict] = {
         ],
         "heritageOrder": ["V0", "E1", "E2", "E3", "E4"],
         "heritageNotes": [
-            {"era": "1912 CE", "significance": "Sweeping palace elevation combining Dravidian, Rajput, and Gothic arches illuminated by thousands of warm bulbs.", "isUnesco": False},
-            {"era": "20th c. CE", "significance": "Broad ceremonial axis framing the Durbar Hall courtyard and ceremonial gardens of the Wadiyar dynasty.", "isUnesco": False},
-            {"era": "3rd c. BCE – 1st c. CE", "significance": "Panoramic sandstone ridge illustrating early Buddhist architectural geometry and carved stone railings.", "isUnesco": True},
-            {"era": "16th c. CE", "significance": "Reflective lakeside vantage revealing how Rajput engineers merged terraced palace ventilation with defensive walls.", "isUnesco": True},
-            {"era": "1569–1570 CE", "significance": "Elevated geometric vista displaying Persian-inspired water axes that later shaped India's Mughal monuments.", "isUnesco": True},
+            {"era": "16th c. CE", "significance": "Granite stone chariot shrine set inside Vijayanagara's pillared Vittala Temple courtyard at Hampi.", "isUnesco": True},
+            {"era": "1010 CE", "significance": "Soaring Chola granite vimana rising sixty-six meters above Thanjavur's sculpted temple courtyard.", "isUnesco": True},
+            {"era": "1199–1220 CE", "significance": "Fluted red sandstone victory tower ringed by carved calligraphic bands and the Iron Pillar precinct.", "isUnesco": True},
+            {"era": "1799 CE", "significance": "Five-story pink-sandstone Palace of Winds pierced by 953 honeycomb lattice windows catching cool breezes.", "isUnesco": False},
+            {"era": "1906–1921 CE", "significance": "Luminous Makrana white marble memorial hall mirrored softly across Kolkata's tranquil landscaped lawns.", "isUnesco": False},
         ],
         "conclusion": {
             "quote": "A living symphony where carved granite, silk looms, and classical ragas renew five thousand years of wonder.",

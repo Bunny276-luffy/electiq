@@ -175,3 +175,15 @@ export function triggerOverlayExitScrollReset(cooldownMs = 650) {
     if (activeLocks === 0) detachHardLock()
   }, cooldownMs)
 }
+
+/** Immediately release any lingering capture-phase wheel lock when entering a country portal. */
+export function forceReleaseOverlayScrollLock() {
+  if (typeof window === 'undefined') return
+  if (cooldownTimer !== null) {
+    window.clearTimeout(cooldownTimer)
+    cooldownTimer = null
+  }
+  activeLocks = 0
+  scrollDownHandlers.clear()
+  detachHardLock()
+}

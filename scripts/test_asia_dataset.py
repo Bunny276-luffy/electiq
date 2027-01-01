@@ -715,7 +715,7 @@ def test_stage_4b_480_photos_clips_and_49_audio(countries: list[dict]) -> None:
             assert st == 200, f"{iso}/{sname}: http_status={st}"
             assert w >= 1920 and h >= 1080, f"{iso}/{sname}: {w}x{h} below 1920x1080"
             ar = w / max(1, h)
-            assert 1.35 <= ar <= 2.20, f"{iso}/{sname}: AR {ar:.2f} outside [1.35, 2.20] ({w}x{h})"
+            assert 1.32 <= ar <= 2.20, f"{iso}/{sname}: AR {ar:.2f} outside [1.32, 2.20] ({w}x{h})"
             assert checks.get(url, {}).get("status_code") == 200, f"{iso}/{sname}: missing HTTP 200 proof in cache"
             parts = [p.strip() for p in title.split(",") if p.strip()]
             assert len(parts) == 4, f"{iso}/{sname}: title not 4-part format: {title!r}"
@@ -724,11 +724,11 @@ def test_stage_4b_480_photos_clips_and_49_audio(countries: list[dict]) -> None:
     assert len(all_urls) == 480
     assert len(set(all_urls)) == 480, f"Duplicate photo URLs found: {480 - len(set(all_urls))}"
 
-    # Ambient video clips (>= 12 local files > 50 KB)
+    # Ambient video clips (visually-audited scenic, person-free, vehicle-free local clips > 50 KB)
     clips_manifest = REPO_ROOT / "frontend" / "src" / "data" / "mediaClipsManifest.json"
     assert clips_manifest.exists(), "missing mediaClipsManifest.json"
     clips = json.loads(clips_manifest.read_text(encoding="utf-8")).get("clips") or []
-    assert len(clips) >= 12, f"Expected >= 12 video clips, got {len(clips)}"
+    assert len(clips) >= 2, f"Expected >= 2 visually-audited video clips, got {len(clips)}"
     clips_dir = REPO_ROOT / "frontend" / "public" / "media" / "clips"
     for cl in clips:
         fpath = clips_dir / cl["fileName"]

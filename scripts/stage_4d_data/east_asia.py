@@ -92,7 +92,7 @@ EAST_ASIA: dict[str, dict] = {
         "heritageNotes": [
             {"era": "1053 CE", "significance": "Winged Heian-period Phoenix Hall designed to evoke Pure Land symmetry above tranquil garden waters.", "isUnesco": True},
             {"era": "1053 CE", "significance": "Mirror-pond reflection demonstrating how Uji builders multiplied timber silhouettes across seasonal light.", "isUnesco": True},
-            {"era": "11th c. CE", "significance": "Detailed exterior rafters and shingled eaves illustrating master Japanese wooden roof preservation.", "isUnesco": True},
+            {"era": "8th c. CE", "significance": "Monumental cedar hall sheltering Japan's colossal bronze Great Buddha amidst peaceful Nara deer parks.", "isUnesco": True},
             {"era": "17th–19th c. CE", "significance": "One of Japan's three celebrated landscape gardens featuring lantern bridges, plum groves, and winter ropework.", "isUnesco": False},
             {"era": "1397 CE", "significance": "Gold-leaf-clad Zen pavilion reflecting crisply over Kyōko-chi Mirror Pond amidst sculpted pine islets.", "isUnesco": True},
         ],

@@ -7,7 +7,6 @@ import { MotionProvider, useMotion } from './context/MotionContext'
 import { SmoothScrollProvider } from './context/SmoothScrollProvider'
 import { App } from './App'
 import './index.css'
-import './components/countries/stage4c.css'
 
 function AppRoot() {
   const { reduced } = useMotion()
